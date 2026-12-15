@@ -142,7 +142,9 @@
         Heading="{x:Static v:SettingsText.AppearanceTerminalPaletteHeading}"
         Description="{x:Static v:SettingsText.AppearancePickPresetStartCustomDescription}">
       <controls:SettingRow Label="{x:Static v:SettingsText.AppearancePaletteLabel}">
-        <StackPanel HorizontalAlignment="Right" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
+        <!-- Wraps, so a long palette name at a large text size goes under
+             the button instead of past the row's edge. -->
+        <WrapPanel HorizontalAlignment="Right" VerticalAlignment="Center" Orientation="Horizontal" ItemSpacing="{DynamicResource ShellSpaceSm}" LineSpacing="{DynamicResource ShellSpaceSm}">
           <Button
               x:Name="RevertTerminalButton"
               VerticalAlignment="Center"
@@ -153,7 +155,7 @@
               AutomationProperties.Name="{x:Static v:SettingsText.AppearanceRevertTerminalPaletteFontAccessibleName}"
               AutomationProperties.HelpText="{x:Static v:SettingsText.AppearancePutsBackTerminalPaletteHelpText}" />
           <controls:StatusChip Shape="Rounded" Tone="Default" IsOutlined="False" VerticalAlignment="Center" Content="{Binding TerminalSettingsEditor.PaletteName}" />
-        </StackPanel>
+        </WrapPanel>
       </controls:SettingRow>
       <!-- The presets fill the plate's width: as many to a row as fit,
            spread evenly so every row is as full as the next — six in one
@@ -309,7 +311,9 @@
         Heading="{x:Static v:SettingsText.AppearanceAccentHeading}"
         Description="{x:Static v:SettingsText.AppearanceWhereInterfaceAccentComesDescription}">
       <controls:SettingRow Label="{x:Static v:SettingsText.AppearanceSourceLabel}">
-        <StackPanel HorizontalAlignment="Right" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
+        <!-- The pop-up button and what follows it take a second line when
+             the row is narrower than both. -->
+        <WrapPanel HorizontalAlignment="Right" VerticalAlignment="Center" Orientation="Horizontal" ItemSpacing="{DynamicResource ShellSpaceSm}" LineSpacing="{DynamicResource ShellSpaceSm}">
           <ComboBox
               x:Name="AccentModePicker"
               SelectionChanged="OnAccentModeSelectionChanged"
@@ -324,7 +328,7 @@
               VerticalAlignment="Center"
               Classes="Swatch AccentDot"
               Background="{DynamicResource ShellAccentBrush}" />
-        </StackPanel>
+        </WrapPanel>
       </controls:SettingRow>
       <controls:SettingRow Label="{x:Static v:SettingsText.AppearanceCustomColorLabel}" Description="{x:Static v:SettingsText.AppearanceAppliesOnlyWhenSourceCustomDescription}">
         <StackPanel HorizontalAlignment="Right" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
@@ -501,8 +505,11 @@
       <controls:SettingRow Label="{x:Static v:SettingsText.AppearanceShowWorkspacesPanelLabel}">
         <ToggleSwitch x:Name="ShowWorkspacesPanelSwitch" IsCheckedChanged="OnAppearanceChanged" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceShowWorkspacesPanelLabel}" />
       </controls:SettingRow>
+      <!-- Four tiles to a row while each has room for its name, as four
+           even columns; at a large text size they stand two by two rather
+           than squeeze "Ylhäällä" or "Nahoře" past its tile. -->
       <controls:SettingRow Label="{x:Static v:SettingsText.AppearanceTabPlacementLabel}" Description="{x:Static v:SettingsText.AppearanceWhereTabStripSitsDescription2}" IsStacked="True">
-        <Grid ColumnDefinitions="*,*,*,*" ColumnSpacing="{DynamicResource ShellSpaceMd}">
+        <controls:CardGridPanel MinItemWidth="{controls:TextScaled 96}" BalancesRows="True" Spacing="{DynamicResource ShellSpaceMd}">
           <RadioButton x:Name="TabPlacementTop" Width="NaN" HorizontalAlignment="Stretch" Classes="PresetCard" IsCheckedChanged="OnAppearanceChanged" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceTabStripTopAccessibleName}">
             <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
               <Border Height="56" Background="{DynamicResource ShellBackgroundBrush}" BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="1" CornerRadius="{DynamicResource ShellControlCornerRadius}" Padding="{controls:Inset Xs}">
@@ -515,7 +522,7 @@
               <TextBlock HorizontalAlignment="Center" Classes="PresetName" Text="{x:Static v:SettingsText.AppearanceTopText}" />
             </StackPanel>
           </RadioButton>
-          <RadioButton x:Name="TabPlacementBottom" Grid.Column="1" Width="NaN" HorizontalAlignment="Stretch" Classes="PresetCard" IsCheckedChanged="OnAppearanceChanged" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceTabStripBottomAccessibleName}">
+          <RadioButton x:Name="TabPlacementBottom" Width="NaN" HorizontalAlignment="Stretch" Classes="PresetCard" IsCheckedChanged="OnAppearanceChanged" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceTabStripBottomAccessibleName}">
             <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
               <Border Height="56" Background="{DynamicResource ShellBackgroundBrush}" BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="1" CornerRadius="{DynamicResource ShellControlCornerRadius}" Padding="{controls:Inset Xs}">
                 <StackPanel VerticalAlignment="Bottom" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
@@ -527,7 +534,7 @@
               <TextBlock HorizontalAlignment="Center" Classes="PresetName" Text="{x:Static v:SettingsText.AppearanceBottomText}" />
             </StackPanel>
           </RadioButton>
-          <RadioButton x:Name="TabPlacementLeft" Grid.Column="2" Width="NaN" HorizontalAlignment="Stretch" Classes="PresetCard" IsCheckedChanged="OnAppearanceChanged" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceTabStripOnLeftAccessibleName}">
+          <RadioButton x:Name="TabPlacementLeft" Width="NaN" HorizontalAlignment="Stretch" Classes="PresetCard" IsCheckedChanged="OnAppearanceChanged" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceTabStripOnLeftAccessibleName}">
             <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
               <Border Height="56" Background="{DynamicResource ShellBackgroundBrush}" BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="1" CornerRadius="{DynamicResource ShellControlCornerRadius}" Padding="{controls:Inset Xs}">
                 <StackPanel HorizontalAlignment="Left" Spacing="{DynamicResource ShellSpaceXs}">
@@ -539,7 +546,7 @@
               <TextBlock HorizontalAlignment="Center" Classes="PresetName" Text="{x:Static v:SettingsText.AppearanceLeftText}" />
             </StackPanel>
           </RadioButton>
-          <RadioButton x:Name="TabPlacementRight" Grid.Column="3" Width="NaN" HorizontalAlignment="Stretch" Classes="PresetCard" IsCheckedChanged="OnAppearanceChanged" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceTabStripOnRightAccessibleName}">
+          <RadioButton x:Name="TabPlacementRight" Width="NaN" HorizontalAlignment="Stretch" Classes="PresetCard" IsCheckedChanged="OnAppearanceChanged" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceTabStripOnRightAccessibleName}">
             <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
               <Border Height="56" Background="{DynamicResource ShellBackgroundBrush}" BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="1" CornerRadius="{DynamicResource ShellControlCornerRadius}" Padding="{controls:Inset Xs}">
                 <StackPanel HorizontalAlignment="Right" Spacing="{DynamicResource ShellSpaceXs}">
@@ -551,10 +558,10 @@
               <TextBlock HorizontalAlignment="Center" Classes="PresetName" Text="{x:Static v:SettingsText.AppearanceRightText}" />
             </StackPanel>
           </RadioButton>
-        </Grid>
+        </controls:CardGridPanel>
       </controls:SettingRow>
       <controls:SettingRow Label="{x:Static v:SettingsText.AppearanceWorkspacesPanelPlacementLabel}" Description="{x:Static v:SettingsText.AppearanceWhichEdgeWorkspacesPanelDescription}" IsStacked="True">
-        <Grid ColumnDefinitions="*,*" ColumnSpacing="{DynamicResource ShellSpaceMd}">
+        <controls:CardGridPanel MinItemWidth="{controls:TextScaled 96}" MaxColumns="2" Spacing="{DynamicResource ShellSpaceMd}">
           <RadioButton x:Name="WorkspacePanelLeft" Width="NaN" HorizontalAlignment="Stretch" Classes="PresetCard" IsCheckedChanged="OnAppearanceChanged" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceWorkspacesPanelOnLeftAccessibleName}">
             <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
               <Border Height="56" Background="{DynamicResource ShellBackgroundBrush}" BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="1" CornerRadius="{DynamicResource ShellControlCornerRadius}" Padding="{controls:Inset Xs}">
@@ -567,7 +574,7 @@
               <TextBlock HorizontalAlignment="Center" Classes="PresetName" Text="{x:Static v:SettingsText.AppearanceLeftText}" />
             </StackPanel>
           </RadioButton>
-          <RadioButton x:Name="WorkspacePanelRight" Grid.Column="1" Width="NaN" HorizontalAlignment="Stretch" Classes="PresetCard" IsCheckedChanged="OnAppearanceChanged" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceWorkspacesPanelOnRightAccessibleName}">
+          <RadioButton x:Name="WorkspacePanelRight" Width="NaN" HorizontalAlignment="Stretch" Classes="PresetCard" IsCheckedChanged="OnAppearanceChanged" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceWorkspacesPanelOnRightAccessibleName}">
             <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
               <Border Height="56" Background="{DynamicResource ShellBackgroundBrush}" BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="1" CornerRadius="{DynamicResource ShellControlCornerRadius}" Padding="{controls:Inset Xs}">
                 <StackPanel HorizontalAlignment="Right" Spacing="{DynamicResource ShellSpaceXs}">
@@ -579,7 +586,7 @@
               <TextBlock HorizontalAlignment="Center" Classes="PresetName" Text="{x:Static v:SettingsText.AppearanceRightText}" />
             </StackPanel>
           </RadioButton>
-        </Grid>
+        </controls:CardGridPanel>
       </controls:SettingRow>
     </controls:SettingsGroup>
 
@@ -604,7 +611,14 @@
                 <TextBlock Margin="{controls:Inset Left=Sm}" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" FontWeight="SemiBold" Text="Asura" />
               </StackPanel>
             </Border>
-            <Grid Grid.Row="1" ColumnDefinitions="112,*">
+            <!-- The sidebar is at least 112 wide and as wide as its longest
+                 name: "Einstellungen" and "Strona główna" ran past a fixed
+                 112. -->
+            <Grid Grid.Row="1">
+              <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" MinWidth="112" />
+                <ColumnDefinition Width="*" />
+              </Grid.ColumnDefinitions>
               <Border Background="{DynamicResource ShellSurfaceBrush}" BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="0,0,1,0">
                 <StackPanel Margin="{controls:Inset Sm}" Spacing="{DynamicResource ShellSpaceXs}">
                   <Border Background="{DynamicResource ShellSurfaceHoverBrush}" CornerRadius="{DynamicResource ShellControlCornerRadius}" Padding="{controls:Inset Sm}">
@@ -615,7 +629,10 @@
                 </StackPanel>
               </Border>
               <StackPanel Grid.Column="1" Margin="{controls:Inset Md}" Spacing="{DynamicResource ShellSpaceSm}">
-                <TextBlock FontSize="{DynamicResource ShellFontSize13}" FontWeight="Bold" Text="{x:Static v:SettingsText.AppearanceSavedConnectionsText}" />
+                <!-- The preview is a fixed-height picture of the window, so
+                     its title cannot take a second line; past the column's
+                     width it ends in an ellipsis, as a window's title does. -->
+                <TextBlock FontSize="{DynamicResource ShellFontSize13}" FontWeight="Bold" Text="{x:Static v:SettingsText.AppearanceSavedConnectionsText}" TextTrimming="CharacterEllipsis" />
                 <Border Background="{DynamicResource ShellSurfaceRaisedBrush}" BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="1" CornerRadius="{DynamicResource ShellCardCornerRadius}" Padding="{controls:Inset Horizontal=Md, Vertical=Sm}">
                   <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
                     <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
@@ -625,14 +642,16 @@
                     <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="deploy@10.0.1.42" />
                   </StackPanel>
                 </Border>
-                <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
+                <!-- The two buttons wrap rather than run past the preview's
+                     edge when their names are longer than the room. -->
+                <WrapPanel ItemSpacing="{DynamicResource ShellSpaceSm}" LineSpacing="{DynamicResource ShellSpaceSm}">
                   <Border Background="{DynamicResource ShellAccentFillBrush}" CornerRadius="{DynamicResource ShellControlCornerRadius}" Padding="{controls:Inset Horizontal=Md, Vertical=Xs}">
                     <TextBlock FontSize="{DynamicResource ShellFontSize11}" FontWeight="SemiBold" Foreground="{DynamicResource ShellAccentForegroundBrush}" Text="{x:Static v:CommonText.NewTab}" />
                   </Border>
                   <Border Background="{DynamicResource ShellSurfaceRaisedBrush}" BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="1" CornerRadius="{DynamicResource ShellControlCornerRadius}" Padding="{controls:Inset Horizontal=Md, Vertical=Xs}">
                     <TextBlock Classes="Muted" FontSize="{DynamicResource ShellFontSize11}" Text="{x:Static v:CommonText.Cancel}" />
                   </Border>
-                </StackPanel>
+                </WrapPanel>
               </StackPanel>
             </Grid>
           </Grid>
@@ -650,13 +669,16 @@
       <Grid
           RowDefinitions="Auto,Auto,Auto"
           RowSpacing="{DynamicResource ShellSpaceSm}">
+        <!-- Each line wraps under itself where it is longer than the row,
+             as "Material de la ventana: activo · contenido opaco" is at a
+             large text size. -->
         <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
-          <TextBlock Text="{Binding ThemeMode, Converter={x:Static converters:SettingsTextConverters.AppearanceMode}}" />
-          <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding ThemeProfile, Converter={x:Static converters:SettingsTextConverters.AppearancePlatform}}" />
-          <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding ThemeTextScale, Converter={x:Static converters:SettingsTextConverters.AppearanceTextSize}}" />
-          <controls:LiveRegionTextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{DynamicResource ShellAppearanceStatus}" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceEffectiveAppearanceStatusAccessibleName}" AutomationProperties.LiveSetting="Polite" />
-          <controls:LiveRegionTextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{DynamicResource ShellAccentStatus}" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceEffectiveAccentStatusAccessibleName}" AutomationProperties.LiveSetting="Polite" />
-          <controls:LiveRegionTextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{DynamicResource ShellMaterialStatus}" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceEffectiveMaterialStatusAccessibleName}" AutomationProperties.LiveSetting="Polite" />
+          <TextBlock Text="{Binding ThemeMode, Converter={x:Static converters:SettingsTextConverters.AppearanceMode}}" TextWrapping="Wrap" />
+          <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding ThemeProfile, Converter={x:Static converters:SettingsTextConverters.AppearancePlatform}}" TextWrapping="Wrap" />
+          <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding ThemeTextScale, Converter={x:Static converters:SettingsTextConverters.AppearanceTextSize}}" TextWrapping="Wrap" />
+          <controls:LiveRegionTextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{DynamicResource ShellAppearanceStatus}" TextWrapping="Wrap" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceEffectiveAppearanceStatusAccessibleName}" AutomationProperties.LiveSetting="Polite" />
+          <controls:LiveRegionTextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{DynamicResource ShellAccentStatus}" TextWrapping="Wrap" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceEffectiveAccentStatusAccessibleName}" AutomationProperties.LiveSetting="Polite" />
+          <controls:LiveRegionTextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{DynamicResource ShellMaterialStatus}" TextWrapping="Wrap" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceEffectiveMaterialStatusAccessibleName}" AutomationProperties.LiveSetting="Polite" />
         </StackPanel>
         <WrapPanel
             Grid.Row="1"
@@ -666,7 +688,12 @@
             LineSpacing="{DynamicResource ShellSpaceSm}">
           <Button Classes="SecondaryButton" Click="OnImportClick" Content="{x:Static v:SettingsText.WorkspacesImportButton}" />
           <Button Classes="SecondaryButton" Click="OnExportClick" Content="{x:Static v:SettingsText.WorkspacesExportButton}" />
-          <Button Classes="DestructiveButton" Click="OnResetClick" Content="{x:Static v:SettingsText.AppearanceResetAppDefaultsButton}" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceResetApplicationAppearanceDefaultsAccessibleName}" />
+          <!-- The longest of the row's names ("Alkalmazás alapértékeinek
+               visszaállítása") is wider than the whole row at a large text
+               size; it takes a second line inside its button instead. -->
+          <Button Classes="DestructiveButton" Click="OnResetClick" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceResetApplicationAppearanceDefaultsAccessibleName}">
+            <TextBlock Text="{x:Static v:SettingsText.AppearanceResetAppDefaultsButton}" TextAlignment="Center" TextWrapping="Wrap" />
+          </Button>
           <Button Classes="DestructiveButton" Click="OnCancelClick" Content="{x:Static v:SettingsText.AppearanceDiscardChangesButton}" IsVisible="{Binding CanRetryAppearanceSave}" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceDiscardUnsavedAppearanceChangesAccessibleName}" />
           <Button Classes="PrimaryButton" Click="OnApplyClick" Content="{x:Static v:SettingsText.AppearanceTryAgainButton}" IsVisible="{Binding CanRetryAppearanceSave}" AutomationProperties.Name="{x:Static v:SettingsText.AppearanceRetrySavingAppearanceChangesAccessibleName}" />
         </WrapPanel>

@@ -277,7 +277,7 @@
     <value>Выбранный провайдер не поддерживает изображения. Выберите провайдера с поддержкой изображений.</value>
   </data>
   <data name="AttachmentStorageFull" xml:space="preserve">
-    <value>Беседы с агентом в этом рабочем пространстве заняли весь 1 ГиБ хранилища вложений. Удалите старые беседы из истории бесед и прикрепите файлы снова.</value>
+    <value>Диалоги с агентом в этом рабочем пространстве заняли весь 1 ГиБ хранилища вложений. Удалите старые диалоги из истории диалогов и прикрепите файлы снова.</value>
   </data>
   <data name="AttachmentTooLarge" xml:space="preserve">
     <value>Размер одного вложения не может превышать 50 МиБ.</value>
@@ -298,7 +298,7 @@
     <value>Список записанных действий изменился. Обновите, чтобы увидеть последние записи.</value>
   </data>
   <data name="AuditEmpty" xml:space="preserve">
-    <value>В этой беседе пока нет записанных действий.</value>
+    <value>В этом диалоге пока нет записанных действий.</value>
   </data>
   <data name="AuditEntryCount" xml:space="preserve">
     <value>{count, plural, =0 {Нет действий} one {# запись} few {# записи} many {# записей} other {# записей}}</value>
@@ -310,10 +310,10 @@
     <value>Код ошибки</value>
   </data>
   <data name="AuditExpandToLoad" xml:space="preserve">
-    <value>Разверните, чтобы загрузить записанные действия этой беседы.</value>
+    <value>Разверните, чтобы загрузить записанные действия этого диалога.</value>
   </data>
   <data name="AuditExpanderHelp" xml:space="preserve">
-    <value>Показать записанные действия для этой беседы</value>
+    <value>Показать записанные действия для этого диалога</value>
   </data>
   <data name="AuditExpanderName" xml:space="preserve">
     <value>Просмотреть активность ИИ-агента</value>
@@ -412,7 +412,7 @@
     <value>Оно повторяло уже завершённое действие</value>
   </data>
   <data name="AuthorizationErrorApprovalActorMismatch" xml:space="preserve">
-    <value>Ответ поступил не из этой беседы</value>
+    <value>Ответ поступил не из этого диалога</value>
   </data>
   <data name="AuthorizationErrorApprovalDenied" xml:space="preserve">
     <value>Вы отклонили действие</value>
@@ -454,19 +454,19 @@
     <value>Разрешения агента не допускают это действие</value>
   </data>
   <data name="AuthorizationErrorRunActorMismatch" xml:space="preserve">
-    <value>Запрос поступил из другой беседы</value>
+    <value>Запрос поступил из другого диалога</value>
   </data>
   <data name="AuthorizationErrorRunAlreadyRegistered" xml:space="preserve">
-    <value>Беседа была запущена дважды</value>
+    <value>Диалог был запущен дважды</value>
   </data>
   <data name="AuthorizationErrorRunCancelled" xml:space="preserve">
-    <value>Беседа была остановлена</value>
+    <value>Диалог был остановлен</value>
   </data>
   <data name="AuthorizationErrorRunNotFound" xml:space="preserve">
-    <value>Беседа уже завершилась</value>
+    <value>Диалог уже завершился</value>
   </data>
   <data name="AuthorizationErrorRunSuspended" xml:space="preserve">
-    <value>Беседа была приостановлена</value>
+    <value>Диалог был приостановлен</value>
   </data>
   <data name="AuthorizationErrorTargetOutsideRunScope" xml:space="preserve">
     <value>Цель находилась вне области доступа агента</value>
@@ -766,7 +766,7 @@
     <value>Закрыть предпросмотр изображения</value>
   </data>
   <data name="CompactContextName" xml:space="preserve">
-    <value>Сжать контекст беседы сейчас</value>
+    <value>Сжать контекст диалога сейчас</value>
   </data>
   <data name="CompactContextTooltip" xml:space="preserve">
     <value>Сформировать сводку более раннего контекста с сохранением последнего шага и истории чата</value>
@@ -778,7 +778,7 @@
     <value>Сжатие станет доступно после завершения текущего запуска агента.</value>
   </data>
   <data name="CompactUnavailableTooShort" xml:space="preserve">
-    <value>В беседе пока недостаточно сообщений для сжатия.</value>
+    <value>В диалоге пока недостаточно сообщений для сжатия.</value>
   </data>
   <data name="CompactingLabel" xml:space="preserve">
     <value>Сжатие…</value>
@@ -787,7 +787,7 @@
     <value>Сжатие отменено.</value>
   </data>
   <data name="CompactionFailed" xml:space="preserve">
-    <value>Asura не удалось сжать беседу. Повторите попытку.</value>
+    <value>Asura не удалось сжать диалог. Повторите попытку.</value>
   </data>
   <data name="CompactionSummarizing" xml:space="preserve">
     <value>Идёт сжатие более раннего контекста. История чата остаётся доступной.</value>
@@ -847,22 +847,22 @@
     <value>Повреждена — не удаётся открыть или экспортировать · {updated}</value>
   </data>
   <data name="ConversationDeleteHelp" xml:space="preserve">
-    <value>Нажмите Delete, чтобы удалить эту беседу.</value>
+    <value>Нажмите Delete, чтобы удалить этот диалог.</value>
   </data>
   <data name="ConversationDeleted" xml:space="preserve">
-    <value>Беседа и её журнал аудита удалены.</value>
+    <value>Диалог и его журнал аудита удалены.</value>
   </data>
   <data name="ConversationFilterName" xml:space="preserve">
-    <value>Фильтровать сохранённые беседы с ИИ</value>
+    <value>Фильтровать сохранённые диалоги с ИИ</value>
   </data>
   <data name="ConversationFilterWatermark" xml:space="preserve">
-    <value>Фильтр бесед</value>
+    <value>Фильтр диалогов</value>
   </data>
   <data name="ConversationPartial" xml:space="preserve">
     <value>Неполные метаданные · {updated}</value>
   </data>
   <data name="ConversationProviderDisabled" xml:space="preserve">
-    <value>Провайдер этой беседы больше не включён. Чтобы продолжить, выберите другого провайдера.</value>
+    <value>Провайдер этого диалога больше не включён. Чтобы продолжить, выберите другого провайдера.</value>
   </data>
   <data name="ConversationTemporarilyUnavailable" xml:space="preserve">
     <value>Временно недоступна · {updated}</value>
@@ -871,19 +871,19 @@
     <value>Недоступна · {updated}</value>
   </data>
   <data name="ConversationsButtonName" xml:space="preserve">
-    <value>Открыть сохранённые беседы с ИИ</value>
+    <value>Открыть сохранённые диалоги с ИИ</value>
   </data>
   <data name="ConversationsEmpty" xml:space="preserve">
-    <value>Сохранённых бесед пока нет</value>
+    <value>Сохранённых диалогов пока нет</value>
   </data>
   <data name="ConversationsNoMatches" xml:space="preserve">
-    <value>Подходящих бесед не найдено</value>
+    <value>Подходящих диалогов не найдено</value>
   </data>
   <data name="ConversationsTooltip" xml:space="preserve">
-    <value>Беседы</value>
+    <value>Диалоги</value>
   </data>
   <data name="CopyConversationFailed" xml:space="preserve">
-    <value>Asura не удалось скопировать беседу. Повторите попытку.</value>
+    <value>Asura не удалось скопировать диалог. Повторите попытку.</value>
   </data>
   <data name="CopyMessageName" xml:space="preserve">
     <value>Скопировать это сообщение</value>
@@ -928,16 +928,16 @@
     <value>Хранилище конфигурации ИИ по умолчанию недоступно.</value>
   </data>
   <data name="DeleteConversationButton" xml:space="preserve">
-    <value>Удалить беседу…</value>
+    <value>Удалить диалог…</value>
   </data>
   <data name="DeleteConversationFailed" xml:space="preserve">
-    <value>Asura не удалось удалить сохранённую беседу. Повторите попытку.</value>
+    <value>Asura не удалось удалить сохранённый диалог. Повторите попытку.</value>
   </data>
   <data name="DeleteConversationHelp" xml:space="preserve">
-    <value>После подтверждения удаляет сохранённую беседу вместе с её неудачным запуском.</value>
+    <value>После подтверждения удаляет сохранённый диалог вместе с его неудачным запуском.</value>
   </data>
   <data name="DeleteConversationWithFailedRunName" xml:space="preserve">
-    <value>Удалить беседу «{title}» с её неудачным запуском</value>
+    <value>Удалить диалог «{title}» с его неудачным запуском</value>
   </data>
   <data name="DesktopAccessAccessNotGranted" xml:space="preserve">
     <value>Доступ не предоставлен</value>
@@ -1020,6 +1020,9 @@
   <data name="FavoriteRemoveName" xml:space="preserve">
     <value>Удалить {model} из избранных моделей</value>
   </data>
+  <data name="FavoriteLimitReached" xml:space="preserve">
+    <value>Достигнут предел в {count, number} избранных моделей. Удалите одну и повторите попытку.</value>
+  </data>
   <data name="FavoriteSaveFailed" xml:space="preserve">
     <value>Asura не удалось сохранить избранную модель. Повторите попытку.</value>
   </data>
@@ -1030,10 +1033,10 @@
     <value>Файловые инструменты имеют доступ только к папке, открытой в выбранной панели «Файлы».</value>
   </data>
   <data name="ForkConversationName" xml:space="preserve">
-    <value>Ответвить беседу от этого сообщения</value>
+    <value>Ответвить диалог от этого сообщения</value>
   </data>
   <data name="ForkConversationTooltip" xml:space="preserve">
-    <value>Ответвить беседу здесь</value>
+    <value>Ответвить диалог здесь</value>
   </data>
   <data name="HideRevealedContentName" xml:space="preserve">
     <value>Скрыть раскрытое содержимое</value>
@@ -1093,7 +1096,7 @@
     <value>{runs, plural, one {# запуск} few {# запуска} many {# запусков} other {# запусков}} · {days, plural, one {# день} few {# дня} many {# дней} other {# дней}}</value>
   </data>
   <data name="HistoryRetentionEffect" xml:space="preserve">
-    <value>Применение этого параметра немедленно удалит более старые сохранённые беседы сверх {runs, plural, one {# запуска} few {# запусков} many {# запусков} other {# запусков}} или {days, plural, one {# дня} few {# дней} many {# дней} other {# дней}}. Текущий активный запуск защищён.</value>
+    <value>Применение этого параметра немедленно удалит более старые сохранённые диалоги сверх {runs, plural, one {# запуска} few {# запусков} many {# запусков} other {# запусков}} или {days, plural, one {# дня} few {# дней} many {# дней} other {# дней}}. Текущий активный запуск защищён.</value>
   </data>
   <data name="HistoryRetentionExtended" xml:space="preserve">
     <value>Расширенное</value>
@@ -1846,13 +1849,13 @@
     <value>Нет подходящих моделей</value>
   </data>
   <data name="NewConversationButton" xml:space="preserve">
-    <value>Новая беседа</value>
+    <value>Новый диалог</value>
   </data>
   <data name="NewConversationButtonName" xml:space="preserve">
-    <value>Начать новую беседу с ИИ</value>
+    <value>Начать новый диалог с ИИ</value>
   </data>
   <data name="NewConversationWhileWorking" xml:space="preserve">
-    <value>Нельзя начать новую беседу, пока агент работает. Сначала остановите его.</value>
+    <value>Нельзя начать новый диалог, пока агент работает. Сначала остановите его.</value>
   </data>
   <data name="NoModel" xml:space="preserve">
     <value>Нет модели</value>
@@ -1864,10 +1867,10 @@
     <value>Не указано</value>
   </data>
   <data name="OpenConversationFailed" xml:space="preserve">
-    <value>Asura не удалось открыть сохранённую беседу. Повторите попытку.</value>
+    <value>Asura не удалось открыть сохранённый диалог. Повторите попытку.</value>
   </data>
   <data name="OpenConversationName" xml:space="preserve">
-    <value>Открыть беседу {title}</value>
+    <value>Открыть диалог {title}</value>
   </data>
   <data name="OpenImagePreviewName" xml:space="preserve">
     <value>Открыть предпросмотр изображения {name}</value>
@@ -1894,7 +1897,7 @@
     <value>Выкл</value>
   </data>
   <data name="PersistenceConversationNotSaved" xml:space="preserve">
-    <value>Беседа не сохранена</value>
+    <value>Диалог не сохранён</value>
   </data>
   <data name="PersistenceHiddenNotSaved" xml:space="preserve">
     <value>Скрытое содержимое не сохранено</value>

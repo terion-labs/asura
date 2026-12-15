@@ -65,6 +65,43 @@ public sealed class VocabularyContractTests
     }
 
     [Fact]
+    public void Every_shipped_language_is_declared_to_macos_and_to_linux_desktops()
+    {
+        var shipped = LocaleResolution.ShippedLanguages(productionBuild: true);
+
+        // macOS lists these under Language & Region and draws its own panels in the one in use.
+        var infoPlist = XDocument.Load(Path.Combine(RepositoryRoot, "tools", "Asura.Packaging", "MacOS", "Info.plist.template"));
+        var localizations = infoPlist.Descendants("key")
+            .Single(key => string.Equals(key.Value, "CFBundleLocalizations", StringComparison.Ordinal))
+            .ElementsAfterSelf()
+            .First()
+            .Elements("string")
+            .Select(element => element.Value);
+        Assert.Equal(shipped.Order(StringComparer.Ordinal), localizations.Order(StringComparer.Ordinal));
+
+        // A desktop entry and AppStream name a language as gettext does. European
+        // Portuguese is plain "pt" there, as it is the one every other region falls back to.
+        var desktopEntry = File.ReadAllLines(Path.Combine(RepositoryRoot, "assets", "linux", "sh.asura.Asura.desktop"));
+        var metainfo = XDocument.Load(Path.Combine(RepositoryRoot, "assets", "linux", "sh.asura.Asura.metainfo.xml"));
+        var summaries = metainfo.Root!.Elements("summary")
+            .Select(summary => summary.Attribute(XNamespace.Xml + "lang")?.Value)
+            .ToArray();
+        foreach (var language in shipped.Where(language => !string.Equals(language, "en", StringComparison.Ordinal)))
+        {
+            var locale = language switch
+            {
+                "pt-PT" => "pt",
+                "zh-Hans" => "zh_CN",
+                "zh-Hant" => "zh_TW",
+                _ => language.Replace('-', '_'),
+            };
+            Assert.Contains(desktopEntry, line => line.StartsWith($"GenericName[{locale}]=", StringComparison.Ordinal));
+            Assert.Contains(desktopEntry, line => line.StartsWith($"Comment[{locale}]=", StringComparison.Ordinal));
+            Assert.Contains(locale, summaries, StringComparer.Ordinal);
+        }
+    }
+
+    [Fact]
     public void A_translation_may_use_only_the_keys_and_placeholders_english_has()
     {
         using var directory = new TemporaryVocabulary();

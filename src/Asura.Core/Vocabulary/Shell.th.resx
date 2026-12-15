@@ -1378,7 +1378,7 @@
     <value>Asura ไม่สามารถสลับพาเนลไปยังการเชื่อมต่อนั้นได้ โปรดเลือกการเชื่อมต่ออีกครั้งจากเมนูการเชื่อมต่อของพาเนล</value>
   </data>
   <data name="FailurePathTooLong" xml:space="preserve">
-    <value>เส้นทางของไฟล์ยาวเกินไป โปรดเลือกตำแหน่งที่มีเส้นทางสั้นกว่า</value>
+    <value>พาธของไฟล์ยาวเกินไป โปรดเลือกตำแหน่งที่มีพาธสั้นกว่า</value>
   </data>
   <data name="FailureSavedScreenEditor" xml:space="preserve">
     <value>Asura ไม่สามารถเปิดหน้าจอได้ โปรดลองอีกครั้ง</value>
@@ -1408,7 +1408,7 @@
     <value>ไม่สามารถส่งออกประวัติเซสชันได้ โปรดเลือกปลายทางอื่นแล้วลองอีกครั้ง</value>
   </data>
   <data name="HistoryExportLocalOnly" xml:space="preserve">
-    <value>ต้องส่งออกประวัติเซสชันไปยังเส้นทางระบบไฟล์ภายในเครื่องเท่านั้น</value>
+    <value>ต้องส่งออกประวัติเซสชันไปยังพาธระบบไฟล์ภายในเครื่องเท่านั้น</value>
   </data>
   <data name="HistoryExportNothing" xml:space="preserve">
     <value>ไม่มีประวัติเซสชันให้ส่งออก</value>
@@ -1540,10 +1540,10 @@
     <value>การเก็บข้อมูลเมตาในเครื่อง: สูงสุด {entries, number} รายการ นาน {days} วัน</value>
   </data>
   <data name="HistoryRetentionUnavailable" xml:space="preserve">
-    <value>การตั้งค่าความเป็นส่วนตัวของประวัติไม่พร้อมใช้งาน ({code})</value>
+    <value>{code, select, InvalidRecord {การตั้งค่าความเป็นส่วนตัวของประวัติไม่พร้อมใช้งาน ระเบียนเซสชันไม่ถูกต้อง} InvalidHistoryData {การตั้งค่าความเป็นส่วนตัวของประวัติไม่พร้อมใช้งาน ประวัติที่บันทึกไว้เสียหาย} InvalidRetentionData {การตั้งค่าความเป็นส่วนตัวของประวัติไม่พร้อมใช้งาน การตั้งค่าที่บันทึกไว้เสียหาย} Conflict {การตั้งค่าความเป็นส่วนตัวของประวัติถูกเปลี่ยนแปลงจากที่อื่น โปรดลองอีกครั้ง} StorageUnavailable {การตั้งค่าความเป็นส่วนตัวของประวัติไม่พร้อมใช้งาน ข้อมูลกำลังถูกใช้งานหรือถูกล็อก โปรดลองอีกครั้งในอีกสักครู่} StorageFailure {การตั้งค่าความเป็นส่วนตัวของประวัติไม่พร้อมใช้งาน Asura อ่านหรือเขียนข้อมูลไม่ได้} Cancelled {ยกเลิกการโหลดการตั้งค่าความเป็นส่วนตัวของประวัติแล้ว} other {การตั้งค่าความเป็นส่วนตัวของประวัติไม่พร้อมใช้งาน}}</value>
   </data>
   <data name="HistorySaveListFailed" xml:space="preserve">
-    <value>Asura ไม่สามารถบันทึกรายการเซสชันล่าสุดได้ {reason}</value>
+    <value>{code, select, InvalidRecord {Asura ไม่สามารถบันทึกรายการเซสชันล่าสุดได้ ระเบียนเซสชันไม่ถูกต้อง} InvalidHistoryData {Asura ไม่สามารถบันทึกรายการเซสชันล่าสุดได้ ประวัติที่บันทึกไว้เสียหาย} InvalidRetentionData {Asura ไม่สามารถบันทึกรายการเซสชันล่าสุดได้ การตั้งค่าความเป็นส่วนตัวของประวัติที่บันทึกไว้เสียหาย} Conflict {Asura ไม่สามารถบันทึกรายการเซสชันล่าสุดได้ รายการถูกเปลี่ยนแปลงจากที่อื่น โปรดลองอีกครั้ง} StorageUnavailable {Asura ไม่สามารถบันทึกรายการเซสชันล่าสุดได้ ข้อมูลกำลังถูกใช้งานหรือถูกล็อก โปรดลองอีกครั้งในอีกสักครู่} StorageFailure {Asura ไม่สามารถบันทึกรายการเซสชันล่าสุดได้ Asura อ่านหรือเขียนข้อมูลไม่ได้} Cancelled {ยกเลิกการบันทึกรายการเซสชันล่าสุดแล้ว} other {Asura ไม่สามารถบันทึกรายการเซสชันล่าสุดได้}}</value>
   </data>
   <data name="HistorySearchNoMatch" xml:space="preserve">
     <value>ไม่มีเซสชันที่เก็บไว้ที่ตรงกับ “{query}”</value>
@@ -1567,10 +1567,10 @@
     <value>เซสชันล่าสุดจะเก็บเฉพาะชื่อ เวลา และรายละเอียดที่คล้ายกันเท่านั้น โดยไม่จัดเก็บคำสั่งและผลลัพธ์ในเทอร์มินัล</value>
   </data>
   <data name="HistoryTemporarilyUnavailable" xml:space="preserve">
-    <value>ข้อมูลเมตาของเซสชันล่าสุดไม่พร้อมใช้งานชั่วคราว ({code})</value>
+    <value>ข้อมูลเมตาของเซสชันล่าสุดไม่พร้อมใช้งานชั่วคราว</value>
   </data>
   <data name="HistoryUnavailable" xml:space="preserve">
-    <value>ข้อมูลเมตาของเซสชันล่าสุดไม่พร้อมใช้งาน ({code})</value>
+    <value>{code, select, InvalidRecord {ข้อมูลเมตาของเซสชันล่าสุดไม่พร้อมใช้งาน ระเบียนเซสชันไม่ถูกต้อง} InvalidHistoryData {ข้อมูลเมตาของเซสชันล่าสุดไม่พร้อมใช้งาน ประวัติที่บันทึกไว้เสียหาย} InvalidRetentionData {ข้อมูลเมตาของเซสชันล่าสุดไม่พร้อมใช้งาน การตั้งค่าความเป็นส่วนตัวของประวัติที่บันทึกไว้เสียหาย} Conflict {ข้อมูลเมตาของเซสชันล่าสุดถูกเปลี่ยนแปลงจากที่อื่น โปรดลองอีกครั้ง} StorageUnavailable {ข้อมูลเมตาของเซสชันล่าสุดไม่พร้อมใช้งาน ข้อมูลกำลังถูกใช้งานหรือถูกล็อก โปรดลองอีกครั้งในอีกสักครู่} StorageFailure {ข้อมูลเมตาของเซสชันล่าสุดไม่พร้อมใช้งาน Asura อ่านหรือเขียนข้อมูลไม่ได้} Cancelled {ยกเลิกการโหลดข้อมูลเมตาของเซสชันล่าสุดแล้ว} other {ข้อมูลเมตาของเซสชันล่าสุดไม่พร้อมใช้งาน}}</value>
   </data>
   <data name="HostRefusedCanceled" xml:space="preserve">
     <value>การดำเนินการถูกยกเลิกแล้ว</value>
@@ -2649,14 +2649,26 @@
   <data name="PanelTypeBrowserDescription" xml:space="preserve">
     <value>หน้าเว็บในพาเนลข้างงานของคุณ</value>
   </data>
+  <data name="PanelTypeBrowserKeywords" xml:space="preserve">
+    <value>เบราว์เซอร์ เว็บ</value>
+  </data>
+  <data name="PanelTypeCreateKeywords" xml:space="preserve">
+    <value>สร้าง ใหม่ พาเนล</value>
+  </data>
   <data name="PanelTypeDatabase" xml:space="preserve">
     <value>ฐานข้อมูล</value>
   </data>
   <data name="PanelTypeDatabaseDescription" xml:space="preserve">
     <value>คิวรี SQLite, PostgreSQL หรือ MySQL</value>
   </data>
+  <data name="PanelTypeDatabaseKeywords" xml:space="preserve">
+    <value>ฐานข้อมูล</value>
+  </data>
   <data name="PanelTypeDockerDescription" xml:space="preserve">
     <value>คอนเทนเนอร์ อิมเมจ วอลุ่ม และเครือข่าย</value>
+  </data>
+  <data name="PanelTypeDockerKeywords" xml:space="preserve">
+    <value>คอนเทนเนอร์ อิมเมจ วอลุ่ม เครือข่าย</value>
   </data>
   <data name="PanelTypeFiles" xml:space="preserve">
     <value>ไฟล์</value>
@@ -2664,11 +2676,20 @@
   <data name="PanelTypeFilesDescription" xml:space="preserve">
     <value>เรียกดูไฟล์ที่นี่หรือบนการเชื่อมต่อที่บันทึกไว้</value>
   </data>
+  <data name="PanelTypeFilesKeywords" xml:space="preserve">
+    <value>ไฟล์ ตัวดูไฟล์</value>
+  </data>
   <data name="PanelTypeGitDescription" xml:space="preserve">
     <value>Stage, คอมมิต และเรียกดูประวัติ</value>
   </data>
+  <data name="PanelTypeGitKeywords" xml:space="preserve">
+    <value>รีโพสิทอรี คอมมิต แบรนช์ ความแตกต่าง</value>
+  </data>
   <data name="PanelTypeKubernetesDescription" xml:space="preserve">
     <value>ทรัพยากรคลัสเตอร์ manifest และล็อกของ pod</value>
+  </data>
+  <data name="PanelTypeKubernetesKeywords" xml:space="preserve">
+    <value>คลัสเตอร์ ออร์เคสเทรชัน</value>
   </data>
   <data name="PanelTypeProcesses" xml:space="preserve">
     <value>โพรเซส</value>
@@ -2676,17 +2697,26 @@
   <data name="PanelTypeProcessesDescription" xml:space="preserve">
     <value>ดูโพรเซสที่กำลังทำงานอยู่บนเครื่องนี้</value>
   </data>
+  <data name="PanelTypeProcessesKeywords" xml:space="preserve">
+    <value>โปรเซส ตัวตรวจสอบโปรเซส ตัวจัดการงาน</value>
+  </data>
   <data name="PanelTypeStatistics" xml:space="preserve">
     <value>สถิติ</value>
   </data>
   <data name="PanelTypeStatisticsDescription" xml:space="preserve">
     <value>การใช้งาน CPU หน่วยความจำ ดิสก์ และเครือข่ายแบบเรียลไทม์</value>
   </data>
+  <data name="PanelTypeStatisticsKeywords" xml:space="preserve">
+    <value>สถิติ เมตริก ภายในเครื่อง</value>
+  </data>
   <data name="PanelTypeTerminal" xml:space="preserve">
     <value>เทอร์มินัล</value>
   </data>
   <data name="PanelTypeTerminalDescription" xml:space="preserve">
     <value>เชลล์เริ่มต้นของคุณบนเครื่องนี้</value>
+  </data>
+  <data name="PanelTypeTerminalKeywords" xml:space="preserve">
+    <value>เทอร์มินัล ภายในเครื่อง เชลล์ แท็บ</value>
   </data>
   <data name="PanelUnreadNotificationTooltip" xml:space="preserve">
     <value>พาเนลนี้มีการแจ้งเตือนที่ยังไม่ได้อ่าน</value>
@@ -2820,9 +2850,6 @@
   <data name="RouteKindMissing" xml:space="preserve">
     <value>ไม่พบ</value>
   </data>
-  <data name="RouteKindProxy" xml:space="preserve">
-    <value>พร็อกซี</value>
-  </data>
   <data name="RouteMissingDetail" xml:space="preserve">
     <value>ลบเส้นทางที่ไม่พร้อมใช้งานนี้ออกก่อนบันทึก</value>
   </data>
@@ -2905,13 +2932,13 @@
     <value>บันทึกการตรวจสอบของเอเจนต์ในเครื่องไม่พร้อมใช้งานหรือไม่ถูกต้อง</value>
   </data>
   <data name="StartupCatalogUnavailable" xml:space="preserve">
-    <value>การเชื่อมต่อและพื้นที่ทำงานที่บันทึกไว้ไม่พร้อมใช้งาน ({code})</value>
+    <value>{code, select, StorageUnavailable {การเชื่อมต่อและพื้นที่ทำงานที่บันทึกไว้ไม่พร้อมใช้งาน ข้อมูลกำลังถูกใช้งานหรือถูกล็อก หากมี Asura อีกชุดหนึ่งทำงานอยู่ ให้ปิดแล้วลองอีกครั้ง} StorageFailure {การเชื่อมต่อและพื้นที่ทำงานที่บันทึกไว้ไม่พร้อมใช้งาน Asura อ่านหรือเขียนข้อมูลไม่ได้} InvalidDefinition {การเชื่อมต่อและพื้นที่ทำงานที่บันทึกไว้ไม่พร้อมใช้งาน ข้อมูลที่บันทึกไว้บางส่วนเสียหาย} UnsupportedSchema {การเชื่อมต่อและพื้นที่ทำงานที่บันทึกไว้ไม่พร้อมใช้งาน ข้อมูลถูกบันทึกในรูปแบบที่ Asura เวอร์ชันนี้อ่านไม่ได้} other {การเชื่อมต่อและพื้นที่ทำงานที่บันทึกไว้ไม่พร้อมใช้งาน}}</value>
   </data>
   <data name="StartupChooseRecoveryTitle" xml:space="preserve">
     <value>เลือกพื้นที่ทำงานที่ต้องการกู้คืน</value>
   </data>
   <data name="StartupLocalDataUnavailable" xml:space="preserve">
-    <value>ข้อมูลแอปพลิเคชันในเครื่องไม่พร้อมใช้งาน ({code})</value>
+    <value>{code, select, StorageUnavailable {ข้อมูลแอปพลิเคชันในเครื่องไม่พร้อมใช้งาน ข้อมูลกำลังถูกใช้งานหรือถูกล็อก หากมี Asura อีกชุดหนึ่งทำงานอยู่ ให้ปิดแล้วลองอีกครั้ง} StorageFailure {ข้อมูลแอปพลิเคชันในเครื่องไม่พร้อมใช้งาน Asura อ่านหรือเขียนข้อมูลไม่ได้} other {ข้อมูลแอปพลิเคชันในเครื่องไม่พร้อมใช้งาน}}</value>
   </data>
   <data name="StartupLocalVaultUnreadable" xml:space="preserve">
     <value>Asura ไม่สามารถอ่าน Vault ในเครื่องนี้ได้ ตรวจสอบไฟล์โปรไฟล์หรือกู้คืนจากข้อมูลสำรอง แล้วเปิด Asura ใหม่อีกครั้ง</value>

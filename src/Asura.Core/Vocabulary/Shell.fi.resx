@@ -1547,10 +1547,10 @@ Suorittaa automaattisesti:
     <value>Paikallisten metatietojen säilytys: enintään {entries, number} tietuetta {days} päivän ajan.</value>
   </data>
   <data name="HistoryRetentionUnavailable" xml:space="preserve">
-    <value>Historian tietosuoja-asetukset eivät ole käytettävissä ({code}).</value>
+    <value>{code, select, InvalidRecord {Historian tietosuoja-asetukset eivät ole käytettävissä. Istuntotietue ei ole kelvollinen.} InvalidHistoryData {Historian tietosuoja-asetukset eivät ole käytettävissä. Tallennettu historia on vioittunut.} InvalidRetentionData {Historian tietosuoja-asetukset eivät ole käytettävissä. Tallennetut asetukset ovat vioittuneet.} Conflict {Historian tietosuoja-asetukset muuttuivat muualla. Yritä uudelleen.} StorageUnavailable {Historian tietosuoja-asetukset eivät ole käytettävissä. Tiedot ovat käytössä tai lukittuina. Yritä hetken kuluttua uudelleen.} StorageFailure {Historian tietosuoja-asetukset eivät ole käytettävissä. Asura ei voinut lukea eikä kirjoittaa tietoja.} Cancelled {Historian tietosuoja-asetusten lataaminen peruutettiin.} other {Historian tietosuoja-asetukset eivät ole käytettävissä.}}</value>
   </data>
   <data name="HistorySaveListFailed" xml:space="preserve">
-    <value>Asura ei voinut tallentaa viimeisimpien istuntojen luetteloa. {reason}</value>
+    <value>{code, select, InvalidRecord {Asura ei voinut tallentaa viimeisimpien istuntojen luetteloa. Istuntotietue ei ole kelvollinen.} InvalidHistoryData {Asura ei voinut tallentaa viimeisimpien istuntojen luetteloa. Tallennettu historia on vioittunut.} InvalidRetentionData {Asura ei voinut tallentaa viimeisimpien istuntojen luetteloa. Tallennetut historian tietosuoja-asetukset ovat vioittuneet.} Conflict {Asura ei voinut tallentaa viimeisimpien istuntojen luetteloa. Luettelo muuttui muualla. Yritä uudelleen.} StorageUnavailable {Asura ei voinut tallentaa viimeisimpien istuntojen luetteloa. Tiedot ovat käytössä tai lukittuina. Yritä hetken kuluttua uudelleen.} StorageFailure {Asura ei voinut tallentaa viimeisimpien istuntojen luetteloa. Asura ei voinut lukea eikä kirjoittaa tietoja.} Cancelled {Viimeisimpien istuntojen luettelon tallentaminen peruutettiin.} other {Asura ei voinut tallentaa viimeisimpien istuntojen luetteloa.}}</value>
   </data>
   <data name="HistorySearchNoMatch" xml:space="preserve">
     <value>Yksikään säilytetty istunto ei vastaa hakua ”{query}”.</value>
@@ -1574,10 +1574,10 @@ Suorittaa automaattisesti:
     <value>Viimeisimmät istunnot säilyttävät vain nimet, ajat ja vastaavat tiedot. Päätekomentoja ja tulosteita ei tallenneta.</value>
   </data>
   <data name="HistoryTemporarilyUnavailable" xml:space="preserve">
-    <value>Viimeisimpien istuntojen metatiedot eivät ole tilapäisesti käytettävissä ({code}).</value>
+    <value>Viimeisimpien istuntojen metatiedot eivät ole tilapäisesti käytettävissä.</value>
   </data>
   <data name="HistoryUnavailable" xml:space="preserve">
-    <value>Viimeisimpien istuntojen metatiedot eivät ole käytettävissä ({code}).</value>
+    <value>{code, select, InvalidRecord {Viimeisimpien istuntojen metatiedot eivät ole käytettävissä. Istuntotietue ei ole kelvollinen.} InvalidHistoryData {Viimeisimpien istuntojen metatiedot eivät ole käytettävissä. Tallennettu historia on vioittunut.} InvalidRetentionData {Viimeisimpien istuntojen metatiedot eivät ole käytettävissä. Tallennetut historian tietosuoja-asetukset ovat vioittuneet.} Conflict {Viimeisimpien istuntojen metatiedot muuttuivat muualla. Yritä uudelleen.} StorageUnavailable {Viimeisimpien istuntojen metatiedot eivät ole käytettävissä. Tiedot ovat käytössä tai lukittuina. Yritä hetken kuluttua uudelleen.} StorageFailure {Viimeisimpien istuntojen metatiedot eivät ole käytettävissä. Asura ei voinut lukea eikä kirjoittaa tietoja.} Cancelled {Viimeisimpien istuntojen metatietojen lataaminen peruutettiin.} other {Viimeisimpien istuntojen metatiedot eivät ole käytettävissä.}}</value>
   </data>
   <data name="HostRefusedCanceled" xml:space="preserve">
     <value>Se peruutettiin.</value>
@@ -2656,14 +2656,26 @@ Suorittaa automaattisesti:
   <data name="PanelTypeBrowserDescription" xml:space="preserve">
     <value>Verkkosivut paneelissa työsi rinnalla</value>
   </data>
+  <data name="PanelTypeBrowserKeywords" xml:space="preserve">
+    <value>selain verkkoselain</value>
+  </data>
+  <data name="PanelTypeCreateKeywords" xml:space="preserve">
+    <value>luo uusi paneeli</value>
+  </data>
   <data name="PanelTypeDatabase" xml:space="preserve">
     <value>Tietokanta</value>
   </data>
   <data name="PanelTypeDatabaseDescription" xml:space="preserve">
     <value>Tee kyselyitä SQLite-, PostgreSQL- tai MySQL-tietokantoihin</value>
   </data>
+  <data name="PanelTypeDatabaseKeywords" xml:space="preserve">
+    <value>tietokanta</value>
+  </data>
   <data name="PanelTypeDockerDescription" xml:space="preserve">
     <value>Kontit, näköistiedostot, taltiot ja verkot</value>
+  </data>
+  <data name="PanelTypeDockerKeywords" xml:space="preserve">
+    <value>säiliö levykuva taltio verkko</value>
   </data>
   <data name="PanelTypeFiles" xml:space="preserve">
     <value>Tiedostot</value>
@@ -2671,11 +2683,20 @@ Suorittaa automaattisesti:
   <data name="PanelTypeFilesDescription" xml:space="preserve">
     <value>Selaa tiedostoja täällä tai tallennetulla yhteydellä</value>
   </data>
+  <data name="PanelTypeFilesKeywords" xml:space="preserve">
+    <value>tiedosto tiedostot tiedostoselain</value>
+  </data>
   <data name="PanelTypeGitDescription" xml:space="preserve">
     <value>Vaiheista, tee commit ja selaa historiaa</value>
   </data>
+  <data name="PanelTypeGitKeywords" xml:space="preserve">
+    <value>arkisto haara erot</value>
+  </data>
   <data name="PanelTypeKubernetesDescription" xml:space="preserve">
     <value>Klusterin resurssit, manifestit ja pod-lokit</value>
+  </data>
+  <data name="PanelTypeKubernetesKeywords" xml:space="preserve">
+    <value>klusteri orkestrointi</value>
   </data>
   <data name="PanelTypeProcesses" xml:space="preserve">
     <value>Prosessit</value>
@@ -2683,17 +2704,26 @@ Suorittaa automaattisesti:
   <data name="PanelTypeProcessesDescription" xml:space="preserve">
     <value>Seuraa tässä tietokoneessa käynnissä olevia prosesseja</value>
   </data>
+  <data name="PanelTypeProcessesKeywords" xml:space="preserve">
+    <value>prosessi prosessit prosessien valvonta tehtävienhallinta</value>
+  </data>
   <data name="PanelTypeStatistics" xml:space="preserve">
     <value>Tilastot</value>
   </data>
   <data name="PanelTypeStatisticsDescription" xml:space="preserve">
     <value>Reaaliaikainen CPU-, muisti-, levy- ja verkkokäyttö</value>
   </data>
+  <data name="PanelTypeStatisticsKeywords" xml:space="preserve">
+    <value>tilastot mittarit paikallinen</value>
+  </data>
   <data name="PanelTypeTerminal" xml:space="preserve">
     <value>Pääte</value>
   </data>
   <data name="PanelTypeTerminalDescription" xml:space="preserve">
     <value>Oletuskomentotulkkisi tässä tietokoneessa</value>
+  </data>
+  <data name="PanelTypeTerminalKeywords" xml:space="preserve">
+    <value>pääte paikallinen komentotulkki välilehti</value>
   </data>
   <data name="PanelUnreadNotificationTooltip" xml:space="preserve">
     <value>Tässä paneelissa on lukematon ilmoitus</value>
@@ -2827,9 +2857,6 @@ Suorittaa automaattisesti:
   <data name="RouteKindMissing" xml:space="preserve">
     <value>Puuttuva</value>
   </data>
-  <data name="RouteKindProxy" xml:space="preserve">
-    <value>Välityspalvelin</value>
-  </data>
   <data name="RouteMissingDetail" xml:space="preserve">
     <value>Poista tämä reitti ennen tallentamista, koska se ei ole käytettävissä.</value>
   </data>
@@ -2855,13 +2882,13 @@ Suorittaa automaattisesti:
     <value>WireGuard-määritys kohteesta {store}</value>
   </data>
   <data name="RunningInQuickTerminal" xml:space="preserve">
-    <value> pikaterminaalissa</value>
+    <value> pikapäätteessä</value>
   </data>
   <data name="RunningInWindows" xml:space="preserve">
     <value>{count, plural, one { # ikkunassa} other { # ikkunassa}}</value>
   </data>
   <data name="RunningInWindowsAndQuickTerminal" xml:space="preserve">
-    <value>{count, plural, one { # ikkunassa ja pikaterminaalissa} other { # ikkunassa ja pikaterminaalissa}}</value>
+    <value>{count, plural, one { # ikkunassa ja pikapäätteessä} other { # ikkunassa ja pikapäätteessä}}</value>
   </data>
   <data name="SaveChangesInvalidDetail" xml:space="preserve">
     <value>Näitä muutoksia ei voi vielä tallentaa: {problems}</value>
@@ -2912,13 +2939,13 @@ Suorittaa automaattisesti:
     <value>Paikallisen agentin tarkastusloki ei ole käytettävissä tai se on virheellinen.</value>
   </data>
   <data name="StartupCatalogUnavailable" xml:space="preserve">
-    <value>Tallennetut yhteydet ja työtilat eivät ole käytettävissä ({code}).</value>
+    <value>{code, select, StorageUnavailable {Tallennetut yhteydet ja työtilat eivät ole käytettävissä. Tiedot ovat käytössä tai lukittuina. Jos toinen Asura-kopio on käynnissä, sulje se ja yritä uudelleen.} StorageFailure {Tallennetut yhteydet ja työtilat eivät ole käytettävissä. Asura ei voinut lukea eikä kirjoittaa tietoja.} InvalidDefinition {Tallennetut yhteydet ja työtilat eivät ole käytettävissä. Osa tallennetuista tiedoista on vioittunut.} UnsupportedSchema {Tallennetut yhteydet ja työtilat eivät ole käytettävissä. Tiedot on tallennettu muodossa, jota tämä Asura-versio ei osaa lukea.} other {Tallennetut yhteydet ja työtilat eivät ole käytettävissä.}}</value>
   </data>
   <data name="StartupChooseRecoveryTitle" xml:space="preserve">
     <value>Valitse palautettava työtila</value>
   </data>
   <data name="StartupLocalDataUnavailable" xml:space="preserve">
-    <value>Paikalliset sovellustiedot eivät ole käytettävissä ({code}).</value>
+    <value>{code, select, StorageUnavailable {Paikalliset sovellustiedot eivät ole käytettävissä. Tiedot ovat käytössä tai lukittuina. Jos toinen Asura-kopio on käynnissä, sulje se ja yritä uudelleen.} StorageFailure {Paikalliset sovellustiedot eivät ole käytettävissä. Asura ei voinut lukea eikä kirjoittaa tietoja.} other {Paikalliset sovellustiedot eivät ole käytettävissä.}}</value>
   </data>
   <data name="StartupLocalVaultUnreadable" xml:space="preserve">
     <value>Asura ei voinut lukea tätä paikallista holvia. Tarkista profiilitiedostot tai palauta ne varmuuskopiosta ja avaa sitten Asura uudelleen.</value>
@@ -3083,7 +3110,7 @@ Suorittaa automaattisesti:
     <value>Välilehdet</value>
   </data>
   <data name="TerminalTranslucencyEnabled" xml:space="preserve">
-    <value>Anna ikkunan materiaalin kuultaa terminaalien läpi taustan peittävyydellä.</value>
+    <value>Anna ikkunan materiaalin kuultaa päätteiden läpi taustan peittävyydellä.</value>
   </data>
   <data name="TerminalTranslucencyHighContrast" xml:space="preserve">
     <value>Ei käytettävissä, kun Lisää kontrastia on käytössä.</value>

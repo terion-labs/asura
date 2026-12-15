@@ -160,6 +160,9 @@ for required in \
         exit 1
     fi
 done
+# Each language is a folder of translated resources beside the launcher. A
+# publish without one starts in English for that language and says nothing.
+python3 "${script_dir}/check-translations.py" --shipped-in "${publish_dir}"
 if ! cmp -s "${repository_dir}/LICENSE" "${publish_dir}/ASURA-LICENSE.txt" \
     || ! cmp -s "${repository_dir}/licenses/THIRD-PARTY-NOTICES.md" "${publish_dir}/THIRD-PARTY-NOTICES.md"; then
     echo "Stale license material in the Linux publish." >&2

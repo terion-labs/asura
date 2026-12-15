@@ -22,7 +22,7 @@
     <value>{kind, select, Merge {マージを中止しますか？} Rebase {リベースを中止しますか？} CherryPick {チェリーピックを中止しますか？} Revert {リバートを中止しますか？} Bisect {バイセクトを中止しますか？} other {操作を中止しますか？}}</value>
   </data>
   <data name="ActivityFailureOutcome" xml:space="preserve">
-    <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
+    <value>{code, select, Unsupported {ここではサポートされていません} GitUnavailable {Git を利用できません} NotARepository {Git リポジトリではありません} CommandFailed {Git がエラーを報告しました} InvalidResponse {Git の出力を読み取れません} ConnectionFailed {接続できません} TimedOut {タイムアウト} Cancelled {キャンセル済み} OwnershipUntrusted {リポジトリの所有者が信頼されていません} CredentialStorageFailed {資格情報は保存されていません} AuthenticationRequired {サインインが必要です} other {失敗}}</value>
   </data>
   <data name="ActivityLogEmpty" xml:space="preserve">
     <value>このパネルでの操作はまだありません。</value>
@@ -1042,7 +1042,7 @@
     <value>名前 / バージョン</value>
   </data>
   <data name="GitFlowPendingLabel" xml:space="preserve">
-    <value>{kind, select, Feature {Git Flow 完了処理 · Feature {name} · {completed}/{total} ステップ完了} Release {Git Flow 完了処理 · Release {name} · {completed}/{total} ステップ完了} Hotfix {Git Flow 完了処理 · Hotfix {name} · {completed}/{total} ステップ完了} other {Git Flow 完了処理 · {identifier} {name} · {completed}/{total} ステップ完了}}</value>
+    <value>{kind, select, Feature {Git Flow 完了処理 · feature「{name}」 · {completed}/{total} ステップ完了} Release {Git Flow 完了処理 · release「{name}」 · {completed}/{total} ステップ完了} Hotfix {Git Flow 完了処理 · hotfix「{name}」 · {completed}/{total} ステップ完了} other {Git Flow 完了処理 · ブランチ「{name}」 · {completed}/{total} ステップ完了}}</value>
   </data>
   <data name="GitFlowPendingReadFailed" xml:space="preserve">
     <value>Git Flow 完了処理を読み取れませんでした</value>
@@ -1638,7 +1638,7 @@
     <value>リポジトリを開く</value>
   </data>
   <data name="OperationInProgress" xml:space="preserve">
-    <value>{kind, select, Normal {Normal 進行中 · {files}} Merge {Merge 進行中 · {files}} Rebase {Rebase 進行中 · {files}} CherryPick {CherryPick 進行中 · {files}} Revert {Revert 進行中 · {files}} other {Bisect 進行中 · {files}}}</value>
+    <value>{kind, select, Normal {操作進行中 · {files}} Merge {マージ進行中 · {files}} Rebase {リベース進行中 · {files}} CherryPick {チェリーピック進行中 · {files}} Revert {リバート進行中 · {files}} other {バイセクト進行中 · {files}}}</value>
   </data>
   <data name="OutputGitOperationOutputName" xml:space="preserve">
     <value>Git 操作の出力</value>

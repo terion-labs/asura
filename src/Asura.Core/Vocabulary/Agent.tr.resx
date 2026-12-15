@@ -1020,6 +1020,9 @@
   <data name="FavoriteRemoveName" xml:space="preserve">
     <value>{model} modelini favori modellerden kaldır</value>
   </data>
+  <data name="FavoriteLimitReached" xml:space="preserve">
+    <value>{count, number} favori model sınırına ulaştınız. Birini kaldırıp tekrar deneyin.</value>
+  </data>
   <data name="FavoriteSaveFailed" xml:space="preserve">
     <value>Asura favori modeli kaydedemedi. Tekrar deneyin.</value>
   </data>
@@ -2851,43 +2854,43 @@
     <value>Başka bir çalıştırma başlatmadan önce başarısız çalıştırmayı temizleyin.</value>
   </data>
   <data name="RuntimeCompactingStatus" xml:space="preserve">
-    <value>Sohbet sıkıştırılıyor…</value>
+    <value>Konuşma sıkıştırılıyor…</value>
   </data>
   <data name="RuntimeCompactionBeforeRequestReasonRetry" xml:space="preserve">
-    <value>Bir sonraki sağlayıcı isteğinden önce sohbet sıkıştırılamadı. {reason} Tekrar deneyin.</value>
+    <value>Bir sonraki sağlayıcı isteğinden önce konuşma sıkıştırılamadı. {reason} Tekrar deneyin.</value>
   </data>
   <data name="RuntimeCompactionBeforeRequestRetry" xml:space="preserve">
-    <value>Bir sonraki sağlayıcı isteğinden önce sohbet sıkıştırılamadı. Tekrar deneyin.</value>
+    <value>Bir sonraki sağlayıcı isteğinden önce konuşma sıkıştırılamadı. Tekrar deneyin.</value>
   </data>
   <data name="RuntimeCompactionCanceledUnchanged" xml:space="preserve">
-    <value>Sıkıştırma iptal edildi. Sohbetiniz değiştirilmedi.</value>
+    <value>Sıkıştırma iptal edildi. Konuşmanız değiştirilmedi.</value>
   </data>
   <data name="RuntimeCompactionCompleted" xml:space="preserve">
     <value>Bağlam sıkıştırıldı. Sohbet geçmişiniz korundu.</value>
   </data>
   <data name="RuntimeCompactionFailedReasonUnchanged" xml:space="preserve">
-    <value>Sohbet sıkıştırılamadı. {reason} Sohbetiniz değiştirilmedi.</value>
+    <value>Konuşma sıkıştırılamadı. {reason} Konuşmanız değiştirilmedi.</value>
   </data>
   <data name="RuntimeCompactionFailedTryAgain" xml:space="preserve">
-    <value>Sohbet sıkıştırılamadı. Tekrar deneyin.</value>
+    <value>Konuşma sıkıştırılamadı. Tekrar deneyin.</value>
   </data>
   <data name="RuntimeCompactionFailedUnchanged" xml:space="preserve">
-    <value>Sohbet sıkıştırılamadı. Sohbetiniz değiştirilmedi.</value>
+    <value>Konuşma sıkıştırılamadı. Konuşmanız değiştirilmedi.</value>
   </data>
   <data name="RuntimeCompactionNeedsIdle" xml:space="preserve">
-    <value>Sıkıştırma için özetlenecek geçmişe sahip boşta bir sohbet gerekir.</value>
+    <value>Sıkıştırma için özetlenecek geçmişe sahip boşta bir konuşma gerekir.</value>
   </data>
   <data name="RuntimeCompactionSaveFailed" xml:space="preserve">
-    <value>Bağlam sıkıştırıldı ancak güncellenen sohbet kaydedilemedi.</value>
+    <value>Bağlam sıkıştırıldı ancak güncellenen konuşma kaydedilemedi.</value>
   </data>
   <data name="RuntimeCompactionToFitReasonStartNew" xml:space="preserve">
-    <value>Sohbet modele sığacak şekilde sıkıştırılamadı. {reason} Yeni bir sohbet başlatın.</value>
+    <value>Konuşma modele sığacak şekilde sıkıştırılamadı. {reason} Yeni bir sohbet başlatın.</value>
   </data>
   <data name="RuntimeCompactionToFitStartNew" xml:space="preserve">
-    <value>Sohbet modele sığacak şekilde sıkıştırılamadı. Yeni bir sohbet başlatın.</value>
+    <value>Konuşma modele sığacak şekilde sıkıştırılamadı. Yeni bir sohbet başlatın.</value>
   </data>
   <data name="RuntimeContextOverflowCompacting" xml:space="preserve">
-    <value>Sohbet, modelin bağlam sınırını aştı. Eski mesajlar sıkıştırılıyor…</value>
+    <value>Konuşma, modelin bağlam sınırını aştı. Eski mesajlar sıkıştırılıyor…</value>
   </data>
   <data name="RuntimeContextTerminalConnections" xml:space="preserve">
     <value>{count, plural, one {# terminal bağlantısı} other {# terminal bağlantısı}}</value>
@@ -2899,22 +2902,22 @@
     <value>{count, plural, one {# çalışma dizini} other {# çalışma dizini}}</value>
   </data>
   <data name="RuntimeConversationOtherWorkspace" xml:space="preserve">
-    <value>Ajan sohbeti farklı bir çalışma alanına ait.</value>
+    <value>Ajan konuşması farklı bir çalışma alanına ait.</value>
   </data>
   <data name="RuntimeConversationTitleCorrupt" xml:space="preserve">
-    <value>Bozuk sohbet</value>
+    <value>Bozuk konuşma</value>
   </data>
   <data name="RuntimeConversationTitleCorruptMetadata" xml:space="preserve">
-    <value>Bozuk sohbet üst verisi</value>
+    <value>Bozuk konuşma üst verisi</value>
   </data>
   <data name="RuntimeConversationTitleImage" xml:space="preserve">
-    <value>Görselli sohbet</value>
+    <value>Görselli konuşma</value>
   </data>
   <data name="RuntimeConversationTitleUnavailable" xml:space="preserve">
-    <value>Kullanılamayan sohbet</value>
+    <value>Kullanılamayan konuşma</value>
   </data>
   <data name="RuntimeConversationTitleUntitled" xml:space="preserve">
-    <value>Adsız sohbet</value>
+    <value>Adsız konuşma</value>
   </data>
   <data name="RuntimeDesktopFaultedRevocationUnconfirmed" xml:space="preserve">
     <value>Masaüstü otomasyonu dahili bir hata verdi. Çalıştırma durduruldu ancak ajan yetkisinin iptali doğrulanamadı.</value>
@@ -2992,13 +2995,13 @@
     <value>Tam erişim doğrulanamadı. Modu yeniden değiştirmeyi deneyin.</value>
   </data>
   <data name="RuntimeHiddenContentOtherConversation" xml:space="preserve">
-    <value>Göndermeden önce bu çalışma alanı sohbetinden gizli içerik seçin.</value>
+    <value>Göndermeden önce bu çalışma alanı konuşmasından gizli içerik seçin.</value>
   </data>
   <data name="RuntimeHiddenContentUnlock" xml:space="preserve">
     <value>Seçili gizli içerik kullanılamıyor. {secretStore} kilidini açın veya asılları olmadan gönderin.</value>
   </data>
   <data name="RuntimeHiddenOriginalsNotStored" xml:space="preserve">
-    <value>Sohbet gizli içerikle kaydedildi ancak bazı asıllar {secretStore} içinde saklanamadı. Asura yeniden başlatıldıktan sonra kullanılamayacaklar.</value>
+    <value>Konuşma gizli içerikle kaydedildi ancak bazı asıllar {secretStore} içinde saklanamadı. Asura yeniden başlatıldıktan sonra kullanılamayacaklar.</value>
   </data>
   <data name="RuntimeManifestNotFrozen" xml:space="preserve">
     <value>Yapılandırılan MCP araç manifesti güvenli şekilde dondurulamadı.</value>
@@ -3010,7 +3013,7 @@
     <value>Çalıştırma sırasında MCP manifesti değişti. MCP oturumu kapatıldı ancak ajan yetkisinin iptali doğrulanamadı.</value>
   </data>
   <data name="RuntimeNamingConversation" xml:space="preserve">
-    <value>Sohbet adlandırılıyor…</value>
+    <value>Konuşma adlandırılıyor…</value>
   </data>
   <data name="RuntimeNoActionToCancel" xml:space="preserve">
     <value>İptal edilecek bir ajan eylemi yok.</value>
@@ -3088,7 +3091,7 @@
     <value>Seçili panel kapsamı çözümleniyor…</value>
   </data>
   <data name="RuntimeResumingConversation" xml:space="preserve">
-    <value>Sohbete devam ediliyor…</value>
+    <value>Konuşmaya devam ediliyor…</value>
   </data>
   <data name="RuntimeReturningToolResult" xml:space="preserve">
     <value>Denetimli araç sonucu sağlayıcıya döndürülüyor…</value>
@@ -3097,7 +3100,7 @@
     <value>Denetimli araç sonuçları sağlayıcıya döndürülüyor…</value>
   </data>
   <data name="RuntimeRouteNotUpdated" xml:space="preserve">
-    <value>Sohbet rotası güvenli şekilde güncellenemedi.</value>
+    <value>Konuşma rotası güvenli şekilde güncellenemedi.</value>
   </data>
   <data name="RuntimeRunNotRegistered" xml:space="preserve">
     <value>Denetimli ajan çalıştırması kaydedilemedi.</value>
@@ -3106,40 +3109,40 @@
     <value>{tool} çalıştırılıyor…</value>
   </data>
   <data name="RuntimeSaveBlockedByCredentialFilter" xml:space="preserve">
-    <value>Kimlik bilgisi filtresi bu sohbetin bir bölümünün kaydedilmesini engelledi.</value>
+    <value>Kimlik bilgisi filtresi bu konuşmanın bir bölümünün kaydedilmesini engelledi.</value>
   </data>
   <data name="RuntimeSaveDataInvalid" xml:space="preserve">
-    <value>Yerel sohbet verileri doğrulanamadı.</value>
+    <value>Yerel konuşma verileri doğrulanamadı.</value>
   </data>
   <data name="RuntimeSaveDatabaseFailed" xml:space="preserve">
-    <value>Yerel veritabanı bu sohbeti kaydedemedi.</value>
+    <value>Yerel veritabanı bu konuşmayı kaydedemedi.</value>
   </data>
   <data name="RuntimeSaveFailedKeepOpen" xml:space="preserve">
     <value>{reason} Bu çalışma alanını açık tutun ve yeniden başlatmadan önce ihtiyacınız olan mesajları kopyalayın.</value>
   </data>
   <data name="RuntimeSaveFailedStatus" xml:space="preserve">
-    <value>Bu sohbet yerel olarak kaydedilemedi.</value>
+    <value>Bu konuşma yerel olarak kaydedilemedi.</value>
   </data>
   <data name="RuntimeSaveInterrupted" xml:space="preserve">
-    <value>Sohbeti kaydetme işlemi kesintiye uğradı.</value>
+    <value>Konuşmayı kaydetme işlemi kesintiye uğradı.</value>
   </data>
   <data name="RuntimeSaveNotReady" xml:space="preserve">
-    <value>Sohbet kaydedilmeye hazır değildi.</value>
+    <value>Konuşma kaydedilmeye hazır değildi.</value>
   </data>
   <data name="RuntimeSaveOverLimits" xml:space="preserve">
-    <value>Sohbet yerel kaydetme sınırları içinde hazırlanamadı.</value>
+    <value>Konuşma yerel kaydetme sınırları içinde hazırlanamadı.</value>
   </data>
   <data name="RuntimeSaveRevisionConflict" xml:space="preserve">
-    <value>Çakışan bir kayıtlı sürüm bu sohbetin güncellenmesini engelledi.</value>
+    <value>Çakışan bir kayıtlı sürüm bu konuşmanın güncellenmesini engelledi.</value>
   </data>
   <data name="RuntimeSavedContextNotRefreshed" xml:space="preserve">
-    <value>Kayıtlı sohbet sistem bağlamı güvenli şekilde yenilenemedi.</value>
+    <value>Kayıtlı konuşma sistem bağlamı güvenli şekilde yenilenemedi.</value>
   </data>
   <data name="RuntimeSavedNotResumable" xml:space="preserve">
-    <value>Kayıtlı sohbete güvenli şekilde devam edilemedi.</value>
+    <value>Kayıtlı konuşmaya güvenli şekilde devam edilemedi.</value>
   </data>
   <data name="RuntimeSetupConversationRetry" xml:space="preserve">
-    <value>Sohbet bu tur için hazırlanamadı. Tekrar deneyin.</value>
+    <value>Konuşma bu tur için hazırlanamadı. Tekrar deneyin.</value>
   </data>
   <data name="RuntimeSetupManifestRetry" xml:space="preserve">
     <value>Ajan araç manifestini başlatamadı. Tekrar deneyin.</value>
@@ -3214,7 +3217,7 @@
     <value>YOLO etkinleşemeden çalıştırma durduruldu.</value>
   </data>
   <data name="RuntimeStoppedNotResumable" xml:space="preserve">
-    <value>Durdurulan sohbete güvenli şekilde devam edilemedi.</value>
+    <value>Durdurulan konuşmaya güvenli şekilde devam edilemedi.</value>
   </data>
   <data name="RuntimeStoppedRevocationUnconfirmed" xml:space="preserve">
     <value>Ajan yerel olarak durduruldu; yetki iptali doğrulanamadı.</value>

@@ -423,15 +423,7 @@ public static class NetworkConnectionPresentation
         _ => throw new ArgumentOutOfRangeException(nameof(kind), kind, null),
     };
 
-    public static string KindLabel(NetworkConnectionKind kind) => kind switch
-    {
-        NetworkConnectionKind.Proxy => ShellText.RouteKindProxy,
-        NetworkConnectionKind.WireGuard => "WireGuard",
-        NetworkConnectionKind.OpenVpn => "OpenVPN",
-        NetworkConnectionKind.AnyConnect => "AnyConnect",
-        NetworkConnectionKind.Tailscale => "Tailscale",
-        _ => throw new ArgumentOutOfRangeException(nameof(kind), kind, null),
-    };
+    public static string KindLabel(NetworkConnectionKind kind) => RouteKindLabel.For(kind);
 
     public static string Summary(NetworkConnectionConfiguration configuration) => configuration switch
     {

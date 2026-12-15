@@ -6,6 +6,11 @@ public static class BuiltInCommands
 {
     private static readonly Lazy<CommandRegistry> RegistryFactory = new(CreateRegistry);
 
+    // The same commands built in English, read only for their titles: the
+    // palette matches them so the English name people know still finds a
+    // command. Never handed out, so nothing runs from it.
+    private static readonly Lazy<CommandRegistry> EnglishRegistryFactory = new(() => EnglishText.Of(CreateRegistry));
+
     public static CommandId NewTab { get; } = new("tab.new");
     public static CommandId SplitPanel { get; } = new("panel.split");
     public static CommandId FocusPanel { get; } = new("panel.focus");
@@ -464,6 +469,29 @@ public static class BuiltInCommands
     };
 
     public static CommandRegistry Registry => RegistryFactory.Value;
+
+    /// <summary>
+    /// The English titles of one invocation of a built-in command: its title,
+    /// the title for <paramref name="arguments"/> ("Focus Panel Left"), and
+    /// the title it takes in a state ("Hide Sidebar"). Empty for a command
+    /// that is not built in.
+    /// </summary>
+    public static IReadOnlyList<string> EnglishTitles(
+        CommandId id,
+        IReadOnlyDictionary<string, string> arguments)
+    {
+        ArgumentNullException.ThrowIfNull(arguments);
+        if (!EnglishRegistryFactory.Value.TryGet(id, out var command) || command is null)
+        {
+            return [];
+        }
+
+        // An invocation's title is read when asked for, so it is asked in English too.
+        var invocationTitle = EnglishText.Of(() => command.TitleFor(arguments));
+        return [.. new[] { command.Title, invocationTitle, command.StateTitle?.Title }
+            .OfType<string>()
+            .Distinct(StringComparer.Ordinal)];
+    }
 
     private static CommandRegistry CreateRegistry()
     {

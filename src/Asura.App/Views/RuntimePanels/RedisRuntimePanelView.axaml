@@ -760,7 +760,10 @@
                         Text="{Binding SubscriptionName, Mode=TwoWay}"
                         AutomationProperties.Name="{x:Static v:RedisText.SubscribeTargetName}" />
                   </Grid>
-                  <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Spacing="{DynamicResource ShellSpaceXs}">
+                  <!-- Side by side at the trailing edge while both titles fit
+                       the column; stacked at its width, Subscribe first, when
+                       a language's titles do not ("Berhenti berlangganan"). -->
+                  <controls:ActionRow HorizontalAlignment="Right" Fill="None" Spacing="{DynamicResource ShellSpaceXs}">
                     <Button
                         Classes="SecondaryButton Dense"
                         Command="{Binding UnsubscribeCommand}"
@@ -771,7 +774,7 @@
                         Command="{Binding SubscribeCommand}"
                         Content="{x:Static v:RedisText.Subscribe}"
                         AutomationProperties.Name="{x:Static v:RedisText.SubscribeName}" />
-                  </StackPanel>
+                  </controls:ActionRow>
                   <ListBox
                       Classes="Rows RedisSubscriptions"
                       MaxHeight="120"

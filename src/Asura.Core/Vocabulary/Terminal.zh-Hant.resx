@@ -687,6 +687,15 @@
   <data name="ShortcutInUse" xml:space="preserve">
     <value>另一個應用程式已在使用此快速鍵。</value>
   </data>
+  <data name="ShortcutMacNotGlobal" xml:space="preserve">
+    <value>macOS 無法將此快速鍵作為全域快速鍵使用。請選擇其他快速鍵。</value>
+  </data>
+  <data name="ShortcutMacRejected" xml:space="preserve">
+    <value>macOS 未接受此快速鍵。請選擇其他快速鍵。</value>
+  </data>
+  <data name="ShortcutMacRejectedRetry" xml:space="preserve">
+    <value>macOS 未接受此快速鍵。請再試一次，或選擇其他快速鍵。</value>
+  </data>
   <data name="ShortcutNeedsModifier" xml:space="preserve">
     <value>請搭配至少一個輔助鍵使用，例如 {example}。</value>
   </data>
@@ -751,7 +760,7 @@
     <value>正在啟動終端機</value>
   </data>
   <data name="StartupCommandsAuditUnavailable" xml:space="preserve">
-    <value>由於稽核紀錄無法使用，因此未傳送啟動命令。</value>
+    <value>由於稽核記錄無法使用，因此未傳送啟動命令。</value>
   </data>
   <data name="StartupCommandsCanceled" xml:space="preserve">
     <value>已取消傳送已儲存的啟動命令。</value>
@@ -763,7 +772,7 @@
     <value>運作中的終端機拒絕了已儲存的啟動命令。</value>
   </data>
   <data name="StartupCommandsSentAuditFailed" xml:space="preserve">
-    <value>啟動命令已傳送，但無法儲存其稽核紀錄。系統不會再次傳送這些命令。</value>
+    <value>啟動命令已傳送，但無法儲存其稽核記錄。系統不會再次傳送這些命令。</value>
   </data>
   <data name="StatusAlternateScreen" xml:space="preserve">
     <value>替代螢幕</value>

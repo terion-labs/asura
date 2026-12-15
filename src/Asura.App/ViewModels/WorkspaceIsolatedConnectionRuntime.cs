@@ -204,7 +204,7 @@ internal sealed class WorkspaceIsolatedConnectionRuntime :
         if (plan.Kind != ConnectionKind.Ssh)
         {
             throw new InvalidOperationException(
-                ConnectionsText.IsolatedConnectionKindUnsupported(plan.Kind.ToString()));
+                ConnectionsText.IsolatedConnectionKindUnsupported(KindBadges.Connection(plan.Kind)));
         }
 
         // This is the App-layer counterpart to ConnectionCommandExecutor's SSH command

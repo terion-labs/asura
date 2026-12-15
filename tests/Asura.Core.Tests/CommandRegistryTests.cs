@@ -202,4 +202,28 @@ public sealed class CommandRegistryTests
             Assert.All(titles, group => Assert.Equal(group.Length, group.Distinct(StringComparer.Ordinal).Count()));
         }
     }
+
+    /// <summary>
+    /// The palette matches a built-in command's English titles in every
+    /// language, including the titles one invocation or one state takes.
+    /// </summary>
+    [Fact]
+    public void English_titles_are_read_in_English_whatever_the_language()
+    {
+        // The registry keeps its titles from the moment it is first built, so
+        // build it in the language the other tests expect before changing it.
+        _ = BuiltInCommands.Registry;
+        using var culture = new Vocabulary.CultureScope("de-DE", "de");
+        var left = new Dictionary<string, string>(StringComparer.Ordinal) { ["direction"] = "left" };
+
+        // The registry the app runs from names an invocation in the current language.
+        Assert.Equal(
+            "Linkes Panel fokussieren",
+            BuiltInCommands.Registry.Commands.Single(command => command.Id == BuiltInCommands.FocusPanel).TitleFor(left));
+        Assert.Equal(["Close Panel"], BuiltInCommands.EnglishTitles(BuiltInCommands.ClosePanel, new Dictionary<string, string>(StringComparer.Ordinal)));
+        Assert.Contains("Focus Panel Left", BuiltInCommands.EnglishTitles(BuiltInCommands.FocusPanel, left), StringComparer.Ordinal);
+        Assert.Contains("Hide Sidebar", BuiltInCommands.EnglishTitles(BuiltInCommands.ToggleSidebar, new Dictionary<string, string>(StringComparer.Ordinal)), StringComparer.Ordinal);
+        Assert.Empty(BuiltInCommands.EnglishTitles(new CommandId("not.a-command"), left));
+        Assert.Equal(System.Globalization.CultureInfo.GetCultureInfo("de"), System.Globalization.CultureInfo.CurrentUICulture);
+    }
 }

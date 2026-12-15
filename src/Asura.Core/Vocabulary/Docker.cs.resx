@@ -49,10 +49,10 @@
     <value>Před stažením protokolů vyberte kontejner.</value>
   </data>
   <data name="EmptySectionBody" xml:space="preserve">
-    <value>Vyberte jiný typ prostředku nebo obnovte engine.</value>
+    <value>Vyberte jiný typ zdroje nebo obnovte engine.</value>
   </data>
   <data name="EmptySectionHeading" xml:space="preserve">
-    <value>V této sekci nejsou žádné prostředky</value>
+    <value>V této sekci nejsou žádné zdroje</value>
   </data>
   <data name="EngineCanceled" xml:space="preserve">
     <value>Operace Dockeru byla zrušena.</value>
@@ -85,7 +85,7 @@
     <value>Sítě Dockeru nemají souborový systém.</value>
   </data>
   <data name="EngineNoBrowseShell" xml:space="preserve">
-    <value>Tento prostředek Dockeru nemá podporovaný POSIX shell pro základní procházení souborového systému.</value>
+    <value>Tento zdroj Dockeru nemá podporovaný POSIX shell pro základní procházení souborového systému.</value>
   </data>
   <data name="EngineNoShell" xml:space="preserve">
     <value>Kontejner nemá žádný z podporovaných interaktivních shellů: {shells}.</value>
@@ -133,7 +133,7 @@
     <value>Token pro pokračování výpisu souborů Dockeru je neplatný.</value>
   </data>
   <data name="FilesLocationOutside" xml:space="preserve">
-    <value>Toto umístění nepatří k vybranému prostředku Dockeru.</value>
+    <value>Toto umístění nepatří k vybranému zdroji Dockeru.</value>
   </data>
   <data name="FilesNeedResume" xml:space="preserve">
     <value>Obnovte kontejner, abyste mohli procházet jeho soubory</value>
@@ -142,7 +142,7 @@
     <value>Spusťte kontejner, abyste mohli procházet jeho soubory</value>
   </data>
   <data name="FilesReadOnly" xml:space="preserve">
-    <value>Procházení prostředků Dockeru je pouze pro čtení.</value>
+    <value>Procházení zdrojů Dockeru je pouze pro čtení.</value>
   </data>
   <data name="FilesView" xml:space="preserve">
     <value>Soubory</value>
@@ -181,7 +181,7 @@
     <value>Entrypoint</value>
   </data>
   <data name="InspectFailedTitle" xml:space="preserve">
-    <value>Nepodařilo se zkontrolovat prostředek</value>
+    <value>Nepodařilo se zkontrolovat zdroj</value>
   </data>
   <data name="InspectHostName" xml:space="preserve">
     <value>Název hostitele</value>
@@ -244,7 +244,7 @@
     <value>{count, plural, =0 {Žádné načtené řádky} one {# načtený řádek} few {# načtené řádky} other {# načtených řádků}}</value>
   </data>
   <data name="LoadingResourcesName" xml:space="preserve">
-    <value>Načítání prostředků Dockeru</value>
+    <value>Načítání zdrojů Dockeru</value>
   </data>
   <data name="LogFileTypeName" xml:space="preserve">
     <value>Protokoly kontejneru</value>
@@ -304,22 +304,22 @@
     <value>Docker funguje stejně na tomto počítači i přes uložené připojení SSH.</value>
   </data>
   <data name="ReadingResourcesHeading" xml:space="preserve">
-    <value>Načítání prostředků Dockeru…</value>
+    <value>Načítání zdrojů Dockeru…</value>
   </data>
   <data name="RefreshResources" xml:space="preserve">
-    <value>Obnovit prostředky Dockeru</value>
+    <value>Obnovit zdroje Dockeru</value>
   </data>
   <data name="ResourceCount" xml:space="preserve">
-    <value>{count, plural, =0 {Žádné prostředky} one {# prostředek} few {# prostředky} other {# prostředků}}</value>
+    <value>{count, plural, =0 {Žádné zdroje} one {# zdroj} few {# zdroje} other {# zdrojů}}</value>
   </data>
   <data name="ResourceSummaryLoadingSizes" xml:space="preserve">
-    <value>{count, plural, =0 {Žádné prostředky} one {# prostředek} few {# prostředky} other {# prostředků}} · Načítání velikostí…</value>
+    <value>{count, plural, =0 {Žádné zdroje} one {# zdroj} few {# zdroje} other {# zdrojů}} · Načítání velikostí…</value>
   </data>
   <data name="ResourceTypesName" xml:space="preserve">
-    <value>Typy prostředků Dockeru</value>
+    <value>Typy zdrojů Dockeru</value>
   </data>
   <data name="ResourceViewName" xml:space="preserve">
-    <value>Zobrazení prostředku</value>
+    <value>Zobrazení zdroje</value>
   </data>
   <data name="RestartContainer" xml:space="preserve">
     <value>Restartovat kontejner</value>
@@ -421,7 +421,7 @@
     <value>Pro novou kontrolu použijte možnost Zkusit znovu.</value>
   </data>
   <data name="UnavailableHeading" xml:space="preserve">
-    <value>Prostředky Dockeru nejsou k dispozici</value>
+    <value>Zdroje Dockeru nejsou k dispozici</value>
   </data>
   <data name="UnavailableTitle" xml:space="preserve">
     <value>Docker není k dispozici</value>

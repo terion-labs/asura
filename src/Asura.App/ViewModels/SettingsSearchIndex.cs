@@ -1,3 +1,5 @@
+using System.Collections.Concurrent;
+using System.Globalization;
 using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
@@ -65,35 +67,13 @@ public static class SettingsPanes
 /// use for what is on it, and the text of its rows. A query matches when every
 /// word of it appears in one entry, so "dark mode" finds Appearance and "ssh
 /// tmux" finds the multiplexing row without matching every page that says
-/// "SSH" somewhere.
+/// "SSH" somewhere. A page's name and words are entries in the language Asura
+/// runs in and in English, so the English words people type out of habit
+/// still find the page.
 /// </summary>
 public sealed class SettingsSearchIndex
 {
-    private static readonly IReadOnlyDictionary<SettingsPage, string> Keywords =
-        new Dictionary<SettingsPage, string>
-        {
-            [SettingsPage.Appearance] =
-                "theme dark light mode color colour accent text size font scale density corners translucency transparency glass tab bar sidebar palette contrast",
-            [SettingsPage.Workspaces] =
-                "workspace screen saved screen layout restore sessions start isolation container import export definition",
-            [SettingsPage.Connections] =
-                "connection connections saved host server ssh local docker wsl kubernetes cluster database sql file provider sftp s3 credential",
-            [SettingsPage.Networking] = "network proxy vpn socks tunnel route routes kill switch connection wireguard openvpn tailscale anyconnect direct",
-            [SettingsPage.Keybindings] =
-                "keybinding keybindings keyboard shortcut shortcuts hotkey key binding prefix tmux record",
-            [SettingsPage.Files] = "file files transfer preview cache download remote",
-            [SettingsPage.Browser] = "browser web profile cookies http authentication private",
-            [SettingsPage.Terminal] =
-                "terminal shell cursor scrollback clipboard bell ime multiplex tmux screen ssh links keymap close running sessions",
-            [SettingsPage.QuickTerminal] = "quick terminal hotkey drop-down dropdown escape display monitor",
-            [SettingsPage.Git] = "git executable commit subject spelling dictionary diff whitespace fetch custom commands",
-            [SettingsPage.Notifications] = "notification notifications alert alerts banner badge permission",
-            [SettingsPage.Secrets] =
-                "security secret secrets credential credentials password keychain encryption pin lock history privacy",
-            [SettingsPage.Diagnostics] = "data diagnostics export support recovery onboarding storage logs",
-            [SettingsPage.Agent] = "ai agent model provider prompt mcp server tools llm compaction permissions desktop automation accessibility",
-            [SettingsPage.About] = "about version update updates license licenses acknowledgments",
-        };
+    private static readonly ConcurrentDictionary<(string Culture, SettingsPage Page), string[]> PageTextCache = new();
 
     private readonly List<(SettingsPage Page, string Text)> _entries = [];
 
@@ -101,10 +81,9 @@ public sealed class SettingsSearchIndex
     {
         foreach (var page in SettingsPanes.Sidebar)
         {
-            Add(page, SettingsPanes.Title(page));
-            if (Keywords.TryGetValue(page, out var keywords))
+            foreach (var text in PageTexts(page))
             {
-                Add(page, keywords);
+                Add(page, text);
             }
         }
     }
@@ -146,9 +125,7 @@ public sealed class SettingsSearchIndex
             return true;
         }
 
-        page = SettingsPanes.SidebarPage(page);
-        return Contains(SettingsPanes.Title(page), tokens)
-            || (Keywords.TryGetValue(page, out var keywords) && Contains(keywords, tokens));
+        return PageTexts(SettingsPanes.SidebarPage(page)).Any(text => Contains(text, tokens));
     }
 
     /// <summary>Whether one piece of text holds every word of the query.</summary>
@@ -157,6 +134,43 @@ public sealed class SettingsSearchIndex
         var tokens = Tokens(query);
         return tokens.Length == 0 || (text is not null && Contains(text, tokens));
     }
+
+    /// <summary>
+    /// A page's name and search words, in the current language and in
+    /// English. The language is fixed while Asura runs; the cache is keyed by
+    /// it only so tests can change it.
+    /// </summary>
+    private static string[] PageTexts(SettingsPage page) =>
+        PageTextCache.GetOrAdd(
+            (CultureInfo.CurrentUICulture.Name, page),
+            static key =>
+            {
+                var title = () => SettingsPanes.Title(key.Page);
+                var keywords = () => Keywords(key.Page);
+                return [.. new[] { title(), keywords(), EnglishText.Of(title), EnglishText.Of(keywords) }
+                    .Where(text => text.Length > 0)
+                    .Distinct(StringComparer.Ordinal)];
+            });
+
+    private static string Keywords(SettingsPage page) => page switch
+    {
+        SettingsPage.Appearance => SettingsText.SearchKeywordsAppearance,
+        SettingsPage.Workspaces => SettingsText.SearchKeywordsWorkspaces,
+        SettingsPage.Connections => SettingsText.SearchKeywordsConnections,
+        SettingsPage.Networking => SettingsText.SearchKeywordsNetworking,
+        SettingsPage.Keybindings => SettingsText.SearchKeywordsKeybindings,
+        SettingsPage.Files => SettingsText.SearchKeywordsFiles,
+        SettingsPage.Browser => SettingsText.SearchKeywordsBrowser,
+        SettingsPage.Terminal => SettingsText.SearchKeywordsTerminal,
+        SettingsPage.QuickTerminal => SettingsText.SearchKeywordsQuickTerminal,
+        SettingsPage.Git => SettingsText.SearchKeywordsGit,
+        SettingsPage.Notifications => SettingsText.SearchKeywordsNotifications,
+        SettingsPage.Secrets => SettingsText.SearchKeywordsSecrets,
+        SettingsPage.Diagnostics => SettingsText.SearchKeywordsDiagnostics,
+        SettingsPage.Agent => SettingsText.SearchKeywordsAgent,
+        SettingsPage.About => SettingsText.SearchKeywordsAbout,
+        _ => string.Empty,
+    };
 
     private static string[] Tokens(string? query) =>
         string.IsNullOrWhiteSpace(query)

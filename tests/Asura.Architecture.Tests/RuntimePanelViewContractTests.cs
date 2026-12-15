@@ -399,11 +399,16 @@ public sealed class RuntimePanelViewContractTests
             root.Descendants(),
             element => string.Equals(element.Name.LocalName, "Style"
 , StringComparison.Ordinal) && string.Equals(AttributeValue(element, "Selector"), "Border.DockerFamilyRail", StringComparison.Ordinal));
-        var width = Assert.Single(
-            railStyle.Elements(),
-            element => string.Equals(element.Name.LocalName, "Setter"
-, StringComparison.Ordinal) && string.Equals(AttributeValue(element, "Property"), "Width", StringComparison.Ordinal));
-        Assert.Equal("180", AttributeValue(width, "Value"));
+        // The rail is 180 wide and grows, up to 240, for a language whose
+        // resource names are longer than the English ones.
+        foreach (var (property, value) in new[] { ("MinWidth", "180"), ("MaxWidth", "240") })
+        {
+            var setter = Assert.Single(
+                railStyle.Elements(),
+                element => string.Equals(element.Name.LocalName, "Setter", StringComparison.Ordinal)
+                    && string.Equals(AttributeValue(element, "Property"), property, StringComparison.Ordinal));
+            Assert.Equal(value, AttributeValue(setter, "Value"));
+        }
 
         var navigationStyle = Assert.Single(
             root.Descendants(),

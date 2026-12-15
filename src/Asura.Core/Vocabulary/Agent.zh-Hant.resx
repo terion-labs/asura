@@ -1020,6 +1020,9 @@
   <data name="FavoriteRemoveName" xml:space="preserve">
     <value>從常用模型移除 {model}</value>
   </data>
+  <data name="FavoriteLimitReached" xml:space="preserve">
+    <value>常用模型最多 {count, number} 個。請移除一個後再試一次。</value>
+  </data>
   <data name="FavoriteSaveFailed" xml:space="preserve">
     <value>Asura 無法儲存常用模型。請再試一次。</value>
   </data>
@@ -2725,10 +2728,10 @@
     <value>此權限在此次執行中將改用一般的逐項動作核准。</value>
   </data>
   <data name="RuntimeCapabilityAuditNotPersisted" xml:space="preserve">
-    <value>無法儲存權限請求稽核紀錄。</value>
+    <value>無法儲存權限請求稽核記錄。</value>
   </data>
   <data name="RuntimeCapabilityAuditUnconfirmed" xml:space="preserve">
-    <value>無法確認權限決定稽核紀錄。</value>
+    <value>無法確認權限決定稽核記錄。</value>
   </data>
   <data name="RuntimeCapabilityDatabaseRead" xml:space="preserve">
     <value>資料庫讀取</value>
@@ -2863,7 +2866,7 @@
     <value>已取消壓縮。您的對話未變更。</value>
   </data>
   <data name="RuntimeCompactionCompleted" xml:space="preserve">
-    <value>已壓縮上下文。您的對話紀錄已保留。</value>
+    <value>已壓縮上下文。您的對話記錄已保留。</value>
   </data>
   <data name="RuntimeCompactionFailedReasonUnchanged" xml:space="preserve">
     <value>無法壓縮對話。{reason} 您的對話未變更。</value>
@@ -2875,7 +2878,7 @@
     <value>無法壓縮對話。您的對話未變更。</value>
   </data>
   <data name="RuntimeCompactionNeedsIdle" xml:space="preserve">
-    <value>壓縮需要處於閒置狀態且包含歷史紀錄的對話，才能進行摘要。</value>
+    <value>壓縮需要處於閒置狀態且包含歷史記錄的對話，才能進行摘要。</value>
   </data>
   <data name="RuntimeCompactionSaveFailed" xml:space="preserve">
     <value>已壓縮上下文，但無法儲存更新後的對話。</value>
@@ -3205,7 +3208,7 @@
     <value>精確的代理程式目標已無法使用。</value>
   </data>
   <data name="RuntimeSteeringTranscriptChanged" xml:space="preserve">
-    <value>在套用引導前，執行紀錄內容已變更。</value>
+    <value>在套用引導前，執行記錄內容已變更。</value>
   </data>
   <data name="RuntimeStopped" xml:space="preserve">
     <value>代理程式已停止。</value>

@@ -26,10 +26,12 @@
         Heading="{x:Static v:TerminalText.QuickTerminal}"
         Description="{x:Static v:TerminalText.QuickTerminalPageDescription}" />
 
+    <!-- The control column is as wide as the keycap and its two buttons: a
+         300-point column held them in English, and in German or Greek pushed
+         Use Default past the plate's edge. -->
     <controls:SettingsGroup
         Heading="{x:Static v:TerminalText.QuickTerminalActivationHeading}"
-        Description="{x:Static v:TerminalText.QuickTerminalActivationDescription}"
-        ControlWidth="300">
+        Description="{x:Static v:TerminalText.QuickTerminalActivationDescription}">
       <!-- The shortcut is shown, not typed: Record… listens for the keys, so
            there is no notation to learn and no chord half typed on the way to
            the one meant. -->

@@ -687,6 +687,15 @@
   <data name="ShortcutInUse" xml:space="preserve">
     <value>Это сочетание клавиш уже используется другим приложением.</value>
   </data>
+  <data name="ShortcutMacNotGlobal" xml:space="preserve">
+    <value>macOS не может использовать это сочетание клавиш как глобальное. Выберите другое.</value>
+  </data>
+  <data name="ShortcutMacRejected" xml:space="preserve">
+    <value>macOS не приняла это сочетание клавиш. Выберите другое.</value>
+  </data>
+  <data name="ShortcutMacRejectedRetry" xml:space="preserve">
+    <value>macOS не приняла это сочетание клавиш. Повторите попытку или выберите другое.</value>
+  </data>
   <data name="ShortcutNeedsModifier" xml:space="preserve">
     <value>Используйте хотя бы одну клавишу-модификатор вместе с клавишей, например {example}.</value>
   </data>
@@ -931,7 +940,7 @@
     <value>Проверка ключа хоста SSH отключена.</value>
   </data>
   <data name="WarningRemoteEnvironment" xml:space="preserve">
-    <value>Передача переменных окружения по SSH требует соответствующих правил AcceptEnv на удалённом сервере.</value>
+    <value>Передача переменных среды по SSH требует соответствующих правил AcceptEnv на удалённом сервере.</value>
   </data>
   <data name="WarningSecretBrokerRequired" xml:space="preserve">
     <value>Для этого подключения требуется защищённый брокер учётных данных.</value>

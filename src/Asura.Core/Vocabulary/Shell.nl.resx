@@ -1547,10 +1547,10 @@ Voert automatisch uit:
     <value>Lokale opslag van metagegevens: maximaal {entries, number} vermeldingen gedurende {days} dagen.</value>
   </data>
   <data name="HistoryRetentionUnavailable" xml:space="preserve">
-    <value>Privacyinstellingen voor geschiedenis zijn niet beschikbaar ({code}).</value>
+    <value>{code, select, InvalidRecord {Privacyinstellingen voor geschiedenis zijn niet beschikbaar. Een sessierecord is ongeldig.} InvalidHistoryData {Privacyinstellingen voor geschiedenis zijn niet beschikbaar. De opgeslagen geschiedenis is beschadigd.} InvalidRetentionData {Privacyinstellingen voor geschiedenis zijn niet beschikbaar. De opgeslagen instellingen zijn beschadigd.} Conflict {De privacyinstellingen voor geschiedenis zijn elders gewijzigd. Probeer het opnieuw.} StorageUnavailable {Privacyinstellingen voor geschiedenis zijn niet beschikbaar. De gegevens zijn in gebruik of vergrendeld. Probeer het zo opnieuw.} StorageFailure {Privacyinstellingen voor geschiedenis zijn niet beschikbaar. Asura kon de gegevens niet lezen of schrijven.} Cancelled {Het laden van de privacyinstellingen voor geschiedenis is geannuleerd.} other {Privacyinstellingen voor geschiedenis zijn niet beschikbaar.}}</value>
   </data>
   <data name="HistorySaveListFailed" xml:space="preserve">
-    <value>Asura kon de lijst met recente sessies niet opslaan. {reason}</value>
+    <value>{code, select, InvalidRecord {Asura kon de lijst met recente sessies niet opslaan. Een sessierecord is ongeldig.} InvalidHistoryData {Asura kon de lijst met recente sessies niet opslaan. De opgeslagen geschiedenis is beschadigd.} InvalidRetentionData {Asura kon de lijst met recente sessies niet opslaan. De opgeslagen privacyinstellingen voor geschiedenis zijn beschadigd.} Conflict {Asura kon de lijst met recente sessies niet opslaan. De lijst is elders gewijzigd. Probeer het opnieuw.} StorageUnavailable {Asura kon de lijst met recente sessies niet opslaan. De gegevens zijn in gebruik of vergrendeld. Probeer het zo opnieuw.} StorageFailure {Asura kon de lijst met recente sessies niet opslaan. Asura kon de gegevens niet lezen of schrijven.} Cancelled {Het opslaan van de lijst met recente sessies is geannuleerd.} other {Asura kon de lijst met recente sessies niet opslaan.}}</value>
   </data>
   <data name="HistorySearchNoMatch" xml:space="preserve">
     <value>Geen bewaarde sessies komen overeen met “{query}”.</value>
@@ -1574,10 +1574,10 @@ Voert automatisch uit:
     <value>Recente sessies bewaren alleen namen, tijdstippen en vergelijkbare gegevens. Terminalopdrachten en -uitvoer worden niet opgeslagen.</value>
   </data>
   <data name="HistoryTemporarilyUnavailable" xml:space="preserve">
-    <value>Metagegevens van recente sessies zijn tijdelijk niet beschikbaar ({code}).</value>
+    <value>Metagegevens van recente sessies zijn tijdelijk niet beschikbaar.</value>
   </data>
   <data name="HistoryUnavailable" xml:space="preserve">
-    <value>Metagegevens van recente sessies zijn niet beschikbaar ({code}).</value>
+    <value>{code, select, InvalidRecord {Metagegevens van recente sessies zijn niet beschikbaar. Een sessierecord is ongeldig.} InvalidHistoryData {Metagegevens van recente sessies zijn niet beschikbaar. De opgeslagen geschiedenis is beschadigd.} InvalidRetentionData {Metagegevens van recente sessies zijn niet beschikbaar. De opgeslagen privacyinstellingen voor geschiedenis zijn beschadigd.} Conflict {De metagegevens van recente sessies zijn elders gewijzigd. Probeer het opnieuw.} StorageUnavailable {Metagegevens van recente sessies zijn niet beschikbaar. De gegevens zijn in gebruik of vergrendeld. Probeer het zo opnieuw.} StorageFailure {Metagegevens van recente sessies zijn niet beschikbaar. Asura kon de gegevens niet lezen of schrijven.} Cancelled {Het laden van de metagegevens van recente sessies is geannuleerd.} other {Metagegevens van recente sessies zijn niet beschikbaar.}}</value>
   </data>
   <data name="HostRefusedCanceled" xml:space="preserve">
     <value>Het is geannuleerd.</value>
@@ -2656,14 +2656,26 @@ Voert automatisch uit:
   <data name="PanelTypeBrowserDescription" xml:space="preserve">
     <value>Webpagina's in een paneel naast je werk</value>
   </data>
+  <data name="PanelTypeBrowserKeywords" xml:space="preserve">
+    <value>webbrowser</value>
+  </data>
+  <data name="PanelTypeCreateKeywords" xml:space="preserve">
+    <value>maken nieuw nieuwe paneel</value>
+  </data>
   <data name="PanelTypeDatabase" xml:space="preserve">
     <value>Database</value>
   </data>
   <data name="PanelTypeDatabaseDescription" xml:space="preserve">
     <value>Query's uitvoeren op SQLite, PostgreSQL of MySQL</value>
   </data>
+  <data name="PanelTypeDatabaseKeywords" xml:space="preserve">
+    <value>database</value>
+  </data>
   <data name="PanelTypeDockerDescription" xml:space="preserve">
     <value>Containers, images, volumes en netwerken</value>
+  </data>
+  <data name="PanelTypeDockerKeywords" xml:space="preserve">
+    <value>netwerk volume afbeelding</value>
   </data>
   <data name="PanelTypeFiles" xml:space="preserve">
     <value>Bestanden</value>
@@ -2671,11 +2683,20 @@ Voert automatisch uit:
   <data name="PanelTypeFilesDescription" xml:space="preserve">
     <value>Blader door bestanden hier of op een opgeslagen verbinding</value>
   </data>
+  <data name="PanelTypeFilesKeywords" xml:space="preserve">
+    <value>bestand bestanden bestandsviewer</value>
+  </data>
   <data name="PanelTypeGitDescription" xml:space="preserve">
     <value>Stagen, committen en geschiedenis bekijken</value>
   </data>
+  <data name="PanelTypeGitKeywords" xml:space="preserve">
+    <value>vertakking verschillen</value>
+  </data>
   <data name="PanelTypeKubernetesDescription" xml:space="preserve">
     <value>Clusterresources, manifesten en podlogs</value>
+  </data>
+  <data name="PanelTypeKubernetesKeywords" xml:space="preserve">
+    <value>orkestratie</value>
   </data>
   <data name="PanelTypeProcesses" xml:space="preserve">
     <value>Processen</value>
@@ -2683,17 +2704,26 @@ Voert automatisch uit:
   <data name="PanelTypeProcessesDescription" xml:space="preserve">
     <value>Bekijk de processen die op deze computer draaien</value>
   </data>
+  <data name="PanelTypeProcessesKeywords" xml:space="preserve">
+    <value>proces processen procesmonitor taakbeheer</value>
+  </data>
   <data name="PanelTypeStatistics" xml:space="preserve">
     <value>Statistieken</value>
   </data>
   <data name="PanelTypeStatisticsDescription" xml:space="preserve">
     <value>Live CPU-, geheugen-, schijf- en netwerkgebruik</value>
   </data>
+  <data name="PanelTypeStatisticsKeywords" xml:space="preserve">
+    <value>statistieken lokaal</value>
+  </data>
   <data name="PanelTypeTerminal" xml:space="preserve">
     <value>Terminal</value>
   </data>
   <data name="PanelTypeTerminalDescription" xml:space="preserve">
     <value>Je standaardshell op deze computer</value>
+  </data>
+  <data name="PanelTypeTerminalKeywords" xml:space="preserve">
+    <value>lokaal console tabblad</value>
   </data>
   <data name="PanelUnreadNotificationTooltip" xml:space="preserve">
     <value>Dit paneel heeft een ongelezen melding</value>
@@ -2827,9 +2857,6 @@ Voert automatisch uit:
   <data name="RouteKindMissing" xml:space="preserve">
     <value>Ontbrekend</value>
   </data>
-  <data name="RouteKindProxy" xml:space="preserve">
-    <value>Proxy</value>
-  </data>
   <data name="RouteMissingDetail" xml:space="preserve">
     <value>Verwijder deze niet-beschikbare route voordat je opslaat.</value>
   </data>
@@ -2912,13 +2939,13 @@ Voert automatisch uit:
     <value>Het lokale auditlogboek van de agent is niet beschikbaar of ongeldig.</value>
   </data>
   <data name="StartupCatalogUnavailable" xml:space="preserve">
-    <value>Opgeslagen verbindingen en werkruimtes zijn niet beschikbaar ({code}).</value>
+    <value>{code, select, StorageUnavailable {Opgeslagen verbindingen en werkruimtes zijn niet beschikbaar. De gegevens zijn in gebruik of vergrendeld. Als er nog een exemplaar van Asura actief is, sluit dat dan af en probeer het opnieuw.} StorageFailure {Opgeslagen verbindingen en werkruimtes zijn niet beschikbaar. Asura kon de gegevens niet lezen of schrijven.} InvalidDefinition {Opgeslagen verbindingen en werkruimtes zijn niet beschikbaar. Sommige opgeslagen gegevens zijn beschadigd.} UnsupportedSchema {Opgeslagen verbindingen en werkruimtes zijn niet beschikbaar. De gegevens zijn opgeslagen in een indeling die deze versie van Asura niet kan lezen.} other {Opgeslagen verbindingen en werkruimtes zijn niet beschikbaar.}}</value>
   </data>
   <data name="StartupChooseRecoveryTitle" xml:space="preserve">
     <value>Kies een werkruimte om te herstellen</value>
   </data>
   <data name="StartupLocalDataUnavailable" xml:space="preserve">
-    <value>Lokale applicatiegegevens zijn niet beschikbaar ({code}).</value>
+    <value>{code, select, StorageUnavailable {Lokale applicatiegegevens zijn niet beschikbaar. De gegevens zijn in gebruik of vergrendeld. Als er nog een exemplaar van Asura actief is, sluit dat dan af en probeer het opnieuw.} StorageFailure {Lokale applicatiegegevens zijn niet beschikbaar. Asura kon de gegevens niet lezen of schrijven.} other {Lokale applicatiegegevens zijn niet beschikbaar.}}</value>
   </data>
   <data name="StartupLocalVaultUnreadable" xml:space="preserve">
     <value>Asura kan deze lokale kluis niet lezen. Controleer de profielbestanden of herstel ze vanuit een back-up en open Asura opnieuw.</value>

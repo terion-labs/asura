@@ -829,7 +829,7 @@
     <value>Místní procesy jsou k dispozici</value>
   </data>
   <data name="ContextStatisticsAvailable" xml:space="preserve">
-    <value>Statistiky místních prostředků jsou k dispozici</value>
+    <value>Statistiky místních zdrojů jsou k dispozici</value>
   </data>
   <data name="ContextUsage" xml:space="preserve">
     <value>Využito {used} / {budget} tokenů. Starší kontext se zhušťuje automaticky.</value>
@@ -1019,6 +1019,9 @@
   </data>
   <data name="FavoriteRemoveName" xml:space="preserve">
     <value>Odebrat model {model} z oblíbených</value>
+  </data>
+  <data name="FavoriteLimitReached" xml:space="preserve">
+    <value>Dosáhli jste limitu {count, number} oblíbených modelů. Jeden odeberte a zkuste to znovu.</value>
   </data>
   <data name="FavoriteSaveFailed" xml:space="preserve">
     <value>Asura nemohla uložit oblíbený model. Zkuste to znovu.</value>
@@ -1213,7 +1216,7 @@
     <value>Povolit server Asura MCP</value>
   </data>
   <data name="LocalMcpTokenCopied" xml:space="preserve">
-    <value>Token zkopírován. Vložte jej do nastavení ověřování MCP svého agenta.</value>
+    <value>Token zkopírován. Vložte jej do nastavení ověření MCP svého agenta.</value>
   </data>
   <data name="LocalMcpTokenDescription" xml:space="preserve">
     <value>Odesílá se s každým požadavkem jako bearer token. Jeho nahrazením se odpojí každý připojený agent, dokud nepoužije nový.</value>
@@ -3436,10 +3439,10 @@
     <value>Nástroj je aktivní</value>
   </data>
   <data name="StatisticsAvailableNotice" xml:space="preserve">
-    <value>Místní statistiky prostředků jsou k dispozici.</value>
+    <value>Místní statistiky zdrojů jsou k dispozici.</value>
   </data>
   <data name="StatisticsDisabledNotice" xml:space="preserve">
-    <value>Místní statistiky prostředků jsou v tomto pracovním prostoru zakázány.</value>
+    <value>Místní statistiky zdrojů jsou v tomto pracovním prostoru zakázány.</value>
   </data>
   <data name="StopRunName" xml:space="preserve">
     <value>Zastavit běh AI agenta</value>

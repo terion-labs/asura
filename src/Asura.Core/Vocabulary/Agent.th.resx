@@ -778,7 +778,7 @@
     <value>คุณสามารถบีบอัดได้เมื่อเอเจนต์ทำงานรอบนี้เสร็จสิ้น</value>
   </data>
   <data name="CompactUnavailableTooShort" xml:space="preserve">
-    <value>ยังไม่มีบทสนทนามากพอที่จะบีบอัดได้</value>
+    <value>ยังไม่มีการสนทนามากพอที่จะบีบอัดได้</value>
   </data>
   <data name="CompactingLabel" xml:space="preserve">
     <value>กำลังบีบอัด…</value>
@@ -1019,6 +1019,9 @@
   </data>
   <data name="FavoriteRemoveName" xml:space="preserve">
     <value>ลบ {model} ออกจากโมเดลโปรด</value>
+  </data>
+  <data name="FavoriteLimitReached" xml:space="preserve">
+    <value>มีโมเดลโปรดครบ {count, number} รายการแล้ว นำออกหนึ่งรายการแล้วลองใหม่อีกครั้ง</value>
   </data>
   <data name="FavoriteSaveFailed" xml:space="preserve">
     <value>Asura ไม่สามารถบันทึกโมเดลโปรดได้ ลองใหม่อีกครั้ง</value>
@@ -1450,16 +1453,16 @@
     <value>VARIABLE_NAME</value>
   </data>
   <data name="McpExecutableFieldName" xml:space="preserve">
-    <value>เส้นทางไฟล์ปฏิบัติการของเซิร์ฟเวอร์ MCP</value>
+    <value>พาธไฟล์ปฏิบัติการของเซิร์ฟเวอร์ MCP</value>
   </data>
   <data name="McpExecutableHint" xml:space="preserve">
-    <value>ป้อนเส้นทางเต็มของไฟล์ปฏิบัติการหนึ่งรายการ Asura จะเรียกใช้งานโดยตรง ช่องนี้ไม่ใช่คำสั่งเชลล์</value>
+    <value>ป้อนพาธแบบเต็มของไฟล์ปฏิบัติการหนึ่งรายการ Asura จะเรียกใช้งานโดยตรง ช่องนี้ไม่ใช่คำสั่งเชลล์</value>
   </data>
   <data name="McpExecutableLabel" xml:space="preserve">
     <value>ไฟล์ปฏิบัติการ</value>
   </data>
   <data name="McpExecutableNotFullPath" xml:space="preserve">
-    <value>ไฟล์ปฏิบัติการต้องเป็นเส้นทางเต็มในเครื่อง</value>
+    <value>ไฟล์ปฏิบัติการต้องเป็นพาธแบบเต็มในเครื่อง</value>
   </data>
   <data name="McpExecutableRequired" xml:space="preserve">
     <value>ต้องระบุไฟล์ปฏิบัติการ</value>
@@ -1498,7 +1501,7 @@
     <value>ไม่สามารถเริ่มต้นเซิร์ฟเวอร์ได้ โปรดตรวจสอบคำสั่งและอาร์กิวเมนต์</value>
   </data>
   <data name="McpLaunchPathInvalid" xml:space="preserve">
-    <value>คำสั่งและโฟลเดอร์ทำงานของเซิร์ฟเวอร์ต้องเป็นเส้นทางเต็ม</value>
+    <value>คำสั่งและโฟลเดอร์ทำงานของเซิร์ฟเวอร์ต้องเป็นพาธแบบเต็ม</value>
   </data>
   <data name="McpLimitExceeded" xml:space="preserve">
     <value>เซิร์ฟเวอร์ส่งข้อมูลเกินขีดจำกัดที่ Asura กำหนดไว้สำหรับการตอบกลับ</value>
@@ -1804,7 +1807,7 @@
     <value>ไดเรกทอรีทำงาน</value>
   </data>
   <data name="McpWorkingDirectoryNotFullPath" xml:space="preserve">
-    <value>ป้อนไดเรกทอรีทำงานเป็นเส้นทางเต็มบนคอมพิวเตอร์เครื่องนี้</value>
+    <value>ป้อนไดเรกทอรีทำงานเป็นพาธแบบเต็มบนคอมพิวเตอร์เครื่องนี้</value>
   </data>
   <data name="McpWorkingDirectoryPickerTitle" xml:space="preserve">
     <value>เลือกไดเรกทอรีทำงาน</value>
@@ -1813,7 +1816,7 @@
     <value>ต้องระบุไดเรกทอรีทำงาน</value>
   </data>
   <data name="McpWorkingDirectoryWatermark" xml:space="preserve">
-    <value>เส้นทางเต็ม (ไม่บังคับ)</value>
+    <value>พาธแบบเต็ม (ไม่บังคับ)</value>
   </data>
   <data name="McpWorkspaceRouteUnavailable" xml:space="preserve">
     <value>เซิร์ฟเวอร์ไม่สามารถเข้าถึงสภาพแวดล้อมของพื้นที่ทำงานได้</value>
@@ -2851,43 +2854,43 @@
     <value>ล้างการรันที่ล้มเหลวก่อนเริ่มการรันใหม่</value>
   </data>
   <data name="RuntimeCompactingStatus" xml:space="preserve">
-    <value>กำลังย่อบทสนทนา…</value>
+    <value>กำลังย่อการสนทนา…</value>
   </data>
   <data name="RuntimeCompactionBeforeRequestReasonRetry" xml:space="preserve">
-    <value>ไม่สามารถย่อบทสนทนาก่อนส่งคำขอถัดไปยังผู้ให้บริการได้ {reason} ลองใหม่อีกครั้ง</value>
+    <value>ไม่สามารถย่อการสนทนาก่อนส่งคำขอถัดไปยังผู้ให้บริการได้ {reason} ลองใหม่อีกครั้ง</value>
   </data>
   <data name="RuntimeCompactionBeforeRequestRetry" xml:space="preserve">
-    <value>ไม่สามารถย่อบทสนทนาก่อนส่งคำขอถัดไปยังผู้ให้บริการได้ ลองใหม่อีกครั้ง</value>
+    <value>ไม่สามารถย่อการสนทนาก่อนส่งคำขอถัดไปยังผู้ให้บริการได้ ลองใหม่อีกครั้ง</value>
   </data>
   <data name="RuntimeCompactionCanceledUnchanged" xml:space="preserve">
-    <value>ยกเลิกการย่อบทสนทนาแล้ว บทสนทนาของคุณยังคงเดิม</value>
+    <value>ยกเลิกการย่อการสนทนาแล้ว การสนทนาของคุณยังคงเดิม</value>
   </data>
   <data name="RuntimeCompactionCompleted" xml:space="preserve">
     <value>ย่อบริบทแล้ว ประวัติการแชทของคุณยังคงอยู่ครบถ้วน</value>
   </data>
   <data name="RuntimeCompactionFailedReasonUnchanged" xml:space="preserve">
-    <value>ไม่สามารถย่อบทสนทนาได้ {reason} บทสนทนาของคุณยังคงเดิม</value>
+    <value>ไม่สามารถย่อการสนทนาได้ {reason} การสนทนาของคุณยังคงเดิม</value>
   </data>
   <data name="RuntimeCompactionFailedTryAgain" xml:space="preserve">
-    <value>ไม่สามารถย่อบทสนทนาได้ ลองใหม่อีกครั้ง</value>
+    <value>ไม่สามารถย่อการสนทนาได้ ลองใหม่อีกครั้ง</value>
   </data>
   <data name="RuntimeCompactionFailedUnchanged" xml:space="preserve">
-    <value>ไม่สามารถย่อบทสนทนาได้ บทสนทนาของคุณยังคงเดิม</value>
+    <value>ไม่สามารถย่อการสนทนาได้ การสนทนาของคุณยังคงเดิม</value>
   </data>
   <data name="RuntimeCompactionNeedsIdle" xml:space="preserve">
-    <value>การย่อบทสนทนาต้องใช้บทสนทนาที่ไม่ได้กำลังทำงานและมีประวัติให้สรุป</value>
+    <value>การย่อการสนทนาต้องใช้การสนทนาที่ไม่ได้กำลังทำงานและมีประวัติให้สรุป</value>
   </data>
   <data name="RuntimeCompactionSaveFailed" xml:space="preserve">
-    <value>ย่อบริบทแล้ว แต่ไม่สามารถบันทึกบทสนทนาที่อัปเดตได้</value>
+    <value>ย่อบริบทแล้ว แต่ไม่สามารถบันทึกการสนทนาที่อัปเดตได้</value>
   </data>
   <data name="RuntimeCompactionToFitReasonStartNew" xml:space="preserve">
-    <value>ไม่สามารถย่อบทสนทนาให้พอดีกับโมเดลได้ {reason} โปรดเริ่มแชทใหม่</value>
+    <value>ไม่สามารถย่อการสนทนาให้พอดีกับโมเดลได้ {reason} โปรดเริ่มแชทใหม่</value>
   </data>
   <data name="RuntimeCompactionToFitStartNew" xml:space="preserve">
-    <value>ไม่สามารถย่อบทสนทนาให้พอดีกับโมเดลได้ โปรดเริ่มแชทใหม่</value>
+    <value>ไม่สามารถย่อการสนทนาให้พอดีกับโมเดลได้ โปรดเริ่มแชทใหม่</value>
   </data>
   <data name="RuntimeContextOverflowCompacting" xml:space="preserve">
-    <value>บทสนทนามีขนาดเกินบริบทของโมเดล กำลังย่อข้อความเก่า…</value>
+    <value>การสนทนามีขนาดเกินบริบทของโมเดล กำลังย่อข้อความเก่า…</value>
   </data>
   <data name="RuntimeContextTerminalConnections" xml:space="preserve">
     <value>{count, plural, other {การเชื่อมต่อเทอร์มินัล # รายการ}}</value>
@@ -2899,22 +2902,22 @@
     <value>{count, plural, other {ไดเรกทอรีทำงาน # รายการ}}</value>
   </data>
   <data name="RuntimeConversationOtherWorkspace" xml:space="preserve">
-    <value>บทสนทนาของเอเจนต์นี้อยู่ในพื้นที่ทำงานอื่น</value>
+    <value>การสนทนาของเอเจนต์นี้อยู่ในพื้นที่ทำงานอื่น</value>
   </data>
   <data name="RuntimeConversationTitleCorrupt" xml:space="preserve">
-    <value>บทสนทนาเสียหาย</value>
+    <value>การสนทนาเสียหาย</value>
   </data>
   <data name="RuntimeConversationTitleCorruptMetadata" xml:space="preserve">
-    <value>เมตาดาตาของบทสนทนาเสียหาย</value>
+    <value>เมตาดาตาของการสนทนาเสียหาย</value>
   </data>
   <data name="RuntimeConversationTitleImage" xml:space="preserve">
-    <value>บทสนทนาที่มีรูปภาพ</value>
+    <value>การสนทนาที่มีรูปภาพ</value>
   </data>
   <data name="RuntimeConversationTitleUnavailable" xml:space="preserve">
-    <value>บทสนทนาไม่พร้อมใช้งาน</value>
+    <value>การสนทนาไม่พร้อมใช้งาน</value>
   </data>
   <data name="RuntimeConversationTitleUntitled" xml:space="preserve">
-    <value>บทสนทนาไม่มีชื่อ</value>
+    <value>การสนทนาไม่มีชื่อ</value>
   </data>
   <data name="RuntimeDesktopFaultedRevocationUnconfirmed" xml:space="preserve">
     <value>ระบบอัตโนมัติบนเดสก์ท็อปขัดข้องภายใน การรันถูกหยุดแล้ว แต่ไม่สามารถยืนยันการเพิกถอนสิทธิ์ของเอเจนต์ได้</value>
@@ -2992,13 +2995,13 @@
     <value>ไม่สามารถยืนยันการเข้าถึงเต็มรูปแบบได้ ลองเปลี่ยนโหมดใหม่อีกครั้ง</value>
   </data>
   <data name="RuntimeHiddenContentOtherConversation" xml:space="preserve">
-    <value>เลือกเนื้อหาที่ซ่อนไว้จากบทสนทนาในพื้นที่ทำงานนี้ก่อนส่ง</value>
+    <value>เลือกเนื้อหาที่ซ่อนไว้จากการสนทนาในพื้นที่ทำงานนี้ก่อนส่ง</value>
   </data>
   <data name="RuntimeHiddenContentUnlock" xml:space="preserve">
     <value>เนื้อหาที่ซ่อนไว้ที่เลือกไม่พร้อมใช้งาน ปลดล็อก {secretStore} หรือส่งโดยไม่มีข้อมูลต้นฉบับ</value>
   </data>
   <data name="RuntimeHiddenOriginalsNotStored" xml:space="preserve">
-    <value>บันทึกบทสนทนาพร้อมเนื้อหาที่ซ่อนไว้แล้ว แต่ไม่สามารถจัดเก็บข้อมูลต้นฉบับบางส่วนไว้ใน {secretStore} ได้ ข้อมูลเหล่านั้นจะไม่พร้อมใช้งานหลังจากรีสตาร์ต Asura</value>
+    <value>บันทึกการสนทนาพร้อมเนื้อหาที่ซ่อนไว้แล้ว แต่ไม่สามารถจัดเก็บข้อมูลต้นฉบับบางส่วนไว้ใน {secretStore} ได้ ข้อมูลเหล่านั้นจะไม่พร้อมใช้งานหลังจากรีสตาร์ต Asura</value>
   </data>
   <data name="RuntimeManifestNotFrozen" xml:space="preserve">
     <value>ไม่สามารถล็อกสถานะ manifest เครื่องมือ MCP ที่กำหนดค่าไว้อย่างปลอดภัยได้</value>
@@ -3010,7 +3013,7 @@
     <value>manifest ของ MCP เปลี่ยนแปลงระหว่างการรัน ระบบได้ปิดเซสชัน MCP แล้ว แต่ไม่สามารถยืนยันการเพิกถอนสิทธิ์ของเอเจนต์ได้</value>
   </data>
   <data name="RuntimeNamingConversation" xml:space="preserve">
-    <value>กำลังตั้งชื่อบทสนทนา…</value>
+    <value>กำลังตั้งชื่อการสนทนา…</value>
   </data>
   <data name="RuntimeNoActionToCancel" xml:space="preserve">
     <value>ไม่มีการดำเนินการของเอเจนต์ให้ยกเลิก</value>
@@ -3088,7 +3091,7 @@
     <value>กำลังตรวจสอบขอบเขตพาเนลที่เลือก…</value>
   </data>
   <data name="RuntimeResumingConversation" xml:space="preserve">
-    <value>กำลังดำเนินบทสนทนาต่อ…</value>
+    <value>กำลังดำเนินการสนทนาต่อ…</value>
   </data>
   <data name="RuntimeReturningToolResult" xml:space="preserve">
     <value>กำลังส่งผลลัพธ์เครื่องมือภายใต้การควบคุมกลับไปยังผู้ให้บริการ…</value>
@@ -3097,7 +3100,7 @@
     <value>กำลังส่งผลลัพธ์เครื่องมือภายใต้การควบคุมกลับไปยังผู้ให้บริการ…</value>
   </data>
   <data name="RuntimeRouteNotUpdated" xml:space="preserve">
-    <value>ไม่สามารถอัปเดตเส้นทางของบทสนทนาอย่างปลอดภัยได้</value>
+    <value>ไม่สามารถอัปเดตเส้นทางของการสนทนาอย่างปลอดภัยได้</value>
   </data>
   <data name="RuntimeRunNotRegistered" xml:space="preserve">
     <value>ไม่สามารถลงทะเบียนการรันเอเจนต์ภายใต้การควบคุมได้</value>
@@ -3106,40 +3109,40 @@
     <value>กำลังเรียกใช้ {tool}…</value>
   </data>
   <data name="RuntimeSaveBlockedByCredentialFilter" xml:space="preserve">
-    <value>ตัวกรองข้อมูลรับรองได้บล็อกการบันทึกบางส่วนของบทสนทนานี้</value>
+    <value>ตัวกรองข้อมูลรับรองได้บล็อกการบันทึกบางส่วนของการสนทนานี้</value>
   </data>
   <data name="RuntimeSaveDataInvalid" xml:space="preserve">
-    <value>ไม่สามารถตรวจสอบความถูกต้องของข้อมูลบทสนทนาบนเครื่องได้</value>
+    <value>ไม่สามารถตรวจสอบความถูกต้องของข้อมูลการสนทนาบนเครื่องได้</value>
   </data>
   <data name="RuntimeSaveDatabaseFailed" xml:space="preserve">
-    <value>ฐานข้อมูลบนเครื่องไม่สามารถบันทึกบทสนทนานี้ได้</value>
+    <value>ฐานข้อมูลบนเครื่องไม่สามารถบันทึกการสนทนานี้ได้</value>
   </data>
   <data name="RuntimeSaveFailedKeepOpen" xml:space="preserve">
     <value>{reason} เปิดพื้นที่ทำงานนี้ค้างไว้และคัดลอกข้อความที่ต้องการก่อนรีสตาร์ต</value>
   </data>
   <data name="RuntimeSaveFailedStatus" xml:space="preserve">
-    <value>ไม่สามารถบันทึกบทสนทนานี้ไว้บนเครื่องได้</value>
+    <value>ไม่สามารถบันทึกการสนทนานี้ไว้บนเครื่องได้</value>
   </data>
   <data name="RuntimeSaveInterrupted" xml:space="preserve">
-    <value>การบันทึกบทสนทนาถูกขัดจังหวะ</value>
+    <value>การบันทึกการสนทนาถูกขัดจังหวะ</value>
   </data>
   <data name="RuntimeSaveNotReady" xml:space="preserve">
-    <value>บทสนทนายังไม่พร้อมสำหรับการบันทึก</value>
+    <value>การสนทนายังไม่พร้อมสำหรับการบันทึก</value>
   </data>
   <data name="RuntimeSaveOverLimits" xml:space="preserve">
-    <value>ไม่สามารถเตรียมบทสนทนาให้อยู่ภายในขีดจำกัดการบันทึกบนเครื่องได้</value>
+    <value>ไม่สามารถเตรียมการสนทนาให้อยู่ภายในขีดจำกัดการบันทึกบนเครื่องได้</value>
   </data>
   <data name="RuntimeSaveRevisionConflict" xml:space="preserve">
-    <value>มีเวอร์ชันที่บันทึกไว้ขัดแย้งกัน จึงไม่สามารถอัปเดตบทสนทนานี้ได้</value>
+    <value>มีเวอร์ชันที่บันทึกไว้ขัดแย้งกัน จึงไม่สามารถอัปเดตการสนทนานี้ได้</value>
   </data>
   <data name="RuntimeSavedContextNotRefreshed" xml:space="preserve">
-    <value>ไม่สามารถรีเฟรชบริบทระบบของบทสนทนาที่บันทึกไว้อย่างปลอดภัยได้</value>
+    <value>ไม่สามารถรีเฟรชบริบทระบบของการสนทนาที่บันทึกไว้อย่างปลอดภัยได้</value>
   </data>
   <data name="RuntimeSavedNotResumable" xml:space="preserve">
-    <value>ไม่สามารถดำเนินบทสนทนาที่บันทึกไว้ต่ออย่างปลอดภัยได้</value>
+    <value>ไม่สามารถดำเนินการสนทนาที่บันทึกไว้ต่ออย่างปลอดภัยได้</value>
   </data>
   <data name="RuntimeSetupConversationRetry" xml:space="preserve">
-    <value>ไม่สามารถเตรียมบทสนทนาสำหรับรอบการทำงานนี้ได้ ลองใหม่อีกครั้ง</value>
+    <value>ไม่สามารถเตรียมการสนทนาสำหรับรอบการทำงานนี้ได้ ลองใหม่อีกครั้ง</value>
   </data>
   <data name="RuntimeSetupManifestRetry" xml:space="preserve">
     <value>เอเจนต์ไม่สามารถเริ่มต้น manifest เครื่องมือได้ ลองใหม่อีกครั้ง</value>
@@ -3214,7 +3217,7 @@
     <value>การรันหยุดลงก่อนที่โหมด YOLO จะเริ่มทำงาน</value>
   </data>
   <data name="RuntimeStoppedNotResumable" xml:space="preserve">
-    <value>ไม่สามารถดำเนินบทสนทนาที่หยุดไว้ต่ออย่างปลอดภัยได้</value>
+    <value>ไม่สามารถดำเนินการสนทนาที่หยุดไว้ต่ออย่างปลอดภัยได้</value>
   </data>
   <data name="RuntimeStoppedRevocationUnconfirmed" xml:space="preserve">
     <value>หยุดเอเจนต์บนเครื่องแล้ว แต่ไม่สามารถยืนยันการเพิกถอนสิทธิ์ได้</value>

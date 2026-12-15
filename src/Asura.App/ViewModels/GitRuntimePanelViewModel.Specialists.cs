@@ -21,7 +21,7 @@ public sealed partial class GitRuntimePanelViewModel
     }
     public bool HasPendingGitFlowFinish => PendingGitFlowFinish is not null;
     public string GitFlowPendingLabel => PendingGitFlowFinish is { } pending
-        ? GitText.GitFlowPendingLabel(pending.Request.Kind.ToString(), pending.Request.Name, pending.CompletedSteps.ToString(CultureInfo.InvariantCulture), pending.TotalSteps.ToString(CultureInfo.InvariantCulture), pending.Request.Kind.ToString()) : "";
+        ? GitText.GitFlowPendingLabel(pending.Request.Kind.ToString(), pending.Request.Name, pending.CompletedSteps.ToString(CultureInfo.InvariantCulture), pending.TotalSteps.ToString(CultureInfo.InvariantCulture)) : "";
 
     public Task<GitResult<IReadOnlyList<GitLfsLock>>> ReadLfsLocksAsync(string? remote, CancellationToken cancellationToken = default) =>
         ReadSpecialistAsync((repository, token) => _client.ReadLfsLocksAsync(repository, remote, token), cancellationToken);

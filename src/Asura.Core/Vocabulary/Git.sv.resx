@@ -22,7 +22,7 @@
     <value>{kind, select, Merge {Avbryt sammanfogning?} Rebase {Avbryt rebase?} CherryPick {Avbryt cherry-pick?} Revert {Avbryt återkallning?} Bisect {Avbryt bisect?} other {Avbryt åtgärd?}}</value>
   </data>
   <data name="ActivityFailureOutcome" xml:space="preserve">
-    <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
+    <value>{code, select, Unsupported {Stöds inte här} GitUnavailable {Git är inte tillgängligt} NotARepository {Inte ett Git-arkiv} CommandFailed {Git rapporterade ett fel} InvalidResponse {Oläsbara utdata från Git} ConnectionFailed {Kunde inte ansluta} TimedOut {Tidsgränsen överskreds} Cancelled {Avbröts} OwnershipUntrusted {Arkivets ägare är inte betrodd} CredentialStorageFailed {Inloggningsuppgifterna sparades inte} AuthenticationRequired {Inloggning krävs} other {Misslyckades}}</value>
   </data>
   <data name="ActivityLogEmpty" xml:space="preserve">
     <value>Inga åtgärder i den här panelen än.</value>
@@ -1044,7 +1044,7 @@ Filobjekt, stadium 3: {fileObject}</value>
     <value>Namn / version</value>
   </data>
   <data name="GitFlowPendingLabel" xml:space="preserve">
-    <value>{kind, select, Feature {Git Flow-slutförande · Feature {name} · {completed}/{total} steg slutförda} Release {Git Flow-slutförande · Release {name} · {completed}/{total} steg slutförda} Hotfix {Git Flow-slutförande · Hotfix {name} · {completed}/{total} steg slutförda} other {Git Flow-slutförande · {identifier} {name} · {completed}/{total} steg slutförda}}</value>
+    <value>{kind, select, Feature {Git Flow-slutförande · feature-grenen ”{name}” · {completed}/{total} steg slutförda} Release {Git Flow-slutförande · release-grenen ”{name}” · {completed}/{total} steg slutförda} Hotfix {Git Flow-slutförande · hotfix-grenen ”{name}” · {completed}/{total} steg slutförda} other {Git Flow-slutförande · grenen ”{name}” · {completed}/{total} steg slutförda}}</value>
   </data>
   <data name="GitFlowPendingReadFailed" xml:space="preserve">
     <value>Det gick inte att läsa Git Flow-slutförandet</value>
@@ -1641,7 +1641,7 @@ Fjärrarkiv: {remote}</value>
     <value>Öppna arkiv</value>
   </data>
   <data name="OperationInProgress" xml:space="preserve">
-    <value>{kind, select, Normal {Normal pågår · {files}} Merge {Merge pågår · {files}} Rebase {Rebase pågår · {files}} CherryPick {CherryPick pågår · {files}} Revert {Revert pågår · {files}} other {Bisect pågår · {files}}}</value>
+    <value>{kind, select, Normal {Åtgärd pågår · {files}} Merge {Sammanfogning pågår · {files}} Rebase {Rebase pågår · {files}} CherryPick {Cherry-pick pågår · {files}} Revert {Återkallning pågår · {files}} other {Bisect pågår · {files}}}</value>
   </data>
   <data name="OutputGitOperationOutputName" xml:space="preserve">
     <value>Utdata från Git-åtgärd</value>

@@ -277,7 +277,7 @@
     <value>Nhà cung cấp đã chọn không hỗ trợ hình ảnh. Hãy chọn nhà cung cấp có hỗ trợ hình ảnh.</value>
   </data>
   <data name="AttachmentStorageFull" xml:space="preserve">
-    <value>Các cuộc hội thoại agent của không gian làm việc này đã dùng hết 1 GiB dung lượng lưu trữ tệp đính kèm. Hãy xóa các cuộc hội thoại cũ trong lịch sử hội thoại, rồi đính kèm lại tệp.</value>
+    <value>Các cuộc trò chuyện agent của không gian làm việc này đã dùng hết 1 GiB dung lượng lưu trữ tệp đính kèm. Hãy xóa các cuộc trò chuyện cũ trong lịch sử trò chuyện, rồi đính kèm lại tệp.</value>
   </data>
   <data name="AttachmentTooLarge" xml:space="preserve">
     <value>Mỗi tệp đính kèm không thể lớn hơn 50 MiB.</value>
@@ -298,7 +298,7 @@
     <value>Các hành động đã ghi nhận vừa thay đổi. Hãy làm mới để xem thông tin mới nhất.</value>
   </data>
   <data name="AuditEmpty" xml:space="preserve">
-    <value>Chưa có hành động nào được ghi nhận trong cuộc hội thoại này.</value>
+    <value>Chưa có hành động nào được ghi nhận trong cuộc trò chuyện này.</value>
   </data>
   <data name="AuditEntryCount" xml:space="preserve">
     <value>{count, plural, =0 {Không có hành động nào} other {# mục}}</value>
@@ -310,10 +310,10 @@
     <value>Mã lỗi</value>
   </data>
   <data name="AuditExpandToLoad" xml:space="preserve">
-    <value>Mở rộng để tải các hành động đã ghi nhận cho cuộc hội thoại này.</value>
+    <value>Mở rộng để tải các hành động đã ghi nhận cho cuộc trò chuyện này.</value>
   </data>
   <data name="AuditExpanderHelp" xml:space="preserve">
-    <value>Hiển thị các hành động đã ghi nhận cho cuộc hội thoại này</value>
+    <value>Hiển thị các hành động đã ghi nhận cho cuộc trò chuyện này</value>
   </data>
   <data name="AuditExpanderName" xml:space="preserve">
     <value>Xem lại hoạt động của AI agent</value>
@@ -412,7 +412,7 @@
     <value>Hành động này lặp lại một hành động đã hoàn tất trước đó</value>
   </data>
   <data name="AuthorizationErrorApprovalActorMismatch" xml:space="preserve">
-    <value>Phản hồi đến từ bên ngoài cuộc hội thoại này</value>
+    <value>Phản hồi đến từ bên ngoài cuộc trò chuyện này</value>
   </data>
   <data name="AuthorizationErrorApprovalDenied" xml:space="preserve">
     <value>Bạn đã từ chối hành động này</value>
@@ -454,19 +454,19 @@
     <value>Quyền của agent không cho phép hành động này</value>
   </data>
   <data name="AuthorizationErrorRunActorMismatch" xml:space="preserve">
-    <value>Yêu cầu đến từ một cuộc hội thoại khác</value>
+    <value>Yêu cầu đến từ một cuộc trò chuyện khác</value>
   </data>
   <data name="AuthorizationErrorRunAlreadyRegistered" xml:space="preserve">
-    <value>Cuộc hội thoại đã được bắt đầu hai lần</value>
+    <value>Cuộc trò chuyện đã được bắt đầu hai lần</value>
   </data>
   <data name="AuthorizationErrorRunCancelled" xml:space="preserve">
-    <value>Cuộc hội thoại đã bị dừng</value>
+    <value>Cuộc trò chuyện đã bị dừng</value>
   </data>
   <data name="AuthorizationErrorRunNotFound" xml:space="preserve">
-    <value>Cuộc hội thoại đã kết thúc</value>
+    <value>Cuộc trò chuyện đã kết thúc</value>
   </data>
   <data name="AuthorizationErrorRunSuspended" xml:space="preserve">
-    <value>Cuộc hội thoại đã bị tạm dừng</value>
+    <value>Cuộc trò chuyện đã bị tạm dừng</value>
   </data>
   <data name="AuthorizationErrorTargetOutsideRunScope" xml:space="preserve">
     <value>Mục tiêu nằm ngoài phạm vi agent được phép dùng</value>
@@ -766,7 +766,7 @@
     <value>Đóng bản xem trước hình ảnh</value>
   </data>
   <data name="CompactContextName" xml:space="preserve">
-    <value>Nén ngữ cảnh cuộc hội thoại ngay</value>
+    <value>Nén ngữ cảnh cuộc trò chuyện ngay</value>
   </data>
   <data name="CompactContextTooltip" xml:space="preserve">
     <value>Tóm tắt ngữ cảnh cũ hơn trong khi vẫn giữ lại lượt trao đổi gần nhất và lịch sử trò chuyện của bạn</value>
@@ -778,7 +778,7 @@
     <value>Bạn có thể nén sau khi agent hoàn thành lượt chạy này.</value>
   </data>
   <data name="CompactUnavailableTooShort" xml:space="preserve">
-    <value>Cuộc hội thoại chưa đủ dài để nén.</value>
+    <value>Cuộc trò chuyện chưa đủ dài để nén.</value>
   </data>
   <data name="CompactingLabel" xml:space="preserve">
     <value>Đang nén…</value>
@@ -787,7 +787,7 @@
     <value>Đã hủy quá trình nén.</value>
   </data>
   <data name="CompactionFailed" xml:space="preserve">
-    <value>Asura không thể rút gọn cuộc hội thoại. Hãy thử lại.</value>
+    <value>Asura không thể rút gọn cuộc trò chuyện. Hãy thử lại.</value>
   </data>
   <data name="CompactionSummarizing" xml:space="preserve">
     <value>Đang tóm tắt ngữ cảnh cũ hơn. Lịch sử trò chuyện của bạn vẫn khả dụng.</value>
@@ -847,22 +847,22 @@
     <value>Bị hỏng — không thể mở hoặc xuất · {updated}</value>
   </data>
   <data name="ConversationDeleteHelp" xml:space="preserve">
-    <value>Nhấn phím Delete để xóa cuộc hội thoại này.</value>
+    <value>Nhấn phím Delete để xóa cuộc trò chuyện này.</value>
   </data>
   <data name="ConversationDeleted" xml:space="preserve">
-    <value>Đã xóa cuộc hội thoại và lịch sử kiểm tra của nó.</value>
+    <value>Đã xóa cuộc trò chuyện và lịch sử kiểm tra của nó.</value>
   </data>
   <data name="ConversationFilterName" xml:space="preserve">
-    <value>Lọc các cuộc hội thoại AI đã lưu</value>
+    <value>Lọc các cuộc trò chuyện AI đã lưu</value>
   </data>
   <data name="ConversationFilterWatermark" xml:space="preserve">
-    <value>Lọc cuộc hội thoại</value>
+    <value>Lọc cuộc trò chuyện</value>
   </data>
   <data name="ConversationPartial" xml:space="preserve">
     <value>Siêu dữ liệu một phần · {updated}</value>
   </data>
   <data name="ConversationProviderDisabled" xml:space="preserve">
-    <value>Nhà cung cấp của cuộc hội thoại này không còn được bật nữa. Hãy chọn nhà cung cấp khác để tiếp tục.</value>
+    <value>Nhà cung cấp của cuộc trò chuyện này không còn được bật nữa. Hãy chọn nhà cung cấp khác để tiếp tục.</value>
   </data>
   <data name="ConversationTemporarilyUnavailable" xml:space="preserve">
     <value>Tạm thời không khả dụng · {updated}</value>
@@ -871,19 +871,19 @@
     <value>Không khả dụng · {updated}</value>
   </data>
   <data name="ConversationsButtonName" xml:space="preserve">
-    <value>Mở các cuộc hội thoại AI đã lưu</value>
+    <value>Mở các cuộc trò chuyện AI đã lưu</value>
   </data>
   <data name="ConversationsEmpty" xml:space="preserve">
-    <value>Chưa có cuộc hội thoại nào được lưu</value>
+    <value>Chưa có cuộc trò chuyện nào được lưu</value>
   </data>
   <data name="ConversationsNoMatches" xml:space="preserve">
-    <value>Không có cuộc hội thoại nào khớp</value>
+    <value>Không có cuộc trò chuyện nào khớp</value>
   </data>
   <data name="ConversationsTooltip" xml:space="preserve">
-    <value>Cuộc hội thoại</value>
+    <value>Cuộc trò chuyện</value>
   </data>
   <data name="CopyConversationFailed" xml:space="preserve">
-    <value>Asura không thể sao chép cuộc hội thoại. Hãy thử lại.</value>
+    <value>Asura không thể sao chép cuộc trò chuyện. Hãy thử lại.</value>
   </data>
   <data name="CopyMessageName" xml:space="preserve">
     <value>Sao chép tin nhắn này</value>
@@ -928,16 +928,16 @@
     <value>Bộ lưu trữ cấu hình AI mặc định không khả dụng.</value>
   </data>
   <data name="DeleteConversationButton" xml:space="preserve">
-    <value>Xóa cuộc hội thoại…</value>
+    <value>Xóa cuộc trò chuyện…</value>
   </data>
   <data name="DeleteConversationFailed" xml:space="preserve">
-    <value>Asura không thể xóa cuộc hội thoại đã lưu. Hãy thử lại.</value>
+    <value>Asura không thể xóa cuộc trò chuyện đã lưu. Hãy thử lại.</value>
   </data>
   <data name="DeleteConversationHelp" xml:space="preserve">
-    <value>Xóa cuộc hội thoại đã lưu cùng lượt chạy bị lỗi của nó, sau khi bạn xác nhận.</value>
+    <value>Xóa cuộc trò chuyện đã lưu cùng lượt chạy bị lỗi của nó, sau khi bạn xác nhận.</value>
   </data>
   <data name="DeleteConversationWithFailedRunName" xml:space="preserve">
-    <value>Xóa cuộc hội thoại “{title}” cùng lượt chạy bị lỗi của nó</value>
+    <value>Xóa cuộc trò chuyện “{title}” cùng lượt chạy bị lỗi của nó</value>
   </data>
   <data name="DesktopAccessAccessNotGranted" xml:space="preserve">
     <value>Chưa cấp quyền truy cập</value>
@@ -1020,6 +1020,9 @@
   <data name="FavoriteRemoveName" xml:space="preserve">
     <value>Xóa {model} khỏi các mô hình yêu thích</value>
   </data>
+  <data name="FavoriteLimitReached" xml:space="preserve">
+    <value>Bạn đã đạt giới hạn {count, number} mô hình yêu thích. Hãy xóa bớt một mô hình rồi thử lại.</value>
+  </data>
   <data name="FavoriteSaveFailed" xml:space="preserve">
     <value>Asura không thể lưu mô hình yêu thích. Hãy thử lại.</value>
   </data>
@@ -1030,10 +1033,10 @@
     <value>Các công cụ tệp chỉ có thể truy cập thư mục đang mở trong bảng Tệp đã chọn.</value>
   </data>
   <data name="ForkConversationName" xml:space="preserve">
-    <value>Rẽ nhánh cuộc hội thoại từ tin nhắn này</value>
+    <value>Rẽ nhánh cuộc trò chuyện từ tin nhắn này</value>
   </data>
   <data name="ForkConversationTooltip" xml:space="preserve">
-    <value>Rẽ nhánh cuộc hội thoại tại đây</value>
+    <value>Rẽ nhánh cuộc trò chuyện tại đây</value>
   </data>
   <data name="HideRevealedContentName" xml:space="preserve">
     <value>Ẩn nội dung đã hiển thị</value>
@@ -1093,7 +1096,7 @@
     <value>{runs, plural, other {# lượt chạy}} · {days, plural, other {# ngày}}</value>
   </data>
   <data name="HistoryRetentionEffect" xml:space="preserve">
-    <value>Áp dụng cài đặt này sẽ xóa ngay các cuộc hội thoại đã lưu cũ hơn ngoài giới hạn {runs, plural, other {# lượt chạy}} hoặc {days, plural, other {# ngày}}. Lượt chạy đang hoạt động hiện tại được bảo vệ.</value>
+    <value>Áp dụng cài đặt này sẽ xóa ngay các cuộc trò chuyện đã lưu cũ hơn ngoài giới hạn {runs, plural, other {# lượt chạy}} hoặc {days, plural, other {# ngày}}. Lượt chạy đang hoạt động hiện tại được bảo vệ.</value>
   </data>
   <data name="HistoryRetentionExtended" xml:space="preserve">
     <value>Mở rộng</value>

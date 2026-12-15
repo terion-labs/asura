@@ -19,8 +19,8 @@ public static partial class GitText
     /// <summary>{kind, select, Merge {Abort Merge?} Rebase {Abort Rebase?} CherryPick {Abort Cherry-Pick?} Revert {Abort Revert?} Bisect {Abort Bisect?} other {Abort Operation?}}</summary>
     public static string AbortOperationHeading(string kind) => Catalog.Format(nameof(AbortOperationHeading), MessageArgument.Of(kind));
 
-    /// <summary>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</summary>
-    public static string ActivityFailureOutcome(string code, string identifier) => Catalog.Format(nameof(ActivityFailureOutcome), MessageArgument.Of(code), MessageArgument.Of(identifier));
+    /// <summary>{code, select, Unsupported {Not supported here} GitUnavailable {Git not available} NotARepository {Not a Git repository} CommandFailed {Git reported an error} InvalidResponse {Unreadable Git output} ConnectionFailed {Couldn't connect} TimedOut {Timed out} Cancelled {Canceled} OwnershipUntrusted {Repository owner not trusted} CredentialStorageFailed {Credentials not saved} AuthenticationRequired {Sign-in required} other {Failed}}</summary>
+    public static string ActivityFailureOutcome(string code) => Catalog.Format(nameof(ActivityFailureOutcome), MessageArgument.Of(code));
 
     /// <summary>No operations in this panel yet.</summary>
     public static string ActivityLogEmpty => Catalog.Get(nameof(ActivityLogEmpty));
@@ -1045,8 +1045,8 @@ public static partial class GitText
     /// <summary>Name / version</summary>
     public static string GitFlowNameField => Catalog.Get(nameof(GitFlowNameField));
 
-    /// <summary>{kind, select, Feature {Git Flow finish · Feature {name} · {completed}/{total} steps complete} Release {Git Flow finish · Release {name} · {completed}/{total} steps complete} Hotfix {Git Flow finish · Hotfix {name} · {completed}/{total} steps complete} other {Git Flow finish · {identifier} {name} · {completed}/{total} steps complete}}</summary>
-    public static string GitFlowPendingLabel(string kind, string name, string completed, string total, string identifier) => Catalog.Format(nameof(GitFlowPendingLabel), MessageArgument.Of(kind), MessageArgument.Of(name), MessageArgument.Of(completed), MessageArgument.Of(total), MessageArgument.Of(identifier));
+    /// <summary>{kind, select, Feature {Git Flow finish · feature “{name}” · {completed}/{total} steps complete} Release {Git Flow finish · release “{name}” · {completed}/{total} steps complete} Hotfix {Git Flow finish · hotfix “{name}” · {completed}/{total} steps complete} other {Git Flow finish · branch “{name}” · {completed}/{total} steps complete}}</summary>
+    public static string GitFlowPendingLabel(string kind, string name, string completed, string total) => Catalog.Format(nameof(GitFlowPendingLabel), MessageArgument.Of(kind), MessageArgument.Of(name), MessageArgument.Of(completed), MessageArgument.Of(total));
 
     /// <summary>Couldn't read the Git Flow finish</summary>
     public static string GitFlowPendingReadFailed => Catalog.Get(nameof(GitFlowPendingReadFailed));
@@ -1646,7 +1646,7 @@ public static partial class GitText
     /// <summary>Open Repository</summary>
     public static string OpenRepositoryPickerTitle => Catalog.Get(nameof(OpenRepositoryPickerTitle));
 
-    /// <summary>{kind, select, Normal {Normal in progress · {files}} Merge {Merge in progress · {files}} Rebase {Rebase in progress · {files}} CherryPick {CherryPick in progress · {files}} Revert {Revert in progress · {files}} other {Bisect in progress · {files}}}</summary>
+    /// <summary>{kind, select, Normal {Normal in progress · {files}} Merge {Merge in progress · {files}} Rebase {Rebase in progress · {files}} CherryPick {Cherry-pick in progress · {files}} Revert {Revert in progress · {files}} other {Bisect in progress · {files}}}</summary>
     public static string OperationInProgress(string kind, string files) => Catalog.Format(nameof(OperationInProgress), MessageArgument.Of(kind), MessageArgument.Of(files));
 
     /// <summary>Git operation output</summary>

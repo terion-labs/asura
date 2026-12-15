@@ -1177,7 +1177,7 @@
     <value>Текущая конфиденциальность истории сеансов</value>
   </data>
   <data name="DataExportSupportInformationWithoutDescription" xml:space="preserve">
-    <value>Экспорт диагностической информации без содержимого терминала, команд, учётных данных и переменных окружения.</value>
+    <value>Экспорт диагностической информации без содержимого терминала, команд, учётных данных и переменных среды.</value>
   </data>
   <data name="DataGettingStartedLocalPrivacyLabel" xml:space="preserve">
     <value>Начало работы и локальная конфиденциальность</value>
@@ -1330,7 +1330,7 @@
     <value>Состояние экспорта диагностики: {message}</value>
   </data>
   <data name="DiagnosticsTerminalContentsCommandsCredentialsFootnote" xml:space="preserve">
-    <value>Содержимое терминала, команды, учётные данные, значения переменных окружения и другие секреты никогда не добавляются в архив.</value>
+    <value>Содержимое терминала, команды, учётные данные, значения переменных среды и другие секреты никогда не добавляются в архив.</value>
   </data>
   <data name="DiagnosticsTooLarge" xml:space="preserve">
     <value>Размер выбранных диагностических данных превышает допустимый предел для безопасного экспорта.</value>
@@ -1809,6 +1809,51 @@
   <data name="RestartNote" xml:space="preserve">
     <value>Изменения языка и региона вступят в силу после перезапуска Asura.</value>
   </data>
+  <data name="SearchKeywordsAbout" xml:space="preserve">
+    <value>о программе версия обновление обновления лицензия лицензии благодарности</value>
+  </data>
+  <data name="SearchKeywordsAgent" xml:space="preserve">
+    <value>ии агент модель провайдер промпт сервер инструменты разрешения автоматизация</value>
+  </data>
+  <data name="SearchKeywordsAppearance" xml:space="preserve">
+    <value>тема тёмная темная светлая цвет акцент шрифт размер текста масштаб прозрачность контраст вкладки боковая панель</value>
+  </data>
+  <data name="SearchKeywordsBrowser" xml:space="preserve">
+    <value>браузер веб профиль куки аутентификация приватный</value>
+  </data>
+  <data name="SearchKeywordsConnections" xml:space="preserve">
+    <value>подключение хост сервер локальный кластер база данных учётные данные</value>
+  </data>
+  <data name="SearchKeywordsDiagnostics" xml:space="preserve">
+    <value>данные диагностика экспорт поддержка восстановление хранилище журналы логи</value>
+  </data>
+  <data name="SearchKeywordsFiles" xml:space="preserve">
+    <value>файл файлы передача загрузка скачать предпросмотр кэш удалённый</value>
+  </data>
+  <data name="SearchKeywordsGit" xml:space="preserve">
+    <value>коммит заголовок орфография словарь различия пробелы команды</value>
+  </data>
+  <data name="SearchKeywordsKeybindings" xml:space="preserve">
+    <value>сочетание клавиш горячие клавиши клавиатура клавиша префикс запись</value>
+  </data>
+  <data name="SearchKeywordsNetworking" xml:space="preserve">
+    <value>сеть прокси впн туннель маршрут маршруты подключение напрямую</value>
+  </data>
+  <data name="SearchKeywordsNotifications" xml:space="preserve">
+    <value>уведомление уведомления оповещение баннер значок разрешение</value>
+  </data>
+  <data name="SearchKeywordsQuickTerminal" xml:space="preserve">
+    <value>быстрый терминал горячая клавиша выпадающий экран монитор</value>
+  </data>
+  <data name="SearchKeywordsSecrets" xml:space="preserve">
+    <value>безопасность секрет секреты учётные данные пароль связка ключей шифрование блокировка история конфиденциальность</value>
+  </data>
+  <data name="SearchKeywordsTerminal" xml:space="preserve">
+    <value>терминал оболочка курсор прокрутка буфер обмена звук мультиплексор ссылки сеансы схема клавиш</value>
+  </data>
+  <data name="SearchKeywordsWorkspaces" xml:space="preserve">
+    <value>рабочее пространство сохранённый экран макет восстановление сеансы запуск изоляция контейнер импорт экспорт</value>
+  </data>
   <data name="SecretKindApiKey" xml:space="preserve">
     <value>API-ключ</value>
   </data>
@@ -2041,7 +2086,7 @@
     <value>Нет сохранённых учётных данных</value>
   </data>
   <data name="SecurityOffUnlessTurnOnDescription" xml:space="preserve">
-    <value>По умолчанию выключено. Если включено, лаунчер запоминает, что вы открывали: только названия и пути — без команд, вывода, переменных окружения и учётных данных.</value>
+    <value>По умолчанию выключено. Если включено, лаунчер запоминает, что вы открывали: только названия и пути — без команд, вывода, переменных среды и учётных данных.</value>
   </data>
   <data name="SecurityPassphraseRefused" xml:space="preserve">
     <value>Не удалось разблокировать это хранилище с помощью парольной фразы.</value>

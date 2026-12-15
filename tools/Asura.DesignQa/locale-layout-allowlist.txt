@@ -1,0 +1,31 @@
+# Places where a language has less room than English and that is accepted.
+# One per line: view, kind, the last three steps of the element's path, tab-separated.
+# Say why above each, and name the issue when the place is waiting for a fix.
+
+# The status chip in the agent panel's header shortens before it pushes the
+# header's buttons out; its tooltip has the whole status.
+AgentWorkspaceView	trimmed	Border#PART_Surface[0]/ContentPresenter[0]/TextBlock[0]
+
+# The address bar shows a URL, which is data: it ends in an ellipsis at rest
+# and is whole and editable when the field has focus.
+BrowserRuntimePanelView	trimmed	Grid[0]/Border[0]/TextBlock#AddressDisplay[0]
+
+# In the narrowest Files panel the Size and Modified headings give way to the
+# name column, which is the one a person reads; each heading's tooltip has
+# the whole word, and the columns are theirs to widen.
+FileRuntimePanelView	trimmed	ContentPresenter#PART_ContentPresenter[0]/Grid[0]/TextBlock[0]
+
+# A resource's name is data and shortens in the middle when a language's
+# longer column headings take more of the table.
+KubernetesRuntimePanelView	trimmed	Grid#PART_CellRoot[0]/ContentPresenter[0]/TextBlock[0]
+
+# At 250% in the smallest window a pop-up's value can be wider than the page:
+# the pop-up is already under its label at the row's whole width, so the value
+# ends in an ellipsis there and is whole in the menu it opens.
+AppearanceSettingsPageView	trimmed	ContentControl#ContentPresenter[0]/ContentPresenter#PART_ContentPresenter[0]/TextBlock[0]
+
+# The Appearance preview is a miniature in a frame of a set height. At 250%
+# the frame shows only its corner and the sample buttons are outside it, in
+# English too ("New Tab" overflows, "Cancel" is cut); a language only changes
+# which of the two each label is counted as. asura-zltv.
+AppearanceSettingsPageView	overflow	WrapPanel[0]/Border[1]/TextBlock[0]

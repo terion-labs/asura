@@ -59,6 +59,13 @@ internal static class Program
 
     public static bool IsWebsiteExport { get; private set; }
 
+    /// <summary>
+    /// Whether text is drawn in SF Pro, the face the app gets from macOS, and
+    /// not in Skia's own default. Text is measured in the face it is drawn in,
+    /// so a check of what fits needs the real one.
+    /// </summary>
+    public static bool UsesProductFont { get; private set; }
+
     public static bool IsTerminalFontVerification { get; private set; }
 
     public static DesignQaBaselineMode BaselineMode { get; private set; }
@@ -128,7 +135,7 @@ internal static class Program
         // both cultures are en-US unless --culture asks for another
         // language, such as the pseudo-language (--culture qps-Ploc), whose
         // text then shows what is not in the vocabulary and what clips.
-        args = ApplyCulture(args);
+        args = ApplyLeadingOptions(args);
 
         if (args is ["--compare", var sourcePath, var implementationPath, var outputPath])
         {
@@ -200,13 +207,29 @@ internal static class Program
         BuildAvaloniaApp().StartWithClassicDesktopLifetime(args, ShutdownMode.OnExplicitShutdown);
     }
 
-    private static string[] ApplyCulture(string[] args)
+    /// <summary>
+    /// Reads the options that may come before a mode or an output directory:
+    /// <c>--culture &lt;name&gt;</c> and <c>--product-font</c>, in either order.
+    /// </summary>
+    private static string[] ApplyLeadingOptions(string[] args)
     {
         var language = System.Globalization.CultureInfo.GetCultureInfo("en-US");
-        if (args is ["--culture", var name, .. var rest])
+        while (true)
         {
-            language = System.Globalization.CultureInfo.GetCultureInfo(name);
-            args = rest;
+            if (args is ["--culture", var name, .. var afterCulture])
+            {
+                language = System.Globalization.CultureInfo.GetCultureInfo(name);
+                args = afterCulture;
+            }
+            else if (args is ["--product-font", .. var afterFont])
+            {
+                UsesProductFont = true;
+                args = afterFont;
+            }
+            else
+            {
+                break;
+            }
         }
 
         // Formats stay en-US for a language without a region of its own.
@@ -265,7 +288,7 @@ internal static class Program
             {
                 UseHeadlessDrawing = false,
             });
-        if (IsWebsiteExport)
+        if (IsWebsiteExport || UsesProductFont)
         {
             // Website artwork must show the face the real app gets from macOS.
             // The headless platform cannot ask the host for it, so the export
@@ -2577,13 +2600,25 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
             Height = 820,
             CanResize = false,
             ShowInTaskbar = false,
-            Content = new Border
+            // Hosted as the main window hosts it for an empty tab: in a
+            // scroller, so the tiles a narrow window stands in five rows can
+            // be reached. Without one this capture cut the last row off, in
+            // English too, and reported a fault the app does not have.
+            Content = new SurfaceCard
             {
-                Classes = { "FloatingSidebar" },
-                Padding = new Thickness(16),
-                Child = new Asura.App.Views.Components.LauncherView
+                Tone = SurfaceTone.Panel,
+                Padding = new Thickness(0),
+                ClipsContent = true,
+                Content = new ScrollViewer
                 {
-                    DataContext = CreateViewModel(),
+                    HorizontalScrollBarVisibility = Avalonia.Controls.Primitives.ScrollBarVisibility.Disabled,
+                    VerticalScrollBarVisibility = Avalonia.Controls.Primitives.ScrollBarVisibility.Auto,
+                    Content = new Asura.App.Views.Components.LauncherView
+                    {
+                        Margin = new Thickness(24),
+                        ShowCloseAction = false,
+                        DataContext = CreateViewModel(),
+                    },
                 },
             },
         }, null),
@@ -3861,10 +3896,23 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
                         + $"(editor {dialog.Bounds.Width:0} wide in a {grid.Bounds.Width:0}-point grid).");
                 }
 
+                // The narrow editor is sized for the English titles. Shorter
+                // ones, as Korean's are, fit on one line there, and then one
+                // line with neither title cut is the design.
+                var onOneLine = Math.Abs(applyAt.Y - cancelAt.Y) <= 1;
+                var uncut = apply.Bounds.Width >= apply.DesiredSize.Width - 1
+                    && cancel.Bounds.Width >= cancel.DesiredSize.Width - 1
+                    && cancelAt.X >= -1
+                    && cancelAt.X + cancel.Bounds.Width <= applyAt.X + 1;
+                var english = string.Equals(
+                    System.Globalization.CultureInfo.CurrentUICulture.TwoLetterISOLanguageName,
+                    "en",
+                    StringComparison.Ordinal);
                 var laidOutAsDesigned = stacked
-                    ? applyAt.Y < cancelAt.Y - 1
-                        && Math.Abs(apply.Bounds.Width - cancel.Bounds.Width) <= 1
-                    : Math.Abs(applyAt.Y - cancelAt.Y) <= 1;
+                    ? (applyAt.Y < cancelAt.Y - 1
+                            && Math.Abs(apply.Bounds.Width - cancel.Bounds.Width) <= 1)
+                        || (!english && onOneLine && uncut)
+                    : onOneLine;
                 if (!laidOutAsDesigned)
                 {
                     throw new InvalidOperationException(
@@ -4775,6 +4823,7 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
         var width = (int)Math.Ceiling(Math.Max(captureTarget.Bounds.Width, 1)) * scale;
         var height = (int)Math.Ceiling(Math.Max(captureTarget.Bounds.Height, 1)) * scale;
         var path = Path.Combine(Program.OutputDirectory, $"{name}.png");
+        QaLayoutAudit.Record(name, captureTarget);
         using var bitmap = new RenderTargetBitmap(
             new PixelSize(width, height),
             new Vector(96 * scale, 96 * scale));
@@ -4879,7 +4928,12 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
                     Console.Error.WriteLine($"  {name}: {error.GetType().Name}: {error.Message}");
                 }
             }
-            else if (Program.BaselineMode != DesignQaBaselineMode.None)
+            else
+            {
+                QaLayoutAudit.Write(Program.OutputDirectory);
+            }
+
+            if (failures.Count == 0 && Program.BaselineMode != DesignQaBaselineMode.None)
             {
                 DesignQaBaseline.Process(
                     Program.BaselineMode,
@@ -5204,6 +5258,7 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
             dialog.UpdateLayout();
             await Task.Delay(120);
             FreezeNondeterministicPresentation(dialog);
+            QaLayoutAudit.Record(route.Name, dialog);
             if (Program.IsWebsiteExport)
             {
                 WebsiteScreenshotExport.WriteDialogFrame(window, dialog, path);
@@ -5242,6 +5297,7 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
             return;
         }
 
+        QaLayoutAudit.Record(route.Name, captureRoot);
         var bitmapSize = new PixelSize(captureWidth, captureHeight);
         var bitmapDpi = new Vector(96, 96);
         using (var bitmap = new RenderTargetBitmap(bitmapSize, bitmapDpi))

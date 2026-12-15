@@ -22,7 +22,7 @@
     <value>{kind, select, Merge {Abortar merge?} Rebase {Abortar rebase?} CherryPick {Abortar cherry-pick?} Revert {Abortar revert?} Bisect {Abortar bisect?} other {Abortar operação?}}</value>
   </data>
   <data name="ActivityFailureOutcome" xml:space="preserve">
-    <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
+    <value>{code, select, Unsupported {Não compatível aqui} GitUnavailable {Git indisponível} NotARepository {Não é um repositório Git} CommandFailed {O Git relatou um erro} InvalidResponse {Saída do Git ilegível} ConnectionFailed {Não foi possível conectar} TimedOut {Tempo esgotado} Cancelled {Cancelado} OwnershipUntrusted {Proprietário do repositório não confiável} CredentialStorageFailed {Credenciais não salvas} AuthenticationRequired {Login necessário} other {Falha}}</value>
   </data>
   <data name="ActivityLogEmpty" xml:space="preserve">
     <value>Ainda não há operações neste painel.</value>
@@ -1044,7 +1044,7 @@ Objeto de arquivo, estágio 3: {fileObject}</value>
     <value>Nome / versão</value>
   </data>
   <data name="GitFlowPendingLabel" xml:space="preserve">
-    <value>{kind, select, Feature {Finalização do Git Flow · Feature {name} · {completed}/{total} etapas concluídas} Release {Finalização do Git Flow · Release {name} · {completed}/{total} etapas concluídas} Hotfix {Finalização do Git Flow · Hotfix {name} · {completed}/{total} etapas concluídas} other {Finalização do Git Flow · {identifier} {name} · {completed}/{total} etapas concluídas}}</value>
+    <value>{kind, select, Feature {Finalização do Git Flow · feature “{name}” · {completed}/{total} etapas concluídas} Release {Finalização do Git Flow · release “{name}” · {completed}/{total} etapas concluídas} Hotfix {Finalização do Git Flow · hotfix “{name}” · {completed}/{total} etapas concluídas} other {Finalização do Git Flow · branch “{name}” · {completed}/{total} etapas concluídas}}</value>
   </data>
   <data name="GitFlowPendingReadFailed" xml:space="preserve">
     <value>Não foi possível ler a finalização do Git Flow</value>
@@ -1639,7 +1639,7 @@ O Git Flow para em caso de falha. Resolva e continue um merge ativo antes de ret
     <value>Abrir repositório</value>
   </data>
   <data name="OperationInProgress" xml:space="preserve">
-    <value>{kind, select, Normal {Normal em andamento · {files}} Merge {Merge em andamento · {files}} Rebase {Rebase em andamento · {files}} CherryPick {CherryPick em andamento · {files}} Revert {Revert em andamento · {files}} other {Bisect em andamento · {files}}}</value>
+    <value>{kind, select, Normal {Operação em andamento · {files}} Merge {Merge em andamento · {files}} Rebase {Rebase em andamento · {files}} CherryPick {Cherry-pick em andamento · {files}} Revert {Revert em andamento · {files}} other {Bisect em andamento · {files}}}</value>
   </data>
   <data name="OutputGitOperationOutputName" xml:space="preserve">
     <value>Saída da operação do Git</value>

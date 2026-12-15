@@ -216,7 +216,15 @@
                     Content="{x:Static v:ConnectionsText.KeepAliveCheckBox}"
                     IsChecked="{Binding KeepAliveEnabled}" />
                 <StackPanel Margin="{controls:Inset Left=Xl}" Spacing="{DynamicResource ShellSpaceSm}" IsEnabled="{Binding KeepAliveEnabled}">
-                  <Grid ColumnDefinitions="140,140" ColumnSpacing="{DynamicResource ShellSpaceSm}" HorizontalAlignment="Left">
+                  <!-- 140 is each number's floor, not its width: a label longer
+                       than that ("Интервал (в секундах)", "Max antal
+                       misslyckanden") widens its column instead of ending in
+                       an ellipsis. -->
+                  <Grid ColumnSpacing="{DynamicResource ShellSpaceSm}" HorizontalAlignment="Left">
+                    <Grid.ColumnDefinitions>
+                      <ColumnDefinition Width="Auto" MinWidth="140" />
+                      <ColumnDefinition Width="Auto" MinWidth="140" />
+                    </Grid.ColumnDefinitions>
                     <controls:LabeledField Label="{x:Static v:ConnectionsText.KeepAliveIntervalLabel}"><NumericUpDown Minimum="1" Maximum="86400" Value="{Binding KeepAliveSeconds}" /></controls:LabeledField>
                     <controls:LabeledField Grid.Column="1" Label="{x:Static v:ConnectionsText.KeepAliveMaxFailuresLabel}"><NumericUpDown Minimum="1" Maximum="100" Value="{Binding KeepAliveFailures}" /></controls:LabeledField>
                   </Grid>

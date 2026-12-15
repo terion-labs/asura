@@ -22,7 +22,7 @@
     <value>{kind, select, Merge {Hủy merge?} Rebase {Hủy rebase?} CherryPick {Hủy cherry-pick?} Revert {Hủy revert?} Bisect {Hủy bisect?} other {Hủy thao tác?}}</value>
   </data>
   <data name="ActivityFailureOutcome" xml:space="preserve">
-    <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
+    <value>{code, select, Unsupported {Không được hỗ trợ ở đây} GitUnavailable {Không có Git} NotARepository {Không phải kho lưu trữ Git} CommandFailed {Git báo lỗi} InvalidResponse {Không đọc được đầu ra của Git} ConnectionFailed {Không thể kết nối} TimedOut {Hết thời gian chờ} Cancelled {Đã hủy} OwnershipUntrusted {Chủ sở hữu kho lưu trữ không được tin cậy} CredentialStorageFailed {Chưa lưu thông tin xác thực} AuthenticationRequired {Cần đăng nhập} other {Thất bại}}</value>
   </data>
   <data name="ActivityLogEmpty" xml:space="preserve">
     <value>Chưa có thao tác nào trong bảng này.</value>
@@ -1044,7 +1044,7 @@
     <value>Tên / phiên bản</value>
   </data>
   <data name="GitFlowPendingLabel" xml:space="preserve">
-    <value>{kind, select, Feature {Hoàn tất Git Flow · Feature {name} · đã xong {completed}/{total} bước} Release {Hoàn tất Git Flow · Release {name} · đã xong {completed}/{total} bước} Hotfix {Hoàn tất Git Flow · Hotfix {name} · đã xong {completed}/{total} bước} other {Hoàn tất Git Flow · {identifier} {name} · đã xong {completed}/{total} bước}}</value>
+    <value>{kind, select, Feature {Hoàn tất Git Flow · nhánh feature “{name}” · đã xong {completed}/{total} bước} Release {Hoàn tất Git Flow · nhánh release “{name}” · đã xong {completed}/{total} bước} Hotfix {Hoàn tất Git Flow · nhánh hotfix “{name}” · đã xong {completed}/{total} bước} other {Hoàn tất Git Flow · nhánh “{name}” · đã xong {completed}/{total} bước}}</value>
   </data>
   <data name="GitFlowPendingReadFailed" xml:space="preserve">
     <value>Không thể đọc thao tác hoàn tất Git Flow</value>
@@ -1641,7 +1641,7 @@ Remote: {remote}</value>
     <value>Mở kho lưu trữ</value>
   </data>
   <data name="OperationInProgress" xml:space="preserve">
-    <value>{kind, select, Normal {Đang tiến hành Normal · {files}} Merge {Đang tiến hành Merge · {files}} Rebase {Đang tiến hành Rebase · {files}} CherryPick {Đang tiến hành CherryPick · {files}} Revert {Đang tiến hành Revert · {files}} other {Đang tiến hành Bisect · {files}}}</value>
+    <value>{kind, select, Normal {Đang tiến hành thao tác · {files}} Merge {Đang tiến hành merge · {files}} Rebase {Đang tiến hành rebase · {files}} CherryPick {Đang tiến hành cherry-pick · {files}} Revert {Đang tiến hành revert · {files}} other {Đang tiến hành bisect · {files}}}</value>
   </data>
   <data name="OutputGitOperationOutputName" xml:space="preserve">
     <value>Kết quả thao tác Git</value>

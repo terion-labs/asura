@@ -472,7 +472,7 @@
     <value>Kolor</value>
   </data>
   <data name="EditorCompactionModelAccessibleName" xml:space="preserve">
-    <value>Model kompresji konwersacji przestrzeni roboczej</value>
+    <value>Model kompresji rozmów przestrzeni roboczej</value>
   </data>
   <data name="EditorCompactionModelLabel" xml:space="preserve">
     <value>Model kompresji</value>
@@ -871,7 +871,7 @@
     <value>Tylko ta przestrzeń robocza</value>
   </data>
   <data name="EditorTitleModelAccessibleName" xml:space="preserve">
-    <value>Model tytułów konwersacji przestrzeni roboczej</value>
+    <value>Model tytułów rozmów przestrzeni roboczej</value>
   </data>
   <data name="EditorTitleModelLabel" xml:space="preserve">
     <value>Model tytułów</value>
@@ -1122,110 +1122,218 @@
   <data name="IconArchive" xml:space="preserve">
     <value>Archiwum</value>
   </data>
+  <data name="IconArchiveKeywords" xml:space="preserve">
+    <value>zimne przechowywanie wycofane</value>
+  </data>
   <data name="IconBeaker" xml:space="preserve">
     <value>Eksperymenty</value>
+  </data>
+  <data name="IconBeakerKeywords" xml:space="preserve">
+    <value>laboratorium test eksperyment</value>
   </data>
   <data name="IconBook" xml:space="preserve">
     <value>Dokumentacja</value>
   </data>
+  <data name="IconBookKeywords" xml:space="preserve">
+    <value>dokumentacja notatki odniesienie</value>
+  </data>
   <data name="IconBookmark" xml:space="preserve">
     <value>Zapisane</value>
+  </data>
+  <data name="IconBookmarkKeywords" xml:space="preserve">
+    <value>przypięte zachowaj</value>
   </data>
   <data name="IconBot" xml:space="preserve">
     <value>Agent</value>
   </data>
+  <data name="IconBotKeywords" xml:space="preserve">
+    <value>si asystent automatyzacja</value>
+  </data>
   <data name="IconBox" xml:space="preserve">
     <value>Kontenery</value>
+  </data>
+  <data name="IconBoxKeywords" xml:space="preserve">
+    <value>obraz pakiet kontener</value>
   </data>
   <data name="IconBranch" xml:space="preserve">
     <value>Gałąź</value>
   </data>
+  <data name="IconBranchKeywords" xml:space="preserve">
+    <value>kontrola wersji gałąź</value>
+  </data>
   <data name="IconBug" xml:space="preserve">
     <value>Debugowanie</value>
+  </data>
+  <data name="IconBugKeywords" xml:space="preserve">
+    <value>błąd usterka problem</value>
   </data>
   <data name="IconBuilding" xml:space="preserve">
     <value>Organizacja</value>
   </data>
+  <data name="IconBuildingKeywords" xml:space="preserve">
+    <value>firma biuro zespół</value>
+  </data>
   <data name="IconCalendar" xml:space="preserve">
     <value>Harmonogram</value>
+  </data>
+  <data name="IconCalendarKeywords" xml:space="preserve">
+    <value>data plan harmonogram</value>
   </data>
   <data name="IconCloud" xml:space="preserve">
     <value>Chmura</value>
   </data>
+  <data name="IconCloudKeywords" xml:space="preserve">
+    <value>chmura zdalny hostowany</value>
+  </data>
   <data name="IconCode" xml:space="preserve">
     <value>Kod</value>
+  </data>
+  <data name="IconCodeKeywords" xml:space="preserve">
+    <value>programowanie kod źródłowy repozytorium</value>
   </data>
   <data name="IconDatabase" xml:space="preserve">
     <value>Baza danych</value>
   </data>
+  <data name="IconDatabaseKeywords" xml:space="preserve">
+    <value>baza danych magazyn</value>
+  </data>
   <data name="IconDesktop" xml:space="preserve">
     <value>Lokalny</value>
+  </data>
+  <data name="IconDesktopKeywords" xml:space="preserve">
+    <value>stacja robocza komputer</value>
   </data>
   <data name="IconFire" xml:space="preserve">
     <value>Incydenty</value>
   </data>
+  <data name="IconFireKeywords" xml:space="preserve">
+    <value>pilne awaria dyżur incydent</value>
+  </data>
   <data name="IconFlag" xml:space="preserve">
     <value>Kamienie milowe</value>
+  </data>
+  <data name="IconFlagKeywords" xml:space="preserve">
+    <value>znacznik kamień milowy wydanie</value>
   </data>
   <data name="IconFlash" xml:space="preserve">
     <value>Automatyzacja</value>
   </data>
+  <data name="IconFlashKeywords" xml:space="preserve">
+    <value>szybki zadanie wyzwalacz</value>
+  </data>
   <data name="IconFolder" xml:space="preserve">
     <value>Folder</value>
+  </data>
+  <data name="IconFolderKeywords" xml:space="preserve">
+    <value>pliki katalog</value>
   </data>
   <data name="IconGauge" xml:space="preserve">
     <value>Wydajność</value>
   </data>
+  <data name="IconGaugeKeywords" xml:space="preserve">
+    <value>szybkość obciążenie wydajność</value>
+  </data>
   <data name="IconGlobe" xml:space="preserve">
     <value>Globus</value>
+  </data>
+  <data name="IconGlobeKeywords" xml:space="preserve">
+    <value>internet publiczny sieć</value>
   </data>
   <data name="IconGrid" xml:space="preserve">
     <value>Ekrany</value>
   </data>
+  <data name="IconGridKeywords" xml:space="preserve">
+    <value>układ panele siatka</value>
+  </data>
   <data name="IconHeart" xml:space="preserve">
     <value>Ulubione</value>
+  </data>
+  <data name="IconHeartKeywords" xml:space="preserve">
+    <value>polubione ulubione</value>
   </data>
   <data name="IconHome" xml:space="preserve">
     <value>Dom</value>
   </data>
+  <data name="IconHomeKeywords" xml:space="preserve">
+    <value>osobisty główny dom</value>
+  </data>
   <data name="IconKey" xml:space="preserve">
     <value>Poświadczenia</value>
+  </data>
+  <data name="IconKeyKeywords" xml:space="preserve">
+    <value>sekret sejf hasło klucz</value>
   </data>
   <data name="IconLayers" xml:space="preserve">
     <value>Stos</value>
   </data>
+  <data name="IconLayersKeywords" xml:space="preserve">
+    <value>poziomy warstwy środowisko</value>
+  </data>
   <data name="IconPeople" xml:space="preserve">
     <value>Zespół</value>
+  </data>
+  <data name="IconPeopleKeywords" xml:space="preserve">
+    <value>grupa wspólne współpracownicy</value>
   </data>
   <data name="IconPulse" xml:space="preserve">
     <value>Monitorowanie</value>
   </data>
+  <data name="IconPulseKeywords" xml:space="preserve">
+    <value>metryki kondycja monitorowanie dostępność</value>
+  </data>
   <data name="IconRocket" xml:space="preserve">
     <value>Rakieta</value>
+  </data>
+  <data name="IconRocketKeywords" xml:space="preserve">
+    <value>produkcja wydanie wdrożenie</value>
   </data>
   <data name="IconServer" xml:space="preserve">
     <value>Serwer</value>
   </data>
+  <data name="IconServerKeywords" xml:space="preserve">
+    <value>maszyna serwer</value>
+  </data>
   <data name="IconShield" xml:space="preserve">
     <value>Bezpieczeństwo</value>
+  </data>
+  <data name="IconShieldKeywords" xml:space="preserve">
+    <value>bezpieczeństwo ochrona</value>
   </data>
   <data name="IconStar" xml:space="preserve">
     <value>Gwiazdka</value>
   </data>
+  <data name="IconStarKeywords" xml:space="preserve">
+    <value>ulubione gwiazdka</value>
+  </data>
   <data name="IconStorage" xml:space="preserve">
     <value>Pamięć masowa</value>
+  </data>
+  <data name="IconStorageKeywords" xml:space="preserve">
+    <value>dysk wolumin pojemność</value>
   </data>
   <data name="IconTerminal" xml:space="preserve">
     <value>Terminal</value>
   </data>
+  <data name="IconTerminalKeywords" xml:space="preserve">
+    <value>powłoka konsola polecenie</value>
+  </data>
   <data name="IconTimer" xml:space="preserve">
     <value>Minutniki</value>
+  </data>
+  <data name="IconTimerKeywords" xml:space="preserve">
+    <value>zegar czas trwania minutnik</value>
   </data>
   <data name="IconWorkspace" xml:space="preserve">
     <value>Przestrzeń robocza</value>
   </data>
+  <data name="IconWorkspaceKeywords" xml:space="preserve">
+    <value>domyślny ogólny</value>
+  </data>
   <data name="IconWrench" xml:space="preserve">
     <value>Konserwacja</value>
+  </data>
+  <data name="IconWrenchKeywords" xml:space="preserve">
+    <value>narzędzia naprawa utrzymanie</value>
   </data>
   <data name="InvalidAgentPolicy" xml:space="preserve">
     <value>Wybierz włączonego dostawcę AI oraz prawidłowy domyślny model dla tej przestrzeni roboczej.</value>
@@ -1801,7 +1909,7 @@
     <value>Usuń gałąź…</value>
   </data>
   <data name="MenuDeleteConversationEllipsis" xml:space="preserve">
-    <value>Usuń konwersację…</value>
+    <value>Usuń rozmowę…</value>
   </data>
   <data name="MenuDeleteEllipsis" xml:space="preserve">
     <value>Usuń…</value>
@@ -2557,7 +2665,7 @@
     <value>Asura nie mogła zapisać danych potrzebnych do ponownego otwarcia kart po restarcie. Twoja praca jest nienaruszona.</value>
   </data>
   <data name="RecoveryUnavailable" xml:space="preserve">
-    <value>Odzyskiwanie środowiska uruchomieniowego jest niedostępne ({code}).</value>
+    <value>{code, select, RunMismatch {Asura przestała zapisywać dane potrzebne do ponownego otwarcia kart po restarcie. Uruchom ponownie aplikację Asura, aby wznowić zapisywanie. Twoja praca jest nienaruszona.} StorageUnavailable {Asura nie mogła zapisać danych potrzebnych do ponownego otwarcia kart po restarcie. Dane są używane lub zablokowane. Twoja praca jest nienaruszona.} Cancelled {Zapisywanie danych potrzebnych do ponownego otwarcia kart po restarcie zostało anulowane. Twoja praca jest nienaruszona.} other {Asura nie mogła zapisać danych potrzebnych do ponownego otwarcia kart po restarcie. Twoja praca jest nienaruszona.}}</value>
   </data>
   <data name="RefreshFailed" xml:space="preserve">
     <value>Asura nie mogła odświeżyć przestrzeni roboczej. Spróbuj ponownie.</value>
@@ -2579,9 +2687,6 @@
   </data>
   <data name="RouteFallbackName" xml:space="preserve">
     <value>trasa</value>
-  </data>
-  <data name="RouteKindProxy" xml:space="preserve">
-    <value>Proxy</value>
   </data>
   <data name="SaveBeforeCreatingAnother" xml:space="preserve">
     <value>Zapisz lub odrzuć bieżące zmiany przestrzeni roboczej przed utworzeniem kolejnej przestrzeni roboczej.</value>
@@ -2632,7 +2737,7 @@
     <value>Anuluj edycję zapisanego ekranu</value>
   </data>
   <data name="ScreenEditorCompactionModelAccessibleName" xml:space="preserve">
-    <value>Model kompaktowania konwersacji zapisanego ekranu</value>
+    <value>Model kompaktowania rozmów zapisanego ekranu</value>
   </data>
   <data name="ScreenEditorConnectionAccessibleName" xml:space="preserve">
     <value>Połączenie dla {panel}</value>

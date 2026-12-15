@@ -1540,10 +1540,10 @@
     <value>Локальне зберігання метаданих: до {entries, number} записів протягом {days} дн.</value>
   </data>
   <data name="HistoryRetentionUnavailable" xml:space="preserve">
-    <value>Налаштування приватності історії недоступні ({code}).</value>
+    <value>{code, select, InvalidRecord {Налаштування приватності історії недоступні. Запис сеансу недійсний.} InvalidHistoryData {Налаштування приватності історії недоступні. Збережену історію пошкоджено.} InvalidRetentionData {Налаштування приватності історії недоступні. Збережені налаштування пошкоджено.} Conflict {Налаштування приватності історії було змінено в іншому місці. Спробуйте ще раз.} StorageUnavailable {Налаштування приватності історії недоступні. Дані використовуються або заблоковані. Спробуйте ще раз за мить.} StorageFailure {Налаштування приватності історії недоступні. Asura не вдалося прочитати або записати дані.} Cancelled {Завантаження налаштувань приватності історії скасовано.} other {Налаштування приватності історії недоступні.}}</value>
   </data>
   <data name="HistorySaveListFailed" xml:space="preserve">
-    <value>Asura не вдалося зберегти список нещодавніх сеансів. {reason}</value>
+    <value>{code, select, InvalidRecord {Asura не вдалося зберегти список нещодавніх сеансів. Запис сеансу недійсний.} InvalidHistoryData {Asura не вдалося зберегти список нещодавніх сеансів. Збережену історію пошкоджено.} InvalidRetentionData {Asura не вдалося зберегти список нещодавніх сеансів. Збережені налаштування приватності історії пошкоджено.} Conflict {Asura не вдалося зберегти список нещодавніх сеансів. Список було змінено в іншому місці. Спробуйте ще раз.} StorageUnavailable {Asura не вдалося зберегти список нещодавніх сеансів. Дані використовуються або заблоковані. Спробуйте ще раз за мить.} StorageFailure {Asura не вдалося зберегти список нещодавніх сеансів. Asura не вдалося прочитати або записати дані.} Cancelled {Збереження списку нещодавніх сеансів скасовано.} other {Asura не вдалося зберегти список нещодавніх сеансів.}}</value>
   </data>
   <data name="HistorySearchNoMatch" xml:space="preserve">
     <value>Жоден збережений сеанс не відповідає запиту «{query}».</value>
@@ -1567,10 +1567,10 @@
     <value>Нещодавні сеанси зберігають лише назви, час та подібні деталі. Команди й вивід термінала не зберігаються.</value>
   </data>
   <data name="HistoryTemporarilyUnavailable" xml:space="preserve">
-    <value>Метадані нещодавніх сеансів тимчасово недоступні ({code}).</value>
+    <value>Метадані нещодавніх сеансів тимчасово недоступні.</value>
   </data>
   <data name="HistoryUnavailable" xml:space="preserve">
-    <value>Метадані нещодавніх сеансів недоступні ({code}).</value>
+    <value>{code, select, InvalidRecord {Метадані нещодавніх сеансів недоступні. Запис сеансу недійсний.} InvalidHistoryData {Метадані нещодавніх сеансів недоступні. Збережену історію пошкоджено.} InvalidRetentionData {Метадані нещодавніх сеансів недоступні. Збережені налаштування приватності історії пошкоджено.} Conflict {Метадані нещодавніх сеансів було змінено в іншому місці. Спробуйте ще раз.} StorageUnavailable {Метадані нещодавніх сеансів недоступні. Дані використовуються або заблоковані. Спробуйте ще раз за мить.} StorageFailure {Метадані нещодавніх сеансів недоступні. Asura не вдалося прочитати або записати дані.} Cancelled {Завантаження метаданих нещодавніх сеансів скасовано.} other {Метадані нещодавніх сеансів недоступні.}}</value>
   </data>
   <data name="HostRefusedCanceled" xml:space="preserve">
     <value>Дію скасовано.</value>
@@ -2649,14 +2649,26 @@
   <data name="PanelTypeBrowserDescription" xml:space="preserve">
     <value>Вебсторінки на панелі поруч із вашою роботою</value>
   </data>
+  <data name="PanelTypeBrowserKeywords" xml:space="preserve">
+    <value>браузер веб</value>
+  </data>
+  <data name="PanelTypeCreateKeywords" xml:space="preserve">
+    <value>створити новий нова панель</value>
+  </data>
   <data name="PanelTypeDatabase" xml:space="preserve">
     <value>База даних</value>
   </data>
   <data name="PanelTypeDatabaseDescription" xml:space="preserve">
     <value>Запити до SQLite, PostgreSQL або MySQL</value>
   </data>
+  <data name="PanelTypeDatabaseKeywords" xml:space="preserve">
+    <value>база даних</value>
+  </data>
   <data name="PanelTypeDockerDescription" xml:space="preserve">
     <value>Контейнери, образи, томи та мережі</value>
+  </data>
+  <data name="PanelTypeDockerKeywords" xml:space="preserve">
+    <value>контейнер образ том мережа</value>
   </data>
   <data name="PanelTypeFiles" xml:space="preserve">
     <value>Файли</value>
@@ -2664,11 +2676,20 @@
   <data name="PanelTypeFilesDescription" xml:space="preserve">
     <value>Перегляд файлів тут або на збереженому підключенні</value>
   </data>
+  <data name="PanelTypeFilesKeywords" xml:space="preserve">
+    <value>файл файли перегляд файлів</value>
+  </data>
   <data name="PanelTypeGitDescription" xml:space="preserve">
     <value>Індексація, коміти та перегляд історії</value>
   </data>
+  <data name="PanelTypeGitKeywords" xml:space="preserve">
+    <value>репозиторій коміт гілка відмінності</value>
+  </data>
   <data name="PanelTypeKubernetesDescription" xml:space="preserve">
     <value>Ресурси кластера, маніфести та журнали подів</value>
+  </data>
+  <data name="PanelTypeKubernetesKeywords" xml:space="preserve">
+    <value>кластер оркестрація</value>
   </data>
   <data name="PanelTypeProcesses" xml:space="preserve">
     <value>Процеси</value>
@@ -2676,17 +2697,26 @@
   <data name="PanelTypeProcessesDescription" xml:space="preserve">
     <value>Спостереження за процесами, що працюють на цьому комп’ютері</value>
   </data>
+  <data name="PanelTypeProcessesKeywords" xml:space="preserve">
+    <value>процес процеси монітор процесів диспетчер завдань</value>
+  </data>
   <data name="PanelTypeStatistics" xml:space="preserve">
     <value>Статистика</value>
   </data>
   <data name="PanelTypeStatisticsDescription" xml:space="preserve">
     <value>Використання CPU, пам’яті, диска та мережі в реальному часі</value>
   </data>
+  <data name="PanelTypeStatisticsKeywords" xml:space="preserve">
+    <value>статистика метрики локальний хост</value>
+  </data>
   <data name="PanelTypeTerminal" xml:space="preserve">
     <value>Термінал</value>
   </data>
   <data name="PanelTypeTerminalDescription" xml:space="preserve">
     <value>Ваша типова оболонка на цьому комп’ютері</value>
+  </data>
+  <data name="PanelTypeTerminalKeywords" xml:space="preserve">
+    <value>термінал локальний оболонка вкладка консоль</value>
   </data>
   <data name="PanelUnreadNotificationTooltip" xml:space="preserve">
     <value>У цій панелі є непрочитане сповіщення</value>
@@ -2820,9 +2850,6 @@
   <data name="RouteKindMissing" xml:space="preserve">
     <value>Відсутній</value>
   </data>
-  <data name="RouteKindProxy" xml:space="preserve">
-    <value>Проксі</value>
-  </data>
   <data name="RouteMissingDetail" xml:space="preserve">
     <value>Видаліть цей недоступний маршрут перед збереженням.</value>
   </data>
@@ -2905,13 +2932,13 @@
     <value>Локальний журнал аудиту агента недоступний або недійсний.</value>
   </data>
   <data name="StartupCatalogUnavailable" xml:space="preserve">
-    <value>Збережені підключення та робочі простори недоступні ({code}).</value>
+    <value>{code, select, StorageUnavailable {Збережені підключення та робочі простори недоступні. Дані використовуються або заблоковані. Якщо запущено іншу копію Asura, закрийте її та спробуйте ще раз.} StorageFailure {Збережені підключення та робочі простори недоступні. Asura не вдалося прочитати або записати дані.} InvalidDefinition {Збережені підключення та робочі простори недоступні. Частину збережених даних пошкоджено.} UnsupportedSchema {Збережені підключення та робочі простори недоступні. Дані збережено у форматі, який ця версія Asura не може прочитати.} other {Збережені підключення та робочі простори недоступні.}}</value>
   </data>
   <data name="StartupChooseRecoveryTitle" xml:space="preserve">
     <value>Виберіть робочий простір для відновлення</value>
   </data>
   <data name="StartupLocalDataUnavailable" xml:space="preserve">
-    <value>Локальні дані програми недоступні ({code}).</value>
+    <value>{code, select, StorageUnavailable {Локальні дані програми недоступні. Дані використовуються або заблоковані. Якщо запущено іншу копію Asura, закрийте її та спробуйте ще раз.} StorageFailure {Локальні дані програми недоступні. Asura не вдалося прочитати або записати дані.} other {Локальні дані програми недоступні.}}</value>
   </data>
   <data name="StartupLocalVaultUnreadable" xml:space="preserve">
     <value>Asura не вдалося прочитати це локальне сховище. Перевірте файли профілю або відновіть їх із резервної копії, а потім знову відкрийте Asura.</value>

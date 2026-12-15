@@ -1480,7 +1480,7 @@
     <value>Kembali (⌘[)</value>
   </data>
   <data name="NavBrowserLabel" xml:space="preserve">
-    <value>Peramban</value>
+    <value>Browser</value>
   </data>
   <data name="NavConnectionsLabel" xml:space="preserve">
     <value>Koneksi</value>
@@ -1809,6 +1809,51 @@
   <data name="RestartNote" xml:space="preserve">
     <value>Perubahan bahasa dan wilayah berlaku setelah Asura dimulai ulang.</value>
   </data>
+  <data name="SearchKeywordsAbout" xml:space="preserve">
+    <value>tentang versi pembaruan lisensi ucapan terima kasih</value>
+  </data>
+  <data name="SearchKeywordsAgent" xml:space="preserve">
+    <value>kecerdasan buatan agen model penyedia alat izin otomatisasi aksesibilitas</value>
+  </data>
+  <data name="SearchKeywordsAppearance" xml:space="preserve">
+    <value>tema gelap terang mode warna aksen ukuran teks huruf skala kerapatan sudut transparansi kontras bilah samping</value>
+  </data>
+  <data name="SearchKeywordsBrowser" xml:space="preserve">
+    <value>profil autentikasi pribadi</value>
+  </data>
+  <data name="SearchKeywordsConnections" xml:space="preserve">
+    <value>koneksi lokal klaster kredensial penyedia file</value>
+  </data>
+  <data name="SearchKeywordsDiagnostics" xml:space="preserve">
+    <value>diagnostik ekspor dukungan pemulihan penyimpanan log</value>
+  </data>
+  <data name="SearchKeywordsFiles" xml:space="preserve">
+    <value>berkas transfer pratinjau unduh jarak jauh</value>
+  </data>
+  <data name="SearchKeywordsGit" xml:space="preserve">
+    <value>subjek ejaan kamus perbedaan spasi perintah</value>
+  </data>
+  <data name="SearchKeywordsKeybindings" xml:space="preserve">
+    <value>pintasan papan ketik tombol pengikatan awalan rekam</value>
+  </data>
+  <data name="SearchKeywordsNetworking" xml:space="preserve">
+    <value>jaringan terowongan rute koneksi langsung</value>
+  </data>
+  <data name="SearchKeywordsNotifications" xml:space="preserve">
+    <value>notifikasi pemberitahuan peringatan lencana izin</value>
+  </data>
+  <data name="SearchKeywordsQuickTerminal" xml:space="preserve">
+    <value>terminal cepat pintasan tarik-turun layar</value>
+  </data>
+  <data name="SearchKeywordsSecrets" xml:space="preserve">
+    <value>keamanan rahasia kredensial kata sandi gantungan kunci enkripsi kunci riwayat privasi</value>
+  </data>
+  <data name="SearchKeywordsTerminal" xml:space="preserve">
+    <value>kursor riwayat papan klip bel tautan keymap tutup sesi</value>
+  </data>
+  <data name="SearchKeywordsWorkspaces" xml:space="preserve">
+    <value>ruang kerja layar tersimpan tata letak pulihkan sesi mulai isolasi kontainer impor ekspor</value>
+  </data>
   <data name="SecretKindApiKey" xml:space="preserve">
     <value>Kunci API</value>
   </data>
@@ -1900,7 +1945,7 @@
     <value>Hapus riwayat sesi</value>
   </data>
   <data name="SecurityConfigKeyUnavailable" xml:space="preserve">
-    <value>Kunci basis data konfigurasi tidak tersedia.</value>
+    <value>Kunci database konfigurasi tidak tersedia.</value>
   </data>
   <data name="SecurityConfirmLockAppNowDescription" xml:space="preserve">
     <value>Konfirmasikan untuk mengunci aplikasi sekarang atau mematikan perlindungan.</value>
@@ -1924,10 +1969,10 @@
     <value>PIN startup saat ini</value>
   </data>
   <data name="SecurityDecryptFailed" xml:space="preserve">
-    <value>Asura tidak dapat mendekripsi basis data pengaturannya. Tidak ada yang diubah. Coba lagi.</value>
+    <value>Asura tidak dapat mendekripsi database pengaturannya. Tidak ada yang diubah. Coba lagi.</value>
   </data>
   <data name="SecurityDecryptFailedKeptKeys" xml:space="preserve">
-    <value>Asura tidak dapat mendekripsi basis data pengaturannya, sehingga kunci yang ada tetap disimpan. Mulai ulang Asura agar dapat memeriksa kunci mana yang digunakan basis data.</value>
+    <value>Asura tidak dapat mendekripsi database pengaturannya, sehingga kunci yang ada tetap disimpan. Mulai ulang Asura agar dapat memeriksa kunci mana yang digunakan database.</value>
   </data>
   <data name="SecurityDeleteCredentialTooltip" xml:space="preserve">
     <value>Hapus kredensial…</value>
@@ -1942,10 +1987,10 @@
     <value>Aktifkan enkripsi aplikasi</value>
   </data>
   <data name="SecurityEncryptFailed" xml:space="preserve">
-    <value>Asura tidak dapat mengenkripsi basis data pengaturannya. Tidak ada yang diubah. Coba lagi.</value>
+    <value>Asura tidak dapat mengenkripsi database pengaturannya. Tidak ada yang diubah. Coba lagi.</value>
   </data>
   <data name="SecurityEncryptFailedKeptKeys" xml:space="preserve">
-    <value>Asura tidak dapat mengenkripsi basis data pengaturannya, sehingga kunci yang ada tetap disimpan. Mulai ulang Asura agar dapat memeriksa kunci mana yang digunakan basis data.</value>
+    <value>Asura tidak dapat mengenkripsi database pengaturannya, sehingga kunci yang ada tetap disimpan. Mulai ulang Asura agar dapat memeriksa kunci mana yang digunakan database.</value>
   </data>
   <data name="SecurityEncryptionNeedsStore" xml:space="preserve">
     <value>Enkripsi aplikasi memerlukan {store}, yang saat ini tidak tersedia. {reason}</value>
@@ -1954,10 +1999,10 @@
     <value>Enkripsi aplikasi diperlukan untuk brankas lokal.</value>
   </data>
   <data name="SecurityEncryptionUnverified" xml:space="preserve">
-    <value>Asura tidak dapat memverifikasi perubahan enkripsi sebelumnya. Mulai ulang Asura untuk menyelaraskan basis data dan kunci yang tersimpan dengan aman.</value>
+    <value>Asura tidak dapat memverifikasi perubahan enkripsi sebelumnya. Mulai ulang Asura untuk menyelaraskan database dan kunci yang tersimpan dengan aman.</value>
   </data>
   <data name="SecurityEncryptsConfigurationDatabasePreviewDescription" xml:space="preserve">
-    <value>Mengenkripsi basis data konfigurasi, cache pratinjau, dan sesi peramban yang tersimpan. Menonaktifkan enkripsi akan menghapus sesi peramban yang tersimpan.</value>
+    <value>Mengenkripsi database konfigurasi, cache pratinjau, dan sesi browser yang tersimpan. Menonaktifkan enkripsi akan menghapus sesi browser yang tersimpan.</value>
   </data>
   <data name="SecurityEnterTwiceTurnStartupDescription" xml:space="preserve">
     <value>Masukkan dua kali untuk mengaktifkan perlindungan startup.</value>
@@ -2116,16 +2161,16 @@
     <value>Brankas lokal tidak dapat membaca kunci cache. Pulihkan file profil dari cadangan.</value>
   </data>
   <data name="SecurityStartupConfigKeyMissing" xml:space="preserve">
-    <value>Basis data konfigurasi terenkripsi, tetapi kuncinya tidak ada di {store}. Data Anda tetap tersimpan. Coba lagi, atau buka ruang kerja pemulihan terpisah.</value>
+    <value>Database konfigurasi terenkripsi, tetapi kuncinya tidak ada di {store}. Data Anda tetap tersimpan. Coba lagi, atau buka ruang kerja pemulihan terpisah.</value>
   </data>
   <data name="SecurityStartupConfigKeyUnreadable" xml:space="preserve">
     <value>Brankas lokal tidak dapat membaca kunci konfigurasi. Pulihkan file profil dari cadangan.</value>
   </data>
   <data name="SecurityStartupDatabaseTruncated" xml:space="preserve">
-    <value>Basis data konfigurasi terpotong dan tidak dapat dibuka dengan aman. Data Anda tetap tersimpan. Coba lagi, atau buka ruang kerja pemulihan terpisah.</value>
+    <value>Database konfigurasi terpotong dan tidak dapat dibuka dengan aman. Data Anda tetap tersimpan. Coba lagi, atau buka ruang kerja pemulihan terpisah.</value>
   </data>
   <data name="SecurityStartupDatabaseUnencrypted" xml:space="preserve">
-    <value>Basis data konfigurasi brankas lokal tiba-tiba tidak terenkripsi. Pulihkan profil terenkripsi untuk melanjutkan.</value>
+    <value>Database konfigurasi brankas lokal tiba-tiba tidak terenkripsi. Pulihkan profil terenkripsi untuk melanjutkan.</value>
   </data>
   <data name="SecurityStartupProtectionHeading" xml:space="preserve">
     <value>Perlindungan startup</value>
@@ -2176,7 +2221,7 @@
     <value>Pengaturan</value>
   </data>
   <data name="ShortcutContextBrowser" xml:space="preserve">
-    <value>Peramban</value>
+    <value>Browser</value>
   </data>
   <data name="ShortcutContextGlobal" xml:space="preserve">
     <value>Global</value>
@@ -2209,22 +2254,22 @@
     <value>Jendela aplikasi</value>
   </data>
   <data name="ShortcutOwnerBrowserReload" xml:space="preserve">
-    <value>Muat Ulang Halaman di panel Peramban</value>
+    <value>Muat Ulang Halaman di panel Browser</value>
   </data>
   <data name="ShortcutOwnerCharacterViewer" xml:space="preserve">
     <value>Penampil Karakter</value>
   </data>
   <data name="ShortcutOwnerDatabaseAddRow" xml:space="preserve">
-    <value>Tambah Baris di panel Basis Data</value>
+    <value>Tambah Baris di panel Database</value>
   </data>
   <data name="ShortcutOwnerDatabaseCellEditor" xml:space="preserve">
-    <value>Buka Editor Sel… di panel Basis Data</value>
+    <value>Buka Editor Sel… di panel Database</value>
   </data>
   <data name="ShortcutOwnerDatabaseCopyCell" xml:space="preserve">
-    <value>Salin Nilai Sel di panel Basis Data</value>
+    <value>Salin Nilai Sel di panel Database</value>
   </data>
   <data name="ShortcutOwnerDatabaseRefresh" xml:space="preserve">
-    <value>Muat Ulang di panel Basis Data</value>
+    <value>Muat Ulang di panel Database</value>
   </data>
   <data name="ShortcutOwnerDock" xml:space="preserve">
     <value>Tampilkan atau sembunyikan Dock</value>

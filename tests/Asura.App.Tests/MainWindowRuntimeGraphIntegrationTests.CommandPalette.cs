@@ -66,4 +66,39 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
                 item => item.Target is LauncherSearchTarget.Command command
                     && command.Id == BuiltInCommands.EditCopy);
     }
+
+    /// <summary>
+    /// In another language a command is found by its title in that language
+    /// and by its English one, and the row shows the title in that language.
+    /// The registry is built once per process, in the language the test
+    /// assembly starts in, so these use invocation titles, which are read
+    /// when the row is built, as every title is in the app.
+    /// </summary>
+    [Theory]
+    [InlineData("linkes panel", "panel.focus", "Linkes Panel fokussieren")]
+    [InlineData("focus panel left", "panel.focus", "Linkes Panel fokussieren")]
+    [InlineData("rechtes panel", "panel.focus", "Rechtes Panel fokussieren")]
+    [InlineData("focus panel right", "panel.focus", "Rechtes Panel fokussieren")]
+    public async Task Command_palette_finds_a_command_by_its_localized_or_English_title(
+        string query,
+        string commandId,
+        string shownTitle)
+    {
+        // Built before the language changes, so the other tests keep the
+        // titles they expect whichever test runs first.
+        _ = BuiltInCommands.Registry;
+        using var culture = new CultureScope("de");
+        var (client, _) = CreateSessionClient();
+        using var viewModel = CreateViewModel(client, CreateCatalogSnapshot());
+        Assert.True(await viewModel.OpenWorkspaceAsync(WorkspaceId));
+
+        viewModel.ShowOverlay(ShellOverlay.CommandPalette);
+        viewModel.LauncherSearchQuery = query;
+
+        Assert.Contains(
+            viewModel.LauncherSearchResults,
+            item => item.Target is LauncherSearchTarget.Command command
+                && string.Equals(command.Id.Value, commandId, StringComparison.Ordinal)
+                && string.Equals(item.Title, shownTitle, StringComparison.Ordinal));
+    }
 }

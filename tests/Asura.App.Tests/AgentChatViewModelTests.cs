@@ -2805,6 +2805,46 @@ public sealed partial class AgentChatViewModelTests
     }
 
     [Fact]
+    public void File_context_names_the_provider_profile_while_it_exists()
+    {
+        var provider = Provider("provider", "Provider", order: 0);
+        using var runtime = new StubGovernedRuntime
+        {
+            Snapshot = Snapshot(
+                runId: new AgentRunId("file-context-named"),
+                providerId: provider.Id,
+                target: Target(),
+                capabilityNotice: string.Empty,
+                contextItems:
+                [
+                    ContextItem(
+                        panelId: "files-panel",
+                        sessionId: "files-session",
+                        panelTitle: "Production files",
+                        tabTitle: "Operations",
+                        isVisible: true,
+                        isFocused: true,
+                        hasActiveWork: false,
+                        operations: [BuiltInAgentTools.FilesList],
+                        kind: PanelKind.FileViewer,
+                        fileProviderProfileId: "builtin.files.home",
+                        fileRootDisplay: "."),
+                ]),
+        };
+        using var profiles = new StubProfileRuntime
+        {
+            Profiles = [provider],
+        };
+        using var viewModel = new AgentChatViewModel(
+            runtime,
+            profiles,
+            ImmediateUiThreadDispatcher.Instance,
+            fileProviderName: id => id == "builtin.files.home" ? "Home" : null);
+
+        Assert.Equal("Home · trusted root .", Assert.Single(viewModel.ContextItems).Context);
+    }
+
+    [Fact]
     public void Process_context_inspector_is_explicitly_local_only_and_governed()
     {
         var provider = Provider("provider", "Provider", order: 0);

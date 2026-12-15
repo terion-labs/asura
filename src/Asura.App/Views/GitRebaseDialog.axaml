@@ -9,12 +9,22 @@
     <Grid RowDefinitions="Auto,*,Auto,Auto" RowSpacing="{DynamicResource ShellSpaceSm}">
       <TextBlock x:Name="BaseLabel" />
       <Border Grid.Row="1" BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="1" CornerRadius="{DynamicResource ShellControlCornerRadius}" ClipToBounds="True">
-        <ListBox x:Name="Rows" Classes="Rows" AutomationProperties.Name="{x:Static v:GitText.RebaseDialogRebaseStepsName}" PointerMoved="OnDragMove" PointerReleased="OnDragEnd" PointerCaptureLost="OnDragLost">
+        <ListBox x:Name="Rows" Classes="Rows" Grid.IsSharedSizeScope="True" AutomationProperties.Name="{x:Static v:GitText.RebaseDialogRebaseStepsName}" PointerMoved="OnDragMove" PointerReleased="OnDragEnd" PointerCaptureLost="OnDragLost">
           <ListBox.ItemTemplate>
             <DataTemplate x:DataType="vm:GitRebaseRowViewModel">
               <!-- The row keeps the list's inset on both sides, so the arrows
-                   and the SHA don't run into the list's edges. -->
-              <Grid Margin="{controls:Inset Horizontal=Xs, Vertical=Xs}" ColumnDefinitions="Auto,Auto,120,*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
+                   and the SHA don't run into the list's edges.
+                   The action column is 120 at least and as wide as the longest
+                   chosen action in any row, shared so the subjects stay in one
+                   column: several languages name an action in more than 120. -->
+              <Grid Margin="{controls:Inset Horizontal=Xs, Vertical=Xs}" ColumnSpacing="{DynamicResource ShellSpaceSm}">
+                <Grid.ColumnDefinitions>
+                  <ColumnDefinition Width="Auto" />
+                  <ColumnDefinition Width="Auto" />
+                  <ColumnDefinition Width="Auto" MinWidth="120" SharedSizeGroup="RebaseAction" />
+                  <ColumnDefinition Width="*" />
+                  <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
                 <Button Classes="IconButton" Tag="Up" Click="OnMove" VerticalAlignment="Top" IsEnabled="{Binding CanMoveEarlier}" ToolTip.Tip="{x:Static v:GitText.RebaseDialogMoveEarlierTooltip}" AutomationProperties.Name="{Binding MoveEarlierLabel}">
                   <icons:SymbolIcon Symbol="ArrowUp" FontSize="{DynamicResource ShellIconSizeSm}" />
                 </Button>

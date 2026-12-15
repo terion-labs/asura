@@ -1020,6 +1020,9 @@
   <data name="FavoriteRemoveName" xml:space="preserve">
     <value>{model} をお気に入りモデルから削除</value>
   </data>
+  <data name="FavoriteLimitReached" xml:space="preserve">
+    <value>お気に入りモデルは {count, number} 件までです。1 件削除してから、もう一度お試しください。</value>
+  </data>
   <data name="FavoriteSaveFailed" xml:space="preserve">
     <value>Asuraはお気に入りモデルを保存できませんでした。もう一度お試しください。</value>
   </data>

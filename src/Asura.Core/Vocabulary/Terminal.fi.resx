@@ -16,7 +16,7 @@
     <value>Tekoälyagentin ilmoitukset</value>
   </data>
   <data name="AgentChooseTerminals" xml:space="preserve">
-    <value>{max, plural, one {Valitse tästä työtilasta 1 terminaali.} other {Valitse tästä työtilasta 1–# terminaalia.}}</value>
+    <value>{max, plural, one {Valitse tästä työtilasta 1 pääte.} other {Valitse tästä työtilasta 1–# päätettä.}}</value>
   </data>
   <data name="AgentScopeActivePanel" xml:space="preserve">
     <value>Aktiivinen paneeli</value>
@@ -25,7 +25,7 @@
     <value>Nykyinen välilehti</value>
   </data>
   <data name="AgentScopeSelectedTerminals" xml:space="preserve">
-    <value>Valitut terminaalit</value>
+    <value>Valitut päätteet</value>
   </data>
   <data name="AgentScopeUnavailable" xml:space="preserve">
     <value>Valittu agentin kohdealue ei ole käytettävissä.</value>
@@ -34,19 +34,19 @@
     <value>Työtila</value>
   </data>
   <data name="AgentSelectAtLeastOne" xml:space="preserve">
-    <value>Valitse vähintään yksi yhdistetty terminaali ennen lähettämistä.</value>
+    <value>Valitse vähintään yksi yhdistetty pääte ennen lähettämistä.</value>
   </data>
   <data name="AgentSelectNoMore" xml:space="preserve">
-    <value>{max, plural, one {Valitse enintään 1 terminaali.} other {Valitse enintään # terminaalia.}}</value>
+    <value>{max, plural, one {Valitse enintään 1 pääte.} other {Valitse enintään # päätettä.}}</value>
   </data>
   <data name="AgentSelectedCount" xml:space="preserve">
     <value>{count, plural, one {# valittu} other {# valittua}}</value>
   </data>
   <data name="AgentSelectionStale" xml:space="preserve">
-    <value>Valittu terminaali ei ole enää yhdistetty. Tarkista valinta ennen lähettämistä.</value>
+    <value>Valittu pääte ei ole enää yhdistetty. Tarkista valinta ennen lähettämistä.</value>
   </data>
   <data name="AgentTerminalsSelected" xml:space="preserve">
-    <value>{count, plural, one {# terminaali valittu. Valinta lukitaan ajon alkaessa.} other {# terminaalia valittu. Valinta lukitaan ajon alkaessa.}}</value>
+    <value>{count, plural, one {# pääte valittu. Valinta lukitaan ajon alkaessa.} other {# päätettä valittu. Valinta lukitaan ajon alkaessa.}}</value>
   </data>
   <data name="AgentWorkingInPanel" xml:space="preserve">
     <value>Tekoälyagentti työskentelee tässä paneelissa</value>
@@ -88,16 +88,16 @@
     <value>Peruuta uudelleenyhdistäminen</value>
   </data>
   <data name="CanceledDetail" xml:space="preserve">
-    <value>Terminaali on edelleen katkaistuna. Yritä uudelleen, kun olet valmis.</value>
+    <value>Pääte on edelleen katkaistuna. Yritä uudelleen, kun olet valmis.</value>
   </data>
   <data name="CannotClearScrollback" xml:space="preserve">
-    <value>Tämä terminaali ei voi tyhjentää vierityspuskuriaan.</value>
+    <value>Tämä pääte ei voi tyhjentää vierityspuskuriaan.</value>
   </data>
   <data name="CatalogKeymapMissing" xml:space="preserve">
-    <value>Valittua terminaalin näppäinkarttaa ei ole enää olemassa. Valitse toinen näppäinkartta.</value>
+    <value>Valittua päätteen näppäinkarttaa ei ole enää olemassa. Valitse toinen näppäinkartta.</value>
   </data>
   <data name="ChooseConnectionToStart" xml:space="preserve">
-    <value>Valitse yhteys terminaalin käynnistämiseksi.</value>
+    <value>Valitse yhteys päätteen käynnistämiseksi.</value>
   </data>
   <data name="ChooseFont" xml:space="preserve">
     <value>Valitse fontti.</value>
@@ -112,10 +112,10 @@
     <value>Estä</value>
   </data>
   <data name="ClipboardEmptyOrOff" xml:space="preserve">
-    <value>Leikepöytä on tyhjä tai leikepöydän lukeminen on poistettu käytöstä tältä terminaalilta Asetuksissa.</value>
+    <value>Leikepöytä on tyhjä tai leikepöydän lukeminen on poistettu käytöstä tältä päätteeltä Asetuksissa.</value>
   </data>
   <data name="ClipboardWriteDetail" xml:space="preserve">
-    <value>Käynnissä oleva terminaaliohjelma haluaa korvata leikepöydällä olevan tekstin.</value>
+    <value>Käynnissä oleva pääteohjelma haluaa korvata leikepöydällä olevan tekstin.</value>
   </data>
   <data name="ClipboardWriteHeading" xml:space="preserve">
     <value>Sallitaanko kirjoitus leikepöydälle?</value>
@@ -127,16 +127,16 @@
     <value>Tämä komento ei ole käytettävissä tässä Asuran versiossa.</value>
   </data>
   <data name="CommandNotInTerminal" xml:space="preserve">
-    <value>{command} ei ole vielä käytettävissä terminaalissa.</value>
+    <value>{command} ei ole vielä käytettävissä päätteessä.</value>
   </data>
   <data name="CommandStatusName" xml:space="preserve">
-    <value>Terminaalikomennon tila</value>
+    <value>Päätekomennon tila</value>
   </data>
   <data name="ConfigureAgentModels" xml:space="preserve">
     <value>Määritä ensisijainen, tiivistys- ja otsikkomalli tekoälyasetuksissa.</value>
   </data>
   <data name="ConnectedDetail" xml:space="preserve">
-    <value>Terminaali-istunto on käynnissä.</value>
+    <value>Pääteistunto on käynnissä.</value>
   </data>
   <data name="ConnectedStatus" xml:space="preserve">
     <value>Yhdistetty</value>
@@ -148,7 +148,7 @@
     <value>Yhteys epäonnistui</value>
   </data>
   <data name="ConnectionFailedTitle" xml:space="preserve">
-    <value>Terminaaliyhteys epäonnistui</value>
+    <value>Pääteyhteys epäonnistui</value>
   </data>
   <data name="ConnectionUnavailableStatus" xml:space="preserve">
     <value>Yhteys ei ole käytettävissä</value>
@@ -169,13 +169,13 @@
     <value>Jatkuvuus käytössä</value>
   </data>
   <data name="ContinuityLoadFailed" xml:space="preserve">
-    <value>Asura ei voinut ladata terminaalin jatkuvuusasetuksia. Sulje Asetukset ja avaa ne uudelleen.</value>
+    <value>Asura ei voinut ladata päätteen jatkuvuusasetuksia. Sulje Asetukset ja avaa ne uudelleen.</value>
   </data>
   <data name="ContinuitySaveFailed" xml:space="preserve">
-    <value>Asura ei voinut tallentaa terminaalin jatkuvuusasetuksia. Yritä uudelleen.</value>
+    <value>Asura ei voinut tallentaa päätteen jatkuvuusasetuksia. Yritä uudelleen.</value>
   </data>
   <data name="ContinuityUnavailable" xml:space="preserve">
-    <value>Terminaalin jatkuvuus ei ole käytettävissä</value>
+    <value>Päätteen jatkuvuus ei ole käytettävissä</value>
   </data>
   <data name="ContrastAnsi" xml:space="preserve">
     <value>{count, plural, one {# ANSI-väri jää taustaan nähden alle suhteen 4,5:1} other {# ANSI-väriä jää taustaan nähden alle suhteen 4,5:1}}</value>
@@ -208,13 +208,13 @@
     <value>Kopiointitila. {line}</value>
   </data>
   <data name="CopyTurnedOff" xml:space="preserve">
-    <value>Leikepöydälle kopioiminen on poistettu käytöstä tältä terminaalilta Asetuksissa.</value>
+    <value>Leikepöydälle kopioiminen on poistettu käytöstä tältä päätteeltä Asetuksissa.</value>
   </data>
   <data name="CredentialDeliveryUnavailable" xml:space="preserve">
     <value>Tunnistetietojen toimitus ei ole käytettävissä</value>
   </data>
   <data name="CredentialDeliveryUnavailableDetail" xml:space="preserve">
-    <value>Tallennettu salasana on valmis, mutta tämä Asuran versio ei voi välittää sitä SSH-terminaalille paljastamatta sitä. Yhteyden testaaminen Asetuksissa kirjautuu kuitenkin sillä sisään.</value>
+    <value>Tallennettu salasana on valmis, mutta tämä Asuran versio ei voi välittää sitä SSH-päätteelle paljastamatta sitä. Yhteyden testaaminen Asetuksissa kirjautuu kuitenkin sillä sisään.</value>
   </data>
   <data name="CursorColorInvalid" xml:space="preserve">
     <value>Anna kohdistimen väri kuutena heksadesimaalinumerona, kuten #1E1E2E.</value>
@@ -223,7 +223,7 @@
     <value>Piilota paneeli sen yleisellä pikanäppäimellä, näppäinyhdistelmällä {closeKey} tai Esc-näppäimellä.</value>
   </data>
   <data name="DismissWithoutEscape" xml:space="preserve">
-    <value>Piilota paneeli sen yleisellä pikanäppäimellä tai yhdistelmällä {closeKey}. Esc menee terminaaliin.</value>
+    <value>Piilota paneeli sen yleisellä pikanäppäimellä tai yhdistelmällä {closeKey}. Esc menee päätteeseen.</value>
   </data>
   <data name="DisplayActiveWindow" xml:space="preserve">
     <value>Aktiivinen ikkuna</value>
@@ -235,7 +235,7 @@
     <value>Ensisijainen näyttö</value>
   </data>
   <data name="FindInTerminalName" xml:space="preserve">
-    <value>Etsi terminaalista</value>
+    <value>Etsi päätteestä</value>
   </data>
   <data name="FindMatchOrdinal" xml:space="preserve">
     <value>Osuma {ordinal, number} / {count, number}</value>
@@ -253,7 +253,7 @@
     <value>Ei osumia haetulla alueella</value>
   </data>
   <data name="FindNotAvailable" xml:space="preserve">
-    <value>Haku ei ole käytettävissä tässä terminaalissa.</value>
+    <value>Haku ei ole käytettävissä tässä päätteessä.</value>
   </data>
   <data name="FindPreviousTip" xml:space="preserve">
     <value>Edellinen osuma ({key} tai {returnKey})</value>
@@ -268,7 +268,7 @@
     <value>Haetaan…</value>
   </data>
   <data name="FindUnavailable" xml:space="preserve">
-    <value>Haku ei ole käytettävissä tässä terminaalissa.</value>
+    <value>Haku ei ole käytettävissä tässä päätteessä.</value>
   </data>
   <data name="FindWatermark" xml:space="preserve">
     <value>Etsi</value>
@@ -280,13 +280,13 @@
     <value>Valitse fonttikoko väliltä 6–96 pistettä.</value>
   </data>
   <data name="HideQuickTerminal" xml:space="preserve">
-    <value>Piilota pikaterminaali</value>
+    <value>Piilota pikapääte</value>
   </data>
   <data name="InteractiveTerminalHelp" xml:space="preserve">
-    <value>Aktiivisen paneelin terminaalin syöte ja tuloste. Terminaalin tilamuutokset ilmoitetaan häiritsemättä.</value>
+    <value>Aktiivisen paneelin päätteen syöte ja tuloste. Päätteen tilamuutokset ilmoitetaan häiritsemättä.</value>
   </data>
   <data name="InteractiveTerminalName" xml:space="preserve">
-    <value>Interaktiivinen terminaali</value>
+    <value>Interaktiivinen pääte</value>
   </data>
   <data name="KeySequenceUnassigned" xml:space="preserve">
     <value>Tätä näppäinyhdistelmää ei ole määritetty millekään komennolle.</value>
@@ -295,7 +295,7 @@
     <value>{name} (puuttuu)</value>
   </data>
   <data name="LeaveCopyModeToType" xml:space="preserve">
-    <value>Poistu kopiointitilasta kirjoittaaksesi tai liittääksesi terminaaliin.</value>
+    <value>Poistu kopiointitilasta kirjoittaaksesi tai liittääksesi päätteeseen.</value>
   </data>
   <data name="LineHeightRange" xml:space="preserve">
     <value>Valitse rivinkorkeus väliltä 0,8–3.</value>
@@ -322,7 +322,7 @@
     <value>Etämultiplekseri-istunto oli jo päättynyt.</value>
   </data>
   <data name="MultiplexerSshOnly" xml:space="preserve">
-    <value>Vain SSH-terminaalit voivat isännöidä hallittuja multiplekseri-istuntoja.</value>
+    <value>Vain SSH-päätteet voivat isännöidä hallittuja multiplekseri-istuntoja.</value>
   </data>
   <data name="MultiplexerTerminated" xml:space="preserve">
     <value>Etämultiplekseri-istunto lopetettiin.</value>
@@ -337,22 +337,22 @@
     <value>Seuraava osuma</value>
   </data>
   <data name="NoConnectedTerminals" xml:space="preserve">
-    <value>Pikaterminaalissa ei ole yhdistettyjä terminaali-istuntoja.</value>
+    <value>Pikapäätteessä ei ole yhdistettyjä pääteistuntoja.</value>
   </data>
   <data name="NoConnection" xml:space="preserve">
     <value>Ei yhteyttä</value>
   </data>
   <data name="NoProfileToEdit" xml:space="preserve">
-    <value>Muokattavaa terminaaliprofiilia ei ole käytettävissä.</value>
+    <value>Muokattavaa pääteprofiilia ei ole käytettävissä.</value>
   </data>
   <data name="NoSelection" xml:space="preserve">
-    <value>Terminaalitekstiä ei ole valittuna.</value>
+    <value>Päätetekstiä ei ole valittuna.</value>
   </data>
   <data name="NoSelectionMouse" xml:space="preserve">
-    <value>Terminaalitekstiä ei ole valittuna. Pidä Shift-näppäintä painettuna vetäessäsi, kun käynnissä oleva sovellus käsittelee hiirtä.</value>
+    <value>Päätetekstiä ei ole valittuna. Pidä Shift-näppäintä painettuna vetäessäsi, kun käynnissä oleva sovellus käsittelee hiirtä.</value>
   </data>
   <data name="NotReadyToSelect" xml:space="preserve">
-    <value>Terminaali ei ole vielä valmis tekstin valintaan.</value>
+    <value>Pääte ei ole vielä valmis tekstin valintaan.</value>
   </data>
   <data name="NothingToCopy" xml:space="preserve">
     <value>Ei kopioitavaa</value>
@@ -364,22 +364,22 @@
     <value>Avataanko tämä linkki?</value>
   </data>
   <data name="OpenTerminalBeforeAgent" xml:space="preserve">
-    <value>Avaa terminaali ennen pyynnön lähettämistä agentille.</value>
+    <value>Avaa pääte ennen pyynnön lähettämistä agentille.</value>
   </data>
   <data name="OutputName" xml:space="preserve">
-    <value>Terminaalin tuloste</value>
+    <value>Päätteen tuloste</value>
   </data>
   <data name="OutputReadOnly" xml:space="preserve">
-    <value>Terminaalin tuloste on vain luku -tilassa. Kirjoita lähettääksesi syötettä istuntoon.</value>
+    <value>Päätteen tuloste on vain luku -tilassa. Kirjoita lähettääksesi syötettä istuntoon.</value>
   </data>
   <data name="PaletteInvalid" xml:space="preserve">
     <value>Anna kelvolliset kuusinumeroiset RGB-arvot ennen tämän väripaletin tallentamista.</value>
   </data>
   <data name="PanelStatusDescription" xml:space="preserve">
-    <value>Terminaali-istunto: {status}</value>
+    <value>Pääteistunto: {status}</value>
   </data>
   <data name="PinAgentPanel" xml:space="preserve">
-    <value>Kiinnitä pikaterminaalin asetteluun</value>
+    <value>Kiinnitä pikapäätteen asetteluun</value>
   </data>
   <data name="PlanReadyDetail" xml:space="preserve">
     <value>Yhteyssuunnitelma on valmis.</value>
@@ -397,7 +397,7 @@
     <value>Valmistellaan yhteyttä</value>
   </data>
   <data name="PreparingQuickTerminal" xml:space="preserve">
-    <value>Valmistellaan pikaterminaalia</value>
+    <value>Valmistellaan pikapäätettä</value>
   </data>
   <data name="PreviousMatch" xml:space="preserve">
     <value>Edellinen osuma</value>
@@ -406,10 +406,10 @@
     <value>Jatka ilman jatkuvuutta</value>
   </data>
   <data name="ProfileSaveRefused" xml:space="preserve">
-    <value>Asura ei voinut tallentaa terminaaliprofiilia näillä asetuksilla. Tarkista fontti, koot ja värit ja yritä sitten uudelleen.</value>
+    <value>Asura ei voinut tallentaa pääteprofiilia näillä asetuksilla. Tarkista fontti, koot ja värit ja yritä sitten uudelleen.</value>
   </data>
   <data name="ProgressBuildingLaunchPlan" xml:space="preserve">
-    <value>Valmistellaan terminaalia</value>
+    <value>Valmistellaan päätettä</value>
   </data>
   <data name="ProgressCompleted" xml:space="preserve">
     <value>Yhteys valmisteltu</value>
@@ -421,10 +421,10 @@
     <value>Vahvistetaan yhteyttä</value>
   </data>
   <data name="QuickTerminal" xml:space="preserve">
-    <value>Pikaterminaali</value>
+    <value>Pikapääte</value>
   </data>
   <data name="QuickTerminalActivationDescription" xml:space="preserve">
-    <value>Pikanäppäin, joka näyttää tai piilottaa pikaterminaalin mistä tahansa sovelluksesta.</value>
+    <value>Pikanäppäin, joka näyttää tai piilottaa pikapäätteen mistä tahansa sovelluksesta.</value>
   </data>
   <data name="QuickTerminalActivationHeading" xml:space="preserve">
     <value>Aktivointi</value>
@@ -436,7 +436,7 @@
     <value>Animoi pudotuspaneeli</value>
   </data>
   <data name="QuickTerminalAnimateName" xml:space="preserve">
-    <value>Animoi pikaterminaali</value>
+    <value>Animoi pikapääte</value>
   </data>
   <data name="QuickTerminalAnimationDurationDescription" xml:space="preserve">
     <value>Liukumisen kesto millisekunteina, kun liike on käytössä.</value>
@@ -445,10 +445,10 @@
     <value>Animaation kesto</value>
   </data>
   <data name="QuickTerminalAnimationDurationName" xml:space="preserve">
-    <value>Pikaterminaalin animaation kesto</value>
+    <value>Pikapäätteen animaation kesto</value>
   </data>
   <data name="QuickTerminalBackgroundDescription" xml:space="preserve">
-    <value>Kuinka paljon työpöytää näkyy pikaterminaalin läpi.</value>
+    <value>Kuinka paljon työpöytää näkyy pikapäätteen läpi.</value>
   </data>
   <data name="QuickTerminalBackgroundHeading" xml:space="preserve">
     <value>Tausta</value>
@@ -457,7 +457,7 @@
     <value>Jotkin alustat tukevat vain päälle/pois-sumennusta, joten Asura käyttää tallennettua sädettä lähimmällä tuetulla tasolla.</value>
   </data>
   <data name="QuickTerminalConnectFailed" xml:space="preserve">
-    <value>Asura ei voinut yhdistää pikaterminaalia. Tarkista sen yhteys Asetuksissa ja yritä sitten uudelleen.</value>
+    <value>Asura ei voinut yhdistää pikapäätettä. Tarkista sen yhteys Asetuksissa ja yritä sitten uudelleen.</value>
   </data>
   <data name="QuickTerminalDisplayDescription" xml:space="preserve">
     <value>Valitse, mille näytölle paneeli avautuu ja kuinka suuren osan sen työalueesta se peittää.</value>
@@ -466,19 +466,19 @@
     <value>Näyttö ja koko</value>
   </data>
   <data name="QuickTerminalDisplayName" xml:space="preserve">
-    <value>Pikaterminaalin näyttö</value>
+    <value>Pikapäätteen näyttö</value>
   </data>
   <data name="QuickTerminalEscapeHides" xml:space="preserve">
-    <value>Esc piilottaa pikaterminaalin</value>
+    <value>Esc piilottaa pikapäätteen</value>
   </data>
   <data name="QuickTerminalEscapeHidesDescription" xml:space="preserve">
-    <value>Sulje paneeli Esc-näppäimellä. Kun asetus ei ole käytössä, Esc välittyy terminaalissa olevalle ohjelmalle, kuten vim tai less.</value>
+    <value>Sulje paneeli Esc-näppäimellä. Kun asetus ei ole käytössä, Esc välittyy päätteessä olevalle ohjelmalle, kuten vim tai less.</value>
   </data>
   <data name="QuickTerminalGlobalShortcutLabel" xml:space="preserve">
     <value>Yleinen pikanäppäin</value>
   </data>
   <data name="QuickTerminalGlobalShortcutName" xml:space="preserve">
-    <value>Pikaterminaalin yleinen pikanäppäin</value>
+    <value>Pikapäätteen yleinen pikanäppäin</value>
   </data>
   <data name="QuickTerminalHeightDescription" xml:space="preserve">
     <value>Prosenttiosuus valitun näytön työalueesta.</value>
@@ -487,7 +487,7 @@
     <value>Paneelin korkeus</value>
   </data>
   <data name="QuickTerminalHeightName" xml:space="preserve">
-    <value>Pikaterminaalin paneelin korkeus</value>
+    <value>Pikapäätteen paneelin korkeus</value>
   </data>
   <data name="QuickTerminalHideOnFocusLossDescription" xml:space="preserve">
     <value>Sulje paneeli, kun kohdistus siirtyy toiseen sovellukseen.</value>
@@ -496,34 +496,34 @@
     <value>Piilota kohdistuksen kadotessa</value>
   </data>
   <data name="QuickTerminalHideOnFocusLossName" xml:space="preserve">
-    <value>Piilota pikaterminaali kohdistuksen kadotessa</value>
+    <value>Piilota pikapääte kohdistuksen kadotessa</value>
   </data>
   <data name="QuickTerminalKeepSessionDescription" xml:space="preserve">
-    <value>Säilytä terminaali ja vierityspuskuri avaamisten välillä. Tämän poistaminen käytöstä käynnistää uuden komentotulkin seuraavalla kerralla.</value>
+    <value>Säilytä pääte ja vierityspuskuri avaamisten välillä. Tämän poistaminen käytöstä käynnistää uuden komentotulkin seuraavalla kerralla.</value>
   </data>
   <data name="QuickTerminalKeepSessionLabel" xml:space="preserve">
-    <value>Säilytä terminaali-istunto</value>
+    <value>Säilytä pääteistunto</value>
   </data>
   <data name="QuickTerminalKeepSessionName" xml:space="preserve">
-    <value>Säilytä pikaterminaalin istunto</value>
+    <value>Säilytä pikapäätteen istunto</value>
   </data>
   <data name="QuickTerminalMotionDescription" xml:space="preserve">
-    <value>Hallitse, miten paneeli tulee näkyviin, poistuu ja säilyttää terminaali-istuntonsa.</value>
+    <value>Hallitse, miten paneeli tulee näkyviin, poistuu ja säilyttää pääteistuntonsa.</value>
   </data>
   <data name="QuickTerminalMotionHeading" xml:space="preserve">
     <value>Liike ja toiminta</value>
   </data>
   <data name="QuickTerminalOpacityDescription" xml:space="preserve">
-    <value>Terminaalin taustan peittävyys; teksti, kohdistin ja säätimet pysyvät terävinä.</value>
+    <value>Päätteen taustan peittävyys; teksti, kohdistin ja säätimet pysyvät terävinä.</value>
   </data>
   <data name="QuickTerminalOpacityLabel" xml:space="preserve">
     <value>Taustan peittävyys</value>
   </data>
   <data name="QuickTerminalOpacityName" xml:space="preserve">
-    <value>Pikaterminaalin taustan peittävyys</value>
+    <value>Pikapäätteen taustan peittävyys</value>
   </data>
   <data name="QuickTerminalPageDescription" xml:space="preserve">
-    <value>Yleinen pudotusterminaali, joka on aina yhden näppäinpainalluksen päässä. Määritä, missä se näkyy ja miten se toimii.</value>
+    <value>Yleinen pudotuspääte, joka on aina yhden näppäinpainalluksen päässä. Määritä, missä se näkyy ja miten se toimii.</value>
   </data>
   <data name="QuickTerminalReduceMotionDescription" xml:space="preserve">
     <value>Poista liukuanimaatio käytöstä, vaikka animaatio olisi käytössä.</value>
@@ -532,22 +532,22 @@
     <value>Vähennä liikettä</value>
   </data>
   <data name="QuickTerminalReduceMotionName" xml:space="preserve">
-    <value>Vähennä pikaterminaalin liikettä</value>
+    <value>Vähennä pikapäätteen liikettä</value>
   </data>
   <data name="QuickTerminalRestoreOnStartDescription" xml:space="preserve">
-    <value>Avaa pikaterminaalin välilehdet ja niiden yhteydet uudelleen Asuran käynnistyessä pääikkunan istunnon palautuksen tapaan.</value>
+    <value>Avaa pikapäätteen välilehdet ja niiden yhteydet uudelleen Asuran käynnistyessä pääikkunan istunnon palautuksen tapaan.</value>
   </data>
   <data name="QuickTerminalRestoreOnStartLabel" xml:space="preserve">
     <value>Palauta käynnistyessä</value>
   </data>
   <data name="QuickTerminalRestoreOnStartName" xml:space="preserve">
-    <value>Palauta pikaterminaali käynnistyessä</value>
+    <value>Palauta pikapääte käynnistyessä</value>
   </data>
   <data name="QuickTerminalSaveRefused" xml:space="preserve">
-    <value>Asura ei voinut tallentaa pikaterminaalin asetuksia. Tarkista pikanäppäin, korkeus ja peittävyys ja yritä sitten uudelleen.</value>
+    <value>Asura ei voinut tallentaa pikapäätteen asetuksia. Tarkista pikanäppäin, korkeus ja peittävyys ja yritä sitten uudelleen.</value>
   </data>
   <data name="QuickTerminalSettingsUnavailable" xml:space="preserve">
-    <value>Pikaterminaalin asetukset eivät ole käytettävissä.</value>
+    <value>Pikapäätteen asetukset eivät ole käytettävissä.</value>
   </data>
   <data name="QuickTerminalShowOnDisplayDescription" xml:space="preserve">
     <value>Aktiivinen ikkuna seuraa etualalla olevaa sovellusta tai Asuraa, kun se ei ole mahdollista. Asura-ikkuna seuraa Asuraa. Ensisijainen näyttö käyttää aina päänäyttöä.</value>
@@ -556,22 +556,22 @@
     <value>Näytä näytöllä</value>
   </data>
   <data name="QuickTerminalStartFailed" xml:space="preserve">
-    <value>Pikaterminaali ei voinut käynnistyä. Piilota se ja näytä se sitten uudelleen.</value>
+    <value>Pikapääte ei voinut käynnistyä. Piilota se ja näytä se sitten uudelleen.</value>
   </data>
   <data name="QuickTerminalTabsName" xml:space="preserve">
-    <value>Pikaterminaalin välilehdet</value>
+    <value>Pikapäätteen välilehdet</value>
   </data>
   <data name="QuickTerminalTranslucencyDescription" xml:space="preserve">
-    <value>Käytä järjestelmän läpikuultavaa materiaalia, jotta työpöytä näkyy terminaalin läpi. Alusta määrittää sumennuksen määrän.</value>
+    <value>Käytä järjestelmän läpikuultavaa materiaalia, jotta työpöytä näkyy päätteen läpi. Alusta määrittää sumennuksen määrän.</value>
   </data>
   <data name="QuickTerminalTranslucencyLabel" xml:space="preserve">
     <value>Läpikuultavuus</value>
   </data>
   <data name="QuickTerminalTranslucencyName" xml:space="preserve">
-    <value>Pikaterminaalin läpikuultavuus</value>
+    <value>Pikapäätteen läpikuultavuus</value>
   </data>
   <data name="QuickTerminalUnavailable" xml:space="preserve">
-    <value>Pikaterminaali ei ole käytettävissä</value>
+    <value>Pikapääte ei ole käytettävissä</value>
   </data>
   <data name="ReconnectAttempting" xml:space="preserve">
     <value>Uudelleenyhdistäminen {attempt}/{maximum} käynnissä</value>
@@ -595,10 +595,10 @@
     <value>Uudelleenyhdistäminen {attempt}/{maximum} {seconds} s kuluttua</value>
   </data>
   <data name="ReconnectWaitingForSession" xml:space="preserve">
-    <value>Odotetaan uudelleenyhdistettyä terminaalia</value>
+    <value>Odotetaan uudelleenyhdistettyä päätettä</value>
   </data>
   <data name="RecordQuickTerminalShortcutName" xml:space="preserve">
-    <value>Tallenna pikaterminaalin yleinen pikanäppäin</value>
+    <value>Tallenna pikapäätteen yleinen pikanäppäin</value>
   </data>
   <data name="RecordShortcut" xml:space="preserve">
     <value>Tallenna…</value>
@@ -607,7 +607,7 @@
     <value>Asenna tämän yhteyden tarvitsema ohjelma ja yritä sitten uudelleen.</value>
   </data>
   <data name="RecoveryMultiplexerMissing" xml:space="preserve">
-    <value>Avaa tavallinen terminaali ja asenna tmux tai GNU Screen etäpalvelimelle valitsemalla Jatka ilman jatkuvuutta. Avaa sen jälkeen uusi terminaali käyttääksesi jatkuvuutta. Jatka ilman jatkuvuutta koskee vain tätä välilehteä. Työtilan asetus pysyy muuttumattomana.</value>
+    <value>Avaa tavallinen pääte ja asenna tmux tai GNU Screen etäpalvelimelle valitsemalla Jatka ilman jatkuvuutta. Avaa sen jälkeen uusi pääte käyttääksesi jatkuvuutta. Jatka ilman jatkuvuutta koskee vain tätä välilehteä. Työtilan asetus pysyy muuttumattomana.</value>
   </data>
   <data name="RecoveryProvideAuthentication" xml:space="preserve">
     <value>Tarkista tämän yhteyden kirjautumisasetukset ja yritä sitten uudelleen.</value>
@@ -622,10 +622,10 @@
     <value>Aloita uusi istunto sulkemalla tämä epäonnistunut välilehti ja avaamalla yhteys uudelleen. Jatka ilman jatkuvuutta koskee vain tätä välilehteä. Työtilan asetus pysyy muuttumattomana.</value>
   </data>
   <data name="ResizeQuickTerminalName" xml:space="preserve">
-    <value>Muuta pikaterminaalin kokoa</value>
+    <value>Muuta pikapäätteen kokoa</value>
   </data>
   <data name="ResizeQuickTerminalTooltip" xml:space="preserve">
-    <value>Muuta pikaterminaalin kokoa vetämällä</value>
+    <value>Muuta pikapäätteen kokoa vetämällä</value>
   </data>
   <data name="RestoredConnectionGone" xml:space="preserve">
     <value>Palautettu yhteys ei ole enää käytettävissä. Valitse toinen yhteys.</value>
@@ -634,7 +634,7 @@
     <value>Yritä yhteyttä uudelleen</value>
   </data>
   <data name="SavedSessionUnavailable" xml:space="preserve">
-    <value>Tallennettu terminaali-istunto ei ole käytettävissä</value>
+    <value>Tallennettu pääteistunto ei ole käytettävissä</value>
   </data>
   <data name="ScrollbackRange" xml:space="preserve">
     <value>Valitse vierityspuskurin pituus väliltä 0–10 000 000 riviä.</value>
@@ -646,19 +646,19 @@
     <value>Anna valinnan väri kuutena heksadesimaalinumerona, kuten #1E1E2E.</value>
   </data>
   <data name="SessionClosedStatus" xml:space="preserve">
-    <value>Terminaali-istunto suljettu.</value>
+    <value>Pääteistunto suljettu.</value>
   </data>
   <data name="SessionEndedStatus" xml:space="preserve">
     <value>Istunto päättyi</value>
   </data>
   <data name="SessionInputFailed" xml:space="preserve">
-    <value>Asura ei voinut lähettää syötettä tähän terminaaliin. Jos se ei yhdistä uudelleen, sulje välilehti ja avaa uusi terminaali.</value>
+    <value>Asura ei voinut lähettää syötettä tähän päätteeseen. Jos se ei yhdistä uudelleen, sulje välilehti ja avaa uusi pääte.</value>
   </data>
   <data name="SessionIsClosed" xml:space="preserve">
-    <value>Terminaali-istunto on suljettu.</value>
+    <value>Pääteistunto on suljettu.</value>
   </data>
   <data name="SessionOutputFailed" xml:space="preserve">
-    <value>Asura lakkasi vastaanottamasta tulostetta tästä terminaalista. Jos se ei yhdistä uudelleen, sulje välilehti ja avaa uusi terminaali.</value>
+    <value>Asura lakkasi vastaanottamasta tulostetta tästä päätteestä. Jos se ei yhdistä uudelleen, sulje välilehti ja avaa uusi pääte.</value>
   </data>
   <data name="SessionSshEnded" xml:space="preserve">
     <value>SSH-istunto päättyi.</value>
@@ -673,19 +673,28 @@
     <value>OpenSSH-prosessi päättyi paluukoodilla {code}.</value>
   </data>
   <data name="SessionTerminalExited" xml:space="preserve">
-    <value>Terminaaliprosessi päättyi.</value>
+    <value>Pääteprosessi päättyi.</value>
   </data>
   <data name="SessionTerminalExitedWithCode" xml:space="preserve">
-    <value>Terminaaliprosessi päättyi paluukoodilla {code}.</value>
+    <value>Pääteprosessi päättyi paluukoodilla {code}.</value>
   </data>
   <data name="ShortcutBackendUnsupported" xml:space="preserve">
-    <value>Yleiset pikaterminaalin pikanäppäimet eivät ole käytettävissä tässä työpöytätaustajärjestelmässä.</value>
+    <value>Yleiset pikapäätteen pikanäppäimet eivät ole käytettävissä tässä työpöytätaustajärjestelmässä.</value>
   </data>
   <data name="ShortcutEmpty" xml:space="preserve">
-    <value>Anna pikanäppäin pikaterminaalille, esimerkiksi {example}.</value>
+    <value>Anna pikanäppäin pikapäätteelle, esimerkiksi {example}.</value>
   </data>
   <data name="ShortcutInUse" xml:space="preserve">
     <value>Toinen sovellus käyttää jo tätä pikanäppäintä.</value>
+  </data>
+  <data name="ShortcutMacNotGlobal" xml:space="preserve">
+    <value>macOS ei voi käyttää tätä pikanäppäintä yleisenä pikanäppäimenä. Valitse toinen.</value>
+  </data>
+  <data name="ShortcutMacRejected" xml:space="preserve">
+    <value>macOS ei hyväksynyt tätä pikanäppäintä. Valitse toinen.</value>
+  </data>
+  <data name="ShortcutMacRejectedRetry" xml:space="preserve">
+    <value>macOS ei hyväksynyt tätä pikanäppäintä. Yritä uudelleen tai valitse toinen.</value>
   </data>
   <data name="ShortcutNeedsModifier" xml:space="preserve">
     <value>Käytä näppäimen kanssa vähintään yhtä muuntonäppäintä, esimerkiksi {example}.</value>
@@ -694,16 +703,16 @@
     <value>Pikanäppäimen rekisteröintiä ei ole vielä tarkistettu.</value>
   </data>
   <data name="ShortcutNotPassed" xml:space="preserve">
-    <value>Pikanäppäintä ei voitu välittää terminaaliin turvallisesti.</value>
+    <value>Pikanäppäintä ei voitu välittää päätteeseen turvallisesti.</value>
   </data>
   <data name="ShortcutPending" xml:space="preserve">
-    <value>Odotetaan terminaalin pikanäppäimen loppuosaa.</value>
+    <value>Odotetaan päätteen pikanäppäimen loppuosaa.</value>
   </data>
   <data name="ShortcutRegistered" xml:space="preserve">
     <value>{shortcut} on rekisteröity yleiseksi pikanäppäimeksi.</value>
   </data>
   <data name="ShortcutRegistrationFailed" xml:space="preserve">
-    <value>Asura ei voinut asettaa yhdistelmää {shortcut} yleiseksi pikanäppäimeksi. {reason} Pikaterminaalilla ei ole yleistä pikanäppäintä ennen kuin valitset toisen. Sillä välin voit tuoda sen näkyviin Näytä-valikosta.</value>
+    <value>Asura ei voinut asettaa yhdistelmää {shortcut} yleiseksi pikanäppäimeksi. {reason} Pikapäätteellä ei ole yleistä pikanäppäintä ennen kuin valitset toisen. Sillä välin voit tuoda sen näkyviin Näytä-valikosta.</value>
   </data>
   <data name="ShortcutReservedByMenu" xml:space="preserve">
     <value>{shortcut} on Asuran valikkopikanäppäin kohteelle {owner}. Yleinen pikanäppäin vie sen pois valikolta, joten valitse toinen pikanäppäin.</value>
@@ -712,13 +721,13 @@
     <value>{shortcut} on macOS:n varaama toiminnolle {owner}. Yleinen pikanäppäin vie sen kaikilta sovelluksilta, joten valitse toinen pikanäppäin.</value>
   </data>
   <data name="ShortcutTimedOut" xml:space="preserve">
-    <value>Pikanäppäin aikakatkaistiin, eikä sitä voitu välittää terminaaliin turvallisesti.</value>
+    <value>Pikanäppäin aikakatkaistiin, eikä sitä voitu välittää päätteeseen turvallisesti.</value>
   </data>
   <data name="ShortcutUnreadable" xml:space="preserve">
     <value>Anna yksi näppäin ja vähintään yksi muuntonäppäin, esimerkiksi {example}.</value>
   </data>
   <data name="ShortcutWaylandUnsupported" xml:space="preserve">
-    <value>Yleiset pikaterminaalin pikanäppäimet edellyttävät X11-istuntoa; tämä Wayland-komposiittori ei tarjoa Asuralle turvallista yleisten pikanäppäinten protokollaa.</value>
+    <value>Yleiset pikapäätteen pikanäppäimet edellyttävät X11-istuntoa; tämä Wayland-komposiittori ei tarjoa Asuralle turvallista yleisten pikanäppäinten protokollaa.</value>
   </data>
   <data name="ShortcutWindowsNotGlobal" xml:space="preserve">
     <value>Windows ei voi käyttää tätä pikanäppäintä yleisenä pikanäppäimenä. Valitse toinen.</value>
@@ -730,7 +739,7 @@
     <value>Windows ei hyväksynyt tätä pikanäppäintä. Yritä uudelleen tai valitse toinen.</value>
   </data>
   <data name="ShortcutX11DisplayUnavailable" xml:space="preserve">
-    <value>Yleiset pikaterminaalin pikanäppäimet edellyttävät käytettävissä olevaa X11 DISPLAY -muuttujaa.</value>
+    <value>Yleiset pikapäätteen pikanäppäimet edellyttävät käytettävissä olevaa X11 DISPLAY -muuttujaa.</value>
   </data>
   <data name="ShortcutX11NotGlobal" xml:space="preserve">
     <value>Ikkunointijärjestelmä ei voi käyttää tätä pikanäppäintä yleisenä pikanäppäimenä. Valitse toinen.</value>
@@ -742,13 +751,13 @@
     <value>Ikkunointijärjestelmä ei hyväksynyt tätä pikanäppäintä. Yritä uudelleen tai valitse toinen.</value>
   </data>
   <data name="Starting" xml:space="preserve">
-    <value>Käynnistetään terminaalia</value>
+    <value>Käynnistetään päätettä</value>
   </data>
   <data name="StartingReconnected" xml:space="preserve">
-    <value>Käynnistetään uudelleenyhdistettyä terminaalia</value>
+    <value>Käynnistetään uudelleenyhdistettyä päätettä</value>
   </data>
   <data name="StartingTerminal" xml:space="preserve">
-    <value>Käynnistetään terminaalia</value>
+    <value>Käynnistetään päätettä</value>
   </data>
   <data name="StartupCommandsAuditUnavailable" xml:space="preserve">
     <value>Käynnistyskomentoja ei lähetetty, koska tarkastusloki ei ole käytettävissä.</value>
@@ -757,10 +766,10 @@
     <value>Tallennettujen käynnistyskomentojen lähettäminen peruutettiin.</value>
   </data>
   <data name="StartupCommandsNotAcknowledged" xml:space="preserve">
-    <value>Terminaali ei kuitannut tallennettuja käynnistyskomentoja. Asura yrittää lähettää saman erän uudelleen.</value>
+    <value>Pääte ei kuitannut tallennettuja käynnistyskomentoja. Asura yrittää lähettää saman erän uudelleen.</value>
   </data>
   <data name="StartupCommandsRejected" xml:space="preserve">
-    <value>Käynnissä oleva terminaali hylkäsi tallennetut käynnistyskomennot.</value>
+    <value>Käynnissä oleva pääte hylkäsi tallennetut käynnistyskomennot.</value>
   </data>
   <data name="StartupCommandsSentAuditFailed" xml:space="preserve">
     <value>Käynnistyskomennot lähetettiin, mutta niiden tarkastusmerkintää ei voitu tallentaa. Niitä ei lähetetä uudelleen.</value>
@@ -802,13 +811,13 @@
     <value>Odottaa</value>
   </data>
   <data name="SurfaceHelp" xml:space="preserve">
-    <value>Terminaalin teksti on sen arvo. Uusi tuloste ilmoitetaan sitä mukaa kuin se saapuu. Siirry kopiointitilaan tarkastellaksesi tulostetta rivi kerrallaan nuolinäppäimillä.</value>
+    <value>Päätteen teksti on sen arvo. Uusi tuloste ilmoitetaan sitä mukaa kuin se saapuu. Siirry kopiointitilaan tarkastellaksesi tulostetta rivi kerrallaan nuolinäppäimillä.</value>
   </data>
   <data name="TabOpenFailed" xml:space="preserve">
-    <value>Pikaterminaali ei voinut avata tätä välilehteä. Sulje se ja yritä uudelleen.</value>
+    <value>Pikapääte ei voinut avata tätä välilehteä. Sulje se ja yritä uudelleen.</value>
   </data>
   <data name="TerminalAccessibleName" xml:space="preserve">
-    <value>Terminaali</value>
+    <value>Pääte</value>
   </data>
   <data name="TerminalBellModeDisabled" xml:space="preserve">
     <value>Ei käytössä</value>
@@ -841,7 +850,7 @@
     <value>xterm-256color</value>
   </data>
   <data name="TerminalCouldNotStart" xml:space="preserve">
-    <value>Terminaali ei voinut käynnistyä.</value>
+    <value>Pääte ei voinut käynnistyä.</value>
   </data>
   <data name="TerminalCursorStyleBar" xml:space="preserve">
     <value>Pystyviiva</value>
@@ -853,7 +862,7 @@
     <value>Alleviivaus</value>
   </data>
   <data name="TerminalDrawFailed" xml:space="preserve">
-    <value>Terminaali ei voinut aloittaa tekstinsä piirtämistä.</value>
+    <value>Pääte ei voinut aloittaa tekstinsä piirtämistä.</value>
   </data>
   <data name="TerminalLinkPolicyConfirmBeforeOpen" xml:space="preserve">
     <value>Vahvista ennen avaamista</value>
@@ -865,16 +874,16 @@
     <value>Avaa</value>
   </data>
   <data name="TerminalNotAvailable" xml:space="preserve">
-    <value>Terminaali ei ole käytettävissä.</value>
+    <value>Pääte ei ole käytettävissä.</value>
   </data>
   <data name="TerminalNotResponding" xml:space="preserve">
-    <value>Terminaali lakkasi vastaamasta. Sulje tämä paneeli ja avaa uusi terminaali.</value>
+    <value>Pääte lakkasi vastaamasta. Sulje tämä paneeli ja avaa uusi pääte.</value>
   </data>
   <data name="TerminalPanelTitle" xml:space="preserve">
-    <value>Terminaali</value>
+    <value>Pääte</value>
   </data>
   <data name="TerminalSessionEnded" xml:space="preserve">
-    <value>Terminaali-istunto päättyi.</value>
+    <value>Pääteistunto päättyi.</value>
   </data>
   <data name="TerminalShellIntegrationModeBash" xml:space="preserve">
     <value>Bash</value>
@@ -898,22 +907,22 @@
     <value>Zsh</value>
   </data>
   <data name="TerminalStartFailedClose" xml:space="preserve">
-    <value>Terminaali ei voinut käynnistyä. Sulje tämä paneeli ja avaa uusi terminaali.</value>
+    <value>Pääte ei voinut käynnistyä. Sulje tämä paneeli ja avaa uusi pääte.</value>
   </data>
   <data name="TextColorInvalid" xml:space="preserve">
     <value>Anna tekstin väri kuutena heksadesimaalinumerona, kuten #1E1E2E.</value>
   </data>
   <data name="TextSizeNotReady" xml:space="preserve">
-    <value>Tekstin kokoa ei voi muuttaa ennen kuin terminaali on valmis.</value>
+    <value>Tekstin kokoa ei voi muuttaa ennen kuin pääte on valmis.</value>
   </data>
   <data name="ToggleAgentPanel" xml:space="preserve">
     <value>Näytä tai piilota agenttipaneeli</value>
   </data>
   <data name="UnpinAgentPanel" xml:space="preserve">
-    <value>Irrota — kellu pikaterminaalin päällä</value>
+    <value>Irrota — kellu pikapäätteen päällä</value>
   </data>
   <data name="UseDefaultQuickTerminalShortcutName" xml:space="preserve">
-    <value>Käytä pikaterminaalin yleistä oletuspikanäppäintä</value>
+    <value>Käytä pikapäätteen yleistä oletuspikanäppäintä</value>
   </data>
   <data name="UseDefaultShortcut" xml:space="preserve">
     <value>Käytä oletusta</value>
@@ -922,7 +931,7 @@
     <value>Vahvistetaan tallennettua yhteysprofiilia…</value>
   </data>
   <data name="WaitForActiveTerminal" xml:space="preserve">
-    <value>Odota, että aktiivinen terminaali yhdistyy, tai valitse laajempi kohdealue.</value>
+    <value>Odota, että aktiivinen pääte yhdistyy, tai valitse laajempi kohdealue.</value>
   </data>
   <data name="WaitingToReconnect" xml:space="preserve">
     <value>Odotetaan uudelleenyhdistämistä</value>
@@ -940,9 +949,9 @@
     <value>Työhakemistossa käynnistäminen SSH:n yli edellyttää isäntää, jossa on /bin/sh. Windowsin OpenSSH:ta käyttävät isännät eivät tue tätä asetusta.</value>
   </data>
   <data name="WorkspaceContextUnavailable" xml:space="preserve">
-    <value>Pikaterminaalin työtilakonteksti ei ole tilapäisesti käytettävissä.</value>
+    <value>Pikapäätteen työtilakonteksti ei ole tilapäisesti käytettävissä.</value>
   </data>
   <data name="WorkspaceReopenFailed" xml:space="preserve">
-    <value>Pikaterminaali ei voinut avata työtilaansa uudelleen. Avaa pikaterminaali uudelleen.</value>
+    <value>Pikapääte ei voinut avata työtilaansa uudelleen. Avaa pikapääte uudelleen.</value>
   </data>
 </root>

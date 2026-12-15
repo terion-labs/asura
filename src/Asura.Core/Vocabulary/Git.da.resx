@@ -22,7 +22,7 @@
     <value>{kind, select, Merge {Afbryd merge?} Rebase {Afbryd rebase?} CherryPick {Afbryd cherry-pick?} Revert {Afbryd revert?} Bisect {Afbryd bisect?} other {Afbryd handling?}}</value>
   </data>
   <data name="ActivityFailureOutcome" xml:space="preserve">
-    <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
+    <value>{code, select, Unsupported {Ikke understøttet her} GitUnavailable {Git er ikke tilgængelig} NotARepository {Ikke et Git-repository} CommandFailed {Git rapporterede en fejl} InvalidResponse {Ulæseligt output fra Git} ConnectionFailed {Kunne ikke oprette forbindelse} TimedOut {Timeout} Cancelled {Annulleret} OwnershipUntrusted {Repositoryets ejer er ikke betroet} CredentialStorageFailed {Legitimationsoplysninger blev ikke gemt} AuthenticationRequired {Login påkrævet} other {Mislykkedes}}</value>
   </data>
   <data name="ActivityLogEmpty" xml:space="preserve">
     <value>Ingen handlinger i dette panel endnu.</value>
@@ -1044,7 +1044,7 @@ Filobjekt, stadie 3: {fileObject}</value>
     <value>Navn / version</value>
   </data>
   <data name="GitFlowPendingLabel" xml:space="preserve">
-    <value>{kind, select, Feature {Git Flow-afslutning · Feature {name} · {completed}/{total} trin fuldført} Release {Git Flow-afslutning · Release {name} · {completed}/{total} trin fuldført} Hotfix {Git Flow-afslutning · Hotfix {name} · {completed}/{total} trin fuldført} other {Git Flow-afslutning · {identifier} {name} · {completed}/{total} trin fuldført}}</value>
+    <value>{kind, select, Feature {Git Flow-afslutning · feature “{name}” · {completed}/{total} trin fuldført} Release {Git Flow-afslutning · release “{name}” · {completed}/{total} trin fuldført} Hotfix {Git Flow-afslutning · hotfix “{name}” · {completed}/{total} trin fuldført} other {Git Flow-afslutning · branch “{name}” · {completed}/{total} trin fuldført}}</value>
   </data>
   <data name="GitFlowPendingReadFailed" xml:space="preserve">
     <value>Kunne ikke læse Git Flow-afslutningen</value>
@@ -1641,7 +1641,7 @@ Remote: {remote}</value>
     <value>Åbn repository</value>
   </data>
   <data name="OperationInProgress" xml:space="preserve">
-    <value>{kind, select, Normal {Normal i gang · {files}} Merge {Merge i gang · {files}} Rebase {Rebase i gang · {files}} CherryPick {CherryPick i gang · {files}} Revert {Revert i gang · {files}} other {Bisect i gang · {files}}}</value>
+    <value>{kind, select, Normal {Handling i gang · {files}} Merge {Merge i gang · {files}} Rebase {Rebase i gang · {files}} CherryPick {Cherry-pick i gang · {files}} Revert {Revert i gang · {files}} other {Bisect i gang · {files}}}</value>
   </data>
   <data name="OutputGitOperationOutputName" xml:space="preserve">
     <value>Output fra Git-handling</value>

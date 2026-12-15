@@ -49,6 +49,28 @@ public sealed class SettingsSearchAndNotificationSettingsTests
     public void Pane_names_and_keywords_find_their_pane(string query, SettingsPage expected) =>
         Assert.Contains(expected, new SettingsSearchIndex().Match(query));
 
+    /// <summary>
+    /// In another language a page answers to its name and search words in that
+    /// language and still to the English ones people type out of habit.
+    /// </summary>
+    [Theory]
+    [InlineData("de", "erscheinungsbild", SettingsPage.Appearance)]
+    [InlineData("de", "dunkelmodus", SettingsPage.Appearance)]
+    [InlineData("de", "dark mode", SettingsPage.Appearance)]
+    [InlineData("de", "appearance", SettingsPage.Appearance)]
+    [InlineData("ru", "горячие клавиши", SettingsPage.Keybindings)]
+    [InlineData("ru", "tmux", SettingsPage.Keybindings)]
+    [InlineData("ru", "связка ключей", SettingsPage.Secrets)]
+    [InlineData("ru", "keychain", SettingsPage.Secrets)]
+    [InlineData("ja", "ダーク", SettingsPage.Appearance)]
+    public void Localized_and_English_words_find_their_pane(string language, string query, SettingsPage expected)
+    {
+        using var culture = new CultureScope(language);
+
+        Assert.Contains(expected, new SettingsSearchIndex().Match(query));
+        Assert.True(SettingsSearchIndex.MatchesPage(expected, query));
+    }
+
     [Fact]
     public void Row_text_is_searchable_and_every_word_must_appear_in_one_entry()
     {

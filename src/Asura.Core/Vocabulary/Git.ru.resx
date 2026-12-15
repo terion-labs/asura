@@ -22,7 +22,7 @@
     <value>{kind, select, Merge {Прервать слияние?} Rebase {Прервать перебазирование?} CherryPick {Прервать cherry-pick?} Revert {Прервать откат?} Bisect {Прервать bisect?} other {Прервать операцию?}}</value>
   </data>
   <data name="ActivityFailureOutcome" xml:space="preserve">
-    <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
+    <value>{code, select, Unsupported {Здесь не поддерживается} GitUnavailable {Git недоступен} NotARepository {Не репозиторий Git} CommandFailed {Git сообщил об ошибке} InvalidResponse {Нечитаемый вывод Git} ConnectionFailed {Не удалось подключиться} TimedOut {Истекло время ожидания} Cancelled {Отменено} OwnershipUntrusted {Владелец репозитория не признан доверенным} CredentialStorageFailed {Учётные данные не сохранены} AuthenticationRequired {Требуется вход} other {Ошибка}}</value>
   </data>
   <data name="ActivityLogEmpty" xml:space="preserve">
     <value>В этой панели пока нет операций.</value>
@@ -1044,7 +1044,7 @@
     <value>Имя / версия</value>
   </data>
   <data name="GitFlowPendingLabel" xml:space="preserve">
-    <value>{kind, select, Feature {Завершение Git Flow · Feature {name} · выполнено шагов: {completed}/{total}} Release {Завершение Git Flow · Release {name} · выполнено шагов: {completed}/{total}} Hotfix {Завершение Git Flow · Hotfix {name} · выполнено шагов: {completed}/{total}} other {Завершение Git Flow · {identifier} {name} · выполнено шагов: {completed}/{total}}}</value>
+    <value>{kind, select, Feature {Завершение Git Flow · ветка feature «{name}» · выполнено шагов: {completed}/{total}} Release {Завершение Git Flow · ветка release «{name}» · выполнено шагов: {completed}/{total}} Hotfix {Завершение Git Flow · ветка hotfix «{name}» · выполнено шагов: {completed}/{total}} other {Завершение Git Flow · ветка «{name}» · выполнено шагов: {completed}/{total}}}</value>
   </data>
   <data name="GitFlowPendingReadFailed" xml:space="preserve">
     <value>Не удалось прочитать завершение Git Flow</value>
@@ -1641,7 +1641,7 @@ ID блокировки: {id}
     <value>Открыть репозиторий</value>
   </data>
   <data name="OperationInProgress" xml:space="preserve">
-    <value>{kind, select, Normal {Выполняется Normal · {files}} Merge {Выполняется Merge · {files}} Rebase {Выполняется Rebase · {files}} CherryPick {Выполняется CherryPick · {files}} Revert {Выполняется Revert · {files}} other {Выполняется Bisect · {files}}}</value>
+    <value>{kind, select, Normal {Выполняется операция · {files}} Merge {Выполняется слияние · {files}} Rebase {Выполняется перебазирование · {files}} CherryPick {Выполняется cherry-pick · {files}} Revert {Выполняется откат · {files}} other {Выполняется bisect · {files}}}</value>
   </data>
   <data name="OutputGitOperationOutputName" xml:space="preserve">
     <value>Вывод операции Git</value>

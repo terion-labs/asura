@@ -1807,6 +1807,51 @@ public static partial class SettingsText
     /// <summary>Changes to language and region apply after Asura restarts.</summary>
     public static string RestartNote => Catalog.Get(nameof(RestartNote));
 
+    /// <summary>about version update updates license licenses acknowledgments</summary>
+    public static string SearchKeywordsAbout => Catalog.Get(nameof(SearchKeywordsAbout));
+
+    /// <summary>ai agent model provider prompt mcp server tools llm compaction permissions desktop automation accessibility</summary>
+    public static string SearchKeywordsAgent => Catalog.Get(nameof(SearchKeywordsAgent));
+
+    /// <summary>theme dark light mode color colour accent text size font scale density corners translucency transparency glass tab bar sidebar palette contrast</summary>
+    public static string SearchKeywordsAppearance => Catalog.Get(nameof(SearchKeywordsAppearance));
+
+    /// <summary>browser web profile cookies http authentication private</summary>
+    public static string SearchKeywordsBrowser => Catalog.Get(nameof(SearchKeywordsBrowser));
+
+    /// <summary>connection connections saved host server ssh local docker wsl kubernetes cluster database sql file provider sftp s3 credential</summary>
+    public static string SearchKeywordsConnections => Catalog.Get(nameof(SearchKeywordsConnections));
+
+    /// <summary>data diagnostics export support recovery onboarding storage logs</summary>
+    public static string SearchKeywordsDiagnostics => Catalog.Get(nameof(SearchKeywordsDiagnostics));
+
+    /// <summary>file files transfer preview cache download remote</summary>
+    public static string SearchKeywordsFiles => Catalog.Get(nameof(SearchKeywordsFiles));
+
+    /// <summary>git executable commit subject spelling dictionary diff whitespace fetch custom commands</summary>
+    public static string SearchKeywordsGit => Catalog.Get(nameof(SearchKeywordsGit));
+
+    /// <summary>keybinding keybindings keyboard shortcut shortcuts hotkey key binding prefix tmux record</summary>
+    public static string SearchKeywordsKeybindings => Catalog.Get(nameof(SearchKeywordsKeybindings));
+
+    /// <summary>network proxy vpn socks tunnel route routes kill switch connection wireguard openvpn tailscale anyconnect direct</summary>
+    public static string SearchKeywordsNetworking => Catalog.Get(nameof(SearchKeywordsNetworking));
+
+    /// <summary>notification notifications alert alerts banner badge permission</summary>
+    public static string SearchKeywordsNotifications => Catalog.Get(nameof(SearchKeywordsNotifications));
+
+    /// <summary>quick terminal hotkey drop-down dropdown escape display monitor</summary>
+    public static string SearchKeywordsQuickTerminal => Catalog.Get(nameof(SearchKeywordsQuickTerminal));
+
+    /// <summary>security secret secrets credential credentials password keychain encryption pin lock history privacy</summary>
+    public static string SearchKeywordsSecrets => Catalog.Get(nameof(SearchKeywordsSecrets));
+
+    /// <summary>terminal shell cursor scrollback clipboard bell ime multiplex tmux screen ssh links keymap close running sessions</summary>
+    public static string SearchKeywordsTerminal => Catalog.Get(nameof(SearchKeywordsTerminal));
+
+    /// <summary>workspace screen saved screen layout restore sessions start isolation container import export definition</summary>
+    public static string SearchKeywordsWorkspaces => Catalog.Get(nameof(SearchKeywordsWorkspaces));
+
     /// <summary>API Key</summary>
     public static string SecretKindApiKey => Catalog.Get(nameof(SecretKindApiKey));
 

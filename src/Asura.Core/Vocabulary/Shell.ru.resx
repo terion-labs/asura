@@ -736,7 +736,7 @@
     <value>Asura не смогла проверить этот импорт. Повторите попытку.</value>
   </data>
   <data name="DefinitionBundleDatabaseSessionsLocal" xml:space="preserve">
-    <value>Это рабочее пространство содержит локальные для устройства сеансы баз данных. Их конфиденциальные адреса и учётные данные не импортируются; выберите эти подключения к БД заново после открытия.</value>
+    <value>Это рабочее пространство содержит локальные для устройства сеансы баз данных. Их конфиденциальные адреса и учётные данные не импортируются; выберите эти подключения к базам данных заново после открытия.</value>
   </data>
   <data name="DefinitionBundleDuplicateItem" xml:space="preserve">
     <value>Файл содержит один и тот же элемент несколько раз.</value>
@@ -1024,16 +1024,16 @@
     <value>Схема клавиш содержит сочетание или базовую схему, которые эта версия Asura не может использовать.</value>
   </data>
   <data name="DefinitionItemNamed" xml:space="preserve">
-    <value>{kind, select, connection {подключение «{name}»} layout {макет «{name}»} screen {экран «{name}»} workspace {рабочее пространство «{name}»} theme {тема «{name}»} terminalProfile {профиль терминала «{name}»} keymap {схема клавиш «{name}»} fileProvider {файловый провайдер «{name}»} aiProvider {ИИ-провайдер «{name}»} mcpServer {MCP-сервер «{name}»} browserProfile {профиль браузера «{name}»} kubernetesConnection {подключение Kubernetes «{name}»} databaseConnection {подключение к БД «{name}»} quickTerminal {настройка быстрого терминала «{name}»} route {маршрут «{name}»} networkSettings {настройка сети «{name}»} other {элемент «{name}»}}</value>
+    <value>{kind, select, connection {подключение «{name}»} layout {макет «{name}»} screen {экран «{name}»} workspace {рабочее пространство «{name}»} theme {тема «{name}»} terminalProfile {профиль терминала «{name}»} keymap {схема клавиш «{name}»} fileProvider {файловый провайдер «{name}»} aiProvider {ИИ-провайдер «{name}»} mcpServer {MCP-сервер «{name}»} browserProfile {профиль браузера «{name}»} kubernetesConnection {подключение Kubernetes «{name}»} databaseConnection {подключение к базе данных «{name}»} quickTerminal {настройка быстрого терминала «{name}»} route {маршрут «{name}»} networkSettings {настройка сети «{name}»} other {элемент «{name}»}}</value>
   </data>
   <data name="DefinitionItemNamedAtStart" xml:space="preserve">
-    <value>{kind, select, connection {Подключение «{name}»} layout {Макет «{name}»} screen {Экран «{name}»} workspace {Рабочее пространство «{name}»} theme {Тема «{name}»} terminalProfile {Профиль терминала «{name}»} keymap {Схема клавиш «{name}»} fileProvider {Файловый провайдер «{name}»} aiProvider {ИИ-провайдер «{name}»} mcpServer {MCP-сервер «{name}»} browserProfile {Профиль браузера «{name}»} kubernetesConnection {Подключение Kubernetes «{name}»} databaseConnection {Подключение к БД «{name}»} quickTerminal {Настройка быстрого терминала «{name}»} route {Маршрут «{name}»} networkSettings {Настройка сети «{name}»} other {Элемент «{name}»}}</value>
+    <value>{kind, select, connection {Подключение «{name}»} layout {Макет «{name}»} screen {Экран «{name}»} workspace {Рабочее пространство «{name}»} theme {Тема «{name}»} terminalProfile {Профиль терминала «{name}»} keymap {Схема клавиш «{name}»} fileProvider {Файловый провайдер «{name}»} aiProvider {ИИ-провайдер «{name}»} mcpServer {MCP-сервер «{name}»} browserProfile {Профиль браузера «{name}»} kubernetesConnection {Подключение Kubernetes «{name}»} databaseConnection {Подключение к базе данных «{name}»} quickTerminal {Настройка быстрого терминала «{name}»} route {Маршрут «{name}»} networkSettings {Настройка сети «{name}»} other {Элемент «{name}»}}</value>
   </data>
   <data name="DefinitionItemNeedsUpdate" xml:space="preserve">
     <value>Эта версия Asura не может прочитать один из элементов. Обновите Asura и повторите попытку.</value>
   </data>
   <data name="DefinitionItemNoun" xml:space="preserve">
-    <value>{kind, select, connection {подключение} layout {макет} screen {экран} workspace {рабочее пространство} theme {тема} terminalProfile {профиль терминала} keymap {схема клавиш} fileProvider {файловый провайдер} aiProvider {ИИ-провайдер} mcpServer {MCP-сервер} browserProfile {профиль браузера} kubernetesConnection {подключение Kubernetes} databaseConnection {подключение к БД} quickTerminal {настройка быстрого терминала} route {маршрут} networkSettings {настройка сети} other {элемент}}</value>
+    <value>{kind, select, connection {подключение} layout {макет} screen {экран} workspace {рабочее пространство} theme {тема} terminalProfile {профиль терминала} keymap {схема клавиш} fileProvider {файловый провайдер} aiProvider {ИИ-провайдер} mcpServer {MCP-сервер} browserProfile {профиль браузера} kubernetesConnection {подключение Kubernetes} databaseConnection {подключение к базе данных} quickTerminal {настройка быстрого терминала} route {маршрут} networkSettings {настройка сети} other {элемент}}</value>
   </data>
   <data name="DefinitionItemScreenIncomplete" xml:space="preserve">
     <value>Экран использует макет, панель или подключение, которые недоступны.</value>
@@ -1045,7 +1045,7 @@
     <value>Профилю терминала требуется схема клавиш. Выберите её и сохраните снова.</value>
   </data>
   <data name="DefinitionItemThis" xml:space="preserve">
-    <value>{kind, select, connection {Это подключение} layout {Этот макет} screen {Этот экран} workspace {Это рабочее пространство} theme {Эта тема} terminalProfile {Этот профиль терминала} keymap {Эта схема клавиш} fileProvider {Этот файловый провайдер} aiProvider {Этот ИИ-провайдер} mcpServer {Этот MCP-сервер} browserProfile {Этот профиль браузера} kubernetesConnection {Это подключение Kubernetes} databaseConnection {Это подключение к БД} quickTerminal {Эта настройка быстрого терминала} route {Этот маршрут} networkSettings {Эта настройка сети} other {Этот элемент}}</value>
+    <value>{kind, select, connection {Это подключение} layout {Этот макет} screen {Этот экран} workspace {Это рабочее пространство} theme {Эта тема} terminalProfile {Этот профиль терминала} keymap {Эта схема клавиш} fileProvider {Этот файловый провайдер} aiProvider {Этот ИИ-провайдер} mcpServer {Этот MCP-сервер} browserProfile {Этот профиль браузера} kubernetesConnection {Это подключение Kubernetes} databaseConnection {Это подключение к базе данных} quickTerminal {Эта настройка быстрого терминала} route {Этот маршрут} networkSettings {Эта настройка сети} other {Этот элемент}}</value>
   </data>
   <data name="DefinitionItemTooLarge" xml:space="preserve">
     <value>Элемент слишком велик для импорта или экспорта.</value>
@@ -1054,10 +1054,10 @@
     <value>Используется параметр, который эта версия Asura не распознаёт.</value>
   </data>
   <data name="DefinitionItemWithArticle" xml:space="preserve">
-    <value>{kind, select, connection {подключение} layout {макет} screen {экран} workspace {рабочее пространство} theme {тема} terminalProfile {профиль терминала} keymap {схема клавиш} fileProvider {файловый провайдер} aiProvider {ИИ-провайдер} mcpServer {MCP-сервер} browserProfile {профиль браузера} kubernetesConnection {подключение Kubernetes} databaseConnection {подключение к БД} quickTerminal {настройка быстрого терминала} route {маршрут} networkSettings {настройка сети} other {элемент}}</value>
+    <value>{kind, select, connection {подключение} layout {макет} screen {экран} workspace {рабочее пространство} theme {тема} terminalProfile {профиль терминала} keymap {схема клавиш} fileProvider {файловый провайдер} aiProvider {ИИ-провайдер} mcpServer {MCP-сервер} browserProfile {профиль браузера} kubernetesConnection {подключение Kubernetes} databaseConnection {подключение к базе данных} quickTerminal {настройка быстрого терминала} route {маршрут} networkSettings {настройка сети} other {элемент}}</value>
   </data>
   <data name="DefinitionItemWithArticleAtStart" xml:space="preserve">
-    <value>{kind, select, connection {Подключение} layout {Макет} screen {Экран} workspace {Рабочее пространство} theme {Тема} terminalProfile {Профиль терминала} keymap {Схема клавиш} fileProvider {Файловый провайдер} aiProvider {ИИ-провайдер} mcpServer {MCP-сервер} browserProfile {Профиль браузера} kubernetesConnection {Подключение Kubernetes} databaseConnection {Подключение к БД} quickTerminal {Настройка быстрого терминала} route {Маршрут} networkSettings {Настройка сети} other {Элемент}}</value>
+    <value>{kind, select, connection {Подключение} layout {Макет} screen {Экран} workspace {Рабочее пространство} theme {Тема} terminalProfile {Профиль терминала} keymap {Схема клавиш} fileProvider {Файловый провайдер} aiProvider {ИИ-провайдер} mcpServer {MCP-сервер} browserProfile {Профиль браузера} kubernetesConnection {Подключение Kubernetes} databaseConnection {Подключение к базе данных} quickTerminal {Настройка быстрого терминала} route {Маршрут} networkSettings {Настройка сети} other {Элемент}}</value>
   </data>
   <data name="DefinitionItemYoloNotSaved" xml:space="preserve">
     <value>Режим YOLO применяется только к одному запуску и не может быть сохранён в политике агента.</value>
@@ -1547,10 +1547,10 @@
     <value>Локальное хранение метаданных: до {entries, number} записей на срок до {days} дн.</value>
   </data>
   <data name="HistoryRetentionUnavailable" xml:space="preserve">
-    <value>Настройки конфиденциальности истории недоступны ({code}).</value>
+    <value>{code, select, InvalidRecord {Настройки конфиденциальности истории недоступны. Запись сеанса недействительна.} InvalidHistoryData {Настройки конфиденциальности истории недоступны. Сохранённая история повреждена.} InvalidRetentionData {Настройки конфиденциальности истории недоступны. Сохранённые настройки повреждены.} Conflict {Настройки конфиденциальности истории были изменены в другом месте. Повторите попытку.} StorageUnavailable {Настройки конфиденциальности истории недоступны. Данные используются или заблокированы. Повторите попытку чуть позже.} StorageFailure {Настройки конфиденциальности истории недоступны. Asura не удалось прочитать или записать данные.} Cancelled {Загрузка настроек конфиденциальности истории отменена.} other {Настройки конфиденциальности истории недоступны.}}</value>
   </data>
   <data name="HistorySaveListFailed" xml:space="preserve">
-    <value>Asura не удалось сохранить список недавних сеансов. {reason}</value>
+    <value>{code, select, InvalidRecord {Asura не удалось сохранить список недавних сеансов. Запись сеанса недействительна.} InvalidHistoryData {Asura не удалось сохранить список недавних сеансов. Сохранённая история повреждена.} InvalidRetentionData {Asura не удалось сохранить список недавних сеансов. Сохранённые настройки конфиденциальности истории повреждены.} Conflict {Asura не удалось сохранить список недавних сеансов. Список был изменён в другом месте. Повторите попытку.} StorageUnavailable {Asura не удалось сохранить список недавних сеансов. Данные используются или заблокированы. Повторите попытку чуть позже.} StorageFailure {Asura не удалось сохранить список недавних сеансов. Asura не удалось прочитать или записать данные.} Cancelled {Сохранение списка недавних сеансов отменено.} other {Asura не удалось сохранить список недавних сеансов.}}</value>
   </data>
   <data name="HistorySearchNoMatch" xml:space="preserve">
     <value>Нет сохранённых сеансов, соответствующих запросу «{query}».</value>
@@ -1574,10 +1574,10 @@
     <value>Недавние сеансы сохраняют только названия, время и аналогичные сведения. Команды и вывод терминала не сохраняются.</value>
   </data>
   <data name="HistoryTemporarilyUnavailable" xml:space="preserve">
-    <value>Метаданные недавних сеансов временно недоступны ({code}).</value>
+    <value>Метаданные недавних сеансов временно недоступны.</value>
   </data>
   <data name="HistoryUnavailable" xml:space="preserve">
-    <value>Метаданные недавних сеансов недоступны ({code}).</value>
+    <value>{code, select, InvalidRecord {Метаданные недавних сеансов недоступны. Запись сеанса недействительна.} InvalidHistoryData {Метаданные недавних сеансов недоступны. Сохранённая история повреждена.} InvalidRetentionData {Метаданные недавних сеансов недоступны. Сохранённые настройки конфиденциальности истории повреждены.} Conflict {Метаданные недавних сеансов были изменены в другом месте. Повторите попытку.} StorageUnavailable {Метаданные недавних сеансов недоступны. Данные используются или заблокированы. Повторите попытку чуть позже.} StorageFailure {Метаданные недавних сеансов недоступны. Asura не удалось прочитать или записать данные.} Cancelled {Загрузка метаданных недавних сеансов отменена.} other {Метаданные недавних сеансов недоступны.}}</value>
   </data>
   <data name="HostRefusedCanceled" xml:space="preserve">
     <value>Операция была отменена.</value>
@@ -2459,7 +2459,7 @@
     <value>Рабочее пространство</value>
   </data>
   <data name="MainWorkspaceEnvironmentName" xml:space="preserve">
-    <value>Окружение рабочего пространства</value>
+    <value>Среда рабочего пространства</value>
   </data>
   <data name="MainWorkspaceMissing" xml:space="preserve">
     <value>Это рабочее пространство больше не существует.</value>
@@ -2489,7 +2489,7 @@
     <value>Открыть ссылку</value>
   </data>
   <data name="McpBindingEnvironment" xml:space="preserve">
-    <value>Переменная окружения</value>
+    <value>Переменная среды</value>
   </data>
   <data name="McpBindingHttpHeader" xml:space="preserve">
     <value>HTTP-заголовок</value>
@@ -2656,14 +2656,26 @@
   <data name="PanelTypeBrowserDescription" xml:space="preserve">
     <value>Веб-страницы в панели рядом с вашей работой</value>
   </data>
+  <data name="PanelTypeBrowserKeywords" xml:space="preserve">
+    <value>браузер веб</value>
+  </data>
+  <data name="PanelTypeCreateKeywords" xml:space="preserve">
+    <value>создать новый новая панель</value>
+  </data>
   <data name="PanelTypeDatabase" xml:space="preserve">
     <value>База данных</value>
   </data>
   <data name="PanelTypeDatabaseDescription" xml:space="preserve">
     <value>Запросы к SQLite, PostgreSQL или MySQL</value>
   </data>
+  <data name="PanelTypeDatabaseKeywords" xml:space="preserve">
+    <value>база данных</value>
+  </data>
   <data name="PanelTypeDockerDescription" xml:space="preserve">
     <value>Контейнеры, образы, тома и сети</value>
+  </data>
+  <data name="PanelTypeDockerKeywords" xml:space="preserve">
+    <value>контейнер образ том сеть</value>
   </data>
   <data name="PanelTypeFiles" xml:space="preserve">
     <value>Файлы</value>
@@ -2671,11 +2683,20 @@
   <data name="PanelTypeFilesDescription" xml:space="preserve">
     <value>Просмотр файлов локально или по сохранённому подключению</value>
   </data>
+  <data name="PanelTypeFilesKeywords" xml:space="preserve">
+    <value>файл файлы просмотр файлов</value>
+  </data>
   <data name="PanelTypeGitDescription" xml:space="preserve">
     <value>Индексация, коммиты и просмотр истории</value>
   </data>
+  <data name="PanelTypeGitKeywords" xml:space="preserve">
+    <value>репозиторий коммит ветка различия</value>
+  </data>
   <data name="PanelTypeKubernetesDescription" xml:space="preserve">
     <value>Ресурсы кластера, манифесты и журналы подов</value>
+  </data>
+  <data name="PanelTypeKubernetesKeywords" xml:space="preserve">
+    <value>кластер оркестрация</value>
   </data>
   <data name="PanelTypeProcesses" xml:space="preserve">
     <value>Процессы</value>
@@ -2683,17 +2704,26 @@
   <data name="PanelTypeProcessesDescription" xml:space="preserve">
     <value>Наблюдение за процессами на этом компьютере</value>
   </data>
+  <data name="PanelTypeProcessesKeywords" xml:space="preserve">
+    <value>процесс процессы монитор процессов диспетчер задач</value>
+  </data>
   <data name="PanelTypeStatistics" xml:space="preserve">
     <value>Статистика</value>
   </data>
   <data name="PanelTypeStatisticsDescription" xml:space="preserve">
     <value>Использование CPU, памяти, диска и сети в реальном времени</value>
   </data>
+  <data name="PanelTypeStatisticsKeywords" xml:space="preserve">
+    <value>статистика метрики локальный хост</value>
+  </data>
   <data name="PanelTypeTerminal" xml:space="preserve">
     <value>Терминал</value>
   </data>
   <data name="PanelTypeTerminalDescription" xml:space="preserve">
     <value>Оболочка по умолчанию на этом компьютере</value>
+  </data>
+  <data name="PanelTypeTerminalKeywords" xml:space="preserve">
+    <value>терминал локальный оболочка вкладка консоль</value>
   </data>
   <data name="PanelUnreadNotificationTooltip" xml:space="preserve">
     <value>На этой панели есть непрочитанное уведомление</value>
@@ -2827,9 +2857,6 @@
   <data name="RouteKindMissing" xml:space="preserve">
     <value>Отсутствует</value>
   </data>
-  <data name="RouteKindProxy" xml:space="preserve">
-    <value>Прокси</value>
-  </data>
   <data name="RouteMissingDetail" xml:space="preserve">
     <value>Удалите этот недоступный маршрут перед сохранением.</value>
   </data>
@@ -2912,13 +2939,13 @@
     <value>Локальный журнал аудита агента недоступен или повреждён.</value>
   </data>
   <data name="StartupCatalogUnavailable" xml:space="preserve">
-    <value>Сохранённые подключения и рабочие пространства недоступны ({code}).</value>
+    <value>{code, select, StorageUnavailable {Сохранённые подключения и рабочие пространства недоступны. Данные используются или заблокированы. Если запущена другая копия Asura, закройте её и повторите попытку.} StorageFailure {Сохранённые подключения и рабочие пространства недоступны. Asura не удалось прочитать или записать данные.} InvalidDefinition {Сохранённые подключения и рабочие пространства недоступны. Часть сохранённых данных повреждена.} UnsupportedSchema {Сохранённые подключения и рабочие пространства недоступны. Данные сохранены в формате, который эта версия Asura не может прочитать.} other {Сохранённые подключения и рабочие пространства недоступны.}}</value>
   </data>
   <data name="StartupChooseRecoveryTitle" xml:space="preserve">
     <value>Выберите рабочее пространство для восстановления</value>
   </data>
   <data name="StartupLocalDataUnavailable" xml:space="preserve">
-    <value>Локальные данные приложения недоступны ({code}).</value>
+    <value>{code, select, StorageUnavailable {Локальные данные приложения недоступны. Данные используются или заблокированы. Если запущена другая копия Asura, закройте её и повторите попытку.} StorageFailure {Локальные данные приложения недоступны. Asura не удалось прочитать или записать данные.} other {Локальные данные приложения недоступны.}}</value>
   </data>
   <data name="StartupLocalVaultUnreadable" xml:space="preserve">
     <value>Asura не удалось прочитать это локальное хранилище. Проверьте файлы профиля или восстановите их из резервной копии, затем снова откройте Asura.</value>
@@ -3133,7 +3160,7 @@
     <value>Изменение изоляции рабочего пространства отменено.</value>
   </data>
   <data name="WorkspaceSaveBeforeRecreate" xml:space="preserve">
-    <value>Сохраните изменения рабочего пространства перед пересозданием его окружения.</value>
+    <value>Сохраните изменения рабочего пространства перед пересозданием его среды.</value>
   </data>
   <data name="WorkspaceStartCancelName" xml:space="preserve">
     <value>Отменить запуск рабочего пространства</value>

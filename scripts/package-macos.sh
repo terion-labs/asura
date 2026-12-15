@@ -710,6 +710,10 @@ if [[ -n "${source_seal}" ]]; then
     fi
 fi
 
+# The Native AOT executable has every language's resources inside it. One
+# built without them starts in English whatever the language and says nothing.
+python3 "${script_dir}/check-translations.py" --shipped-in "${publish_dir}/Asura"
+
 if /usr/bin/grep -E \
     'ILC : (Trim analysis warning IL2026|AOT analysis warning IL3050): Asura\.' \
     "${aot_publish_log}"; then

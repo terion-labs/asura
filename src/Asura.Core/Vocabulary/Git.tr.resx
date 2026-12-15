@@ -22,7 +22,7 @@
     <value>{kind, select, Merge {Birleştirme iptal edilsin mi?} Rebase {Rebase iptal edilsin mi?} CherryPick {Cherry-pick iptal edilsin mi?} Revert {Geri alma iptal edilsin mi?} Bisect {Bisect iptal edilsin mi?} other {İşlem iptal edilsin mi?}}</value>
   </data>
   <data name="ActivityFailureOutcome" xml:space="preserve">
-    <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
+    <value>{code, select, Unsupported {Burada desteklenmiyor} GitUnavailable {Git kullanılamıyor} NotARepository {Git deposu değil} CommandFailed {Git bir hata bildirdi} InvalidResponse {Okunamayan Git çıktısı} ConnectionFailed {Bağlanılamadı} TimedOut {Zaman aşımı} Cancelled {İptal edildi} OwnershipUntrusted {Depo sahibine güvenilmiyor} CredentialStorageFailed {Kimlik bilgileri kaydedilmedi} AuthenticationRequired {Oturum açılması gerekiyor} other {Başarısız}}</value>
   </data>
   <data name="ActivityLogEmpty" xml:space="preserve">
     <value>Bu panelde henüz işlem yok.</value>
@@ -1042,7 +1042,7 @@
     <value>Ad / sürüm</value>
   </data>
   <data name="GitFlowPendingLabel" xml:space="preserve">
-    <value>{kind, select, Feature {Git Flow bitirme · Feature {name} · {completed}/{total} adım tamamlandı} Release {Git Flow bitirme · Release {name} · {completed}/{total} adım tamamlandı} Hotfix {Git Flow bitirme · Hotfix {name} · {completed}/{total} adım tamamlandı} other {Git Flow bitirme · {identifier} {name} · {completed}/{total} adım tamamlandı}}</value>
+    <value>{kind, select, Feature {Git Flow bitirme · “{name}” özellik dalı · {completed}/{total} adım tamamlandı} Release {Git Flow bitirme · “{name}” sürüm dalı · {completed}/{total} adım tamamlandı} Hotfix {Git Flow bitirme · “{name}” acil düzeltme dalı · {completed}/{total} adım tamamlandı} other {Git Flow bitirme · “{name}” dalı · {completed}/{total} adım tamamlandı}}</value>
   </data>
   <data name="GitFlowPendingReadFailed" xml:space="preserve">
     <value>Git Flow bitirme işlemi okunamadı</value>
@@ -1638,7 +1638,7 @@ Uzak depo: {remote}</value>
     <value>Depo aç</value>
   </data>
   <data name="OperationInProgress" xml:space="preserve">
-    <value>{kind, select, Normal {Normal devam ediyor · {files}} Merge {Merge devam ediyor · {files}} Rebase {Rebase devam ediyor · {files}} CherryPick {CherryPick devam ediyor · {files}} Revert {Revert devam ediyor · {files}} other {Bisect devam ediyor · {files}}}</value>
+    <value>{kind, select, Normal {İşlem devam ediyor · {files}} Merge {Birleştirme devam ediyor · {files}} Rebase {Rebase devam ediyor · {files}} CherryPick {Cherry-pick devam ediyor · {files}} Revert {Geri alma devam ediyor · {files}} other {Bisect devam ediyor · {files}}}</value>
   </data>
   <data name="OutputGitOperationOutputName" xml:space="preserve">
     <value>Git işlem çıktısı</value>

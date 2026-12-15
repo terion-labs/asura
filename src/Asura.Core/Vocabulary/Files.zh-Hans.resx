@@ -2160,6 +2160,33 @@
   <data name="ShownOfTotal" xml:space="preserve">
     <value>{shown, number} / {total}</value>
   </data>
+  <data name="SmbFailureConnect" xml:space="preserve">
+    <value>{reason, select, notfound {SMB 服务器找不到该共享。} exists {由于已存在同名项目，SMB 服务器无法连接到共享。} denied {SMB 服务器拒绝了连接到共享的权限。} notfolder {由于路径的一部分不是文件夹，SMB 服务器无法连接到共享。} isfolder {由于该项目是文件夹，SMB 服务器无法连接到共享。} notempty {由于文件夹不为空，SMB 服务器无法连接到共享。} unsupported {SMB 服务器不支持连接到共享所需的功能。} badname {SMB 服务器不接受用于连接到共享的名称。} interrupted {尝试连接到共享时，SMB 连接中断。} inuse {该项目正在使用中，因此 SMB 服务器无法连接到共享。} other {SMB 服务器无法连接到共享。}}</value>
+  </data>
+  <data name="SmbFailureCreateFolder" xml:space="preserve">
+    <value>{reason, select, notfound {由于找不到该项目，SMB 服务器无法创建文件夹。} exists {由于已存在同名项目，SMB 服务器无法创建文件夹。} denied {SMB 服务器拒绝了创建文件夹的权限。} notfolder {由于路径的一部分不是文件夹，SMB 服务器无法创建文件夹。} isfolder {由于该项目是文件夹，SMB 服务器无法创建文件夹。} notempty {由于文件夹不为空，SMB 服务器无法创建文件夹。} unsupported {SMB 服务器不支持创建文件夹所需的功能。} badname {SMB 服务器不接受用于创建文件夹的名称。} interrupted {尝试创建文件夹时，SMB 连接中断。} inuse {该项目正在使用中，因此 SMB 服务器无法创建文件夹。} other {SMB 服务器无法创建文件夹。}}</value>
+  </data>
+  <data name="SmbFailureDelete" xml:space="preserve">
+    <value>{reason, select, notfound {由于找不到该项目，SMB 服务器无法删除项目。} exists {由于已存在同名项目，SMB 服务器无法删除项目。} denied {SMB 服务器拒绝了删除项目的权限。} notfolder {由于路径的一部分不是文件夹，SMB 服务器无法删除项目。} isfolder {由于该项目是文件夹，SMB 服务器无法删除项目。} notempty {由于文件夹不为空，SMB 服务器无法删除项目。} unsupported {SMB 服务器不支持删除项目所需的功能。} badname {SMB 服务器不接受用于删除项目的名称。} interrupted {尝试删除项目时，SMB 连接中断。} inuse {该项目正在使用中，因此 SMB 服务器无法删除项目。} other {SMB 服务器无法删除项目。}}</value>
+  </data>
+  <data name="SmbFailureInspect" xml:space="preserve">
+    <value>{reason, select, notfound {由于找不到该项目，SMB 服务器无法获取项目信息。} exists {由于已存在同名项目，SMB 服务器无法获取项目信息。} denied {SMB 服务器拒绝了获取项目信息的权限。} notfolder {由于路径的一部分不是文件夹，SMB 服务器无法获取项目信息。} isfolder {由于该项目是文件夹，SMB 服务器无法获取项目信息。} notempty {由于文件夹不为空，SMB 服务器无法获取项目信息。} unsupported {SMB 服务器不支持获取项目信息所需的功能。} badname {SMB 服务器不接受用于获取项目信息的名称。} interrupted {尝试获取项目信息时，SMB 连接中断。} inuse {该项目正在使用中，因此 SMB 服务器无法获取项目信息。} other {SMB 服务器无法获取项目信息。}}</value>
+  </data>
+  <data name="SmbFailureList" xml:space="preserve">
+    <value>{reason, select, notfound {由于找不到该项目，SMB 服务器无法列出文件夹内容。} exists {由于已存在同名项目，SMB 服务器无法列出文件夹内容。} denied {SMB 服务器拒绝了列出文件夹内容的权限。} notfolder {由于路径的一部分不是文件夹，SMB 服务器无法列出文件夹内容。} isfolder {由于该项目是文件夹，SMB 服务器无法列出文件夹内容。} notempty {由于文件夹不为空，SMB 服务器无法列出文件夹内容。} unsupported {SMB 服务器不支持列出文件夹内容所需的功能。} badname {SMB 服务器不接受用于列出文件夹内容的名称。} interrupted {尝试列出文件夹内容时，SMB 连接中断。} inuse {该项目正在使用中，因此 SMB 服务器无法列出文件夹内容。} other {SMB 服务器无法列出文件夹内容。}}</value>
+  </data>
+  <data name="SmbFailureRead" xml:space="preserve">
+    <value>{reason, select, notfound {由于找不到该项目，SMB 服务器无法读取文件。} exists {由于已存在同名项目，SMB 服务器无法读取文件。} denied {SMB 服务器拒绝了读取文件的权限。} notfolder {由于路径的一部分不是文件夹，SMB 服务器无法读取文件。} isfolder {由于该项目是文件夹，SMB 服务器无法读取文件。} notempty {由于文件夹不为空，SMB 服务器无法读取文件。} unsupported {SMB 服务器不支持读取文件所需的功能。} badname {SMB 服务器不接受用于读取文件的名称。} interrupted {尝试读取文件时，SMB 连接中断。} inuse {该项目正在使用中，因此 SMB 服务器无法读取文件。} other {SMB 服务器无法读取文件。}}</value>
+  </data>
+  <data name="SmbFailureRename" xml:space="preserve">
+    <value>{reason, select, notfound {由于找不到该项目，SMB 服务器无法重命名项目。} exists {由于已存在同名项目，SMB 服务器无法重命名项目。} denied {SMB 服务器拒绝了重命名项目的权限。} notfolder {由于路径的一部分不是文件夹，SMB 服务器无法重命名项目。} isfolder {由于该项目是文件夹，SMB 服务器无法重命名项目。} notempty {由于文件夹不为空，SMB 服务器无法重命名项目。} unsupported {SMB 服务器不支持重命名项目所需的功能。} badname {SMB 服务器不接受用于重命名项目的名称。} interrupted {尝试重命名项目时，SMB 连接中断。} inuse {该项目正在使用中，因此 SMB 服务器无法重命名项目。} other {SMB 服务器无法重命名项目。}}</value>
+  </data>
+  <data name="SmbFailureSave" xml:space="preserve">
+    <value>{reason, select, notfound {由于找不到该项目，SMB 服务器无法保存文件。} exists {由于已存在同名项目，SMB 服务器无法保存文件。} denied {SMB 服务器拒绝了保存文件的权限。} notfolder {由于路径的一部分不是文件夹，SMB 服务器无法保存文件。} isfolder {由于该项目是文件夹，SMB 服务器无法保存文件。} notempty {由于文件夹不为空，SMB 服务器无法保存文件。} unsupported {SMB 服务器不支持保存文件所需的功能。} badname {SMB 服务器不接受用于保存文件的名称。} interrupted {尝试保存文件时，SMB 连接中断。} inuse {该项目正在使用中，因此 SMB 服务器无法保存文件。} other {SMB 服务器无法保存文件。}}</value>
+  </data>
+  <data name="SmbFailureSignIn" xml:space="preserve">
+    <value>{reason, select, notfound {由于找不到该项目，SMB 服务器无法登录。} exists {由于已存在同名项目，SMB 服务器无法登录。} denied {SMB 服务器拒绝了登录的权限。} notfolder {由于路径的一部分不是文件夹，SMB 服务器无法登录。} isfolder {由于该项目是文件夹，SMB 服务器无法登录。} notempty {由于文件夹不为空，SMB 服务器无法登录。} unsupported {SMB 服务器不支持登录所需的功能。} badname {SMB 服务器不接受用于登录的名称。} interrupted {尝试登录时，SMB 连接中断。} inuse {该项目正在使用中，因此 SMB 服务器无法登录。} other {SMB 服务器无法登录。}}</value>
+  </data>
   <data name="SmbServerRequired" xml:space="preserve">
     <value>必须填写 SMB 服务器。</value>
   </data>

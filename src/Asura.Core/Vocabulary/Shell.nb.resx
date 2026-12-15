@@ -1547,10 +1547,10 @@ Kjører automatisk:
     <value>Lokal oppbevaring av metadata: opptil {entries, number} oppføringer i {days} dager.</value>
   </data>
   <data name="HistoryRetentionUnavailable" xml:space="preserve">
-    <value>Personverninnstillinger for historikk er ikke tilgjengelige ({code}).</value>
+    <value>{code, select, InvalidRecord {Personverninnstillinger for historikk er ikke tilgjengelige. En øktoppføring er ugyldig.} InvalidHistoryData {Personverninnstillinger for historikk er ikke tilgjengelige. Den lagrede historikken er skadet.} InvalidRetentionData {Personverninnstillinger for historikk er ikke tilgjengelige. De lagrede innstillingene er skadet.} Conflict {Personverninnstillingene for historikk ble endret et annet sted. Prøv på nytt.} StorageUnavailable {Personverninnstillinger for historikk er ikke tilgjengelige. Dataene er i bruk eller låst. Prøv på nytt om litt.} StorageFailure {Personverninnstillinger for historikk er ikke tilgjengelige. Asura kunne ikke lese eller skrive dataene.} Cancelled {Innlasting av personverninnstillingene for historikk ble avbrutt.} other {Personverninnstillinger for historikk er ikke tilgjengelige.}}</value>
   </data>
   <data name="HistorySaveListFailed" xml:space="preserve">
-    <value>Asura kunne ikke lagre listen over nylige økter. {reason}</value>
+    <value>{code, select, InvalidRecord {Asura kunne ikke lagre listen over nylige økter. En øktoppføring er ugyldig.} InvalidHistoryData {Asura kunne ikke lagre listen over nylige økter. Den lagrede historikken er skadet.} InvalidRetentionData {Asura kunne ikke lagre listen over nylige økter. De lagrede personverninnstillingene for historikk er skadet.} Conflict {Asura kunne ikke lagre listen over nylige økter. Listen ble endret et annet sted. Prøv på nytt.} StorageUnavailable {Asura kunne ikke lagre listen over nylige økter. Dataene er i bruk eller låst. Prøv på nytt om litt.} StorageFailure {Asura kunne ikke lagre listen over nylige økter. Asura kunne ikke lese eller skrive dataene.} Cancelled {Lagringen av listen over nylige økter ble avbrutt.} other {Asura kunne ikke lagre listen over nylige økter.}}</value>
   </data>
   <data name="HistorySearchNoMatch" xml:space="preserve">
     <value>Ingen oppbevarte økter samsvarer med «{query}».</value>
@@ -1574,10 +1574,10 @@ Kjører automatisk:
     <value>Nylige økter lagrer bare navn, tidspunkter og lignende detaljer. Terminalkommandoer og utdata lagres ikke.</value>
   </data>
   <data name="HistoryTemporarilyUnavailable" xml:space="preserve">
-    <value>Metadata for nylige økter er midlertidig utilgjengelig ({code}).</value>
+    <value>Metadata for nylige økter er midlertidig utilgjengelig.</value>
   </data>
   <data name="HistoryUnavailable" xml:space="preserve">
-    <value>Metadata for nylige økter er utilgjengelig ({code}).</value>
+    <value>{code, select, InvalidRecord {Metadata for nylige økter er utilgjengelig. En øktoppføring er ugyldig.} InvalidHistoryData {Metadata for nylige økter er utilgjengelig. Den lagrede historikken er skadet.} InvalidRetentionData {Metadata for nylige økter er utilgjengelig. De lagrede personverninnstillingene for historikk er skadet.} Conflict {Metadata for nylige økter ble endret et annet sted. Prøv på nytt.} StorageUnavailable {Metadata for nylige økter er utilgjengelig. Dataene er i bruk eller låst. Prøv på nytt om litt.} StorageFailure {Metadata for nylige økter er utilgjengelig. Asura kunne ikke lese eller skrive dataene.} Cancelled {Innlasting av metadata for nylige økter ble avbrutt.} other {Metadata for nylige økter er utilgjengelig.}}</value>
   </data>
   <data name="HostRefusedCanceled" xml:space="preserve">
     <value>Det ble avbrutt.</value>
@@ -2656,14 +2656,26 @@ Kjører automatisk:
   <data name="PanelTypeBrowserDescription" xml:space="preserve">
     <value>Nettsider i et panel ved siden av arbeidet ditt</value>
   </data>
+  <data name="PanelTypeBrowserKeywords" xml:space="preserve">
+    <value>nettleser</value>
+  </data>
+  <data name="PanelTypeCreateKeywords" xml:space="preserve">
+    <value>opprett ny nytt panel</value>
+  </data>
   <data name="PanelTypeDatabase" xml:space="preserve">
     <value>Database</value>
   </data>
   <data name="PanelTypeDatabaseDescription" xml:space="preserve">
     <value>Kjør spørringer mot SQLite, PostgreSQL eller MySQL</value>
   </data>
+  <data name="PanelTypeDatabaseKeywords" xml:space="preserve">
+    <value>database</value>
+  </data>
   <data name="PanelTypeDockerDescription" xml:space="preserve">
     <value>Containere, images, volumer og nettverk</value>
+  </data>
+  <data name="PanelTypeDockerKeywords" xml:space="preserve">
+    <value>bilde volum nettverk</value>
   </data>
   <data name="PanelTypeFiles" xml:space="preserve">
     <value>Filer</value>
@@ -2671,11 +2683,20 @@ Kjører automatisk:
   <data name="PanelTypeFilesDescription" xml:space="preserve">
     <value>Bla i filer her eller på en lagret tilkobling</value>
   </data>
+  <data name="PanelTypeFilesKeywords" xml:space="preserve">
+    <value>fil filer filviser</value>
+  </data>
   <data name="PanelTypeGitDescription" xml:space="preserve">
     <value>Klargjør, commit og bla gjennom historikk</value>
   </data>
+  <data name="PanelTypeGitKeywords" xml:space="preserve">
+    <value>repositorium gren forskjeller</value>
+  </data>
   <data name="PanelTypeKubernetesDescription" xml:space="preserve">
     <value>Klyngeressurser, manifester og pod-logger</value>
+  </data>
+  <data name="PanelTypeKubernetesKeywords" xml:space="preserve">
+    <value>klynge orkestrering</value>
   </data>
   <data name="PanelTypeProcesses" xml:space="preserve">
     <value>Prosesser</value>
@@ -2683,17 +2704,26 @@ Kjører automatisk:
   <data name="PanelTypeProcessesDescription" xml:space="preserve">
     <value>Følg med på prosessene som kjører på denne datamaskinen</value>
   </data>
+  <data name="PanelTypeProcessesKeywords" xml:space="preserve">
+    <value>prosess prosesser prosessovervåker aktivitetsvindu</value>
+  </data>
   <data name="PanelTypeStatistics" xml:space="preserve">
     <value>Statistikk</value>
   </data>
   <data name="PanelTypeStatisticsDescription" xml:space="preserve">
     <value>Sanntidsbruk av CPU, minne, disk og nettverk</value>
   </data>
+  <data name="PanelTypeStatisticsKeywords" xml:space="preserve">
+    <value>statistikk målinger lokal</value>
+  </data>
   <data name="PanelTypeTerminal" xml:space="preserve">
     <value>Terminal</value>
   </data>
   <data name="PanelTypeTerminalDescription" xml:space="preserve">
     <value>Standardskallet ditt på denne datamaskinen</value>
+  </data>
+  <data name="PanelTypeTerminalKeywords" xml:space="preserve">
+    <value>lokal skall fane</value>
   </data>
   <data name="PanelUnreadNotificationTooltip" xml:space="preserve">
     <value>Dette panelet har et ulest varsel</value>
@@ -2827,9 +2857,6 @@ Kjører automatisk:
   <data name="RouteKindMissing" xml:space="preserve">
     <value>Mangler</value>
   </data>
-  <data name="RouteKindProxy" xml:space="preserve">
-    <value>Proxy</value>
-  </data>
   <data name="RouteMissingDetail" xml:space="preserve">
     <value>Fjern denne utilgjengelige ruten før du lagrer.</value>
   </data>
@@ -2912,13 +2939,13 @@ Kjører automatisk:
     <value>Den lokale revisjonsloggen for agenten er utilgjengelig eller ugyldig.</value>
   </data>
   <data name="StartupCatalogUnavailable" xml:space="preserve">
-    <value>Lagrede tilkoblinger og arbeidsområder er utilgjengelige ({code}).</value>
+    <value>{code, select, StorageUnavailable {Lagrede tilkoblinger og arbeidsområder er utilgjengelige. Dataene er i bruk eller låst. Hvis en annen kopi av Asura kjører, avslutter du den og prøver på nytt.} StorageFailure {Lagrede tilkoblinger og arbeidsområder er utilgjengelige. Asura kunne ikke lese eller skrive dataene.} InvalidDefinition {Lagrede tilkoblinger og arbeidsområder er utilgjengelige. Noen lagrede data er skadet.} UnsupportedSchema {Lagrede tilkoblinger og arbeidsområder er utilgjengelige. Dataene er lagret i et format som denne versjonen av Asura ikke kan lese.} other {Lagrede tilkoblinger og arbeidsområder er utilgjengelige.}}</value>
   </data>
   <data name="StartupChooseRecoveryTitle" xml:space="preserve">
     <value>Velg et arbeidsområde å gjenopprette</value>
   </data>
   <data name="StartupLocalDataUnavailable" xml:space="preserve">
-    <value>Lokale programdata er utilgjengelige ({code}).</value>
+    <value>{code, select, StorageUnavailable {Lokale programdata er utilgjengelige. Dataene er i bruk eller låst. Hvis en annen kopi av Asura kjører, avslutter du den og prøver på nytt.} StorageFailure {Lokale programdata er utilgjengelige. Asura kunne ikke lese eller skrive dataene.} other {Lokale programdata er utilgjengelige.}}</value>
   </data>
   <data name="StartupLocalVaultUnreadable" xml:space="preserve">
     <value>Asura kunne ikke lese dette lokale hvelvet. Kontroller profilfilene eller gjenopprett dem fra en sikkerhetskopi, og åpne Asura på nytt.</value>

@@ -261,7 +261,11 @@
       the footer now, beside the run status they describe.
     -->
     <Grid RowDefinitions="Auto,*,Auto,Auto">
-      <Grid MinHeight="44" Margin="{controls:Inset Horizontal=Md}" ColumnDefinitions="Auto,*,Auto,Auto,Auto,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
+      <!-- The panel's name keeps its width and the state chip gives way: the
+           chip sits at the end of the star column, where an Auto column used to
+           put it, and ends in an ellipsis when a longer language's name and
+           state no longer fit side by side. -->
+      <Grid MinHeight="44" Margin="{controls:Inset Horizontal=Md}" ColumnDefinitions="Auto,Auto,*,Auto,Auto,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
         <Grid VerticalAlignment="Center">
           <icons:SymbolIcon
               Symbol="Bot"
@@ -283,11 +287,19 @@
             Text="{x:Static v:AgentText.AgentPanelTitle}" />
         <controls:StatusChip
             Grid.Column="2"
+            HorizontalAlignment="Right"
             VerticalAlignment="Center"
             Classes.Warning="{Binding AgentChat.NeedsProviderAttention}"
             Content="{Binding AgentChat.ConnectionStatus}"
             IsVisible="{Binding AgentChat, Converter={x:Static ObjectConverters.IsNotNull}}"
-            AutomationProperties.Name="{x:Static v:AgentText.AgentStateChipName}" />
+            ToolTip.Tip="{Binding AgentChat.ConnectionStatus}"
+            AutomationProperties.Name="{x:Static v:AgentText.AgentStateChipName}">
+          <controls:StatusChip.ContentTemplate>
+            <DataTemplate x:DataType="x:String">
+              <TextBlock Text="{Binding}" TextTrimming="CharacterEllipsis" />
+            </DataTemplate>
+          </controls:StatusChip.ContentTemplate>
+        </controls:StatusChip>
         <Button
             x:Name="AgentConversationHistoryButton"
             Grid.Column="3"
@@ -542,6 +554,7 @@
                         Classes="Muted"
                         FontSize="{DynamicResource ShellSecondaryFontSize}"
                         Text="{Binding UsageLabel}"
+                        TextWrapping="Wrap"
                         IsVisible="{Binding HasUsage}"
                         AutomationProperties.Name="{Binding UsageLabel, Converter={x:Static ac:AgentTextConverters.TokenUsageName}}" />
                     <StackPanel
@@ -736,7 +749,10 @@
           <!--
             A tool call reads as a run record: where it ran, what it is, and how to
             stop it. It carries the boundary in its own heading so the transcript
-            never has to be read against a separate scope indicator.
+            never has to be read against a separate scope indicator. That
+            heading wraps rather than ending in an ellipsis: in the longer
+            languages the sentence ran past the risk beside it and cut off the
+            very name it exists to show.
           -->
           <Border
               Padding="{controls:Inset Horizontal=Md, Vertical=Sm}"
@@ -758,7 +774,7 @@
                     VerticalAlignment="Center"
                     Classes="Eyebrow Accent"
                     Text="{Binding AgentChat.ActiveTool.TargetDisplayTitle, Converter={x:Static ac:AgentTextConverters.ActiveToolRunningIn}}"
-                    TextTrimming="CharacterEllipsis" />
+                    TextWrapping="Wrap" />
                 <TextBlock Grid.Column="2" VerticalAlignment="Center" Classes="Eyebrow" Text="{Binding AgentChat.ActiveTool.Risk}" />
               </Grid>
               <TextBlock FontWeight="SemiBold" Text="{Binding AgentChat.ActiveTool.ToolTitle}" TextWrapping="Wrap" />
@@ -981,10 +997,13 @@
              Clearing a run that left nothing saved is routine; clearing one
              whose conversation was saved deletes it, so that is a separate,
              destructive button, and the host confirms first. Both sit beside
-             AI Settings… at the same size. -->
-        <StackPanel HorizontalAlignment="Center" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
+             AI Settings… at the same size. In the longer languages the two
+             no longer fit side by side in the panel and pushed the card past
+             its edges, so they stack at the card's width instead. -->
+        <controls:ActionRow HorizontalAlignment="Center" Fill="None" Spacing="{DynamicResource ShellSpaceSm}">
           <Button
               x:Name="AgentClearFailedRunButton"
+              HorizontalAlignment="Stretch"
               Classes="SecondaryButton"
               Click="OnClearAgentChatClick"
               Content="{x:Static v:AgentText.ClearFailedRunButton}"
@@ -994,6 +1013,7 @@
               AutomationProperties.HelpText="{x:Static v:AgentText.ClearFailedRunHelp}" />
           <Button
               x:Name="AgentDeleteFailedConversationButton"
+              HorizontalAlignment="Stretch"
               Classes="DestructiveButton"
               Click="OnClearAgentChatClick"
               Content="{x:Static v:AgentText.DeleteConversationButton}"
@@ -1002,11 +1022,12 @@
               AutomationProperties.Name="{Binding AgentChat.ClearFailedRunAccessibleName}"
               AutomationProperties.HelpText="{x:Static v:AgentText.DeleteConversationHelp}" />
           <Button
+              HorizontalAlignment="Stretch"
               Classes="SecondaryButton"
               Click="OnShowAgentSettingsClick"
               Content="{x:Static v:AgentText.AiSettingsButton}"
               AutomationProperties.Name="{x:Static v:AgentText.AiSettingsButton}" />
-        </StackPanel>
+        </controls:ActionRow>
       </controls:StateOverlay>
 
       <StackPanel

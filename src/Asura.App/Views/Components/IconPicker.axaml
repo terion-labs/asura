@@ -52,9 +52,14 @@
           </ItemsControl.ItemTemplate>
         </ItemsControl>
       </ScrollViewer>
+      <!-- A tile like the icons beside it, but a word: it keeps their 38 as a
+           minimum and widens for the languages where "All" is a longer word. -->
       <ToggleButton
           x:Name="ShowAllToggle"
           Grid.Column="1"
+          Width="NaN"
+          MinWidth="38"
+          Padding="{controls:Inset Horizontal=Xs}"
           VerticalAlignment="Top"
           Classes="IconChoice"
           controls:Concentric.IsEnabled="True"

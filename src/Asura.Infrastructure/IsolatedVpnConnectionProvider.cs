@@ -64,7 +64,7 @@ public sealed class IsolatedVpnConnectionProvider : INetworkConnectionProvider
             return ValueTask.FromResult(Fail(
                 NetworkConnectionErrorCode.InvalidConfiguration,
                 "vpn_configuration_kind_mismatch",
-                ConnectionsText.NetworkVpnConfigurationMissing(Kind.ToString()),
+                ConnectionsText.NetworkVpnConfigurationMissing(RouteKindLabel.For(Kind)),
                 retryable: false));
         }
 

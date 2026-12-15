@@ -1531,7 +1531,7 @@
     <value>Poskytovatel SFTP odkazuje na nedostupný profil připojení nebo na profil, který není typu SSH.</value>
   </data>
   <data name="ProviderConfigSmbAuthentication" xml:space="preserve">
-    <value>Režim ověřování SMB je neplatný.</value>
+    <value>Režim ověření SMB je neplatný.</value>
   </data>
   <data name="ProviderDeferredCanceled" xml:space="preserve">
     <value>Operace poskytovatele byla zrušena.</value>
@@ -2160,6 +2160,33 @@
   <data name="ShownOfTotal" xml:space="preserve">
     <value>{shown, number} z {total}</value>
   </data>
+  <data name="SmbFailureConnect" xml:space="preserve">
+    <value>{reason, select, notfound {Server SMB nenašel sdílenou složku.} exists {Server SMB nemohl navázat připojení ke sdílené složce, protože položka s tímto názvem již existuje.} denied {Server SMB nepovolil navázat připojení ke sdílené složce.} notfolder {Server SMB nemohl navázat připojení ke sdílené složce, protože část cesty není složka.} isfolder {Server SMB nemohl navázat připojení ke sdílené složce, protože položka je složka.} notempty {Server SMB nemohl navázat připojení ke sdílené složce, protože složka není prázdná.} unsupported {Server SMB nepodporuje to, co je potřeba, aby bylo možné navázat připojení ke sdílené složce.} badname {Server SMB nepřijal název při pokusu navázat připojení ke sdílené složce.} interrupted {Připojení SMB bylo přerušeno při pokusu navázat připojení ke sdílené složce.} inuse {Položka se používá, takže server SMB nemohl navázat připojení ke sdílené složce.} other {Server SMB nemohl navázat připojení ke sdílené složce.}}</value>
+  </data>
+  <data name="SmbFailureCreateFolder" xml:space="preserve">
+    <value>{reason, select, notfound {Server SMB nemohl vytvořit složku, protože položka nebyla nalezena.} exists {Server SMB nemohl vytvořit složku, protože položka s tímto názvem již existuje.} denied {Server SMB nepovolil vytvořit složku.} notfolder {Server SMB nemohl vytvořit složku, protože část cesty není složka.} isfolder {Server SMB nemohl vytvořit složku, protože položka je složka.} notempty {Server SMB nemohl vytvořit složku, protože složka není prázdná.} unsupported {Server SMB nepodporuje to, co je potřeba, aby bylo možné vytvořit složku.} badname {Server SMB nepřijal název při pokusu vytvořit složku.} interrupted {Připojení SMB bylo přerušeno při pokusu vytvořit složku.} inuse {Položka se používá, takže server SMB nemohl vytvořit složku.} other {Server SMB nemohl vytvořit složku.}}</value>
+  </data>
+  <data name="SmbFailureDelete" xml:space="preserve">
+    <value>{reason, select, notfound {Server SMB nemohl smazat položku, protože položka nebyla nalezena.} exists {Server SMB nemohl smazat položku, protože položka s tímto názvem již existuje.} denied {Server SMB nepovolil smazat položku.} notfolder {Server SMB nemohl smazat položku, protože část cesty není složka.} isfolder {Server SMB nemohl smazat položku, protože položka je složka.} notempty {Server SMB nemohl smazat položku, protože složka není prázdná.} unsupported {Server SMB nepodporuje to, co je potřeba, aby bylo možné smazat položku.} badname {Server SMB nepřijal název při pokusu smazat položku.} interrupted {Připojení SMB bylo přerušeno při pokusu smazat položku.} inuse {Položka se používá, takže server SMB nemohl smazat položku.} other {Server SMB nemohl smazat položku.}}</value>
+  </data>
+  <data name="SmbFailureInspect" xml:space="preserve">
+    <value>{reason, select, notfound {Server SMB nemohl získat informace o položce, protože položka nebyla nalezena.} exists {Server SMB nemohl získat informace o položce, protože položka s tímto názvem již existuje.} denied {Server SMB nepovolil získat informace o položce.} notfolder {Server SMB nemohl získat informace o položce, protože část cesty není složka.} isfolder {Server SMB nemohl získat informace o položce, protože položka je složka.} notempty {Server SMB nemohl získat informace o položce, protože složka není prázdná.} unsupported {Server SMB nepodporuje to, co je potřeba, aby bylo možné získat informace o položce.} badname {Server SMB nepřijal název při pokusu získat informace o položce.} interrupted {Připojení SMB bylo přerušeno při pokusu získat informace o položce.} inuse {Položka se používá, takže server SMB nemohl získat informace o položce.} other {Server SMB nemohl získat informace o položce.}}</value>
+  </data>
+  <data name="SmbFailureList" xml:space="preserve">
+    <value>{reason, select, notfound {Server SMB nemohl vypsat obsah složky, protože položka nebyla nalezena.} exists {Server SMB nemohl vypsat obsah složky, protože položka s tímto názvem již existuje.} denied {Server SMB nepovolil vypsat obsah složky.} notfolder {Server SMB nemohl vypsat obsah složky, protože část cesty není složka.} isfolder {Server SMB nemohl vypsat obsah složky, protože položka je složka.} notempty {Server SMB nemohl vypsat obsah složky, protože složka není prázdná.} unsupported {Server SMB nepodporuje to, co je potřeba, aby bylo možné vypsat obsah složky.} badname {Server SMB nepřijal název při pokusu vypsat obsah složky.} interrupted {Připojení SMB bylo přerušeno při pokusu vypsat obsah složky.} inuse {Položka se používá, takže server SMB nemohl vypsat obsah složky.} other {Server SMB nemohl vypsat obsah složky.}}</value>
+  </data>
+  <data name="SmbFailureRead" xml:space="preserve">
+    <value>{reason, select, notfound {Server SMB nemohl přečíst soubor, protože položka nebyla nalezena.} exists {Server SMB nemohl přečíst soubor, protože položka s tímto názvem již existuje.} denied {Server SMB nepovolil přečíst soubor.} notfolder {Server SMB nemohl přečíst soubor, protože část cesty není složka.} isfolder {Server SMB nemohl přečíst soubor, protože položka je složka.} notempty {Server SMB nemohl přečíst soubor, protože složka není prázdná.} unsupported {Server SMB nepodporuje to, co je potřeba, aby bylo možné přečíst soubor.} badname {Server SMB nepřijal název při pokusu přečíst soubor.} interrupted {Připojení SMB bylo přerušeno při pokusu přečíst soubor.} inuse {Položka se používá, takže server SMB nemohl přečíst soubor.} other {Server SMB nemohl přečíst soubor.}}</value>
+  </data>
+  <data name="SmbFailureRename" xml:space="preserve">
+    <value>{reason, select, notfound {Server SMB nemohl přejmenovat položku, protože položka nebyla nalezena.} exists {Server SMB nemohl přejmenovat položku, protože položka s tímto názvem již existuje.} denied {Server SMB nepovolil přejmenovat položku.} notfolder {Server SMB nemohl přejmenovat položku, protože část cesty není složka.} isfolder {Server SMB nemohl přejmenovat položku, protože položka je složka.} notempty {Server SMB nemohl přejmenovat položku, protože složka není prázdná.} unsupported {Server SMB nepodporuje to, co je potřeba, aby bylo možné přejmenovat položku.} badname {Server SMB nepřijal název při pokusu přejmenovat položku.} interrupted {Připojení SMB bylo přerušeno při pokusu přejmenovat položku.} inuse {Položka se používá, takže server SMB nemohl přejmenovat položku.} other {Server SMB nemohl přejmenovat položku.}}</value>
+  </data>
+  <data name="SmbFailureSave" xml:space="preserve">
+    <value>{reason, select, notfound {Server SMB nemohl uložit soubor, protože položka nebyla nalezena.} exists {Server SMB nemohl uložit soubor, protože položka s tímto názvem již existuje.} denied {Server SMB nepovolil uložit soubor.} notfolder {Server SMB nemohl uložit soubor, protože část cesty není složka.} isfolder {Server SMB nemohl uložit soubor, protože položka je složka.} notempty {Server SMB nemohl uložit soubor, protože složka není prázdná.} unsupported {Server SMB nepodporuje to, co je potřeba, aby bylo možné uložit soubor.} badname {Server SMB nepřijal název při pokusu uložit soubor.} interrupted {Připojení SMB bylo přerušeno při pokusu uložit soubor.} inuse {Položka se používá, takže server SMB nemohl uložit soubor.} other {Server SMB nemohl uložit soubor.}}</value>
+  </data>
+  <data name="SmbFailureSignIn" xml:space="preserve">
+    <value>{reason, select, notfound {Server SMB nemohl provést přihlášení, protože položka nebyla nalezena.} exists {Server SMB nemohl provést přihlášení, protože položka s tímto názvem již existuje.} denied {Server SMB nepovolil provést přihlášení.} notfolder {Server SMB nemohl provést přihlášení, protože část cesty není složka.} isfolder {Server SMB nemohl provést přihlášení, protože položka je složka.} notempty {Server SMB nemohl provést přihlášení, protože složka není prázdná.} unsupported {Server SMB nepodporuje to, co je potřeba, aby bylo možné provést přihlášení.} badname {Server SMB nepřijal název při pokusu provést přihlášení.} interrupted {Připojení SMB bylo přerušeno při pokusu provést přihlášení.} inuse {Položka se používá, takže server SMB nemohl provést přihlášení.} other {Server SMB nemohl provést přihlášení.}}</value>
+  </data>
   <data name="SmbServerRequired" xml:space="preserve">
     <value>Server SMB je povinný.</value>
   </data>
@@ -2554,7 +2581,7 @@
     <value>Pokračovací token WebDAV je pro tuto kolekci neplatný.</value>
   </data>
   <data name="WebDavProviderDeleteExists" xml:space="preserve">
-    <value>Prostředek WebDAV existuje, ale odstranění vyžadovalo, aby neexistoval.</value>
+    <value>Zdroj WebDAV existuje, ale odstranění vyžadovalo, aby neexistoval.</value>
   </data>
   <data name="WebDavProviderHrefBasePath" xml:space="preserve">
     <value>Odkaz href v odpovědi WebDAV směřoval mimo nakonfigurovanou základní cestu.</value>
@@ -2578,10 +2605,10 @@
     <value>Operace DELETE podle RFC 4918 je pro kolekce rekurzivní; mělké smazání bez souběhů není k dispozici.</value>
   </data>
   <data name="WebDavProviderNoStrongETag" xml:space="preserve">
-    <value>Prostředek WebDAV neposkytl silný ETag vyžadovaný pro bezpečné úpravy.</value>
+    <value>Zdroj WebDAV neposkytl silný ETag vyžadovaný pro bezpečné úpravy.</value>
   </data>
   <data name="WebDavProviderNonCollectionExists" xml:space="preserve">
-    <value>V cíli WebDAV již existuje prostředek, který není kolekcí.</value>
+    <value>V cíli WebDAV již existuje zdroj, který není kolekcí.</value>
   </data>
   <data name="WebDavProviderNotCollection" xml:space="preserve">
     <value>Umístění WebDAV není kolekce.</value>
@@ -2605,7 +2632,7 @@
     <value>Kolekci WebDAV nelze číst jako soubor.</value>
   </data>
   <data name="WebDavProviderReadOffset" xml:space="preserve">
-    <value>Požadovaný posun je za koncem prostředku WebDAV.</value>
+    <value>Požadovaný posun je za koncem zdroje WebDAV.</value>
   </data>
   <data name="WebDavProviderReadTooLarge" xml:space="preserve">
     <value>Požadované čtení překračuje limit omezeného čtení poskytovatele.</value>
@@ -2620,13 +2647,13 @@
     <value>Zdroj a cíl přejmenování WebDAV jsou totožné.</value>
   </data>
   <data name="WebDavProviderResourceChanged" xml:space="preserve">
-    <value>Prostředek WebDAV se změnil před načtením požadovaného rozsahu.</value>
+    <value>Zdroj WebDAV se změnil před načtením požadovaného rozsahu.</value>
   </data>
   <data name="WebDavProviderResourceMissing" xml:space="preserve">
-    <value>Prostředek WebDAV nebyl nalezen v odpovědi jeho vlastností.</value>
+    <value>Zdroj WebDAV nebyl nalezen v odpovědi jeho vlastností.</value>
   </data>
   <data name="WebDavProviderResourceVersionStale" xml:space="preserve">
-    <value>Požadovaná verze prostředku WebDAV je zastaralá.</value>
+    <value>Požadovaná verze zdroje WebDAV je zastaralá.</value>
   </data>
   <data name="WebDavProviderResponseEnded" xml:space="preserve">
     <value>Odpověď WebDAV skončila před přijetím všech požadovaných bajtů.</value>

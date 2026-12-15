@@ -22,7 +22,7 @@
     <value>{kind, select, Merge {要中止合并吗？} Rebase {要中止变基吗？} CherryPick {要中止拣选吗？} Revert {要中止还原吗？} Bisect {要中止二分查找吗？} other {要中止操作吗？}}</value>
   </data>
   <data name="ActivityFailureOutcome" xml:space="preserve">
-    <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
+    <value>{code, select, Unsupported {此处不支持} GitUnavailable {Git 不可用} NotARepository {不是 Git 仓库} CommandFailed {Git 报告了错误} InvalidResponse {无法读取 Git 输出} ConnectionFailed {无法连接} TimedOut {已超时} Cancelled {已取消} OwnershipUntrusted {仓库所有者不受信任} CredentialStorageFailed {凭据未保存} AuthenticationRequired {需要登录} other {失败}}</value>
   </data>
   <data name="ActivityLogEmpty" xml:space="preserve">
     <value>此面板中尚无操作记录。</value>
@@ -1044,7 +1044,7 @@
     <value>名称 / 版本</value>
   </data>
   <data name="GitFlowPendingLabel" xml:space="preserve">
-    <value>{kind, select, Feature {Git Flow 结束 · Feature {name} · 已完成 {completed}/{total} 步} Release {Git Flow 结束 · Release {name} · 已完成 {completed}/{total} 步} Hotfix {Git Flow 结束 · Hotfix {name} · 已完成 {completed}/{total} 步} other {Git Flow 结束 · {identifier} {name} · 已完成 {completed}/{total} 步}}</value>
+    <value>{kind, select, Feature {Git Flow 结束 · 功能分支“{name}” · 已完成 {completed}/{total} 步} Release {Git Flow 结束 · 发布分支“{name}” · 已完成 {completed}/{total} 步} Hotfix {Git Flow 结束 · 热修复分支“{name}” · 已完成 {completed}/{total} 步} other {Git Flow 结束 · 分支“{name}” · 已完成 {completed}/{total} 步}}</value>
   </data>
   <data name="GitFlowPendingReadFailed" xml:space="preserve">
     <value>无法读取 Git Flow 结束操作</value>
@@ -1641,7 +1641,7 @@ Git Flow 会在失败时停止。请先解决冲突并继续正在进行的合�
     <value>打开仓库</value>
   </data>
   <data name="OperationInProgress" xml:space="preserve">
-    <value>{kind, select, Normal {Normal 正在进行 · {files}} Merge {Merge 正在进行 · {files}} Rebase {Rebase 正在进行 · {files}} CherryPick {CherryPick 正在进行 · {files}} Revert {Revert 正在进行 · {files}} other {Bisect 正在进行 · {files}}}</value>
+    <value>{kind, select, Normal {操作正在进行 · {files}} Merge {合并正在进行 · {files}} Rebase {变基正在进行 · {files}} CherryPick {拣选正在进行 · {files}} Revert {还原正在进行 · {files}} other {二分查找正在进行 · {files}}}</value>
   </data>
   <data name="OutputGitOperationOutputName" xml:space="preserve">
     <value>Git 操作输出</value>

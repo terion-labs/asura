@@ -721,7 +721,7 @@
     <value>Zahodit změny v databázi?</value>
   </data>
   <data name="DefinitionBundleAiProviderDetached" xml:space="preserve">
-    <value>Importovaný poskytovatel AI byl vypnut a jeho vazba na API klíč nebo OAuth byla odpojena. Před jeho zapnutím zkontrolujte v Nastavení koncový bod, model, funkce a ověřování.</value>
+    <value>Importovaný poskytovatel AI byl vypnut a jeho vazba na API klíč nebo OAuth byla odpojena. Před jeho zapnutím zkontrolujte v Nastavení koncový bod, model, funkce a ověření.</value>
   </data>
   <data name="DefinitionBundleAppNetworkingDisabled" xml:space="preserve">
     <value>Importované síťové nastavení aplikace bylo vypnuto. Před zapnutím zkontrolujte v Nastavení vybrané připojení a přihlašovací údaje.</value>
@@ -1075,7 +1075,7 @@
     <value>odkaz na uložené heslo {reference}</value>
   </data>
   <data name="DefinitionReviewAuthenticationUnknown" xml:space="preserve">
-    <value>neznámé ověřování</value>
+    <value>neznámé ověření</value>
   </data>
   <data name="DefinitionReviewBootsImage" xml:space="preserve">
     <value>Otevřením tohoto pracovního prostoru se spustí kód z tohoto obrazu.</value>
@@ -1099,13 +1099,13 @@ Otevřením tohoto pracovního prostoru nebo obrazovky se tato adresa automatick
   </data>
   <data name="DefinitionReviewDatabaseAutoConnectDetails" xml:space="preserve">
     <value>Cíl/možnosti: {target}
-Otevřením tohoto panelu se automaticky naváže připojení; integrované ověřování může použít oprávnění účtu v tomto počítači.</value>
+Otevřením tohoto panelu se automaticky naváže připojení; integrované ověření může použít oprávnění účtu v tomto počítači.</value>
   </data>
   <data name="DefinitionReviewDatabaseAutoConnectHeading" xml:space="preserve">
     <value>Automatické připojení k databázi — {owner} / {panel}</value>
   </data>
   <data name="DefinitionReviewDatabaseConnects" xml:space="preserve">
-    <value>Otevření databázového panelu může automaticky navázat připojení. Pokud je nakonfigurováno integrované ověřování, použije oprávnění účtu v tomto počítači.</value>
+    <value>Otevření databázového panelu může automaticky navázat připojení. Pokud je nakonfigurováno integrované ověření, použije oprávnění účtu v tomto počítači.</value>
   </data>
   <data name="DefinitionReviewDatabaseHeading" xml:space="preserve">
     <value>Databázové připojení — {name}</value>
@@ -1120,7 +1120,7 @@ Otevřením tohoto panelu se automaticky naváže připojení; integrované ově
     <value>Ovladač: {driver}</value>
   </data>
   <data name="DefinitionReviewEndpointLine" xml:space="preserve">
-    <value>Koncový bod: {endpoint}; ověřování: {authentication}</value>
+    <value>Koncový bod: {endpoint}; ověření: {authentication}</value>
   </data>
   <data name="DefinitionReviewEndpointLocal" xml:space="preserve">
     <value>Místní shell {shell}</value>
@@ -1132,7 +1132,7 @@ Otevřením tohoto panelu se automaticky naváže připojení; integrované ově
     <value>Obraz prostředí: {image}</value>
   </data>
   <data name="DefinitionReviewInlineSshEndpointLine" xml:space="preserve">
-    <value>Vnořený koncový bod SSH: {endpoint}; ověřování: {authentication}</value>
+    <value>Vnořený koncový bod SSH: {endpoint}; ověření: {authentication}</value>
   </data>
   <data name="DefinitionReviewIsolatedHeading" xml:space="preserve">
     <value>Izolovaný pracovní prostor — {name}</value>
@@ -1178,7 +1178,7 @@ Automaticky spouští:
     <value>Místní snímek obrazovky — {workspace} / {screen}</value>
   </data>
   <data name="DefinitionReviewSshEndpointLine" xml:space="preserve">
-    <value>Koncový bod SSH: {endpoint}; ověřování: {authentication}</value>
+    <value>Koncový bod SSH: {endpoint}; ověření: {authentication}</value>
   </data>
   <data name="DefinitionReviewSshRouteLine" xml:space="preserve">
     <value>Používá uloženou trasu SSH: {route}</value>
@@ -1547,10 +1547,10 @@ Automaticky spouští:
     <value>Místní uchovávání metadat: až {entries, number} záznamů po dobu {days} dní.</value>
   </data>
   <data name="HistoryRetentionUnavailable" xml:space="preserve">
-    <value>Nastavení soukromí historie není k dispozici ({code}).</value>
+    <value>{code, select, InvalidRecord {Nastavení soukromí historie není k dispozici. Záznam relace není platný.} InvalidHistoryData {Nastavení soukromí historie není k dispozici. Uložená historie je poškozená.} InvalidRetentionData {Nastavení soukromí historie není k dispozici. Uložené nastavení je poškozené.} Conflict {Nastavení soukromí historie bylo změněno jinde. Zkuste to znovu.} StorageUnavailable {Nastavení soukromí historie není k dispozici. Data se používají nebo jsou uzamčena. Zkuste to za chvíli znovu.} StorageFailure {Nastavení soukromí historie není k dispozici. Asura nemohla data přečíst ani zapsat.} Cancelled {Načítání nastavení soukromí historie bylo zrušeno.} other {Nastavení soukromí historie není k dispozici.}}</value>
   </data>
   <data name="HistorySaveListFailed" xml:space="preserve">
-    <value>Asura nemohla uložit seznam nedávných relací. {reason}</value>
+    <value>{code, select, InvalidRecord {Asura nemohla uložit seznam nedávných relací. Záznam relace není platný.} InvalidHistoryData {Asura nemohla uložit seznam nedávných relací. Uložená historie je poškozená.} InvalidRetentionData {Asura nemohla uložit seznam nedávných relací. Uložené nastavení soukromí historie je poškozené.} Conflict {Asura nemohla uložit seznam nedávných relací. Seznam byl změněn jinde. Zkuste to znovu.} StorageUnavailable {Asura nemohla uložit seznam nedávných relací. Data se používají nebo jsou uzamčena. Zkuste to za chvíli znovu.} StorageFailure {Asura nemohla uložit seznam nedávných relací. Asura nemohla data přečíst ani zapsat.} Cancelled {Ukládání seznamu nedávných relací bylo zrušeno.} other {Asura nemohla uložit seznam nedávných relací.}}</value>
   </data>
   <data name="HistorySearchNoMatch" xml:space="preserve">
     <value>Dotazu „{query}“ neodpovídají žádné uchované relace.</value>
@@ -1574,10 +1574,10 @@ Automaticky spouští:
     <value>Nedávné relace uchovávají pouze názvy, časy a podobné údaje. Příkazy ani výstup terminálu se neukládají.</value>
   </data>
   <data name="HistoryTemporarilyUnavailable" xml:space="preserve">
-    <value>Metadata nedávných relací jsou dočasně nedostupná ({code}).</value>
+    <value>Metadata nedávných relací jsou dočasně nedostupná.</value>
   </data>
   <data name="HistoryUnavailable" xml:space="preserve">
-    <value>Metadata nedávných relací nejsou k dispozici ({code}).</value>
+    <value>{code, select, InvalidRecord {Metadata nedávných relací nejsou k dispozici. Záznam relace není platný.} InvalidHistoryData {Metadata nedávných relací nejsou k dispozici. Uložená historie je poškozená.} InvalidRetentionData {Metadata nedávných relací nejsou k dispozici. Uložené nastavení soukromí historie je poškozené.} Conflict {Metadata nedávných relací byla změněna jinde. Zkuste to znovu.} StorageUnavailable {Metadata nedávných relací nejsou k dispozici. Data se používají nebo jsou uzamčena. Zkuste to za chvíli znovu.} StorageFailure {Metadata nedávných relací nejsou k dispozici. Asura nemohla data přečíst ani zapsat.} Cancelled {Načítání metadat nedávných relací bylo zrušeno.} other {Metadata nedávných relací nejsou k dispozici.}}</value>
   </data>
   <data name="HostRefusedCanceled" xml:space="preserve">
     <value>Akce byla zrušena.</value>
@@ -2656,14 +2656,26 @@ Automaticky spouští:
   <data name="PanelTypeBrowserDescription" xml:space="preserve">
     <value>Webové stránky v panelu vedle vaší práce</value>
   </data>
+  <data name="PanelTypeBrowserKeywords" xml:space="preserve">
+    <value>prohlížeč</value>
+  </data>
+  <data name="PanelTypeCreateKeywords" xml:space="preserve">
+    <value>vytvořit nový nová panel</value>
+  </data>
   <data name="PanelTypeDatabase" xml:space="preserve">
     <value>Databáze</value>
   </data>
   <data name="PanelTypeDatabaseDescription" xml:space="preserve">
     <value>Dotazování na SQLite, PostgreSQL nebo MySQL</value>
   </data>
+  <data name="PanelTypeDatabaseKeywords" xml:space="preserve">
+    <value>databáze</value>
+  </data>
   <data name="PanelTypeDockerDescription" xml:space="preserve">
     <value>Kontejnery, obrazy, svazky a sítě</value>
+  </data>
+  <data name="PanelTypeDockerKeywords" xml:space="preserve">
+    <value>kontejner obraz svazek síť</value>
   </data>
   <data name="PanelTypeFiles" xml:space="preserve">
     <value>Soubory</value>
@@ -2671,11 +2683,20 @@ Automaticky spouští:
   <data name="PanelTypeFilesDescription" xml:space="preserve">
     <value>Procházení souborů zde nebo na uloženém připojení</value>
   </data>
+  <data name="PanelTypeFilesKeywords" xml:space="preserve">
+    <value>soubor soubory prohlížeč souborů</value>
+  </data>
   <data name="PanelTypeGitDescription" xml:space="preserve">
     <value>Připravovat změny, commitovat a procházet historii</value>
   </data>
+  <data name="PanelTypeGitKeywords" xml:space="preserve">
+    <value>repozitář větev rozdíly</value>
+  </data>
   <data name="PanelTypeKubernetesDescription" xml:space="preserve">
-    <value>Prostředky clusteru, manifesty a logy podů</value>
+    <value>Zdroje clusteru, manifesty a logy podů</value>
+  </data>
+  <data name="PanelTypeKubernetesKeywords" xml:space="preserve">
+    <value>orchestrace</value>
   </data>
   <data name="PanelTypeProcesses" xml:space="preserve">
     <value>Procesy</value>
@@ -2683,17 +2704,26 @@ Automaticky spouští:
   <data name="PanelTypeProcessesDescription" xml:space="preserve">
     <value>Sledování procesů běžících v tomto počítači</value>
   </data>
+  <data name="PanelTypeProcessesKeywords" xml:space="preserve">
+    <value>proces procesy monitor procesů správce úloh</value>
+  </data>
   <data name="PanelTypeStatistics" xml:space="preserve">
     <value>Statistiky</value>
   </data>
   <data name="PanelTypeStatisticsDescription" xml:space="preserve">
     <value>Živé využití CPU, paměti, disku a sítě</value>
   </data>
+  <data name="PanelTypeStatisticsKeywords" xml:space="preserve">
+    <value>statistiky metriky místní</value>
+  </data>
   <data name="PanelTypeTerminal" xml:space="preserve">
     <value>Terminál</value>
   </data>
   <data name="PanelTypeTerminalDescription" xml:space="preserve">
     <value>Váš výchozí shell v tomto počítači</value>
+  </data>
+  <data name="PanelTypeTerminalKeywords" xml:space="preserve">
+    <value>místní konzole karta</value>
   </data>
   <data name="PanelUnreadNotificationTooltip" xml:space="preserve">
     <value>Tento panel má nepřečtené oznámení</value>
@@ -2827,9 +2857,6 @@ Automaticky spouští:
   <data name="RouteKindMissing" xml:space="preserve">
     <value>Chybějící</value>
   </data>
-  <data name="RouteKindProxy" xml:space="preserve">
-    <value>Proxy</value>
-  </data>
   <data name="RouteMissingDetail" xml:space="preserve">
     <value>Před uložením tuto nedostupnou trasu odeberte.</value>
   </data>
@@ -2912,13 +2939,13 @@ Automaticky spouští:
     <value>Místní auditní záznam agenta není k dispozici nebo je neplatný.</value>
   </data>
   <data name="StartupCatalogUnavailable" xml:space="preserve">
-    <value>Uložená připojení a pracovní prostory nejsou k dispozici ({code}).</value>
+    <value>{code, select, StorageUnavailable {Uložená připojení a pracovní prostory nejsou k dispozici. Data se používají nebo jsou uzamčena. Pokud běží jiná kopie aplikace Asura, ukončete ji a zkuste to znovu.} StorageFailure {Uložená připojení a pracovní prostory nejsou k dispozici. Asura nemohla data přečíst ani zapsat.} InvalidDefinition {Uložená připojení a pracovní prostory nejsou k dispozici. Některá uložená data jsou poškozená.} UnsupportedSchema {Uložená připojení a pracovní prostory nejsou k dispozici. Data jsou uložena ve formátu, který tato verze aplikace Asura neumí přečíst.} other {Uložená připojení a pracovní prostory nejsou k dispozici.}}</value>
   </data>
   <data name="StartupChooseRecoveryTitle" xml:space="preserve">
     <value>Vyberte pracovní prostor k obnovení</value>
   </data>
   <data name="StartupLocalDataUnavailable" xml:space="preserve">
-    <value>Místní data aplikace nejsou k dispozici ({code}).</value>
+    <value>{code, select, StorageUnavailable {Místní data aplikace nejsou k dispozici. Data se používají nebo jsou uzamčena. Pokud běží jiná kopie aplikace Asura, ukončete ji a zkuste to znovu.} StorageFailure {Místní data aplikace nejsou k dispozici. Asura nemohla data přečíst ani zapsat.} other {Místní data aplikace nejsou k dispozici.}}</value>
   </data>
   <data name="StartupLocalVaultUnreadable" xml:space="preserve">
     <value>Aplikaci Asura se nepodařilo přečíst tento místní trezor. Zkontrolujte soubory profilu nebo je obnovte ze zálohy a poté aplikaci Asura znovu otevřete.</value>

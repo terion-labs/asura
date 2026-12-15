@@ -538,7 +538,7 @@ public sealed class WorkspaceNetworkControlViewModel : ObservableObject, IAsyncD
             _connections.Add(new WorkspaceNetworkConnectionOptionViewModel(
                 profile.Id,
                 profile.Name,
-                KindLabel(profile.ConnectionKind)));
+                RouteKindLabel.For(profile.ConnectionKind)));
         }
 
         OnPropertyChanged(nameof(HasConnections));
@@ -587,16 +587,6 @@ public sealed class WorkspaceNetworkControlViewModel : ObservableObject, IAsyncD
                 policy.SelectedConnectionId,
                 error);
     }
-
-    private static string KindLabel(NetworkConnectionKind kind) => kind switch
-    {
-        NetworkConnectionKind.Proxy => WorkspacesText.RouteKindProxy,
-        NetworkConnectionKind.WireGuard => "WireGuard",
-        NetworkConnectionKind.OpenVpn => "OpenVPN",
-        NetworkConnectionKind.AnyConnect => "AnyConnect",
-        NetworkConnectionKind.Tailscale => "Tailscale",
-        _ => throw new ArgumentOutOfRangeException(nameof(kind), kind, null),
-    };
 }
 
 public sealed class WorkspaceNetworkConnectionOptionViewModel : ObservableObject

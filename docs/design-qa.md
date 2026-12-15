@@ -60,6 +60,23 @@ the visual references.
 - Floating native child surfaces are docked or captured as their real standalone
   Avalonia window because a window bitmap cannot include another platform surface.
 
+## Languages
+
+`./scripts/check-design-qa-locales.sh` draws every route in English and in each
+shipped language, in SF Pro on macOS, and compares the layout audits the tool
+writes beside its captures. It fails on a place where text fits in English and
+not in another language: a label that ends in an ellipsis, runs past its box,
+is broken in the middle of a word, has ink cut by what clips it, or pushes a
+control out of its parent. Pixels are not compared, so the committed
+references stay English. The captures at 200% and 250% text are compared like
+the rest.
+
+Like the reference comparison, it is run on demand and is not part of the
+repository gate: all languages take about half an hour. A place that is right as it
+is goes in `tools/Asura.DesignQa/locale-layout-allowlist.txt` with its reason.
+The audit sees text blocks only. Text a control draws itself, such as the
+terminal and the charts, is reviewed by eye.
+
 ## Appearance named-host checks
 
 The deterministic review proves resource mapping and the preview/persistence

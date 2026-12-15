@@ -660,6 +660,10 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
     private readonly IUiThreadDispatcher _dispatcher;
     private readonly IAgentRunAuditReader? _auditReader;
     private readonly IAgentModelFavoriteStore? _favoriteStore;
+
+    // The name of a file provider profile by its ID, as the Files panel shows
+    // it, or null when the profile no longer exists.
+    private readonly Func<string, string?>? _fileProviderName;
     private readonly CancellationTokenSource _lifetime = new();
     private readonly HashSet<AiProviderProfileId> _metadataDiscoveryStarted = [];
     private readonly object _sendGate = new();
@@ -762,9 +766,11 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         IAgentRunAuditReader? auditReader = null,
         IAgentModelFavoriteStore? favoriteStore = null,
         Func<Uri, Task<bool>>? openMacSystemSettings = null,
-        string? macSystemSettingsList = null)
+        string? macSystemSettingsList = null,
+        Func<string, string?>? fileProviderName = null)
     {
         _runtime = runtime ?? throw new ArgumentNullException(nameof(runtime));
+        _fileProviderName = fileProviderName;
         _openMacSystemSettings = openMacSystemSettings;
         _macSystemSettingsList = macSystemSettingsList
             ?? AgentDesktopAccessSettingsViewModel.MacAccessibilityList;
@@ -2755,8 +2761,15 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
 
         SetFavorite(favorite, !shouldFavorite);
         RefreshFilteredModels();
-        ModelDiscoveryStatus = result.Error?.Message
-            ?? AgentText.FavoriteSaveFailed;
+        if (result.Error?.Code == ApplicationRunErrorCode.Cancelled)
+        {
+            return;
+        }
+
+        ModelDiscoveryStatus = shouldFavorite
+            && _favoriteModels.Count >= AgentModelFavorite.MaximumCount
+                ? AgentText.FavoriteLimitReached(AgentModelFavorite.MaximumCount)
+                : AgentText.FavoriteSaveFailed;
     }
 
     public async Task OpenConversationAsync(
@@ -3338,7 +3351,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         OnPropertyChanged(nameof(ClearFailedRunAccessibleName));
         Replace(
             ContextItems,
-            snapshot.ContextItems.Select(CreateContextItem));
+            snapshot.ContextItems.Select(item => CreateContextItem(item, _fileProviderName)));
         OnPropertyChanged(nameof(HasContextItems));
         OnPropertyChanged(nameof(ContextInspectorSummary));
         OnPropertyChanged(nameof(ContextInspectorAccessibleName));
@@ -3886,7 +3899,8 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
     }
 
     private static AgentContextItemViewModel CreateContextItem(
-        GovernedAgentContextItem item)
+        GovernedAgentContextItem item,
+        Func<string, string?>? fileProviderName)
     {
         ArgumentNullException.ThrowIfNull(item);
         var panelKind = PanelTypeNames.Name(item.Kind);
@@ -3904,7 +3918,9 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
             PanelKind.FileViewer
                 when item.FileProviderProfileId is { } providerProfile
                      && item.FileRootDisplay is { } trustedRoot =>
-                AgentText.ContextFilesRoot(providerProfile.ToString(), trustedRoot),
+                AgentText.ContextFilesRoot(
+                    fileProviderName?.Invoke(providerProfile) ?? providerProfile,
+                    trustedRoot),
             PanelKind.FileViewer =>
                 AgentText.ContextNoFiles,
             PanelKind.Statistics =>

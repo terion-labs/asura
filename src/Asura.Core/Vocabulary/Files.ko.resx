@@ -2160,6 +2160,33 @@
   <data name="ShownOfTotal" xml:space="preserve">
     <value>{total} 중 {shown, number}</value>
   </data>
+  <data name="SmbFailureConnect" xml:space="preserve">
+    <value>{reason, select, notfound {SMB 서버에서 공유를 찾을 수 없었습니다.} exists {같은 이름의 항목이 이미 있어 SMB 서버가 공유에 연결할 수 없었습니다.} denied {SMB 서버가 공유에 연결할 권한을 거부했습니다.} notfolder {경로의 일부가 폴더가 아니어서 SMB 서버가 공유에 연결할 수 없었습니다.} isfolder {항목이 폴더여서 SMB 서버가 공유에 연결할 수 없었습니다.} notempty {폴더가 비어 있지 않아 SMB 서버가 공유에 연결할 수 없었습니다.} unsupported {SMB 서버가 공유에 연결할 때 필요한 기능을 지원하지 않습니다.} badname {SMB 서버가 공유에 연결할 때 사용한 이름을 받아들이지 않았습니다.} interrupted {공유에 연결할 때 SMB 연결이 끊어졌습니다.} inuse {항목이 사용 중이어서 SMB 서버가 공유에 연결할 수 없었습니다.} other {SMB 서버가 공유에 연결할 수 없었습니다.}}</value>
+  </data>
+  <data name="SmbFailureCreateFolder" xml:space="preserve">
+    <value>{reason, select, notfound {항목을 찾을 수 없어 SMB 서버가 폴더를 만들 수 없었습니다.} exists {같은 이름의 항목이 이미 있어 SMB 서버가 폴더를 만들 수 없었습니다.} denied {SMB 서버가 폴더를 만들 권한을 거부했습니다.} notfolder {경로의 일부가 폴더가 아니어서 SMB 서버가 폴더를 만들 수 없었습니다.} isfolder {항목이 폴더여서 SMB 서버가 폴더를 만들 수 없었습니다.} notempty {폴더가 비어 있지 않아 SMB 서버가 폴더를 만들 수 없었습니다.} unsupported {SMB 서버가 폴더를 만들 때 필요한 기능을 지원하지 않습니다.} badname {SMB 서버가 폴더를 만들 때 사용한 이름을 받아들이지 않았습니다.} interrupted {폴더를 만들 때 SMB 연결이 끊어졌습니다.} inuse {항목이 사용 중이어서 SMB 서버가 폴더를 만들 수 없었습니다.} other {SMB 서버가 폴더를 만들 수 없었습니다.}}</value>
+  </data>
+  <data name="SmbFailureDelete" xml:space="preserve">
+    <value>{reason, select, notfound {항목을 찾을 수 없어 SMB 서버가 항목을 삭제할 수 없었습니다.} exists {같은 이름의 항목이 이미 있어 SMB 서버가 항목을 삭제할 수 없었습니다.} denied {SMB 서버가 항목을 삭제할 권한을 거부했습니다.} notfolder {경로의 일부가 폴더가 아니어서 SMB 서버가 항목을 삭제할 수 없었습니다.} isfolder {항목이 폴더여서 SMB 서버가 항목을 삭제할 수 없었습니다.} notempty {폴더가 비어 있지 않아 SMB 서버가 항목을 삭제할 수 없었습니다.} unsupported {SMB 서버가 항목을 삭제할 때 필요한 기능을 지원하지 않습니다.} badname {SMB 서버가 항목을 삭제할 때 사용한 이름을 받아들이지 않았습니다.} interrupted {항목을 삭제할 때 SMB 연결이 끊어졌습니다.} inuse {항목이 사용 중이어서 SMB 서버가 항목을 삭제할 수 없었습니다.} other {SMB 서버가 항목을 삭제할 수 없었습니다.}}</value>
+  </data>
+  <data name="SmbFailureInspect" xml:space="preserve">
+    <value>{reason, select, notfound {항목을 찾을 수 없어 SMB 서버가 항목 정보를 가져올 수 없었습니다.} exists {같은 이름의 항목이 이미 있어 SMB 서버가 항목 정보를 가져올 수 없었습니다.} denied {SMB 서버가 항목 정보를 가져올 권한을 거부했습니다.} notfolder {경로의 일부가 폴더가 아니어서 SMB 서버가 항목 정보를 가져올 수 없었습니다.} isfolder {항목이 폴더여서 SMB 서버가 항목 정보를 가져올 수 없었습니다.} notempty {폴더가 비어 있지 않아 SMB 서버가 항목 정보를 가져올 수 없었습니다.} unsupported {SMB 서버가 항목 정보를 가져올 때 필요한 기능을 지원하지 않습니다.} badname {SMB 서버가 항목 정보를 가져올 때 사용한 이름을 받아들이지 않았습니다.} interrupted {항목 정보를 가져올 때 SMB 연결이 끊어졌습니다.} inuse {항목이 사용 중이어서 SMB 서버가 항목 정보를 가져올 수 없었습니다.} other {SMB 서버가 항목 정보를 가져올 수 없었습니다.}}</value>
+  </data>
+  <data name="SmbFailureList" xml:space="preserve">
+    <value>{reason, select, notfound {항목을 찾을 수 없어 SMB 서버가 폴더 내용을 표시할 수 없었습니다.} exists {같은 이름의 항목이 이미 있어 SMB 서버가 폴더 내용을 표시할 수 없었습니다.} denied {SMB 서버가 폴더 내용을 표시할 권한을 거부했습니다.} notfolder {경로의 일부가 폴더가 아니어서 SMB 서버가 폴더 내용을 표시할 수 없었습니다.} isfolder {항목이 폴더여서 SMB 서버가 폴더 내용을 표시할 수 없었습니다.} notempty {폴더가 비어 있지 않아 SMB 서버가 폴더 내용을 표시할 수 없었습니다.} unsupported {SMB 서버가 폴더 내용을 표시할 때 필요한 기능을 지원하지 않습니다.} badname {SMB 서버가 폴더 내용을 표시할 때 사용한 이름을 받아들이지 않았습니다.} interrupted {폴더 내용을 표시할 때 SMB 연결이 끊어졌습니다.} inuse {항목이 사용 중이어서 SMB 서버가 폴더 내용을 표시할 수 없었습니다.} other {SMB 서버가 폴더 내용을 표시할 수 없었습니다.}}</value>
+  </data>
+  <data name="SmbFailureRead" xml:space="preserve">
+    <value>{reason, select, notfound {항목을 찾을 수 없어 SMB 서버가 파일을 읽을 수 없었습니다.} exists {같은 이름의 항목이 이미 있어 SMB 서버가 파일을 읽을 수 없었습니다.} denied {SMB 서버가 파일을 읽을 권한을 거부했습니다.} notfolder {경로의 일부가 폴더가 아니어서 SMB 서버가 파일을 읽을 수 없었습니다.} isfolder {항목이 폴더여서 SMB 서버가 파일을 읽을 수 없었습니다.} notempty {폴더가 비어 있지 않아 SMB 서버가 파일을 읽을 수 없었습니다.} unsupported {SMB 서버가 파일을 읽을 때 필요한 기능을 지원하지 않습니다.} badname {SMB 서버가 파일을 읽을 때 사용한 이름을 받아들이지 않았습니다.} interrupted {파일을 읽을 때 SMB 연결이 끊어졌습니다.} inuse {항목이 사용 중이어서 SMB 서버가 파일을 읽을 수 없었습니다.} other {SMB 서버가 파일을 읽을 수 없었습니다.}}</value>
+  </data>
+  <data name="SmbFailureRename" xml:space="preserve">
+    <value>{reason, select, notfound {항목을 찾을 수 없어 SMB 서버가 항목 이름을 바꿀 수 없었습니다.} exists {같은 이름의 항목이 이미 있어 SMB 서버가 항목 이름을 바꿀 수 없었습니다.} denied {SMB 서버가 항목 이름을 바꿀 권한을 거부했습니다.} notfolder {경로의 일부가 폴더가 아니어서 SMB 서버가 항목 이름을 바꿀 수 없었습니다.} isfolder {항목이 폴더여서 SMB 서버가 항목 이름을 바꿀 수 없었습니다.} notempty {폴더가 비어 있지 않아 SMB 서버가 항목 이름을 바꿀 수 없었습니다.} unsupported {SMB 서버가 항목 이름을 바꿀 때 필요한 기능을 지원하지 않습니다.} badname {SMB 서버가 항목 이름을 바꿀 때 사용한 이름을 받아들이지 않았습니다.} interrupted {항목 이름을 바꿀 때 SMB 연결이 끊어졌습니다.} inuse {항목이 사용 중이어서 SMB 서버가 항목 이름을 바꿀 수 없었습니다.} other {SMB 서버가 항목 이름을 바꿀 수 없었습니다.}}</value>
+  </data>
+  <data name="SmbFailureSave" xml:space="preserve">
+    <value>{reason, select, notfound {항목을 찾을 수 없어 SMB 서버가 파일을 저장할 수 없었습니다.} exists {같은 이름의 항목이 이미 있어 SMB 서버가 파일을 저장할 수 없었습니다.} denied {SMB 서버가 파일을 저장할 권한을 거부했습니다.} notfolder {경로의 일부가 폴더가 아니어서 SMB 서버가 파일을 저장할 수 없었습니다.} isfolder {항목이 폴더여서 SMB 서버가 파일을 저장할 수 없었습니다.} notempty {폴더가 비어 있지 않아 SMB 서버가 파일을 저장할 수 없었습니다.} unsupported {SMB 서버가 파일을 저장할 때 필요한 기능을 지원하지 않습니다.} badname {SMB 서버가 파일을 저장할 때 사용한 이름을 받아들이지 않았습니다.} interrupted {파일을 저장할 때 SMB 연결이 끊어졌습니다.} inuse {항목이 사용 중이어서 SMB 서버가 파일을 저장할 수 없었습니다.} other {SMB 서버가 파일을 저장할 수 없었습니다.}}</value>
+  </data>
+  <data name="SmbFailureSignIn" xml:space="preserve">
+    <value>{reason, select, notfound {항목을 찾을 수 없어 SMB 서버가 로그인할 수 없었습니다.} exists {같은 이름의 항목이 이미 있어 SMB 서버가 로그인할 수 없었습니다.} denied {SMB 서버가 로그인할 권한을 거부했습니다.} notfolder {경로의 일부가 폴더가 아니어서 SMB 서버가 로그인할 수 없었습니다.} isfolder {항목이 폴더여서 SMB 서버가 로그인할 수 없었습니다.} notempty {폴더가 비어 있지 않아 SMB 서버가 로그인할 수 없었습니다.} unsupported {SMB 서버가 로그인할 때 필요한 기능을 지원하지 않습니다.} badname {SMB 서버가 로그인할 때 사용한 이름을 받아들이지 않았습니다.} interrupted {로그인할 때 SMB 연결이 끊어졌습니다.} inuse {항목이 사용 중이어서 SMB 서버가 로그인할 수 없었습니다.} other {SMB 서버가 로그인할 수 없었습니다.}}</value>
+  </data>
   <data name="SmbServerRequired" xml:space="preserve">
     <value>SMB 서버는 필수입니다.</value>
   </data>

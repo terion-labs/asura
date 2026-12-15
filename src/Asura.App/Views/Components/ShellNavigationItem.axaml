@@ -3,6 +3,7 @@
     x:Name="Root"
     xmlns="https://github.com/avaloniaui"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:controls="using:Asura.App.Controls"
     xmlns:icons="using:FluentIcons.Avalonia"
     Focusable="False"
     HorizontalContentAlignment="Stretch">
@@ -19,10 +20,14 @@
       Classes.active="{Binding IsActive, ElementName=Root}"
       Click="OnClick"
       AutomationProperties.Name="{Binding AutomationName, ElementName=Root}">
-    <!-- A grid, not a stack: the name is given what the row has left, so a
-         long one at a large text size ends in an ellipsis rather than being
-         cut off at the sidebar's edge. -->
-    <Grid ColumnDefinitions="Auto,*" ColumnSpacing="{DynamicResource ShellSpaceSm}">
+    <!-- A grid, not a stack: the name is given what the row has left. A name
+         too long for it, in a language with long words or at a large text
+         size, takes a second line, and at the largest sizes a third
+         ("Рабочие пространства и экраны" at 250%); only a fourth would end
+         in an ellipsis. The space above and below is for those lines: the
+         tile with it is shorter than the row, so a row of one line keeps its
+         height. -->
+    <Grid Margin="{controls:Inset Vertical=Xs}" ColumnDefinitions="Auto,*" ColumnSpacing="{DynamicResource ShellSpaceSm}">
       <Border
           x:Name="NavigationTile"
           Classes="SettingsTile"
@@ -44,8 +49,10 @@
           Grid.Column="1"
           VerticalAlignment="Center"
           FontSize="{DynamicResource ShellFontSize13}"
+          MaxLines="3"
           Text="{Binding Label, ElementName=Root}"
-          TextTrimming="CharacterEllipsis" />
+          TextTrimming="CharacterEllipsis"
+          TextWrapping="Wrap" />
     </Grid>
   </Button>
 </UserControl>

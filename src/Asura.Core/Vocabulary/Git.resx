@@ -23,8 +23,8 @@
     <comment>The keys are Git operations in progress; translate the text in braces.</comment>
   </data>
   <data name="ActivityFailureOutcome" xml:space="preserve">
-    <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
-    <comment>Outcome of a failed Git operation in the activity log. The keys and the text are error code identifiers shown as they are; {identifier} is the code for any other value.</comment>
+    <value>{code, select, Unsupported {Not supported here} GitUnavailable {Git not available} NotARepository {Not a Git repository} CommandFailed {Git reported an error} InvalidResponse {Unreadable Git output} ConnectionFailed {Couldn't connect} TimedOut {Timed out} Cancelled {Canceled} OwnershipUntrusted {Repository owner not trusted} CredentialStorageFailed {Credentials not saved} AuthenticationRequired {Sign-in required} other {Failed}}</value>
+    <comment>Outcome of a failed Git operation in the activity log, a short phrase beside “Succeeded”. The keys are error codes; translate the text in braces.</comment>
   </data>
   <data name="ActivityLogEmpty" xml:space="preserve">
     <value>No operations in this panel yet.</value>
@@ -1167,8 +1167,8 @@ File object, stage 3: {fileObject}</value>
     <value>Name / version</value>
   </data>
   <data name="GitFlowPendingLabel" xml:space="preserve">
-    <value>{kind, select, Feature {Git Flow finish · Feature {name} · {completed}/{total} steps complete} Release {Git Flow finish · Release {name} · {completed}/{total} steps complete} Hotfix {Git Flow finish · Hotfix {name} · {completed}/{total} steps complete} other {Git Flow finish · {identifier} {name} · {completed}/{total} steps complete}}</value>
-    <comment>Shown while a Git Flow finish is saved but not done. {name} is the branch name, {completed} and {total} count steps. The kind keys and the kind names in the text are identifiers shown as they are; {identifier} is the kind for any other value.</comment>
+    <value>{kind, select, Feature {Git Flow finish · feature “{name}” · {completed}/{total} steps complete} Release {Git Flow finish · release “{name}” · {completed}/{total} steps complete} Hotfix {Git Flow finish · hotfix “{name}” · {completed}/{total} steps complete} other {Git Flow finish · branch “{name}” · {completed}/{total} steps complete}}</value>
+    <comment>Shown while a Git Flow finish is saved but not done. {name} is the branch name without its prefix, {completed} and {total} count steps. The keys are Git Flow branch kinds; translate the text in braces, naming each kind as the other Git Flow messages do.</comment>
   </data>
   <data name="GitFlowPendingReadFailed" xml:space="preserve">
     <value>Couldn't read the Git Flow finish</value>
@@ -1865,8 +1865,8 @@ Remote: {remote}</value>
     <value>Open Repository</value>
   </data>
   <data name="OperationInProgress" xml:space="preserve">
-    <value>{kind, select, Normal {Normal in progress · {files}} Merge {Merge in progress · {files}} Rebase {Rebase in progress · {files}} CherryPick {CherryPick in progress · {files}} Revert {Revert in progress · {files}} other {Bisect in progress · {files}}}</value>
-    <comment>{files} is a count such as “2 unresolved files”. The keys and the operation names inside the braces are Git operation identifiers shown as they are.</comment>
+    <value>{kind, select, Normal {Normal in progress · {files}} Merge {Merge in progress · {files}} Rebase {Rebase in progress · {files}} CherryPick {Cherry-pick in progress · {files}} Revert {Revert in progress · {files}} other {Bisect in progress · {files}}}</value>
+    <comment>{files} is a count such as “2 unresolved files”. The keys are fixed Git operations; translate the text in braces, naming each operation as the other Git messages do. Normal means no operation and is never shown.</comment>
   </data>
   <data name="OutputGitOperationOutputName" xml:space="preserve">
     <value>Git operation output</value>
