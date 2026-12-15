@@ -24,7 +24,7 @@
     "download": "下载"
   },
   "footer": {
-    "tagline": "集终端、服务器与开发者工具于一体的原生桌面工作区。",
+    "tagline": "集终端、服务器与开发者工具于一体的原生桌面工作区——搭配你自己的 AI。",
     "useCasesHeading": "使用场景",
     "productHeading": "产品",
     "projectHeading": "项目",
@@ -66,7 +66,7 @@
   "downloadSection": {
     "titleStandalone": "全部下载",
     "titleEmbedded": "下载 Asura",
-    "lede": "免费开源（AGPL-3.0-only）。现提供 macOS 与 Linux 早期 Alpha 版本，Windows 版本正在开发中。",
+    "lede": "免费开源（AGPL-3.0-only）——自带 AI，零 Token 加价。现提供 macOS 与 Linux 早期 Alpha 版本，Windows 版本正在开发中。",
     "macosSubtitle": "Apple silicon · macOS 13 或更高版本",
     "downloadZip": "下载 .zip",
     "macosNote": "已完成签名与公证，支持应用内更新。",
@@ -229,11 +229,11 @@
     }
   },
   "home": {
-    "metaTitle": "终端、服务器与开发工具，融于一个原生应用",
-    "metaDescription": "高速原生桌面工作区，融合 Ghostty 终端、SSH 路由浏览器、自动 tmux/Screen 会话持续性、SQL 与 Redis 客户端、Docker、Kubernetes、工作区独立 VPN 及可选 AI 智能体。服务器端零安装。",
+    "metaTitle": "终端、服务器与开发工具——搭配你自己的 AI",
+    "metaDescription": "高速原生桌面工作区，融合 Ghostty 终端、SSH 路由浏览器、自动 tmux/Screen 会话持续性、SQL 与 Redis 客户端、Docker、Kubernetes、工作区独立 VPN，以及可选、零 Token 加价的自备 AI 智能体。服务器端零安装。",
     "heroHeadline1": "终端、服务器与数据，",
-    "heroHeadline2": "尽在一个原生窗口。",
-    "heroLede": "支持自动重连的 Ghostty 终端、SSH 路由浏览器、SQL 与 Redis 客户端、Docker、Kubernetes、工作区独立 VPN 以及可选 AI 智能体——原生构建，服务器零安装。",
+    "heroHeadline2": "尽在一个窗口，搭配你自己的 AI。",
+    "heroLede": "支持自动重连的 Ghostty 终端、SSH 路由浏览器、SQL 与 Redis 客户端、Docker、Kubernetes、工作区独立 VPN，以及由你自己的 AI 驱动的可选智能体——原生构建，无 Token 加价，服务器端零安装。",
     "seeAllPanels": "查看全部 10 个面板",
     "availOpenSource": "开源（AGPL-3.0）",
     "availEarlyAlpha": "早期 Alpha",
@@ -261,7 +261,7 @@
         "text": "无需修改笔记本电脑的路由表，即可让一个工作区走 WireGuard，另一个同时走 Tailscale 或 Cisco AnyConnect。你还可以将整个工作区放进专属的持久化 Linux VM 中运行。"
       }
     ],
-    "engineeringStrip": "基于 **.NET 10**、**Avalonia**、**libghostty-vt** 与 **Chromium** 原生构建 — 无 Electron，无 Node.js 边车进程，无遥测，[本地加密存储](security)，**AGPL-3.0-only**。",
+    "engineeringStrip": "基于 **.NET 10**、**Avalonia**、**libghostty-vt** 与 **Chromium** 原生构建 — 无 Electron，无 Node.js 边车进程，无遥测，无捆绑 AI 计费，[本地加密存储](security)，**AGPL-3.0-only**。",
     "panelsTitle": "十个原生工具，一个主机选择器。",
     "panelsLede": "自由停靠、分屏并将任意布局保存为屏幕，一键重新打开。每个面板都能随时指向本机或任意 SSH 服务器。",
     "panelsMore": "完整技术栈与平台支持",
@@ -312,7 +312,7 @@
     },
     "agentTitle": "内嵌于工具的智能体，",
     "agentEmphasis": "绝不背着你操作。",
-    "agentLede": "与只能看到本地文件的编辑器侧边栏不同，Asura 的进程内智能体直接在你已打开的终端、SSH 路由浏览器、数据库和集群中协作，并受严格权限关卡约束。",
+    "agentLede": "不同于只能看到本地文件的编辑器侧边栏，也不同于把你锁进自有 Token 计费的工具，Asura 的进程内智能体使用你自己的 AI，直接在你已打开的终端、SSH 路由浏览器、数据库和集群中协作，并受严格权限关卡约束。",
     "agentShotAlt": "Asura Kubernetes 面板旁的 AI 智能体提议将 Deployment 从 2 个副本扩容至 3 个，并提供拒绝与单次批准按钮",
     "agentShotCaption": "询问模式下的真实批准卡片：精确目标与差异等待你点击确认，机密默认对模型隐藏。",
     "agentRows": [
@@ -325,8 +325,8 @@
         "body": "在询问模式下，命令执行、文件编辑、SQL 写入和 Kubernetes 变更都需等你批准。Kubernetes 与桌面操作默认关闭。在终端按任意键即可瞬间夺回输入控制权。"
       },
       {
-        "title": "自带密钥、自选模型，或彻底关闭",
-        "body": "智能体通过会话句柄使用已保存的连接。支持自带 Anthropic、OpenAI、Ollama、OpenRouter 或 GitHub Copilot，也可通过 localhost MCP 接入外部智能体，或完全关闭 AI。"
+        "title": "自带你的 AI——绝不向你卖 Token",
+        "body": "直接使用你自己的 API 密钥、现有订阅或本地 Ollama 模型——Asura 绝不转售 Token，也不在中间加层。支持接入 Anthropic、OpenAI、OpenRouter、GitHub Copilot，或通过 localhost MCP 连接外部智能体，也可随时关闭 AI。"
       }
     ],
     "agentMore": "了解权限、机密与 MCP 工作机制",
@@ -365,8 +365,8 @@
         "a": "你不必每次连接服务器或切换客户时重新拼装整套环境。一条 SSH 连接即可同时服务终端、私密浏览器、数据库客户端、文件和进程监控；已保存的屏幕一键还原完整工作布局；工作区独立 VPN 则彻底隔离各客户网络与 Cookie。"
       },
       {
-        "q": "可以不使用 AI，只用 Asura 的其他功能吗？",
-        "a": "可以。终端、SSH 路由浏览器、11 种数据库引擎、Redis、Docker、Kubernetes、Git、文件、监控、会话持续性和工作区 VPN 等所有面板，无需配置任何 AI 服务商即可完整使用。"
+        "q": "我必须从 Asura 购买 AI Token 吗？或者一定要用 AI 吗？",
+        "a": "都不需要。Asura 绝不出售 Token，也不强制订阅 AI：你可以直接使用自己的 API 密钥、GitHub Copilot 或本地 Ollama 模型，也可以完全不配置 AI。终端、SSH 路由浏览器、11 种数据库引擎、Redis、Docker、Kubernetes、Git、文件、监控、会话持续性与工作区独立 VPN 等所有面板，在没有 AI 的情况下都能完整运行。"
       },
       {
         "q": "目前支持哪些平台？",
@@ -545,9 +545,9 @@
   "ai": {
     "metaTitle": "AI 智能体、权限与隐私",
     "metaDescription": "了解 Asura 可选的进程内 AI 智能体如何在终端、SSH 路由浏览器、数据库和 Kubernetes 集群中协同工作，并提供明确批准、瞬时键盘接管与凭据保险库。",
-    "heroHeadline": "嵌入工具的 AI，",
-    "heroEmphasis": "一切由你做主。",
-    "heroLede": "让可选智能体在你的终端、浏览器、数据库和集群中高效协助。自由接入你的服务商，或通过 Ollama 运行本地模型。",
+    "heroHeadline": "你自己的 AI，",
+    "heroEmphasis": "就在你的工具里。",
+    "heroLede": "自带 API 密钥、现有服务商订阅方案或本地 Ollama 模型——Asura 绝不出售 Token，也不强制使用托管代理。让可选智能体直接在你的终端、浏览器、数据库与集群中协作。",
     "heroCta": "对比权限级别",
     "topicsAria": "AI 主题",
     "topics": {
@@ -602,11 +602,11 @@
       }
     ],
     "dataTitle": "你的数据流向何处？",
-    "dataLede": "哪些模型或外部工具能访问工作区上下文完全由你决定。Asura 没有托管 AI 代理，也不收集使用遥测。",
+    "dataLede": "直接向你的模型服务商付费——或用 Ollama 在本地免费运行。Asura 没有托管 AI 代理，无 Token 加价，也不发送使用遥测。",
     "dataLocalTitle": "留在你的电脑上",
     "dataLocalBody": "智能体运行在桌面应用内部，已保存凭据存放在[你的凭据保险库](credentials)中。需要注意，终端中打印出的机密仍可能出现在你分享给模型的输出中。",
-    "dataModelTitle": "仅发送给你选择的模型",
-    "dataModelBody": "消息、选中的终端输出和检查过的页面内容会从你的电脑直连你配置的服务商——使用 Ollama 时则 100% 留在本地。",
+    "dataModelTitle": "直连你自己的模型——零中间商",
+    "dataModelBody": "自带密钥或本地模型。消息、选中的终端输出和检查过的页面内容会从你的电脑直连你配置的服务商——绝不经过 Asura 代理或 Token 计费层——使用 Ollama 时则 100% 留在本地。",
     "dataSupportedNow": "**现已支持：** {providers}。",
     "dataComingSoon": "即将支持：{providersComingSoon}。",
     "dataMcpTitle": "通过 localhost MCP 接入外部智能体",
@@ -991,13 +991,13 @@
     "ai-agent": {
       "label": "安全 AI 运维",
       "audience": "在真实系统上使用 AI 的团队",
-      "summary": "在终端、SSH 路由浏览器、数据库和集群中运行进程内 AI 智能体——支持询问模式批准、瞬时键盘接管与凭据保险库。",
+      "summary": "将你自己的 AI 智能体带入终端、SSH 路由浏览器、数据库与集群——无 Token 加价，具备询问模式批准、瞬时键盘接管与凭据保险库。",
       "pageTitle": "面向安全 AI 辅助运维与开发工作流的 Asura",
-      "description": "可选的进程内 AI 智能体，直接协作于真实 SSH 终端、私有浏览器、数据库与 Kubernetes 集群——具备明确批准提示、瞬时键盘接管、保险库凭据保护与 localhost MCP。",
+      "description": "可选的自备 AI 进程内智能体，无 Token 加价，直接协作于真实 SSH 终端、私有浏览器、数据库与 Kubernetes 集群——具备明确批准提示、瞬时键盘接管、保险库凭据保护与 localhost MCP。",
       "hero": {
         "headline": "随时可控、",
         "emphasis": "一触即停的智能体。",
-        "lede": "在同一工作区内借助 AI 排查失败的部署。在询问模式中逐项审查建议变更，敲一下键盘即可立刻接管终端。",
+        "lede": "用你自己的 AI 排查失败的部署——支持 API 密钥、Copilot 或本地 Ollama，我们绝不加收 Token 费用。在询问模式中审查建议变更，敲一下键盘即可立刻接管终端。",
         "alt": "在 SSH 终端旁的内置浏览器中等待批准打开 fleet.example.dev 的 Asura AI 智能体"
       },
       "comparisons": [
@@ -1010,8 +1010,8 @@
           "after": "变更操作在询问模式下必须点击批准，智能体仅持有会话句柄，按键即可瞬间夺回终端。"
         },
         {
-          "before": "为另一个绑定生态的 AI 订阅买单，或把敏感日志经由第三方云代理转发。",
-          "after": "自带 API 密钥、通过 Ollama 100% 本地运行，或经由可选 localhost MCP 服务器接入 Claude Code 与 Codex。"
+          "before": "被迫经由第三方云代理购买加价 AI Token，或为另一个绑定生态的订阅买单。",
+          "after": "自带 API 密钥或现有方案、用 Ollama 100% 本地运行，或通过 localhost MCP 连接 Claude Code 或 Codex——我们绝不转售 Token。"
         }
       ],
       "examples": {
@@ -1039,8 +1039,8 @@
         },
         "models": {
           "label": "模型与 MCP",
-          "title": "自带模型——或通过 localhost MCP 连接 Claude Code 与 Codex",
-          "scenario": "使用你现有的服务商密钥、通过 Ollama 运行本地开源权重模型，或开启 Asura 的可选 localhost MCP 服务器，让外部编码智能体在同等工作区批准约束下操作面板。",
+          "title": "自带你的 AI——无 Token 加价，或通过 MCP 连接 Claude Code 与 Codex",
+          "scenario": "Asura 绝不强迫你向我们购买 Token。接入你现有的服务商密钥或订阅、通过 Ollama 运行本地开源权重模型，或开启 Asura 的可选 localhost MCP 服务器，让外部编码智能体在同等工作区批准约束下操作面板。",
           "points": [
             "支持的服务商：{providers}。",
             "localhost MCP 服务器默认关闭；开启后外部智能体自动继承 Asura 的权限、批准流与审计记录。",
@@ -1051,8 +1051,8 @@
       },
       "faqs": [
         {
-          "q": "Asura 会把我的数据发送到 Terion Labs 服务器吗？",
-          "a": "不会。Asura 没有托管 AI 代理，也没有遥测。消息和共享上下文只会从你的电脑发往你选定的模型服务商；使用 Ollama 时则完全不离开本机。"
+          "q": "Asura 会出售 AI Token，或将我的数据路由至 Terion Labs 服务器吗？",
+          "a": "不会。Asura 没有 Token 计费、没有托管 AI 代理，也没有遥测。自带你的 API 密钥、订阅或本地 Ollama 模型——消息与共享上下文只会从你的电脑直达你选择的服务商；使用 Ollama 时则完全不离开本机。"
         },
         {
           "q": "智能体能读取我的 SSH 密钥或数据库密码吗？",

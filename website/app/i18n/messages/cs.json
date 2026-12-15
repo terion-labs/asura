@@ -24,7 +24,7 @@
     "download": "Stáhnout"
   },
   "footer": {
-    "tagline": "Nativní desktopový pracovní prostor pro terminály, servery a vývojářské nástroje.",
+    "tagline": "Nativní desktopový pracovní prostor pro terminály, servery a vývojářské nástroje — s vlastní AI.",
     "useCasesHeading": "Scénáře",
     "productHeading": "Produkt",
     "projectHeading": "Projekt",
@@ -66,7 +66,7 @@
   "downloadSection": {
     "titleStandalone": "Vše ke stažení",
     "titleEmbedded": "Stáhnout Asuru",
-    "lede": "Zdarma a open source (AGPL-3.0-only). Raná alfa verze pro macOS a Linux. Windows se připravuje.",
+    "lede": "Zdarma a open source (AGPL-3.0-only) — připojte si vlastní AI bez přirážky k tokenům. Raná alfa verze pro macOS a Linux. Windows se připravuje.",
     "macosSubtitle": "Apple silicon · macOS 13 nebo novější",
     "downloadZip": "Stáhnout .zip",
     "macosNote": "Podepsáno a notářsky ověřeno. Aktualizuje se přímo v aplikaci.",
@@ -229,11 +229,11 @@
     }
   },
   "home": {
-    "metaTitle": "Terminály, servery a vývojářské nástroje v jedné nativní aplikaci",
-    "metaDescription": "Rychlý nativní desktopový pracovní prostor spojující terminály Ghostty, prohlížeč směrovaný přes SSH, automatickou kontinuitu tmux/GNU Screen, klienty SQL a Redis, Docker, Kubernetes, VPN pro každý pracovní prostor a volitelného AI agenta. Na servery nic neinstalujete.",
+    "metaTitle": "Terminály, servery a vývojářské nástroje — s vlastní AI",
+    "metaDescription": "Rychlý nativní desktopový pracovní prostor spojující terminály Ghostty, prohlížeč směrovaný přes SSH, automatickou kontinuitu tmux/GNU Screen, klienty SQL a Redis, Docker, Kubernetes, VPN pro každý pracovní prostor a volitelného AI agenta na vaší vlastní AI bez přirážky k tokenům. Na servery nic neinstalujete.",
     "heroHeadline1": "Terminály, servery a data",
-    "heroHeadline2": "v jednom nativním okně.",
-    "heroLede": "Terminály Ghostty s automatickým znovupřipojením, prohlížeč směrovaný přes SSH, klienty SQL a Redis, Docker, Kubernetes, VPN pro každý pracovní prostor a volitelný AI agent — nativní aplikace, která na vašich serverech nic neinstaluje.",
+    "heroHeadline2": "v jednom okně, s vaší vlastní AI.",
+    "heroLede": "Terminály Ghostty s automatickým znovupřipojením, prohlížeč směrovaný přes SSH, klienty SQL a Redis, Docker, Kubernetes, VPN pro každý pracovní prostor a volitelný agent poháněný vaší vlastní AI — nativní aplikace bez přirážky k tokenům, která na vašich serverech nic neinstaluje.",
     "seeAllPanels": "Zobrazit všech 10 panelů",
     "availOpenSource": "Open source (AGPL-3.0)",
     "availEarlyAlpha": "Raná alfa",
@@ -261,7 +261,7 @@
         "text": "Připojte jeden pracovní prostor přes WireGuard a druhý současně přes Tailscale nebo Cisco AnyConnect — aniž byste sahali na směrovací tabulku notebooku. Pracovní prostor můžete také spustit ve vlastní trvalé linuxové VM."
       }
     ],
-    "engineeringStrip": "Postaveno nativně na **.NET 10**, **Avalonia**, **libghostty-vt** a **Chromium** — bez Electronu, bez Node.js sidecaru, bez telemetrie, [šifrované místní úložiště](security), **AGPL-3.0-only**.",
+    "engineeringStrip": "Postaveno nativně na **.NET 10**, **Avalonia**, **libghostty-vt** a **Chromium** — bez Electronu, bez Node.js sidecaru, bez telemetrie, bez vlastního vyúčtování AI, [šifrované místní úložiště](security), **AGPL-3.0-only**.",
     "panelsTitle": "Deset nativních nástrojů. Jedna volba hosta.",
     "panelsLede": "Ukotvěte, rozdělte a uložte libovolné uspořádání jako obrazovku, kterou znovu otevřete jedním kliknutím. Nasměrujte kterýkoli panel na místní stroj nebo SSH server.",
     "panelsMore": "Kompletní přehled nástrojů a platforem",
@@ -312,7 +312,7 @@
     },
     "agentTitle": "Agent přímo ve vašich nástrojích.",
     "agentEmphasis": "Nikdy za vašimi zády.",
-    "agentLede": "Na rozdíl od postranních panelů editorů, které vidí jen místní soubory, pracuje vestavěný agent Asury v terminálech, prohlížečích směrovaných přes SSH, databázích a clusterech, které už máte otevřené — pod přísnými oprávněními.",
+    "agentLede": "Na rozdíl od postranních panelů editorů, které vidí jen místní soubory — nebo nástrojů, které vás uzamknou do vlastního účtování tokenů — běží vestavěný agent Asury na vaší vlastní AI v terminálech, prohlížečích směrovaných přes SSH, databázích a clusterech, které už máte otevřené, pod přísnými oprávněními.",
     "agentShotAlt": "Panel Kubernetes v Asuře vedle AI agenta navrhujícího škálování deploymentu ze 2 na 3 repliky s tlačítky Zamítnout a Schválit jednou",
     "agentShotCaption": "Skutečná schvalovací karta v režimu Zeptat se: přesný cíl i diff čekají na vaše kliknutí a tajné klíče zůstávají před modelem ve výchozím nastavení skryté.",
     "agentRows": [
@@ -325,8 +325,8 @@
         "body": "Příkazy, úpravy souborů, zápisy do SQL i změny v Kubernetes čekají na schválení v režimu Zeptat se. Akce pro Kubernetes a desktop jsou na začátku vypnuté. Stisknutím libovolné klávesy v terminálu okamžitě převezmete kontrolu zpět."
       },
       {
-        "title": "Vaše klíče, váš model — nebo vypnuto",
-        "body": "Agent používá pro práci s uloženými připojeními pouze handle relací. Připojte Anthropic, OpenAI, Ollama, OpenRouter nebo GitHub Copilot, napojte externí agenty přes lokální MCP, nebo nechte AI zcela vypnutou."
+        "title": "Přineste si vlastní AI — nikdy od nás nekupujte tokeny",
+        "body": "Používejte přímo vlastní API klíče, předplatná nebo lokální modely Ollama — Asura nikdy nepřeprodává tokeny ani nestojí uprostřed. Připojte Anthropic, OpenAI, OpenRouter, GitHub Copilot nebo externí agenty přes lokální MCP, nebo nechte AI vypnutou."
       }
     ],
     "agentMore": "Jak fungují oprávnění, tajné klíče a MCP",
@@ -365,8 +365,8 @@
         "a": "Nemusíte pokaždé znovu skládat pracovní prostředí, když se připojíte k serveru nebo přepnete klienta. Jedno SSH připojení pohání terminál, soukromý prohlížeč, databázového klienta, soubory i monitor procesů; uložené obrazovky otevřou celou sestavu jedním kliknutím; a VPN pro jednotlivé pracovní prostory zcela oddělují klientské sítě i cookies."
       },
       {
-        "q": "Mohu Asuru používat bez AI?",
-        "a": "Ano. Každý panel — terminály, prohlížeč směrovaný přes SSH, 11 databázových enginů, Redis, Docker, Kubernetes, Git, soubory, monitoring, kontinuita relací i VPN pro pracovní prostory — funguje naplno bez jakéhokoli nastaveného poskytovatele AI."
+        "q": "Musím od Asury kupovat AI tokeny — nebo AI vůbec používat?",
+        "a": "Ani jedno. Asura nikdy neprodává tokeny ani nevnucuje předplatné AI: použijte přímo vlastní API klíče, GitHub Copilot nebo lokální modely Ollama, nebo nechte AI zcela nenastavenou. Každý panel — terminály, prohlížeč směrovaný přes SSH, 11 databázových enginů, Redis, Docker, Kubernetes, Git, soubory, monitoring, kontinuita relací i VPN pro pracovní prostory — funguje naplno bez AI."
       },
       {
         "q": "Jaké platformy jsou aktuálně podporovány?",
@@ -545,9 +545,9 @@
   "ai": {
     "metaTitle": "AI agent, oprávnění a soukromí",
     "metaDescription": "Zjistěte, jak volitelný vestavěný AI agent Asury pracuje ve vašich terminálech, prohlížeči směrovaném přes SSH, databázích a clusterech Kubernetes s výslovným schvalováním, okamžitým převzetím klávesnice a trezorem přihlašovacích údajů.",
-    "heroHeadline": "AI ve vašich nástrojích,",
-    "heroEmphasis": "podle vašich pravidel.",
-    "heroLede": "Nechte volitelného agenta pracovat v terminálech, prohlížečích, databázích a clusterech. Vyberte si vlastního poskytovatele nebo spusťte lokální model přes Ollama.",
+    "heroHeadline": "Vaše vlastní AI,",
+    "heroEmphasis": "ve vašich nástrojích.",
+    "heroLede": "Použijte vlastní API klíče, stávající tarif poskytovatele nebo lokální modely Ollama — Asura nikdy neprodává tokeny ani nevnucuje hostovanou proxy. Nechte volitelného agenta pracovat v terminálech, prohlížečích, databázích a clusterech.",
     "heroCta": "Porovnat oprávnění",
     "topicsAria": "Témata AI",
     "topics": {
@@ -602,11 +602,11 @@
       }
     ],
     "dataTitle": "Kam putují vaše data?",
-    "dataLede": "Sami určíte, který model nebo externí nástroj vidí kontext pracovního prostoru. Asura nemá žádnou hostovanou AI proxy a neposílá telemetrii používání.",
+    "dataLede": "Platíte přímo svému poskytovateli modelů — nebo jedete lokálně zdarma s Ollama. Asura nemá žádnou hostovanou AI proxy, žádnou přirážku k tokenům a neposílá telemetrii používání.",
     "dataLocalTitle": "Zůstává na vašem počítači",
     "dataLocalBody": "Agent běží uvnitř desktopové aplikace. Asura ukládá přihlašovací údaje do [vašeho trezoru přihlašovacích údajů](credentials). Tajné údaje vypsané v terminálu se však stále mohou objevit ve výstupu, který s modelem sdílíte.",
-    "dataModelTitle": "Odesíláno pouze vámi zvolenému modelu",
-    "dataModelBody": "Zprávy, vybraný výstup terminálu a obsah kontrolovaných stránek putují přímo z vašeho počítače ke zvolenému poskytovateli — nebo zůstávají 100% lokální s Ollama.",
+    "dataModelTitle": "Přímo k vašemu modelu — bez prostředníků",
+    "dataModelBody": "Použijte vlastní klíče nebo lokální modely. Zprávy, vybraný výstup terminálu a obsah kontrolovaných stránek putují přímo z vašeho počítače ke zvolenému poskytovateli — nikdy přes proxy Asury ani vrstvu pro účtování tokenů — nebo zůstávají 100% lokální s Ollama.",
     "dataSupportedNow": "**Aktuálně podporováno:** {providers}.",
     "dataComingSoon": "Již brzy: {providersComingSoon}.",
     "dataMcpTitle": "Externí agenti přes lokální MCP",
@@ -991,13 +991,13 @@
     "ai-agent": {
       "label": "Bezpečné operace s AI",
       "audience": "Týmy používající AI na ostrých systémech",
-      "summary": "Používejte vestavěného AI agenta v terminálech, prohlížečích směrovaných přes SSH, databázích a clusterech — se schvalováním v režimu Zeptat se, okamžitým převzetím klávesnice a trezory přihlašovacích údajů.",
+      "summary": "Připojte si vlastního AI agenta v terminálech, prohlížečích směrovaných přes SSH, databázích a clusterech — bez přirážky k tokenům, se schvalováním v režimu Zeptat se, okamžitým převzetím klávesnice a trezory přihlašovacích údajů.",
       "pageTitle": "Asura pro bezpečnou práci se servery a vývoj s pomocí AI",
-      "description": "Volitelný vestavěný AI agent pracující ve skutečných SSH terminálech, privátních prohlížečích, databázích a clusterech Kubernetes — s výslovnými výzvami ke schválení, okamžitým převzetím klávesnice, přihlašovacími údaji v trezoru a lokálním MCP.",
+      "description": "Volitelný vestavěný AI agent na vaší vlastní AI bez přirážky k tokenům, pracující ve skutečných SSH terminálech, privátních prohlížečích, databázích a clusterech Kubernetes — s výslovnými výzvami ke schválení, okamžitým převzetím klávesnice, přihlašovacími údaji v trezoru a lokálním MCP.",
       "hero": {
         "headline": "Agent, kterého",
         "emphasis": "můžete přerušit.",
-        "lede": "Prověřte selhávající nasazení s AI ve stejném pracovním prostoru. Zkontrolujte navrhované změny v režimu Zeptat se a jedním stiskem klávesy převezměte terminál zpět.",
+        "lede": "Prověřte selhávající nasazení s vaší vlastní AI — API klíče, Copilot nebo lokální Ollama, bez naší přirážky k tokenům. Zkontrolujte navrhované změny v režimu Zeptat se a jedním stiskem klávesy převezměte terminál zpět.",
         "alt": "AI agent Asury čekající na schválení k otevření fleet.example.dev ve vestavěném prohlížeči vedle SSH terminálu"
       },
       "comparisons": [
@@ -1010,8 +1010,8 @@
           "after": "Akce měnící stav čekají v režimu Zeptat se na vaše kliknutí, agent používá handle relací a psaní na klávesnici vám okamžitě vrátí terminál."
         },
         {
-          "before": "Placení dalšího uzavřeného předplatného AI nebo posílání citlivých logů přes cloudovou proxy třetí strany.",
-          "after": "Přineste si vlastní API klíč, běžte 100% lokálně s Ollama nebo připojte Claude Code či Codex přes volitelný localhost MCP server."
+          "before": "Nutnost kupovat AI tokeny s přirážkou nebo platit další uzavřené předplatné přes cloudovou proxy třetí strany.",
+          "after": "Přineste si vlastní API klíč nebo stávající tarif, běžte 100% lokálně s Ollama nebo připojte Claude Code či Codex přes lokální MCP — nikdy nepřeprodáváme tokeny."
         }
       ],
       "examples": {
@@ -1039,8 +1039,8 @@
         },
         "models": {
           "label": "Modely a MCP",
-          "title": "Použijte vlastní model — nebo připojte Claude Code a Codex přes lokální MCP",
-          "scenario": "Využijte stávající klíče poskytovatelů, spusťte lokální open-weight modely přes Ollama nebo zapněte volitelný localhost MCP server Asury, aby externí programovací agenti mohli ovládat vaše panely pod naprosto stejným schvalováním pracovního prostoru.",
+          "title": "Použijte vlastní AI — bez přirážky k tokenům, nebo připojte Claude Code a Codex přes MCP",
+          "scenario": "Asura vás nikdy nenutí kupovat tokeny od nás. Zapojte stávající klíče nebo předplatná poskytovatelů, spusťte lokální open-weight modely přes Ollama nebo zapněte volitelný localhost MCP server Asury, aby externí programovací agenti mohli ovládat vaše panely pod naprosto stejným schvalováním pracovního prostoru.",
           "points": [
             "Podporovaní poskytovatelé: {providers}.",
             "Localhost MCP server je ve výchozím nastavení vypnutý; po zapnutí externí agenti dědí oprávnění, schvalování i auditní záznam Asury.",
@@ -1051,8 +1051,8 @@
       },
       "faqs": [
         {
-          "q": "Odesílá Asura moje data na servery Terion Labs?",
-          "a": "Ne. Asura nemá žádnou hostovanou AI proxy ani telemetrii. Zprávy a sdílený kontext putují pouze z vašeho počítače ke zvolenému poskytovateli modelu — nebo při použití Ollama vůbec neopustí váš stroj."
+          "q": "Prodává Asura AI tokeny nebo směruje moje data přes servery Terion Labs?",
+          "a": "Ne. Asura nemá žádné účtování tokenů, žádnou hostovanou AI proxy ani telemetrii. Použijte vlastní API klíče, předplatná nebo lokální modely Ollama — zprávy a sdílený kontext putují přímo z vašeho počítače k poskytovateli, kterého si zvolíte, nebo při použití Ollama vůbec neopustí váš stroj."
         },
         {
           "q": "Může agent číst moje SSH klíče nebo hesla k databázím?",

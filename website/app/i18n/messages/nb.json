@@ -24,7 +24,7 @@
     "download": "Last ned"
   },
   "footer": {
-    "tagline": "Innebygd skrivebordsarbeidsområde for terminaler, servere og utviklerverktøy.",
+    "tagline": "Innebygd skrivebordsarbeidsområde for terminaler, servere og utviklerverktøy — med din egen AI.",
     "useCasesHeading": "Bruksområder",
     "productHeading": "Produkt",
     "projectHeading": "Prosjekt",
@@ -66,7 +66,7 @@
   "downloadSection": {
     "titleStandalone": "Alle nedlastinger",
     "titleEmbedded": "Last ned Asura",
-    "lede": "Gratis og åpen kildekode (AGPL-3.0-only). Tidlig alfa for macOS og Linux. Windows er på vei.",
+    "lede": "Gratis og åpen kildekode (AGPL-3.0-only) — ta med din egen AI uten tokenpåslag. Tidlig alfa for macOS og Linux. Windows er på vei.",
     "macosSubtitle": "Apple silicon · macOS 13 eller nyere",
     "downloadZip": "Last ned .zip",
     "macosNote": "Signert og notarisert. Oppdateres i appen.",
@@ -229,11 +229,11 @@
     }
   },
   "home": {
-    "metaTitle": "Terminaler, servere og utviklerverktøy i én native app",
-    "metaDescription": "Et raskt, native skrivebordsarbeidsområde med Ghostty-terminaler, SSH-rutet nettleser, automatisk tmux/Screen-kontinuitet, SQL- og Redis-klienter, Docker, Kubernetes, VPN per arbeidsområde og valgfri AI-agent. Ingenting å installere på serverne.",
+    "metaTitle": "Terminaler, servere og utviklerverktøy — med din egen AI",
+    "metaDescription": "Et raskt, native skrivebordsarbeidsområde med Ghostty-terminaler, SSH-rutet nettleser, automatisk tmux/Screen-kontinuitet, SQL- og Redis-klienter, Docker, Kubernetes, VPN per arbeidsområde og en valgfri agent med din egen AI uten tokenpåslag. Ingenting å installere på serverne.",
     "heroHeadline1": "Terminaler, servere og data",
-    "heroHeadline2": "i ett native vindu.",
-    "heroLede": "Ghostty-terminaler med automatisk gjenoppkobling, SSH-rutet nettleser, SQL- og Redis-klienter, Docker, Kubernetes, VPN per arbeidsområde og valgfri AI-agent — bygget direkte for skrivebordet uten noe å installere på serverne dine.",
+    "heroHeadline2": "i ett vindu, med din egen AI.",
+    "heroLede": "Ghostty-terminaler med automatisk gjenoppkobling, SSH-rutet nettleser, SQL- og Redis-klienter, Docker, Kubernetes, VPN per arbeidsområde og en valgfri agent drevet av din egen AI — bygget direkte for skrivebordet, uten tokenpåslag og uten noe å installere på serverne dine.",
     "seeAllPanels": "Se alle 10 paneler",
     "availOpenSource": "Åpen kildekode (AGPL-3.0)",
     "availEarlyAlpha": "Tidlig alfa",
@@ -261,7 +261,7 @@
         "text": "Kjør ett arbeidsområde på WireGuard og et annet på Tailscale eller Cisco AnyConnect samtidig — uten å røre rutetabellen på maskinen din. Du kan også kjøre et arbeidsområde i sin egen vedvarende Linux-VM."
       }
     ],
-    "engineeringStrip": "Bygget direkte med **.NET 10**, **Avalonia**, **libghostty-vt** og **Chromium** — ingen Electron, ingen Node.js-sidecar, ingen telemetri, [kryptert lokal lagring](security), **AGPL-3.0-only**.",
+    "engineeringStrip": "Bygget direkte med **.NET 10**, **Avalonia**, **libghostty-vt** og **Chromium** — ingen Electron, ingen Node.js-sidecar, ingen telemetri, ingen medfølgende AI-fakturering, [kryptert lokal lagring](security), **AGPL-3.0-only**.",
     "panelsTitle": "Ti innebygde verktøy. Én vertsvelger.",
     "panelsLede": "Dokk, del opp og lagre et hvilket som helst oppsett som en skjerm du kan åpne igjen med ett klikk. Rett et hvilket som helst panel mot din lokale maskin eller en SSH-server.",
     "panelsMore": "Full stack- og plattformstøtte",
@@ -312,7 +312,7 @@
     },
     "agentTitle": "En agent inne i verktøyene dine.",
     "agentEmphasis": "Aldri bak ryggen din.",
-    "agentLede": "I motsetning til redigeringssidepaneler som bare ser lokale filer, arbeider Asuras innebygde agent i terminalene, de SSH-rutede nettleserne, databasene og klyngene du allerede har åpne — bak strenge tilgangsgrenser.",
+    "agentLede": "I motsetning til redigeringssidepaneler som bare ser lokale filer — eller verktøy som låser deg til deres egen tokenfakturering — kjører Asuras innebygde agent på din egen AI i terminalene, de SSH-rutede nettleserne, databasene og klyngene du allerede har åpne, bak strenge tilgangsgrenser.",
     "agentShotAlt": "Asuras Kubernetes-panel ved siden av AI-agenten som foreslår skalering av en deployment fra 2 til 3 replikaer med knappene Avvis og Godkjenn én gang",
     "agentShotCaption": "Ekte godkjenningskort i Spør-modus: eksakt mål og diff venter på klikket ditt, og hemmeligheter skjules fra modellen som standard.",
     "agentRows": [
@@ -325,8 +325,8 @@
         "body": "Kommandoer, filredigeringer, SQL-skriving og Kubernetes-endringer venter på godkjenning i Spør-modus. Kubernetes- og skrivebordshandlinger starter skrudd av. Trykk en hvilken som helst tast i en terminal for å ta tilbake kontrollen umiddelbart."
       },
       {
-        "title": "Dine nøkler, din modell — eller helt av",
-        "body": "Agenten bruker økthåndtak mot dine lagrede tilkoblinger. Koble til Anthropic, OpenAI, Ollama, OpenRouter eller GitHub Copilot, koble eksterne agenter over lokal MCP, eller la AI være slått av."
+        "title": "Ta med din egen AI — kjøp aldri tokens av oss",
+        "body": "Bruk dine egne API-nøkler, abonnementer eller lokale Ollama-modeller direkte — Asura videreselger aldri tokens og sitter ikke imellom. Koble til Anthropic, OpenAI, OpenRouter, GitHub Copilot eller eksterne agenter over lokal MCP, eller la AI være slått av."
       }
     ],
     "agentMore": "Slik fungerer tillatelser, hemmeligheter og MCP",
@@ -365,8 +365,8 @@
         "a": "Du slipper å bygge opp miljøet på nytt hver gang du kobler til en server eller bytter kunde. Én SSH-tilkobling mater terminalen, den private nettleseren, databaseklienten, filene og prosessovervåkeren samlet; lagrede skjermer åpner hele oppsettet med ett klikk; og VPN per arbeidsområde holder kundenettverk og informasjonskapsler helt adskilt."
       },
       {
-        "q": "Kan jeg bruke Asura uten AI?",
-        "a": "Ja. Hvert panel — terminaler, SSH-rutet nettleser, 11 databasemotorer, Redis, Docker, Kubernetes, Git, filer, overvåking, øktkontinuitet og VPN per arbeidsområde — fungerer fullt ut uten at noen AI-leverandør er satt opp."
+        "q": "Må jeg kjøpe AI-tokens fra Asura — eller bruke AI i det hele tatt?",
+        "a": "Nei til begge deler. Asura selger aldri tokens og tvinger deg ikke inn i et AI-abonnement: ta med dine egne API-nøkler, GitHub Copilot eller lokale Ollama-modeller direkte, eller la AI være helt ukonfigurert. Hvert panel — terminaler, SSH-rutet nettleser, 11 databasemotorer, Redis, Docker, Kubernetes, Git, filer, overvåking, øktkontinuitet og VPN per arbeidsområde — fungerer fullt ut uten AI."
       },
       {
         "q": "Hvilke plattformer støttes akkurat nå?",
@@ -545,9 +545,9 @@
   "ai": {
     "metaTitle": "AI-agent, tillatelser og personvern",
     "metaDescription": "Lær hvordan Asuras valgfrie innebygde AI-agent jobber i terminalene, den SSH-rutede nettleseren, databasene og Kubernetes-klyngene dine med eksplisitte godkjenninger, umiddelbar tastaturovertakelse og hvelv for legitimasjon.",
-    "heroHeadline": "AI i verktøyene dine,",
-    "heroEmphasis": "på dine vilkår.",
-    "heroLede": "La en valgfri agent jobbe i terminalene, nettleserne, databasene og klyngene dine. Velg din egen leverandør eller kjør en lokal modell med Ollama.",
+    "heroHeadline": "Din egen AI,",
+    "heroEmphasis": "inne i verktøyene dine.",
+    "heroLede": "Ta med dine egne API-nøkler, ditt eksisterende leverandørabonnement eller lokale Ollama-modeller — Asura selger aldri tokens og tvinger ikke fram en driftet proxy. La en valgfri agent jobbe i terminalene, nettleserne, databasene og klyngene dine.",
     "heroCta": "Sammenlign tillatelser",
     "topicsAria": "AI-emner",
     "topics": {
@@ -602,11 +602,11 @@
       }
     ],
     "dataTitle": "Hvor sendes dataene dine?",
-    "dataLede": "Du velger hvilken modell eller hvilket eksternt verktøy som ser konteksten fra arbeidsområdet. Asura har ingen egen AI-proxy i skyen og sender ingen brukstelemetri.",
+    "dataLede": "Du betaler modellleverandøren din direkte — eller kjører lokalt gratis med Ollama. Asura har ingen driftet AI-proxy, ingen tokenpåslag og sender ingen brukstelemetri.",
     "dataLocalTitle": "Forblir på maskinen din",
     "dataLocalBody": "Agenten kjører inne i skrivebordsappen. Asura lagrer legitimasjon i [hvelvet ditt](credentials). Hemmeligheter som skrives ut i terminalen kan likevel vises i utdata du velger å dele med en modell.",
-    "dataModelTitle": "Sendes bare til modellen du velger",
-    "dataModelBody": "Meldinger, valgte terminalutdata og inspisert sideinnhold går direkte fra maskinen din til din valgte leverandør — eller holdes 100 % lokalt med Ollama.",
+    "dataModelTitle": "Direkte til din egen modell — uten mellomledd",
+    "dataModelBody": "Ta med dine egne nøkler eller lokale modeller. Meldinger, valgte terminalutdata og inspisert sideinnhold går direkte fra maskinen din til din valgte leverandør — aldri gjennom en Asura-proxy eller et lag for tokenfakturering — eller holdes 100 % lokalt med Ollama.",
     "dataSupportedNow": "**Støttes nå:** {providers}.",
     "dataComingSoon": "Kommer snart: {providersComingSoon}.",
     "dataMcpTitle": "Eksterne agenter over lokal MCP",
@@ -991,13 +991,13 @@
     "ai-agent": {
       "label": "Trygg AI-drift",
       "audience": "Team som bruker AI på ekte systemer",
-      "summary": "Kjør en innebygd AI-agent i terminalene, de SSH-rutede nettleserne, databasene og klyngene dine — med godkjenninger i Spør-modus, umiddelbar tastaturovertakelse og hvelv for legitimasjon.",
+      "summary": "Ta med din egen AI-agent i terminalene, de SSH-rutede nettleserne, databasene og klyngene dine — uten tokenpåslag, med godkjenninger i Spør-modus, umiddelbar tastaturovertakelse og hvelv for legitimasjon.",
       "pageTitle": "Asura for trygge AI-støttede server- og utviklingsflyter",
-      "description": "En valgfri, innebygd AI-agent som jobber i ekte SSH-terminaler, private nettlesere, databaser og Kubernetes-klynger — med eksplisitte godkjenninger, umiddelbar tastaturovertakelse, hvelvlagret legitimasjon og lokal MCP.",
+      "description": "En valgfri, innebygd agent med din egen AI uten tokenpåslag som jobber i ekte SSH-terminaler, private nettlesere, databaser og Kubernetes-klynger — med eksplisitte godkjenninger, umiddelbar tastaturovertakelse, hvelvlagret legitimasjon og lokal MCP.",
       "hero": {
         "headline": "En agent du",
         "emphasis": "kan avbryte.",
-        "lede": "Feilsøk en feilende utrulling med AI i samme arbeidsområde. Gå gjennom foreslåtte endringer i Spør-modus og ta tilbake terminalen med ett tastetrykk.",
+        "lede": "Feilsøk en feilende utrulling med din egen AI — API-nøkler, Copilot eller lokal Ollama, uten tokenpåslag fra oss. Gå gjennom foreslåtte endringer i Spør-modus og ta tilbake terminalen med ett tastetrykk.",
         "alt": "Asuras AI-agent som venter på godkjenning for å åpne fleet.example.dev i den innebygde nettleseren ved siden av en SSH-terminal"
       },
       "comparisons": [
@@ -1010,8 +1010,8 @@
           "after": "Endrende handlinger venter på klikket ditt i Spør-modus, agenten bruker økthåndtak, og ett tastetrykk tar tilbake terminalen umiddelbart."
         },
         {
-          "before": "Å betale for nok et låst AI-abonnement eller rute sensitive logger gjennom en tredjeparts skyproxy.",
-          "after": "Bruk din egen API-nøkkel, kjør 100 % lokalt med Ollama, eller koble til Claude Code eller Codex via den valgfrie lokale MCP-serveren."
+          "before": "Å bli tvunget til å kjøpe AI-tokens med påslag eller nok et låst abonnement gjennom en tredjeparts skyproxy.",
+          "after": "Ta med din egen API-nøkkel eller eksisterende abonnement, kjør 100 % lokalt med Ollama, eller koble til Claude Code eller Codex over lokal MCP — vi videreselger aldri tokens."
         }
       ],
       "examples": {
@@ -1039,8 +1039,8 @@
         },
         "models": {
           "label": "Modeller og MCP",
-          "title": "Ta med din egen modell — eller koble Claude Code og Codex over lokal MCP",
-          "scenario": "Bruk dine eksisterende leverandørnøkler, kjør lokale åpne modeller gjennom Ollama, eller aktiver Asuras valgfrie lokale MCP-server slik at eksterne kodeagenter kan bruke panelene dine under akkurat de samme godkjenningene.",
+          "title": "Ta med din egen AI — uten tokenpåslag, eller koble Claude Code og Codex over MCP",
+          "scenario": "Asura tvinger deg aldri til å kjøpe tokens av oss. Koble inn dine eksisterende leverandørnøkler eller abonnementer, kjør lokale åpne modeller gjennom Ollama, eller aktiver Asuras valgfrie lokale MCP-server slik at eksterne kodeagenter kan bruke panelene dine under akkurat de samme godkjenningene.",
           "points": [
             "Støttede leverandører: {providers}.",
             "Den lokale MCP-serveren er slått av som standard; når den er på, arver eksterne agenter Asuras tillatelser, godkjenninger og revisjonslogg.",
@@ -1051,8 +1051,8 @@
       },
       "faqs": [
         {
-          "q": "Sender Asura dataene mine til Terion Labs’ servere?",
-          "a": "Nei. Asura har ingen driftet AI-proxy og ingen telemetri. Meldinger og delt kontekst går bare fra maskinen din til modellleverandøren du velger — eller forlater aldri maskinen når du bruker Ollama."
+          "q": "Selger Asura AI-tokens eller ruter dataene mine gjennom Terion Labs’ servere?",
+          "a": "Nei. Asura har ingen tokenfakturering, ingen driftet AI-proxy og ingen telemetri. Ta med dine egne API-nøkler, abonnementer eller lokale Ollama-modeller — meldinger og delt kontekst går direkte fra maskinen din til leverandøren du velger, eller forlater aldri maskinen med Ollama."
         },
         {
           "q": "Kan agenten lese SSH-nøklene eller databasepassordene mine?",

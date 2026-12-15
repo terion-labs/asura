@@ -24,7 +24,7 @@
     "download": "Download"
   },
   "footer": {
-    "tagline": "Native desktop workspace for terminals, servers, and developer tools.",
+    "tagline": "Native desktop workspace for terminals, servers, and developer tools — with your own AI.",
     "useCasesHeading": "Use Cases",
     "productHeading": "Product",
     "projectHeading": "Project",
@@ -66,7 +66,7 @@
   "downloadSection": {
     "titleStandalone": "All downloads",
     "titleEmbedded": "Download Asura",
-    "lede": "Free and open source (AGPL-3.0-only). Early alpha for macOS and Linux. Windows is on the way.",
+    "lede": "Free and open source (AGPL-3.0-only) — bring your own AI with no token markup. Early alpha for macOS and Linux. Windows is on the way.",
     "macosSubtitle": "Apple silicon · macOS 13 or later",
     "downloadZip": "Download .zip",
     "macosNote": "Signed and notarized. Updates in the app.",
@@ -229,11 +229,11 @@
     }
   },
   "home": {
-    "metaTitle": "Terminals, servers, and dev tools in one native app",
-    "metaDescription": "A fast, native desktop workspace combining Ghostty terminals, an SSH-routed browser, automatic tmux/Screen continuity, SQL and Redis clients, Docker, Kubernetes, per-workspace VPNs, and an optional AI agent. Nothing to install on your servers.",
+    "metaTitle": "Terminals, servers, and dev tools — with your own AI",
+    "metaDescription": "A fast, native desktop workspace combining Ghostty terminals, an SSH-routed browser, automatic tmux/Screen continuity, SQL and Redis clients, Docker, Kubernetes, per-workspace VPNs, and an optional bring-your-own-AI agent with no token markup. Nothing to install on your servers.",
     "heroHeadline1": "Terminals, servers, and data",
-    "heroHeadline2": "in one native window.",
-    "heroLede": "Ghostty terminals with automatic reconnects, an SSH-routed browser, SQL and Redis clients, Docker, Kubernetes, per-workspace VPNs, and an optional AI agent — built natively with nothing to install on your servers.",
+    "heroHeadline2": "in one window, with your own AI.",
+    "heroLede": "Ghostty terminals with automatic reconnects, an SSH-routed browser, SQL and Redis clients, Docker, Kubernetes, per-workspace VPNs, and an optional agent powered by your own AI — built natively, with no token markup and nothing to install on your servers.",
     "seeAllPanels": "See all 10 panels",
     "availOpenSource": "Open source (AGPL-3.0)",
     "availEarlyAlpha": "Early alpha",
@@ -261,7 +261,7 @@
         "text": "Put one workspace on WireGuard and another on Tailscale or Cisco AnyConnect at the same time — without touching your laptop’s routing table. You can also run a workspace in its own persistent Linux VM."
       }
     ],
-    "engineeringStrip": "Built natively with **.NET 10**, **Avalonia**, **libghostty-vt**, and **Chromium** — no Electron, no Node.js sidecar, no telemetry, [encrypted local storage](security), **AGPL-3.0-only**.",
+    "engineeringStrip": "Built natively with **.NET 10**, **Avalonia**, **libghostty-vt**, and **Chromium** — no Electron, no Node.js sidecar, no telemetry, no bundled AI billing, [encrypted local storage](security), **AGPL-3.0-only**.",
     "panelsTitle": "Ten native tools. One host selector.",
     "panelsLede": "Dock, split, and save any arrangement as a screen you can reopen in one click. Point any panel at your local machine or an SSH server.",
     "panelsMore": "Full stack & platform support",
@@ -312,7 +312,7 @@
     },
     "agentTitle": "An agent inside your tools.",
     "agentEmphasis": "Never behind your back.",
-    "agentLede": "Unlike editor sidebars that only see local files, Asura’s in-process agent works inside the terminals, SSH-routed browsers, databases, and clusters you already have open — under strict permission gates.",
+    "agentLede": "Unlike editor sidebars that only see local files — or tools that lock you into their own token billing — Asura’s in-process agent runs on your own AI inside the terminals, SSH-routed browsers, databases, and clusters you already have open, under strict permission gates.",
     "agentShotAlt": "Asura Kubernetes panel next to the AI Agent proposing a deployment scale from 2 to 3 replicas with Deny and Approve Once buttons",
     "agentShotCaption": "Real approval card in Ask mode: the exact target and diff wait for your click, and secrets stay hidden from the model by default.",
     "agentRows": [
@@ -325,8 +325,8 @@
         "body": "Commands, file edits, SQL writes, and Kubernetes changes wait for your approval in Ask mode. Kubernetes and desktop actions start turned off. Press any key in a terminal to take back input control instantly."
       },
       {
-        "title": "Your keys, your model, or off",
-        "body": "The agent uses session handles to work with your saved connections. Bring Anthropic, OpenAI, Ollama, OpenRouter, or GitHub Copilot, connect external agents over localhost MCP, or leave AI turned off."
+        "title": "Bring your own AI — never buy tokens from us",
+        "body": "Use your own API keys, subscriptions, or local Ollama models directly — Asura never resells tokens or sits in the middle. Connect Anthropic, OpenAI, OpenRouter, GitHub Copilot, or external agents over localhost MCP, or leave AI turned off."
       }
     ],
     "agentMore": "How permissions, secrets, and MCP work",
@@ -365,8 +365,8 @@
         "a": "You don’t have to reassemble your environment every time you connect to a server or switch clients. One SSH connection feeds your terminal, private browser, database client, files, and process monitor together; saved screens reopen the whole setup in one click; and per-workspace VPNs keep client networks and cookies completely separate."
       },
       {
-        "q": "Can I use Asura without AI?",
-        "a": "Yes. Every panel — terminals, SSH-routed browser, 11 database engines, Redis, Docker, Kubernetes, Git, files, monitoring, session continuity, and per-workspace VPNs — works fully without any AI provider configured."
+        "q": "Do I have to buy AI tokens from Asura — or use AI at all?",
+        "a": "No to both. Asura never sells tokens or forces an AI subscription: bring your own API keys, GitHub Copilot, or local Ollama models directly, or leave AI completely unconfigured. Every panel — terminals, SSH-routed browser, 11 database engines, Redis, Docker, Kubernetes, Git, files, monitoring, session continuity, and per-workspace VPNs — works fully without AI."
       },
       {
         "q": "Which platforms are supported right now?",
@@ -545,9 +545,9 @@
   "ai": {
     "metaTitle": "AI agent, permissions, and privacy",
     "metaDescription": "Learn how Asura’s optional in-process AI agent works inside your terminals, SSH-routed browser, databases, and Kubernetes clusters with explicit approvals, instant keyboard takeover, and credential vaults.",
-    "heroHeadline": "AI in your tools,",
-    "heroEmphasis": "on your terms.",
-    "heroLede": "Let an optional agent work in your terminals, browsers, databases, and clusters. Choose your own provider or run a local model with Ollama.",
+    "heroHeadline": "Your own AI,",
+    "heroEmphasis": "inside your tools.",
+    "heroLede": "Bring your own API keys, existing provider plan, or local Ollama models — Asura never sells tokens or forces a hosted proxy. Let an optional agent work in your terminals, browsers, databases, and clusters.",
     "heroCta": "Compare permissions",
     "topicsAria": "AI topics",
     "topics": {
@@ -602,11 +602,11 @@
       }
     ],
     "dataTitle": "Where does your data go?",
-    "dataLede": "You choose which model or external tool sees workspace context. Asura has no hosted AI proxy and sends no usage telemetry.",
+    "dataLede": "You pay your model provider directly — or run locally for free with Ollama. Asura has no hosted AI proxy, no token markup, and sends no usage telemetry.",
     "dataLocalTitle": "Stays on your computer",
     "dataLocalBody": "The agent runs inside the desktop app. Asura stores saved credentials in [your credential vault](credentials). Secrets printed in the terminal can still appear in output you share with a model.",
-    "dataModelTitle": "Sent only to the model you choose",
-    "dataModelBody": "Messages, selected terminal output, and inspected page content go directly from your machine to your configured provider — or stay 100% local with Ollama.",
+    "dataModelTitle": "Direct to your own model — zero middleman",
+    "dataModelBody": "Bring your own keys or local models. Messages, selected terminal output, and inspected page content go directly from your machine to your configured provider — never through an Asura proxy or token billing layer — or stay 100% local with Ollama.",
     "dataSupportedNow": "**Supported now:** {providers}.",
     "dataComingSoon": "Coming soon: {providersComingSoon}.",
     "dataMcpTitle": "External agents over localhost MCP",
@@ -991,13 +991,13 @@
     "ai-agent": {
       "label": "Safe AI Operations",
       "audience": "Teams Using AI on Real Systems",
-      "summary": "Run an in-process AI agent inside your terminals, SSH-routed browsers, databases, and clusters — with Ask-mode approvals, instant keyboard takeover, and credential vaults.",
+      "summary": "Bring your own AI agent inside your terminals, SSH-routed browsers, databases, and clusters — no token markup, with Ask-mode approvals, instant keyboard takeover, and credential vaults.",
       "pageTitle": "Asura for safe AI-assisted server and dev workflows",
-      "description": "An optional, in-process AI agent that operates inside real SSH terminals, private browsers, databases, and Kubernetes clusters — with explicit approval prompts, instant keyboard takeover, vault-backed credentials, and localhost MCP.",
+      "description": "An optional, bring-your-own-AI in-process agent with no token markup that operates inside real SSH terminals, private browsers, databases, and Kubernetes clusters — with explicit approval prompts, instant keyboard takeover, vault-backed credentials, and localhost MCP.",
       "hero": {
         "headline": "An agent you",
         "emphasis": "can interrupt.",
-        "lede": "Inspect a failing deployment with AI in the same workspace. Review proposed changes in Ask mode and take back the terminal with a keystroke.",
+        "lede": "Inspect a failing deployment with your own AI — API keys, Copilot, or local Ollama, with no token markup from us. Review proposed changes in Ask mode and take back the terminal with a keystroke.",
         "alt": "Asura AI Agent waiting for approval to open fleet.example.dev in the embedded browser beside an SSH terminal"
       },
       "comparisons": [
@@ -1010,8 +1010,8 @@
           "after": "Mutating actions wait for your click in Ask mode, the agent uses session handles, and typing takes back the terminal instantly."
         },
         {
-          "before": "Paying for another locked-in AI subscription or routing sensitive logs through a third-party cloud proxy.",
-          "after": "Bring your own API key, run 100% locally with Ollama, or connect Claude Code or Codex through the opt-in localhost MCP server."
+          "before": "Being forced to buy marked-up AI tokens or another locked-in subscription through a third-party cloud proxy.",
+          "after": "Bring your own API key or existing plan, run 100% locally with Ollama, or connect Claude Code or Codex over localhost MCP — we never resell tokens."
         }
       ],
       "examples": {
@@ -1039,8 +1039,8 @@
         },
         "models": {
           "label": "Models & MCP",
-          "title": "Bring your own model — or connect Claude Code and Codex over localhost MCP",
-          "scenario": "Use your existing provider keys, run local open-weight models through Ollama, or turn on Asura’s opt-in localhost MCP server so external coding agents can operate your panels under the exact same workspace approvals.",
+          "title": "Bring your own AI — no token markup, or connect Claude Code and Codex over MCP",
+          "scenario": "Asura never forces you to buy tokens from us. Plug in your existing provider keys or subscriptions, run local open-weight models through Ollama, or turn on Asura’s opt-in localhost MCP server so external coding agents operate your panels under the exact same workspace approvals.",
           "points": [
             "Supported providers: {providers}.",
             "Localhost MCP server is off by default; when enabled, external agents inherit Asura’s permissions, approvals, and audit trail.",
@@ -1051,8 +1051,8 @@
       },
       "faqs": [
         {
-          "q": "Does Asura send my data to Terion Labs servers?",
-          "a": "No. Asura has no hosted AI proxy and no telemetry. Messages and shared context go only from your computer to the model provider you choose — or never leave your machine when using Ollama."
+          "q": "Does Asura sell AI tokens or route my data through Terion Labs servers?",
+          "a": "No. Asura has no token billing, no hosted AI proxy, and no telemetry. Bring your own API keys, subscriptions, or local Ollama models — messages and shared context go directly from your computer to the provider you choose, or never leave your machine with Ollama."
         },
         {
           "q": "Can the agent read my SSH keys or database passwords?",

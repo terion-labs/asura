@@ -24,7 +24,7 @@
     "download": "Lataa"
   },
   "footer": {
-    "tagline": "Natiivi työpöytätyötila päätteille, palvelimille ja kehittäjätyökaluille.",
+    "tagline": "Natiivi työpöytätyötila päätteille, palvelimille ja kehittäjätyökaluille — omalla tekoälylläsi.",
     "useCasesHeading": "Käyttötapaukset",
     "productHeading": "Tuote",
     "projectHeading": "Projekti",
@@ -66,7 +66,7 @@
   "downloadSection": {
     "titleStandalone": "Kaikki lataukset",
     "titleEmbedded": "Lataa Asura",
-    "lede": "Ilmainen ja avoimen lähdekoodin sovellus (AGPL-3.0-only). Varhainen alfa macOS:lle ja Linuxille. Windows on tulossa.",
+    "lede": "Ilmainen ja avoimen lähdekoodin sovellus (AGPL-3.0-only) — tuo oma tekoälysi ilman token-lisämaksua. Varhainen alfa macOS:lle ja Linuxille. Windows on tulossa.",
     "macosSubtitle": "Apple silicon · macOS 13 tai uudempi",
     "downloadZip": "Lataa .zip",
     "macosNote": "Allekirjoitettu ja notaroitu. Päivittyy sovelluksessa.",
@@ -229,11 +229,11 @@
     }
   },
   "home": {
-    "metaTitle": "Päätteet, palvelimet ja kehittäjätyökalut yhdessä natiivissa sovelluksessa",
-    "metaDescription": "Nopea, natiivi työpöytätyötila, jossa yhdistyvät Ghostty-päätteet, SSH-reititetty selain, automaattinen tmux/Screen-jatkuvuus, SQL- ja Redis-asiakkaat, Docker, Kubernetes, työtilakohtaiset VPN:t ja valinnainen tekoälyagentti. Palvelimille ei asenneta mitään.",
+    "metaTitle": "Päätteet, palvelimet ja kehittäjätyökalut — omalla tekoälylläsi",
+    "metaDescription": "Nopea, natiivi työpöytätyötila, jossa yhdistyvät Ghostty-päätteet, SSH-reititetty selain, automaattinen tmux/Screen-jatkuvuus, SQL- ja Redis-asiakkaat, Docker, Kubernetes, työtilakohtaiset VPN:t ja valinnainen oman tekoälyn agentti ilman token-lisämaksua. Palvelimille ei asenneta mitään.",
     "heroHeadline1": "Päätteet, palvelimet ja data",
-    "heroHeadline2": "yhdessä natiivissa ikkunassa.",
-    "heroLede": "Ghostty-päätteet automaattisella uudelleenyhdistämisellä, SSH-reititetty selain, SQL- ja Redis-asiakkaat, Docker, Kubernetes, työtilakohtaiset VPN:t ja valinnainen tekoälyagentti — natiivisti rakennettuna ilman palvelinpuolen asennuksia.",
+    "heroHeadline2": "yhdessä ikkunassa, omalla tekoälylläsi.",
+    "heroLede": "Ghostty-päätteet automaattisella uudelleenyhdistämisellä, SSH-reititetty selain, SQL- ja Redis-asiakkaat, Docker, Kubernetes, työtilakohtaiset VPN:t ja valinnainen omalla tekoälylläsi toimiva agentti — natiivisti rakennettuna, ilman token-lisämaksua ja ilman palvelinpuolen asennuksia.",
     "seeAllPanels": "Katso kaikki 10 paneelia",
     "availOpenSource": "Avoin lähdekoodi (AGPL-3.0)",
     "availEarlyAlpha": "Varhainen alfa",
@@ -261,7 +261,7 @@
         "text": "Aseta yksi työtila WireGuardiin ja toinen Tailscaleen tai Cisco AnyConnectiin samanaikaisesti — koskematta koneesi reititystaulukkoon. Voit myös ajaa työtilan omassa pysyvässä Linux-virtuaalikoneessaan."
       }
     ],
-    "engineeringStrip": "Rakennettu natiivisti: **.NET 10**, **Avalonia**, **libghostty-vt** ja **Chromium** — ei Electronia, ei Node.js-sivuvaunua, ei telemetriaa, [salattu paikallinen tallennus](security), **AGPL-3.0-only**.",
+    "engineeringStrip": "Rakennettu natiivisti: **.NET 10**, **Avalonia**, **libghostty-vt** ja **Chromium** — ei Electronia, ei Node.js-sivuvaunua, ei telemetriaa, ei paketoitua tekoälylaskutusta, [salattu paikallinen tallennus](security), **AGPL-3.0-only**.",
     "panelsTitle": "Kymmenen natiivia työkalua. Yksi isäntävalitsin.",
     "panelsLede": "Telakoi, jaa ja tallenna mikä tahansa asettelu näkymäksi, jonka voit avata yhdellä klikkauksella. Osoita mikä tahansa paneeli paikalliseen koneeseen tai SSH-palvelimeen.",
     "panelsMore": "Koko teknologiapino ja alustatuki",
@@ -312,7 +312,7 @@
     },
     "agentTitle": "Agentti työkalujesi sisällä.",
     "agentEmphasis": "Ei koskaan selkäsi takana.",
-    "agentLede": "Toisin kuin vain paikallisia tiedostoja näkevät editorien sivupalkit, Asuran sisäänrakennettu agentti toimii suoraan jo avaamissasi päätteissä, SSH-reititetyissä selaimissa, tietokannoissa ja klustereissa — tiukkojen käyttöoikeusporttien takana.",
+    "agentLede": "Toisin kuin vain paikallisia tiedostoja näkevät editorien sivupalkit — tai työkalut, jotka lukitsevat sinut omaan token-laskutukseensa — Asuran sisäänrakennettu agentti toimii omalla tekoälylläsi suoraan jo avaamissasi päätteissä, SSH-reititetyissä selaimissa, tietokannoissa ja klustereissa tiukkojen käyttöoikeusporttien takana.",
     "agentShotAlt": "Asuran Kubernetes-paneeli ja tekoälyagentti, joka ehdottaa deploymentin skaalausta 2:sta 3 replikaan Hylkää- ja Hyväksy kerran -painikkeineen",
     "agentShotCaption": "Oikea hyväksyntäkortti Kysy-tilassa: tarkka kohde ja diff odottavat klikkaustasi, ja salaisuudet pysyvät oletuksena piilossa mallilta.",
     "agentRows": [
@@ -325,8 +325,8 @@
         "body": "Komennot, tiedostomuokkaukset, SQL-kirjoitukset ja Kubernetes-muutokset odottavat hyväksyntääsi Kysy-tilassa. Kubernetes- ja työpöytätoiminnot ovat oletuksena pois päältä. Paina mitä tahansa näppäintä päätteessä ottaaksesi syötteen hallinnan heti takaisin."
       },
       {
-        "title": "Omat avaimesi, oma mallisi — tai pois päältä",
-        "body": "Agentti käyttää istuntokahvoja tallennettuihin yhteyksiisi. Tuo Anthropic, OpenAI, Ollama, OpenRouter tai GitHub Copilot, yhdistä ulkoisia agentteja paikallisen MCP:n kautta tai jätä tekoäly pois päältä."
+        "title": "Tuo oma tekoälysi — älä koskaan osta tokeneita meiltä",
+        "body": "Käytä suoraan omia API-avaimiasi, tilauksiasi tai paikallisia Ollama-malleja — Asura ei koskaan jälleenmyy tokeneita eikä asetu väliin. Yhdistä Anthropic, OpenAI, OpenRouter, GitHub Copilot tai ulkoiset agentit paikallisen MCP:n kautta, tai jätä tekoäly pois päältä."
       }
     ],
     "agentMore": "Näin käyttöoikeudet, salaisuudet ja MCP toimivat",
@@ -365,8 +365,8 @@
         "a": "Sinun ei tarvitse koota ympäristöäsi uudelleen joka kerta yhdistäessäsi palvelimeen tai vaihtaessasi asiakasta. Yksi SSH-yhteys ruokkii päätettä, yksityistä selainta, tietokanta-asiakasta, tiedostoja ja prosessiseurantaa yhdessä; tallennetut näkymät avaavat koko kokonaisuuden yhdellä klikkauksella; ja työtilakohtaiset VPN:t pitävät asiakasverkot ja evästeet täysin erillään."
       },
       {
-        "q": "Voinko käyttää Asuraa ilman tekoälyä?",
-        "a": "Kyllä. Jokainen paneeli — päätteet, SSH-reititetty selain, 11 tietokantamoottoria, Redis, Docker, Kubernetes, Git, tiedostot, seuranta, istuntojen jatkuvuus ja työtilakohtaiset VPN:t — toimii täysin ilman minkään tekoälypalveluntarjoajan määrittämistä."
+        "q": "Pitääkö minun ostaa tekoälytokeneita Asuralta — tai käyttää tekoälyä ollenkaan?",
+        "a": "Ei kumpaakaan. Asura ei koskaan myy tokeneita eikä pakota tekoälytilaukseen: tuo omat API-avaimesi, GitHub Copilot tai paikalliset Ollama-mallit suoraan, tai jätä tekoäly kokonaan määrittämättä. Jokainen paneeli — päätteet, SSH-reititetty selain, 11 tietokantamoottoria, Redis, Docker, Kubernetes, Git, tiedostot, seuranta, istuntojen jatkuvuus ja työtilakohtaiset VPN:t — toimii täysin ilman tekoälyä."
       },
       {
         "q": "Mitkä alustat ovat tuettuina tällä hetkellä?",
@@ -545,9 +545,9 @@
   "ai": {
     "metaTitle": "Tekoälyagentti, käyttöoikeudet ja tietosuoja",
     "metaDescription": "Lue, miten Asuran valinnainen sisäänrakennettu tekoälyagentti toimii päätteissäsi, SSH-reititetyssä selaimessa, tietokannoissa ja Kubernetes-klustereissa selkein hyväksynnöin, välittömällä näppäimistöhaltuunotolla ja tunnistetietoholvilla.",
-    "heroHeadline": "Tekoäly työkaluissasi,",
-    "heroEmphasis": "sinun ehdoillasi.",
-    "heroLede": "Anna valinnaisen agentin työskennellä päätteissäsi, selaimissasi, tietokannoissasi ja klustereissasi. Valitse oma palveluntarjoajasi tai aja paikallista mallia Ollamalla.",
+    "heroHeadline": "Oma tekoälysi,",
+    "heroEmphasis": "työkaluissasi.",
+    "heroLede": "Tuo omat API-avaimesi, olemassa oleva palveluntarjoajatilauksesi tai paikalliset Ollama-mallit — Asura ei koskaan myy tokeneita eikä pakota ylläpidettyyn välityspalvelimeen. Anna valinnaisen agentin työskennellä päätteissäsi, selaimissasi, tietokannoissasi ja klustereissasi.",
     "heroCta": "Vertaa käyttöoikeuksia",
     "topicsAria": "Tekoälyn aiheet",
     "topics": {
@@ -602,11 +602,11 @@
       }
     ],
     "dataTitle": "Minne tietosi menevät?",
-    "dataLede": "Sinä päätät, mikä malli tai ulkoinen työkalu näkee työtilan kontekstin. Asuralla ei ole pilvipohjaista tekoälyvälityspalvelinta eikä käyttötelemetriaa.",
+    "dataLede": "Maksat mallipalveluntarjoajallesi suoraan — tai ajat paikallisesti ilmaiseksi Ollamalla. Asuralla ei ole ylläpidettyä tekoälyvälityspalvelinta, token-lisämaksua eikä käyttötelemetriaa.",
     "dataLocalTitle": "Pysyy tietokoneellasi",
     "dataLocalBody": "Agentti pyörii työpöytäsovelluksen sisällä. Asura tallentaa tunnistetiedot [tunnistetietoholviisi](credentials). Päätteeseen tulostuneet salaisuudet voivat silti näkyä tulosteessa, jonka jaat mallille.",
-    "dataModelTitle": "Lähetetään vain valitsemallesi mallille",
-    "dataModelBody": "Viestit, valitut päätetulosteet ja tutkitun sivun sisältö kulkevat suoraan koneeltasi määrittämällesi palveluntarjoajalle — tai pysyvät 100 % paikallisina Ollaman avulla.",
+    "dataModelTitle": "Suoraan omalle mallillesi — ilman välikäsiä",
+    "dataModelBody": "Tuo omat avaimesi tai paikalliset mallisi. Viestit, valitut päätetulosteet ja tutkitun sivun sisältö kulkevat suoraan koneeltasi määrittämällesi palveluntarjoajalle — eivät koskaan Asuran välityspalvelimen tai token-laskutuskerroksen kautta — tai pysyvät 100 % paikallisina Ollaman avulla.",
     "dataSupportedNow": "**Tuettu nyt:** {providers}.",
     "dataComingSoon": "Tulossa pian: {providersComingSoon}.",
     "dataMcpTitle": "Ulkoiset agentit paikallisen MCP:n kautta",
@@ -991,13 +991,13 @@
     "ai-agent": {
       "label": "Turvallinen tekoälykäyttö",
       "audience": "Tiimit, jotka käyttävät tekoälyä oikeissa järjestelmissä",
-      "summary": "Aja sisäänrakennettua tekoälyagenttia päätteissäsi, SSH-reititetyissä selaimissa, tietokannoissa ja klustereissa — Kysy-tilan hyväksynnöillä, välittömällä näppäimistöhaltuunotolla ja tunnistetietoholvilla.",
+      "summary": "Tuo oma tekoälyagenttisi päätteisiisi, SSH-reititettyihin selaimiisi, tietokantoihisi ja klustereihisi — ilman token-lisämaksua, Kysy-tilan hyväksynnöillä, välittömällä näppäimistöhaltuunotolla ja tunnistetietoholveilla.",
       "pageTitle": "Asura turvallisiin tekoälyavusteisiin palvelin- ja kehitystyönkulkuihin",
-      "description": "Valinnainen, sisäänrakennettu tekoälyagentti, joka toimii oikeissa SSH-päätteissä, yksityisissä selaimissa, tietokannoissa ja Kubernetes-klustereissa — eksplisiittisillä hyväksyntäkyselyillä, välittömällä näppäimistöhaltuunotolla, holvitunnistetiedoilla ja paikallisella MCP:llä.",
+      "description": "Valinnainen, oman tekoälyn sisäänrakennettu agentti ilman token-lisämaksua, joka toimii oikeissa SSH-päätteissä, yksityisissä selaimissa, tietokannoissa ja Kubernetes-klustereissa — eksplisiittisillä hyväksyntäkyselyillä, välittömällä näppäimistöhaltuunotolla, holvitunnistetiedoilla ja paikallisella MCP:llä.",
       "hero": {
         "headline": "Agentti, jonka",
         "emphasis": "voit keskeyttää.",
-        "lede": "Tutki epäonnistunutta julkaisua tekoälyn kanssa samassa työtilassa. Tarkista ehdotetut muutokset Kysy-tilassa ja ota pääte takaisin yhdellä näppäinpainalluksella.",
+        "lede": "Tutki epäonnistunutta julkaisua omalla tekoälylläsi — API-avaimilla, Copilotilla tai paikallisella Ollamalla ilman meidän token-lisämaksuamme. Tarkista ehdotetut muutokset Kysy-tilassa ja ota pääte takaisin yhdellä näppäinpainalluksella.",
         "alt": "Asuran tekoälyagentti odottamassa hyväksyntää osoitteen fleet.example.dev avaamiseen upotetussa selaimessa SSH-päätteen vieressä"
       },
       "comparisons": [
@@ -1010,8 +1010,8 @@
           "after": "Muuttavat toiminnot odottavat klikkaustasi Kysy-tilassa, agentti käyttää istuntokahvoja ja kirjoittaminen ottaa päätteen heti takaisin."
         },
         {
-          "before": "Maksaminen jälleen yhdestä lukitusta tekoälytilauksesta tai arkaluontoisten lokien reitittäminen kolmannen osapuolen pilvivälityspalvelimen kautta.",
-          "after": "Tuo oma API-avaimesi, aja 100 % paikallisesti Ollamalla tai yhdistä Claude Code tai Codex valinnaisen paikallisen MCP-palvelimen kautta."
+          "before": "Pakko ostaa lisämaksullisia tekoälytokeneita tai jälleen yksi lukittu tilaus kolmannen osapuolen pilvivälityspalvelimen kautta.",
+          "after": "Tuo oma API-avaimesi tai olemassa oleva tilauksesi, aja 100 % paikallisesti Ollamalla tai yhdistä Claude Code tai Codex paikallisen MCP:n kautta — emme koskaan jälleenmyy tokeneita."
         }
       ],
       "examples": {
@@ -1039,8 +1039,8 @@
         },
         "models": {
           "label": "Mallit ja MCP",
-          "title": "Tuo oma mallisi — tai yhdistä Claude Code ja Codex paikallisen MCP:n kautta",
-          "scenario": "Käytä olemassa olevia palveluntarjoaja-avaimiasi, aja paikallisia avoimen painon malleja Ollaman kautta tai ota käyttöön Asuran valinnainen paikallinen MCP-palvelin, jotta ulkoiset koodausagentit voivat käyttää paneelejasi täsmälleen samojen työtilahyväksyntöjen alaisena.",
+          "title": "Tuo oma tekoälysi — ei token-lisämaksua, tai yhdistä Claude Code ja Codex MCP:n kautta",
+          "scenario": "Asura ei koskaan pakota sinua ostamaan tokeneita meiltä. Liitä olemassa olevat palveluntarjoaja-avaimesi tai tilauksesi, aja paikallisia avoimen painon malleja Ollaman kautta tai ota käyttöön Asuran valinnainen paikallinen MCP-palvelin, jotta ulkoiset koodausagentit voivat käyttää paneelejasi täsmälleen samojen työtilahyväksyntöjen alaisena.",
           "points": [
             "Tuetut palveluntarjoajat: {providers}.",
             "Paikallinen MCP-palvelin on oletuksena pois päältä; käyttöönotettuna ulkoiset agentit perivät Asuran käyttöoikeudet, hyväksynnät ja tarkastuslokin.",
@@ -1051,8 +1051,8 @@
       },
       "faqs": [
         {
-          "q": "Lähettääkö Asura tietojani Terion Labsin palvelimille?",
-          "a": "Ei. Asuralla ei ole ylläpidettyä tekoälyvälityspalvelinta eikä telemetriaa. Viestit ja jaettu konteksti kulkevat vain koneeltasi valitsemallesi mallipalveluntarjoajalle — eivätkä koskaan poistu koneeltasi Ollaman kanssa."
+          "q": "Myykö Asura tekoälytokeneita tai reitittääkö se tietojani Terion Labsin palvelimien kautta?",
+          "a": "Ei. Asuralla ei ole token-laskutusta, ylläpidettyä tekoälyvälityspalvelinta eikä telemetriaa. Tuo omat API-avaimesi, tilauksesi tai paikalliset Ollama-mallit — viestit ja jaettu konteksti kulkevat suoraan koneeltasi valitsemallesi palveluntarjoajalle tai eivät koskaan poistu koneeltasi Ollaman kanssa."
         },
         {
           "q": "Voiko agentti lukea SSH-avaimiani tai tietokantasalasanojani?",
