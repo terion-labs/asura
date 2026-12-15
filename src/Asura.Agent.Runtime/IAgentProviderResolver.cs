@@ -1,4 +1,5 @@
 using Asura.Agent;
+using Asura.Application;
 using Asura.Core;
 
 namespace Asura.Agent.Runtime;
@@ -47,4 +48,14 @@ public interface IAgentProviderBinding
         serviceTier == AgentServiceTier.Automatic
             ? CreateProvider(model)
             : throw new ArgumentOutOfRangeException(nameof(serviceTier));
+
+    /// <summary>
+    /// Returns a request-scoped adapter for one of this profile's hosted
+    /// decision models. Bindings that reach no such endpoint leave it unsupported.
+    /// </summary>
+    IAgentDecisionModel CreateDecisionModel(
+        string model,
+        AgentDecisionProtocol protocol) =>
+        throw new NotSupportedException(
+            "This provider binding does not reach hosted decision models.");
 }

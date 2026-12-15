@@ -104,6 +104,28 @@ public sealed class AiProviderFactory : IDisposable
         };
     }
 
+    /// <summary>
+    /// Creates a request-scoped adapter that asks one of this profile's
+    /// decision models a multiple-choice question.
+    /// </summary>
+    public IAgentDecisionModel CreateDecisionModel(
+        AiProviderProfile profile,
+        string model,
+        AgentDecisionProtocol protocol)
+    {
+        ArgumentNullException.ThrowIfNull(profile);
+        ObjectDisposedException.ThrowIf(_disposed, this);
+        if (!profile.IsEnabled)
+        {
+            throw new ArgumentException(
+                "The AI-provider profile is disabled.",
+                nameof(profile));
+        }
+
+        EnsureRuntimeSupported(profile);
+        return new HttpAgentDecisionModel(profile, ValidateModel(model), protocol, _transport);
+    }
+
     public ValueTask<IReadOnlyList<AiProviderModelDescriptor>> ListModelsAsync(
         AiProviderProfile profile,
         CancellationToken cancellationToken)

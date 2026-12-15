@@ -56,5 +56,10 @@ internal sealed class CatalogAgentProviderResolver(
             networkProxy is null
                 ? _value.CreateProvider(model, serviceTier)
                 : _value.CreateProvider(model, serviceTier, networkProxy);
+
+        public IAgentDecisionModel CreateDecisionModel(
+            string model,
+            AgentDecisionProtocol protocol) =>
+            _value.CreateDecisionModel(model, protocol, networkProxy);
     }
 }

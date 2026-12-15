@@ -317,6 +317,42 @@ public sealed class CatalogAiProviderRuntime :
         AiProviderProfile profile,
         string? model,
         AgentServiceTier serviceTier,
+        Uri networkProxy) =>
+        RoutedFactory(binding, profile, networkProxy)
+            .Create(profile, model, serviceTier, ReportedEfforts(profile, model));
+
+    /// <summary>
+    /// A decision model served by this profile, reached directly or through
+    /// the workspace's network proxy like the profile's other requests.
+    /// </summary>
+    internal IAgentDecisionModel CreateDecisionModel(
+        CatalogAiProviderBinding binding,
+        AiProviderProfile profile,
+        string model,
+        AgentDecisionProtocol protocol,
+        Uri? networkProxy = null)
+    {
+        if (networkProxy is not null)
+        {
+            return RoutedFactory(binding, profile, networkProxy)
+                .CreateDecisionModel(profile, model, protocol);
+        }
+
+        ArgumentNullException.ThrowIfNull(binding);
+        ArgumentNullException.ThrowIfNull(profile);
+        ObjectDisposedException.ThrowIf(_disposed, this);
+        if (binding.ProfileId != profile.Id || !IsCurrent(binding))
+        {
+            throw new InvalidOperationException(
+                "The pinned AI-provider profile changed and must be rebound.");
+        }
+
+        return _factory.CreateDecisionModel(profile, model, protocol);
+    }
+
+    private AiProviderFactory RoutedFactory(
+        CatalogAiProviderBinding binding,
+        AiProviderProfile profile,
         Uri networkProxy)
     {
         ArgumentNullException.ThrowIfNull(networkProxy);
@@ -358,7 +394,7 @@ public sealed class CatalogAiProviderRuntime :
             }
         }
 
-        return routedFactory.Create(profile, model, serviceTier, ReportedEfforts(profile, model));
+        return routedFactory;
     }
 
     /// <summary>
