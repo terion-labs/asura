@@ -919,7 +919,8 @@ public sealed partial class AgentChatViewModel : ObservableObject, IDisposable
 
     public bool CanAttachFiles => SelectedProvider is not null
         && State is GovernedAgentState.Ready or GovernedAgentState.Cancelled
-        && !_clearInFlight;
+        && !_clearInFlight
+        && !_autoRouteInFlight;
 
     public ValueTask<AgentFileAttachment> ImportFileAsync(string name, ReadOnlyMemory<byte> bytes, CancellationToken token)
     {
@@ -1290,6 +1291,7 @@ public sealed partial class AgentChatViewModel : ObservableObject, IDisposable
         SelectedProvider?.SupportsImageInput == true
         && State is GovernedAgentState.Ready or GovernedAgentState.Cancelled
         && !_clearInFlight
+        && !_autoRouteInFlight
         && PendingImages.Count < AgentImageAttachment.MaximumPerMessage;
 
     public string PendingImagesLabel => PendingImages.Count == 1
@@ -2155,7 +2157,8 @@ public sealed partial class AgentChatViewModel : ObservableObject, IDisposable
 
     public bool CanChangeProvider =>
         State is GovernedAgentState.Ready or GovernedAgentState.Cancelled
-        && !_clearInFlight;
+        && !_clearInFlight
+        && !_autoRouteInFlight;
 
     public bool CanChangeTarget =>
         State == GovernedAgentState.Ready
@@ -2179,6 +2182,7 @@ public sealed partial class AgentChatViewModel : ObservableObject, IDisposable
     public bool CanUseComposerOptions =>
         SelectedProvider is not null
         && !_clearInFlight
+        && !_autoRouteInFlight
         && State is not (GovernedAgentState.Failed or GovernedAgentState.Cancelling);
 
     /// <summary>The model picker: a composer option that also waits for a run to end.</summary>
@@ -2197,6 +2201,7 @@ public sealed partial class AgentChatViewModel : ObservableObject, IDisposable
     public bool CanEnterPrompt =>
         SelectedProvider is not null
         && !_clearInFlight
+        && !_autoRouteInFlight
         && ((_runtimeCanSend && State == GovernedAgentState.Ready)
             || State == GovernedAgentState.Cancelled
             || CanOfferFollowUpQueue);

@@ -29,8 +29,10 @@ public sealed class SqliteAgentAutoRouteStoreTests
 
         Assert.Null(Success(await store.ReadAsync(CancellationToken.None)));
         Assert.True((await store.WriteAsync(Route, CancellationToken.None)).IsSuccess);
+        Assert.Equal(1, changeCount);
         await temporary.ReopenAsync();
         store = new SqliteAgentAutoRouteStore(temporary.Database);
+        store.Changed += (_, _) => changeCount++;
 
         Assert.Equal(Route, Success(await store.ReadAsync(CancellationToken.None)));
 

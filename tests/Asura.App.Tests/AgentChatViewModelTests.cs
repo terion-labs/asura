@@ -4147,6 +4147,86 @@ public sealed partial class AgentChatViewModelTests
     }
 
     [Fact]
+    public async Task The_draft_cannot_change_while_Auto_chooses_so_what_was_routed_is_what_is_sent()
+    {
+        var provider = Provider("first", "First", order: 0);
+        var route = new AgentAutoRoute(
+            new AgentModelSelection("first", "decider"),
+            AgentDecisionProtocol.SystemOne,
+            [
+                new AgentRouteCandidate(new AgentModelSelection("first", "model"), AgentReasoningEffort.Automatic, "One"),
+                new AgentRouteCandidate(new AgentModelSelection("first", "other"), AgentReasoningEffort.Automatic, "Two"),
+            ]);
+        var pending = new TaskCompletionSource<AgentRouteDecision?>();
+        using var runtime = new StubGovernedRuntime
+        {
+            AutoRoutes = new InMemoryAgentAutoRouteStore(route),
+            PendingRoute = pending,
+        };
+        using var profiles = new StubProfileRuntime { Profiles = [provider] };
+        using var viewModel = new AgentChatViewModel(
+            runtime,
+            profiles,
+            ImmediateUiThreadDispatcher.Instance);
+
+        viewModel.Prompt = "Hello.";
+        Assert.True(viewModel.CanEnterPrompt);
+        var send = viewModel.SendAsync(Target(), Policy(provider), CancellationToken.None);
+
+        Assert.True(viewModel.IsChoosingModel);
+        Assert.False(viewModel.CanEnterPrompt);
+        Assert.False(viewModel.CanSend);
+        Assert.False(viewModel.CanAttachFiles);
+        Assert.False(viewModel.CanUseModelPicker);
+        Assert.Null(runtime.LastRequest);
+
+        pending.SetResult(null);
+        await send;
+
+        Assert.False(viewModel.IsChoosingModel);
+        Assert.Equal("Hello.", runtime.LastRequest!.Message);
+    }
+
+    [Fact]
+    public async Task Auto_keeps_the_selected_model_when_its_choice_cannot_take_the_attached_images()
+    {
+        var sighted = Provider("sighted", "Sighted", order: 0, supportsImageInput: true);
+        var blind = Provider("blind", "Blind", order: 1);
+        var textOnly = new AgentRouteCandidate(
+            new AgentModelSelection("blind", "model"),
+            AgentReasoningEffort.Automatic,
+            "Text");
+        var route = new AgentAutoRoute(
+            new AgentModelSelection("sighted", "decider"),
+            AgentDecisionProtocol.SystemOne,
+            [
+                new AgentRouteCandidate(new AgentModelSelection("sighted", "model"), AgentReasoningEffort.Automatic, "Images"),
+                textOnly,
+            ]);
+        using var runtime = new StubGovernedRuntime
+        {
+            AutoRoutes = new InMemoryAgentAutoRouteStore(route),
+            Route = _ => new AgentRouteDecision(textOnly, AgentRouteReason.Decided),
+        };
+        using var profiles = new StubProfileRuntime { Profiles = [sighted, blind] };
+        using var viewModel = new AgentChatViewModel(
+            runtime,
+            profiles,
+            ImmediateUiThreadDispatcher.Instance);
+        viewModel.AddPendingImage(new AgentImageAttachment(
+            "screen.png",
+            "image/png",
+            [0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]));
+        viewModel.Prompt = "What is this?";
+
+        await viewModel.SendAsync(Target(), Policy(sighted), CancellationToken.None);
+
+        Assert.Single(runtime.RouteContexts);
+        Assert.Equal("sighted", runtime.LastRequest!.ProviderId.Value);
+        Assert.Single(runtime.LastRequest.Images);
+    }
+
+    [Fact]
     public async Task Auto_sends_to_the_selected_model_when_the_router_has_no_answer()
     {
         var provider = Provider("first", "First", order: 0);
@@ -4465,13 +4545,17 @@ public sealed partial class AgentChatViewModelTests
 
         public List<AgentRouteContext> RouteContexts { get; } = [];
 
+        public TaskCompletionSource<AgentRouteDecision?>? PendingRoute { get; set; }
+
         public ValueTask<AgentRouteDecision?> RouteAsync(
             AgentAutoRoute route,
             AgentRouteContext context,
             CancellationToken cancellationToken)
         {
             RouteContexts.Add(context);
-            return ValueTask.FromResult(Route(context));
+            return PendingRoute is { } pending
+                ? new ValueTask<AgentRouteDecision?>(pending.Task)
+                : ValueTask.FromResult(Route(context));
         }
 
         public bool SupportsFileAttachments { get; set; }

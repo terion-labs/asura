@@ -109,7 +109,8 @@ public sealed partial class AgentChatViewModel
     /// <summary>
     /// Asks which model fits the draft, selects it, and sends. Whatever the
     /// router answers, the message is sent: with no usable answer it goes to
-    /// the model already selected.
+    /// the model already selected. The draft and its attachments cannot be
+    /// changed while the router is asked, so what is sent is what was routed.
     /// </summary>
     private async Task SendRoutedAsync(
         AgentAutoRoute route,
@@ -172,7 +173,11 @@ public sealed partial class AgentChatViewModel
             profile.Id.Value,
             candidate.Model.Provider,
             StringComparison.Ordinal));
-        if (provider is null || !CanChangeProvider)
+        // A choice that cannot take the draft's images is not applied: the
+        // message goes to the model already selected, which can.
+        if (provider is null
+            || !CanChangeProvider
+            || (HasPendingImages && !provider.SupportsImageInput))
         {
             return;
         }
