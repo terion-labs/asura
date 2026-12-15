@@ -19,7 +19,7 @@ namespace Asura.App.ViewModels;
 /// engine specifics stay behind <see cref="IDatabasePanelClient"/>; the panel
 /// holds no open connection between operations.
 /// </summary>
-public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel
+public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel, ISqlQueryEditorHost
 {
     private enum DatabaseResultSource
     {

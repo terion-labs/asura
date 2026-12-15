@@ -117,6 +117,7 @@ if [[ "${docker_required}" == "1" ]]; then
     fi
 fi
 
+export ASURA_DOTNET="${dotnet}"
 export ASURA_RUN_DATABASE_INTEGRATION=1
 export ASURA_DATABASE_INTEGRATION_PROVIDERS="${providers}"
 

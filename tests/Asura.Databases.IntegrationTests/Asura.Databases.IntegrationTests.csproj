@@ -1,7 +1,13 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>net10.0</TargetFramework>
+    <AsuraWindowsBuild Condition="'$(RuntimeIdentifier)' != '' and $([System.String]::Copy('$(RuntimeIdentifier)').StartsWith('win-'))">true</AsuraWindowsBuild>
+    <AsuraWindowsBuild Condition="'$(RuntimeIdentifier)' == '' and $([MSBuild]::IsOSPlatform('Windows'))">true</AsuraWindowsBuild>
+    <NuGetLockFilePath Condition="'$(AsuraWindowsBuild)' == 'true' and '$(RuntimeIdentifier)' == ''">packages.windows.lock.json</NuGetLockFilePath>
+    <TargetFramework Condition="'$(AsuraWindowsBuild)' == 'true'">net10.0-windows10.0.19041.0</TargetFramework>
+    <TargetFramework Condition="'$(AsuraWindowsBuild)' != 'true'">net10.0</TargetFramework>
+    <SupportedOSPlatformVersion Condition="'$(AsuraWindowsBuild)' == 'true'">10.0.19041.0</SupportedOSPlatformVersion>
+    <EnableWindowsTargeting Condition="'$(AsuraWindowsBuild)' == 'true'">true</EnableWindowsTargeting>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <IsPackable>false</IsPackable>
@@ -27,6 +33,7 @@
   <ItemGroup>
     <ProjectReference Include="..\..\src\Asura.App\Asura.App.csproj" />
     <ProjectReference Include="..\..\src\Asura.Databases\Asura.Databases.csproj" />
+    <ProjectReference Include="..\..\src\Asura.Desktop\Asura.Desktop.csproj" />
     <ProjectReference Include="..\..\src\Asura.Infrastructure\Asura.Infrastructure.csproj" />
     <ProjectReference Include="..\..\src\Asura.Redis\Asura.Redis.csproj" />
   </ItemGroup>

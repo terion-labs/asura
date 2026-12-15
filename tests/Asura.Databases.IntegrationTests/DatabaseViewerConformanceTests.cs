@@ -1,4 +1,5 @@
 using Asura.Application;
+using Asura.Desktop;
 using Asura.Infrastructure;
 using Xunit.Abstractions;
 
@@ -24,7 +25,12 @@ public sealed partial class DatabaseViewerConformanceTests(ITestOutputHelper out
 
         using var timeout = new CancellationTokenSource(TimeSpan.FromMinutes(12));
         await using var environment = await provider.StartAsync(timeout.Token);
-        await using var client = new DatabasePanelClient();
+        var dotnet = Environment.GetEnvironmentVariable("ASURA_DOTNET")
+            ?? Environment.GetEnvironmentVariable("DOTNET_HOST_PATH")
+            ?? "dotnet";
+        var worker = new DatabaseDiagramWorker(new SelfReentryLaunch(
+            dotnet, [typeof(DatabaseDiagramWorker).Assembly.Location], dotnet));
+        await using var client = new DatabasePanelClient(diagramWorkers: worker);
 
         await WaitUntilReadyAsync(client, environment, timeout.Token);
         await SeedAsync(client, environment, timeout.Token);

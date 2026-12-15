@@ -240,8 +240,14 @@ onBeforeUnmount(() => document.removeEventListener('pointerdown', onDocumentPoin
 }
 
 @media (max-width: 700px) {
-  .dl__menu { position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); max-height: 80dvh; }
-  .dl__item { gap: 3px; flex-wrap: wrap; }
+  .dl__menu {
+    position: fixed;
+    inset: var(--compact-header-height) 0 0;
+    margin: auto;
+    height: fit-content;
+    max-height: min(80dvh, 100dvh - var(--compact-header-height) - 24px);
+  }
+  .dl__item { gap: 3px; flex-wrap: wrap; white-space: normal; }
   .dl__main, .dl__choose { padding-inline: 12px; }
   .btn__sub { display: none; }
 }

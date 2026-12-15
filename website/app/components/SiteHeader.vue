@@ -202,7 +202,7 @@ html[data-theme="dark"] .theme .sun { display: block; }
   .github span { display: none; }
 }
 @media (max-width: 1120px) {
-  .bar { height: 70px; gap: 12px; }
+  .bar { height: var(--compact-header-height); gap: 12px; }
   .brand { margin-right: auto; font-size: 20px; }
   .brand svg { width: 29px; }
   .toggle { display: flex; order: 1; }
