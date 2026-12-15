@@ -171,6 +171,69 @@
   <data name="AiAskButton" xml:space="preserve">
     <value>Hỏi</value>
   </data>
+  <data name="AiAutoAddModelButton" xml:space="preserve">
+    <value>Thêm mô hình</value>
+  </data>
+  <data name="AiAutoCandidateEffortAccessibleName" xml:space="preserve">
+    <value>Mức độ suy luận cho mô hình này</value>
+  </data>
+  <data name="AiAutoCandidateModelAccessibleName" xml:space="preserve">
+    <value>Mô hình để chọn</value>
+  </data>
+  <data name="AiAutoCandidateUseForPlaceholder" xml:space="preserve">
+    <value>Dùng để làm gì</value>
+  </data>
+  <data name="AiAutoCandidatesDescription" xml:space="preserve">
+    <value>Cho biết mỗi mô hình dùng để làm gì. Mô hình đầu tiên được dùng khi mô hình quyết định không chắc chắn hoặc không khả dụng.</value>
+  </data>
+  <data name="AiAutoCandidatesLabel" xml:space="preserve">
+    <value>Các mô hình để chọn</value>
+  </data>
+  <data name="AiAutoDecisionModelDescription" xml:space="preserve">
+    <value>Một mô hình nhỏ, nhanh đưa ra lựa chọn.</value>
+  </data>
+  <data name="AiAutoDecisionModelLabel" xml:space="preserve">
+    <value>Mô hình quyết định</value>
+  </data>
+  <data name="AiAutoDecisionProviderAccessibleName" xml:space="preserve">
+    <value>Nhà cung cấp của mô hình quyết định</value>
+  </data>
+  <data name="AiAutoDescription" xml:space="preserve">
+    <value>Một mô hình quyết định đọc từng tin nhắn và chọn một trong các mô hình của bạn cho tin nhắn đó. Tin nhắn của bạn được gửi đến nhà cung cấp của mô hình quyết định.</value>
+  </data>
+  <data name="AiAutoIncomplete" xml:space="preserve">
+    <value>Thêm ít nhất hai mô hình khác nhau và cho biết mỗi mô hình dùng để làm gì.</value>
+  </data>
+  <data name="AiAutoLabel" xml:space="preserve">
+    <value>Chọn mô hình cho mỗi tin nhắn</value>
+  </data>
+  <data name="AiAutoLoadFailed" xml:space="preserve">
+    <value>Không thể tải cài đặt Tự động.</value>
+  </data>
+  <data name="AiAutoModelIdPlaceholder" xml:space="preserve">
+    <value>ID mô hình</value>
+  </data>
+  <data name="AiAutoProtocolChatModel" xml:space="preserve">
+    <value>Mô hình trò chuyện</value>
+  </data>
+  <data name="AiAutoProtocolDescription" xml:space="preserve">
+    <value>Cách Asura hỏi mô hình quyết định. Dùng Mô hình trò chuyện cho mô hình không có API quyết định.</value>
+  </data>
+  <data name="AiAutoProtocolLabel" xml:space="preserve">
+    <value>API quyết định</value>
+  </data>
+  <data name="AiAutoProtocolOpenAiDecisions" xml:space="preserve">
+    <value>OpenAI Decisions</value>
+  </data>
+  <data name="AiAutoProtocolSystemOne" xml:space="preserve">
+    <value>System One</value>
+  </data>
+  <data name="AiAutoRemoveModelTooltip" xml:space="preserve">
+    <value>Xóa mô hình này</value>
+  </data>
+  <data name="AiAutoSaveFailed" xml:space="preserve">
+    <value>Không thể lưu cài đặt Tự động.</value>
+  </data>
   <data name="AiBaseInstructionsAddedEveryDescription" xml:space="preserve">
     <value>Hướng dẫn cơ bản được thêm vào mọi cuộc trò chuyện mới với agent. Không gian làm việc hoặc màn hình đã lưu có thể ghi đè hướng dẫn này.</value>
   </data>

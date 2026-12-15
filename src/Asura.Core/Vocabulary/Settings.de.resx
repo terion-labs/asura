@@ -171,6 +171,69 @@
   <data name="AiAskButton" xml:space="preserve">
     <value>Nachfragen</value>
   </data>
+  <data name="AiAutoAddModelButton" xml:space="preserve">
+    <value>Modell hinzufügen</value>
+  </data>
+  <data name="AiAutoCandidateEffortAccessibleName" xml:space="preserve">
+    <value>Denkaufwand für dieses Modell</value>
+  </data>
+  <data name="AiAutoCandidateModelAccessibleName" xml:space="preserve">
+    <value>Modell zur Auswahl</value>
+  </data>
+  <data name="AiAutoCandidateUseForPlaceholder" xml:space="preserve">
+    <value>Wofür es verwendet wird</value>
+  </data>
+  <data name="AiAutoCandidatesDescription" xml:space="preserve">
+    <value>Geben Sie an, wofür jedes Modell gedacht ist. Das erste wird verwendet, wenn das Entscheidungsmodell unsicher oder nicht verfügbar ist.</value>
+  </data>
+  <data name="AiAutoCandidatesLabel" xml:space="preserve">
+    <value>Modelle zur Auswahl</value>
+  </data>
+  <data name="AiAutoDecisionModelDescription" xml:space="preserve">
+    <value>Ein kleines, schnelles Modell, das die Auswahl trifft.</value>
+  </data>
+  <data name="AiAutoDecisionModelLabel" xml:space="preserve">
+    <value>Entscheidungsmodell</value>
+  </data>
+  <data name="AiAutoDecisionProviderAccessibleName" xml:space="preserve">
+    <value>Anbieter des Entscheidungsmodells</value>
+  </data>
+  <data name="AiAutoDescription" xml:space="preserve">
+    <value>Ein Entscheidungsmodell liest jede Nachricht und wählt eines Ihrer Modelle dafür aus. Ihre Nachricht wird an den Anbieter des Entscheidungsmodells gesendet.</value>
+  </data>
+  <data name="AiAutoIncomplete" xml:space="preserve">
+    <value>Fügen Sie mindestens zwei verschiedene Modelle hinzu und geben Sie an, wofür jedes gedacht ist.</value>
+  </data>
+  <data name="AiAutoLabel" xml:space="preserve">
+    <value>Für jede Nachricht ein Modell wählen</value>
+  </data>
+  <data name="AiAutoLoadFailed" xml:space="preserve">
+    <value>Die Einstellungen für „Automatisch“ konnten nicht geladen werden.</value>
+  </data>
+  <data name="AiAutoModelIdPlaceholder" xml:space="preserve">
+    <value>Modell-ID</value>
+  </data>
+  <data name="AiAutoProtocolChatModel" xml:space="preserve">
+    <value>Chatmodell</value>
+  </data>
+  <data name="AiAutoProtocolDescription" xml:space="preserve">
+    <value>Wie Asura das Entscheidungsmodell fragt. Verwenden Sie Chatmodell für ein Modell ohne Entscheidungs-API.</value>
+  </data>
+  <data name="AiAutoProtocolLabel" xml:space="preserve">
+    <value>Entscheidungs-API</value>
+  </data>
+  <data name="AiAutoProtocolOpenAiDecisions" xml:space="preserve">
+    <value>OpenAI Decisions</value>
+  </data>
+  <data name="AiAutoProtocolSystemOne" xml:space="preserve">
+    <value>System One</value>
+  </data>
+  <data name="AiAutoRemoveModelTooltip" xml:space="preserve">
+    <value>Dieses Modell entfernen</value>
+  </data>
+  <data name="AiAutoSaveFailed" xml:space="preserve">
+    <value>Die Einstellungen für „Automatisch“ konnten nicht gespeichert werden.</value>
+  </data>
   <data name="AiBaseInstructionsAddedEveryDescription" xml:space="preserve">
     <value>Basisanweisungen, die jeder neuen Agentenunterhaltung hinzugefügt werden. Ein Arbeitsbereich oder gespeicherter Bildschirm kann sie überschreiben.</value>
   </data>

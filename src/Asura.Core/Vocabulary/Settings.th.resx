@@ -171,6 +171,69 @@
   <data name="AiAskButton" xml:space="preserve">
     <value>ถามก่อน</value>
   </data>
+  <data name="AiAutoAddModelButton" xml:space="preserve">
+    <value>เพิ่มโมเดล</value>
+  </data>
+  <data name="AiAutoCandidateEffortAccessibleName" xml:space="preserve">
+    <value>ระดับการให้เหตุผลของโมเดลนี้</value>
+  </data>
+  <data name="AiAutoCandidateModelAccessibleName" xml:space="preserve">
+    <value>โมเดลที่เลือกได้</value>
+  </data>
+  <data name="AiAutoCandidateUseForPlaceholder" xml:space="preserve">
+    <value>ใช้ทำอะไร</value>
+  </data>
+  <data name="AiAutoCandidatesDescription" xml:space="preserve">
+    <value>ระบุว่าแต่ละโมเดลใช้ทำอะไร โมเดลแรกจะถูกใช้เมื่อโมเดลตัดสินใจไม่แน่ใจหรือใช้งานไม่ได้</value>
+  </data>
+  <data name="AiAutoCandidatesLabel" xml:space="preserve">
+    <value>โมเดลที่เลือกได้</value>
+  </data>
+  <data name="AiAutoDecisionModelDescription" xml:space="preserve">
+    <value>โมเดลขนาดเล็กที่รวดเร็วซึ่งทำหน้าที่เลือก</value>
+  </data>
+  <data name="AiAutoDecisionModelLabel" xml:space="preserve">
+    <value>โมเดลตัดสินใจ</value>
+  </data>
+  <data name="AiAutoDecisionProviderAccessibleName" xml:space="preserve">
+    <value>ผู้ให้บริการของโมเดลตัดสินใจ</value>
+  </data>
+  <data name="AiAutoDescription" xml:space="preserve">
+    <value>โมเดลตัดสินใจจะอ่านแต่ละข้อความแล้วเลือกโมเดลหนึ่งของคุณให้ ข้อความของคุณจะถูกส่งไปยังผู้ให้บริการของโมเดลตัดสินใจ</value>
+  </data>
+  <data name="AiAutoIncomplete" xml:space="preserve">
+    <value>เพิ่มโมเดลที่แตกต่างกันอย่างน้อยสองโมเดลและระบุว่าแต่ละโมเดลใช้ทำอะไร</value>
+  </data>
+  <data name="AiAutoLabel" xml:space="preserve">
+    <value>เลือกโมเดลให้กับแต่ละข้อความ</value>
+  </data>
+  <data name="AiAutoLoadFailed" xml:space="preserve">
+    <value>ไม่สามารถโหลดการตั้งค่า “อัตโนมัติ” ได้</value>
+  </data>
+  <data name="AiAutoModelIdPlaceholder" xml:space="preserve">
+    <value>ID โมเดล</value>
+  </data>
+  <data name="AiAutoProtocolChatModel" xml:space="preserve">
+    <value>โมเดลแชต</value>
+  </data>
+  <data name="AiAutoProtocolDescription" xml:space="preserve">
+    <value>วิธีที่ Asura ถามโมเดลตัดสินใจ ใช้ “โมเดลแชต” สำหรับโมเดลที่ไม่มี API ตัดสินใจ</value>
+  </data>
+  <data name="AiAutoProtocolLabel" xml:space="preserve">
+    <value>API ตัดสินใจ</value>
+  </data>
+  <data name="AiAutoProtocolOpenAiDecisions" xml:space="preserve">
+    <value>OpenAI Decisions</value>
+  </data>
+  <data name="AiAutoProtocolSystemOne" xml:space="preserve">
+    <value>System One</value>
+  </data>
+  <data name="AiAutoRemoveModelTooltip" xml:space="preserve">
+    <value>ลบโมเดลนี้</value>
+  </data>
+  <data name="AiAutoSaveFailed" xml:space="preserve">
+    <value>ไม่สามารถบันทึกการตั้งค่า “อัตโนมัติ” ได้</value>
+  </data>
   <data name="AiBaseInstructionsAddedEveryDescription" xml:space="preserve">
     <value>คำสั่งพื้นฐานที่จะเพิ่มเข้าไปในการสนทนาใหม่ของเอเจนต์ทุกครั้ง พื้นที่ทำงานหรือหน้าจอที่บันทึกไว้สามารถแทนที่ค่านี้ได้</value>
   </data>

@@ -182,6 +182,90 @@
     <value>Ask</value>
     <comment>Permission level for an agent tool: ask before each use. Sits between Off and Auto.</comment>
   </data>
+  <data name="AiAutoAddModelButton" xml:space="preserve">
+    <value>Add Model</value>
+    <comment>Button that adds a row to the list of models Auto may pick from.</comment>
+  </data>
+  <data name="AiAutoCandidateEffortAccessibleName" xml:space="preserve">
+    <value>Reasoning effort for this model</value>
+    <comment>Accessibility name of the list that picks how much reasoning effort the model uses when Auto chooses it.</comment>
+  </data>
+  <data name="AiAutoCandidateModelAccessibleName" xml:space="preserve">
+    <value>Model to choose from</value>
+    <comment>Accessibility name of the list that picks one model Auto may choose.</comment>
+  </data>
+  <data name="AiAutoCandidateUseForPlaceholder" xml:space="preserve">
+    <value>What to use it for</value>
+    <comment>Placeholder and accessibility name of a text field where the person describes the kind of work a model is for, such as “Quick questions and small edits”.</comment>
+  </data>
+  <data name="AiAutoCandidatesDescription" xml:space="preserve">
+    <value>Say what each model is for. The first one is used when the decision model is unsure or unavailable.</value>
+    <comment>Description under the heading of the list of models Auto may pick.</comment>
+  </data>
+  <data name="AiAutoCandidatesLabel" xml:space="preserve">
+    <value>Models to choose from</value>
+    <comment>Heading above the list of models Auto may pick.</comment>
+  </data>
+  <data name="AiAutoDecisionModelDescription" xml:space="preserve">
+    <value>A small, fast model that makes the choice.</value>
+    <comment>Description of the decision model field.</comment>
+  </data>
+  <data name="AiAutoDecisionModelLabel" xml:space="preserve">
+    <value>Decision model</value>
+    <comment>Field label: the small AI model that decides which model gets a message.</comment>
+  </data>
+  <data name="AiAutoDecisionProviderAccessibleName" xml:space="preserve">
+    <value>Provider of the decision model</value>
+    <comment>Accessibility name of the list that picks the decision model's AI provider.</comment>
+  </data>
+  <data name="AiAutoDescription" xml:space="preserve">
+    <value>A decision model reads each message and picks one of your models for it. Your message is sent to the decision model’s provider.</value>
+    <comment>Description of the Auto switch. A decision model is a small AI model that only answers multiple-choice questions.</comment>
+  </data>
+  <data name="AiAutoIncomplete" xml:space="preserve">
+    <value>Add at least two different models and say what each one is for.</value>
+    <comment>Shown when Auto is switched on and its settings are not complete yet.</comment>
+  </data>
+  <data name="AiAutoLabel" xml:space="preserve">
+    <value>Choose a model for each message</value>
+    <comment>Label of the switch that turns on Auto, the feature that picks a model for each message.</comment>
+  </data>
+  <data name="AiAutoLoadFailed" xml:space="preserve">
+    <value>The Auto settings could not be loaded.</value>
+    <comment>Error message. Auto is the feature that chooses a model for each message.</comment>
+  </data>
+  <data name="AiAutoModelIdPlaceholder" xml:space="preserve">
+    <value>Model ID</value>
+    <comment>Placeholder and accessibility name of the text field for the decision model's identifier, such as jev-latest.</comment>
+  </data>
+  <data name="AiAutoProtocolChatModel" xml:space="preserve">
+    <value>Chat Model</value>
+    <comment>Option of the Decision API list: ask an ordinary chat model instead of a decision API.</comment>
+  </data>
+  <data name="AiAutoProtocolDescription" xml:space="preserve">
+    <value>How Asura asks the decision model. Use Chat Model for a model that has no decision API.</value>
+    <comment>Description of the Decision API field. “Chat Model” is the name of one of its options.</comment>
+  </data>
+  <data name="AiAutoProtocolLabel" xml:space="preserve">
+    <value>Decision API</value>
+    <comment>Field label: which programming interface Asura uses to ask the decision model.</comment>
+  </data>
+  <data name="AiAutoProtocolOpenAiDecisions" xml:space="preserve">
+    <value>OpenAI Decisions</value>
+    <comment>Name of a decision API. A product name; keep it as written.</comment>
+  </data>
+  <data name="AiAutoProtocolSystemOne" xml:space="preserve">
+    <value>System One</value>
+    <comment>Name of a decision API. A product name; keep it as written.</comment>
+  </data>
+  <data name="AiAutoRemoveModelTooltip" xml:space="preserve">
+    <value>Remove this model</value>
+    <comment>Tooltip and accessibility name of the button that removes a model from the list Auto may pick from.</comment>
+  </data>
+  <data name="AiAutoSaveFailed" xml:space="preserve">
+    <value>The Auto settings could not be saved.</value>
+    <comment>Error message. Auto is the feature that chooses a model for each message.</comment>
+  </data>
   <data name="AiBaseInstructionsAddedEveryDescription" xml:space="preserve">
     <value>Base instructions added to every new agent conversation. A workspace or saved screen can override them.</value>
   </data>

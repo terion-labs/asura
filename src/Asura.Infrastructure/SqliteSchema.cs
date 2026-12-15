@@ -785,5 +785,22 @@ internal static class SqliteSchema
             WHERE kind = 'mcp-server-profile'
                 AND json_type(payload_json, '$.isTrusted') IS NULL;
             """),
+        new(
+            27,
+            "agent-auto-route-preference",
+            """
+            CREATE TABLE agent_auto_route_preference (
+                singleton_id INTEGER PRIMARY KEY CHECK (singleton_id = 1),
+                route_json TEXT CHECK (
+                    route_json IS NULL
+                    OR (
+                        json_valid(route_json)
+                        AND json_type(route_json) = 'object'
+                        AND length(CAST(route_json AS BLOB)) BETWEEN 2 AND 65536))
+            );
+
+            INSERT INTO agent_auto_route_preference(singleton_id, route_json)
+            VALUES (1, NULL);
+            """),
     ];
 }

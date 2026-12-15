@@ -171,6 +171,69 @@
   <data name="AiAskButton" xml:space="preserve">
     <value>Sor</value>
   </data>
+  <data name="AiAutoAddModelButton" xml:space="preserve">
+    <value>Model Ekle</value>
+  </data>
+  <data name="AiAutoCandidateEffortAccessibleName" xml:space="preserve">
+    <value>Bu modelin akıl yürütme düzeyi</value>
+  </data>
+  <data name="AiAutoCandidateModelAccessibleName" xml:space="preserve">
+    <value>Seçilebilecek model</value>
+  </data>
+  <data name="AiAutoCandidateUseForPlaceholder" xml:space="preserve">
+    <value>Ne için kullanılacağı</value>
+  </data>
+  <data name="AiAutoCandidatesDescription" xml:space="preserve">
+    <value>Her modelin ne için olduğunu yazın. Karar modeli emin olmadığında veya kullanılamadığında ilki kullanılır.</value>
+  </data>
+  <data name="AiAutoCandidatesLabel" xml:space="preserve">
+    <value>Seçilebilecek modeller</value>
+  </data>
+  <data name="AiAutoDecisionModelDescription" xml:space="preserve">
+    <value>Seçimi yapan küçük ve hızlı bir model.</value>
+  </data>
+  <data name="AiAutoDecisionModelLabel" xml:space="preserve">
+    <value>Karar modeli</value>
+  </data>
+  <data name="AiAutoDecisionProviderAccessibleName" xml:space="preserve">
+    <value>Karar modelinin sağlayıcısı</value>
+  </data>
+  <data name="AiAutoDescription" xml:space="preserve">
+    <value>Bir karar modeli her mesajı okur ve onun için modellerinizden birini seçer. Mesajınız karar modelinin sağlayıcısına gönderilir.</value>
+  </data>
+  <data name="AiAutoIncomplete" xml:space="preserve">
+    <value>En az iki farklı model ekleyin ve her birinin ne için olduğunu yazın.</value>
+  </data>
+  <data name="AiAutoLabel" xml:space="preserve">
+    <value>Her mesaj için bir model seç</value>
+  </data>
+  <data name="AiAutoLoadFailed" xml:space="preserve">
+    <value>Otomatik ayarları yüklenemedi.</value>
+  </data>
+  <data name="AiAutoModelIdPlaceholder" xml:space="preserve">
+    <value>Model kimliği</value>
+  </data>
+  <data name="AiAutoProtocolChatModel" xml:space="preserve">
+    <value>Sohbet Modeli</value>
+  </data>
+  <data name="AiAutoProtocolDescription" xml:space="preserve">
+    <value>Asura’nın karar modeline nasıl soracağı. Karar API’si olmayan bir model için Sohbet Modeli’ni kullanın.</value>
+  </data>
+  <data name="AiAutoProtocolLabel" xml:space="preserve">
+    <value>Karar API’si</value>
+  </data>
+  <data name="AiAutoProtocolOpenAiDecisions" xml:space="preserve">
+    <value>OpenAI Decisions</value>
+  </data>
+  <data name="AiAutoProtocolSystemOne" xml:space="preserve">
+    <value>System One</value>
+  </data>
+  <data name="AiAutoRemoveModelTooltip" xml:space="preserve">
+    <value>Bu modeli kaldır</value>
+  </data>
+  <data name="AiAutoSaveFailed" xml:space="preserve">
+    <value>Otomatik ayarları kaydedilemedi.</value>
+  </data>
   <data name="AiBaseInstructionsAddedEveryDescription" xml:space="preserve">
     <value>Her yeni ajan konuşmasına eklenen temel yönergeler. Bir çalışma alanı veya kayıtlı ekran bunları geçersiz kılabilir.</value>
   </data>

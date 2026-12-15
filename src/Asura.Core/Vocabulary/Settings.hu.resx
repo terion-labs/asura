@@ -171,6 +171,69 @@
   <data name="AiAskButton" xml:space="preserve">
     <value>Rákérdezés</value>
   </data>
+  <data name="AiAutoAddModelButton" xml:space="preserve">
+    <value>Modell hozzáadása</value>
+  </data>
+  <data name="AiAutoCandidateEffortAccessibleName" xml:space="preserve">
+    <value>Érvelési erőfeszítés ehhez a modellhez</value>
+  </data>
+  <data name="AiAutoCandidateModelAccessibleName" xml:space="preserve">
+    <value>Választható modell</value>
+  </data>
+  <data name="AiAutoCandidateUseForPlaceholder" xml:space="preserve">
+    <value>Mire használható</value>
+  </data>
+  <data name="AiAutoCandidatesDescription" xml:space="preserve">
+    <value>Adja meg, melyik modell mire való. Ha a döntési modell bizonytalan vagy nem érhető el, az első kerül használatra.</value>
+  </data>
+  <data name="AiAutoCandidatesLabel" xml:space="preserve">
+    <value>Választható modellek</value>
+  </data>
+  <data name="AiAutoDecisionModelDescription" xml:space="preserve">
+    <value>Kis, gyors modell, amely a választást végzi.</value>
+  </data>
+  <data name="AiAutoDecisionModelLabel" xml:space="preserve">
+    <value>Döntési modell</value>
+  </data>
+  <data name="AiAutoDecisionProviderAccessibleName" xml:space="preserve">
+    <value>A döntési modell szolgáltatója</value>
+  </data>
+  <data name="AiAutoDescription" xml:space="preserve">
+    <value>Egy döntési modell elolvassa az egyes üzeneteket, és kiválasztja hozzájuk az Ön egyik modelljét. Az üzenete a döntési modell szolgáltatójához kerül.</value>
+  </data>
+  <data name="AiAutoIncomplete" xml:space="preserve">
+    <value>Adjon hozzá legalább két különböző modellt, és adja meg, melyik mire való.</value>
+  </data>
+  <data name="AiAutoLabel" xml:space="preserve">
+    <value>Modell választása minden üzenethez</value>
+  </data>
+  <data name="AiAutoLoadFailed" xml:space="preserve">
+    <value>Nem sikerült betölteni az „Automatikus” beállításait.</value>
+  </data>
+  <data name="AiAutoModelIdPlaceholder" xml:space="preserve">
+    <value>Modellazonosító</value>
+  </data>
+  <data name="AiAutoProtocolChatModel" xml:space="preserve">
+    <value>Csevegőmodell</value>
+  </data>
+  <data name="AiAutoProtocolDescription" xml:space="preserve">
+    <value>Így kérdezi az Asura a döntési modellt. Döntési API nélküli modellhez a Csevegőmodell lehetőséget válassza.</value>
+  </data>
+  <data name="AiAutoProtocolLabel" xml:space="preserve">
+    <value>Döntési API</value>
+  </data>
+  <data name="AiAutoProtocolOpenAiDecisions" xml:space="preserve">
+    <value>OpenAI Decisions</value>
+  </data>
+  <data name="AiAutoProtocolSystemOne" xml:space="preserve">
+    <value>System One</value>
+  </data>
+  <data name="AiAutoRemoveModelTooltip" xml:space="preserve">
+    <value>Modell eltávolítása</value>
+  </data>
+  <data name="AiAutoSaveFailed" xml:space="preserve">
+    <value>Nem sikerült menteni az „Automatikus” beállításait.</value>
+  </data>
   <data name="AiBaseInstructionsAddedEveryDescription" xml:space="preserve">
     <value>Minden új ügynökbeszélgetéshez hozzáadott alaputasítások. A munkaterület vagy egy mentett képernyő felülbírálhatja ezeket.</value>
   </data>

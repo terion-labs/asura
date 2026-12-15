@@ -1,4 +1,5 @@
 using Asura.Agent;
+using Asura.Application;
 using Asura.Core;
 
 namespace Asura.Agent.Providers;
@@ -64,4 +65,10 @@ public sealed class CatalogAiProviderBinding
         AgentServiceTier serviceTier,
         Uri networkProxy) =>
         _owner.CreateProvider(this, _profile, model, serviceTier, networkProxy);
+
+    public IAgentDecisionModel CreateDecisionModel(
+        string model,
+        AgentDecisionProtocol protocol,
+        Uri? networkProxy = null) =>
+        _owner.CreateDecisionModel(this, _profile, model, protocol, networkProxy);
 }

@@ -577,6 +577,22 @@
     <value>Allowed by full access</value>
     <comment>Who let a recorded agent action run.</comment>
   </data>
+  <data name="AutoChoosingModel" xml:space="preserve">
+    <value>Choosing a model…</value>
+    <comment>Status line shown for a moment after a message is sent, while Auto decides which model gets it.</comment>
+  </data>
+  <data name="AutoModelChosenName" xml:space="preserve">
+    <value>Auto · {model}</value>
+    <comment>Shown on the model menu button. {model} is the name of the model Auto chose for the latest message.</comment>
+  </data>
+  <data name="AutoModelDescription" xml:space="preserve">
+    <value>Asura chooses a model for each message.</value>
+    <comment>Description under the Auto checkbox in the model menu.</comment>
+  </data>
+  <data name="AutoModelName" xml:space="preserve">
+    <value>Auto</value>
+    <comment>The name of the feature that chooses a model for each message. Shown on the model menu button and as the label of the checkbox that turns it on.</comment>
+  </data>
   <data name="BrowserToolsAvailableNotice" xml:space="preserve">
     <value>Browser tools are available.</value>
   </data>

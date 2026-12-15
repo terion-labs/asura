@@ -1464,6 +1464,24 @@
                         BorderBrush="{DynamicResource ShellBorderBrush}"
                         BorderThickness="0,1,0,0">
                       <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
+                        <!-- Auto picks the model for each message; choosing a
+                             model above turns it off for this panel. -->
+                        <StackPanel
+                            Spacing="{DynamicResource ShellSpaceXs}"
+                            IsVisible="{Binding AgentChat.IsAutoAvailable}">
+                          <CheckBox
+                              x:Name="AgentAutoModel"
+                              MinHeight="{controls:TextScaled 28}"
+                              Content="{x:Static v:AgentText.AutoModelName}"
+                              IsChecked="{Binding AgentChat.IsAutoSelected, Mode=TwoWay}"
+                              AutomationProperties.Name="{x:Static v:AgentText.AutoModelName}"
+                              AutomationProperties.HelpText="{x:Static v:AgentText.AutoModelDescription}" />
+                          <TextBlock
+                              Classes="Muted"
+                              FontSize="{DynamicResource ShellSecondaryFontSize}"
+                              Text="{x:Static v:AgentText.AutoModelDescription}"
+                              TextWrapping="Wrap" />
+                        </StackPanel>
                         <ComboBox
                             ItemsSource="{Binding AgentChat.Providers}"
                             SelectedItem="{Binding AgentChat.SelectedProvider, Mode=TwoWay}"

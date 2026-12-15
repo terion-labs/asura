@@ -171,6 +171,69 @@
   <data name="AiAskButton" xml:space="preserve">
     <value>Спрашивать</value>
   </data>
+  <data name="AiAutoAddModelButton" xml:space="preserve">
+    <value>Добавить модель</value>
+  </data>
+  <data name="AiAutoCandidateEffortAccessibleName" xml:space="preserve">
+    <value>Уровень рассуждений для этой модели</value>
+  </data>
+  <data name="AiAutoCandidateModelAccessibleName" xml:space="preserve">
+    <value>Модель для выбора</value>
+  </data>
+  <data name="AiAutoCandidateUseForPlaceholder" xml:space="preserve">
+    <value>Для чего её использовать</value>
+  </data>
+  <data name="AiAutoCandidatesDescription" xml:space="preserve">
+    <value>Укажите, для чего каждая модель. Первая используется, если модель выбора не уверена или недоступна.</value>
+  </data>
+  <data name="AiAutoCandidatesLabel" xml:space="preserve">
+    <value>Модели для выбора</value>
+  </data>
+  <data name="AiAutoDecisionModelDescription" xml:space="preserve">
+    <value>Небольшая быстрая модель, которая делает выбор.</value>
+  </data>
+  <data name="AiAutoDecisionModelLabel" xml:space="preserve">
+    <value>Модель выбора</value>
+  </data>
+  <data name="AiAutoDecisionProviderAccessibleName" xml:space="preserve">
+    <value>Провайдер модели выбора</value>
+  </data>
+  <data name="AiAutoDescription" xml:space="preserve">
+    <value>Модель выбора читает каждое сообщение и подбирает для него одну из ваших моделей. Сообщение отправляется провайдеру модели выбора.</value>
+  </data>
+  <data name="AiAutoIncomplete" xml:space="preserve">
+    <value>Добавьте как минимум две разные модели и укажите, для чего каждая.</value>
+  </data>
+  <data name="AiAutoLabel" xml:space="preserve">
+    <value>Выбирать модель для каждого сообщения</value>
+  </data>
+  <data name="AiAutoLoadFailed" xml:space="preserve">
+    <value>Не удалось загрузить настройки «Авто».</value>
+  </data>
+  <data name="AiAutoModelIdPlaceholder" xml:space="preserve">
+    <value>ID модели</value>
+  </data>
+  <data name="AiAutoProtocolChatModel" xml:space="preserve">
+    <value>Чат-модель</value>
+  </data>
+  <data name="AiAutoProtocolDescription" xml:space="preserve">
+    <value>Как Asura обращается к модели выбора. Для модели без API выбора используйте «Чат-модель».</value>
+  </data>
+  <data name="AiAutoProtocolLabel" xml:space="preserve">
+    <value>API выбора</value>
+  </data>
+  <data name="AiAutoProtocolOpenAiDecisions" xml:space="preserve">
+    <value>OpenAI Decisions</value>
+  </data>
+  <data name="AiAutoProtocolSystemOne" xml:space="preserve">
+    <value>System One</value>
+  </data>
+  <data name="AiAutoRemoveModelTooltip" xml:space="preserve">
+    <value>Удалить эту модель</value>
+  </data>
+  <data name="AiAutoSaveFailed" xml:space="preserve">
+    <value>Не удалось сохранить настройки «Авто».</value>
+  </data>
   <data name="AiBaseInstructionsAddedEveryDescription" xml:space="preserve">
     <value>Базовые инструкции, добавляемые в каждый новый диалог с агентом. Рабочее пространство или сохранённый экран могут переопределить их.</value>
   </data>

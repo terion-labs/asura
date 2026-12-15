@@ -618,7 +618,7 @@ public sealed record AgentYoloAuthorityViewModel(
         AgentText.YoloWarning;
 }
 
-public sealed class AgentChatViewModel : ObservableObject, IDisposable
+public sealed partial class AgentChatViewModel : ObservableObject, IDisposable
 {
     internal static string AskForApprovalModeTitle => AgentText.ApprovalModeAskMenu;
 
@@ -647,6 +647,10 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
             new(AgentServiceTier.Flex, AgentText.ServiceTierFlex),
             new(AgentServiceTier.Priority, AgentText.ServiceTierPriority),
         ]);
+    /// <summary>The selector option, with its name, for one effort level.</summary>
+    internal static AgentReasoningEffortOption ReasoningEffortOption(AgentReasoningEffort effort) =>
+        AllReasoningEffortOptions.First(option => option.Value == effort);
+
     private static readonly IReadOnlyList<AgentHistoryRetentionOption>
         AllHistoryRetentionOptions = Array.AsReadOnly<AgentHistoryRetentionOption>(
         [
@@ -790,6 +794,9 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
             _ = LoadFavoriteModelsAsync(_lifetime.Token);
         }
 
+        _autoRuntime = runtime as IAgentAutoRouteRuntime;
+        WatchAutoRoute();
+
         Refresh();
         _ = RestoreLatestConversationAsync(_lifetime.Token);
         _ = LoadHistoryRetentionAsync(_lifetime.Token);
@@ -912,7 +919,8 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
 
     public bool CanAttachFiles => SelectedProvider is not null
         && State is GovernedAgentState.Ready or GovernedAgentState.Cancelled
-        && !_clearInFlight;
+        && !_clearInFlight
+        && !_autoRouteInFlight;
 
     public ValueTask<AgentFileAttachment> ImportFileAsync(string name, ReadOnlyMemory<byte> bytes, CancellationToken token)
     {
@@ -1069,7 +1077,9 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         }
     }
 
-    public string SelectedModelName => SelectedModel?.DisplayName ?? AgentText.NoModel;
+    public string SelectedModelName => IsAutoSelected
+        ? AutoModelName
+        : SelectedModel?.DisplayName ?? AgentText.NoModel;
 
     public bool HasContextWindow => SelectedModel is not null;
 
@@ -1281,6 +1291,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         SelectedProvider?.SupportsImageInput == true
         && State is GovernedAgentState.Ready or GovernedAgentState.Cancelled
         && !_clearInFlight
+        && !_autoRouteInFlight
         && PendingImages.Count < AgentImageAttachment.MaximumPerMessage;
 
     public string PendingImagesLabel => PendingImages.Count == 1
@@ -1370,6 +1381,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
 
             var providerWasMissing = _selectedProvider is null;
             _modelSelectionExplicit = true;
+            IsAutoSelected = false;
             SetSelectedProvider(value);
             if (providerWasMissing)
             {
@@ -2057,6 +2069,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         && ((_runtimeCanSend && State == GovernedAgentState.Ready)
             || State == GovernedAgentState.Cancelled)
         && !_clearInFlight
+        && !_autoRouteInFlight
         && (!HasPendingImages || SelectedProvider.SupportsImageInput)
         && (!string.IsNullOrWhiteSpace(Prompt) || HasPendingImages || HasPendingFiles);
 
@@ -2144,7 +2157,8 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
 
     public bool CanChangeProvider =>
         State is GovernedAgentState.Ready or GovernedAgentState.Cancelled
-        && !_clearInFlight;
+        && !_clearInFlight
+        && !_autoRouteInFlight;
 
     public bool CanChangeTarget =>
         State == GovernedAgentState.Ready
@@ -2168,6 +2182,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
     public bool CanUseComposerOptions =>
         SelectedProvider is not null
         && !_clearInFlight
+        && !_autoRouteInFlight
         && State is not (GovernedAgentState.Failed or GovernedAgentState.Cancelling);
 
     /// <summary>The model picker: a composer option that also waits for a run to end.</summary>
@@ -2186,6 +2201,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
     public bool CanEnterPrompt =>
         SelectedProvider is not null
         && !_clearInFlight
+        && !_autoRouteInFlight
         && ((_runtimeCanSend && State == GovernedAgentState.Ready)
             || State == GovernedAgentState.Cancelled
             || CanOfferFollowUpQueue);
@@ -2335,16 +2351,27 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
     private Task SendWithPolicyAsync(
         AgentTarget target,
         AgentPolicy policy,
-        CancellationToken cancellationToken)
+        CancellationToken cancellationToken,
+        bool routed = false)
     {
         ArgumentNullException.ThrowIfNull(target);
         var startsRun = !_isRunBound || State == GovernedAgentState.Cancelled;
         if ((!_runtimeCanSend && State != GovernedAgentState.Cancelled)
             || State is not (GovernedAgentState.Ready or GovernedAgentState.Cancelled)
             || _clearInFlight
+            || _autoRouteInFlight
             || (string.IsNullOrWhiteSpace(Prompt) && !HasPendingImages && !HasPendingFiles))
         {
             return Task.CompletedTask;
+        }
+
+        if (!routed
+            && IsAutoSelected
+            && _autoRoute is { } route
+            && _autoRuntime is { } router
+            && CanChangeProvider)
+        {
+            return SendRoutedAsync(route, router, target, policy, cancellationToken);
         }
 
         var useConversationRoute = _modelSelectionExplicit || _isRunBound || HasConversation;
@@ -2723,6 +2750,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
 
         SelectedModel = model;
         _modelSelectionExplicit = true;
+        IsAutoSelected = false;
         return Task.CompletedTask;
     }
 
@@ -3027,6 +3055,7 @@ public sealed class AgentChatViewModel : ObservableObject, IDisposable
         _runtime.Changed -= OnRuntimeChanged;
         _profiles.ProfilesChanged -= OnProfilesChanged;
         _favoriteStore?.Changed -= OnFavoriteModelsChanged;
+        UnwatchAutoRoute();
         _auditCancellation?.Cancel();
         _auditCancellation?.Dispose();
         _auditCancellation = null;
