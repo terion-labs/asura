@@ -1,134 +1,115 @@
 <script setup lang="ts">
-import { findUseCase, useCases } from '~/content/use-cases'
-import { siteUrl } from '~/content/facts'
+import {
+  Activity, Box, Cable, Database, GitBranch, Globe, History, Keyboard,
+  KeyRound, Layers, LayoutGrid, Monitor, Network, PanelsTopLeft, ShieldCheck,
+} from '@lucide/vue'
+import { useLocalizedUseCases } from '~/content/use-cases'
 
+definePageMeta({ key: route => route.path })
 const route = useRoute()
-const base = useRuntimeConfig().app.baseURL
-const useCase = findUseCase(String(route.params.slug))
+const { m, fmt, localePath } = useI18n()
+const { findUseCase } = useLocalizedUseCases()
 
-if (!useCase) {
-  throw createError({ statusCode: 404, statusMessage: 'Page not found', fatal: true })
+const slug = computed(() => String(route.params.slug ?? ''))
+const useCase = computed(() => findUseCase(slug.value))
+
+if (!useCase.value) {
+  throw createError({ statusCode: 404, statusMessage: m.value.common.useCaseNotFound })
 }
 
-const pageUrl = `${siteUrl}/for/${useCase.slug}`
+useSitePage(
+  () => useCase.value!.pageTitle,
+  () => useCase.value!.description,
+)
 
-useHead({ link: [{ rel: 'canonical', href: pageUrl }] })
+const exampleIcons: Record<string, typeof Layers> = {
+  localhost: Globe,
+  continuity: History,
+  processes: Activity,
+  helm: Layers,
+  docker: Box,
+  approval: ShieldCheck,
+  vpn: Cable,
+  isolation: Monitor,
+  switching: PanelsTopLeft,
+  sql: Database,
+  redis: KeyRound,
+  git: GitBranch,
+  takeover: Keyboard,
+  models: Network,
+}
 
-useSeoMeta({
-  title: `${useCase.title} — Asura`,
-  description: useCase.description,
-  ogTitle: useCase.title,
-  ogDescription: useCase.description,
-  ogType: 'website',
-  ogUrl: pageUrl,
-  ogSiteName: 'Asura',
-  ogImage: `${siteUrl}/share.png`,
-  twitterCard: 'summary_large_image',
-  twitterTitle: useCase.title,
-  twitterDescription: useCase.description,
-})
-
-const others = useCases.filter((c) => c.slug !== useCase.slug)
+const topics = computed(() => [
+  { id: 'overview', label: m.value.useCasePage.overviewTopic, icon: LayoutGrid },
+  ...useCase.value!.examples.map(({ id, label }) => ({ id, label, icon: exampleIcons[id] ?? Layers })),
+])
 </script>
 
 <template>
-  <div>
-    <SiteHeader />
+  <main v-if="useCase">
+    <PageHero
+      :art="useCase.slug"
+      :headline="useCase.hero.headline"
+      :emphasis="useCase.hero.emphasis"
+      :lede="useCase.hero.lede"
+    >
+      <DownloadButton />
+      <NuxtLink class="btn" :to="localePath('/workspace#panels')">
+        <Layers :size="15" aria-hidden="true" /> {{ m.useCasePage.exploreAllPanels }}
+      </NuxtLink>
+    </PageHero>
 
-    <main>
-      <section class="section section--flush hero">
-        <div class="wrap">
-          <div class="hero__inner">
-            <p class="eyebrow">{{ useCase.hero.eyebrow }}</p>
-            <h1 class="hero__title">{{ useCase.hero.title }}</h1>
-            <p class="hero__lede">{{ useCase.hero.lede }}</p>
-            <div class="ctas">
-              <DownloadButton />
-              <NuxtLink class="btn" to="/">Everything Asura does</NuxtLink>
-            </div>
-          </div>
-          <div class="shot hero__shot">
-            <img
-              :src="`${base}shots/${useCase.hero.shot}`"
-              :alt="useCase.hero.alt"
-              width="1760"
-              height="1100"
-              fetchpriority="high"
-            />
-          </div>
-        </div>
+    <TopicGuide :label="useCase.label" :topics="topics">
+      <section id="overview">
+        <h2>{{ useCase.label }}</h2>
+        <Screenshot class="visual" :file="useCase.hero.shot" :alt="useCase.hero.alt" priority />
+        <table>
+          <thead>
+            <tr><th scope="col">{{ m.useCasePage.tableBefore }}</th><th scope="col">{{ m.useCasePage.tableAfter }}</th></tr>
+          </thead>
+          <tbody>
+            <tr v-for="(pair, index) in useCase.comparisons" :key="index">
+              <td>{{ pair.before }}</td>
+              <td>{{ pair.after }}</td>
+            </tr>
+          </tbody>
+        </table>
       </section>
 
-      <SplitSection
-        v-for="(s, i) in useCase.sections"
-        :key="s.title"
-        v-bind="s"
-        :flip="i % 2 === 1"
-        :alt_bg="i % 2 === 1"
-      />
-
-      <FaqList :faqs="useCase.faqs" />
-
-      <section class="section section--alt">
-        <div class="wrap">
-          <p class="eyebrow">Also</p>
-          <h2 data-reveal class="section-title">Other ways people use Asura</h2>
-          <div class="grid others">
-            <NuxtLink
-              v-for="c in others"
-              :key="c.slug"
-              :to="`/for/${c.slug}`"
-              class="card other"
-              data-reveal
-            >
-              <h3>{{ c.label }}</h3>
-              <p>{{ c.teaser }}</p>
-            </NuxtLink>
-          </div>
-        </div>
+      <section v-for="example in useCase.examples" :id="example.id" :key="example.id">
+        <h2>{{ example.title }}</h2>
+        <p>{{ example.scenario }}</p>
+        <SessionContinuity v-if="'animation' in example" class="visual" />
+        <Screenshot v-else class="visual" :file="example.shot" :alt="example.alt" />
+        <ul>
+          <li v-for="(point, index) in example.points" :key="index">{{ point }}</li>
+        </ul>
       </section>
+    </TopicGuide>
 
-      <DownloadSection />
-    </main>
-
-    <SiteFooter />
-  </div>
+    <UseCaseList :exclude="useCase.slug" />
+    <DownloadSection />
+    <FaqList :faqs="useCase.faqs" :title="fmt(m.useCasePage.faqTitle, { label: useCase.label })" />
+  </main>
 </template>
 
 <style scoped>
-.hero { padding-top: 88px; }
-
-.hero__inner {
-  max-width: 820px;
-  margin-inline: auto;
-  text-align: center;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+.visual { margin-top: 28px; }
+table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  overflow-wrap: anywhere;
+  margin-top: 28px;
+  text-align: left;
+  font-size: 15px;
 }
-
-.hero__title {
-  font-size: clamp(36px, 5.4vw, 60px);
-  letter-spacing: -0.03em;
-}
-
-.hero__lede {
-  margin-top: 22px;
-  font-size: clamp(16px, 2vw, 18.5px);
-  color: var(--muted);
-  max-width: 62ch;
-}
-
-.hero__shot { margin-top: 64px; }
-
-.others {
-  grid-template-columns: repeat(2, 1fr);
-  margin-top: 44px;
-}
-
-@media (max-width: 720px) {
-  .others { grid-template-columns: 1fr; }
-}
-
-.other { text-decoration: none; }
+th, td { padding-block: 16px; vertical-align: top; }
+th { font-size: 18px; }
+td { border-top: 1px solid var(--line-soft); }
+tr > :first-child { color: var(--muted); padding-right: clamp(14px, 3vw, 36px); }
+ul { margin: 28px 0 0; padding-left: 20px; color: var(--muted); }
+li { padding-left: 6px; }
+li + li { margin-top: 12px; }
+li::marker { color: var(--orange); }
 </style>

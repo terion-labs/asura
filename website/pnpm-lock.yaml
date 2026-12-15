@@ -7,6 +7,19 @@ settings:
 importers:
 
   .:
+    dependencies:
+      '@fontsource-variable/dm-sans':
+        specifier: ^5.3.1
+        version: 5.3.1
+      '@fontsource-variable/oxanium':
+        specifier: ^5.3.1
+        version: 5.3.1
+      '@fontsource/ibm-plex-mono':
+        specifier: ^5.3.2
+        version: 5.3.2
+      '@lucide/vue':
+        specifier: ^1.91.0
+        version: 1.91.0(vue@3.5.41)
     devDependencies:
       nuxt:
         specifier: ^4.0.3
@@ -350,6 +363,15 @@ packages:
     cpu: [x64]
     os: [win32]
 
+  '@fontsource-variable/dm-sans@5.3.1':
+    resolution: {integrity: sha512-0BcrkzE8zG/6tShi1iXIZ2HXRflTtgtKICxRGOOls/+oxrOhDRbDGdmHvRIe4DY6XcDVP6fukIQJGBSmNEygeg==}
+
+  '@fontsource-variable/oxanium@5.3.1':
+    resolution: {integrity: sha512-SyJ4EXDtrR7OMATBOm+mge+P7LfMsm5+99b7kL3KITOmtBtUUJ9x3ResUoDnpdHcvjSdsTPvIYRPzTuF5zMKsQ==}
+
+  '@fontsource/ibm-plex-mono@5.3.2':
+    resolution: {integrity: sha512-FTiS2Eikv25AeMo5qslJhEAV4VWzREQE37VzgXCd3ekccNCGaegEhJdj+rPTvAIxNbshImF1GzOcLFQR9d6T/w==}
+
   '@ioredis/commands@1.10.0':
     resolution: {integrity: sha512-UmeW7z4LfctwoQ5wkhVzgq8tXkreED2xZGpX+Bg+zA+WJFZCT6c062AfCK/Dfk81xZnnwdhJCUMkitihRaoC2Q==}
 
@@ -385,6 +407,11 @@ packages:
 
   '@kwsites/promise-deferred@1.1.1':
     resolution: {integrity: sha512-GaHYm+c0O9MjZRu0ongGBRbinu8gVAMd2UZjji6jVmqKtZluZnptXGWhz1E8j8D2HJ3f/yMxKAUC0b+57wncIw==}
+
+  '@lucide/vue@1.91.0':
+    resolution: {integrity: sha512-+ELIolM2E3A6mkzgpiSCUG4gZXS4SEwPa/6YCnXUCNqEs4+KJkUdpIpAfAkoJzHiv7Wq8Gyl+L3UmBndBWWxkA==}
+    peerDependencies:
+      vue: '>=3.0.1'
 
   '@mapbox/node-pre-gyp@2.0.3':
     resolution: {integrity: sha512-uwPAhccfFJlsfCxMYTwOdVfOz3xqyj8xYL3zJj8f0pb30tLohnnFPhLuqp4/qoEz8sNxe4SESZedcBojRefIzg==}
@@ -3437,6 +3464,12 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
+  '@fontsource-variable/dm-sans@5.3.1': {}
+
+  '@fontsource-variable/oxanium@5.3.1': {}
+
+  '@fontsource/ibm-plex-mono@5.3.2': {}
+
   '@ioredis/commands@1.10.0': {}
 
   '@isaacs/cliui@8.0.2':
@@ -3483,6 +3516,10 @@ snapshots:
       - supports-color
 
   '@kwsites/promise-deferred@1.1.1': {}
+
+  '@lucide/vue@1.91.0(vue@3.5.41)':
+    dependencies:
+      vue: 3.5.41
 
   '@mapbox/node-pre-gyp@2.0.3':
     dependencies:

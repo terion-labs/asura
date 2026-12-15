@@ -452,7 +452,7 @@ internal sealed class MemoryOnlySecretVault : ISecretVault
         SecretVaultCapabilities.ListMetadata,
         "qa",
         "qa_vault",
-        "Isolated design QA vault");
+        Program.IsWebsiteExport ? PlatformTerms.SecretStore : "Isolated design QA vault");
 
     /// <summary>
     /// The sample credentials, by label and scope only: no value exists to
@@ -1830,4 +1830,35 @@ internal sealed class QaGitRepositoryClient : IGitRepositoryClient
 
     private static ValueTask<GitResult<GitUnit>> Success() =>
         ValueTask.FromResult<GitResult<GitUnit>>(new GitResult<GitUnit>.Success(GitUnit.Value));
+}
+
+/// <summary>Read-only website sample. No real keys or persistent stores are opened.</summary>
+internal sealed class QaApplicationEncryption : IApplicationEncryption
+{
+    public bool IsSupported => true;
+    public bool IsEnabled => true;
+    public bool AwaitingUnlock => false;
+    public string? UnsupportedReason => null;
+    public string? PersistentCachePassword => null;
+
+    public event EventHandler? Changed
+    {
+        add { }
+        remove { }
+    }
+
+    public ValueTask<string?> SetEnabledAsync(bool enabled, CancellationToken cancellationToken) =>
+        throw new NotSupportedException();
+}
+
+internal sealed class QaRetentionStore : IRecentSessionRetentionStore
+{
+    public ValueTask<RecentSessionStoreResult<StoredRecentSessionRetentionPolicy>> GetRetentionAsync(
+        CancellationToken cancellationToken) =>
+        ValueTask.FromResult(RecentSessionStoreResult<StoredRecentSessionRetentionPolicy>.Success(
+            new StoredRecentSessionRetentionPolicy(RecentSessionRetentionPolicy.Default, 1)));
+
+    public ValueTask<RecentSessionStoreResult<RecentSessionRetentionUpdateResult>> UpdateRetentionAsync(
+        RecentSessionRetentionPolicy policy, long expectedRevision, CancellationToken cancellationToken) =>
+        throw new NotSupportedException();
 }

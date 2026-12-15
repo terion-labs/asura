@@ -1,0 +1,1068 @@
+{
+  "common": {
+    "brandHomeAria": "Asura-etusivu",
+    "navigationAria": "Navigointi",
+    "mainNavAria": "Päävalikko",
+    "darkModeAria": "Tumma tila",
+    "switchToLight": "Vaihda vaaleaan tilaan",
+    "switchToDark": "Vaihda tummaan tilaan",
+    "githubAria": "Asura GitHubissa",
+    "languageAria": "Kieli",
+    "languageMenuAria": "Valitse kieli",
+    "languageSearch": "Hae kieltä",
+    "languageNoResults": "Kieliä ei löytynyt",
+    "faqDefaultTitle": "Usein kysyttyä",
+    "useCaseNotFound": "Käyttötapausta ei löytynyt"
+  },
+  "header": {
+    "workspace": "Työtila",
+    "ai": "Tekoäly ja turvallisuus",
+    "security": "Turvallisuus",
+    "useCases": "Käyttötapaukset",
+    "getStarted": "Aloita",
+    "github": "GitHub",
+    "download": "Lataa"
+  },
+  "footer": {
+    "tagline": "Natiivi työpöytätyötila päätteille, palvelimille ja kehittäjätyökaluille.",
+    "useCasesHeading": "Käyttötapaukset",
+    "productHeading": "Tuote",
+    "projectHeading": "Projekti",
+    "workspacePanels": "Työtila ja paneelit",
+    "sessionContinuity": "Istuntojen jatkuvuus",
+    "vpnsIsolation": "VPN:t ja VM-eristys",
+    "aiSafety": "Tekoäly ja turvallisuus",
+    "security": "Turvallisuus",
+    "download": "Lataa",
+    "sourceOnGithub": "Lähdekoodi GitHubissa",
+    "releases": "Julkaisut",
+    "issues": "Ongelmat",
+    "license": "AGPL-3.0-only",
+    "copyright": "© {year} Terion Labs",
+    "builtWith": "Rakennettu natiivisti .NET 10:llä, Avalonialla, libghostty-vt:llä ja Chromiumilla."
+  },
+  "facts": {
+    "archAppleSilicon": "Apple silicon",
+    "fitsMacos": "macOS 13 tai uudempi",
+    "fitsDebian": "Debian, Ubuntu",
+    "fitsFedora": "Fedora, RHEL",
+    "fitsAppImage": "Päivittyy sovelluksessa",
+    "fitsTar": "Mikä tahansa jakelu",
+    "providerOpenAiCompatible": "Mikä tahansa OpenAI-yhteensopiva päätepiste",
+    "fileProviderLocalDisk": "paikallinen levy",
+    "networkRouteTailscale": "Tailscale-poistumissolmu",
+    "networkRouteProxy": "SOCKS5-, HTTP- tai HTTPS-välityspalvelin",
+    "platformShipped": "macOS 13 tai uudempi Apple silicon -arkkitehtuurilla",
+    "platformLinux": "Linux (x64 ja arm64), X11 tai XWayland",
+    "platformUpcoming": "Windows-versio on tulossa"
+  },
+  "downloadButton": {
+    "downloadForOs": "Lataa alustalle {os}",
+    "download": "Lataa",
+    "otherDownloadsAria": "Muut lataukset",
+    "downloadsMenuAria": "Lataukset",
+    "upcomingNote": "{upcoming}."
+  },
+  "downloadSection": {
+    "titleStandalone": "Kaikki lataukset",
+    "titleEmbedded": "Lataa Asura",
+    "lede": "Ilmainen ja avoimen lähdekoodin sovellus (AGPL-3.0-only). Varhainen alfa macOS:lle ja Linuxille. Windows on tulossa.",
+    "macosSubtitle": "Apple silicon · macOS 13 tai uudempi",
+    "downloadZip": "Lataa .zip",
+    "macosNote": "Allekirjoitettu ja notaroitu. Päivittyy sovelluksessa.",
+    "archAria": "Suoritinarkkitehtuuri",
+    "linuxSubtitle": "Allekirjoittamattomat koontiversiot · X11 tai XWayland",
+    "linuxNote": "Vain AppImage päivittyy sovelluksessa. [Asennusopas](linuxInstall)",
+    "releaseNotes": "Julkaisutiedot ja SHA-256-tarkistussummat",
+    "buildFromSource": "Käännä lähdekoodista"
+  },
+  "screenshot": {
+    "enlargeAria": "Suurenna kuvakaappaus: {alt}",
+    "previewAria": "Kuvakaappauksen esikatselu",
+    "zoomOutAria": "Loitonna",
+    "zoomInAria": "Lähennä",
+    "closePreviewAria": "Sulje esikatselu"
+  },
+  "useCaseList": {
+    "titleOthers": "Tutustu muihin käyttötapauksiin.",
+    "titleDefault": "Käytännön ympäristöjä, joihin voit siirtyä tänään.",
+    "lede": "Hallinnoitpa Linux-palvelimia SSH:lla, ajat Kubernetes-klustereita, vaihtelet asiakas-VPN:ien välillä tai kehität full-stack-sovelluksia paikallisesti — katso, miten Asura istuu päivittäiseen työhösi."
+  },
+  "sessionContinuity": {
+    "laptop": "Kannettava",
+    "server": "Palvelin",
+    "reconnecting": "Yhdistetään uudelleen…",
+    "reattached": "Liitetty uudelleen",
+    "connected": "Yhdistetty",
+    "remoteBuild": "Etäkäännös",
+    "complete": "Valmis",
+    "running": "Käynnissä",
+    "captionAttached": "Asura liittyy istuntoon takaisin ja palauttaa väliin jääneen tulosteen.",
+    "captionOffline": "Wi-Fi katkeaa. Käännös jatkaa pyörimistään palvelimella.",
+    "captionStart": "Käynnistä käännös SSH:n yli istuntojen jatkuvuus käytössä.",
+    "replayAria": "Toista SSH-uudelleenyhdistäminen uudelleen",
+    "playAria": "Toista SSH-uudelleenyhdistäminen",
+    "pauseAria": "Keskeytä SSH-uudelleenyhdistäminen",
+    "description": "Käännös pyörii palvelimella tmuxissa, kun kannettavan Wi-Fi katkeaa. Asura yhdistää uudelleen samaan komentotulkkiin ja näyttää valmistuneen käännöksen."
+  },
+  "workflowFilm": {
+    "groupAria": "Animoitu esimerkki full-stack-julkaisusta",
+    "showcaseAria": "Asura-työpöytäsovelluksen esikatselu",
+    "aiAgentTooltip": "Tekoälyagentti",
+    "staging": "Staging",
+    "development": "Kehitys",
+    "bikeCourier": "Pyörälähetti",
+    "bookingNumber": "Tilaus #1042",
+    "bookingFailed": "Tilaus epäonnistui. Yritä uudelleen.",
+    "courierBooked": "Lähetti tilattu",
+    "bookingProgress": "Tilataan…",
+    "tryAgain": "Yritä uudelleen",
+    "bookCourier": "Tilaa lähetti",
+    "loading": "Ladataan…",
+    "ready": "Valmis",
+    "eta": "18 min",
+    "replayAria": "Toista animaatio uudelleen",
+    "playAria": "Toista animaatio",
+    "pauseAria": "Keskeytä animaatio",
+    "positionAria": "Animaation kohta",
+    "positionValueText": "{current} / {total} sekuntia",
+    "description": "Kehittäjä julkaisee version v42 remote-dev-server-palvelimelta Tailnetin yli. Lähetin tilaaminen stagingissa epäonnistuu. Kehittäjä siirtyy Kubernetesiin ja avaa tekoälyagentin työkalupalkista. Agentti löytää lokeista puuttuvan tietokantasarakkeen. Kehittäjä hyväksyy odottavan migraation staging-podin päätteessä. Sovellus pysyy versiossa v42. Uusi yritys onnistuu. PostgreSQL näyttää tilauksen 1042 arvolla zone_id 7.",
+    "captions": [
+      "Julkaise v42 etäkehityspalvelimelta.",
+      "Vaihda SSH-palvelinta ja testaa tilausta stagingissa.",
+      "Tilaus epäonnistui. API palautti virheen 500.",
+      "Pyydä tekoälyagenttia tutkimaan ongelmaa Kubernetesissa.",
+      "Tarkista stagingia odottava migraatio.",
+      "Aja migraatio 042 staging-podissa. Pidä v42 käytössä.",
+      "Yritä samaa tilausta uudelleen stagingissa.",
+      "Tarkista tilaus ja sen vyöhyke PostgreSQL:stä.",
+      "PostgreSQL vahvistaa tilauksen #1042 arvolla zone_id 7."
+    ]
+  },
+  "rolloutPanel": {
+    "staging": "Staging",
+    "cluster": "Klusteri",
+    "nodes": "Solmut",
+    "namespaces": "Nimiavaruudet",
+    "events": "Tapahtumat",
+    "workloads": "Työkuormat",
+    "pods": "Podit",
+    "deployments": "Deploymentit",
+    "replicaSets": "ReplicaSetit",
+    "jobs": "Jobit",
+    "colName": "Nimi",
+    "colReady": "Valmis",
+    "colNode": "Solmu",
+    "colStatus": "Tila",
+    "statusRunning": "Käynnissä",
+    "tabOverview": "Yleiskatsaus",
+    "tabLogs": "Lokit",
+    "tabPorts": "Portit",
+    "tabActions": "Toiminnot",
+    "aiAgent": "Tekoälyagentti",
+    "modeAsk": "Kysy",
+    "prompt": "Tilaukset epäonnistuvat julkaisun jälkeen. Korjaa staging.",
+    "readingLogs": "Luetaan podin lokeja…",
+    "checkedLogs": "Lokit ja migraation tila tarkistettu",
+    "agentSummary": "v42 odottaa saraketta **zone_id**. Migraatio 042 lisää sen tauluun **bookings**. Ajetaanko se stagingissa?",
+    "approvedOnce": "Hyväksytty kerran",
+    "approvalRequired": "Hyväksyntä vaaditaan",
+    "deny": "Hylkää",
+    "approveOnce": "Hyväksy kerran",
+    "migrationApplied": "Migraatio 042 ajettu",
+    "runningMigration": "Ajetaan migraatiota…",
+    "composerPlaceholder": "Kysy Asuralta…"
+  },
+  "panelTour": {
+    "groupAria": "Paneelit",
+    "panels": {
+      "terminal": {
+        "label": "Pääte",
+        "alt": "Neljä päätepaneelia ruudukossa: kaksi SSH-palvelinta, paikallinen komentotulkki ja Docker-säiliö",
+        "text": "Ghosttyn (libghostty-vt) voimalla toimivat natiivit päätteet suoraan Avaloniassa renderöityinä. Tukee Kitty-grafiikkaa, klikattavia linkkejä, semanttisia komentokehotehyppyjä sekä tmux- ja GNU Screen -uudelleenyhdistämisiä SSH:n yli."
+      },
+      "browser": {
+        "label": "Selain",
+        "alt": "Upotettu Chromium-selainpaneeli yhdistettynä production-api-palvelimeen SSH:lla lataamassa osoitetta localhost:3000",
+        "text": "Upotettu Chromium, jossa on DevTools ja WebAuthn. Valitse SSH-yhteys isäntävalitsimesta ja avaa etäpalvelimen localhost-portit tai sisäiset palvelinnimet suoraan tunnelin kautta. Evästeet pysyvät eristettyinä työtilakohtaisesti."
+      },
+      "database": {
+        "label": "Tietokanta",
+        "alt": "Tietokantapaneeli, jossa näkyy PostgreSQL-taulukko, rivin suora muokkaus ja SQL-palkki",
+        "text": "PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, ClickHouse, DuckDB, Oracle, Firebird, CockroachDB ja Amazon Redshift. Selaa tauluja, muokkaa rivejä suoraan ja aja skeematietoista SQL:ää paikallisesti tai SSH-tunneleidesi yli."
+      },
+      "redis": {
+        "label": "Redis",
+        "alt": "Redis-paneeli, jossa on avainpuu ja JSON-arvonäkymä",
+        "text": "Avainselain tyyppitietoisilla näkymillä, haulla, TTL-arvoilla ja pub/sub-seurannalla. JSON-arvot renderöityvät puina merkkijonojen sijaan. Tukee Standalone-, Sentinel- ja Cluster-kokoonpanoja."
+      },
+      "docker": {
+        "label": "Docker",
+        "alt": "Docker-paneeli, joka suoratoistaa ja hakee säiliölokeja",
+        "text": "Säiliöt, levykuvat, taltiot ja verkot paikalliselle daemonille tai etämoottorille. Linuxilla paneeli on vain luku -tilassa. macOS:llä voit myös hallita säiliöitä. Suoratoista ja hae lokeja tai tarkastele säiliön tietoja."
+      },
+      "kubernetes": {
+        "label": "Kubernetes",
+        "alt": "Kubernetes-paneeli, joka listaa podit nimiavaruuksittain CPU- ja muistitietoineen",
+        "text": "Kubeconfig-kontekstisi, nimiavaruudet ja työkuormat reaaliaikaisilla päivityksillä. Pod-lokien suoratoisto, exec-päätteet, porttiohjaukset suoraan selain- tai tietokantapaneeliin, tarkastuksen jälkeen sovellettavat manifestit, Helm-julkaisut ja solmujen tyhjennys."
+      },
+      "git": {
+        "label": "Git",
+        "alt": "Git-paneeli, jossa näkyvät vaiheistetut tiedostot ja diff-näkymä",
+        "text": "macOS:llä voit vaiheistaa yksittäisiä muutoksia, kirjoittaa committeja ja seurata commit-graafia. Haarat, stash, rebase, cherry-pick, bisect, blame, ristiriidat, alimoduulit ja allekirjoitus. Työskentele suoraan Git-arkistossasi."
+      },
+      "files": {
+        "label": "Tiedostot",
+        "alt": "Tiedostopaneeli, joka listaa etäkansion sisällön",
+        "text": "Yksi tiedostopaneeli paikallisille levyille sekä SFTP-, FTP-, S3-, WebDAV- ja SMB-yhteyksille. Esikatselut tekstille, kuville, PDF-tiedostoille, heksadatalle ja paketeille. Siirrot jonoutuvat taustalle ja jatkuvat paneelien siirtämisestä huolimatta."
+      },
+      "monitor": {
+        "label": "Prosessit",
+        "alt": "Prosessipaneeli, jossa näkyy CPU- ja muistinkulutus prosesseittain",
+        "text": "Reaaliaikainen, lajiteltava ja haettava prosessiluettelo CPU-, muisti- ja PID-tietoineen. Osoita se etäpalvelimeen, niin se seuraa prosesseja tavallisen SSH:n yli — ilman agenttia palvelimella."
+      },
+      "stats": {
+        "label": "Tilastot",
+        "alt": "Tilastopaneeli, jossa on kaaviot CPU:sta, prosessimuistista ja verkkoliikenteestä",
+        "text": "Kaaviot suorittimesta, prosessimuistista sekä saapuvasta ja lähtevästä verkkoliikenteestä valitsemallesi paikalliselle tai etäkoneelle. Palvelimelle ei asenneta mitään."
+      }
+    }
+  },
+  "home": {
+    "metaTitle": "Päätteet, palvelimet ja kehittäjätyökalut yhdessä natiivissa sovelluksessa",
+    "metaDescription": "Nopea, natiivi työpöytätyötila, jossa yhdistyvät Ghostty-päätteet, SSH-reititetty selain, automaattinen tmux/Screen-jatkuvuus, SQL- ja Redis-asiakkaat, Docker, Kubernetes, työtilakohtaiset VPN:t ja valinnainen tekoälyagentti. Palvelimille ei asenneta mitään.",
+    "heroHeadline1": "Päätteet, palvelimet ja data",
+    "heroHeadline2": "yhdessä natiivissa ikkunassa.",
+    "heroLede": "Ghostty-päätteet automaattisella uudelleenyhdistämisellä, SSH-reititetty selain, SQL- ja Redis-asiakkaat, Docker, Kubernetes, työtilakohtaiset VPN:t ja valinnainen tekoälyagentti — natiivisti rakennettuna ilman palvelinpuolen asennuksia.",
+    "seeAllPanels": "Katso kaikki 10 paneelia",
+    "availOpenSource": "Avoin lähdekoodi (AGPL-3.0)",
+    "availEarlyAlpha": "Varhainen alfa",
+    "availMacos": "macOS",
+    "availAppleSilicon": " (Apple silicon)",
+    "availAndLinux": " ja Linux",
+    "availNoElectron": "Ei Electronia",
+    "whyTitle": "Yksi sovellus kuuden työkalun ja hauraan VPN:n tilalle.",
+    "whyLede": "Etäpalvelimilla työskentely vaatii yleensä päätteen, käsin tehtyjen porttiohjausten, tietokantakäyttöliittymän, SFTP-asiakkaan, klusterin hallintanäkymän ja koko järjestelmän VPN:n yhdistelemistä. Asura kytkee ne yhteen alusta alkaen.",
+    "advantages": [
+      {
+        "title": "Jokainen työkalu toimii tavallisen SSH:n yli",
+        "text": "Jokaisessa Asuran paneelissa on isäntävalitsin. Vaihda pääte, selain, tietokanta, Docker, tiedostot tai prosessiseuranta Paikallisesta SSH-yhteyteen, niin se toimii saman istunnon yli. Palvelimille ei tarvitse asentaa mitään."
+      },
+      {
+        "title": "Selaa etäpalvelimen localhostia ilman ssh -L -komentoa",
+        "text": "Kun kehityspalvelin tai sisäinen hallintapaneeli kuuntelee etäkoneella osoitteessa localhost:3000, osoita Asuran upotettu Chromium-paneeli kyseiseen SSH-palvelimeen ja kirjoita osoite. Liikenne ja DNS ratkaistaan palvelimella."
+      },
+      {
+        "title": "Istunnot selviävät lepotilasta, Wi-Fi-katkoksista ja uudelleenkäynnistyksistä",
+        "text": "Etäpäätteet pyörivät palvelimelta jo löytyvissä hallituissa tmux- tai GNU Screen -istunnoissa. Sulje kansi, vaihda verkkoa tai käynnistä Asura uudelleen — ajot jatkuvat ja liitetään automaattisesti takaisin selaushistorian säilyessä."
+      },
+      {
+        "title": "Omat VPN:t ja virtuaalikoneet kullekin työtilalle",
+        "text": "Aseta yksi työtila WireGuardiin ja toinen Tailscaleen tai Cisco AnyConnectiin samanaikaisesti — koskematta koneesi reititystaulukkoon. Voit myös ajaa työtilan omassa pysyvässä Linux-virtuaalikoneessaan."
+      }
+    ],
+    "engineeringStrip": "Rakennettu natiivisti: **.NET 10**, **Avalonia**, **libghostty-vt** ja **Chromium** — ei Electronia, ei Node.js-sivuvaunua, ei telemetriaa, [salattu paikallinen tallennus](security), **AGPL-3.0-only**.",
+    "panelsTitle": "Kymmenen natiivia työkalua. Yksi isäntävalitsin.",
+    "panelsLede": "Telakoi, jaa ja tallenna mikä tahansa asettelu näkymäksi, jonka voit avata yhdellä klikkauksella. Osoita mikä tahansa paneeli paikalliseen koneeseen tai SSH-palvelimeen.",
+    "panelsMore": "Koko teknologiapino ja alustatuki",
+    "continuityTitle": "Sulje kansi.",
+    "continuityEmphasis": "Käännös jatkaa pyörimistään.",
+    "continuityLede": "Etäpäätteet pysyvät elossa palvelimellasi jo olevassa `tmux`- tai GNU Screen -ohjelmassa — Wi-Fi voi katketa, verkko vaihtua tai Asura käynnistyä uudelleen, ja jatkat suoraan siitä mihin jäit.",
+    "continuityPoints": [
+      {
+        "lead": "Automaattinen SSH-uudelleenyhdistäminen:",
+        "body": "Hallitut `asura-*`-istunnot pysyvät erillään muista tmux- tai Screen-istunnoistasi ja palaavat siististi tavalliseen SSH:hon, jos kumpaakaan ei ole asennettu."
+      },
+      {
+        "lead": "Tallennetut näkymät ja istuntojen palautus:",
+        "body": "Avaa koko pääte-, selain-, SQL- ja lokiasettelu yhdellä klikkauksella. Suljetut välilehdet voi avata uudelleen, ja kaatumisen jälkeinen palautus tuo työtilasi takaisin."
+      }
+    ],
+    "continuityMore": "Katso SSH- ja jatkuvuusesimerkit",
+    "networkingTitle": "Kaksi VPN:ää. Yksi kannettava.",
+    "networkingEmphasis": "Nolla ristiriitaa.",
+    "networkingLede": "Pidä työ-, oma, staging- ja asiakasympäristöt auki samanaikaisesti — jokaisessa omat välilehdet, salatut selainevästeet ja käyttäjätilan verkkoreitti.",
+    "networkingPoints": [
+      {
+        "lead": "Työtilakohtaiset VPN:t:",
+        "body": "Määritä WireGuard, OpenVPN, Cisco AnyConnect, Tailscale-poistumissolmu tai SOCKS5/HTTP-välityspalvelin työtilakohtaisesti. Koneesi reititystaulukko ja muut sovellukset pysyvät koskemattomina."
+      },
+      {
+        "lead": "Sisäänrakennettu katkaisukytkin:",
+        "body": "Jos tunneli katkeaa, reititetty työtilaliikenne pysähtyy sen sijaan, että se vuotaisi huomaamatta suoralle yhteydellesi."
+      },
+      {
+        "lead": "Valinnainen Linux-VM-eristys:",
+        "body": "Aja työtila omassa pysyvässä Linux-virtuaalikoneessaan macOS:llä. Vain liittämäsi isäntäkansiot näkyvät sen sisällä."
+      }
+    ],
+    "networkingMore": "Katso moniasiakas-VPN- ja VM-esimerkit",
+    "isolationTabsAria": "Työtilan eristysnäkymät",
+    "isolationTabNetwork": "Työtilakohtaiset VPN:t",
+    "isolationTabVm": "Eristetty Linux-VM",
+    "isolationShots": {
+      "network": {
+        "alt": "Field-työtilan verkkoasetukset, jossa on valittuna Corporate AnyConnect, katkaisukytkin päällä ja vain työtilaa koskeva VPN-reitti",
+        "caption": "Field käyttää Corporate AnyConnect -yhteyttä. Jos tunneli katkeaa, katkaisukytkin estää reititetyn liikenteen tässä työtilassa."
+      },
+      "vm": {
+        "alt": "Asuran työtilan muokkausnäkymä, jossa näkyy Eristä työtila -kytkin, ubuntu:24.04-levykuva ja erikseen liitetyt isäntäkansiot",
+        "caption": "Eristetty työtila saa oman ytimensä, tiedostojärjestelmänsä ja verkkonimiavaruutensa."
+      }
+    },
+    "agentTitle": "Agentti työkalujesi sisällä.",
+    "agentEmphasis": "Ei koskaan selkäsi takana.",
+    "agentLede": "Toisin kuin vain paikallisia tiedostoja näkevät editorien sivupalkit, Asuran sisäänrakennettu agentti toimii suoraan jo avaamissasi päätteissä, SSH-reititetyissä selaimissa, tietokannoissa ja klustereissa — tiukkojen käyttöoikeusporttien takana.",
+    "agentShotAlt": "Asuran Kubernetes-paneeli ja tekoälyagentti, joka ehdottaa deploymentin skaalausta 2:sta 3 replikaan Hylkää- ja Hyväksy kerran -painikkeineen",
+    "agentShotCaption": "Oikea hyväksyntäkortti Kysy-tilassa: tarkka kohde ja diff odottavat klikkaustasi, ja salaisuudet pysyvät oletuksena piilossa mallilta.",
+    "agentRows": [
+      {
+        "title": "Nolla jalanjälkeä etäpalvelimilla",
+        "body": "Agentti pyörii paikallisesti Asuran sisällä ja toimii tavallisen SSH:n yli. Se lähettää oikeita näppäinpainalluksia — joten se hallitsee interaktiiviset kehotteet, `vim`-editorin ja TUI-ohjelmat — ja tutkii yksityisiä verkkosivuja SSH-reititetyn selaimesi kautta."
+      },
+      {
+        "title": "Kysyy ennen tilan muuttamista",
+        "body": "Komennot, tiedostomuokkaukset, SQL-kirjoitukset ja Kubernetes-muutokset odottavat hyväksyntääsi Kysy-tilassa. Kubernetes- ja työpöytätoiminnot ovat oletuksena pois päältä. Paina mitä tahansa näppäintä päätteessä ottaaksesi syötteen hallinnan heti takaisin."
+      },
+      {
+        "title": "Omat avaimesi, oma mallisi — tai pois päältä",
+        "body": "Agentti käyttää istuntokahvoja tallennettuihin yhteyksiisi. Tuo Anthropic, OpenAI, Ollama, OpenRouter tai GitHub Copilot, yhdistä ulkoisia agentteja paikallisen MCP:n kautta tai jätä tekoäly pois päältä."
+      }
+    ],
+    "agentMore": "Näin käyttöoikeudet, salaisuudet ja MCP toimivat",
+    "securityTitle": "Turvallisuutta pidemmälle",
+    "securityEmphasis": "kuin SSH-tunneli.",
+    "securityLede": "SSH salaa liikenteen palvelimellesi. Asura suojaa myös sen, mikä jää kannettavallesi.",
+    "securityPoints": [
+      {
+        "lead": "Salaus levossa.",
+        "body": "Uudet profiilit salaavat yhteysasetukset, välimuistissa olevat tiedostoesikatselut ja tallennetut selainistunnot oletuksena."
+      },
+      {
+        "lead": "Tunnistetiedot holvissa.",
+        "body": "Asura pitää salasanat ja avaimet erillään yhteysasetuksista ja kirjaa jokaisen tallennetun salaisuuden käytön lokiin."
+      },
+      {
+        "lead": "Lukitse poistuessasi koneelta.",
+        "body": "Aseta käynnistys-PIN suojaamaan salausavaimet ja valitse, kuinka kauan Asura voi olla käyttämättömänä ennen lukittumista."
+      }
+    ],
+    "securityMore": "Näin Asura suojaa tietosi",
+    "securityShotAlt": "Asuran Turvallisuus ja salaisuudet -asetukset, jossa sovellussalaus on käytössä ja viiden minuutin käyttämättömyyslukitus päällä",
+    "securityShotCaption": "Istuntohistoria on oletuksena pois päältä. Ota se käyttöön, jos haluat muistaa nimet ja sijainnit. Komennot, päätteen tulosteet ja tunnistetiedot jäävät historian ulkopuolelle.",
+    "faqTitle": "Yleisimmät kysymykset",
+    "faqs": [
+      {
+        "q": "Pitääkö palvelimilleni asentaa jotain?",
+        "a": "Ei. Kaikki etätoiminnot kulkevat tavallisen SSH:n ja SFTP:n yli. Istuntojen jatkuvuus käyttää palvelimella jo olevaa tmuxia tai GNU Screeniä, prosessi- ja resurssiseuranta lukee tiedot tavallisilla SSH-komennoilla, ja agentti ohjaa normaalia PTY:tä. Ei daemonia, ei sivuvaunua, ei uusia avoimia portteja."
+      },
+      {
+        "q": "Miten istuntojen jatkuvuus toimii, kun Wi-Fi katkeaa?",
+        "a": "Kun jatkuvuus on käytössä palvelimella, Asura liittää etäkomentotulkit hallittuihin asura-*-istuntoihin palvelimen tmuxissa tai GNU Screenissä. Jos kannettavasi menee lepotilaan, vaihtaa verkkoa tai käynnistyy uudelleen, etäprosessi jatkaa käynnissä ja liittyy takaisin vierityshistorian säilyessä. Jos kumpaakaan ei ole saatavilla, Asura palaa siististi tavalliseen SSH-istuntoon."
+      },
+      {
+        "q": "Miksi käyttää Asuraa yhdistelmän Ghostty + Chrome + TablePlus + Lens + Claude Code sijaan?",
+        "a": "Sinun ei tarvitse koota ympäristöäsi uudelleen joka kerta yhdistäessäsi palvelimeen tai vaihtaessasi asiakasta. Yksi SSH-yhteys ruokkii päätettä, yksityistä selainta, tietokanta-asiakasta, tiedostoja ja prosessiseurantaa yhdessä; tallennetut näkymät avaavat koko kokonaisuuden yhdellä klikkauksella; ja työtilakohtaiset VPN:t pitävät asiakasverkot ja evästeet täysin erillään."
+      },
+      {
+        "q": "Voinko käyttää Asuraa ilman tekoälyä?",
+        "a": "Kyllä. Jokainen paneeli — päätteet, SSH-reititetty selain, 11 tietokantamoottoria, Redis, Docker, Kubernetes, Git, tiedostot, seuranta, istuntojen jatkuvuus ja työtilakohtaiset VPN:t — toimii täysin ilman minkään tekoälypalveluntarjoajan määrittämistä."
+      },
+      {
+        "q": "Mitkä alustat ovat tuettuina tällä hetkellä?",
+        "a": "Asura on varhaisessa alfassa, ja saatavilla on allekirjoitetut ja notaroidut koontiversiot alustalle {shipped} sekä allekirjoittamattomat koontiversiot (.deb, .rpm, AppImage, .tar.gz) alustalle {linux}. Linuxin Docker-paneeli on vain luku -tilassa, ja Git-paneeli sekä eristetyt työtilat ovat toistaiseksi macOS:llä. {upcoming}."
+      }
+    ]
+  },
+  "workspace": {
+    "metaTitle": "Työtila, paneelit, jatkuvuus ja eristys",
+    "metaDescription": "Tutustu Asuran 10 natiiviin paneeliin, automaattiseen tmux/Screen-jatkuvuuteen, tallennettuihin työtila-asetteluihin, työtilakohtaisiin VPN:iin, pysyvään Linux-VM-eristykseen, lepotilan salaukseen sekä tuettuihin tietokantoihin ja protokolliin.",
+    "heroHeadline": "Yksi työtila",
+    "heroEmphasis": "jokaiselle projektille.",
+    "heroLede": "Tallenna paneeliasettelu, SSH-istunnot, selainprofiili ja verkkoreitti yhteen. Avaa ne uudelleen aina, kun vaihdat projektia.",
+    "heroCta": "Tutustu kaikkiin 10 paneeliin",
+    "topicsAria": "Työtilan aiheet",
+    "topics": {
+      "panels": "Natiivit paneelit",
+      "continuity": "Jatkuvuus",
+      "isolation": "Eristys",
+      "security": "Paikalliset tiedot",
+      "stack": "Yhteensopivuus"
+    },
+    "panelsTitle": "Kymmenen natiivia työkalua yhdessä ikkunassa.",
+    "panelsLede": "Valitse paneeli nähdäksesi sen toiminnassa. Klikkaa mitä tahansa kuvakaappausta tarkempaa näkymää varten.",
+    "continuityTitle": "Sulje kansi. Käännös jatkaa pyörimistään.",
+    "continuityLede": "Pidä etäajot käynnissä, kun vaihdat Wi-Fi-verkkoa, laitat kannettavan lepotilaan tai käynnistät Asuran uudelleen.",
+    "continuityRows": [
+      {
+        "title": "Hallittu tmux ja GNU Screen palvelimella",
+        "body": "Ota istuntojen jatkuvuus käyttöön SSH-palvelimella, niin Asura ajaa etäpäätteet palvelimella jo olevissa hallituissa `asura-*`-istunnoissa (tmux tai Screen). Yhdistä myöhemmin uudelleen, ja käynnissä olevat prosessit sekä vierityshistoria palaavat automaattisesti — ilman palvelindaemonia, ja siistillä paluulla tavalliseen SSH:hon, jos kumpaakaan ei löydy."
+      },
+      {
+        "title": "Tallennetut näkymät, palautus käynnistettäessä ja kaatumispalautus",
+        "body": "Jaa päätteet, selaimet, SQL-asiakkaat ja lokit nimetyiksi näkymiksi ja avaa koko ympäristö yhdellä klikkauksella. Avoimet istunnot palautuvat käynnistyksessä, suljetut välilehdet voi avata uudelleen ja kaatumispalautus tuo työtilasi takaisin."
+      },
+      {
+        "title": "Komentovalikoima ja globaali Pikapääte",
+        "body": "Hyppää mihin tahansa paneeliin, SSH-palvelimeen, tallennettuun näkymään tai viimeisimpään istuntoon näppäimistöltä tai pudota Pikapääte minkä tahansa ikkunan päälle globaalilla pikanäppäimellä (macOS ja Linux X11)."
+      },
+      {
+        "title": "Erilliset salatut selainprofiilit",
+        "body": "Jokaisella työtilalla on omat evästeensä ja sivustotietonsa, joten staging, tuotanto ja useat asiakastilit pysyvät kirjautuneina rinnakkain, täysin erillään."
+      }
+    ],
+    "continuityShotAlt": "Asuran Työtilat ja näkymät -asetukset, joissa näkyy nimettyjä työtiloja ja tallennettuja monipaneeliasetteluja",
+    "continuityShotCaption": "Istuntojen palautus käynnistyksessä, värikoodatut työtilat ja tallennetut monipaneelinäkymät.",
+    "isolationTitle": "Mitkä työkalut tarvitsevat yksityisen verkon?",
+    "isolationLede": "Reititä yksittäinen selainpaneeli SSH:n yli, anna koko työtilalle oma VPN tai aja se pysyvässä Linux-virtuaalikoneessa.",
+    "boundaries": [
+      {
+        "title": "Paneelikohtainen SSH-tunneli",
+        "alt": "Upotettu Chromium-selainpaneeli yhdistettynä production-api-palvelimeen SSH:lla lataamassa osoitetta localhost:3000",
+        "text": "Valitse SSH-yhteys Selain-paneelista avataksesi etäpalvelimen localhost-portit tai sisäiset palvelinnimet suoraan. Muut paneelit jatkavat paikallisen verkkosi käyttöä."
+      },
+      {
+        "title": "Työtilakohtainen VPN tai välityspalvelin",
+        "alt": "Field-työtilan verkkoasetukset, jossa on valittuna Corporate AnyConnect, katkaisukytkin päällä ja vain työtilaa koskeva VPN-reitti",
+        "text": "Määritä WireGuard, OpenVPN, Cisco AnyConnect, Tailscale tai välityspalvelin työtilalle. Liikenne kulkee käyttäjätilassa muuttamatta koneen reititystaulukkoa, ja katkaisukytkin turvaa sen."
+      },
+      {
+        "title": "Eristetty pysyvä Linux-VM",
+        "alt": "Työtilan muokkausnäkymä, jossa Eristä työtila on päällä ubuntu:24.04-levykuvalla ja liitetyillä isäntäkansioilla",
+        "text": "Aja työtila omassa pysyvässä Linux-virtuaalikoneessaan macOS:llä. Valitse käynnistettävä OCI-levykuva, kuten ubuntu:24.04, ja liitä vain projektin tarvitsemat kansiot."
+      }
+    ],
+    "securityTitle": "Miten työtilan tiedot tallennetaan?",
+    "securityBody": "Uudet profiilit salaavat asetukset, välimuistissa olevat esikatselut ja tallennetut selainistunnot oletuksena. Tallennetut tunnistetiedot pysyvät holvissasi. Voit myös asettaa käynnistys-PIN-koodin ja valita, kuinka kauan Asura voi olla käyttämättömänä ennen lukittumista.",
+    "securityMore": "Näin Asura suojaa tietosi",
+    "stackTitle": "Tuetut työkalut ja alustat.",
+    "stackDatabasesTitle": "Tietokannat ja välimuistit",
+    "stackDatabasesBody": "{databases} — sekä oma Redis-selain avainhaulla, TTL-tarkastelulla ja pub/sub-tuella.",
+    "stackFilesTitle": "Tiedostoprotokollat",
+    "stackFilesBody": "Selaa, esikatsele ja jonota taustasiirtoja kohteissa: {fileProviders}.",
+    "stackNetworkTitle": "Verkkoreitit",
+    "stackNetworkBody": "Sisäänrakennetut käyttäjätilan moottorit: {networkRoutes}.",
+    "stackPlatformsTitle": "Työpöytäalustat",
+    "stackMacos": "**macOS:** {shipped} (allekirjoitettu ja notaroitu, päivitykset sovelluksessa).",
+    "stackLinux": "**Linux:** {linux} (allekirjoittamaton varhainen alfa; Docker-paneeli on toistaiseksi vain luku -tilassa, ja Git-paneeli sekä eristetyt työtilat ovat toistaiseksi vain macOS:llä).",
+    "stackWindows": "**Windows:** {upcoming}.",
+    "stackDownloadMore": "Lataa omalle alustallesi"
+  },
+  "security": {
+    "metaTitle": "Työtilan turvallisuus ja tietosuoja",
+    "metaDescription": "Lue, miten Asura salaa paikalliset tiedot, käsittelee SSH-tunnistetietoja, erottaa asiakasverkot ja ohjaa sitä, mitä tekoälyagentit näkevät ja lähettävät mallille.",
+    "heroHeadline": "Näin Asura suojaa",
+    "heroEmphasis": "työtilasi.",
+    "heroLede": "Tallenna tunnistetiedot paikalliseen holviin, erota asiakasverkot ja päätä itse, mitä tekoälyagentti saa nähdä ja tehdä.",
+    "heroCta": "Tutki salauskoodia",
+    "topicsAria": "Turvallisuuden aiheet",
+    "topics": {
+      "device": "Paikalliset tiedot",
+      "credentials": "Tunnistetiedot",
+      "isolation": "Asiakaseristys",
+      "vpn": "VPN-katkaisukytkin",
+      "agent": "Tekoälyn pääsy",
+      "data": "Lähtevä data"
+    },
+    "deviceTitle": "Entä jos kadotan kannettavani?",
+    "deviceP1": "Uudet Asura-profiilit salaavat yhteysasetuksesi ja välimuistissa olevat tiedostoesikatselut oletuksena, kunkin omalla satunnaisavaimellaan. Suljettaessa Asura salaa tallennetut selainistunnot, mukaan lukien evästeet, sivustotiedot ja selaushistorian.",
+    "deviceP2": "Jos poistut koneelta Asuran ollessa auki, käyttämättömyyslukitus estää muita pääsemästä istuntoihisi. Aseta käynnistys-PIN ja valitse aikakatkaisu kohdassa **Asetukset → Turvallisuus ja salaisuudet**.",
+    "deviceShotAlt": "Turvallisuus ja salaisuudet -asetukset, jossa salaus on päällä, viiden minuutin käyttämättömyyslukitus ja istuntohistorian säilytysvalinnat",
+    "deviceShotCaption": "Istuntohistoria on oletuksena pois päältä. Tämä esimerkki säilyttää enintään 100 merkintää 30 päivän ajan. Historia tallentaa nimet ja sijainnit, mutta jättää pois komennot, tulosteet ja tunnistetiedot.",
+    "pinSummary": "Miten PIN suojaa avaimiani?",
+    "pinP1": "Järjestelmäholvin kanssa Asura yhdistää PIN-koodisi holvista saatavaan salaisuuteen ja ajaa 600 000 PBKDF2-kierrosta johtaakseen avaimen, joka käärii salausavaimesi. Toistuvat väärät arvaukset kasvattavat viivettä, joka säilyy myös uudelleenkäynnistyksen yli.",
+    "pinP2": "Kun avaimet on sinetöity käynnistyksessä, niiden avaamiseen tarvitaan PIN. Tuetuissa Maceissa Touch ID voi avata sovelluksen käyttämättömyyslukituksen jälkeen.",
+    "pinLink": "Tutki käynnistyssuojausta",
+    "clipboardSummary": "Voivatko pääteohjelmat muuttaa leikepöytääni?",
+    "clipboardP1": "Pääteprofiileissa on erilliset säätimet leikepöydän lukemiselle ja kirjoittamiselle. Aseta leikepöydälle kirjoitus tilaan Kysy, jos haluat tarkistaa ohjelman pyynnön ennen leikepöydän korvaamista.",
+    "clipboardP2": "Liitettäessä Asura korvaa ohjausmerkit, kuten Escapen, välilyönneillä. Rivinvaihdot toimivat yhä, joten tarkista moniriviset komennot ennen liittämistä.",
+    "credentialsTitle": "Minne tunnistetietoni tallennetaan?",
+    "credentialsP1": "Asura tallentaa SSH-salauslauseet, tietokantasalasanat, VPN-tunnistetiedot ja API-avaimet macOS Keychainiin tai Linuxin Secret Service -palveluun. Jos järjestelmäsäilö ei ole käytettävissä, uusi profiili voi käyttää salauslauseella suojattua salattua paikallista holvia.",
+    "credentialsFlowTitle": "Miten tallennettu salasana päätyy OpenSSH:lle",
+    "credentialsFlow": [
+      {
+        "title": "Yhteys",
+        "body": "Profiilissa säilytetään vain viite tallennettuun salasanaan."
+      },
+      {
+        "title": "Kertakäyttölippu",
+        "body": "Tämän yhteyden lippu vanhenee 30 sekunnissa."
+      },
+      {
+        "title": "Holvi",
+        "body": "Asura varmistaa lipun ennen salasanan noutamista."
+      },
+      {
+        "title": "OpenSSH",
+        "body": "Apuohjelma vastaa kehotteeseen viemättä salasanaa komentoriville."
+      }
+    ],
+    "credentialsP2": "Asura kirjaa holvin käytön paikalliseen tarkastuslokiin. Loki käyttää tunnistetiedosta pseudonyymiä eikä koskaan sen arvoa.",
+    "credentialsP3": "**SSH-isäntäavaimet.** Asura pyytää sinua tarkistamaan uuden isäntäavaimen ja kiinnittää luottamasi avaimen. Jos avain muuttuu, varmista sormenjälki palvelimen ylläpitäjältä ennen hyväksymistä.",
+    "credentialsLink": "Lue tunnistetietovälittäjän suunnitteludokumentti",
+    "isolationTitle": "Miten pidän kaksi asiakasta erillään?",
+    "isolationP1": "Anna kummallekin asiakkaalle oma työtila, jossa on oma selainprofiili ja verkkoreitti. Voit pysyä kirjautuneena kahteen samaa osoitetta käyttävään hallintapaneeliin eri evästeillä, vaikka molemmat asiakkaat käyttäisivät samaa yksityistä IP-avaruutta. Kertakirjautumisia varten yksityinen selainprofiili hävitetään, kun sen paneeli suljetaan.",
+    "isolationP2": "Projekteille, jotka tarvitsevat oman tiedostojärjestelmän ja ytimen, aja työtila pysyvässä Linux-virtuaalikoneessa macOS:llä. Valitse, mitkä isäntäkansiot liitetään. Liitetty kansio on jaettu vieraskoneelle, joten liitä vain projektin tarvitsema sisältö.",
+    "isolationShotAlt": "Työtilan muokkausnäkymä, jossa Linux-eristys on käytössä, OCI-levykuvavalitsin ja isäntäkansioiden liitokset",
+    "isolationLink": "Tutustu asiakastyötilojen kokoonpanoihin",
+    "vpnTitle": "Mitä tapahtuu, jos VPN katkeaa?",
+    "vpnP1": "Kun katkaisukytkin on käytössä, Asura estää työtilan reittiä käyttävän liikenteen, kunnes yhteys palautuu. Muut työtilat voivat jatkaa omien reittiensä käyttöä.",
+    "vpnRegularTerm": "Tavallinen työtila",
+    "vpnRegularDesc": "Katkaisukytkin kattaa reititetyn liikenteen. Välityspalvelinasetukset ohittava ohjelma voi silti yhdistää tietokoneesi verkon kautta.",
+    "vpnIsolatedTerm": "Eristetty työtila",
+    "vpnIsolatedDesc": "Virtuaalikone pakottaa katkaisukytkimen verkkorajalla. Käytä tätä, kun jokaisen vierasprosessin liikenteen on pysähdyttävä tunnelin katketessa.",
+    "vpnLink": "Lue eristyksen suunnitteludokumentti",
+    "agentTitle": "Mitä tekoälyagentti voi nähdä ja tehdä?",
+    "agentP1": "Tekoäly on valinnainen. Jos otat sen käyttöön, määritä käyttöoikeudet kullekin toiminnolle työtilassa. Kysy-tilassa tarkistat ehdotetun toiminnon ja sen kohteen ennen kuin valitset Hyväksy kerran tai Hylkää. Päätteeseen kirjoittaminen ottaa hallinnan heti takaisin agentilta.",
+    "agentShotAlt": "Tekoälyagentti pyytää lupaa avata osoitteen fleet.example.dev selaimessa Hylkää- ja Hyväksy kerran -painikkeineen",
+    "agentShotCaption": "Pyynnön hyväksyminen sallii yhden siirtymisen näytettyyn osoitteeseen.",
+    "agentP2": "Asura antaa agentille istuntokahvan luovuttamatta tallennettua salasanaa. Chattiin liitetyt tunnistetut salaisuudet peitetään oletuksena. Tarkista jaetut päätetulosteet erikseen, sillä komennot voivat tulostaa arkaluontoisia arvoja.",
+    "agentPermissionsLink": "Vertaa käyttöoikeustiloja",
+    "agentThreatModelLink": "Lue agentin uhkamalli",
+    "dataTitle": "Mikä lähtee koneeltani?",
+    "dataLede": "Asura ei vaadi pilvitiliä eikä lähetä käyttötelemetriaa.",
+    "dataItems": [
+      {
+        "term": "Palvelimet ja palvelut",
+        "desc": "Komennot, kyselyt ja tiedostonsiirrot kulkevat valitsemillesi palvelimille kunkin paneelin yhteyden ja verkkoreitin kautta."
+      },
+      {
+        "term": "Tekoälypalveluntarjoajat",
+        "desc": "Viestit ja jaettu konteksti, mukaan lukien päätetulosteet ja tutkitut sivut, lähetetään valitsemallesi mallipalveluntarjoajalle. Valitse paikallisesti ajettava malli pitääksesi päättelyn omalla koneellasi."
+      },
+      {
+        "term": "Ulkoiset työkalut",
+        "desc": "Asuran paikallinen MCP-palvelin on oletuksena pois päältä. Jos otat sen käyttöön, yhdistetyt asiakkaat voivat pyytää työkaluja työtilasi käyttöoikeuksien puitteissa ja saada niiden tulokset. Kukin asiakas päättää itse, mitä se lähettää eteenpäin."
+      },
+      {
+        "term": "Päivitystarkistukset",
+        "desc": "Sovelluksessa päivittyvät koontiversiot tarkistavat uudet julkaisut GitHubista. [Tutki päivityskoodia](updateCode)."
+      }
+    ],
+    "finishTitle": "Kokeile Asuraa",
+    "finishCta": "Lataa macOS:lle tai Linuxille"
+  },
+  "ai": {
+    "metaTitle": "Tekoälyagentti, käyttöoikeudet ja tietosuoja",
+    "metaDescription": "Lue, miten Asuran valinnainen sisäänrakennettu tekoälyagentti toimii päätteissäsi, SSH-reititetyssä selaimessa, tietokannoissa ja Kubernetes-klustereissa selkein hyväksynnöin, välittömällä näppäimistöhaltuunotolla ja tunnistetietoholvilla.",
+    "heroHeadline": "Tekoäly työkaluissasi,",
+    "heroEmphasis": "sinun ehdoillasi.",
+    "heroLede": "Anna valinnaisen agentin työskennellä päätteissäsi, selaimissasi, tietokannoissasi ja klustereissasi. Valitse oma palveluntarjoajasi tai aja paikallista mallia Ollamalla.",
+    "heroCta": "Vertaa käyttöoikeuksia",
+    "topicsAria": "Tekoälyn aiheet",
+    "topics": {
+      "agent": "Agentin hallinta",
+      "permissions": "Käyttöoikeudet",
+      "data": "Tiedonjako"
+    },
+    "agentTitle": "Miten agentti toimii?",
+    "agentLede": "Agentti pyörii paikallisesti Asuran sisällä ja toimii jo avaamissasi istunnoissa. Palvelimillesi ei tarvitse asentaa mitään.",
+    "agentShotAlt": "Asura pyytää nimenomaista hyväksyntää deployment/api-kohteen skaalaamiseen 2:sta 3 replikaan, mukana Hylkää- ja Hyväksy kerran -painikkeet sekä salaisuuksien peitto päällä",
+    "agentShotCaption": "Kysy-tilan hyväksyntä Kubernetes-muutokselle: tarkka klusteri, nimiavaruus ja diff näytetään ennen ajoa, ja salaisuuksien peitto on aktiivinen oikeassa alakulmassa.",
+    "agentRows": [
+      {
+        "title": "Ohjaa oikeita päätteitä ja SSH-reititettyjä selaimia",
+        "body": "Lähettää oikeita näppäinpainalluksia olemassa olevaan SSH-istuntoosi — halliten interaktiiviset kehotteet, `vim`-editorin ja TUI-ohjelmat — ja tutkii SSH-tunneloituja verkkosivuja semanttisten saavutettavuustilannekuvien avulla arvattujen koordinaattien sijaan."
+      },
+      {
+        "title": "Tyypitetyt hyväksynnät tarkoilla kohteilla",
+        "body": "Kysy-tilassa jokainen tilaa muuttava toiminto näyttää tarkan resurssin, komennon tai muutosten esikatselun. Hyväksy kerran tai hylkää yhdellä klikkauksella."
+      },
+      {
+        "title": "Välitön haltuunotto näppäimistöllä",
+        "body": "Paina mitä tahansa näppäintä agentin ohjaamassa päätteessä, niin sen syöttöoikeus peruutetaan välittömästi. Sinun ei koskaan tarvitse taistella agentin kanssa komentotulkin hallinnasta."
+      },
+      {
+        "title": "Tallennetut tunnistetiedot pysyvät holvissa",
+        "body": "Agentti käyttää istuntokahvoja tallennettuihin yhteyksiin. Asura noutaa tunnistetiedot holvista yhdistettäessä ja peittää oletuksena chattiin liitetyt tunnistetut salaisuudet."
+      }
+    ],
+    "permissionsTitle": "Mitä agentti saa tehdä itsenäisesti?",
+    "permissionsLede": "Aseta käyttöoikeustaso kullekin toiminnolle jokaisessa työtilassa.",
+    "permissions": [
+      {
+        "level": "Pois",
+        "badge": "Pois käytöstä",
+        "text": "Toiminto on täysin agentin ulottumattomissa. Kubernetes ja työpöytäsovellusten automatisointi ovat oletuksena Pois."
+      },
+      {
+        "level": "Kysy",
+        "badge": "Oletus muutoksille",
+        "text": "Jokainen ehdotettu komento, tiedostomuokkaus, SQL-kirjoitus tai klusterimuutos pysähtyy ja näyttää tarkan kohteensa, kunnes klikkaat Hyväksy kerran tai Hylkää."
+      },
+      {
+        "level": "Automaattinen",
+        "badge": "Rutiini ja vain luku",
+        "text": "Sallii kelpoiset havainnot ja rutiinitoiminnot kysymättä joka kerta. Klikkaukset ja näppäinpainallukset muissa työpöytäsovelluksissa vaativat silti hyväksynnän."
+      },
+      {
+        "level": "Täysi käyttöoikeus",
+        "badge": "Aikarajattu",
+        "text": "Myöntää nimenomaisesti laajemman itsenäisyyden valitsemaksesi määräajaksi nykyisessä työtilassa."
+      }
+    ],
+    "dataTitle": "Minne tietosi menevät?",
+    "dataLede": "Sinä päätät, mikä malli tai ulkoinen työkalu näkee työtilan kontekstin. Asuralla ei ole pilvipohjaista tekoälyvälityspalvelinta eikä käyttötelemetriaa.",
+    "dataLocalTitle": "Pysyy tietokoneellasi",
+    "dataLocalBody": "Agentti pyörii työpöytäsovelluksen sisällä. Asura tallentaa tunnistetiedot [tunnistetietoholviisi](credentials). Päätteeseen tulostuneet salaisuudet voivat silti näkyä tulosteessa, jonka jaat mallille.",
+    "dataModelTitle": "Lähetetään vain valitsemallesi mallille",
+    "dataModelBody": "Viestit, valitut päätetulosteet ja tutkitun sivun sisältö kulkevat suoraan koneeltasi määrittämällesi palveluntarjoajalle — tai pysyvät 100 % paikallisina Ollaman avulla.",
+    "dataSupportedNow": "**Tuettu nyt:** {providers}.",
+    "dataComingSoon": "Tulossa pian: {providersComingSoon}.",
+    "dataMcpTitle": "Ulkoiset agentit paikallisen MCP:n kautta",
+    "dataMcpBody": "Käytätkö mieluummin Claude Codea, Codexia tai muuta MCP-asiakasta? Ota käyttöön Asuran valinnainen paikallinen MCP-palvelin (oletuksena pois päältä). Ulkoiset työkalut kulkevat täsmälleen samojen työtilan käyttöoikeuksien, hyväksyntäkyselyjen ja tarkastuslokin läpi.",
+    "dataMcpLink": "Lue MCP-käyttöönotto-opas"
+  },
+  "start": {
+    "metaTitle": "Lataa ja aloita",
+    "metaDescription": "Lataa Asura macOS:lle (Apple silicon) tai Linuxille (.deb, .rpm, AppImage, .tar.gz), asenna sekunneissa ja kokeile ensimmäistä SSH-reititettyä työtilaasi.",
+    "heroHeadline": "Hanki Asura alustoille",
+    "heroEmphasis": "macOS ja Linux.",
+    "heroLede": "Ilmainen ja avoimen lähdekoodin sovellus AGPL-3.0-only-lisenssillä. Varhainen alfa toimii Apple siliconilla ja Linuxilla. Windows on tulossa.",
+    "heroCta": "Asennusopas",
+    "installTitle": "Käyttövalmis minuutissa.",
+    "installLede": "macOS:llä pura paketti ja vedä Asura Ohjelmat-kansioon (allekirjoitettu ja notaroitu, päivitykset sovelluksessa). Linuxilla kopioi pakettikomento alta.",
+    "installMore": "Kaikki Linux- ja hiekkalaatikkohuomiot",
+    "installTabsAria": "Linux-pakettimuoto",
+    "installTabs": {
+      "deb": {
+        "label": "Debian / Ubuntu (.deb)",
+        "note": "Asentaa hakemistoon /opt/asura, lisää asura-komennon PATH-muuttujaan ja määrittää Chromiumin hiekkalaatikkoapuohjelman. Korvaa linux-x64 arvolla linux-arm64 ARM-koneilla."
+      },
+      "rpm": {
+        "label": "Fedora / RHEL (.rpm)",
+        "note": "Asentaa hakemistoon /opt/asura, lisää asura-komennon PATH-muuttujaan ja määrittää tarvittavat kirjastot. Korvaa linux-x64 arvolla linux-arm64 ARM-koneilla."
+      },
+      "appimage": {
+        "label": "AppImage (päivitykset sovelluksessa)",
+        "note": "Päivittää itsensä suoraan paikallaan. Vaatii FUSE:n (fuse3) ja avatun työpöydän avainnipun. Käytä tiedostoa Asura-aarch64.AppImage ARM-koneilla."
+      }
+    },
+    "firstSessionTitle": "Kokeile etäpalvelimen localhostia SSH:n yli.",
+    "firstSessionLede": "Nopein tapa huomata, miksi Asura tuntuu erilaiselta — tekoälyn API-avainta ei tarvita.",
+    "firstSessionSteps": [
+      {
+        "title": "01   Yhdistä SSH-pääte",
+        "body": "Luo uusi SSH-yhteys olemassa olevalla avaimellasi, SSH-agentilla tai salasanalla ja avaa päätepaneeli kyseiselle palvelimelle."
+      },
+      {
+        "title": "02   Osoita Selain-paneeli samaan palvelimeen",
+        "body": "Jaa Selain-paneeli päätteen viereen, vaihda sen isäntävalitsin arvosta `Paikallinen` SSH-yhteyteesi ja avaa etäpalvelimella kuunteleva palvelu (esimerkiksi `http://localhost:3000`)."
+      },
+      {
+        "title": "03   Tallenna asettelu näkymäksi",
+        "body": "Lisää Tietokanta-, Docker- tai Prosessit-paneeli samaan palvelimeen osoitettuna ja tallenna näkymä, jotta koko ympäristö avautuu ensi kerralla yhdellä klikkauksella."
+      }
+    ],
+    "firstSessionMore": "Tutustu kaikkiin paneeleihin ja työtilaominaisuuksiin",
+    "faqTitle": "Asennuksen ja alustojen UKK",
+    "faqs": [
+      {
+        "q": "SSH-päätteeni yhdistää, mutta Selain-paneeli ei tavoita palvelimen localhostia.",
+        "a": "Tarkista, että Selain-paneelin isäntävalitsimeen on valittu SSH-yhteytesi (ei Paikallinen), että palvelusi kuuntelee kyseisessä portissa ja että SSH-palvelin sallii TCP-edelleenlähetyksen (AllowTcpForwarding yes)."
+      },
+      {
+        "q": "Mikä Linux-paketti minun kannattaa valita?",
+        "a": "Valitse .deb Debianille/Ubuntulle ja .rpm Fedoralle/RHEL:lle — molemmat määrittävät Chromiumin hiekkalaatikkoapuohjelman automaattisesti (tarvitaan Ubuntu 24.04+ -versioissa, joissa etuoikeudettomat käyttäjänimiavaruudet on rajoitettu). Valitse AppImage, jos haluat päivitykset sovelluksessa, tai .tar.gz-arkisto muille jakeluille."
+      },
+      {
+        "q": "Mitkä ovat macOS:n ja Linuxin nykyiset alustaerot?",
+        "a": "Asura alustalle {shipped} sisältää Git-paneelin, eristetyt työtilat, allekirjoitetut koontiversiot ja päivitykset sovelluksessa. Varhaiset koontiversiot alustalle {linux} ovat allekirjoittamattomia ja sisältävät vain luku -tilassa olevan Docker-paneelin. {upcoming}."
+      },
+      {
+        "q": "Voinko käyttää Asuraa täysin paikallisesti ilman etäpalvelimia tai tekoälyä?",
+        "a": "Kyllä. Avaa paikallisia Ghostty-päätteitä, osoita Selain paikalliseen kehityspalvelimeesi, selaa paikallisia SQLite-, PostgreSQL- ja Docker-instansseja ja tallenna monipaneeliasetteluja — täysin ilman tekoälymäärityksiä."
+      }
+    ],
+    "onwardBuild": "Käännä lähdekoodista GitHubissa",
+    "onwardAi": "Lue, miten tekoäly ja käyttöoikeudet toimivat →"
+  },
+  "useCasePage": {
+    "exploreAllPanels": "Tutustu kaikkiin 10 paneeliin",
+    "overviewTopic": "Yleiskatsaus",
+    "tableBefore": "Ennen",
+    "tableAfter": "Asuralla",
+    "faqTitle": "{label} – UKK"
+  },
+  "useCases": {
+    "remote-servers": {
+      "label": "SSH ja etäpalvelimet",
+      "audience": "Backend- ja järjestelmäkehittäjät",
+      "summary": "Avaa etäpalvelimen localhost selainpaneelissa, selaa tiedostoja SFTP:llä, seuraa prosesseja ja pidä käännökset käynnissä Wi-Fi-katkosten yli — asentamatta mitään palvelimelle.",
+      "pageTitle": "Asura SSH:lle ja Linux-etäpalvelimille",
+      "description": "Hallitse Linux-etäpalvelimia yhdestä natiivista työpöytäikkunasta: Ghostty-SSH-päätteet, SSH-reititetty selain etä-localhostille, SFTP-tiedostot, reaaliaikaiset prosessitilastot ja automaattinen tmux/Screen-jatkuvuus ilman palvelinagentteja.",
+      "hero": {
+        "headline": "Yksi SSH-palvelin.",
+        "emphasis": "Kaikki työkalusi.",
+        "lede": "Selaa etäpalvelimen localhostia, muokkaa tiedostoja, tee tietokantakyselyitä ja seuraa prosesseja saman SSH-yhteyden kautta. Palvelimelle ei asenneta mitään.",
+        "alt": "Neljä natiivia Asura-päätettä jaetussa ruudukossa yhdistettynä kohteisiin production-api, staging-web, local-dev ja Docker-säiliö"
+      },
+      "comparisons": [
+        {
+          "before": "Komennon ssh -L 3000:localhost:3000 ajaminen aina, kun tarvitset etäkehityspalvelinta tai sisäistä hallintapaneelia.",
+          "after": "Valitse SSH-palvelin Asuran Selain-paneelista ja avaa localhost:3000 suoraan. DNS ja liikenne ratkaistaan palvelimella."
+        },
+        {
+          "before": "20 minuutin käännöksen tai migraatiolokin menettäminen, kun kannettava menee lepotilaan tai Wi-Fi katkeaa.",
+          "after": "Hallittu tmux- tai GNU Screen -jatkuvuus pitää etäprosessit käynnissä ja liittyy takaisin automaattisesti vierityshistorian säilyessä."
+        },
+        {
+          "before": "Cyberduckin avaaminen tiedostoille, TablePlusin SQL:lle ja erillisten skriptien CPU:lle ja muistille.",
+          "after": "Vaihda mikä tahansa paneeli Paikallisesta SSH-palvelimeesi — tiedostot, tietokannat, prosessit ja tilastot toimivat saman SSH-yhteyden yli."
+        }
+      ],
+      "examples": {
+        "localhost": {
+          "label": "Etäselain",
+          "title": "Tutki yksityistä kehityspalvelinta tai hallintanäkymää pilvi-VM:ssä",
+          "scenario": "Palvelusi kuuntelee osoitteessa 127.0.0.1:3000 sisäisellä palvelimella ilman julkista porttia. Avaa Selain-paneeli SSH-päätteesi viereen, vaihda sen isäntävalitsin kyseiseen SSH-yhteyteen ja lataa http://localhost:3000 suoraan.",
+          "points": [
+            "Sisäiset palvelinnimet ja yksityisten aliverkkojen IP-osoitteet ratkaistaan etäkoneella, ei kannettavallasi.",
+            "Päivitä sivu samalla, kun seuraat palvelimen käyttölokien virtaamista suoraan vieressä.",
+            "Tallenna jaettu näkymä, jotta voit avata molemmat paneelit ensi kerralla yhdellä klikkauksella."
+          ],
+          "alt": "Upotettu Chromium-selainpaneeli yhdistettynä production-api-palvelimeen SSH:lla lataamassa osoitetta localhost:3000"
+        },
+        "continuity": {
+          "label": "Jatkuvuus",
+          "title": "Sulje kannettava kesken käännöksen katkaisematta etäajoa",
+          "scenario": "Käynnistä pitkä käännös, varmuuskopiointi tai tietokantamigraatio etäpalvelimella, vaihda sitten toimiston Wi-Fistä puhelimen yhteyteen tai sulje kansi. Asura käärii etäkomentotulkit palvelimelta jo löytyviin hallittuihin asura-*-istuntoihin tmuxissa tai GNU Screenissä.",
+          "points": [
+            "Kun yhdistät uudelleen tai avaat Asuran, pääte liittyy takaisin käynnissä olevaan istuntoon vierityshistorian säilyessä.",
+            "Palvelimelle ei asenneta daemonia tai agenttia — jos kumpaakaan (tmux tai Screen) ei ole, Asura palaa siististi tavalliseen SSH:hon.",
+            "Avaa mikä tahansa tallennettu palvelin, näkymä tai paneeli heti komentovalikoimasta tai globaalista Pikapäätteestä."
+          ]
+        },
+        "processes": {
+          "label": "Prosessit",
+          "title": "Tarkista karkaava CPU, muisti ja etäkonfiguraatiotiedostot asentamatta agentteja",
+          "scenario": "Tuotanto-VM hidastuu. Osoita Prosessit ja Tilastot SSH-palvelimeen lajitellaksesi käynnissä olevat prosessit ja seurataksesi CPU-, muisti- ja verkkokaavioita — ja avaa sitten Tiedostot SFTP:llä viereiseen paneeliin lokien tai asetusten tarkistamiseksi.",
+          "points": [
+            "Tiedostot tukee kohteita: {fileProviders}, ja sisältää esikatselut tekstille, kuville, PDF-tiedostoille, heksadatalle ja paketeille.",
+            "Seuranta kerää tiedot tavallisilla komennoilla olemassa olevan SSH-istuntosi kautta — ei avattavia vientiportteja.",
+            "Asura tallentaa salasanat ja SSH-salauslauseet tunnistetietoholviisi."
+          ],
+          "alt": "Reaaliaikainen lajiteltava prosessiseuranta, joka listaa PID-, CPU- ja muistinkäytön Asurassa"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Asentaako Asura jotain Linux-palvelimilleni?",
+          "a": "Ei. Kaikki etätoiminnot käyttävät tavallista SSH:ta ja SFTP:tä. Istuntojen jatkuvuus hyödyntää palvelimelle jo asennettua tmuxia tai GNU Screeniä, ja seuranta käyttää tavallisia järjestelmäkomentoja SSH:n yli."
+        },
+        {
+          "q": "Mitä etäselain vaatii SSH-palvelimelta?",
+          "a": "Vain tavallisen SSH TCP -edelleenlähetyksen (AllowTcpForwarding yes). Sinun ei tarvitse avata palomuuriportteja tai ajaa käänteistä välityspalvelinta koneella."
+        },
+        {
+          "q": "Toimiiko se olemassa olevan ~/.ssh/config-tiedostoni ja ssh-agentin kanssa?",
+          "a": "Kyllä. Voit yhdistää SSH-avaimilla, ssh-agentilla tai salasanoilla isäntäavaimen varmistuksen ja holviin tallennettujen tunnistetietojen kanssa."
+        }
+      ]
+    },
+    "devops": {
+      "label": "DevOps ja Kubernetes",
+      "audience": "SRE- ja alustakehittäjät",
+      "summary": "Pidä Kubernetes-podit, Helm-julkaisut, Docker-lokit, SQL-tietokannat ja yksityiset hallintanäkymät yhdessä tallennetuissa asetteluissa — valinnaisen, eksplisiittisesti hyväksyttävän tekoälyn tuella.",
+      "pageTitle": "Asura DevOpsille, Dockerille ja Kubernetesille",
+      "description": "Natiivi työpöytätyötila SRE- ja alustakehittäjille: Kubernetes-työkuormat, pod-lokit, Helm-historia, Docker-säiliöt, tietokannat, Redis ja SSH-reititetyt hallintanäkymät yhdessä ikkunassa.",
+      "hero": {
+        "headline": "Klusterisi",
+        "emphasis": "yhdessä näkymässä.",
+        "lede": "Pidä Kubernetes-podit, säiliölokit, tietokantakyselyt ja yksityiset hallintanäkymät yhdessä. Avaa koko asettelu uudelleen seuraavan hälytyksen saapuessa.",
+        "alt": "Asuran Kubernetes-paneeli, jossa näkyy podeja eri nimiavaruuksista sekä suoratoistettavia säiliölokeja edellisen säiliön valitsimella"
+      },
+      "comparisons": [
+        {
+          "before": "Hyppiminen yhden päätteen kubectl-komentojen, toisen ikkunan Lensin, Docker Desktopin ja mittariselaimen välillä.",
+          "after": "Tutki podeja, edellisten säiliöiden lokeja, Helm-versioita, Docker-virtoja ja sisäisiä verkkokäyttöliittymiä rinnakkain."
+        },
+        {
+          "before": "Porttiohjausten ja päätejakojen rakentaminen uudelleen joka kerta, kun sama palvelu hälyttää.",
+          "after": "Tallenna palvelukohtainen näkymäasettelu kerran ja avaa tarkka häiriötyötilasi yhdellä klikkauksella."
+        },
+        {
+          "before": "Huoli siitä, että tekoälykoodausavustaja ajaa tuhoisan kubectl-komennon kysymättä.",
+          "after": "Kubernetes-toiminnot alkavat tilassa Pois; Kysy-tilassa jokainen skaalaus, palautus tai manifestimuutos näyttää tarkan diffin ja odottaa klikkaustasi."
+        }
+      ],
+      "examples": {
+        "helm": {
+          "label": "Helm-julkaisut",
+          "title": "Jäljitä rikkinäinen julkaisu CrashLoopBackOff-lokeista Helm-versiohistoriaan",
+          "scenario": "Palvelu alkaa palauttaa 502-virheitä päivityksen jälkeen. Avaa tallennettu tuotantonäkymäsi: tutki epävalmiit podit, lue edellisen kaatuneen säiliön lokit ja vertaa viimeisimpiä Helm-julkaisuja poistumatta ikkunasta.",
+          "points": [
+            "Käyttää olemassa olevia kubeconfig-kontekstejasi reaaliaikaisin työkuormapäivityksin nimiavaruuksittain.",
+            "Suoratoista pod-lokeja, avaa interaktiivisia exec-komentotulkkeja säiliöihin, hallitse porttiohjauksia sekä tarkastele tai sovella manifesteja tarkastuksen jälkeen.",
+            "Seuraa Helm-julkaisuhistoriaa, vertaa versioita ja hoida solmujen ylläpitoa samassa natiivissa paneelissa."
+          ],
+          "alt": "Asuran Kubernetes-paneeli, jossa näkyvät Helm-julkaisut ja versiohistoria klusterinavigoinnin vieressä"
+        },
+        "docker": {
+          "label": "Docker-lokit",
+          "title": "Tutki paikallisia tai etä-Docker-pinoja reaaliaikaisten säiliölokien rinnalla",
+          "scenario": "Tarkista etäpalvelimella SSH:n takana tai paikallisessa Docker-daemonissa pyörivä staging-pino. Ryhmittele säiliöt Compose-projektin mukaan, suodata suoratoistettavia lokeja, tutki taltioita ja verkkoja tai siirry säiliön komentotulkkiin.",
+          "points": [
+            "Toimii sekä paikallisen Docker-moottorisi että SSH:n kautta tavoitettavien etädaemonien kanssa.",
+            "Suoratoista ja hae säiliölokeja kontekstiriveineen pitäen tietokanta- tai Redis-paneelin auki vieressä.",
+            "Huomautus: Linuxilla Docker-paneeli on toistaiseksi vain luku -tilassa; täysi säiliöiden elinkaarenhallinta on macOS:llä."
+          ],
+          "alt": "Asuran Docker-paneeli, joka listaa Compose-pinot ja säiliöt haettavien suoratoistettavien lokien vieressä"
+        },
+        "approval": {
+          "label": "Tekoälyhyväksynnät",
+          "title": "Anna valinnaisen tekoälyagentin tutkia lokeja — ja pysähtyä ennen klusterin muuttamista",
+          "scenario": "Pyydä agenttia tutkimaan vikaantuvia podeja tai ehdottamaan replikamäärän muutosta. Se lukee klusterin tilan ja esittää tyypitetyn hyväksyntäkortin, jossa näkyvät tarkka klusteri, nimiavaruus ja muutos ennen minkään ajamista.",
+          "points": [
+            "Kubernetes- ja työpöytätoiminnot alkavat oletuksena tilassa Pois — ota käyttöön vain haluamasi työtilakohtaisesti.",
+            "Valitse Hyväksy kerran tai Hylkää jokaiselle muutokselle. Tallennetut tunnistetiedot pysyvät holvissasi.",
+            "Suositko Claude Codea tai Codexia? Tarjoa Asuran työkalut valinnaisen paikallisen MCP-palvelimen kautta täsmälleen samoin hyväksynnöin."
+          ],
+          "alt": "Kubernetes-podipaneeli Asuran tekoälyagentin vieressä näyttämässä hyväksyntäkorttia deployment/api-kohteen skaalaamiseen 2:sta 3 replikaan"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Korvaako Asura kubectlin ja Helmin vai toimiiko se niiden rinnalla?",
+          "a": "Molempia. Saat nopean natiivin Kubernetes-käyttöliittymän työkuormille, lokeille, execille, porttiohjauksille, manifesteille ja Helm-historialle — sekä Ghostty-päätteet heti viereen aina, kun haluat ajaa raakaa kubectliä."
+        },
+        {
+          "q": "Voinko seurata etäpalvelimia ilman Prometheus- tai Datadog-agentteja?",
+          "a": "Kyllä. Asuran Prosessit- ja Tilastot-paneelit keräävät CPU-, muisti- ja verkkotiedot suoraan tavallisen SSH:n yli, ja Kubernetes hyödyntää myös klusterin mittareita silloin kun ne ovat käytettävissä."
+        },
+        {
+          "q": "Onko Docker tuettu sekä macOS:llä että Linuxilla?",
+          "a": "Kyllä, mutta nykyisessä varhaisessa Linux-alfassa Docker-paneeli on vain luku -tilassa (säiliöiden tarkastelu ja lokien suoratoisto). Täydet säiliötoiminnot ovat macOS:llä."
+        }
+      ]
+    },
+    "client-work": {
+      "label": "Asiakasverkot ja VPN:t",
+      "audience": "Konsultit ja moniasiakastiimit",
+      "summary": "Aja WireGuardia, Tailscalea, Cisco AnyConnectia ja OpenVPN:ää erillisissä työtiloissa samanaikaisesti — eristetyillä evästeillä, SSH-yhteyksillä ja valinnaisilla Linux-virtuaalikoneilla.",
+      "pageTitle": "Asura konsulteille ja useille asiakas-VPN:ille",
+      "description": "Pidä useita asiakasympäristöjä auki samanaikaisesti yhdellä kannettavalla: työtilakohtaiset käyttäjätilan VPN:t katkaisukytkimellä, erilliset salatut selainevästeet ja valinnaiset pysyvät Linux-virtuaalikoneet.",
+      "hero": {
+        "headline": "Kaksi asiakas-VPN:ää.",
+        "emphasis": "Yksi kannettava.",
+        "lede": "Anna jokaiselle asiakkaalle työtila omalla VPN-reitillä ja selainprofiililla. Pysy kirjautuneena molempiin verkkoihin samalla, kun kannettavasi säilyttää tavallisen yhteytensä.",
+        "alt": "Field-työtilan verkkoasetukset, jossa on valittuna Corporate AnyConnect, katkaisukytkin päällä ja vain työtilaa koskeva VPN-reitti"
+      },
+      "comparisons": [
+        {
+          "before": "Koko järjestelmän VPN-asiakkaiden jatkuva päälle ja pois kytkeminen, koska kaksi asiakasta käyttää samoja yksityisiä aliverkkoja tai osoitetta admin.internal.",
+          "after": "Aja WireGuardia Työtilassa A ja Cisco AnyConnectia tai Tailscalea Työtilassa B samanaikaisesti — koneesi oma verkko pysyy koskemattomana."
+        },
+        {
+          "before": "Uloskirjautuminen AWS:stä, Grafanasta tai hallintapaneeleista joka kerta vaihtaessasi selainprofiilia asiakkaiden välillä.",
+          "after": "Jokaisella työtilalla on oma salattu Chromium-profiilinsa ja evästeensä, joten kukin asiakashallintapaneeli pysyy kirjautuneena erikseen."
+        },
+        {
+          "before": "Yhden asiakkaan SDK:iden, CLI-työkalujen ja varmenteiden asentaminen isäntäkäyttöjärjestelmään muiden sekaan.",
+          "after": "Anna kullekin asiakkaalle pysyvä Linux-virtuaalikone macOS:llä ja liitä siihen vain hänen projektikansionsa."
+        }
+      ],
+      "examples": {
+        "vpn": {
+          "label": "VPN-reititys",
+          "title": "Pidä kaksi asiakasverkkoa auki rinnakkain kaappaamatta kannettavaasi",
+          "scenario": "Asiakas A vaatii WireGuardin; Asiakas B käyttää Cisco AnyConnectia; oma laboratoriosi on Tailscale-poistumissolmun takana. Lisää kaikki kolme reittiä kerran Asuran Verkko-asetuksiin ja sido kukin työtila omaan tunneliinsa.",
+          "points": [
+            "Sisäänrakennetut käyttäjätilan moottorit: {networkRoutes} — ei ydinlaajennusta tai järjestelmän VPN-profiilia.",
+            "Vaihda tai keskeytä työtilan reitti otsikkopalkista vaikuttamatta muihin työtiloihin tai koneen muihin sovelluksiin.",
+            "Sisäänrakennettu katkaisukytkin pysäyttää reititetyn työtilaliikenteen tunnelin katketessa sen sijaan, että liikenne vuotaisi suoralle yhteydelle."
+          ],
+          "alt": "Verkkoreitit, jossa Personal WireGuard on oletuksena ja Corporate AnyConnect on määritetty Field-työtilalle"
+        },
+        "isolation": {
+          "label": "Linux-VM:t",
+          "title": "Eristä arkaluontoinen asiakasprojekti omaan pysyvään Linux-virtuaalikoneeseensa",
+          "scenario": "Asiakasarkisto vaatii tiettyjä Linux-työkaluketjuja tai tiukkaa erotusta isäntäkoneesta. Kytke Eristä työtila päälle Työtilan asetuksista macOS:llä ajaaksesi työtilan päätteet, selainliikenteen, tiedostot ja tietokantaistunnot omassa Linux-virtuaalikoneessa.",
+          "points": [
+            "Työtilan sulkeminen pysäyttää virtuaalikoneen. Sen levy säilyttää pakettisi ja tiedostosi seuraavaa istuntoa varten.",
+            "Liitä vain valitsemasi isäntäkansiot — vain luku tai luku-kirjoitus — tai älä liitä mitään.",
+            "Yhdistä VM-eristys työtilan VPN:ään, jolloin jokainen virtuaalikoneen prosessi pääsee ulos vain kyseisen tunnelin kautta."
+          ],
+          "alt": "Työtilan muokkausnäkymä, jossa Eristä työtila on päällä, levykuvana ubuntu:24.04 ja jaettujen kansioiden vain luku / luku-kirjoitus -liitokset"
+        },
+        "switching": {
+          "label": "Työtilat",
+          "title": "Vaihda asiakaskontekstia yhdellä klikkauksella värikoodatuilla työtiloilla",
+          "scenario": "Anna jokaiselle asiakkaalle oma kuvake, väri, selainistunto ja tallennetut näkymät. Siirry Asiakas A:n aamupalaverista suoraan Asiakas B:n tuotantokatselmukseen ilman turhaa päänvaivaa.",
+          "points": [
+            "Yhteydet, reitit, selainevästeet ja tallennetut asettelut pysyvät siististi järjestyksessä työtilakohtaisesti.",
+            "Asura tallentaa VPN-tunnistetiedot holviisi ja voi lukittua automaattisesti poistuessasi koneelta.",
+            "Tekoälyagentti on rajattu tiukasti vain oman työtilansa paneeleihin."
+          ],
+          "alt": "Työtilat ja näkymät -asetukset, jossa nimettyjä työtiloja Eristetty- ja Mukautettu verkko -merkinnöillä tallennettujen näkymien vieressä"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Muuttaako työtilan VPN kannettavani järjestelmän reititystaulukkoa?",
+          "a": "Ei. Asura ajaa jokaisen tunnelin käyttäjätilassa sovelluksen sisällä. Tavallinen selaimesi, Slack, videopuhelut ja muut työtilat jatkavat omien reittiensä käyttöä."
+        },
+        {
+          "q": "Mitä tapahtuu, jos asiakas-VPN katkeaa odottamatta?",
+          "a": "Katkaisukytkimen ollessa päällä kyseisen työtilan reititetty liikenne pysähtyy sen sijaan, että se palaisi huomaamatta suoralle yhteydelle. Eristetyssä Linux-virtuaalikoneessa itse virtuaalikoneella ei ole muuta ulospääsyreittiä."
+        },
+        {
+          "q": "Milloin tarvitsen virtuaalikoneen VPN:n lisäksi?",
+          "a": "Työtilan VPN reitittää kyseisen asiakkaan liikenteen. Lisää virtuaalikone, kun projekti tarvitsee myös oman Linux-työkaluketjun, tiedostojärjestelmän tai rajauksen siihen, mitkä isäntäkansiot se voi nähdä."
+        }
+      ]
+    },
+    "full-stack": {
+      "label": "Full-stack-kehitys",
+      "audience": "Tuote- ja full-stack-kehittäjät",
+      "summary": "Yhdistä Ghostty-päätteet, upotettu selain, 11 SQL-tietokantaa, Redis, Git-diffit, Docker-lokit ja eristetyt projekti-VM:t yhdessä nopeassa natiivissa työpöytäsovelluksessa.",
+      "pageTitle": "Asura full-stack-kehitykseen",
+      "description": "Nopea natiivi työpöytätyötila full-stack-kehittäjille: Ghostty-päätteet, upotettu Chromium, PostgreSQL, MySQL, SQLite ja ClickHouse, Redis, Git-diffit ja vaiheistus, Docker-lokit ja eristetyt projektiympäristöt.",
+      "hero": {
+        "headline": "Koko teknologiapinosi",
+        "emphasis": "yhdessä ikkunassa.",
+        "lede": "Aja palvelinta, esikatsele sovellustasi, tutki PostgreSQL:ää ja Redisiä ja tarkista Git-muutokset yhdessä. Osoita samat paneelit stagingiin SSH:n yli.",
+        "alt": "Asuran usean isännän pääteruudukko, jossa näkyy paikallinen kehitys, staging, tuotanto ja Docker-komentotulkit rinnakkain"
+      },
+      "comparisons": [
+        {
+          "before": "Alt-Tab-hyppely päätteen, Chromen, TablePlusin, Redis-käyttöliittymän, Docker Desktopin ja Git-asiakkaan välillä.",
+          "after": "Jaa ja tallenna yksi työtila-asettelu projektia kohden niin, että kaikki työkalut ovat natiiveja ja kytketty samoihin yhteyksiin."
+        },
+        {
+          "before": "Taistelu ristiriitaisten Node.js-, Python- tai PostgreSQL-versioiden kanssa eri projekteissa kannettavallasi.",
+          "after": "Anna jokaiselle projektille pysyvä Linux-virtuaalikone macOS:llä omine riippuvuuksineen ja työkaluineen."
+        },
+        {
+          "before": "Maksaminen erillisistä tilauksista pelkästään SQL-taulujen, Redis-avainten ja SFTP-palvelinten selaamiseen.",
+          "after": "11 SQL-tietokantamoottoria, Redis, SFTP-, S3- ja SMB-tiedostot, Docker, Kubernetes ja Git ovat kaikki sisäänrakennettuja ja avointa lähdekoodia."
+        }
+      ],
+      "examples": {
+        "sql": {
+          "label": "SQL-taulut",
+          "title": "Tutki ja muokkaa PostgreSQL-, MySQL-, SQLite- tai ClickHouse-tietoja suoraan",
+          "scenario": "Testaatko kassavirtaa paikallisesti tai varmistatko migraatiota stagingissa? Avaa Tietokanta heti päätteen viereen suodattaaksesi rivejä, muokataksesi arvoja suoraan, tutkiaksesi taulurakennetta ja ajaaksesi skeematietoista SQL:ää.",
+          "points": [
+            "Sisäänrakennettu tuki: {databases}.",
+            "Yhdistä paikallisesti tai tunneloi saumattomasti minkä tahansa tallennetun SSH-yhteyden kautta.",
+            "Vaihda datan, rakenteen ja indeksien välillä poistumatta paneelista."
+          ],
+          "alt": "PostgreSQL-tauluselain rivin suoralla muokkauksella ja SQL-kyselypalkilla Asurassa"
+        },
+        "redis": {
+          "label": "Redis-avaimet",
+          "title": "Vianmääritä välimuisti-istuntoja ja TTL-arvoja Redisissä API-lokien rinnalla",
+          "scenario": "API palauttaa yhä vanhentunutta käyttäjätilaa. Avaa Redis Docker- tai päätelokien viereen skannataksesi avaimia, tutkiaksesi hasheja ja JSON-puita, tarkistaaksesi jäljellä olevat TTL-arvot tai seurataksesi pub/sub-kanavia reaaliajassa.",
+          "points": [
+            "Tyyppitietoiset näkymät hasheille, listoille, joukoille, järjestetyille joukoille, virroille, JSON-puille ja aikasarjoille.",
+            "Tarkastele ja säädä TTL-arvoja tai muokkaa kenttiä suoraan; toimii Standalone-, Sentinel- ja Cluster-kokoonpanoilla.",
+            "Pidä tietokanta, Redis ja Docker-lokivirta auki rinnakkain tallennetussa vianmääritysnäkymässä."
+          ],
+          "alt": "Asuran Redis-paneeli, jossa näkyvät skannatut avaimet, TTL-arvot, hash-kenttien arvot ja suora muokkain"
+        },
+        "git": {
+          "label": "Git-muutokset",
+          "title": "Tarkista diffit, vaiheista muutospalat ja hallitse työpuita natiivissa Git-paneelissa",
+          "scenario": "Ennen haaran puskemista tarkista vaiheistamattomat muutokset, vaiheista tarkat muutospalat, tutki commit-historiaa, vaihda haaraa tai hyppää Git-työpuiden välillä avaamatta toista sovellusta.",
+          "points": [
+            "Natiivi diff-näkymä, muutospalojen vaiheistus, haarat, stashit, työpuut, rebase, cherry-pick, bisect, blame ja committien allekirjoitus.",
+            "Pidä paikalliset kehityspalvelimet pyörimässä Ghostty-päätteissä suoraan Git-diffin ja upotetun selaimen vieressä.",
+            "Huomautus: Git-paneeli on toistaiseksi saatavilla macOS:lle, ja Linux-tuki on suunnitteilla."
+          ],
+          "alt": "Asuran Git-paneeli, jossa on haarat, työpuut, vaiheistettujen/vaiheistamattomien tiedostojen puu ja syntaksiväritetty diff-näkymä"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Korvaako Asura koodieditorini tai IDE:ni?",
+          "a": "Ei — jatka VS Coden, Neovimin, JetBrainsin tai minkä tahansa suosikkieditorisi käyttöä. Asura korvaa ympärillä rehottavan kirjon päätteitä, SSH-tunneleita, tietokantaohjelmia, Redis-työkaluja, Docker- ja Kubernetes-hallintapaneeleja sekä VPN-vaihtajia."
+        },
+        {
+          "q": "Voinko avata projektikansion suoraan komentotulkistani?",
+          "a": "Kyllä. Asenna CLI-apuohjelma Asetuksista tai Linux-paketista ja aja asura open PATH avataksesi kansion suoraan työtilaan."
+        },
+        {
+          "q": "Mitkä tietokantamoottorit sisältyvät suoraan pakettiin?",
+          "a": "{databases} sekä oma Redis-avain- ja pub/sub-selain."
+        }
+      ]
+    },
+    "ai-agent": {
+      "label": "Turvallinen tekoälykäyttö",
+      "audience": "Tiimit, jotka käyttävät tekoälyä oikeissa järjestelmissä",
+      "summary": "Aja sisäänrakennettua tekoälyagenttia päätteissäsi, SSH-reititetyissä selaimissa, tietokannoissa ja klustereissa — Kysy-tilan hyväksynnöillä, välittömällä näppäimistöhaltuunotolla ja tunnistetietoholvilla.",
+      "pageTitle": "Asura turvallisiin tekoälyavusteisiin palvelin- ja kehitystyönkulkuihin",
+      "description": "Valinnainen, sisäänrakennettu tekoälyagentti, joka toimii oikeissa SSH-päätteissä, yksityisissä selaimissa, tietokannoissa ja Kubernetes-klustereissa — eksplisiittisillä hyväksyntäkyselyillä, välittömällä näppäimistöhaltuunotolla, holvitunnistetiedoilla ja paikallisella MCP:llä.",
+      "hero": {
+        "headline": "Agentti, jonka",
+        "emphasis": "voit keskeyttää.",
+        "lede": "Tutki epäonnistunutta julkaisua tekoälyn kanssa samassa työtilassa. Tarkista ehdotetut muutokset Kysy-tilassa ja ota pääte takaisin yhdellä näppäinpainalluksella.",
+        "alt": "Asuran tekoälyagentti odottamassa hyväksyntää osoitteen fleet.example.dev avaamiseen upotetussa selaimessa SSH-päätteen vieressä"
+      },
+      "comparisons": [
+        {
+          "before": "Päätetulosteiden, SQL-virheiden ja kuvakaappausten kopioiminen ja liittäminen erilliseen tekoälychat-ikkunaan.",
+          "after": "Agentti näkee aktiivisen työtilan päätteet, SSH-reititetyt selainsivut, tietokannat ja klusterit suoraan — palvelinagenttia ei tarvita."
+        },
+        {
+          "before": "Itsenäisen CLI-agentin päästäminen ajamaan tarkistamattomia komentorivikomentoja tai vuotamaan vahingossa ympäristösalaisuuksia.",
+          "after": "Muuttavat toiminnot odottavat klikkaustasi Kysy-tilassa, agentti käyttää istuntokahvoja ja kirjoittaminen ottaa päätteen heti takaisin."
+        },
+        {
+          "before": "Maksaminen jälleen yhdestä lukitusta tekoälytilauksesta tai arkaluontoisten lokien reitittäminen kolmannen osapuolen pilvivälityspalvelimen kautta.",
+          "after": "Tuo oma API-avaimesi, aja 100 % paikallisesti Ollamalla tai yhdistä Claude Code tai Codex valinnaisen paikallisen MCP-palvelimen kautta."
+        }
+      ],
+      "examples": {
+        "approval": {
+          "label": "Hyväksynnät",
+          "title": "Hyväksy jokainen muutos nähden tarkan kohteen ja muutosten esikatselun",
+          "scenario": "Pyydä agenttia tutkimaan epäonnistunutta julkaisua tai skaalaamaan deploymenttiä. Kysy-tilassa se kerää ensin vain luku -havainnot ja pysähtyy sitten tyypitettyyn hyväksyntäkorttiin, jossa näkyvät tarkka klusteri, resurssi ja muutos ennen mitään ajoa.",
+          "points": [
+            "Neljä käyttöoikeustasoa työtilaa kohden: Pois, Kysy (oletus muutoksille), Automaattinen (rutiini ja vain luku) sekä aikarajattu Täysi käyttöoikeus.",
+            "Kubernetes ja työpöytäsovellusten automatisointi alkavat oletuksena tilassa Pois, kunnes otat ne nimenomaisesti käyttöön.",
+            "Chattiin liitetyt raa'at salaisuudet peitetään oletuksena ennen kuin viestit lähtevät tietokoneeltasi."
+          ],
+          "alt": "Kubernetes-deploymentin hyväksyntä, jossa näkyy kohdeklusteri ja ehdotettu muutos kahdesta replikasta kolmeen"
+        },
+        "takeover": {
+          "label": "Haltuunotto",
+          "title": "Ohjaa interaktiivisia TUI-ohjelmia ja SSH-etäselaimia — ja ota ohjat yhdellä painalluksella",
+          "scenario": "Agentti syöttää oikeita näppäinpainalluksia päätteeseesi (halliten vim-editorin, CLI-ohjatut toiminnot ja interaktiiviset kehotteet) ja navigoi SSH-tunneloituja verkkosovelluksia semanttisten saavutettavuustilannekuvien avulla arvattujen pikselikoordinaattien sijaan.",
+          "points": [
+            "Nolla jalanjälkeä etäkoneilla: agentti toimii paikallisesti samassa prosessissa ja kommunikoi tavallisen SSH-istuntosi yli.",
+            "Paina mitä tahansa näppäintä agentin käyttämässä päätteessä, niin sen syöttöoikeus peruutetaan välittömästi.",
+            "Vaihda mallia kesken keskustelun menettämättä näkyvää chattihistoriaa tai työtilan kontekstia."
+          ],
+          "alt": "Asuran tekoälyagentti ajamassa komentoa korostetussa production-api-päätteessä Peruuta toiminto -painikkeella"
+        },
+        "models": {
+          "label": "Mallit ja MCP",
+          "title": "Tuo oma mallisi — tai yhdistä Claude Code ja Codex paikallisen MCP:n kautta",
+          "scenario": "Käytä olemassa olevia palveluntarjoaja-avaimiasi, aja paikallisia avoimen painon malleja Ollaman kautta tai ota käyttöön Asuran valinnainen paikallinen MCP-palvelin, jotta ulkoiset koodausagentit voivat käyttää paneelejasi täsmälleen samojen työtilahyväksyntöjen alaisena.",
+          "points": [
+            "Tuetut palveluntarjoajat: {providers}.",
+            "Paikallinen MCP-palvelin on oletuksena pois päältä; käyttöönotettuna ulkoiset agentit perivät Asuran käyttöoikeudet, hyväksynnät ja tarkastuslokin.",
+            "Kytke tekoäly täysin pois milloin tahansa — jokainen Asuran paneeli on täysiverinen natiivi työkalu sellaisenaan."
+          ],
+          "alt": "Uuden tekoälypalveluntarjoajan asetukset, joissa näkyy OpenAI-päätepiste, oletusmalli ja API-avaintodennus"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Lähettääkö Asura tietojani Terion Labsin palvelimille?",
+          "a": "Ei. Asuralla ei ole ylläpidettyä tekoälyvälityspalvelinta eikä telemetriaa. Viestit ja jaettu konteksti kulkevat vain koneeltasi valitsemallesi mallipalveluntarjoajalle — eivätkä koskaan poistu koneeltasi Ollaman kanssa."
+        },
+        {
+          "q": "Voiko agentti lukea SSH-avaimiani tai tietokantasalasanojani?",
+          "a": "Asura antaa agentille istuntokahvat ja pitää tallennetut tunnistetiedot holvissasi. Päätteeseen tulostuneet salaisuudet voivat silti näkyä tulosteessa, jonka jaat mallille."
+        },
+        {
+          "q": "Miten pysäytän agentin, jos se alkaa tehdä jotain väärää päätteessä?",
+          "a": "Kirjoita vain kyseiseen päätteeseen. Heti kun painat näppäintä, Asura peruuttaa agentin syöttöoikeuden välittömästi."
+        }
+      ]
+    }
+  }
+}

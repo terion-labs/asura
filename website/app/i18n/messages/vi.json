@@ -1,0 +1,1068 @@
+{
+  "common": {
+    "brandHomeAria": "Trang chủ Asura",
+    "navigationAria": "Điều hướng",
+    "mainNavAria": "Chính",
+    "darkModeAria": "Chế độ tối",
+    "switchToLight": "Chuyển sang chế độ sáng",
+    "switchToDark": "Chuyển sang chế độ tối",
+    "githubAria": "Asura trên GitHub",
+    "languageAria": "Ngôn ngữ",
+    "languageMenuAria": "Chọn ngôn ngữ",
+    "languageSearch": "Tìm ngôn ngữ",
+    "languageNoResults": "Không tìm thấy ngôn ngữ",
+    "faqDefaultTitle": "Câu hỏi thường gặp",
+    "useCaseNotFound": "Không tìm thấy trường hợp sử dụng"
+  },
+  "header": {
+    "workspace": "Không gian làm việc",
+    "ai": "AI & An toàn",
+    "security": "Bảo mật",
+    "useCases": "Trường hợp sử dụng",
+    "getStarted": "Bắt đầu",
+    "github": "GitHub",
+    "download": "Tải xuống"
+  },
+  "footer": {
+    "tagline": "Không gian làm việc desktop gốc cho terminal, máy chủ và công cụ lập trình.",
+    "useCasesHeading": "Trường hợp sử dụng",
+    "productHeading": "Sản phẩm",
+    "projectHeading": "Dự án",
+    "workspacePanels": "Không gian làm việc & Bảng",
+    "sessionContinuity": "Duy trì phiên liên tục",
+    "vpnsIsolation": "VPN & Cô lập VM",
+    "aiSafety": "AI & An toàn",
+    "security": "Bảo mật",
+    "download": "Tải xuống",
+    "sourceOnGithub": "Mã nguồn trên GitHub",
+    "releases": "Bản phát hành",
+    "issues": "Vấn đề",
+    "license": "AGPL-3.0-only",
+    "copyright": "© {year} Terion Labs",
+    "builtWith": "Xây dựng gốc với .NET 10, Avalonia, libghostty-vt và Chromium."
+  },
+  "facts": {
+    "archAppleSilicon": "Apple silicon",
+    "fitsMacos": "macOS 13 trở lên",
+    "fitsDebian": "Debian, Ubuntu",
+    "fitsFedora": "Fedora, RHEL",
+    "fitsAppImage": "Cập nhật trong ứng dụng",
+    "fitsTar": "Mọi bản phân phối",
+    "providerOpenAiCompatible": "Mọi endpoint tương thích OpenAI",
+    "fileProviderLocalDisk": "ổ đĩa cục bộ",
+    "networkRouteTailscale": "exit node Tailscale",
+    "networkRouteProxy": "proxy SOCKS5, HTTP hoặc HTTPS",
+    "platformShipped": "macOS 13 trở lên trên Apple silicon",
+    "platformLinux": "Linux trên x64 và arm64, chạy trên X11 hoặc qua XWayland",
+    "platformUpcoming": "Phiên bản Windows đang được phát triển"
+  },
+  "downloadButton": {
+    "downloadForOs": "Tải xuống cho {os}",
+    "download": "Tải xuống",
+    "otherDownloadsAria": "Các bản tải xuống khác",
+    "downloadsMenuAria": "Tải xuống",
+    "upcomingNote": "{upcoming}."
+  },
+  "downloadSection": {
+    "titleStandalone": "Tất cả bản tải xuống",
+    "titleEmbedded": "Tải xuống Asura",
+    "lede": "Miễn phí và mã nguồn mở (AGPL-3.0-only). Bản alpha sớm cho macOS và Linux. Windows đang được phát triển.",
+    "macosSubtitle": "Apple silicon · macOS 13 trở lên",
+    "downloadZip": "Tải .zip",
+    "macosNote": "Đã ký và công chứng. Cập nhật ngay trong ứng dụng.",
+    "archAria": "Kiến trúc bộ xử lý",
+    "linuxSubtitle": "Bản dựng chưa ký · X11 hoặc XWayland",
+    "linuxNote": "Chỉ AppImage hỗ trợ cập nhật trong ứng dụng. [Hướng dẫn cài đặt](linuxInstall)",
+    "releaseNotes": "Ghi chú phát hành và mã kiểm tra SHA-256",
+    "buildFromSource": "Biên dịch từ mã nguồn"
+  },
+  "screenshot": {
+    "enlargeAria": "Phóng to ảnh chụp màn hình của {alt}",
+    "previewAria": "Xem trước ảnh chụp màn hình",
+    "zoomOutAria": "Thu nhỏ",
+    "zoomInAria": "Phóng to",
+    "closePreviewAria": "Đóng xem trước"
+  },
+  "useCaseList": {
+    "titleOthers": "Khám phá các trường hợp sử dụng khác.",
+    "titleDefault": "Các thiết lập thực tế bạn có thể dùng ngay hôm nay.",
+    "lede": "Dù bạn quản trị máy chủ Linux qua SSH, vận hành cluster Kubernetes, xử lý nhiều VPN khách hàng hay phát triển ứng dụng full-stack cục bộ — hãy xem Asura phù hợp với công việc hằng ngày của bạn như thế nào."
+  },
+  "sessionContinuity": {
+    "laptop": "Laptop",
+    "server": "Máy chủ",
+    "reconnecting": "Đang kết nối lại…",
+    "reattached": "Đã gắn lại",
+    "connected": "Đã kết nối",
+    "remoteBuild": "Bản dựng từ xa",
+    "complete": "Hoàn tất",
+    "running": "Đang chạy",
+    "captionAttached": "Asura tự động gắn lại và khôi phục phần đầu ra bạn bỏ lỡ.",
+    "captionOffline": "Wi-Fi mất kết nối. Quá trình biên dịch vẫn tiếp tục chạy trên máy chủ.",
+    "captionStart": "Bắt đầu biên dịch qua SSH khi đã bật tính năng duy trì phiên liên tục.",
+    "replayAria": "Phát lại kết nối lại SSH",
+    "playAria": "Phát kết nối lại SSH",
+    "pauseAria": "Tạm dừng kết nối lại SSH",
+    "description": "Một bản dựng đang chạy trên máy chủ trong tmux khi laptop mất Wi-Fi. Asura kết nối lại vào đúng shell đó và hiển thị bản dựng đã hoàn tất."
+  },
+  "workflowFilm": {
+    "groupAria": "Ví dụ minh họa động về quy trình triển khai full-stack",
+    "showcaseAria": "Xem trước ứng dụng desktop Asura",
+    "aiAgentTooltip": "AI Agent",
+    "staging": "Staging",
+    "development": "Phát triển",
+    "bikeCourier": "Giao hàng xe đạp",
+    "bookingNumber": "Đơn đặt #1042",
+    "bookingFailed": "Đặt giao hàng thất bại. Vui lòng thử lại.",
+    "courierBooked": "Đã đặt giao hàng",
+    "bookingProgress": "Đang đặt…",
+    "tryAgain": "Thử lại",
+    "bookCourier": "Đặt giao hàng",
+    "loading": "Đang tải…",
+    "ready": "Sẵn sàng",
+    "eta": "18 phút",
+    "replayAria": "Phát lại hoạt ảnh",
+    "playAria": "Phát hoạt ảnh",
+    "pauseAria": "Tạm dừng hoạt ảnh",
+    "positionAria": "Vị trí hoạt ảnh",
+    "positionValueText": "{current} trên {total} giây",
+    "description": "Một lập trình viên triển khai v42 từ remote-dev-server qua Tailnet. Việc đặt giao hàng trên staging bị lỗi. Lập trình viên chuyển sang Kubernetes và mở AI Agent từ thanh công cụ. AI Agent phát hiện thiếu một cột cơ sở dữ liệu trong nhật ký. Lập trình viên phê duyệt bản migration đang chờ ngay trong terminal của pod staging. Ứng dụng vẫn giữ nguyên ở v42. Thử lại thành công. PostgreSQL hiển thị đơn đặt 1042 với zone_id 7.",
+    "captions": [
+      "Triển khai v42 từ máy chủ dev từ xa.",
+      "Chuyển máy chủ SSH và kiểm thử đặt giao hàng trên staging.",
+      "Đặt giao hàng thất bại. API trả về lỗi 500.",
+      "Nhờ AI Agent điều tra trong Kubernetes.",
+      "Xem lại bản migration đang chờ cho staging.",
+      "Chạy migration 042 trong pod staging. Giữ v42 hoạt động.",
+      "Thử lại đúng đơn đặt đó trên staging.",
+      "Kiểm tra đơn đặt và vùng của nó trong PostgreSQL.",
+      "PostgreSQL xác nhận đơn đặt #1042 với zone_id 7."
+    ]
+  },
+  "rolloutPanel": {
+    "staging": "Staging",
+    "cluster": "Cluster",
+    "nodes": "Nodes",
+    "namespaces": "Namespaces",
+    "events": "Sự kiện",
+    "workloads": "Workloads",
+    "pods": "Pods",
+    "deployments": "Deployments",
+    "replicaSets": "Replica Sets",
+    "jobs": "Jobs",
+    "colName": "Tên",
+    "colReady": "Sẵn sàng",
+    "colNode": "Node",
+    "colStatus": "Trạng thái",
+    "statusRunning": "Đang chạy",
+    "tabOverview": "Tổng quan",
+    "tabLogs": "Nhật ký",
+    "tabPorts": "Cổng",
+    "tabActions": "Thao tác",
+    "aiAgent": "AI Agent",
+    "modeAsk": "Hỏi",
+    "prompt": "Đặt giao hàng bị lỗi sau khi triển khai. Sửa staging.",
+    "readingLogs": "Đang đọc nhật ký pod…",
+    "checkedLogs": "Đã kiểm tra nhật ký và trạng thái migration",
+    "agentSummary": "v42 yêu cầu **zone_id**. Migration 042 thêm cột này vào **bookings**. Áp dụng lên staging chứ?",
+    "approvedOnce": "Đã phê duyệt một lần",
+    "approvalRequired": "Cần phê duyệt",
+    "deny": "Từ chối",
+    "approveOnce": "Phê duyệt một lần",
+    "migrationApplied": "Đã áp dụng migration 042",
+    "runningMigration": "Đang chạy migration…",
+    "composerPlaceholder": "Hỏi Asura…"
+  },
+  "panelTour": {
+    "groupAria": "Bảng",
+    "panels": {
+      "terminal": {
+        "label": "Terminal",
+        "alt": "Bốn bảng terminal dạng lưới: hai máy chủ SSH, một shell cục bộ và một container Docker",
+        "text": "Terminal gốc dùng Ghostty (libghostty-vt), hiển thị trực tiếp trong Avalonia. Hỗ trợ đồ họa Kitty, liên kết nhấp được, nhảy prompt theo ngữ nghĩa và tự động kết nối lại tmux hoặc GNU Screen qua SSH."
+      },
+      "browser": {
+        "label": "Trình duyệt",
+        "alt": "Bảng trình duyệt Chromium nhúng trỏ tới production-api qua SSH đang mở localhost:3000",
+        "text": "Chromium nhúng tích hợp DevTools và WebAuthn. Chọn một kết nối SSH trong bộ chọn máy chủ để mở trực tiếp các cổng localhost từ xa hoặc tên miền nội bộ qua đường hầm. Cookie trình duyệt được tách riêng theo từng không gian làm việc."
+      },
+      "database": {
+        "label": "Cơ sở dữ liệu",
+        "alt": "Bảng Cơ sở dữ liệu hiển thị lưới bảng PostgreSQL, trình sửa hàng trực tiếp và thanh SQL",
+        "text": "PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, ClickHouse, DuckDB, Oracle, Firebird, CockroachDB và Amazon Redshift. Duyệt bảng, sửa hàng trực tiếp và chạy SQL hỗ trợ schema ở cục bộ hoặc qua đường hầm SSH."
+      },
+      "redis": {
+        "label": "Redis",
+        "alt": "Bảng Redis với cây khóa và chế độ xem giá trị JSON",
+        "text": "Trình duyệt khóa với giao diện nhận diện kiểu dữ liệu, tìm kiếm, TTL và pub/sub. Giá trị JSON hiển thị dạng cây thay vì chuỗi thô. Hỗ trợ mô hình Standalone, Sentinel và Cluster."
+      },
+      "docker": {
+        "label": "Docker",
+        "alt": "Bảng Docker đang phát trực tiếp và tìm kiếm nhật ký container",
+        "text": "Container, image, volume và mạng cho daemon cục bộ hoặc engine từ xa. Trên Linux bảng này hiện chỉ đọc. Trên macOS bạn có thể quản lý container trực tiếp. Xem trực tiếp, tìm kiếm nhật ký hoặc kiểm tra chi tiết container."
+      },
+      "kubernetes": {
+        "label": "Kubernetes",
+        "alt": "Bảng Kubernetes liệt kê các pod trên nhiều namespace kèm CPU và bộ nhớ",
+        "text": "Lấy context từ kubeconfig, namespace và workloads với cập nhật theo thời gian thực. Xem trực tiếp nhật ký pod, mở terminal exec, chuyển tiếp cổng mở ngay trong bảng trình duyệt hoặc cơ sở dữ liệu, xem trước và áp dụng manifest, quản lý bản phát hành Helm và drain node."
+      },
+      "git": {
+        "label": "Git",
+        "alt": "Bảng Git với các tệp đã stage và chế độ xem diff",
+        "text": "Trên macOS, stage từng hunk, viết commit và theo dõi biểu đồ commit. Hỗ trợ nhánh, stash, rebase, cherry-pick, bisect, blame, xử lý xung đột, submodule và ký commit. Làm việc trực tiếp ngay trong kho mã nguồn của bạn."
+      },
+      "files": {
+        "label": "Tệp",
+        "alt": "Bảng Tệp hiển thị một thư mục từ xa",
+        "text": "Một bảng tệp duy nhất cho ổ đĩa cục bộ, SFTP, FTP, S3, WebDAV và SMB. Xem trước văn bản, hình ảnh, PDF, mã hex và tệp nén. Tác vụ truyền tệp xếp hàng chạy nền và không bị ngắt khi di chuyển bảng."
+      },
+      "monitor": {
+        "label": "Tiến trình",
+        "alt": "Bảng Tiến trình hiển thị CPU và bộ nhớ theo từng tiến trình",
+        "text": "Danh sách tiến trình thời gian thực gồm CPU, bộ nhớ và PID, hỗ trợ sắp xếp và tìm kiếm. Trỏ sang máy chủ từ xa để theo dõi qua SSH thuần túy. Không cần cài agent trên máy chủ."
+      },
+      "stats": {
+        "label": "Thống kê",
+        "alt": "Bảng Thống kê vẽ biểu đồ CPU, bộ nhớ tiến trình và lưu lượng mạng",
+        "text": "Biểu đồ CPU, bộ nhớ tiến trình và lưu lượng mạng gửi/nhận cho máy cục bộ hoặc từ xa bạn chọn. Không cần cài đặt bất cứ thứ gì lên máy chủ."
+      }
+    }
+  },
+  "home": {
+    "metaTitle": "Terminal, máy chủ và công cụ lập trình trong một ứng dụng gốc",
+    "metaDescription": "Không gian làm việc desktop gốc tốc độ cao kết hợp terminal Ghostty, trình duyệt định tuyến qua SSH, tự động duy trì phiên tmux/Screen, trình khách SQL và Redis, Docker, Kubernetes, VPN theo từng không gian làm việc và AI Agent tùy chọn. Không cần cài gì lên máy chủ.",
+    "heroHeadline1": "Terminal, máy chủ và dữ liệu",
+    "heroHeadline2": "trong một cửa sổ gốc.",
+    "heroLede": "Terminal Ghostty tự động kết nối lại, trình duyệt định tuyến qua SSH, trình khách SQL và Redis, Docker, Kubernetes, VPN theo từng không gian làm việc và AI Agent tùy chọn — xây dựng gốc, không cần cài gì lên máy chủ.",
+    "seeAllPanels": "Xem tất cả 10 bảng",
+    "availOpenSource": "Mã nguồn mở (AGPL-3.0)",
+    "availEarlyAlpha": "Alpha sớm",
+    "availMacos": "macOS",
+    "availAppleSilicon": " (Apple silicon)",
+    "availAndLinux": " & Linux",
+    "availNoElectron": "Không dùng Electron",
+    "whyTitle": "Một ứng dụng thay cho sáu công cụ và một VPN dễ đứt.",
+    "whyLede": "Làm việc với máy chủ từ xa thường đồng nghĩa với việc ghép nối terminal, chuyển tiếp cổng thủ công, GUI cơ sở dữ liệu, trình khách SFTP, bảng điều khiển cluster và VPN toàn hệ thống. Asura kết nối sẵn tất cả ngay từ đầu.",
+    "advantages": [
+      {
+        "title": "Mọi công cụ đều chạy qua SSH thuần túy",
+        "text": "Mỗi bảng trong Asura đều có bộ chọn máy chủ. Chuyển bảng terminal, trình duyệt, cơ sở dữ liệu, Docker, tệp hay tiến trình từ Cục bộ sang một kết nối SSH và mọi thứ hoạt động ngay trên phiên đó. Không cần cài gì lên máy chủ."
+      },
+      {
+        "title": "Duyệt localhost từ xa mà không cần ssh -L",
+        "text": "Khi máy chủ dev hoặc trang quản trị nội bộ đang chạy trên máy từ xa tại localhost:3000, hãy trỏ bảng Chromium tích hợp của Asura vào máy chủ SSH đó và nhập địa chỉ. Lưu lượng và DNS đều được phân giải ngay trên máy chủ."
+      },
+      {
+        "title": "Phiên làm việc bền bỉ qua chế độ ngủ, rớt Wi-Fi và khởi động lại",
+        "text": "Terminal từ xa chạy bên trong các phiên tmux hoặc GNU Screen được quản lý sẵn trên máy chủ. Đóng nắp máy, đổi mạng hay khởi động lại Asura — tác vụ của bạn vẫn chạy tiếp và tự động gắn lại cùng toàn bộ lịch sử cuộn."
+      },
+      {
+        "title": "Tách biệt VPN và VM cho từng không gian làm việc",
+        "text": "Đặt một không gian làm việc trên WireGuard và không gian làm việc khác trên Tailscale hoặc Cisco AnyConnect cùng lúc — mà không chạm vào bảng định tuyến của laptop. Bạn cũng có thể chạy một không gian làm việc trong máy ảo Linux bền vững riêng."
+      }
+    ],
+    "engineeringStrip": "Xây dựng gốc với **.NET 10**, **Avalonia**, **libghostty-vt** và **Chromium** — không Electron, không sidecar Node.js, không telemetry, [lưu trữ cục bộ được mã hóa](security), **AGPL-3.0-only**.",
+    "panelsTitle": "Mười công cụ gốc. Một bộ chọn máy chủ.",
+    "panelsLede": "Gắn, chia đôi và lưu bất kỳ bố cục nào thành một màn hình để mở lại chỉ với một cú nhấp. Trỏ bất kỳ bảng nào vào máy cục bộ hoặc máy chủ SSH.",
+    "panelsMore": "Đầy đủ công nghệ & nền tảng hỗ trợ",
+    "continuityTitle": "Đóng nắp laptop.",
+    "continuityEmphasis": "Bản dựng vẫn tiếp tục chạy.",
+    "continuityLede": "Terminal từ xa luôn sống bên trong `tmux` hoặc GNU Screen sẵn có trên máy chủ — rớt Wi-Fi, đổi mạng hay khởi động lại Asura, bạn vẫn tiếp tục ngay chỗ đang làm dở với đầy đủ lịch sử cuộn.",
+    "continuityPoints": [
+      {
+        "lead": "Tự động kết nối lại SSH:",
+        "body": "Các phiên `asura-*` được quản lý tách biệt khỏi các phiên tmux hoặc Screen khác của bạn, và tự chuyển êm về SSH thuần túy khi máy chủ không có sẵn tmux hay Screen."
+      },
+      {
+        "lead": "Màn hình đã lưu & khôi phục phiên:",
+        "body": "Mở lại toàn bộ bố cục gồm terminal, trình duyệt, SQL và nhật ký chỉ bằng một cú nhấp. Mở lại tab vừa đóng và khôi phục không gian làm việc sau sự cố."
+      }
+    ],
+    "continuityMore": "Xem ví dụ SSH & duy trì phiên",
+    "networkingTitle": "Hai VPN. Một chiếc laptop.",
+    "networkingEmphasis": "Không xung đột.",
+    "networkingLede": "Mở song song môi trường công việc, cá nhân, staging và khách hàng cùng lúc — mỗi nơi có tab riêng, cookie trình duyệt mã hóa riêng và tuyến mạng ở tầng người dùng riêng.",
+    "networkingPoints": [
+      {
+        "lead": "VPN cho từng không gian làm việc:",
+        "body": "Gán WireGuard, OpenVPN, Cisco AnyConnect, exit node Tailscale hoặc proxy SOCKS5/HTTP cho từng không gian làm việc. Bảng định tuyến của máy chủ cục bộ và các ứng dụng khác hoàn toàn không bị ảnh hưởng."
+      },
+      {
+        "lead": "Công tắc ngắt mạng tích hợp:",
+        "body": "Nếu đường hầm bị ngắt, lưu lượng định tuyến của không gian làm việc sẽ dừng lại thay vì âm thầm chuyển sang kết nối trực tiếp của bạn."
+      },
+      {
+        "lead": "Tùy chọn cô lập bằng VM Linux:",
+        "body": "Chạy một không gian làm việc bên trong máy ảo Linux bền vững riêng trên macOS. Chỉ những thư mục máy chủ cục bộ bạn gắn vào mới hiển thị bên trong VM."
+      }
+    ],
+    "networkingMore": "Xem ví dụ VPN đa khách hàng & VM",
+    "isolationTabsAria": "Chế độ xem cô lập không gian làm việc",
+    "isolationTabNetwork": "VPN từng không gian làm việc",
+    "isolationTabVm": "VM Linux cô lập",
+    "isolationShots": {
+      "network": {
+        "alt": "Cài đặt mạng cho không gian làm việc Field đã chọn Corporate AnyConnect, bật công tắc ngắt mạng và tuyến VPN chỉ dành cho không gian làm việc",
+        "caption": "Field sử dụng Corporate AnyConnect. Nếu đường hầm bị ngắt, công tắc ngắt mạng sẽ chặn lưu lượng định tuyến trong không gian làm việc này."
+      },
+      "vm": {
+        "alt": "Trình chỉnh sửa không gian làm việc Asura hiển thị công tắc Cô lập không gian làm việc, image ubuntu:24.04 và các thư mục máy chủ cục bộ được gắn tường minh",
+        "caption": "Một không gian làm việc cô lập có nhân Linux, hệ thống tệp và không gian mạng riêng biệt."
+      }
+    },
+    "agentTitle": "Một agent ngay trong công cụ của bạn.",
+    "agentEmphasis": "Không bao giờ tự ý hành động.",
+    "agentLede": "Khác với thanh bên trình soạn thảo chỉ nhìn thấy tệp cục bộ, agent chạy cùng tiến trình của Asura làm việc trực tiếp trong các terminal, trình duyệt định tuyến SSH, cơ sở dữ liệu và cluster bạn đang mở — dưới các chốt phê duyệt nghiêm ngặt.",
+    "agentShotAlt": "Bảng Kubernetes của Asura cạnh AI Agent đang đề xuất thay đổi số replica của deployment từ 2 lên 3 kèm nút Từ chối và Phê duyệt một lần",
+    "agentShotCaption": "Thẻ phê duyệt thực tế ở chế độ Hỏi: mục tiêu chính xác và diff chờ bạn nhấp chuột, còn dữ liệu bí mật mặc định được ẩn khỏi mô hình.",
+    "agentRows": [
+      {
+        "title": "Không để lại dấu vết trên máy chủ từ xa",
+        "body": "Agent chạy cục bộ bên trong Asura và giao tiếp qua SSH thuần túy. Nó gửi phím bấm thật — nên xử lý được prompt tương tác, `vim` và các giao diện TUI — đồng thời kiểm tra trang web nội bộ qua trình duyệt định tuyến SSH của bạn."
+      },
+      {
+        "title": "Hỏi trước khi thay đổi trạng thái",
+        "body": "Lệnh chạy, chỉnh sửa tệp, câu lệnh ghi SQL và thay đổi Kubernetes đều chờ bạn phê duyệt ở chế độ Hỏi. Các thao tác Kubernetes và desktop mặc định ở trạng thái Tắt. Nhấn bất kỳ phím nào trong terminal để giành lại quyền nhập ngay lập tức."
+      },
+      {
+        "title": "Khóa của bạn, mô hình của bạn, hoặc tắt hẳn",
+        "body": "Agent dùng handle phiên để làm việc với các kết nối đã lưu của bạn. Tự mang khóa Anthropic, OpenAI, Ollama, OpenRouter hay GitHub Copilot, kết nối agent bên ngoài qua MCP cục bộ, hoặc tắt hoàn toàn AI."
+      }
+    ],
+    "agentMore": "Cách hoạt động của quyền, bí mật và MCP",
+    "securityTitle": "Bảo mật vượt xa",
+    "securityEmphasis": "đường hầm SSH.",
+    "securityLede": "SSH mã hóa lưu lượng tới máy chủ của bạn. Asura bảo vệ luôn cả những gì lưu lại trên laptop.",
+    "securityPoints": [
+      {
+        "lead": "Mã hóa dữ liệu lưu trữ.",
+        "body": "Hồ sơ mới mặc định mã hóa cài đặt kết nối, bản xem trước tệp lưu đệm và phiên trình duyệt đã lưu."
+      },
+      {
+        "lead": "Thông tin xác thực trong kho lưu trữ.",
+        "body": "Asura tách mật khẩu và khóa khỏi cài đặt kết nối và ghi nhật ký mỗi lần truy cập vào bí mật đã lưu."
+      },
+      {
+        "lead": "Tự động khóa khi bạn rời máy.",
+        "body": "Đặt mã PIN khởi động để bảo vệ khóa mã hóa và chọn thời gian chờ nhàn rỗi trước khi Asura tự khóa."
+      }
+    ],
+    "securityMore": "Cách Asura bảo vệ dữ liệu của bạn",
+    "securityShotAlt": "Cài đặt Bảo mật & Bí mật của Asura đang bật mã hóa ứng dụng và khóa sau năm phút nhàn rỗi",
+    "securityShotCaption": "Lịch sử phiên mặc định bị tắt. Bật lên để ghi nhớ tên và vị trí. Lệnh đã chạy, đầu ra terminal và thông tin xác thực không bao giờ lưu vào lịch sử đó.",
+    "faqTitle": "Câu hỏi thường gặp",
+    "faqs": [
+      {
+        "q": "Tôi có cần cài đặt gì lên máy chủ không?",
+        "a": "Không. Mọi thao tác từ xa đều chạy qua SSH và SFTP chuẩn. Tính năng duy trì phiên dùng sẵn tmux hoặc GNU Screen trên máy chủ, bảng giám sát tiến trình và tài nguyên đọc dữ liệu bằng lệnh SSH thông thường, còn agent điều khiển PTY chuẩn. Không daemon, không sidecar, không mở thêm cổng."
+      },
+      {
+        "q": "Tính năng duy trì phiên hoạt động thế nào khi mất Wi-Fi?",
+        "a": "Khi bật duy trì phiên trên một máy chủ, Asura gắn các shell từ xa vào phiên tmux hoặc GNU Screen được quản lý dạng asura-* trên máy chủ. Nếu laptop ngủ, đổi mạng hay khởi động lại, tiến trình từ xa vẫn tiếp tục chạy và tự động gắn lại cùng lịch sử cuộn nguyên vẹn. Nếu máy chủ không có tmux lẫn Screen, Asura sẽ chuyển êm về phiên SSH thông thường."
+      },
+      {
+        "q": "Tại sao nên dùng Asura thay cho Ghostty + Chrome + TablePlus + Lens + Claude Code?",
+        "a": "Bạn không phải ghép lại toàn bộ môi trường làm việc mỗi lần kết nối máy chủ hay chuyển khách hàng. Một kết nối SSH nuôi đồng thời terminal, trình duyệt riêng, trình khách cơ sở dữ liệu, tệp và trình theo dõi tiến trình; màn hình đã lưu mở lại toàn bộ bố cục bằng một cú nhấp; và VPN theo từng không gian làm việc giữ mạng khách hàng lẫn cookie hoàn toàn tách biệt."
+      },
+      {
+        "q": "Tôi có thể dùng Asura mà không cần AI không?",
+        "a": "Có. Mọi bảng — terminal, trình duyệt định tuyến SSH, 11 hệ quản trị cơ sở dữ liệu, Redis, Docker, Kubernetes, Git, tệp, giám sát, duy trì phiên và VPN theo từng không gian làm việc — đều hoạt động đầy đủ mà không cần cấu hình bất kỳ nhà cung cấp AI nào."
+      },
+      {
+        "q": "Hiện tại những nền tảng nào được hỗ trợ?",
+        "a": "Asura đang ở giai đoạn alpha sớm với bản dựng đã ký và công chứng cho {shipped}, cùng các bản dựng chưa ký (.deb, .rpm, AppImage, .tar.gz) cho {linux}. Bảng Docker trên Linux hiện chỉ đọc, còn bảng Git và không gian làm việc cô lập hiện mới có trên macOS. {upcoming}."
+      }
+    ]
+  },
+  "workspace": {
+    "metaTitle": "Không gian làm việc, bảng, duy trì phiên và cô lập",
+    "metaDescription": "Khám phá 10 bảng gốc của Asura, tính năng tự động duy trì phiên tmux/Screen, bố cục không gian làm việc đã lưu, VPN theo từng không gian làm việc, cô lập bằng VM Linux bền vững, mã hóa lưu trữ cùng các cơ sở dữ liệu và giao thức được hỗ trợ.",
+    "heroHeadline": "Một không gian làm việc",
+    "heroEmphasis": "cho mỗi dự án.",
+    "heroLede": "Lưu chung bố cục bảng, phiên SSH, hồ sơ trình duyệt và tuyến mạng lại với nhau. Mở lại ngay bất cứ khi nào bạn chuyển dự án.",
+    "heroCta": "Khám phá tất cả 10 bảng",
+    "topicsAria": "Chủ đề không gian làm việc",
+    "topics": {
+      "panels": "Bảng gốc",
+      "continuity": "Duy trì phiên",
+      "isolation": "Cô lập",
+      "security": "Dữ liệu cục bộ",
+      "stack": "Tương thích"
+    },
+    "panelsTitle": "Mười công cụ gốc trong một cửa sổ.",
+    "panelsLede": "Chọn một bảng để xem hoạt động thực tế. Nhấn vào bất kỳ ảnh chụp màn hình nào để xem rõ hơn.",
+    "continuityTitle": "Đóng nắp laptop. Bản dựng vẫn tiếp tục chạy.",
+    "continuityLede": "Giữ cho các tác vụ từ xa tiếp tục chạy khi bạn đổi mạng Wi-Fi, gập máy vào chế độ ngủ hoặc khởi động lại Asura.",
+    "continuityRows": [
+      {
+        "title": "Quản lý tmux & GNU Screen sẵn trên máy chủ",
+        "body": "Bật tính năng duy trì phiên trên một máy chủ SSH và Asura sẽ chạy terminal từ xa bên trong các phiên tmux hoặc Screen được quản lý dạng `asura-*` đã có sẵn trên máy chủ. Khi kết nối lại, tác vụ đang chạy và lịch sử cuộn tự động gắn lại — không cần daemon máy chủ, tự chuyển êm về SSH thuần nếu chưa cài cả hai."
+      },
+      {
+        "title": "Màn hình đã lưu, khôi phục khi mở & phục hồi sau sự cố",
+        "body": "Chia terminal, trình duyệt, trình khách SQL và nhật ký thành các màn hình đặt tên riêng để mở lại cả môi trường bằng một cú nhấp. Phiên đang mở tự khôi phục khi khởi chạy, tab đã đóng có thể mở lại và cơ chế phục hồi sự cố đưa không gian làm việc trở về trạng thái trước đó."
+      },
+      {
+        "title": "Bảng lệnh & Terminal nhanh toàn cục",
+        "body": "Nhảy tới bất kỳ bảng, máy chủ SSH, màn hình đã lưu hay phiên gần đây nào bằng bàn phím, hoặc gọi Terminal nhanh phủ lên cửa sổ hiện tại bằng phím tắt toàn cục (macOS và Linux X11)."
+      },
+      {
+        "title": "Hồ sơ trình duyệt mã hóa tách biệt",
+        "body": "Mỗi không gian làm việc có cookie và bộ nhớ trang web riêng, giúp tài khoản staging, production và nhiều khách hàng cùng đăng nhập song song mà hoàn toàn tách biệt."
+      }
+    ],
+    "continuityShotAlt": "Cài đặt Không gian làm việc và Màn hình của Asura hiển thị các không gian làm việc đặt tên riêng và màn hình đa bảng đã lưu",
+    "continuityShotCaption": "Khôi phục phiên khi mở, không gian làm việc phân màu và màn hình đa bảng đã lưu.",
+    "isolationTitle": "Công cụ nào cần mạng riêng?",
+    "isolationLede": "Định tuyến một bảng trình duyệt riêng lẻ qua SSH, cấp cho cả không gian làm việc một VPN riêng, hoặc chạy nó bên trong VM Linux bền vững.",
+    "boundaries": [
+      {
+        "title": "Đường hầm SSH cho từng bảng",
+        "alt": "Bảng trình duyệt Chromium nhúng trỏ tới production-api qua SSH đang mở localhost:3000",
+        "text": "Chọn một kết nối SSH trong bảng Trình duyệt để mở trực tiếp các cổng localhost từ xa hoặc tên miền nội bộ. Các bảng khác vẫn tiếp tục dùng mạng cục bộ của bạn."
+      },
+      {
+        "title": "VPN hoặc proxy cho từng không gian làm việc",
+        "alt": "Cài đặt mạng cho không gian làm việc Field đã chọn Corporate AnyConnect, bật công tắc ngắt mạng và tuyến VPN chỉ dành cho không gian làm việc",
+        "text": "Gán WireGuard, OpenVPN, Cisco AnyConnect, Tailscale hoặc proxy cho một không gian làm việc. Lưu lượng chạy ở tầng người dùng mà không thay đổi bảng định tuyến máy chủ cục bộ, được bảo vệ bởi công tắc ngắt mạng."
+      },
+      {
+        "title": "VM Linux bền vững cô lập",
+        "alt": "Trình chỉnh sửa không gian làm việc đang bật Cô lập không gian làm việc với ubuntu:24.04 và các thư mục máy chủ cục bộ được gắn",
+        "text": "Chạy không gian làm việc bên trong VM Linux bền vững riêng trên macOS. Chọn một image OCI có thể khởi động như ubuntu:24.04 và chỉ gắn những thư mục mà dự án cần."
+      }
+    ],
+    "securityTitle": "Dữ liệu không gian làm việc được lưu như thế nào?",
+    "securityBody": "Hồ sơ mới mặc định mã hóa cài đặt, bản xem trước lưu đệm và phiên trình duyệt đã lưu. Thông tin xác thực đã lưu nằm trong kho lưu trữ của bạn. Bạn cũng có thể đặt mã PIN khởi động và chọn thời gian nhàn rỗi trước khi Asura tự khóa.",
+    "securityMore": "Cách Asura bảo vệ dữ liệu của bạn",
+    "stackTitle": "Công cụ và nền tảng được hỗ trợ.",
+    "stackDatabasesTitle": "Cơ sở dữ liệu & bộ nhớ đệm",
+    "stackDatabasesBody": "{databases} — cùng trình duyệt Redis chuyên dụng hỗ trợ tìm khóa, kiểm tra TTL và pub/sub.",
+    "stackFilesTitle": "Giao thức tệp",
+    "stackFilesBody": "Duyệt, xem trước và xếp hàng truyền tệp chạy nền trên {fileProviders}.",
+    "stackNetworkTitle": "Tuyến mạng",
+    "stackNetworkBody": "Engine tầng người dùng tích hợp sẵn cho {networkRoutes}.",
+    "stackPlatformsTitle": "Nền tảng desktop",
+    "stackMacos": "**macOS:** {shipped} (đã ký và công chứng, cập nhật trong ứng dụng).",
+    "stackLinux": "**Linux:** {linux} (alpha sớm chưa ký; bảng Docker hiện chỉ đọc, còn bảng Git và không gian làm việc cô lập hiện chỉ có trên macOS).",
+    "stackWindows": "**Windows:** {upcoming}.",
+    "stackDownloadMore": "Tải xuống cho nền tảng của bạn"
+  },
+  "security": {
+    "metaTitle": "Bảo mật và quyền riêng tư không gian làm việc",
+    "metaDescription": "Tìm hiểu cách Asura mã hóa dữ liệu cục bộ, xử lý thông tin xác thực SSH, tách biệt mạng khách hàng và kiểm soát những gì AI Agent có thể truy cập và gửi tới mô hình.",
+    "heroHeadline": "Cách Asura bảo vệ",
+    "heroEmphasis": "không gian làm việc của bạn.",
+    "heroLede": "Lưu thông tin xác thực trong kho cục bộ, tách biệt mạng khách hàng và chọn chính xác những gì AI Agent có thể thấy và làm.",
+    "heroCta": "Kiểm tra mã nguồn mã hóa",
+    "topicsAria": "Chủ đề bảo mật",
+    "topics": {
+      "device": "Dữ liệu cục bộ",
+      "credentials": "Thông tin xác thực",
+      "isolation": "Cô lập khách hàng",
+      "vpn": "Công tắc ngắt mạng VPN",
+      "agent": "Quyền truy cập AI",
+      "data": "Dữ liệu gửi ra ngoài"
+    },
+    "deviceTitle": "Nếu tôi bị mất laptop thì sao?",
+    "deviceP1": "Các hồ sơ Asura mới mặc định mã hóa cài đặt kết nối và bản xem trước tệp lưu đệm, mỗi mục dùng một khóa ngẫu nhiên riêng. Khi bạn thoát ứng dụng, Asura mã hóa các phiên trình duyệt đã lưu, bao gồm cookie, bộ nhớ trang web và lịch sử duyệt web.",
+    "deviceP2": "Nếu bạn rời máy khi Asura vẫn đang mở, tính năng khóa khi nhàn rỗi sẽ ngăn người khác chạm vào phiên làm việc của bạn. Đặt mã PIN khởi động và chọn thời gian chờ tại **Cài đặt → Bảo mật & Bí mật**.",
+    "deviceShotAlt": "Cài đặt Bảo mật và Bí mật đang bật mã hóa, khóa sau năm phút nhàn rỗi và tùy chọn lưu giữ lịch sử phiên",
+    "deviceShotCaption": "Lịch sử phiên mặc định bị tắt. Ví dụ này giữ tối đa 100 mục trong 30 ngày. Lịch sử chỉ ghi tên và vị trí, loại trừ hoàn toàn lệnh, đầu ra và thông tin xác thực.",
+    "pinSummary": "Mã PIN bảo vệ khóa của tôi như thế nào?",
+    "pinP1": "Khi dùng kho hệ thống, Asura kết hợp mã PIN của bạn với một bí mật từ kho và chạy 600.000 vòng PBKDF2 để dẫn xuất khóa bọc lấy các khóa mã hóa. Nhập sai nhiều lần sẽ kích hoạt độ trễ tăng dần và vẫn duy trì ngay cả sau khi khởi động lại.",
+    "pinP2": "Khi các khóa bị niêm phong lúc khởi động, bạn cần mã PIN để mở chúng. Trên các máy Mac hỗ trợ, Touch ID có thể mở khóa ứng dụng sau khi khóa nhàn rỗi.",
+    "pinLink": "Kiểm tra cơ chế bảo vệ khi khởi động",
+    "clipboardSummary": "Chương trình trong terminal có thể sửa bảng tạm của tôi không?",
+    "clipboardP1": "Hồ sơ terminal có các kiểm soát riêng biệt cho việc đọc và ghi bảng tạm. Đặt quyền ghi bảng tạm sang chế độ Hỏi để xem xét yêu cầu của chương trình trước khi nó ghi đè nội dung bảng tạm.",
+    "clipboardP2": "Khi bạn dán văn bản, Asura thay thế các ký tự điều khiển như Escape bằng dấu cách. Dấu xuống dòng vẫn được giữ nguyên, vì vậy hãy kiểm tra kỹ các lệnh nhiều dòng trước khi dán.",
+    "credentialsTitle": "Thông tin xác thực của tôi được lưu ở đâu?",
+    "credentialsP1": "Asura lưu cụm mật khẩu SSH, mật khẩu cơ sở dữ liệu, thông tin xác thực VPN và khóa API trong macOS Keychain hoặc Linux Secret Service. Nếu kho hệ thống không khả dụng, hồ sơ mới có thể dùng kho cục bộ được mã hóa bảo vệ bằng cụm mật khẩu.",
+    "credentialsFlowTitle": "Cách mật khẩu đã lưu đi tới OpenSSH",
+    "credentialsFlow": [
+      {
+        "title": "Kết nối",
+        "body": "Hồ sơ chỉ giữ một tham chiếu tới mật khẩu đã lưu."
+      },
+      {
+        "title": "Vé dùng một lần",
+        "body": "Một vé cho kết nối này sẽ hết hạn sau 30 giây."
+      },
+      {
+        "title": "Kho lưu trữ",
+        "body": "Asura xác minh vé trước khi truy xuất mật khẩu."
+      },
+      {
+        "title": "OpenSSH",
+        "body": "Trình trợ giúp trả lời lời nhắc mà không đưa mật khẩu lên dòng lệnh."
+      }
+    ],
+    "credentialsP2": "Asura ghi lại các lần truy cập kho vào nhật ký kiểm toán cục bộ. Nhật ký chỉ dùng định danh ẩn cho thông tin xác thực và bỏ qua giá trị thật.",
+    "credentialsP3": "**Khóa máy chủ SSH.** Asura yêu cầu bạn kiểm tra khóa máy chủ mới và ghim khóa bạn tin cậy. Nếu khóa thay đổi, hãy xác minh dấu vân tay với người quản trị máy chủ trước khi chấp nhận.",
+    "credentialsLink": "Đọc thiết kế bộ môi giới thông tin xác thực",
+    "isolationTitle": "Làm sao để tách biệt hai khách hàng?",
+    "isolationP1": "Cấp cho mỗi khách hàng một không gian làm việc có hồ sơ trình duyệt và tuyến mạng riêng. Bạn có thể đăng nhập đồng thời vào hai bảng điều khiển ở cùng một địa chỉ bằng cookie khác nhau, kể cả khi cả hai khách hàng dùng chung dải IP riêng. Với phiên đăng nhập dùng một lần, hồ sơ trình duyệt riêng tư sẽ bị hủy ngay khi đóng bảng.",
+    "isolationP2": "Với các dự án cần hệ thống tệp và nhân tách biệt, hãy chạy không gian làm việc trong VM Linux bền vững trên macOS. Chọn đúng thư mục máy chủ cục bộ cần gắn. Thư mục được gắn sẽ chia sẻ với máy khách, nên chỉ gắn những gì dự án cần.",
+    "isolationShotAlt": "Trình chỉnh sửa không gian làm việc đang bật cô lập Linux, bộ chọn image OCI và danh sách thư mục máy chủ cục bộ được gắn",
+    "isolationLink": "Khám phá thiết lập không gian làm việc khách hàng",
+    "vpnTitle": "Điều gì xảy ra nếu VPN bị ngắt?",
+    "vpnP1": "Khi công tắc ngắt mạng được bật, Asura chặn mọi lưu lượng đi qua tuyến của không gian làm việc cho tới khi kết nối lại. Các không gian làm việc khác vẫn tiếp tục dùng tuyến riêng của chúng.",
+    "vpnRegularTerm": "Không gian làm việc thông thường",
+    "vpnRegularDesc": "Công tắc ngắt mạng bảo vệ lưu lượng đã được định tuyến. Chương trình bỏ qua cài đặt proxy vẫn có thể kết nối qua mạng của máy tính.",
+    "vpnIsolatedTerm": "Không gian làm việc cô lập",
+    "vpnIsolatedDesc": "VM thực thi công tắc ngắt mạng ngay tại ranh giới mạng. Dùng chế độ này khi mọi tiến trình trong máy khách phải ngừng gửi lưu lượng nếu đường hầm gặp sự cố.",
+    "vpnLink": "Đọc thiết kế cô lập",
+    "agentTitle": "AI Agent có thể thấy và làm gì?",
+    "agentP1": "AI hoàn toàn tùy chọn. Nếu bật, bạn thiết lập quyền cho từng chức năng trong không gian làm việc. Ở chế độ Hỏi, bạn xem trước thao tác đề xuất cùng mục tiêu rồi chọn Phê duyệt một lần hoặc Từ chối. Gõ phím trong terminal sẽ lập tức giành lại quyền điều khiển từ agent.",
+    "agentShotAlt": "AI Agent xin phép mở fleet.example.dev trong trình duyệt, kèm nút Từ chối và Phê duyệt một lần",
+    "agentShotCaption": "Phê duyệt yêu cầu này chỉ cho phép điều hướng một lần tới địa chỉ đang hiển thị.",
+    "agentP2": "Asura cấp cho agent một handle phiên mà không bao giờ giao mật khẩu đã lưu. Mặc định ứng dụng sẽ che các bí mật nhận diện được khi dán vào ô trò chuyện. Hãy tự kiểm tra đầu ra terminal khi chia sẻ vì câu lệnh có thể in ra giá trị nhạy cảm.",
+    "agentPermissionsLink": "So sánh các chế độ quyền",
+    "agentThreatModelLink": "Đọc mô hình mối đe dọa của agent",
+    "dataTitle": "Dữ liệu nào rời khỏi máy tôi?",
+    "dataLede": "Asura không yêu cầu tài khoản đám mây và không gửi telemetry sử dụng.",
+    "dataItems": [
+      {
+        "term": "Máy chủ và dịch vụ",
+        "desc": "Lệnh, truy vấn và truyền tệp chỉ gửi tới các máy chủ bạn chọn, qua kết nối và tuyến mạng cấu hình cho từng bảng."
+      },
+      {
+        "term": "Nhà cung cấp AI",
+        "desc": "Tin nhắn và ngữ cảnh chia sẻ, bao gồm đầu ra terminal và trang web được kiểm tra, đi tới nhà cung cấp mô hình bạn cấu hình. Chọn mô hình chạy cục bộ để giữ toàn bộ suy luận trên máy bạn."
+      },
+      {
+        "term": "Công cụ bên ngoài",
+        "desc": "Máy chủ MCP cục bộ của Asura mặc định tắt. Nếu bạn bật lên, trình khách kết nối có thể gọi công cụ dưới đúng quyền của không gian làm việc và nhận kết quả. Mỗi trình khách tự kiểm soát những gì nó gửi đi tiếp."
+      },
+      {
+        "term": "Kiểm tra cập nhật",
+        "desc": "Các bản dựng hỗ trợ cập nhật trong ứng dụng sẽ kết nối GitHub để kiểm tra bản phát hành mới. [Kiểm tra mã cập nhật](updateCode)."
+      }
+    ],
+    "finishTitle": "Dùng thử Asura",
+    "finishCta": "Tải xuống cho macOS hoặc Linux"
+  },
+  "ai": {
+    "metaTitle": "AI Agent, quyền hạn và quyền riêng tư",
+    "metaDescription": "Tìm hiểu cách AI Agent chạy cùng tiến trình tùy chọn của Asura làm việc trong terminal, trình duyệt định tuyến SSH, cơ sở dữ liệu và cluster Kubernetes với phê duyệt tường minh, giành lại bàn phím tức thì và kho thông tin xác thực.",
+    "heroHeadline": "AI ngay trong công cụ,",
+    "heroEmphasis": "theo điều kiện của bạn.",
+    "heroLede": "Để một agent tùy chọn hỗ trợ trong terminal, trình duyệt, cơ sở dữ liệu và cluster của bạn. Chọn nhà cung cấp của riêng bạn hoặc chạy mô hình cục bộ với Ollama.",
+    "heroCta": "So sánh quyền hạn",
+    "topicsAria": "Chủ đề AI",
+    "topics": {
+      "agent": "Điều khiển agent",
+      "permissions": "Quyền hạn",
+      "data": "Chia sẻ dữ liệu"
+    },
+    "agentTitle": "Agent hoạt động như thế nào?",
+    "agentLede": "Agent chạy cục bộ bên trong Asura và làm việc ngay trên các phiên bạn đang mở. Bạn không cần cài đặt gì lên máy chủ.",
+    "agentShotAlt": "Asura yêu cầu phê duyệt tường minh để thay đổi quy mô deployment/api từ 2 lên 3 replica, kèm nút Từ chối, Phê duyệt một lần và bật chế độ che bí mật thô",
+    "agentShotCaption": "Phê duyệt chế độ Hỏi cho thao tác thay đổi Kubernetes: hiển thị rõ cluster, namespace và diff trước khi chạy, kèm tính năng che bí mật đang bật ở góc dưới bên phải.",
+    "agentRows": [
+      {
+        "title": "Điều khiển terminal thật & trình duyệt định tuyến SSH",
+        "body": "Gửi phím bấm thật qua phiên SSH sẵn có — xử lý tốt prompt tương tác, `vim` và giao diện TUI — đồng thời kiểm tra trang web qua đường hầm SSH bằng ảnh chụp ngữ nghĩa trợ năng thay vì đoán tọa độ pixel."
+      },
+      {
+        "title": "Phê duyệt có kiểu dữ liệu cùng mục tiêu chính xác",
+        "body": "Ở chế độ Hỏi, mọi thao tác thay đổi trạng thái đều hiển thị chính xác tài nguyên, câu lệnh hoặc diff xem trước. Phê duyệt một lần hoặc từ chối chỉ bằng một cú nhấp."
+      },
+      {
+        "title": "Giành lại bàn phím tức thì",
+        "body": "Nhấn bất kỳ phím nào trong terminal mà agent đang điều khiển để thu hồi quyền nhập của nó ngay lập tức. Bạn không bao giờ phải giành giật shell với agent."
+      },
+      {
+        "title": "Thông tin xác thực đã lưu luôn nằm trong kho",
+        "body": "Agent dùng handle phiên để làm việc với các kết nối đã lưu. Asura tự truy xuất thông tin xác thực từ kho khi kết nối và mặc định che các bí mật nhận diện được khi dán vào trò chuyện."
+      }
+    ],
+    "permissionsTitle": "Agent có thể tự làm những gì?",
+    "permissionsLede": "Thiết lập mức quyền cho từng chức năng trong mỗi không gian làm việc.",
+    "permissions": [
+      {
+        "level": "Tắt",
+        "badge": "Đã tắt",
+        "text": "Chức năng hoàn toàn không khả dụng với agent. Kubernetes và tự động hóa ứng dụng desktop mặc định ở mức Tắt."
+      },
+      {
+        "level": "Hỏi",
+        "badge": "Mặc định cho thay đổi",
+        "text": "Mọi câu lệnh, chỉnh sửa tệp, ghi SQL hay thay đổi cluster được đề xuất đều tạm dừng và hiển thị mục tiêu chính xác cho tới khi bạn nhấn Phê duyệt một lần hoặc Từ chối."
+      },
+      {
+        "level": "Tự động",
+        "badge": "Thường lệ & chỉ đọc",
+        "text": "Cho phép các thao tác quan sát đủ điều kiện và tác vụ thường lệ mà không hỏi lại mỗi lần. Thao tác nhấp chuột và gõ phím ở các ứng dụng desktop khác vẫn cần phê duyệt."
+      },
+      {
+        "level": "Toàn quyền truy cập",
+        "badge": "Giới hạn thời gian",
+        "text": "Cấp quyền tự chủ rộng hơn một cách tường minh trong khoảng thời gian cố định bạn chọn bên trong không gian làm việc hiện tại."
+      }
+    ],
+    "dataTitle": "Dữ liệu của bạn đi đâu?",
+    "dataLede": "Bạn quyết định mô hình hay công cụ bên ngoài nào được thấy ngữ cảnh không gian làm việc. Asura không có proxy AI lưu trữ trung gian và không gửi telemetry sử dụng.",
+    "dataLocalTitle": "Ở lại trên máy tính của bạn",
+    "dataLocalBody": "Agent chạy ngay trong ứng dụng desktop. Asura lưu thông tin xác thực đã lưu trong [kho thông tin xác thực của bạn](credentials). Bí mật in ra trên terminal vẫn có thể xuất hiện trong đầu ra bạn chia sẻ với mô hình.",
+    "dataModelTitle": "Chỉ gửi tới mô hình bạn chọn",
+    "dataModelBody": "Tin nhắn, đầu ra terminal được chọn và nội dung trang đã kiểm tra đi thẳng từ máy bạn tới nhà cung cấp đã cấu hình — hoặc giữ 100% cục bộ với Ollama.",
+    "dataSupportedNow": "**Hỗ trợ hiện tại:** {providers}.",
+    "dataComingSoon": "Sắp hỗ trợ: {providersComingSoon}.",
+    "dataMcpTitle": "Agent bên ngoài qua MCP cục bộ",
+    "dataMcpBody": "Thích dùng Claude Code, Codex hay trình khách MCP khác? Bật máy chủ MCP localhost tùy chọn của Asura (mặc định tắt). Các công cụ bên ngoài đi qua đúng bộ quyền không gian làm việc, lời nhắc phê duyệt và nhật ký kiểm toán đó.",
+    "dataMcpLink": "Đọc hướng dẫn thiết lập MCP"
+  },
+  "start": {
+    "metaTitle": "Tải xuống và bắt đầu",
+    "metaDescription": "Tải Asura cho macOS (Apple silicon) hoặc Linux (.deb, .rpm, AppImage, .tar.gz), cài đặt trong vài giây và thử ngay không gian làm việc định tuyến SSH đầu tiên của bạn.",
+    "heroHeadline": "Tải Asura cho",
+    "heroEmphasis": "macOS và Linux.",
+    "heroLede": "Miễn phí và mã nguồn mở theo giấy phép AGPL-3.0-only. Bản alpha sớm chạy trên Apple silicon và Linux. Windows đang được phát triển.",
+    "heroCta": "Hướng dẫn cài đặt",
+    "installTitle": "Sẵn sàng chạy chỉ trong một phút.",
+    "installLede": "Trên macOS, giải nén và kéo Asura vào Applications (đã ký, công chứng và cập nhật trong ứng dụng). Trên Linux, sao chép lệnh cài gói bên dưới.",
+    "installMore": "Đầy đủ ghi chú Linux & sandbox",
+    "installTabsAria": "Định dạng gói Linux",
+    "installTabs": {
+      "deb": {
+        "label": "Debian / Ubuntu (.deb)",
+        "note": "Cài đặt vào /opt/asura, thêm asura vào PATH và cấu hình trình trợ giúp sandbox của Chromium. Thay linux-x64 bằng linux-arm64 trên máy ARM."
+      },
+      "rpm": {
+        "label": "Fedora / RHEL (.rpm)",
+        "note": "Cài đặt vào /opt/asura, thêm asura vào PATH và cấu hình các thư viện cần thiết. Thay linux-x64 bằng linux-arm64 trên máy ARM."
+      },
+      "appimage": {
+        "label": "AppImage (cập nhật trong ứng dụng)",
+        "note": "Tự cập nhật tại chỗ. Cần FUSE (fuse3) và keyring desktop đã mở khóa. Dùng Asura-aarch64.AppImage trên máy ARM."
+      }
+    },
+    "firstSessionTitle": "Thử duyệt localhost từ xa qua SSH.",
+    "firstSessionLede": "Cách nhanh nhất để cảm nhận sự khác biệt của Asura — không cần khóa API AI.",
+    "firstSessionSteps": [
+      {
+        "title": "01   Kết nối một terminal SSH",
+        "body": "Tạo kết nối SSH mới bằng khóa sẵn có, SSH agent hoặc mật khẩu, rồi mở một bảng terminal trên máy chủ đó."
+      },
+      {
+        "title": "02   Trỏ bảng Trình duyệt tới cùng máy chủ",
+        "body": "Chia thêm một bảng Trình duyệt bên cạnh terminal, đổi bộ chọn máy chủ từ `Cục bộ` sang kết nối SSH của bạn, rồi mở một dịch vụ đang chạy trên máy chủ từ xa (ví dụ `http://localhost:3000`)."
+      },
+      {
+        "title": "03   Lưu bố cục thành màn hình",
+        "body": "Thêm bảng Cơ sở dữ liệu, Docker hoặc Tiến trình trỏ vào cùng máy chủ đó, rồi lưu màn hình để lần sau mở lại toàn bộ môi trường chỉ bằng một cú nhấp."
+      }
+    ],
+    "firstSessionMore": "Khám phá tất cả bảng & tính năng không gian làm việc",
+    "faqTitle": "Câu hỏi thường gặp về cài đặt & nền tảng",
+    "faqs": [
+      {
+        "q": "Terminal SSH kết nối được, nhưng bảng Trình duyệt không truy cập được localhost trên máy chủ.",
+        "a": "Kiểm tra xem bộ chọn máy chủ của bảng Trình duyệt đã đặt sang kết nối SSH của bạn chưa (không phải Cục bộ), dịch vụ có đang lắng nghe trên cổng đó không, và máy chủ SSH có cho phép chuyển tiếp TCP (AllowTcpForwarding yes) hay không."
+      },
+      {
+        "q": "Tôi nên chọn gói Linux nào?",
+        "a": "Dùng .deb trên Debian/Ubuntu và .rpm trên Fedora/RHEL — cả hai đều tự cấu hình trình trợ giúp sandbox của Chromium (cần thiết trên Ubuntu 24.04+ nơi user namespace không đặc quyền bị giới hạn). Dùng AppImage nếu muốn cập nhật trong ứng dụng, hoặc tệp nén .tar.gz cho các bản phân phối khác."
+      },
+      {
+        "q": "Hiện tại macOS và Linux khác nhau ở điểm nào?",
+        "a": "Asura cho {shipped} bao gồm bảng Git, không gian làm việc cô lập, bản dựng đã ký và cập nhật trong ứng dụng. Các bản dựng sớm cho {linux} chưa ký và có bảng Docker chỉ đọc. {upcoming}."
+      },
+      {
+        "q": "Tôi có thể dùng Asura hoàn toàn cục bộ mà không cần máy chủ từ xa hay AI không?",
+        "a": "Có. Mở terminal Ghostty cục bộ, trỏ Trình duyệt tới máy chủ dev cục bộ, duyệt SQLite, PostgreSQL và Docker cục bộ, và lưu bố cục đa bảng — mà hoàn toàn không cần cấu hình AI."
+      }
+    ],
+    "onwardBuild": "Biên dịch từ mã nguồn trên GitHub",
+    "onwardAi": "Tìm hiểu cách AI & quyền hạn hoạt động →"
+  },
+  "useCasePage": {
+    "exploreAllPanels": "Khám phá tất cả 10 bảng",
+    "overviewTopic": "Tổng quan",
+    "tableBefore": "Trước đây",
+    "tableAfter": "Với Asura",
+    "faqTitle": "Câu hỏi thường gặp về {label}"
+  },
+  "useCases": {
+    "remote-servers": {
+      "label": "SSH & Máy chủ từ xa",
+      "audience": "Kỹ sư Backend & Hệ thống",
+      "summary": "Mở localhost từ xa trong bảng trình duyệt, duyệt tệp qua SFTP, theo dõi tiến trình và giữ bản dựng chạy xuyên suốt lúc rớt Wi-Fi — không cần cài gì lên máy chủ.",
+      "pageTitle": "Asura cho SSH & máy chủ Linux từ xa",
+      "description": "Quản trị máy chủ Linux từ xa trong một cửa sổ desktop gốc duy nhất: terminal SSH Ghostty, trình duyệt định tuyến SSH cho localhost từ xa, tệp SFTP, thống kê tiến trình trực tiếp và tự động duy trì phiên tmux/Screen không cần agent máy chủ.",
+      "hero": {
+        "headline": "Một máy chủ SSH.",
+        "emphasis": "Đầy đủ công cụ.",
+        "lede": "Duyệt localhost từ xa, chỉnh sửa tệp, truy vấn cơ sở dữ liệu và theo dõi tiến trình trên cùng một kết nối SSH. Không cần cài gì lên máy chủ.",
+        "alt": "Bốn terminal Asura gốc chia lưới đang kết nối tới production-api, staging-web, local-dev và một container Docker"
+      },
+      "comparisons": [
+        {
+          "before": "Phải chạy ssh -L 3000:localhost:3000 mỗi lần cần mở máy chủ dev từ xa hay bảng quản trị nội bộ.",
+          "after": "Chọn máy chủ SSH trong bảng Trình duyệt của Asura và mở trực tiếp localhost:3000. DNS và lưu lượng đều phân giải ngay trên máy chủ."
+        },
+        {
+          "before": "Mất sạch nhật ký biên dịch hoặc migration kéo dài 20 phút khi laptop ngủ hay rớt Wi-Fi.",
+          "after": "Tính năng duy trì phiên tmux hoặc GNU Screen được quản lý giữ tiến trình từ xa luôn sống và tự động gắn lại cùng lịch sử cuộn nguyên vẹn."
+        },
+        {
+          "before": "Mở Cyberduck cho tệp, TablePlus cho SQL và các script rời rạc để xem CPU và bộ nhớ.",
+          "after": "Chuyển bất kỳ bảng nào từ Cục bộ sang máy chủ SSH — tệp, cơ sở dữ liệu, tiến trình và thống kê đều chạy qua cùng kết nối SSH đó."
+        }
+      ],
+      "examples": {
+        "localhost": {
+          "label": "Trình duyệt từ xa",
+          "title": "Kiểm tra máy chủ dev riêng hoặc trang quản trị trên VM đám mây",
+          "scenario": "Dịch vụ của bạn lắng nghe trên 127.0.0.1:3000 ở một máy chủ nội bộ không mở cổng công khai. Mở bảng Trình duyệt cạnh terminal SSH, chuyển bộ chọn máy chủ sang kết nối SSH đó và tải thẳng http://localhost:3000.",
+          "points": [
+            "Tên miền nội bộ và IP mạng con riêng được phân giải trên máy từ xa, không phải trên laptop của bạn.",
+            "Tải lại trang trong khi xem trực tiếp nhật ký truy cập máy chủ cuộn ngay bên cạnh.",
+            "Lưu bố cục chia đôi thành màn hình để lần sau mở lại cả hai bảng chỉ bằng một cú nhấp."
+          ],
+          "alt": "Bảng trình duyệt Chromium nhúng trỏ tới production-api qua SSH đang mở localhost:3000"
+        },
+        "continuity": {
+          "label": "Duy trì phiên",
+          "title": "Đóng laptop giữa chừng lúc biên dịch mà không làm chết tác vụ từ xa",
+          "scenario": "Chạy một tác vụ biên dịch, sao lưu hay migration cơ sở dữ liệu dài trên máy chủ từ xa, sau đó đổi từ Wi-Fi văn phòng sang phát mạng di động hoặc gập nắp máy. Asura bọc các shell từ xa trong phiên tmux hoặc GNU Screen được quản lý dạng asura-* sẵn có trên máy chủ.",
+          "points": [
+            "Khi bạn kết nối lại hoặc mở lại Asura, terminal tự động gắn lại vào phiên đang chạy và giữ nguyên lịch sử cuộn.",
+            "Không cần cài daemon hay agent phía máy chủ — nếu không có tmux lẫn Screen, Asura tự chuyển êm sang SSH thuần túy.",
+            "Gọi ngay bất kỳ máy chủ, màn hình hay bảng đã lưu nào từ bảng lệnh hoặc Terminal nhanh toàn cục."
+          ]
+        },
+        "processes": {
+          "label": "Tiến trình",
+          "title": "Kiểm tra CPU, bộ nhớ tăng đột biến và tệp cấu hình từ xa mà không cài agent",
+          "scenario": "Một VM production bỗng chạy chậm. Trỏ bảng Tiến trình và Thống kê vào máy chủ SSH để sắp xếp tiến trình trực tiếp và xem biểu đồ CPU, bộ nhớ, mạng — rồi mở bảng Tệp qua SFTP ở bảng bên cạnh để kiểm tra nhật ký hoặc tệp cấu hình.",
+          "points": [
+            "Bảng Tệp hỗ trợ {fileProviders} kèm trình xem trước tích hợp cho văn bản, hình ảnh, PDF, mã hex và tệp nén.",
+            "Giám sát lấy mẫu bằng lệnh thông thường qua phiên SSH hiện có — không cần mở thêm cổng exporter.",
+            "Asura lưu mật khẩu và cụm mật khẩu SSH trong kho thông tin xác thực của bạn."
+          ],
+          "alt": "Trình giám sát tiến trình trực tiếp có thể sắp xếp hiển thị PID, CPU và mức dùng bộ nhớ trong Asura"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Asura có cài đặt gì lên máy chủ Linux của tôi không?",
+          "a": "Không. Mọi thao tác từ xa đều dùng SSH và SFTP chuẩn. Duy trì phiên sử dụng sẵn tmux hoặc GNU Screen trên máy chủ, còn giám sát dùng các lệnh hệ thống tiêu chuẩn qua SSH."
+        },
+        {
+          "q": "Trình duyệt từ xa cần cấu hình gì trên máy chủ SSH?",
+          "a": "Chỉ cần tính năng chuyển tiếp TCP tiêu chuẩn của SSH (AllowTcpForwarding yes). Bạn không cần mở cổng tường lửa hay chạy reverse proxy trên máy."
+        },
+        {
+          "q": "Nó có hoạt động với ~/.ssh/config và ssh-agent hiện có của tôi không?",
+          "a": "Có. Bạn có thể kết nối bằng khóa SSH, ssh-agent hoặc mật khẩu, có xác minh khóa máy chủ và lưu thông tin xác thực trong kho của bạn."
+        }
+      ]
+    },
+    "devops": {
+      "label": "DevOps & Kubernetes",
+      "audience": "Kỹ sư SRE & Nền tảng",
+      "summary": "Gom các pod Kubernetes, bản phát hành Helm, nhật ký Docker, cơ sở dữ liệu SQL và bảng điều khiển nội bộ trong các bố cục đã lưu — kèm hỗ trợ AI tùy chọn có phê duyệt tường minh.",
+      "pageTitle": "Asura cho DevOps, Docker và Kubernetes",
+      "description": "Không gian làm việc desktop gốc cho kỹ sư SRE và nền tảng: workloads Kubernetes, nhật ký pod, lịch sử Helm, container Docker, cơ sở dữ liệu, Redis và bảng điều khiển định tuyến SSH trong một cửa sổ.",
+      "hero": {
+        "headline": "Toàn bộ cluster",
+        "emphasis": "trong một góc nhìn.",
+        "lede": "Gom pod Kubernetes, nhật ký container, truy vấn cơ sở dữ liệu và bảng điều khiển nội bộ lại với nhau. Mở lại trọn vẹn bố cục mỗi khi có cảnh báo mới.",
+        "alt": "Bảng Kubernetes của Asura hiển thị các pod trên nhiều namespace cạnh nhật ký container phát trực tiếp kèm công tắc xem container trước đó"
+      },
+      "comparisons": [
+        {
+          "before": "Chuyển qua lại giữa kubectl ở một terminal, Lens ở cửa sổ khác, Docker Desktop và trình duyệt để xem chỉ số.",
+          "after": "Kiểm tra pod, nhật ký container trước đó, phiên bản Helm, luồng Docker và giao diện web nội bộ ngay cạnh nhau."
+        },
+        {
+          "before": "Dựng lại toàn bộ chuyển tiếp cổng và chia cửa sổ terminal mỗi lần nhận cảnh báo trực sự cố cho cùng một dịch vụ.",
+          "after": "Lưu một bố cục màn hình cho từng dịch vụ một lần duy nhất và mở lại đúng không gian xử lý sự cố bằng một cú nhấp."
+        },
+        {
+          "before": "Lo lắng trợ lý lập trình AI tự ý chạy lệnh kubectl gây hỏng dữ liệu mà không hỏi trước.",
+          "after": "Các thao tác Kubernetes mặc định Tắt; ở chế độ Hỏi, mọi lệnh scale, rollback hay đổi manifest đều hiện rõ diff và chờ bạn nhấp phê duyệt."
+        }
+      ],
+      "examples": {
+        "helm": {
+          "label": "Bản phát hành Helm",
+          "title": "Truy vết bản triển khai lỗi từ nhật ký CrashLoopBackOff tới lịch sử phiên bản Helm",
+          "scenario": "Một dịch vụ bắt đầu trả về 502 sau đợt triển khai. Mở màn hình production đã lưu: kiểm tra các pod chưa sẵn sàng, đọc nhật ký container bị sập trước đó và so sánh các bản phát hành Helm gần đây mà không rời cửa sổ.",
+          "points": [
+            "Dùng sẵn các context trong kubeconfig của bạn với cập nhật workloads theo thời gian thực trên mọi namespace.",
+            "Xem trực tiếp nhật ký pod, mở shell exec tương tác trong container, quản lý chuyển tiếp cổng và xem hoặc áp dụng manifest sau khi rà soát.",
+            "Theo dõi lịch sử bản phát hành Helm, so sánh phiên bản và thực hiện bảo trì node ngay trên cùng bảng gốc."
+          ],
+          "alt": "Bảng Kubernetes của Asura hiển thị các bản phát hành Helm và lịch sử phiên bản cạnh thanh điều hướng cluster"
+        },
+        "docker": {
+          "label": "Nhật ký Docker",
+          "title": "Kiểm tra stack Docker cục bộ hoặc từ xa song song nhật ký container trực tiếp",
+          "scenario": "Kiểm tra stack staging đang chạy trên máy chủ từ xa qua SSH hoặc daemon Docker cục bộ. Nhóm container theo dự án Compose, lọc nhật ký đang phát, kiểm tra volume và mạng, hoặc vào thẳng shell của container.",
+          "points": [
+            "Làm việc với cả Docker engine cục bộ lẫn daemon từ xa kết nối qua SSH.",
+            "Phát trực tiếp và tìm kiếm nhật ký container kèm dòng ngữ cảnh trong khi giữ bảng cơ sở dữ liệu hoặc Redis mở ngay bên cạnh.",
+            "Lưu ý: trên Linux bảng Docker hiện chỉ đọc; đầy đủ tính năng điều khiển vòng đời container hiện có trên macOS."
+          ],
+          "alt": "Bảng Docker của Asura liệt kê các stack Compose và container cạnh nhật ký phát trực tiếp hỗ trợ tìm kiếm"
+        },
+        "approval": {
+          "label": "Phê duyệt AI",
+          "title": "Để AI Agent tùy chọn đọc nhật ký — và dừng lại trước khi thay đổi cluster",
+          "scenario": "Nhờ agent kiểm tra các pod bị lỗi hoặc đề xuất đổi số replica. Nó đọc trạng thái cluster và hiện thẻ phê duyệt có kiểu dữ liệu ghi rõ cluster, namespace và thay đổi cụ thể trước khi thực thi bất kỳ thao tác nào.",
+          "points": [
+            "Chức năng Kubernetes và desktop mặc định ở trạng thái Tắt — chỉ bật những gì bạn muốn cho từng không gian làm việc.",
+            "Chọn Phê duyệt một lần hoặc Từ chối cho từng thay đổi. Thông tin xác thực đã lưu luôn nằm trong kho.",
+            "Thích dùng Claude Code hay Codex? Chia sẻ công cụ Asura qua máy chủ MCP localhost tùy chọn với đúng cơ chế phê duyệt đó."
+          ],
+          "alt": "Bảng pod Kubernetes bên cạnh AI Agent của Asura hiển thị thẻ phê duyệt thay đổi quy mô deployment/api từ 2 lên 3 replica"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Asura thay thế kubectl và Helm hay làm việc song song với chúng?",
+          "a": "Cả hai. Bạn có giao diện Kubernetes gốc tốc độ cao cho workloads, nhật ký, exec, chuyển tiếp cổng, manifest và lịch sử Helm — cùng terminal Ghostty ngay bên cạnh bất cứ khi nào cần gõ lệnh kubectl trực tiếp."
+        },
+        {
+          "q": "Tôi có thể giám sát máy chủ từ xa mà không cần agent Prometheus hay Datadog không?",
+          "a": "Có. Bảng Tiến trình và Thống kê của Asura lấy mẫu CPU, bộ nhớ và mạng trực tiếp qua SSH thuần túy, còn Kubernetes cũng tích hợp với cluster metrics khi sẵn có."
+        },
+        {
+          "q": "Docker có được hỗ trợ trên cả macOS và Linux không?",
+          "a": "Có, nhưng trong bản alpha sớm trên Linux hiện tại, bảng Docker chỉ hỗ trợ chế độ đọc (kiểm tra container và xem trực tiếp nhật ký). Các thao tác điều khiển container đầy đủ có trên macOS."
+        }
+      ]
+    },
+    "client-work": {
+      "label": "Mạng khách hàng & VPN",
+      "audience": "Chuyên gia tư vấn & Nhóm đa khách hàng",
+      "summary": "Chạy WireGuard, Tailscale, Cisco AnyConnect và OpenVPN đồng thời trong các không gian làm việc riêng — kèm cookie cô lập, kết nối SSH riêng và tùy chọn VM Linux.",
+      "pageTitle": "Asura cho chuyên gia tư vấn và nhiều VPN khách hàng",
+      "description": "Mở song song nhiều môi trường khách hàng trên cùng một laptop: VPN tầng người dùng theo từng không gian làm việc có công tắc ngắt mạng, cookie trình duyệt mã hóa tách biệt và tùy chọn VM Linux bền vững.",
+      "hero": {
+        "headline": "Hai VPN khách hàng.",
+        "emphasis": "Một chiếc laptop.",
+        "lede": "Cấp cho mỗi khách hàng một không gian làm việc với tuyến VPN và hồ sơ trình duyệt riêng. Luôn đăng nhập cả hai mạng trong khi laptop vẫn giữ nguyên kết nối bình thường.",
+        "alt": "Cài đặt mạng cho không gian làm việc Field đã chọn Corporate AnyConnect, bật công tắc ngắt mạng và tuyến VPN chỉ dành cho không gian làm việc"
+      },
+      "comparisons": [
+        {
+          "before": "Cả ngày bật tắt ứng dụng VPN toàn hệ thống vì hai khách hàng dùng chung dải mạng con nội bộ hoặc admin.internal.",
+          "after": "Chạy WireGuard ở Không gian làm việc A và Cisco AnyConnect hoặc Tailscale ở Không gian làm việc B cùng lúc — mạng máy chủ cục bộ hoàn toàn nguyên vẹn."
+        },
+        {
+          "before": "Phải đăng xuất khỏi AWS, Grafana hay bảng quản trị mỗi khi chuyển hồ sơ trình duyệt giữa các khách hàng.",
+          "after": "Mỗi không gian làm việc có hồ sơ Chromium mã hóa và cookie riêng, giúp mọi bảng điều khiển khách hàng luôn duy trì đăng nhập độc lập."
+        },
+        {
+          "before": "Cài chung SDK, công cụ CLI và chứng chỉ của khách hàng này lên hệ điều hành chính lẫn lộn với mọi dự án khác.",
+          "after": "Cấp cho mỗi khách hàng một VM Linux bền vững trên macOS và chỉ gắn đúng thư mục dự án của họ."
+        }
+      ],
+      "examples": {
+        "vpn": {
+          "label": "Định tuyến VPN",
+          "title": "Mở song song hai mạng khách hàng mà không chiếm quyền mạng laptop",
+          "scenario": "Khách hàng A yêu cầu WireGuard; Khách hàng B dùng Cisco AnyConnect; phòng lab riêng của bạn nằm sau exit node Tailscale. Thêm cả ba tuyến một lần trong mục Mạng của Asura và gắn mỗi không gian làm việc vào đường hầm riêng.",
+          "points": [
+            "Engine tầng người dùng tích hợp sẵn cho {networkRoutes} — không cần kernel extension hay hồ sơ VPN hệ thống.",
+            "Đổi hoặc tạm dừng tuyến mạng của một không gian làm việc ngay trên thanh tiêu đề mà không ảnh hưởng các không gian làm việc hay ứng dụng khác.",
+            "Công tắc ngắt mạng tích hợp dừng ngay lưu lượng định tuyến của không gian làm việc nếu đường hầm đứt thay vì để rò ra kết nối trực tiếp."
+          ],
+          "alt": "Các tuyến mạng với Personal WireGuard là mặc định và Corporate AnyConnect được gán cho không gian làm việc Field"
+        },
+        "isolation": {
+          "label": "VM Linux",
+          "title": "Cô lập dự án khách hàng nhạy cảm bên trong VM Linux bền vững riêng",
+          "scenario": "Một kho mã nguồn khách hàng đòi hỏi bộ công cụ Linux đặc thù hoặc tách biệt nghiêm ngặt với máy chủ cục bộ. Bật Cô lập không gian làm việc trong Cài đặt không gian làm việc trên macOS để chạy toàn bộ terminal, lưu lượng trình duyệt, tệp và phiên cơ sở dữ liệu của không gian đó trong một VM Linux riêng.",
+          "points": [
+            "Đóng không gian làm việc sẽ dừng VM. Ổ đĩa của VM vẫn giữ nguyên các gói và tệp của bạn cho phiên sau.",
+            "Chỉ gắn những thư mục máy chủ cục bộ bạn chọn — chỉ đọc hoặc đọc-ghi — hoặc không gắn gì cả.",
+            "Kết hợp cô lập VM với VPN không gian làm việc để mọi tiến trình bên trong VM chỉ có thể đi ra ngoài qua đúng đường hầm đó."
+          ],
+          "alt": "Trình chỉnh sửa không gian làm việc đã bật Cô lập không gian làm việc, image ubuntu:24.04 và các thư mục chia sẻ chỉ đọc/đọc-ghi được gắn"
+        },
+        "switching": {
+          "label": "Không gian làm việc",
+          "title": "Chuyển ngữ cảnh khách hàng chỉ bằng một cú nhấp với không gian làm việc phân màu",
+          "scenario": "Gán cho mỗi khách hàng biểu tượng, màu sắc, phiên trình duyệt và màn hình đã lưu riêng. Chuyển thẳng từ buổi họp sáng cho Khách hàng A sang rà soát production cho Khách hàng B mà không tốn sức sắp xếp lại.",
+          "points": [
+            "Kết nối, tuyến mạng, cookie trình duyệt và bố cục đã lưu luôn gọn gàng theo từng không gian làm việc.",
+            "Asura lưu thông tin xác thực VPN trong kho của bạn và có thể tự khóa khi bạn rời máy.",
+            "AI Agent bị giới hạn nghiêm ngặt trong phạm vi các bảng thuộc không gian làm việc mà nó đang chạy."
+          ],
+          "alt": "Cài đặt Không gian làm việc và Màn hình hiển thị các không gian làm việc đặt tên riêng với nhãn Cô lập và Mạng tùy chỉnh cạnh các màn hình đã lưu"
+        }
+      },
+      "faqs": [
+        {
+          "q": "VPN của không gian làm việc có thay đổi bảng định tuyến hệ thống của laptop không?",
+          "a": "Không. Asura chạy từng đường hầm ở tầng người dùng ngay trong ứng dụng. Trình duyệt thông thường, Slack, cuộc gọi video và các không gian làm việc khác vẫn tiếp tục dùng tuyến mạng riêng."
+        },
+        {
+          "q": "Điều gì xảy ra nếu VPN khách hàng bất ngờ bị ngắt?",
+          "a": "Khi công tắc ngắt mạng được bật, lưu lượng định tuyến trong không gian làm việc đó sẽ dừng lại thay vì âm thầm chuyển về kết nối trực tiếp của bạn. Bên trong VM Linux cô lập, bản thân VM cũng không có lối thoát nào khác."
+        },
+        {
+          "q": "Khi nào tôi cần thêm VM bên cạnh VPN?",
+          "a": "VPN không gian làm việc định tuyến lưu lượng mạng cho khách hàng đó. Hãy thêm VM khi dự án cần cả bộ công cụ Linux riêng, hệ thống tệp riêng hoặc giới hạn rõ những thư mục máy chủ cục bộ nào được phép thấy."
+        }
+      ]
+    },
+    "full-stack": {
+      "label": "Phát triển Full-Stack",
+      "audience": "Lập trình viên Sản phẩm & Full-Stack",
+      "summary": "Kết hợp terminal Ghostty, trình duyệt nhúng, 11 cơ sở dữ liệu SQL, Redis, diff Git, nhật ký Docker và VM dự án cô lập trong một ứng dụng desktop gốc tốc độ cao.",
+      "pageTitle": "Asura cho phát triển full-stack",
+      "description": "Không gian làm việc desktop gốc tốc độ cao cho lập trình viên full-stack: terminal Ghostty, Chromium nhúng, PostgreSQL, MySQL, SQLite và ClickHouse, Redis, diff và stage Git, nhật ký Docker cùng môi trường dự án cô lập.",
+      "hero": {
+        "headline": "Trọn bộ full stack",
+        "emphasis": "trong một cửa sổ.",
+        "lede": "Chạy máy chủ, xem trước ứng dụng, kiểm tra PostgreSQL cùng Redis và rà soát thay đổi Git ngay một chỗ. Trỏ chính các bảng đó sang staging qua SSH.",
+        "alt": "Lưới terminal đa máy chủ của Asura hiển thị song song shell phát triển cục bộ, staging, production và Docker"
+      },
+      "comparisons": [
+        {
+          "before": "Bấm Alt-Tab liên tục giữa terminal, Chrome, TablePlus, GUI Redis, Docker Desktop và ứng dụng Git.",
+          "after": "Chia và lưu một bố cục không gian làm việc cho mỗi dự án với mọi công cụ chạy gốc và dùng chung cùng một tập kết nối."
+        },
+        {
+          "before": "Vật lộn với xung đột phiên bản Node.js, Python hay PostgreSQL giữa các dự án trên laptop.",
+          "after": "Cấp cho mỗi dự án một VM Linux bền vững trên macOS với bộ thư viện phụ thuộc và công cụ riêng."
+        },
+        {
+          "before": "Trả phí cho nhiều gói thuê bao riêng lẻ chỉ để xem bảng SQL, khóa Redis và máy chủ SFTP.",
+          "after": "11 hệ quản trị cơ sở dữ liệu SQL, Redis, tệp SFTP, S3 và SMB, Docker, Kubernetes cùng Git đều được tích hợp sẵn và mã nguồn mở."
+        }
+      ],
+      "examples": {
+        "sql": {
+          "label": "Bảng SQL",
+          "title": "Kiểm tra và chỉnh sửa PostgreSQL, MySQL, SQLite hay ClickHouse trực tiếp",
+          "scenario": "Đang kiểm thử luồng thanh toán cục bộ hay xác minh bản migration trên staging? Mở bảng Cơ sở dữ liệu ngay cạnh terminal để lọc hàng, sửa giá trị trực tiếp, xem cấu trúc bảng và chạy SQL hỗ trợ schema.",
+          "points": [
+            "Hỗ trợ tích hợp sẵn cho {databases}.",
+            "Kết nối cục bộ hoặc đi đường hầm mượt mà qua bất kỳ kết nối SSH đã lưu nào.",
+            "Chuyển giữa Dữ liệu, Cấu trúc và Chỉ mục mà không rời khỏi bảng."
+          ],
+          "alt": "Trình duyệt bảng PostgreSQL có trình sửa hàng trực tiếp và thanh truy vấn SQL bên trong Asura"
+        },
+        "redis": {
+          "label": "Khóa Redis",
+          "title": "Gỡ lỗi phiên lưu đệm và TTL trong Redis song song nhật ký API",
+          "scenario": "Một API cứ trả về trạng thái người dùng cũ. Mở bảng Redis cạnh nhật ký Docker hoặc terminal để quét khóa, xem hash và cây JSON, kiểm tra TTL còn lại hoặc theo dõi trực tiếp các kênh pub/sub.",
+          "points": [
+            "Chế độ xem nhận diện kiểu cho hash, list, set, sorted set, stream, cây JSON và time series.",
+            "Kiểm tra, điều chỉnh TTL hoặc sửa trường trực tiếp; hoạt động với Standalone, Sentinel và Cluster.",
+            "Giữ bảng cơ sở dữ liệu, Redis và luồng nhật ký Docker mở cạnh nhau trong một màn hình gỡ lỗi đã lưu."
+          ],
+          "alt": "Bảng Redis của Asura hiển thị các khóa đã quét, TTL, giá trị trường hash và trình sửa trực tiếp"
+        },
+        "git": {
+          "label": "Thay đổi Git",
+          "title": "Xem diff, stage từng hunk và quản lý worktree trong bảng Git gốc",
+          "scenario": "Trước khi đẩy nhánh, rà soát các thay đổi chưa stage, stage chính xác từng hunk, kiểm tra lịch sử commit, chuyển nhánh hay nhảy qua lại các Git worktree mà không cần mở ứng dụng khác.",
+          "points": [
+            "Trình xem diff gốc, stage theo hunk, nhánh, stash, worktree, rebase, cherry-pick, bisect, blame và ký commit.",
+            "Giữ máy chủ dev cục bộ chạy trong terminal Ghostty ngay bên cạnh diff Git và trình duyệt nhúng.",
+            "Lưu ý: bảng Git hiện có trên macOS, hỗ trợ Linux đang trong kế hoạch."
+          ],
+          "alt": "Bảng Git của Asura với danh sách nhánh, worktree, cây tệp đã/chưa stage và trình xem diff tô sáng cú pháp"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Asura có thay thế trình soạn thảo mã nguồn hay IDE của tôi không?",
+          "a": "Không — hãy tiếp tục dùng VS Code, Neovim, JetBrains hay bất kỳ trình soạn thảo nào bạn yêu thích. Asura thay thế mớ công cụ rời rạc xung quanh gồm terminal, đường hầm SSH, GUI cơ sở dữ liệu, công cụ Redis, bảng điều khiển Docker/Kubernetes và trình chuyển VPN."
+        },
+        {
+          "q": "Tôi có thể mở thẳng thư mục dự án từ shell không?",
+          "a": "Có. Cài trình trợ giúp CLI từ Cài đặt hoặc gói Linux, sau đó chạy asura open PATH để mở trực tiếp một thư mục vào không gian làm việc."
+        },
+        {
+          "q": "Những hệ quản trị cơ sở dữ liệu nào được tích hợp sẵn?",
+          "a": "{databases}, cùng một trình duyệt khóa và pub/sub Redis chuyên dụng."
+        }
+      ]
+    },
+    "ai-agent": {
+      "label": "Vận hành AI An toàn",
+      "audience": "Đội ngũ dùng AI trên hệ thống thực",
+      "summary": "Chạy một AI Agent cùng tiến trình ngay trong terminal, trình duyệt định tuyến SSH, cơ sở dữ liệu và cluster — với phê duyệt chế độ Hỏi, giành lại bàn phím tức thì và kho thông tin xác thực.",
+      "pageTitle": "Asura cho quy trình máy chủ và lập trình có AI hỗ trợ an toàn",
+      "description": "AI Agent tùy chọn chạy cùng tiến trình hoạt động trực tiếp trong terminal SSH thật, trình duyệt riêng, cơ sở dữ liệu và cluster Kubernetes — kèm lời nhắc phê duyệt tường minh, giành lại bàn phím tức thì, thông tin xác thực lưu trong kho và MCP cục bộ.",
+      "hero": {
+        "headline": "Một agent bạn",
+        "emphasis": "luôn ngắt được ngay.",
+        "lede": "Điều tra bản triển khai lỗi bằng AI ngay trong cùng không gian làm việc. Rà soát thay đổi đề xuất ở chế độ Hỏi và giành lại terminal chỉ bằng một phím bấm.",
+        "alt": "AI Agent của Asura đang chờ phê duyệt mở fleet.example.dev trong trình duyệt nhúng bên cạnh một terminal SSH"
+      },
+      "comparisons": [
+        {
+          "before": "Sao chép và dán đầu ra terminal, lỗi SQL cùng ảnh chụp màn hình vào một cửa sổ trò chuyện AI riêng biệt.",
+          "after": "Agent nhìn thấy trực tiếp các terminal, trang trình duyệt định tuyến SSH, cơ sở dữ liệu và cluster trong không gian làm việc hiện tại — không cần cài agent máy chủ."
+        },
+        {
+          "before": "Để một CLI agent tự trị chạy các lệnh shell chưa qua rà soát hoặc vô tình làm lộ bí mật biến môi trường.",
+          "after": "Mọi thao tác thay đổi đều chờ bạn nhấp chuột ở chế độ Hỏi, agent chỉ dùng handle phiên và gõ phím sẽ giành lại terminal tức thì."
+        },
+        {
+          "before": "Trả tiền thêm cho một gói AI đóng kín khác hoặc đẩy nhật ký nhạy cảm đi qua proxy đám mây bên thứ ba.",
+          "after": "Dùng khóa API của riêng bạn, chạy 100% cục bộ với Ollama hoặc kết nối Claude Code hay Codex qua máy chủ MCP localhost tùy chọn."
+        }
+      ],
+      "examples": {
+        "approval": {
+          "label": "Phê duyệt",
+          "title": "Phê duyệt từng thay đổi với mục tiêu chính xác và diff xem trước ngay trước mắt",
+          "scenario": "Nhờ agent điều tra đợt triển khai lỗi hoặc thay đổi quy mô một deployment. Ở chế độ Hỏi, nó thu thập bằng chứng chỉ đọc trước, rồi dừng lại trên thẻ phê duyệt có kiểu dữ liệu hiển thị chính xác cluster, tài nguyên và thay đổi trước khi chạy bất cứ lệnh nào.",
+          "points": [
+            "Bốn mức quyền theo từng không gian làm việc: Tắt, Hỏi (mặc định cho thay đổi), Tự động (thường lệ và chỉ đọc) và Toàn quyền truy cập có giới hạn thời gian.",
+            "Kubernetes và tự động hóa ứng dụng desktop mặc định Tắt cho đến khi bạn chủ động bật lên.",
+            "Bí mật thô dán vào trò chuyện mặc định được che đi trước khi tin nhắn rời khỏi máy tính của bạn."
+          ],
+          "alt": "Thẻ phê duyệt deployment Kubernetes hiển thị cluster mục tiêu và đề xuất tăng từ hai lên ba replica"
+        },
+        "takeover": {
+          "label": "Giành lại quyền",
+          "title": "Điều khiển giao diện TUI tương tác và trình duyệt SSH từ xa — giành lại quyền chỉ bằng một phím",
+          "scenario": "Agent gõ phím thật vào terminal của bạn (xử lý được vim, trình hướng dẫn CLI và prompt tương tác) và điều hướng ứng dụng web qua đường hầm SSH bằng ảnh chụp ngữ nghĩa trợ năng thay vì đoán tọa độ điểm ảnh.",
+          "points": [
+            "Không để lại dấu vết trên máy từ xa: agent chạy cục bộ cùng tiến trình và giao tiếp qua phiên SSH bình thường của bạn.",
+            "Nhấn bất kỳ phím nào trong terminal agent đang dùng và quyền nhập của nó bị thu hồi ngay lập tức.",
+            "Đổi mô hình ngay giữa cuộc trò chuyện mà không mất lịch sử trò chuyện đang hiển thị hay ngữ cảnh không gian làm việc."
+          ],
+          "alt": "AI Agent của Asura đang chạy lệnh trong terminal production-api được tô sáng kèm nút Hủy thao tác"
+        },
+        "models": {
+          "label": "Mô hình & MCP",
+          "title": "Dùng mô hình của riêng bạn — hoặc kết nối Claude Code và Codex qua MCP cục bộ",
+          "scenario": "Dùng khóa nhà cung cấp sẵn có, chạy mô hình mở cục bộ qua Ollama, hoặc bật máy chủ MCP localhost tùy chọn của Asura để các agent lập trình bên ngoài có thể vận hành các bảng của bạn dưới đúng quy trình phê duyệt không gian làm việc.",
+          "points": [
+            "Nhà cung cấp được hỗ trợ: {providers}.",
+            "Máy chủ MCP localhost mặc định tắt; khi bật, agent bên ngoài kế thừa toàn bộ quyền, phê duyệt và nhật ký kiểm toán của Asura.",
+            "Tắt hoàn toàn AI bất cứ lúc nào — mỗi bảng trong Asura tự nó đã là một công cụ gốc đầy đủ tính năng."
+          ],
+          "alt": "Cài đặt Nhà cung cấp AI mới hiển thị endpoint OpenAI, mô hình mặc định và xác thực bằng khóa API"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Asura có gửi dữ liệu của tôi về máy chủ Terion Labs không?",
+          "a": "Không. Asura không có proxy AI lưu trữ trung gian và không có telemetry. Tin nhắn và ngữ cảnh chia sẻ chỉ đi từ máy tính của bạn tới nhà cung cấp mô hình bạn chọn — hoặc không bao giờ rời khỏi máy khi dùng Ollama."
+        },
+        {
+          "q": "Agent có thể đọc khóa SSH hay mật khẩu cơ sở dữ liệu của tôi không?",
+          "a": "Asura chỉ cấp cho agent handle phiên và giữ thông tin xác thực đã lưu trong kho của bạn. Bí mật được in ra trên terminal vẫn có thể xuất hiện trong đầu ra bạn chia sẻ với mô hình."
+        },
+        {
+          "q": "Tôi dừng agent bằng cách nào nếu nó bắt đầu làm sai trong terminal?",
+          "a": "Chỉ cần gõ vào terminal đó. Ngay khoảnh khắc bạn nhấn phím, Asura sẽ thu hồi quyền nhập của agent lập tức."
+        }
+      ]
+    }
+  }
+}

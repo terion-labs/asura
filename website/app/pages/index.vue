@@ -1,512 +1,640 @@
 <script setup lang="ts">
 import {
-  databases,
-  networkRoutes,
-  platforms,
-  providers,
-  providersComingSoon,
-  repoUrl,
-  siteUrl,
-} from '~/content/facts'
+  ArrowRight,
+  Globe,
+  HardDrive,
+  KeyRound,
+  Layers,
+  Network,
+  RefreshCw,
+  ShieldCheck,
+  Terminal,
+} from '@lucide/vue'
 
-const base = useRuntimeConfig().app.baseURL
+const { m, fmt, localePath, localizedFacts } = useI18n()
 
-const title = 'Asura — terminals, servers, and an AI agent in one window'
-const description =
-  'A native terminal workspace with an AI agent that works in your terminals, browser, and servers over plain SSH. Terminal, browser, files, databases, Docker, Kubernetes, and Git in one window, each workspace in its own VM and on its own VPN. Nothing to install on your servers.'
+useSitePage(
+  () => m.value.home.metaTitle,
+  () => m.value.home.metaDescription,
+)
 
-useHead({ link: [{ rel: 'canonical', href: `${siteUrl}/` }] })
+const advantageIcons = [Terminal, Globe, RefreshCw, Network] as const
+const advantages = computed(() =>
+  m.value.home.advantages.map((item, i) => ({
+    icon: advantageIcons[i]!,
+    title: item.title,
+    text: item.text,
+  })),
+)
 
-useSeoMeta({
-  title,
-  description,
-  ogTitle: title,
-  ogDescription: description,
-  ogType: 'website',
-  ogUrl: `${siteUrl}/`,
-  ogSiteName: 'Asura',
-  ogImage: `${siteUrl}/share.png`,
-  ogImageWidth: 1200,
-  ogImageHeight: 630,
-  ogImageType: 'image/png',
-  ogImageAlt: 'Asura app icon beside the words: terminals, servers, and an AI agent in one window',
-  twitterCard: 'summary_large_image',
-  twitterTitle: title,
-  twitterDescription: description,
-  twitterImage: `${siteUrl}/share.png`,
+const isolationTab = ref<'network' | 'vm'>('network')
+const isolationShots = computed(() => ({
+  network: {
+    shot: 'settings-workspace-editor-networking.webp',
+    alt: m.value.home.isolationShots.network.alt,
+    caption: m.value.home.isolationShots.network.caption,
+  },
+  vm: {
+    shot: 'settings-workspace-editor-isolated.webp',
+    alt: m.value.home.isolationShots.vm.alt,
+    caption: m.value.home.isolationShots.vm.caption,
+  },
+}))
+
+const agentRowIcons = [Terminal, ShieldCheck, KeyRound] as const
+const agentRows = computed(() =>
+  m.value.home.agentRows.map((row, i) => ({
+    icon: agentRowIcons[i]!,
+    title: row.title,
+    body: row.body,
+  })),
+)
+
+const faqs = computed(() => {
+  const { shipped, linux, upcoming } = localizedFacts.value.platforms
+  return m.value.home.faqs.map(item => ({
+    q: item.q,
+    a: fmt(item.a, { shipped, linux, upcoming }),
+  }))
 })
-
-const faqs = [
-  {
-    q: 'Do I have to install anything on my servers?',
-    a: 'No. Everything remote runs over standard SSH and SFTP. Session continuity uses the tmux or GNU Screen already on the box, monitoring samples with plain system commands, and the agent drives a normal PTY. No daemon, no sidecar, no extra open ports.',
-  },
-  {
-    q: 'How does the browser reach a remote localhost?',
-    a: 'A browser panel bound to an SSH connection sends its traffic through that connection. Name resolution happens on the server side, so localhost, private IPs, and internal hostnames resolve there. No port forwarding to set up by hand.',
-  },
-  {
-    q: 'Does the agent see my secrets?',
-    a: 'No. Secrets live in your Keychain on macOS (DPAPI on Windows, Secret Service on Linux) and the app passes around references to them. The agent works with session handles, not credentials. When a subprocess needs a passphrase, it arrives through a single-use, current-user-only pipe and is wiped from memory after use. Secrets you paste into the chat are replaced by placeholders before the model sees them.',
-  },
-  {
-    q: 'What does the agent actually control?',
-    a: 'Whatever you allow, per capability. Ask is the default for actions that change state, so a terminal command, a file write, a Docker action, or a Kubernetes apply waits for your click. Auto lets it observe and do routine actions on its own. Full access is time-bounded and granted on purpose. Kubernetes and desktop app capabilities start Off. When the agent needs one of them, it asks you to turn it on for that conversation, except desktop app control, which only you turn on in Settings. A click or keystroke in another app still waits for your approval. If you start typing in a terminal the agent is using, it loses its input lease immediately.',
-  },
-  {
-    q: 'Which platforms are supported?',
-    a: `macOS, Windows, and Linux from one codebase. The current early release ships a signed, notarized build for ${platforms.shipped} and an unsigned early build for ${platforms.linux}. On Linux the Git panel and isolated workspaces are not there yet, in-app updates exist only in the AppImage, and the Docker panel is read-only. ${platforms.upcoming}. Workspace isolation needs ${platforms.isolation}.`,
-  },
-  {
-    q: 'Does a workspace VPN affect the rest of my machine?',
-    a: 'No. Each connection runs as a userspace tunnel inside Asura: no system VPN profile, no kernel extension, no change to your routing table. Only the workspaces that chose that connection send traffic through it, and different workspaces can be on different tunnels at the same time. Your other browser, mail, and everything else keep using the network as before.',
-  },
-  {
-    q: 'What happens when a VPN drops?',
-    a: 'With the kill switch on, a workspace whose route fails stops sending traffic until the route is back or you turn networking off for that workspace. It never quietly falls back to your direct connection. Inside an isolated workspace the VM itself enforces this; it has no other way out. In a non-isolated workspace the kill switch covers everything Asura routes, while a program that ignores proxy settings could still reach the network directly.',
-  },
-  {
-    q: 'What does workspace isolation actually isolate?',
-    a: `Each isolated workspace is a persistent Linux container with its own kernel, root filesystem, and network namespace. On macOS it runs on Apple's container runtime, where every container is its own lightweight VM. Terminals, the file panel, browser traffic, database and Redis sessions, remote files, and Kubernetes authentication run inside it, and you can run the agent there too. The host stays invisible except for the folders you mount. The runtime ships with the app; it needs ${platforms.isolation}.`,
-  },
-  {
-    q: 'Is it open source?',
-    a: 'Yes. Asura’s source is available under AGPL-3.0-only. Bundled third-party components have their own licenses. Each release links to its source and build instructions.',
-  },
-]
 </script>
 
 <template>
-  <div>
-    <div class="notice">
-      <div class="wrap notice__row">
-        <span class="notice__badge">Alpha</span>
-        <span>
-          Asura is in early alpha and ships for macOS on Apple silicon,
-          with an early Linux build. Windows is on the way.
-        </span>
-      </div>
+  <main>
+    <div class="intro">
+      <section class="wrap hero">
+        <div class="hero-copy">
+          <h1>{{ m.home.heroHeadline1 }}<br /> {{ m.home.heroHeadline2 }}</h1>
+          <p>{{ m.home.heroLede }}</p>
+          <div class="ctas">
+            <DownloadButton />
+            <a class="btn secondary" href="#panels">
+              <Layers :size="15" aria-hidden="true" /> {{ m.home.seeAllPanels }}
+            </a>
+          </div>
+          <div class="availability">
+            <span>{{ m.home.availOpenSource }}</span>
+            <i aria-hidden="true" />
+            <span>{{ m.home.availEarlyAlpha }}</span>
+            <i aria-hidden="true" />
+            <span>{{ m.home.availMacos }}<span class="chip">{{ m.home.availAppleSilicon }}</span>{{ m.home.availAndLinux }}</span>
+            <i class="chip" aria-hidden="true" />
+            <span class="chip">{{ m.home.availNoElectron }}</span>
+          </div>
+        </div>
+      </section>
+      <HeroShowcase />
     </div>
 
-    <SiteHeader />
+    <!-- Why switch -->
+    <section id="why" class="section section--flush">
+      <div class="wrap">
+        <h2 class="section-title">{{ m.home.whyTitle }}</h2>
+        <p class="section-lede">{{ m.home.whyLede }}</p>
 
-    <main>
-      <!-- Hero -->
-      <section class="section section--flush hero">
-        <div class="wrap">
-          <div class="hero__inner">
-            <p class="eyebrow">The AI-native terminal workspace</p>
-            <h1 class="hero__title">Terminals, servers, and an AI agent in one window</h1>
-            <p class="hero__lede">
-              Asura is a native desktop workspace. Terminal, browser, files,
-              databases, Docker, Kubernetes, and Git, each able to point at a
-              local or remote machine over plain SSH. An AI agent works inside
-              those panels; a command, click, or file write it proposes runs
-              only after you approve it. Nothing to install on your servers.
-            </p>
-            <div class="ctas">
-              <DownloadButton />
-              <a class="btn" :href="repoUrl">View on GitHub</a>
+        <div class="why-grid">
+          <article v-for="(item, index) in advantages" :key="index" class="why-card">
+            <div class="why-card__icon">
+              <component :is="item.icon" :size="20" aria-hidden="true" />
             </div>
-            <ul class="hero__badges">
-              <li>Ghostty terminal engine</li>
-              <li>Embedded Chromium</li>
-              <li>Agent actions gated by approval</li>
-              <li>A VM and a VPN per workspace</li>
-              <li>AGPL-3.0-only</li>
-            </ul>
+            <h3>{{ item.title }}</h3>
+            <p class="why-card__text">{{ item.text }}</p>
+          </article>
+        </div>
+
+        <p class="engineering-strip">
+          <RichText :text="m.home.engineeringStrip" :links="{ security: localePath('/#security') }" />
+        </p>
+      </div>
+    </section>
+
+    <!-- All 10 panels -->
+    <section id="panels" class="section section--alt">
+      <div class="wrap">
+        <div class="panels-head">
+          <div>
+            <h2 class="section-title">{{ m.home.panelsTitle }}</h2>
+            <p class="section-lede">{{ m.home.panelsLede }}</p>
           </div>
-          <div class="shot hero__shot">
-            <img
-              :src="`${base}shots/workspace-agent.webp`"
-              alt="Asura workspace: an SSH terminal, a browser panel, and the AI agent fixing a failed deploy"
-              width="1760"
-              height="1100"
-              fetchpriority="high"
+          <NuxtLink class="more" :to="localePath('/workspace')">
+            {{ m.home.panelsMore }} <ArrowRight :size="17" aria-hidden="true" />
+          </NuxtLink>
+        </div>
+
+        <PanelTour initial="database" />
+      </div>
+    </section>
+
+    <!-- Session continuity & daily flow -->
+    <section id="continuity" class="section">
+      <div class="wrap split-feature split-feature--flip">
+        <div class="split-feature__copy">
+          <h2 class="section-title">{{ m.home.continuityTitle }}<br /><em>{{ m.home.continuityEmphasis }}</em></h2>
+          <p class="section-lede">
+            <RichText :text="m.home.continuityLede" />
+          </p>
+
+          <ul class="feature-points">
+            <li v-for="(point, index) in m.home.continuityPoints" :key="index">
+              <strong>{{ point.lead }}</strong> <RichText :text="point.body" />
+            </li>
+          </ul>
+
+          <NuxtLink class="more" :to="localePath('/for/remote-servers')">
+            {{ m.home.continuityMore }} <ArrowRight :size="17" aria-hidden="true" />
+          </NuxtLink>
+        </div>
+
+        <div class="split-feature__visual">
+          <SessionContinuity />
+        </div>
+      </div>
+    </section>
+
+    <!-- Per-workspace networking & VM isolation -->
+    <section id="networking" class="section section--alt">
+      <div class="wrap split-feature">
+        <div class="split-feature__copy">
+          <h2 class="section-title">{{ m.home.networkingTitle }}<br /><em>{{ m.home.networkingEmphasis }}</em></h2>
+          <p class="section-lede">{{ m.home.networkingLede }}</p>
+
+          <ul class="feature-points">
+            <li v-for="(point, index) in m.home.networkingPoints" :key="index">
+              <strong>{{ point.lead }}</strong> {{ point.body }}
+            </li>
+          </ul>
+
+          <NuxtLink class="more" :to="localePath('/for/client-work')">
+            {{ m.home.networkingMore }} <ArrowRight :size="17" aria-hidden="true" />
+          </NuxtLink>
+        </div>
+
+        <div class="split-feature__visual">
+          <div class="seg" role="tablist" :aria-label="m.home.isolationTabsAria">
+            <button
+              type="button"
+              role="tab"
+              :aria-selected="isolationTab === 'network'"
+              :class="{ on: isolationTab === 'network' }"
+              @click="isolationTab = 'network'"
+            >
+              <Network :size="15" aria-hidden="true" /> {{ m.home.isolationTabNetwork }}
+            </button>
+            <button
+              type="button"
+              role="tab"
+              :aria-selected="isolationTab === 'vm'"
+              :class="{ on: isolationTab === 'vm' }"
+              @click="isolationTab = 'vm'"
+            >
+              <HardDrive :size="15" aria-hidden="true" /> {{ m.home.isolationTabVm }}
+            </button>
+          </div>
+
+          <Screenshot
+            :file="isolationShots[isolationTab].shot"
+            :alt="isolationShots[isolationTab].alt"
+          />
+          <p class="split-feature__caption">{{ isolationShots[isolationTab].caption }}</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Optional AI agent -->
+    <section id="agent" class="section authority">
+      <div class="wrap">
+        <div class="authority__head">
+          <div>
+            <h2 class="section-title">{{ m.home.agentTitle }}<br /><em>{{ m.home.agentEmphasis }}</em></h2>
+          </div>
+          <p class="authority__lede">{{ m.home.agentLede }}</p>
+        </div>
+
+        <div class="authority__grid">
+          <figure class="authority__figure">
+            <Screenshot
+              class="authority__shot"
+              file="workspace-kubernetes-agent.webp"
+              :alt="m.home.agentShotAlt"
             />
-          </div>
-        </div>
-      </section>
+            <figcaption>{{ m.home.agentShotCaption }}</figcaption>
+          </figure>
 
-      <UseCaseCards />
-
-      <!-- The four things -->
-      <section id="different" class="section">
-        <div class="wrap">
-          <p class="eyebrow">Why it exists</p>
-          <h2 data-reveal class="section-title">Four things your current terminal does not do</h2>
-          <div class="grid quad">
-            <div class="card" data-reveal>
-              <h3>Browse a remote's localhost</h3>
-              <p>
-                Your dev server runs on a cloud box at
-                <code>localhost:3000</code>. Open a browser panel, pick that
-                SSH connection, type the address. Asura routes the panel
-                through the tunnel and the page loads, private subnet
-                dashboards included. No <code>ssh -L</code>. The agent can
-                browse those pages too.
-              </p>
+          <div class="rows authority__rows">
+            <div v-for="(row, index) in agentRows" :key="index">
+              <h3><component :is="row.icon" :size="18" aria-hidden="true" /> {{ row.title }}</h3>
+              <p><RichText :text="row.body" /></p>
             </div>
-            <div class="card" data-reveal>
-              <h3>An agent with zero footprint</h3>
-              <p>
-                The agent runs inside the app on your machine and reaches
-                servers over the SSH session you already have. It reads the
-                terminal, types, and handles interactive prompts and TUIs.
-                The remote host sees an ordinary SSH user, because that is all
-                there is.
-              </p>
-            </div>
-            <div class="card" data-reveal>
-              <h3>Every panel goes remote</h3>
-              <p>
-                Files, databases, Docker, Kubernetes, processes, system
-                statistics: each panel has a host selector. Flip it from Local
-                to a connection and the same panel works against the remote
-                machine, over SSH, without a remote agent. One app instead of
-                seven.
-              </p>
-            </div>
-            <div class="card" data-reveal>
-              <h3>A workspace in its own VM, on its own VPN</h3>
-              <p>
-                Flip a switch and the whole workspace runs in a persistent,
-                lightweight Linux VM: own kernel, own filesystem, own
-                network. Give it its own tunnel too: the corporate
-                AnyConnect, your homelab's Tailscale, a WireGuard peer.
-                Everything inside goes out that way and nothing else on
-                your machine does.
-              </p>
+            <div class="authority__cta">
+              <NuxtLink class="more" :to="localePath('/ai')">
+                {{ m.home.agentMore }} <ArrowRight :size="17" aria-hidden="true" />
+              </NuxtLink>
             </div>
           </div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <!-- Agent -->
-      <section id="agent" class="section section--alt">
-        <div class="wrap split">
-          <div class="split__text" data-reveal>
-            <p class="eyebrow">The agent</p>
-            <h2 class="section-title">An agent inside your terminals and browser</h2>
-            <p class="section-lede">
-              Ask it to fix a failed deploy and it reads the logs, checks the
-              service, and proposes the command. It runs in-process, native
-              .NET, no Node sidecar on your laptop and nothing at all on the
-              server.
-            </p>
-            <ul class="checks">
-              <li>
-                Types like you do: real keystrokes in real terminals, so it
-                can drive <code>vim</code>, installers, and cloud CLI
-                wizards, not only run commands.
-              </li>
-              <li>
-                Drives the browser too. It reads the page as an accessibility
-                snapshot and clicks, fills, and checks elements by reference.
-                Point the browser through an SSH tunnel and that includes
-                your internal web apps.
-              </li>
-              <li>
-                On macOS and Linux it can work your other apps the same way: it reads a
-                window's accessibility tree and clicks, fills, and toggles
-                controls by reference. It never touches Asura's own windows
-                and never types into a password field.
-              </li>
-              <li>
-                Permissions per capability: Off, Ask, Auto, or a time-bounded
-                Full access. Ask is the default for anything that changes
-                state.
-              </li>
-              <li>
-                Press a key in a terminal the agent is using and its input
-                lease is revoked at once.
-              </li>
-              <li>
-                It never sees your secrets. Keys and passwords stay in your
-                Keychain, and secrets pasted into chat become placeholders.
-              </li>
-              <li>
-                Searches the web when a task needs fresh information, calls
-                your MCP servers, and can itself be driven by another agent
-                over MCP. Same approvals on every call.
-              </li>
-            </ul>
-            <div class="providers">
-              <p class="providers__label">Bring your own model</p>
-              <ul class="chips">
-                <li v-for="p in providers" :key="p">{{ p }}</li>
-                <li v-for="p in providersComingSoon" :key="p" class="chips__soon">
-                  {{ p }} · soon
-                </li>
-              </ul>
-            </div>
-            <NuxtLink class="more" to="/for/ai-agent">More about the agent</NuxtLink>
-          </div>
-          <div class="shot split__shot" data-reveal style="--rd: 1">
-            <img
-              :src="`${base}shots/workspace-agent-reasoning.webp`"
-              alt="The docked agent streaming its reasoning while a tool call waits for approval"
-              width="1760"
-              height="1100"
-              loading="lazy"
-            />
-          </div>
+    <section id="security" class="section section--alt" aria-labelledby="security-title">
+      <div class="wrap split-feature security">
+        <div>
+          <h2 id="security-title" class="section-title">{{ m.home.securityTitle }}<br /><em>{{ m.home.securityEmphasis }}</em></h2>
+          <p class="section-lede">{{ m.home.securityLede }}</p>
+          <ul class="feature-points">
+            <li v-for="(point, index) in m.home.securityPoints" :key="index">
+              <strong>{{ point.lead }}</strong> {{ point.body }}
+            </li>
+          </ul>
+          <NuxtLink class="more" :to="localePath('/security')">
+            {{ m.home.securityMore }} <ArrowRight :size="17" aria-hidden="true" />
+          </NuxtLink>
         </div>
-      </section>
-
-      <!-- Panels tour -->
-      <section id="panels" class="section">
-        <div class="wrap">
-          <p class="eyebrow">One window</p>
-          <h2 data-reveal class="section-title">The panels</h2>
-          <p data-reveal style="--rd: 1" class="section-lede">
-            Split them, stack them, save the layout as a screen you can reopen
-            with one click. Every panel picks its own host: local, SSH, a
-            Docker container, or WSL.
-          </p>
-          <PanelTour class="panels-tour" data-reveal style="--rd: 1" />
+        <div>
+          <Screenshot
+            file="settings-secrets.webp"
+            :alt="m.home.securityShotAlt"
+          />
+          <p class="split-feature__caption">{{ m.home.securityShotCaption }}</p>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <SplitSection
-        eyebrow="Session continuity"
-        title="Close the lid. The build keeps running."
-        lede="Remote terminals keep their own session running on the server, inside the tmux or GNU Screen already on the box. Drop Wi-Fi, switch networks, restart the app: the compile keeps going and the terminal reattaches when you return. Scrollback included, nothing installed."
-        :points="[
-          'A global Quick Terminal drops a shell over whatever you are doing. Hotkey, height, opacity, and blur are yours to set.',
-          'A command palette reaches every command, panel, connection, saved screen, and recent session.',
-          'Sessions restore on start. Closed tabs reopen. A crash opens a recovery workspace.',
-        ]"
-        shot="overlay-command-palette.webp"
-        alt="The command palette listing new panels, commands, and settings"
-        flip
-        alt_bg
-      />
+    <UseCaseList />
+    <DownloadSection />
 
-      <SplitSection
-        id="workspaces"
-        eyebrow="Workspaces"
-        title="Prod, staging, and personal never meet"
-        lede="A workspace holds its own connections, tabs, saved screens, network route, and browser identity. The embedded browser keeps cookies and sessions per workspace, so the AWS console you are signed into in Client A does not exist in Client B."
-        :points="[
-          'Isolated browser profiles per workspace: separate logins, separate sessions, zero cookie bleed between clients or between work and personal.',
-          'Saved screens: a four-panel layout of terminal, browser, database, and monitor reopens exactly as you left it.',
-          'Workspace-scoped agent: the agent only sees the panels of the workspace it lives in.',
-        ]"
-        shot="settings-workspaces.webp"
-        alt="Workspace settings listing separate workspaces, one marked Isolated"
-      />
-
-      <SplitSection
-        id="isolation"
-        eyebrow="Workspace isolation"
-        title="The whole workspace in its own VM"
-        lede="Flip one switch and a workspace runs inside its own persistent Linux environment: a lightweight VM with its own kernel, filesystem, and network namespace. Terminals, files, browser traffic, database sessions, and the agent can all live in there. Install whatever the project needs. The host stays clean."
-        :points="[
-          'Persistent by design. Closing the workspace stops the VM, not its disk. Run apt install once and it is still there next week.',
-          'The host stays private. Nothing is shared unless you mount it: pick host folders per workspace, read-only or read-write, or mount nothing at all.',
-          'Conflicting stacks stop conflicting. One project on Node 18 and Postgres 14, another on Node 22 and Postgres 17, side by side.',
-          'Ubuntu 24.04 by default, or any bootable OCI image with an init.',
-          'Pair it with a per-workspace VPN and the VM\'s only way out is the route you chose, so every process inside obeys it.',
-          `The runtime ships with the app. It needs ${platforms.isolation}; Linux and Windows backends are planned.`,
-        ]"
-        shot="settings-workspace-editor-isolated.webp"
-        alt="Workspace editor with the Isolate workspace switch and host mount options"
-        flip
-        alt_bg
-      />
-
-      <SplitSection
-        id="networking"
-        eyebrow="Per-workspace networking"
-        title="Every workspace on its own VPN"
-        lede="The client workspace on the corporate AnyConnect. The homelab workspace on your Tailscale. The personal one wrapped in WireGuard. All at the same time, in one app, and none of it touching the rest of your machine."
-        :points="[
-          `Five kinds of route: ${networkRoutes.join(', ')}. The engines ship inside the app. No VPN client to install, no kernel extension, no admin prompt.`,
-          'Nothing system-wide. Each connection is a userspace tunnel the app owns: no system VPN, no change to your routing table, no other program\'s traffic dragged along with it.',
-          'The whole workspace goes through it: terminals and SSH, browser panels, files, databases, Docker, Kubernetes, Git, MCP servers, and the agent if you run it in there. Inside an isolated workspace, DNS too.',
-          'One switch in the title bar. Set an app-wide default, give a workspace its own list of allowed connections, then swap or pause the route from the window.',
-          'A kill switch. If the tunnel drops, the workspace\'s traffic stops rather than sliding back onto your direct connection.',
-          'Configs, keys, and passwords live in your Keychain, never in the connection definition. A password you would rather not store is asked for at connect time and forgotten afterwards.',
-        ]"
-        shot="settings-networking.webp"
-        alt="Networking settings: the application default route and a list of saved AnyConnect, proxy, Tailscale, WireGuard, and OpenVPN connections"
-      />
-
-      <!-- Security -->
-      <section id="security" class="section section--alt">
-        <div class="wrap">
-          <p class="eyebrow">Security</p>
-          <h2 data-reveal class="section-title">Encrypted at rest, secrets in Keychain, source in the open</h2>
-          <p data-reveal style="--rd: 1" class="section-lede">
-            Storage is encrypted, secrets never leave the system store, and
-            the code that does both is public.
-          </p>
-          <div class="grid trio">
-            <div class="card" data-reveal>
-              <h3>Encrypted at rest</h3>
-              <p>
-                Connection profiles, session history, and browser profiles
-                live in encrypted databases whose keys are random and kept in
-                your Keychain. Turn on startup protection and those keys are
-                wrapped under a PIN through 600,000 rounds of PBKDF2, with a
-                guessing backoff that survives restarts.
-              </p>
-            </div>
-            <div class="card" data-reveal>
-              <h3>Secrets stay in your Keychain</h3>
-              <p>
-                SSH passphrases, API keys, VPN credentials, and database
-                passwords live in the macOS Keychain (DPAPI on Windows, Secret
-                Service on Linux), never in config files. The app passes
-                around references, hands the real value over a single-use
-                channel at the moment of use, and wipes it from memory after.
-                Every access is audited.
-              </p>
-            </div>
-            <div class="card" data-reveal>
-              <h3>Touch ID, PIN, and idle lock</h3>
-              <p>
-                Unlock with Touch ID or your PIN, and let an idle timer lock
-                the app again. A remote process that wants to read your
-                clipboard asks first. Unsafe control characters in a paste
-                never reach the shell.
-              </p>
-            </div>
-          </div>
-          <p class="security__list" data-reveal>
-            Databases the panel speaks to: {{ databases.join(', ') }}, and
-            Redis.
-          </p>
-        </div>
-      </section>
-
-      <FaqList :faqs="faqs" />
-
-      <DownloadSection />
-    </main>
-
-    <SiteFooter />
-  </div>
+    <FaqList :faqs="faqs" :title="m.home.faqTitle" />
+  </main>
 </template>
 
 <style scoped>
-/* alpha notice */
-.notice {
-  background: var(--accent-soft);
-  border-bottom: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+.intro { isolation: isolate; }
+
+.hero {
+  position: relative;
+  padding-block: clamp(42px, 4.5vw, 72px) clamp(32px, 3vw, 52px);
+  text-align: center;
 }
 
-.notice__row {
+.hero::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 -160px;
+  background: url('../assets/images/home-light.webp') center / 100% 100% no-repeat;
+  mask-image:
+    linear-gradient(black 62%, transparent),
+    radial-gradient(ellipse 48% 105% at 50% 38%, transparent 47%, black 84%);
+  mask-composite: intersect;
+  pointer-events: none;
+}
+
+html[data-theme="dark"] .hero::before {
+  background-image: url('../assets/images/home-dark.webp');
+}
+
+h1 {
+  font-size: clamp(34px, 4.9vw, 70px);
+  line-height: 1.05;
+  font-weight: 540;
+  letter-spacing: -.058em;
+  text-wrap: balance;
+}
+
+.hero p {
+  max-width: 66ch;
+  margin: 20px auto 0;
+  color: var(--muted);
+  font-size: clamp(16px, 1.18vw, 18px);
+  line-height: 1.6;
+  text-wrap: balance;
+}
+
+.ctas { margin-top: 26px; }
+.secondary { background: color-mix(in srgb, var(--surface) 72%, transparent); }
+.secondary:hover { background: var(--surface-2); }
+
+.availability {
   display: flex;
   align-items: center;
   justify-content: center;
+  flex-wrap: wrap;
   gap: 10px;
-  padding-block: 9px;
-  font-size: 13px;
-  color: var(--muted);
-  text-align: center;
+  margin-top: 16px;
+  font-size: 12.5px;
+  color: var(--faint);
 }
 
-.notice__badge {
-  flex-shrink: 0;
-  font-family: var(--mono);
-  font-size: 10.5px;
-  font-weight: 700;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
-  color: #16120c;
-  background: var(--accent);
-  border-radius: 999px;
-  padding: 2px 9px;
+.availability i {
+  width: 3px;
+  height: 3px;
+  background: currentColor;
+  border-radius: 50%;
 }
 
-/* hero */
-.hero { padding-top: 88px; }
-
-@keyframes rise {
-  from {
-    opacity: 0;
-    transform: translateY(18px);
-  }
-  to {
-    opacity: 1;
-    transform: none;
-  }
+/* Why switch */
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  border: 1px solid var(--line);
+  background: var(--line);
+  margin-top: 44px;
 }
 
-.hero__inner > * {
-  animation: rise 0.7s cubic-bezier(0.22, 0.61, 0.36, 1) backwards;
-}
-
-.hero__inner > *:nth-child(2) { animation-delay: 0.08s; }
-.hero__inner > *:nth-child(3) { animation-delay: 0.16s; }
-.hero__inner > *:nth-child(4) { animation-delay: 0.24s; }
-.hero__inner > *:nth-child(5) { animation-delay: 0.32s; }
-
-.hero__shot {
-  animation: rise 0.85s cubic-bezier(0.22, 0.61, 0.36, 1) 0.3s backwards;
-  margin-top: 64px;
-}
-
-.hero__inner {
-  max-width: 820px;
-  margin-inline: auto;
-  text-align: center;
+.why-card {
+  background: var(--bg);
+  padding: 28px 30px;
   display: flex;
   flex-direction: column;
-  align-items: center;
+  gap: 10px;
 }
 
-.hero__title {
-  font-size: clamp(38px, 6vw, 68px);
-  letter-spacing: -0.03em;
+.why-card__icon {
+  width: 22px;
+  height: 24px;
+  color: var(--accent);
+  display: grid;
+  place-items: center;
+  margin-bottom: 4px;
 }
 
-.hero__lede {
-  margin-top: 22px;
-  font-size: clamp(16px, 2vw, 18.5px);
+.why-card h3 {
+  font-size: 21px;
+  letter-spacing: -0.02em;
+}
+
+.why-card__text {
   color: var(--muted);
-  max-width: 62ch;
+  font-size: 15.5px;
+  line-height: 1.6;
 }
 
-.hero__badges {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px 26px;
-  justify-content: center;
-  list-style: none;
-  padding: 0;
-  margin: 36px 0 0;
-  color: var(--faint);
-  font-size: 13px;
-}
-
-.providers { margin-top: 34px; }
-
-.providers__label {
-  font-size: 12px;
-  font-family: var(--mono);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--faint);
-  margin-bottom: 12px;
-}
-
-.more {
-  display: inline-block;
+.engineering-strip {
   margin-top: 26px;
+  padding: 16px 22px;
+  border-radius: var(--radius);
+  background: var(--bg-alt);
+  border: 1px solid var(--line-soft);
+  color: var(--muted);
+  font-size: 14.5px;
+  line-height: 1.55;
+}
+
+.engineering-strip strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+/* Panels */
+.panels-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: 34px;
+}
+
+/* Split feature sections (Continuity & Networking) */
+.split-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 42%) minmax(0, 1fr);
+  gap: 6%;
+  align-items: start;
+}
+
+.security { align-items: center; }
+
+.split-feature--flip {
+  align-items: center;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 42%);
+}
+
+.split-feature--flip .split-feature__copy {
+  order: 2;
+}
+
+.split-feature--flip .split-feature__visual {
+  order: 1;
+}
+
+.feature-points {
+  margin: 26px 0 30px;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.feature-points li {
+  color: var(--muted);
+  font-size: 15.5px;
+  line-height: 1.58;
+  padding-left: 16px;
+  border-left: 2px solid var(--line);
+}
+
+.feature-points strong {
+  color: var(--text);
+}
+
+.seg {
+  display: inline-flex;
+  flex-wrap: wrap;
+  max-width: 100%;
+  gap: 6px;
+  padding: 4px;
+  background: var(--bg-alt);
+  border: 1px solid var(--line-soft);
+  border-radius: var(--radius);
+  margin-bottom: 16px;
+}
+
+.section--alt .seg {
+  background: var(--surface-2);
+}
+
+.seg button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: 13.5px;
+  font-weight: 550;
+  padding: 8px 14px;
+  border-radius: 2px;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.seg button:hover {
+  color: var(--text);
+}
+
+.seg button.on {
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: 0 1px 3px rgba(32, 30, 27, 0.12);
+}
+
+.split-feature__caption {
+  margin-top: 12px;
   font-size: 14px;
-  font-weight: 500;
+  color: var(--faint);
+}
+
+/* Dark AI section */
+html:not([data-theme="dark"]) .authority {
+  --bg-alt: #0c171d;
+  --text: #f1f9f7;
+  --line-soft: #273940;
+  --accent: #b6d7e2;
+  --muted: #c1d3d3;
+  --faint: #9fb6b5;
+  --line: #3d5858;
+}
+
+.authority {
+  background: var(--bg-alt);
+  color: var(--text);
+}
+
+.authority .section-title em,
+.authority .more {
   color: var(--accent);
 }
 
-.panels-tour { margin-top: 40px; }
+.authority .more:hover {
+  color: #ffffff;
+}
 
-.security__list {
-  margin-top: 28px;
+.authority__head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 42%);
+  gap: 40px;
+  align-items: end;
+  margin-bottom: 48px;
+}
+
+.authority__lede {
+  color: var(--muted);
+  font-size: 16.5px;
+  line-height: 1.6;
+}
+
+.authority__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 56%) minmax(0, 1fr);
+  gap: 44px;
+  align-items: start;
+}
+
+.authority__figure {
+  margin: 0;
+}
+
+.authority__shot {
+  --window-shadow: 0 28px 60px -24px rgba(0, 0, 0, 0.7);
+}
+
+.authority__figure figcaption {
+  margin-top: 14px;
+  font-size: 14px;
   color: var(--faint);
-  font-size: 13.5px;
-  max-width: 80ch;
+}
+
+.authority__rows > * {
+  border-color: rgba(255, 255, 255, 0.16);
+}
+
+.authority__rows h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 19px;
+  margin-bottom: 8px;
+}
+
+.authority__rows h3 svg {
+  color: var(--accent);
+  flex: none;
+}
+
+.authority__rows p {
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.authority__rows code {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+.authority__cta {
+  padding-top: 22px;
+}
+
+@media (max-width: 1200px) {
+  .hero::before {
+    mask-image:
+      linear-gradient(black 62%, transparent),
+      radial-gradient(ellipse 56% 110% at 50% 38%, transparent 53%, black 84%);
+  }
+}
+
+@media (max-width: 960px) {
+  .hero::before {
+    bottom: -90px;
+    background-size: cover;
+    background-position: 66% center;
+    mask-image:
+      linear-gradient(black 60%, transparent),
+      radial-gradient(ellipse 60% 115% at 50% 44%, transparent 64%, black 87%);
+  }
+  .why-grid { grid-template-columns: 1fr; }
+  .split-feature,
+  .split-feature--flip,
+  .authority__head,
+  .authority__grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .split-feature--flip .split-feature__copy,
+  .split-feature--flip .split-feature__visual {
+    order: initial;
+  }
+
+}
+
+@media (max-width: 820px) {
+  .why-card { padding: 22px; }
+  .availability .chip { display: none; }
+  .ctas { gap: 9px; }
+  .ctas :deep(.btn) { font-size: 14px; padding-inline: 12px; }
+}
+
+@media (max-width: 620px) {
+  .hero::before {
+    bottom: auto;
+    height: 224px;
+    background-position: right top;
+    mask-image:
+      linear-gradient(black 5%, transparent 95%),
+      radial-gradient(ellipse 62% 73% at 50% 52%, transparent 59%, black 92%);
+  }
+  .hero p { margin-top: 16px; }
+  .ctas { margin-top: 22px; }
+  .availability { font-size: clamp(10px, 3vw, 12px); gap: 7px; }
+}
+
+@media (max-width: 500px) {
+  h1 { font-size: clamp(32px, 9vw, 42px); }
+  h1 br { display: none; }
+  .ctas :deep(.dl) { width: 100%; }
+  .ctas :deep(.dl__main), .ctas :deep(.dl__choose), .secondary { flex: 1; justify-content: center; }
 }
 </style>

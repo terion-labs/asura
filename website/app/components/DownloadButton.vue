@@ -2,8 +2,10 @@
 // A split button: the primary half downloads the build that fits the
 // visitor's machine, the chevron opens a menu with every build. When no
 // build fits, the whole button opens the menu.
-import { builds, platforms } from '~/content/facts'
+import { Download } from '@lucide/vue'
+import { builds } from '~/content/facts'
 
+const { m, fmt, buildArch, buildFits, localizedFacts } = useI18n()
 const { current } = useDetectedBuild()
 
 const root = ref<HTMLElement | null>(null)
@@ -76,9 +78,10 @@ onBeforeUnmount(() => document.removeEventListener('pointerdown', onDocumentPoin
 <template>
   <div ref="root" class="dl" :class="{ 'dl--open': open }">
     <template v-if="current">
-      <a class="btn btn--primary dl__main" :href="current.url">
-        Download for {{ current.os }}
-        <span class="btn__sub">{{ current.file }} · {{ current.arch }}</span>
+      <a class="btn btn--primary dl__main" :href="current.url" :title="`${buildArch(current.archKey)} ${current.file}`">
+        <Download :size="17" aria-hidden="true" />
+        {{ fmt(m.downloadButton.downloadForOs, { os: current.os }) }}
+        <span v-if="current.os === 'Linux'" class="btn__sub">{{ current.file }}</span>
       </a>
       <button
         type="button"
@@ -86,7 +89,7 @@ onBeforeUnmount(() => document.removeEventListener('pointerdown', onDocumentPoin
         aria-haspopup="menu"
         :aria-expanded="open"
         :aria-controls="menuId"
-        aria-label="Other downloads"
+        :aria-label="m.downloadButton.otherDownloadsAria"
         @click="toggle"
       >
         <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true">
@@ -103,8 +106,7 @@ onBeforeUnmount(() => document.removeEventListener('pointerdown', onDocumentPoin
       :aria-controls="menuId"
       @click="toggle"
     >
-      Download
-      <span class="btn__sub">macOS · Linux</span>
+      <Download :size="17" aria-hidden="true" /> {{ m.downloadButton.download }}
       <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true">
         <path d="M3 6l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
       </svg>
@@ -116,7 +118,7 @@ onBeforeUnmount(() => document.removeEventListener('pointerdown', onDocumentPoin
       ref="menu"
       class="dl__menu"
       role="menu"
-      aria-label="Downloads"
+      :aria-label="m.downloadButton.downloadsMenuAria"
       @keydown="onMenuKeydown"
     >
       <li v-for="build in builds" :key="build.id" role="none">
@@ -127,11 +129,11 @@ onBeforeUnmount(() => document.removeEventListener('pointerdown', onDocumentPoin
           :aria-current="current?.id === build.id ? 'true' : undefined"
           @click="close"
         >
-          <span class="dl__os">{{ build.os }} <span class="dl__fits">{{ build.fits }}</span></span>
-          <span class="dl__meta">{{ build.arch }} · {{ build.file }}</span>
+          <span class="dl__os">{{ build.os }} <span class="dl__fits">{{ buildFits(build.fitsKey) }}</span></span>
+          <span class="dl__meta">{{ buildArch(build.archKey) }} · {{ build.file }}</span>
         </a>
       </li>
-      <li class="dl__note" role="none">{{ platforms.upcoming }}.</li>
+      <li class="dl__note" role="none">{{ fmt(m.downloadButton.upcomingNote, { upcoming: localizedFacts.platforms.upcoming }) }}</li>
     </ul>
   </div>
 </template>
@@ -151,15 +153,13 @@ onBeforeUnmount(() => document.removeEventListener('pointerdown', onDocumentPoin
 .dl__toggle {
   border-top-left-radius: 0;
   border-bottom-left-radius: 0;
-  border-left: 1px solid rgba(22, 18, 12, 0.28);
+  border-left: 1px solid color-mix(in srgb, var(--bg) 28%, transparent);
   padding: 12px 13px;
   cursor: pointer;
-  font: inherit;
 }
 
 .dl__choose {
   cursor: pointer;
-  font: inherit;
 }
 
 .dl__toggle svg,
@@ -177,14 +177,16 @@ onBeforeUnmount(() => document.removeEventListener('pointerdown', onDocumentPoin
   top: calc(100% + 8px);
   left: 0;
   z-index: 20;
-  min-width: 100%;
+  width: min(390px, 100vw - 2 * var(--gutter));
+  max-height: min(55dvh, 460px);
+  overflow: auto;
   margin: 0;
   padding: 6px;
   list-style: none;
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: 12px;
-  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.45);
+  border-radius: var(--radius);
+  box-shadow: 0 18px 48px rgba(45, 38, 30, 0.2);
   text-align: left;
 }
 
@@ -194,7 +196,7 @@ onBeforeUnmount(() => document.removeEventListener('pointerdown', onDocumentPoin
   justify-content: space-between;
   gap: 18px;
   padding: 10px 12px;
-  border-radius: 8px;
+  border-radius: 2px;
   color: var(--text);
   text-decoration: none;
   font-size: 14px;
@@ -205,7 +207,7 @@ onBeforeUnmount(() => document.removeEventListener('pointerdown', onDocumentPoin
 .dl__item:hover,
 .dl__item:focus-visible {
   background: var(--surface-2);
-  outline: none;
+  outline-offset: -2px;
 }
 
 .dl__item[aria-current='true'] .dl__os::before {
@@ -235,32 +237,12 @@ onBeforeUnmount(() => document.removeEventListener('pointerdown', onDocumentPoin
   padding: 8px 12px 6px;
   font-size: 12px;
   color: var(--faint);
-  white-space: nowrap;
 }
 
-@media (max-width: 520px) {
-  .dl {
-    width: 100%;
-  }
-
-  .dl__main,
-  .dl__choose {
-    flex: 1;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 3px;
-    white-space: nowrap;
-  }
-
-  .dl__choose {
-    flex-direction: row;
-    align-items: center;
-    justify-content: center;
-    gap: 9px;
-  }
-
-  .dl__menu {
-    right: 0;
-  }
+@media (max-width: 700px) {
+  .dl__menu { position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); max-height: 80dvh; }
+  .dl__item { gap: 3px; flex-wrap: wrap; }
+  .dl__main, .dl__choose { padding-inline: 12px; }
+  .btn__sub { display: none; }
 }
 </style>

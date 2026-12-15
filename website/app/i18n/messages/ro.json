@@ -1,0 +1,1068 @@
+{
+  "common": {
+    "brandHomeAria": "Pagina principală Asura",
+    "navigationAria": "Navigare",
+    "mainNavAria": "Principal",
+    "darkModeAria": "Mod întunecat",
+    "switchToLight": "Comută la modul luminos",
+    "switchToDark": "Comută la modul întunecat",
+    "githubAria": "Asura pe GitHub",
+    "languageAria": "Limbă",
+    "languageMenuAria": "Alege limba",
+    "languageSearch": "Caută o limbă",
+    "languageNoResults": "Nu s-a găsit nicio limbă",
+    "faqDefaultTitle": "Întrebări frecvente",
+    "useCaseNotFound": "Caz de utilizare negăsit"
+  },
+  "header": {
+    "workspace": "Spațiu de lucru",
+    "ai": "AI și siguranță",
+    "security": "Securitate",
+    "useCases": "Cazuri de utilizare",
+    "getStarted": "Începe acum",
+    "github": "GitHub",
+    "download": "Descarcă"
+  },
+  "footer": {
+    "tagline": "Spațiu de lucru desktop nativ pentru terminale, servere și unelte de dezvoltare.",
+    "useCasesHeading": "Cazuri de utilizare",
+    "productHeading": "Produs",
+    "projectHeading": "Proiect",
+    "workspacePanels": "Spațiu de lucru și panouri",
+    "sessionContinuity": "Continuitatea sesiunilor",
+    "vpnsIsolation": "VPN-uri și izolare în VM",
+    "aiSafety": "AI și siguranță",
+    "security": "Securitate",
+    "download": "Descarcă",
+    "sourceOnGithub": "Cod sursă pe GitHub",
+    "releases": "Versiuni",
+    "issues": "Probleme",
+    "license": "AGPL-3.0-only",
+    "copyright": "© {year} Terion Labs",
+    "builtWith": "Construit nativ cu .NET 10, Avalonia, libghostty-vt și Chromium."
+  },
+  "facts": {
+    "archAppleSilicon": "Apple silicon",
+    "fitsMacos": "macOS 13 sau mai nou",
+    "fitsDebian": "Debian, Ubuntu",
+    "fitsFedora": "Fedora, RHEL",
+    "fitsAppImage": "Actualizări în aplicație",
+    "fitsTar": "Orice distribuție",
+    "providerOpenAiCompatible": "Orice endpoint compatibil OpenAI",
+    "fileProviderLocalDisk": "disc local",
+    "networkRouteTailscale": "nod de ieșire Tailscale",
+    "networkRouteProxy": "proxy SOCKS5, HTTP sau HTTPS",
+    "platformShipped": "macOS 13 sau mai nou pe Apple silicon",
+    "platformLinux": "Linux pe x64 și arm64, pe X11 sau prin XWayland",
+    "platformUpcoming": "O versiune pentru Windows este pe drum"
+  },
+  "downloadButton": {
+    "downloadForOs": "Descarcă pentru {os}",
+    "download": "Descarcă",
+    "otherDownloadsAria": "Alte descărcări",
+    "downloadsMenuAria": "Descărcări",
+    "upcomingNote": "{upcoming}."
+  },
+  "downloadSection": {
+    "titleStandalone": "Toate descărcările",
+    "titleEmbedded": "Descarcă Asura",
+    "lede": "Gratuit și open source (AGPL-3.0-only). Alpha timpurie pentru macOS și Linux. Windows este pe drum.",
+    "macosSubtitle": "Apple silicon · macOS 13 sau mai nou",
+    "downloadZip": "Descarcă .zip",
+    "macosNote": "Semnat și notarizat. Se actualizează direct în aplicație.",
+    "archAria": "Arhitectura procesorului",
+    "linuxSubtitle": "Build-uri nesemnate · X11 sau XWayland",
+    "linuxNote": "Doar AppImage se actualizează în aplicație. [Ghid de instalare](linuxInstall)",
+    "releaseNotes": "Note de lansare și sume de control SHA-256",
+    "buildFromSource": "Compilează din sursă"
+  },
+  "screenshot": {
+    "enlargeAria": "Mărește captura de ecran: {alt}",
+    "previewAria": "Previzualizare captură de ecran",
+    "zoomOutAria": "Micșorează",
+    "zoomInAria": "Mărește",
+    "closePreviewAria": "Închide previzualizarea"
+  },
+  "useCaseList": {
+    "titleOthers": "Explorează alte cazuri de utilizare.",
+    "titleDefault": "Configurații reale la care poți trece chiar azi.",
+    "lede": "Fie că administrezi servere Linux prin SSH, gestionezi clustere Kubernetes, alternezi VPN-uri de clienți sau dezvolți aplicații full-stack local — vezi cum se potrivește Asura în munca ta de zi cu zi."
+  },
+  "sessionContinuity": {
+    "laptop": "Laptop",
+    "server": "Server",
+    "reconnecting": "Se reconectează…",
+    "reattached": "Reatașat",
+    "connected": "Conectat",
+    "remoteBuild": "Build la distanță",
+    "complete": "Finalizat",
+    "running": "În execuție",
+    "captionAttached": "Asura se reatașează și recuperează ieșirea ratată.",
+    "captionOffline": "Wi-Fi-ul cade. Build-ul continuă să ruleze pe server.",
+    "captionStart": "Pornește un build prin SSH cu continuitatea sesiunilor activată.",
+    "replayAria": "Redă din nou reconectarea SSH",
+    "playAria": "Redă reconectarea SSH",
+    "pauseAria": "Pune pe pauză reconectarea SSH",
+    "description": "Un build rulează pe server în tmux în timp ce laptopul pierde conexiunea Wi-Fi. Asura se reconectează la același shell și afișează build-ul finalizat."
+  },
+  "workflowFilm": {
+    "groupAria": "Exemplu animat al unei implementări full-stack",
+    "showcaseAria": "Previzualizare aplicație desktop Asura",
+    "aiAgentTooltip": "Agent AI",
+    "staging": "Staging",
+    "development": "Dezvoltare",
+    "bikeCourier": "Curier pe bicicletă",
+    "bookingNumber": "Rezervare #1042",
+    "bookingFailed": "Rezervarea a eșuat. Încearcă din nou.",
+    "courierBooked": "Curier rezervat",
+    "bookingProgress": "Se rezervă…",
+    "tryAgain": "Încearcă din nou",
+    "bookCourier": "Rezervă curier",
+    "loading": "Se încarcă…",
+    "ready": "Pregătit",
+    "eta": "18 min",
+    "replayAria": "Redă din nou animația",
+    "playAria": "Redă animația",
+    "pauseAria": "Pune animația pe pauză",
+    "positionAria": "Poziția animației",
+    "positionValueText": "{current} din {total} secunde",
+    "description": "Un dezvoltator lansează v42 de pe remote-dev-server prin Tailnet. Rezervarea unui curier pe staging eșuează. Dezvoltatorul trece în Kubernetes și deschide Agentul AI din bara de instrumente. Agentul găsește în jurnale o coloană lipsă din baza de date. Dezvoltatorul aprobă migrarea în așteptare în terminalul podului de staging. Aplicația rămâne pe v42. Reîncercarea reușește. PostgreSQL afișează rezervarea 1042 cu zone_id 7.",
+    "captions": [
+      "Lansează v42 de pe serverul de dezvoltare la distanță.",
+      "Schimbă gazda SSH și testează rezervarea pe staging.",
+      "Rezervarea a eșuat. API-ul a returnat 500.",
+      "Cere Agentului AI să investigheze în Kubernetes.",
+      "Verifică migrarea în așteptare pentru staging.",
+      "Rulează migrarea 042 în podul de staging. Menține v42 activ.",
+      "Reîncearcă aceeași rezervare pe staging.",
+      "Verifică rezervarea și zona ei în PostgreSQL.",
+      "PostgreSQL confirmă rezervarea #1042 cu zone_id 7."
+    ]
+  },
+  "rolloutPanel": {
+    "staging": "Staging",
+    "cluster": "Cluster",
+    "nodes": "Noduri",
+    "namespaces": "Namespace-uri",
+    "events": "Evenimente",
+    "workloads": "Sarcini de lucru",
+    "pods": "Poduri",
+    "deployments": "Deployment-uri",
+    "replicaSets": "ReplicaSet-uri",
+    "jobs": "Joburi",
+    "colName": "Nume",
+    "colReady": "Pregătit",
+    "colNode": "Nod",
+    "colStatus": "Stare",
+    "statusRunning": "În execuție",
+    "tabOverview": "Prezentare generală",
+    "tabLogs": "Jurnale",
+    "tabPorts": "Porturi",
+    "tabActions": "Acțiuni",
+    "aiAgent": "Agent AI",
+    "modeAsk": "Întreabă",
+    "prompt": "Rezervările eșuează după deploy. Repară staging.",
+    "readingLogs": "Se citesc jurnalele podului…",
+    "checkedLogs": "Jurnale și stare migrare verificate",
+    "agentSummary": "v42 așteaptă **zone_id**. Migrarea 042 o adaugă în **bookings**. O aplic pe staging?",
+    "approvedOnce": "Aprobat o dată",
+    "approvalRequired": "Aprobare necesară",
+    "deny": "Refuză",
+    "approveOnce": "Aprobă o dată",
+    "migrationApplied": "Migrarea 042 aplicată",
+    "runningMigration": "Se rulează migrarea…",
+    "composerPlaceholder": "Întreabă Asura…"
+  },
+  "panelTour": {
+    "groupAria": "Panouri",
+    "panels": {
+      "terminal": {
+        "label": "Terminal",
+        "alt": "Patru panouri Terminal în grilă: două gazde SSH, un shell local și un container Docker",
+        "text": "Terminale native bazate pe Ghostty (libghostty-vt), randate direct în Avalonia. Suportă grafică Kitty, linkuri clicabile, salturi semantice între prompturi și reconectări tmux sau GNU Screen prin SSH."
+      },
+      "browser": {
+        "label": "Browser",
+        "alt": "Panou Browser Chromium integrat conectat la production-api prin SSH, încărcând localhost:3000",
+        "text": "Chromium integrat cu DevTools și WebAuthn. Selectează o conexiune SSH din selectorul de gazdă și încarcă porturi localhost la distanță sau nume de gazdă interne direct prin tunel. Cookie-urile rămân izolate pe spațiu de lucru."
+      },
+      "database": {
+        "label": "Bază de date",
+        "alt": "Panou Bază de date afișând un tabel PostgreSQL, editor inline de rânduri și bară SQL",
+        "text": "PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, ClickHouse, DuckDB, Oracle, Firebird, CockroachDB și Amazon Redshift. Răsfoiește tabele, editează rânduri inline și rulează SQL conștient de schemă local sau prin tunelurile SSH."
+      },
+      "redis": {
+        "label": "Redis",
+        "alt": "Panou Redis cu arbore de chei și vizualizare JSON",
+        "text": "Un explorator de chei cu vizualizări adaptate tipului, căutare, TTL-uri și pub/sub. Valorile JSON sunt afișate ca arbori, nu șiruri brute. Suportă configurații Standalone, Sentinel și Cluster."
+      },
+      "docker": {
+        "label": "Docker",
+        "alt": "Panou Docker care transmite și filtrează jurnale de containere",
+        "text": "Containere, imagini, volume și rețele pentru un daemon local sau un motor la distanță. Pe Linux panoul este doar pentru citire. Pe macOS poți gestiona și containerele. Transmite și caută jurnale sau inspectează detaliile containerelor."
+      },
+      "kubernetes": {
+        "label": "Kubernetes",
+        "alt": "Panou Kubernetes care listează poduri din namespace-uri cu CPU și memorie",
+        "text": "Contexte din kubeconfig, namespace-uri și sarcini de lucru actualizate în timp real. Jurnale de poduri în flux, terminale exec, redirecționări de porturi care se deschid în Browser sau Bază de date, manifeste aplicabile după verificare, lansări Helm și drenarea nodurilor."
+      },
+      "git": {
+        "label": "Git",
+        "alt": "Panou Git cu fișiere pregătite pentru commit și vizualizare diff",
+        "text": "Pe macOS, pregătește blocuri de modificări, scrie commit-uri și urmărește graful de commit-uri. Ramuri, stash, rebase, cherry-pick, bisect, blame, conflicte, submodule și semnare. Lucrezi direct în depozitul tău."
+      },
+      "files": {
+        "label": "Fișiere",
+        "alt": "Panou Fișiere care listează un director la distanță",
+        "text": "Un singur panou Fișiere pentru discuri locale, SFTP, FTP, S3, WebDAV și SMB. Previzualizări pentru text, imagini, PDF, hex și arhive. Transferurile se pun în coadă în fundal și rezistă mutării panourilor."
+      },
+      "monitor": {
+        "label": "Procese",
+        "alt": "Panou Procese cu CPU și memorie per proces",
+        "text": "Listă de procese în timp real cu CPU, memorie și PID, sortabilă și filtrabilă. Conecteaz-o la o gazdă la distanță și monitorizează prin SSH simplu. Fără niciun agent pe server."
+      },
+      "stats": {
+        "label": "Statistici",
+        "alt": "Panou Statistici cu grafice de CPU, memorie a proceselor și trafic de rețea",
+        "text": "Grafice pentru CPU, memoria proceselor și traficul de rețea primit și trimis pentru mașina aleasă, locală sau la distanță. Nu se instalează nimic pe server."
+      }
+    }
+  },
+  "home": {
+    "metaTitle": "Terminale, servere și unelte dev într-o singură aplicație nativă",
+    "metaDescription": "Un spațiu de lucru desktop rapid și nativ care combină terminale Ghostty, un browser rutat prin SSH, continuitate automată tmux/Screen, clienți SQL și Redis, Docker, Kubernetes, VPN-uri per spațiu de lucru și un Agent AI opțional. Nimic de instalat pe servere.",
+    "heroHeadline1": "Terminale, servere și date",
+    "heroHeadline2": "într-o singură fereastră nativă.",
+    "heroLede": "Terminale Ghostty cu reconectare automată, browser rutat prin SSH, clienți SQL și Redis, Docker, Kubernetes, VPN-uri per spațiu de lucru și Agent AI opțional — construite nativ, fără nimic de instalat pe servere.",
+    "seeAllPanels": "Vezi toate cele 10 panouri",
+    "availOpenSource": "Open source (AGPL-3.0)",
+    "availEarlyAlpha": "Alpha timpurie",
+    "availMacos": "macOS",
+    "availAppleSilicon": " (Apple silicon)",
+    "availAndLinux": " și Linux",
+    "availNoElectron": "Fără Electron",
+    "whyTitle": "O singură aplicație în loc de șase unelte și un VPN fragil.",
+    "whyLede": "Munca pe servere la distanță înseamnă de obicei să legi manual un terminal, redirecționări de porturi, o interfață pentru baze de date, un client SFTP, un panou de cluster și un VPN global. Asura le conectează din start.",
+    "advantages": [
+      {
+        "title": "Fiecare unealtă funcționează prin SSH simplu",
+        "text": "Fiecare panou din Asura are un selector de gazdă. Comută Terminal, Browser, Bază de date, Docker, Fișiere sau Procese de pe Local pe o conexiune SSH și va lucra peste acea sesiune. Nimic de instalat pe servere."
+      },
+      {
+        "title": "Deschide localhost la distanță fără ssh -L",
+        "text": "Când un server de dezvoltare sau un panou intern ascultă pe localhost:3000 pe o mașină la distanță, conectează panoul Browser Chromium al Asura la acea gazdă SSH și tastează adresa. Traficul și DNS-ul se rezolvă pe server."
+      },
+      {
+        "title": "Sesiunile supraviețuiesc hibernării, căderilor Wi-Fi și repornirilor",
+        "text": "Terminalele la distanță rulează în sesiuni gestionate tmux sau GNU Screen deja aflate pe server. Închide capacul, schimbă rețeaua sau repornește Asura — procesele continuă să ruleze și se reatașează automat cu istoricul intact."
+      },
+      {
+        "title": "VPN-uri și VM-uri separate per spațiu de lucru",
+        "text": "Pune un spațiu de lucru pe WireGuard și altul pe Tailscale sau Cisco AnyConnect în același timp — fără să atingi tabela de rutare a laptopului. Poți rula și un spațiu de lucru în propriul său VM Linux persistent."
+      }
+    ],
+    "engineeringStrip": "Construit nativ cu **.NET 10**, **Avalonia**, **libghostty-vt** și **Chromium** — fără Electron, fără sidecar Node.js, fără telemetrie, [stocare locală criptată](security), **AGPL-3.0-only**.",
+    "panelsTitle": "Zece unelte native. Un singur selector de gazdă.",
+    "panelsLede": "Ancorează, împarte și salvează orice aranjament ca ecran pe care îl poți redeschide cu un clic. Conectează orice panou la mașina locală sau la un server SSH.",
+    "panelsMore": "Suport complet pentru stack și platforme",
+    "continuityTitle": "Închide capacul.",
+    "continuityEmphasis": "Build-ul continuă să ruleze.",
+    "continuityLede": "Terminalele la distanță rămân active în `tmux` sau GNU Screen deja instalat pe server — pierzi Wi-Fi-ul, schimbi rețeaua sau repornești Asura și continui exact de unde ai rămas, cu tot istoricul intact.",
+    "continuityPoints": [
+      {
+        "lead": "Reconectări SSH automate:",
+        "body": "Sesiunile gestionate `asura-*` rămân separate de celelalte sesiuni tmux sau Screen și revin curat la SSH simplu dacă niciunul nu este instalat."
+      },
+      {
+        "lead": "Ecrane salvate și restaurare sesiune:",
+        "body": "Redeschide cu un clic un aranjament complet de terminal, browser, SQL și jurnale. Filele închise se redeschid, iar recuperarea după blocare îți restaurează spațiul de lucru."
+      }
+    ],
+    "continuityMore": "Vezi exemple SSH și continuitate",
+    "networkingTitle": "Două VPN-uri. Un laptop.",
+    "networkingEmphasis": "Zero conflicte.",
+    "networkingLede": "Ține deschise simultan mediile de serviciu, personale, de staging și ale clienților — fiecare cu filele sale, cookie-uri de browser criptate și rută de rețea în spațiul utilizatorului.",
+    "networkingPoints": [
+      {
+        "lead": "VPN-uri per spațiu de lucru:",
+        "body": "Atribuie WireGuard, OpenVPN, Cisco AnyConnect, un nod de ieșire Tailscale sau un proxy SOCKS5/HTTP fiecărui spațiu de lucru. Tabela de rutare a gazdei și celelalte aplicații rămân neatinse."
+      },
+      {
+        "lead": "Kill switch integrat:",
+        "body": "Dacă un tunel cade, traficul rutat al spațiului de lucru se oprește în loc să treacă pe tăcute pe conexiunea ta directă."
+      },
+      {
+        "lead": "Izolare opțională în VM Linux:",
+        "body": "Rulează un spațiu de lucru în propriul său VM Linux persistent pe macOS. Doar dosarele gazdă pe care le montezi sunt vizibile în interior."
+      }
+    ],
+    "networkingMore": "Vezi exemple VPN multi-client și VM",
+    "isolationTabsAria": "Vizualizări de izolare a spațiului de lucru",
+    "isolationTabNetwork": "VPN-uri per spațiu de lucru",
+    "isolationTabVm": "VM Linux izolat",
+    "isolationShots": {
+      "network": {
+        "alt": "Setări Rețea pentru spațiul de lucru Field cu Corporate AnyConnect selectat, Kill switch activat și rută VPN doar pentru spațiul de lucru",
+        "caption": "Field folosește Corporate AnyConnect. Dacă tunelul cade, Kill switch blochează traficul rutat din acest spațiu de lucru."
+      },
+      "vm": {
+        "alt": "Editorul spațiului de lucru Asura afișând comutatorul Izolează spațiul de lucru, imaginea ubuntu:24.04 și montările explicite de dosare gazdă",
+        "caption": "Un spațiu de lucru izolat primește propriul kernel, sistem de fișiere și namespace de rețea."
+      }
+    },
+    "agentTitle": "Un agent în uneltele tale.",
+    "agentEmphasis": "Niciodată pe la spatele tău.",
+    "agentLede": "Spre deosebire de barele laterale ale editoarelor care văd doar fișiere locale, agentul integrat al Asura lucrează în terminalele, browserele rutate prin SSH, bazele de date și clusterele deja deschise — sub porți stricte de permisiuni.",
+    "agentShotAlt": "Panoul Kubernetes din Asura lângă Agentul AI care propune scalarea unui deployment de la 2 la 3 replici, cu butoanele Refuză și Aprobă o dată",
+    "agentShotCaption": "Card real de aprobare în modul Întreabă: ținta exactă și diff-ul așteaptă clicul tău, iar secretele rămân ascunse față de model implicit.",
+    "agentRows": [
+      {
+        "title": "Zero amprentă pe serverele la distanță",
+        "body": "Agentul rulează local în Asura și lucrează prin SSH simplu. Trimite apăsări reale de taste — așa că gestionează prompturi interactive, `vim` și TUI-uri — și inspectează pagini web private prin browserul rutat prin SSH."
+      },
+      {
+        "title": "Întreabă înainte de a schimba starea",
+        "body": "Comenzile, editările de fișiere, scrierile SQL și modificările Kubernetes așteaptă aprobarea ta în modul Întreabă. Acțiunile Kubernetes și desktop pornesc pe Oprit. Apasă orice tastă într-un terminal pentru a prelua controlul instant."
+      },
+      {
+        "title": "Cheile tale, modelul tău sau oprit",
+        "body": "Agentul folosește handle-uri de sesiune pentru a lucra cu conexiunile salvate. Folosește Anthropic, OpenAI, Ollama, OpenRouter sau GitHub Copilot, conectează agenți externi prin MCP pe localhost sau lasă AI-ul oprit."
+      }
+    ],
+    "agentMore": "Cum funcționează permisiunile, secretele și MCP",
+    "securityTitle": "Securitate dincolo",
+    "securityEmphasis": "de tunelul SSH.",
+    "securityLede": "SSH criptează traficul către server. Asura protejează și ce rămâne pe laptopul tău.",
+    "securityPoints": [
+      {
+        "lead": "Criptare în repaus.",
+        "body": "Profilurile noi criptează implicit setările de conexiune, previzualizările de fișiere din cache și sesiunile salvate ale browserului."
+      },
+      {
+        "lead": "Acreditări într-un seif.",
+        "body": "Asura păstrează parolele și cheile în afara setărilor de conexiune și înregistrează accesul la fiecare secret salvat."
+      },
+      {
+        "lead": "Blocare când te îndepărtezi.",
+        "body": "Setează un PIN de pornire pentru a proteja cheile de criptare și alege cât timp poate sta Asura inactiv înainte să se blocheze."
+      }
+    ],
+    "securityMore": "Cum îți protejează Asura datele",
+    "securityShotAlt": "Setări Securitate și secrete în Asura cu criptarea aplicației activată și blocare după cinci minute de inactivitate",
+    "securityShotCaption": "Istoricul sesiunilor este oprit implicit. Activează-l pentru a reține nume și locații. Comenzile, ieșirea din terminal și acreditările rămân în afara acestui istoric.",
+    "faqTitle": "Întrebări frecvente",
+    "faqs": [
+      {
+        "q": "Trebuie să instalez ceva pe serverele mele?",
+        "a": "Nu. Tot ce este la distanță rulează prin SSH și SFTP standard. Continuitatea sesiunilor folosește tmux sau GNU Screen deja prezent pe server, monitorizarea proceselor și resurselor citește prin comenzi SSH simple, iar agentul controlează un PTY normal. Niciun daemon, niciun sidecar, niciun port suplimentar deschis."
+      },
+      {
+        "q": "Cum funcționează continuitatea sesiunilor când cade Wi-Fi-ul?",
+        "a": "Când continuitatea este activată pe o gazdă, Asura atașează shell-urile la distanță la sesiuni gestionate asura-* de tmux sau GNU Screen pe server. Dacă laptopul intră în repaus, schimbă rețeaua sau repornește, procesul la distanță continuă și se reatașează cu istoricul intact. Dacă nu există nici tmux, nici Screen, Asura revine curat la o sesiune SSH simplă."
+      },
+      {
+        "q": "De ce să folosesc Asura în loc de Ghostty + Chrome + TablePlus + Lens + Claude Code?",
+        "a": "Nu mai trebuie să îți reconstruiești mediul de fiecare dată când te conectezi la un server sau schimbi clientul. O singură conexiune SSH alimentează terminalul, browserul privat, clientul de baze de date, fișierele și monitorul de procese; ecranele salvate redeschid întregul aranjament cu un clic; iar VPN-urile per spațiu de lucru păstrează rețelele și cookie-urile clienților complet separate."
+      },
+      {
+        "q": "Pot folosi Asura fără AI?",
+        "a": "Da. Fiecare panou — terminale, browser rutat prin SSH, 11 motoare de baze de date, Redis, Docker, Kubernetes, Git, fișiere, monitorizare, continuitatea sesiunilor și VPN-uri per spațiu de lucru — funcționează complet fără niciun furnizor AI configurat."
+      },
+      {
+        "q": "Ce platforme sunt suportate în acest moment?",
+        "a": "Asura este în alpha timpurie cu build-uri semnate și notarizate pentru {shipped}, plus build-uri nesemnate (.deb, .rpm, AppImage, .tar.gz) pentru {linux}. Pe Linux panoul Docker este doar pentru citire, iar panoul Git și spațiile de lucru izolate sunt disponibile momentan pe macOS. {upcoming}."
+      }
+    ]
+  },
+  "workspace": {
+    "metaTitle": "Spațiu de lucru, panouri, continuitate și izolare",
+    "metaDescription": "Explorează cele 10 panouri native ale Asura, continuitatea automată tmux/Screen, aranjamentele salvate, VPN-urile per spațiu de lucru, izolarea în VM Linux persistent, criptarea în repaus și bazele de date și protocoalele suportate.",
+    "heroHeadline": "Un spațiu de lucru",
+    "heroEmphasis": "pentru fiecare proiect.",
+    "heroLede": "Salvează împreună aranjamentul panourilor, sesiunile SSH, profilul de browser și ruta de rețea. Redeschide-le de fiecare dată când schimbi proiectul.",
+    "heroCta": "Explorează toate cele 10 panouri",
+    "topicsAria": "Subiecte spațiu de lucru",
+    "topics": {
+      "panels": "Panouri native",
+      "continuity": "Continuitate",
+      "isolation": "Izolare",
+      "security": "Date locale",
+      "stack": "Compatibilitate"
+    },
+    "panelsTitle": "Zece unelte native într-o fereastră.",
+    "panelsLede": "Alege un panou ca să îl vezi la lucru. Selectează orice captură de ecran pentru a o vedea mai aproape.",
+    "continuityTitle": "Închide capacul. Build-ul continuă să ruleze.",
+    "continuityLede": "Păstrează procesele la distanță active când schimbi rețeaua Wi-Fi, pui laptopul în repaus sau repornești Asura.",
+    "continuityRows": [
+      {
+        "title": "tmux și GNU Screen gestionate pe server",
+        "body": "Activează continuitatea sesiunilor pe o gazdă SSH, iar Asura rulează terminalele la distanță în sesiuni gestionate `asura-*` de tmux sau Screen deja existente pe server. Reconectează-te mai târziu, iar procesele și istoricul se reatașează automat — fără daemon pe server, cu revenire curată la SSH simplu dacă niciunul nu este instalat."
+      },
+      {
+        "title": "Ecrane salvate, restaurare la pornire și recuperare",
+        "body": "Împarte terminale, browsere, clienți SQL și jurnale în ecrane denumite și redeschide un mediu întreg cu un clic. Sesiunile deschise se restaurează la pornire, filele închise se redeschid, iar recuperarea după blocare îți readuce spațiul de lucru."
+      },
+      {
+        "title": "Paletă de comenzi și Terminal rapid global",
+        "body": "Sari din tastatură la orice panou, gazdă SSH, ecran salvat sau sesiune recentă, ori deschide un Terminal rapid peste orice faci cu o scurtătură globală (macOS și Linux X11)."
+      },
+      {
+        "title": "Profiluri de browser criptate și separate",
+        "body": "Fiecare spațiu de lucru își păstrează propriile cookie-uri și stocarea site-urilor, astfel încât staging, producție și mai multe conturi de clienți rămân autentificate paralel, complet separate."
+      }
+    ],
+    "continuityShotAlt": "Setări Spații de lucru și Ecrane din Asura afișând spații de lucru denumite și ecrane multi-panou salvate",
+    "continuityShotCaption": "Restaurare sesiuni la pornire, spații de lucru cu coduri de culoare și ecrane multi-panou salvate.",
+    "isolationTitle": "Ce unelte au nevoie de o rețea privată?",
+    "isolationLede": "Rutează un singur panou Browser prin SSH, oferă unui întreg spațiu de lucru propriul VPN sau rulează-l într-un VM Linux persistent.",
+    "boundaries": [
+      {
+        "title": "Tunel SSH per panou",
+        "alt": "Panou Browser Chromium integrat conectat la production-api prin SSH, încărcând localhost:3000",
+        "text": "Selectează o conexiune SSH în panoul Browser pentru a deschide direct porturi localhost la distanță sau nume de gazdă interne. Celelalte panouri continuă să folosească rețeaua locală."
+      },
+      {
+        "title": "VPN sau proxy per spațiu de lucru",
+        "alt": "Setări Rețea pentru spațiul de lucru Field cu Corporate AnyConnect selectat, Kill switch activat și rută VPN doar pentru spațiul de lucru",
+        "text": "Atribuie WireGuard, OpenVPN, Cisco AnyConnect, Tailscale sau un proxy unui spațiu de lucru. Traficul rulează în spațiul utilizatorului fără a modifica tabela de rutare a gazdei, protejat de un Kill switch."
+      },
+      {
+        "title": "VM Linux persistent izolat",
+        "alt": "Editor spațiu de lucru cu Izolează spațiul de lucru activat, ubuntu:24.04 și dosare gazdă montate",
+        "text": "Rulează spațiul de lucru în propriul VM Linux persistent pe macOS. Alege o imagine OCI bootabilă precum ubuntu:24.04 și montează doar dosarele de care are nevoie proiectul."
+      }
+    ],
+    "securityTitle": "Cum sunt stocate datele spațiului de lucru?",
+    "securityBody": "Profilurile noi criptează implicit setările, previzualizările din cache și sesiunile salvate ale browserului. Acreditările salvate stau în seiful tău. Poți seta și un PIN de pornire și alege după cât timp de inactivitate se blochează Asura.",
+    "securityMore": "Cum îți protejează Asura datele",
+    "stackTitle": "Unelte și platforme suportate.",
+    "stackDatabasesTitle": "Baze de date și cache-uri",
+    "stackDatabasesBody": "{databases} — plus un browser Redis dedicat cu căutare de chei, inspecție TTL și pub/sub.",
+    "stackFilesTitle": "Protocoale de fișiere",
+    "stackFilesBody": "Răsfoiește, previzualizează și pune în coadă transferuri în fundal pe {fileProviders}.",
+    "stackNetworkTitle": "Rute de rețea",
+    "stackNetworkBody": "Motoare integrate în spațiul utilizatorului pentru {networkRoutes}.",
+    "stackPlatformsTitle": "Platforme desktop",
+    "stackMacos": "**macOS:** {shipped} (semnat și notarizat, actualizări în aplicație).",
+    "stackLinux": "**Linux:** {linux} (alpha timpurie nesemnată; panoul Docker este momentan doar pentru citire, iar panoul Git și spațiile de lucru izolate sunt momentan doar pe macOS).",
+    "stackWindows": "**Windows:** {upcoming}.",
+    "stackDownloadMore": "Descarcă pentru platforma ta"
+  },
+  "security": {
+    "metaTitle": "Securitatea și confidențialitatea spațiului de lucru",
+    "metaDescription": "Află cum criptează Asura datele locale, cum gestionează acreditările SSH, cum separă rețelele clienților și cum controlează ce pot vedea și trimite agenții AI către un model.",
+    "heroHeadline": "Cum îți protejează Asura",
+    "heroEmphasis": "spațiul de lucru.",
+    "heroLede": "Stochează acreditările în seiful local, separă rețelele clienților și decide ce poate vedea și face un Agent AI.",
+    "heroCta": "Inspectează codul de criptare",
+    "topicsAria": "Subiecte de securitate",
+    "topics": {
+      "device": "Date locale",
+      "credentials": "Acreditări",
+      "isolation": "Izolare clienți",
+      "vpn": "Kill switch VPN",
+      "agent": "Acces AI",
+      "data": "Date trimise"
+    },
+    "deviceTitle": "Ce se întâmplă dacă îmi pierd laptopul?",
+    "deviceP1": "Profilurile noi Asura criptează implicit setările de conexiune și previzualizările de fișiere din cache, cu o cheie aleatorie separată pentru fiecare. La închidere, Asura criptează sesiunile salvate ale browserului, inclusiv cookie-uri, stocarea site-urilor și istoricul.",
+    "deviceP2": "Dacă te ridici de la birou cu Asura încă deschis, blocarea la inactivitate îi ține pe alții departe de sesiunile tale. Setează un PIN de pornire și alege un interval în **Setări → Securitate și secrete**.",
+    "deviceShotAlt": "Setări Securitate și secrete cu criptarea activată, blocare după cinci minute de inactivitate și opțiuni de păstrare a istoricului sesiunilor",
+    "deviceShotCaption": "Istoricul sesiunilor este oprit implicit. Acest exemplu păstrează până la 100 de intrări timp de 30 de zile. Istoricul reține nume și locații și exclude comenzi, ieșiri și acreditări.",
+    "pinSummary": "Cum îmi protejează PIN-ul cheile?",
+    "pinP1": "Cu seiful de sistem, Asura combină PIN-ul tău cu un secret din seif și rulează 600.000 de runde de PBKDF2 pentru a deriva cheia care încapsulează cheile tale de criptare. Încercările greșite repetate declanșează întârzieri tot mai mari care persistă după repornire.",
+    "pinP2": "Când cheile sunt sigilate la pornire, ai nevoie de PIN ca să le deschizi. Pe Mac-urile compatibile, Touch ID poate debloca aplicația după blocarea la inactivitate.",
+    "pinLink": "Inspectează protecția la pornire",
+    "clipboardSummary": "Pot programele din terminal să îmi schimbe clipboard-ul?",
+    "clipboardP1": "Profilurile de terminal au controale separate pentru citirea și scrierea clipboard-ului. Setează scrierea clipboard-ului pe Întreabă pentru a aproba cererea unui program înainte să înlocuiască conținutul clipboard-ului.",
+    "clipboardP2": "La lipire, Asura înlocuiește caracterele de control precum Escape cu spații. Întreruperile de linie rămân active, așa că verifică comenzile pe mai multe linii înainte să le lipești.",
+    "credentialsTitle": "Unde sunt stocate acreditările mele?",
+    "credentialsP1": "Asura salvează frazele de acces SSH, parolele bazelor de date, acreditările VPN și cheile API în macOS Keychain sau Linux Secret Service. Dacă depozitul sistemului nu este disponibil, un profil nou poate folosi un seif local criptat protejat cu o frază de acces.",
+    "credentialsFlowTitle": "Cum ajunge o parolă salvată la OpenSSH",
+    "credentialsFlow": [
+      {
+        "title": "Conexiune",
+        "body": "Profilul păstrează doar o referință către parola salvată."
+      },
+      {
+        "title": "Tichet de unică folosință",
+        "body": "Un tichet pentru această conexiune expiră după 30 de secunde."
+      },
+      {
+        "title": "Seif",
+        "body": "Asura verifică tichetul înainte să preia parola."
+      },
+      {
+        "title": "OpenSSH",
+        "body": "Un utilitar răspunde la prompt fără a pune parola pe linia de comandă."
+      }
+    ],
+    "credentialsP2": "Asura înregistrează accesul la seif într-un jurnal local de audit. Jurnalul folosește un pseudonim pentru acreditare și omite valoarea acesteia.",
+    "credentialsP3": "**Chei de gazdă SSH.** Asura îți cere să verifici o cheie de gazdă nouă și fixează cheia în care ai încredere. Dacă cheia se schimbă, verifică amprenta cu proprietarul serverului înainte să o accepți.",
+    "credentialsLink": "Citește designul brokerului de acreditări",
+    "isolationTitle": "Cum țin doi clienți separați?",
+    "isolationP1": "Oferă fiecărui client un spațiu de lucru cu propriul profil de browser și propria rută de rețea. Poți rămâne autentificat în două panouri de bord la aceeași adresă cu cookie-uri diferite, chiar dacă ambii clienți folosesc același interval de IP-uri private. Pentru o autentificare ocazională, un profil de browser privat este șters când închizi panoul.",
+    "isolationP2": "Pentru proiectele care au nevoie de sistem de fișiere și kernel separate, rulează spațiul de lucru într-un VM Linux persistent pe macOS. Alege ce dosare gazdă să montezi. Un dosar montat este partajat cu sistemul oaspete, deci montează doar ce are nevoie proiectul.",
+    "isolationShotAlt": "Editor spațiu de lucru cu izolare Linux activată, selector de imagine OCI și montări de dosare gazdă",
+    "isolationLink": "Explorează configurații pentru clienți",
+    "vpnTitle": "Ce se întâmplă dacă îmi cade VPN-ul?",
+    "vpnP1": "Cu Kill switch activat, Asura blochează traficul care folosește ruta spațiului de lucru până la reconectare. Celelalte spații de lucru pot continua să folosească propriile rute.",
+    "vpnRegularTerm": "Spațiu de lucru obișnuit",
+    "vpnRegularDesc": "Kill switch acoperă traficul rutat. Un program care ignoră setările proxy se poate conecta totuși prin rețeaua directă a calculatorului.",
+    "vpnIsolatedTerm": "Spațiu de lucru izolat",
+    "vpnIsolatedDesc": "VM-ul impune Kill switch la granița rețelei. Folosește această variantă când fiecare proces din sistemul oaspete trebuie să oprească traficul dacă tunelul cedează.",
+    "vpnLink": "Citește designul izolării",
+    "agentTitle": "Ce poate vedea și face un Agent AI?",
+    "agentP1": "AI-ul este opțional. Dacă îl activezi, setează permisiunile pentru fiecare capacitate din spațiul de lucru. În modul Întreabă, verifică acțiunea propusă și ținta ei înainte să o aprobi o dată sau să o refuzi. Tastarea într-un terminal preia imediat controlul de la agent.",
+    "agentShotAlt": "Agent AI care cere permisiunea să deschidă fleet.example.dev în browser, cu butoanele Refuză și Aprobă o dată",
+    "agentShotCaption": "Aprobarea acestei cereri permite o singură navigare la adresa afișată.",
+    "agentP2": "Asura oferă agentului un handle către sesiune fără a-i preda parola salvată. Ascunde implicit secretele recunoscute lipite în chat. Verifică separat ieșirea de terminal partajată, deoarece comenzile pot afișa valori sensibile.",
+    "agentPermissionsLink": "Compară modurile de permisiuni",
+    "agentThreatModelLink": "Citește modelul de amenințări al agentului",
+    "dataTitle": "Ce pleacă de pe mașina mea?",
+    "dataLede": "Asura nu necesită niciun cont cloud și nu trimite telemetrie de utilizare.",
+    "dataItems": [
+      {
+        "term": "Servere și servicii",
+        "desc": "Comenzile, interogările și transferurile de fișiere merg către gazdele selectate de tine, folosind conexiunea și ruta de rețea configurate pentru fiecare panou."
+      },
+      {
+        "term": "Furnizori AI",
+        "desc": "Mesajele și contextul partajat — inclusiv ieșirea terminalului și paginile inspectate — merg către furnizorul de model configurat. Alege un model găzduit local pentru a păstra inferența pe mașina ta."
+      },
+      {
+        "term": "Unelte externe",
+        "desc": "Serverul MCP local al Asura este oprit implicit. Dacă îl activezi, clienții conectați pot solicita unelte în limitele permisiunilor spațiului tău de lucru și primesc rezultatele. Fiecare client controlează ce trimite mai departe."
+      },
+      {
+        "term": "Verificări de actualizare",
+        "desc": "Build-urile cu actualizări în aplicație contactează GitHub pentru a verifica lansările noi. [Inspectează codul de actualizare](updateCode)."
+      }
+    ],
+    "finishTitle": "Încearcă Asura",
+    "finishCta": "Descarcă pentru macOS sau Linux"
+  },
+  "ai": {
+    "metaTitle": "Agent AI, permisiuni și confidențialitate",
+    "metaDescription": "Află cum lucrează Agentul AI opțional integrat în Asura în terminalele, browserul rutat prin SSH, bazele de date și clusterele tale Kubernetes, cu aprobări explicite, preluare instantanee din tastatură și seifuri de acreditări.",
+    "heroHeadline": "AI în uneltele tale,",
+    "heroEmphasis": "în condițiile tale.",
+    "heroLede": "Lasă un agent opțional să lucreze în terminalele, browserele, bazele de date și clusterele tale. Alege propriul furnizor sau rulează un model local cu Ollama.",
+    "heroCta": "Compară permisiunile",
+    "topicsAria": "Subiecte AI",
+    "topics": {
+      "agent": "Controalele agentului",
+      "permissions": "Permisiuni",
+      "data": "Partajare date"
+    },
+    "agentTitle": "Cum funcționează agentul?",
+    "agentLede": "Agentul rulează local în Asura și lucrează în sesiunile pe care le ai deja deschise. Nu trebuie să instalezi nimic pe servere.",
+    "agentShotAlt": "Asura solicitând aprobare explicită pentru scalarea deployment/api de la 2 la 3 replici, cu butoanele Refuză și Aprobă o dată și ascunderea secretelor activată",
+    "agentShotCaption": "Aprobare în modul Întreabă pentru o modificare Kubernetes: clusterul exact, namespace-ul și diff-ul apar înainte de execuție, cu ascunderea secretelor activă în dreapta jos.",
+    "agentRows": [
+      {
+        "title": "Controlează terminale reale și browsere rutate prin SSH",
+        "body": "Trimite apăsări reale de taste prin sesiunea ta SSH existentă — gestionând prompturi interactive, `vim` și TUI-uri — și inspectează pagini web prin tunel SSH folosind instantanee semantice de accesibilitate, nu coordonate ghicite."
+      },
+      {
+        "title": "Aprobări tipizate cu ținte exacte",
+        "body": "În modul Întreabă, fiecare acțiune care modifică starea afișează resursa exactă, comanda sau previzualizarea diff-ului. Aprobă o dată sau refuză cu un singur clic."
+      },
+      {
+        "title": "Preluare instantanee din tastatură",
+        "body": "Apasă orice tastă într-un terminal controlat de agent și dreptul lui de intrare este revocat imediat. Nu trebuie niciodată să te lupți cu agentul pentru controlul unui shell."
+      },
+      {
+        "title": "Acreditările salvate rămân în seiful tău",
+        "body": "Agentul folosește handle-uri de sesiune pentru a lucra cu conexiunile salvate. Asura preia acreditările din seif la conectare și ascunde implicit secretele recunoscute lipite în chat."
+      }
+    ],
+    "permissionsTitle": "Ce poate face agentul singur?",
+    "permissionsLede": "Setează un nivel de permisiune pentru fiecare capacitate din fiecare spațiu de lucru.",
+    "permissions": [
+      {
+        "level": "Oprit",
+        "badge": "Dezactivat",
+        "text": "Capacitatea este complet indisponibilă pentru agent. Kubernetes și automatizarea aplicațiilor desktop pornesc implicit pe Oprit."
+      },
+      {
+        "level": "Întreabă",
+        "badge": "Implicit pentru modificări",
+        "text": "Fiecare comandă propusă, editare de fișier, scriere SQL sau modificare în cluster se oprește și arată ținta exactă până apeși Aprobă o dată sau Refuză."
+      },
+      {
+        "level": "Automat",
+        "badge": "Rutină și doar citire",
+        "text": "Permite observații eligibile și acțiuni de rutină fără a cere confirmare de fiecare dată. Clicurile și tastele în alte aplicații desktop necesită în continuare aprobare."
+      },
+      {
+        "level": "Acces complet",
+        "badge": "Limitat în timp",
+        "text": "Acordă explicit o autonomie mai largă pentru o fereastră fixă aleasă de tine în interiorul spațiului de lucru curent."
+      }
+    ],
+    "dataTitle": "Unde ajung datele tale?",
+    "dataLede": "Tu alegi ce model sau unealtă externă vede contextul spațiului de lucru. Asura nu are proxy AI găzduit și nu trimite telemetrie de utilizare.",
+    "dataLocalTitle": "Rămâne pe calculatorul tău",
+    "dataLocalBody": "Agentul rulează în aplicația desktop. Asura stochează acreditările salvate în [seiful tău de acreditări](credentials). Secretele afișate în terminal pot apărea totuși în ieșirea pe care o partajezi cu un model.",
+    "dataModelTitle": "Trimis doar către modelul ales de tine",
+    "dataModelBody": "Mesajele, ieșirea selectată din terminal și conținutul paginilor inspectate merg direct de pe mașina ta la furnizorul configurat — sau rămân 100% locale cu Ollama.",
+    "dataSupportedNow": "**Suportate acum:** {providers}.",
+    "dataComingSoon": "În curând: {providersComingSoon}.",
+    "dataMcpTitle": "Agenți externi prin MCP pe localhost",
+    "dataMcpBody": "Preferi să folosești Claude Code, Codex sau alt client MCP? Activează serverul MCP opțional pe localhost al Asura (oprit implicit). Uneltele externe trec exact prin aceleași permisiuni, aprobări și jurnal de audit ale spațiului de lucru.",
+    "dataMcpLink": "Citește ghidul de configurare MCP"
+  },
+  "start": {
+    "metaTitle": "Descarcă și începe",
+    "metaDescription": "Descarcă Asura pentru macOS (Apple silicon) sau Linux (.deb, .rpm, AppImage, .tar.gz), instalează în câteva secunde și testează primul tău spațiu de lucru rutat prin SSH.",
+    "heroHeadline": "Descarcă Asura pentru",
+    "heroEmphasis": "macOS și Linux.",
+    "heroLede": "Gratuit și open source sub AGPL-3.0-only. Alpha timpurie rulează pe Apple silicon și Linux. Windows este pe drum.",
+    "heroCta": "Ghid de instalare",
+    "installTitle": "Gata de lucru într-un minut.",
+    "installLede": "Pe macOS, dezarhivează și trage Asura în Aplicații (semnat și notarizat, cu actualizări în aplicație). Pe Linux, copiază comanda pachetului de mai jos.",
+    "installMore": "Note complete pentru Linux și sandbox",
+    "installTabsAria": "Format pachet Linux",
+    "installTabs": {
+      "deb": {
+        "label": "Debian / Ubuntu (.deb)",
+        "note": "Instalează /opt/asura, adaugă asura în PATH și configurează utilitarul sandbox Chromium. Înlocuiește linux-x64 cu linux-arm64 pe ARM."
+      },
+      "rpm": {
+        "label": "Fedora / RHEL (.rpm)",
+        "note": "Instalează /opt/asura, adaugă asura în PATH și configurează bibliotecile necesare. Înlocuiește linux-x64 cu linux-arm64 pe ARM."
+      },
+      "appimage": {
+        "label": "AppImage (actualizări în aplicație)",
+        "note": "Se actualizează pe loc. Necesită FUSE (fuse3) și un breloc desktop deblocat. Folosește Asura-aarch64.AppImage pe ARM."
+      }
+    },
+    "firstSessionTitle": "Încearcă localhost la distanță prin SSH.",
+    "firstSessionLede": "Cel mai rapid mod de a vedea de ce Asura se simte diferit — fără cheie API de AI.",
+    "firstSessionSteps": [
+      {
+        "title": "01   Conectează un terminal SSH",
+        "body": "Creează o conexiune SSH nouă folosind cheia existentă, ssh-agent sau o parolă și deschide un panou Terminal pe acea gazdă."
+      },
+      {
+        "title": "02   Conectează un panou Browser la aceeași gazdă",
+        "body": "Deschide un panou Browser lângă terminal, schimbă selectorul de gazdă din `Local` în conexiunea ta SSH și accesează un serviciu care ascultă pe serverul la distanță (de exemplu `http://localhost:3000`)."
+      },
+      {
+        "title": "03   Salvează aranjamentul ca ecran",
+        "body": "Adaugă un panou Bază de date, Docker sau Procese conectat la aceeași gazdă, apoi salvează ecranul pentru a redeschide întregul mediu cu un clic data viitoare."
+      }
+    ],
+    "firstSessionMore": "Explorează toate panourile și opțiunile spațiului de lucru",
+    "faqTitle": "Întrebări frecvente despre instalare și platforme",
+    "faqs": [
+      {
+        "q": "Terminalul meu SSH se conectează, dar panoul Browser nu poate accesa localhost pe server.",
+        "a": "Verifică dacă selectorul de gazdă al panoului Browser este setat pe conexiunea ta SSH (nu pe Local), dacă serviciul ascultă pe acel port și dacă serverul SSH permite redirecționarea TCP (AllowTcpForwarding yes)."
+      },
+      {
+        "q": "Ce pachet Linux ar trebui să aleg?",
+        "a": "Folosește .deb pe Debian/Ubuntu și .rpm pe Fedora/RHEL — ambele configurează automat utilitarul sandbox Chromium (necesar pe Ubuntu 24.04+, unde namespace-urile de utilizator fără privilegii sunt restricționate). Folosește AppImage dacă vrei actualizări în aplicație sau arhiva .tar.gz pentru alte distribuții."
+      },
+      {
+        "q": "Care sunt diferențele actuale între macOS și Linux?",
+        "a": "Asura pentru {shipped} include panoul Git, spații de lucru izolate, build-uri semnate și actualizări în aplicație. Build-urile timpurii pentru {linux} sunt nesemnate și includ un panou Docker doar pentru citire. {upcoming}."
+      },
+      {
+        "q": "Pot folosi Asura strict local, fără servere la distanță și fără AI?",
+        "a": "Da. Deschide terminale Ghostty locale, conectează Browserul la serverul tău local de dezvoltare, explorează instanțe locale SQLite, PostgreSQL și Docker și salvează aranjamente multi-panou — fără să configurezi deloc AI-ul."
+      }
+    ],
+    "onwardBuild": "Compilează din sursă pe GitHub",
+    "onwardAi": "Citește cum funcționează AI și permisiunile →"
+  },
+  "useCasePage": {
+    "exploreAllPanels": "Explorează toate cele 10 panouri",
+    "overviewTopic": "Prezentare generală",
+    "tableBefore": "Înainte",
+    "tableAfter": "Cu Asura",
+    "faqTitle": "Întrebări frecvente {label}"
+  },
+  "useCases": {
+    "remote-servers": {
+      "label": "SSH și servere la distanță",
+      "audience": "Ingineri backend și de sistem",
+      "summary": "Deschide localhost la distanță într-un panou Browser, răsfoiește fișiere prin SFTP, urmărește procese și păstrează build-urile active peste căderi Wi-Fi — fără nimic instalat pe server.",
+      "pageTitle": "Asura pentru SSH și servere Linux la distanță",
+      "description": "Administrează servere Linux la distanță dintr-o singură fereastră desktop nativă: terminale SSH Ghostty, browser rutat prin SSH pentru localhost la distanță, fișiere SFTP, statistici de procese în timp real și continuitate automată tmux/Screen fără agenți pe server.",
+      "hero": {
+        "headline": "O gazdă SSH.",
+        "emphasis": "Toate uneltele tale.",
+        "lede": "Deschide localhost la distanță, editează fișiere, interoghează baze de date și monitorizează procese prin aceeași conexiune SSH. Nimic de instalat pe server.",
+        "alt": "Patru terminale native Asura într-o grilă conectate la production-api, staging-web, local-dev și un container Docker"
+      },
+      "comparisons": [
+        {
+          "before": "Rularea comenzii ssh -L 3000:localhost:3000 de fiecare dată când ai nevoie de un server de dezvoltare la distanță sau de un panou intern.",
+          "after": "Selectează gazda SSH în panoul Browser din Asura și deschide direct localhost:3000. DNS-ul și traficul se rezolvă pe server."
+        },
+        {
+          "before": "Pierderea unui build de 20 de minute sau a jurnalului unei migrări când laptopul intră în repaus sau cade Wi-Fi-ul.",
+          "after": "Continuitatea gestionată prin tmux sau GNU Screen păstrează procesele la distanță active și se reatașează automat cu istoricul intact."
+        },
+        {
+          "before": "Deschiderea Cyberduck pentru fișiere, TablePlus pentru SQL și a unor scripturi separate pentru CPU și memorie.",
+          "after": "Comută orice panou de pe Local pe gazda ta SSH — fișierele, bazele de date, procesele și statisticile funcționează prin aceeași conexiune SSH."
+        }
+      ],
+      "examples": {
+        "localhost": {
+          "label": "Browser la distanță",
+          "title": "Inspectează un server de dezvoltare privat sau un panou admin pe un VM din cloud",
+          "scenario": "Serviciul tău ascultă pe 127.0.0.1:3000 pe un server intern fără port public. Deschide un panou Browser lângă terminalul SSH, schimbă selectorul de gazdă pe acea conexiune SSH și încarcă direct http://localhost:3000.",
+          "points": [
+            "Numele de gazdă interne și IP-urile din subrețele private se rezolvă pe mașina la distanță, nu pe laptopul tău.",
+            "Reîncarcă pagina în timp ce urmărești jurnalele de acces ale serverului chiar alături.",
+            "Salvează vizualizarea împărțită ca ecran pentru a redeschide ambele panouri cu un clic data viitoare."
+          ],
+          "alt": "Panou Browser Chromium integrat conectat la production-api prin SSH, încărcând localhost:3000"
+        },
+        "continuity": {
+          "label": "Continuitate",
+          "title": "Închide laptopul în mijlocul unui build fără să oprești procesul de pe server",
+          "scenario": "Pornește o compilare lungă, un backup sau o migrare de bază de date pe un server la distanță, apoi treci de pe Wi-Fi-ul de la birou pe hotspot sau închide capacul. Asura rulează shell-urile la distanță în sesiuni gestionate asura-* de tmux sau GNU Screen deja existente pe server.",
+          "points": [
+            "Când te reconectezi sau redeschizi Asura, terminalul se reatașează la sesiunea activă cu istoricul păstrat.",
+            "Zero daemon sau agent de instalat pe server — dacă nu există nici tmux, nici Screen, Asura revine curat la SSH simplu.",
+            "Deschide instant orice gazdă salvată, ecran sau panou din paleta de comenzi sau din Terminalul rapid global."
+          ]
+        },
+        "processes": {
+          "label": "Procese",
+          "title": "Verifică vârfuri de CPU, memoria și fișierele de configurare fără să instalezi agenți",
+          "scenario": "Un VM de producție încetinește. Conectează Procese și Statistici la gazda SSH ca să sortezi procesele live și să urmărești graficele de CPU, memorie și rețea — apoi deschide Fișiere prin SFTP în panoul alăturat pentru jurnale sau configurări.",
+          "points": [
+            "Fișiere suportă {fileProviders} cu previzualizări integrate pentru text, imagini, PDF, hex și arhive.",
+            "Monitorizarea colectează date prin comenzi simple peste sesiunea SSH existentă — fără porturi de exporter de deschis.",
+            "Asura stochează parolele și frazele de acces SSH în seiful tău de acreditări."
+          ],
+          "alt": "Monitor de procese în timp real sortabil afișând PID, CPU și consumul de memorie în Asura"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Instalează Asura ceva pe serverele mele Linux?",
+          "a": "Nu. Tot ce este la distanță folosește SSH și SFTP standard. Continuitatea sesiunilor folosește tmux sau GNU Screen deja instalat pe gazdă, iar monitorizarea rulează comenzi standard de sistem prin SSH."
+        },
+        {
+          "q": "De ce are nevoie browserul la distanță pe serverul SSH?",
+          "a": "Doar de redirecționare TCP SSH standard (AllowTcpForwarding yes). Nu trebuie să deschizi porturi în firewall sau să rulezi un reverse proxy pe mașină."
+        },
+        {
+          "q": "Funcționează cu ~/.ssh/config și ssh-agent existente?",
+          "a": "Da. Te poți conecta cu chei SSH, ssh-agent sau parole, cu verificarea cheilor de gazdă și acreditările păstrate în seiful tău."
+        }
+      ]
+    },
+    "devops": {
+      "label": "DevOps și Kubernetes",
+      "audience": "SRE și ingineri de platformă",
+      "summary": "Ține laolaltă poduri Kubernetes, lansări Helm, jurnale Docker, baze de date SQL și panouri private în aranjamente salvate — cu ajutor AI opțional controlat prin aprobare explicită.",
+      "pageTitle": "Asura pentru DevOps, Docker și Kubernetes",
+      "description": "Un spațiu de lucru desktop nativ pentru SRE și ingineri de platformă: sarcini de lucru Kubernetes, jurnale de poduri, istoric Helm, containere Docker, baze de date, Redis și panouri rutate prin SSH într-o singură fereastră.",
+      "hero": {
+        "headline": "Clusterul tău",
+        "emphasis": "într-o singură vedere.",
+        "lede": "Ține împreună poduri Kubernetes, jurnale de containere, interogări SQL și panouri private. Redeschide întregul aranjament când apare următoarea alertă.",
+        "alt": "Panoul Kubernetes din Asura afișând poduri din namespace-uri alături de jurnalele de containere în flux cu comutator pentru containerul anterior"
+      },
+      "comparisons": [
+        {
+          "before": "Săritul între kubectl într-un terminal, Lens în altă fereastră, Docker Desktop și un browser pentru metrici.",
+          "after": "Inspectează cot la cot poduri, jurnale ale containerului anterior, revizii Helm, fluxuri Docker și interfețe web interne."
+        },
+        {
+          "before": "Refacerea redirecționărilor de porturi și a împărțirilor de terminal de fiecare dată când primești o alertă pentru același serviciu.",
+          "after": "Salvează o singură dată un aranjament de ecran per serviciu și redeschide exact spațiul tău de incident cu un clic."
+        },
+        {
+          "before": "Teama că un asistent AI de cod va rula o comandă kubectl distructivă fără să întrebe.",
+          "after": "Acțiunile Kubernetes pornesc pe Oprit; în modul Întreabă, fiecare scalare, rollback sau modificare de manifest arată diff-ul exact și așteaptă clicul tău."
+        }
+      ],
+      "examples": {
+        "helm": {
+          "label": "Lansări Helm",
+          "title": "Urmărește un deploy eșuat de la jurnalele CrashLoopBackOff până la istoricul reviziilor Helm",
+          "scenario": "Un serviciu începe să returneze 502 după un rollout. Deschide ecranul salvat de producție: inspectează podurile nepregătite, citește jurnalele containerului anterior căzut și compară lansările Helm recente fără să părăsești fereastra.",
+          "points": [
+            "Folosește contextele kubeconfig existente cu actualizări în timp real ale sarcinilor de lucru din toate namespace-urile.",
+            "Transmite jurnale de poduri, lansează shell-uri exec interactive, gestionează redirecționări de porturi și verifică sau aplică manifeste.",
+            "Urmărește istoricul lansărilor Helm, compară revizii și gestionează mentenanța nodurilor în același panou nativ."
+          ],
+          "alt": "Panoul Kubernetes din Asura afișând lansări Helm și istoricul reviziilor lângă navigarea clusterului"
+        },
+        "docker": {
+          "label": "Jurnale Docker",
+          "title": "Inspectează stack-uri Docker locale sau la distanță alături de jurnale în timp real",
+          "scenario": "Verifică un stack de staging care rulează pe o gazdă la distanță prin SSH sau pe daemon-ul Docker local. Grupează containerele după proiect Compose, filtrează jurnalele în flux, inspectează volume și rețele sau intră în shell-ul unui container.",
+          "points": [
+            "Funcționează atât cu motorul Docker local, cât și cu daemon-uri la distanță accesate prin SSH.",
+            "Transmite și caută în jurnale cu linii de context, păstrând deschis alături panoul Bază de date sau Redis.",
+            "Notă: pe Linux panoul Docker este momentan doar pentru citire; controlul complet al ciclului de viață este disponibil pe macOS."
+          ],
+          "alt": "Panoul Docker din Asura listând stack-uri Compose și containere lângă jurnale în flux filtrabile"
+        },
+        "approval": {
+          "label": "Aprobări AI",
+          "title": "Lasă Agentul AI opțional să inspecteze jurnale — și să se oprească înainte să modifice clusterul",
+          "scenario": "Cere agentului să inspecteze podurile cu erori sau să propună o modificare a replicilor. Citește starea clusterului și prezintă un card tipizat de aprobare care arată clusterul exact, namespace-ul și modificarea înainte să execute ceva.",
+          "points": [
+            "Capacitățile Kubernetes și desktop pornesc implicit pe Oprit — activează doar ce dorești pentru fiecare spațiu de lucru.",
+            "Alege Aprobă o dată sau Refuză pentru fiecare modificare. Acreditările salvate rămân în seiful tău.",
+            "Preferi Claude Code sau Codex? Expune uneltele Asura prin serverul MCP opțional pe localhost cu exact aceleași aprobări."
+          ],
+          "alt": "Panoul de poduri Kubernetes lângă Agentul AI din Asura afișând un card de aprobare pentru scalarea deployment/api de la 2 la 3 replici"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Înlocuiește Asura kubectl și Helm sau lucrează alături de ele?",
+          "a": "Ambele. Primești o interfață Kubernetes nativă rapidă pentru sarcini de lucru, jurnale, exec, redirecționări de porturi, manifeste și istoric Helm — plus terminale Ghostty chiar alături ori de câte ori vrei kubectl direct."
+        },
+        {
+          "q": "Pot monitoriza gazde la distanță fără agenți Prometheus sau Datadog?",
+          "a": "Da. Panourile Procese și Statistici din Asura citesc CPU, memoria și rețeaua direct prin SSH simplu, iar Kubernetes se integrează și cu metricile clusterului când sunt disponibile."
+        },
+        {
+          "q": "Este Docker suportat atât pe macOS, cât și pe Linux?",
+          "a": "Da, însă în versiunea actuală alpha timpurie pe Linux panoul Docker este doar pentru citire (inspecție containere și flux de jurnale). Acțiunile complete asupra containerelor sunt disponibile pe macOS."
+        }
+      ]
+    },
+    "client-work": {
+      "label": "Rețele clienți și VPN-uri",
+      "audience": "Consultanți și echipe multi-client",
+      "summary": "Rulează simultan WireGuard, Tailscale, Cisco AnyConnect și OpenVPN în spații de lucru separate — cu cookie-uri izolate, conexiuni SSH distincte și VM-uri Linux opționale.",
+      "pageTitle": "Asura pentru consultanți și VPN-uri multiple de clienți",
+      "description": "Păstrează simultan deschise mai multe medii de clienți pe un singur laptop: VPN-uri în spațiul utilizatorului per spațiu de lucru cu Kill switch, cookie-uri de browser criptate separat și VM-uri Linux persistente opționale.",
+      "hero": {
+        "headline": "Două VPN-uri de clienți.",
+        "emphasis": "Un singur laptop.",
+        "lede": "Oferă fiecărui client un spațiu de lucru cu propria rută VPN și profil de browser. Rămâi conectat la ambele rețele în timp ce laptopul își păstrează conexiunea obișnuită.",
+        "alt": "Setări Rețea pentru spațiul de lucru Field cu Corporate AnyConnect selectat, Kill switch activat și rută VPN doar pentru spațiul de lucru"
+      },
+      "comparisons": [
+        {
+          "before": "Comutarea clienților VPN de sistem toată ziua deoarece doi clienți folosesc subrețele private identice sau admin.internal.",
+          "after": "Rulează WireGuard în Spațiul de lucru A și Cisco AnyConnect sau Tailscale în Spațiul de lucru B simultan — rețeaua gazdei rămâne neatinsă."
+        },
+        {
+          "before": "Deconectarea din AWS, Grafana sau panouri admin de fiecare dată când schimbi profilul de browser între clienți.",
+          "after": "Fiecare spațiu de lucru are propriul profil Chromium criptat și propriile cookie-uri, astfel încât fiecare panou al clienților rămâne autentificat separat."
+        },
+        {
+          "before": "Instalarea SDK-urilor, uneltelor CLI și certificatelor unui client pe sistemul gazdă alături de ale tuturor celorlalți.",
+          "after": "Oferă fiecărui client un VM Linux persistent pe macOS și montează doar dosarele proiectului său."
+        }
+      ],
+      "examples": {
+        "vpn": {
+          "label": "Rutare VPN",
+          "title": "Ține două rețele de clienți deschise în paralel fără să deturnezi laptopul",
+          "scenario": "Clientul A cere WireGuard; Clientul B folosește Cisco AnyConnect; laboratorul tău personal trece printr-un nod de ieșire Tailscale. Adaugă toate cele trei rute o dată în Rețea din Asura și leagă fiecare spațiu de lucru de propriul tunel.",
+          "points": [
+            "Motoare integrate în spațiul utilizatorului pentru {networkRoutes} — fără extensie de kernel sau profil VPN de sistem.",
+            "Schimbă sau pune pe pauză ruta unui spațiu de lucru din bara de titlu fără a afecta alte spații de lucru sau alte aplicații.",
+            "Kill switch integrat oprește traficul rutat al spațiului de lucru dacă un tunel cade, în loc să scurgă trafic pe conexiunea directă."
+          ],
+          "alt": "Rute de rețea cu Personal WireGuard ca implicită și Corporate AnyConnect atribuită spațiului de lucru Field"
+        },
+        "isolation": {
+          "label": "VM-uri Linux",
+          "title": "Izolează un proiect sensibil al unui client în propriul VM Linux persistent",
+          "scenario": "Un depozit de client cere lanțuri de unelte Linux specifice sau separare strictă de gazdă. Activează Izolează spațiul de lucru în Setări spațiu de lucru pe macOS pentru a rula terminalele, traficul browserului, fișierele și sesiunile de baze de date într-un VM Linux dedicat.",
+          "points": [
+            "Închiderea spațiului de lucru oprește VM-ul. Discul lui păstrează pachetele și fișierele pentru sesiunea următoare.",
+            "Montează doar dosarele gazdă pe care le alegi — doar citire sau citire-scriere — ori nu monta niciunul.",
+            "Combină izolarea VM cu un VPN de spațiu de lucru, iar fiecare proces din VM va putea ieși exclusiv prin acel tunel."
+          ],
+          "alt": "Editor spațiu de lucru cu Izolează spațiul de lucru activat, imagine ubuntu:24.04 și dosare partajate doar citire/citire-scriere"
+        },
+        "switching": {
+          "label": "Spații de lucru",
+          "title": "Comută între contexte de clienți cu un clic prin spații de lucru codificate pe culori",
+          "scenario": "Oferă fiecărui client o pictogramă, o culoare, o sesiune de browser și ecrane salvate distincte. Treci de la standup-ul de dimineață pentru Clientul A direct la o analiză de producție pentru Clientul B fără efort mental.",
+          "points": [
+            "Conexiunile, rutele, cookie-urile de browser și aranjamentele salvate rămân organizate curat pe spațiu de lucru.",
+            "Asura stochează acreditările VPN în seiful tău și se poate bloca automat când te îndepărtezi.",
+            "Agentul AI este strict limitat la panourile din spațiul de lucru în care se află."
+          ],
+          "alt": "Setări Spații de lucru și Ecrane afișând spații de lucru denumite cu insigne Izolat și rețea personalizată lângă ecranele salvate"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Modifică un VPN de spațiu de lucru tabela de rutare a laptopului meu?",
+          "a": "Nu. Asura rulează fiecare tunel în spațiul utilizatorului, în interiorul aplicației. Browserul tău obișnuit, Slack, apelurile video și celelalte spații de lucru continuă să folosească propriile rute."
+        },
+        {
+          "q": "Ce se întâmplă dacă VPN-ul unui client cade pe neașteptate?",
+          "a": "Cu Kill switch activat, traficul rutat din acel spațiu de lucru se oprește în loc să revină pe tăcute la conexiunea directă. Într-un VM Linux izolat, VM-ul însuși nu are altă rută de ieșire."
+        },
+        {
+          "q": "Când am nevoie de un VM pe lângă un VPN?",
+          "a": "Un VPN de spațiu de lucru rutează traficul de rețea pentru acel client. Adaugă un VM când proiectul are nevoie și de propriul lanț de unelte Linux, sistem de fișiere sau o limitare a dosarelor gazdă pe care le poate vedea."
+        }
+      ]
+    },
+    "full-stack": {
+      "label": "Dezvoltare full-stack",
+      "audience": "Dezvoltatori de produs și full-stack",
+      "summary": "Combină terminale Ghostty, browser integrat, 11 baze de date SQL, Redis, diff-uri Git, jurnale Docker și VM-uri izolate per proiect într-o singură aplicație desktop nativă rapidă.",
+      "pageTitle": "Asura pentru dezvoltare full-stack",
+      "description": "Un spațiu de lucru desktop nativ și rapid pentru dezvoltatori full-stack: terminale Ghostty, Chromium integrat, PostgreSQL, MySQL, SQLite și ClickHouse, Redis, diff-uri și pregătire Git, jurnale Docker și medii izolate per proiect.",
+      "hero": {
+        "headline": "Întregul tău stack",
+        "emphasis": "într-o fereastră.",
+        "lede": "Pornește un server, previzualizează aplicația, inspectează PostgreSQL și Redis și revizuiește modificările Git laolaltă. Conectează aceleași panouri la staging prin SSH.",
+        "alt": "Grilă de terminale multi-gazdă Asura afișând shell-uri de dezvoltare locală, staging, producție și Docker unul lângă altul"
+      },
+      "comparisons": [
+        {
+          "before": "Comutarea continuă cu Alt-Tab între terminal, Chrome, TablePlus, o interfață Redis, Docker Desktop și un client Git.",
+          "after": "Împarte și salvează un aranjament de spațiu de lucru per proiect, cu fiecare unealtă nativă conectată la aceleași conexiuni."
+        },
+        {
+          "before": "Lupta cu versiuni conflictuale de Node.js, Python sau PostgreSQL între proiectele de pe laptop.",
+          "after": "Oferă fiecărui proiect un VM Linux persistent pe macOS cu propriile dependențe și unelte."
+        },
+        {
+          "before": "Plata mai multor abonamente separate doar ca să răsfoiești tabele SQL, chei Redis și servere SFTP.",
+          "after": "11 motoare SQL, Redis, fișiere SFTP, S3 și SMB, Docker, Kubernetes și Git sunt toate integrate și open source."
+        }
+      ],
+      "examples": {
+        "sql": {
+          "label": "Tabele SQL",
+          "title": "Inspectează și editează PostgreSQL, MySQL, SQLite sau ClickHouse inline",
+          "scenario": "Testezi un flux de plată local sau verifici o migrare pe staging? Deschide Bază de date chiar lângă terminal ca să filtrezi rânduri, să editezi valori inline, să verifici structura tabelelor și să rulezi SQL conștient de schemă.",
+          "points": [
+            "Suport integrat pentru {databases}.",
+            "Conectează-te local sau creează tuneluri fără efort prin orice conexiune SSH salvată.",
+            "Comută între Date, Structură și Indecși fără să părăsești panoul."
+          ],
+          "alt": "Browser de tabele PostgreSQL cu editor inline de rânduri și bară de interogări SQL în Asura"
+        },
+        "redis": {
+          "label": "Chei Redis",
+          "title": "Depanează sesiuni din cache și TTL-uri în Redis lângă jurnalele API",
+          "scenario": "Un API returnează în continuare o stare de utilizator învechită. Deschide Redis lângă jurnalele Docker sau din terminal pentru a scana chei, a inspecta hash-uri și arbori JSON, a verifica TTL-urile rămase sau a urmări canalele pub/sub în direct.",
+          "points": [
+            "Vizualizări adaptate tipului pentru hash-uri, liste, mulțimi, mulțimi sortate, fluxuri, arbori JSON și serii temporale.",
+            "Inspectează și ajustează TTL-uri sau editează câmpuri direct; funcționează cu Standalone, Sentinel și Cluster.",
+            "Păstrează baza de date, Redis și fluxul de jurnale Docker deschise alături într-un ecran salvat de depanare."
+          ],
+          "alt": "Panoul Redis din Asura afișând chei scanate, TTL-uri, valori de câmpuri hash și editor inline"
+        },
+        "git": {
+          "label": "Modificări Git",
+          "title": "Revizuiește diff-uri, pregătește blocuri și gestionează arbori de lucru în panoul Git nativ",
+          "scenario": "Înainte să trimiți o ramură, revizuiește modificările nepregătite, selectează blocuri exacte, inspectează istoricul de commit-uri, schimbă ramuri sau treci între arborii de lucru Git fără să deschizi altă aplicație.",
+          "points": [
+            "Vizualizator diff nativ, pregătire pe blocuri, ramuri, stash-uri, arbori de lucru, rebase, cherry-pick, bisect, blame și semnarea commit-urilor.",
+            "Ține serverele locale de dezvoltare pornite în terminale Ghostty chiar lângă diff-ul Git și browserul integrat.",
+            "Notă: panoul Git este disponibil momentan pe macOS, cu suport pentru Linux planificat."
+          ],
+          "alt": "Panoul Git din Asura cu ramuri, arbori de lucru, arbore de fișiere pregătite/nepregătite și vizualizator diff cu evidențiere de sintaxă"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Îmi înlocuiește Asura editorul de cod sau IDE-ul?",
+          "a": "Nu — continuă să folosești VS Code, Neovim, JetBrains sau editorul preferat. Asura înlocuiește mulțimea de unelte din jur: terminale, tuneluri SSH, interfețe pentru baze de date, unelte Redis, panouri Docker și Kubernetes și comutatoare VPN."
+        },
+        {
+          "q": "Pot deschide un dosar de proiect direct din shell?",
+          "a": "Da. Instalează utilitarul CLI din Setări sau din pachetul Linux, apoi rulează asura open PATH pentru a deschide un dosar direct într-un spațiu de lucru."
+        },
+        {
+          "q": "Ce motoare de baze de date sunt incluse din start?",
+          "a": "{databases}, plus un browser Redis dedicat pentru chei și pub/sub."
+        }
+      ]
+    },
+    "ai-agent": {
+      "label": "Operațiuni AI sigure",
+      "audience": "Echipe care folosesc AI pe sisteme reale",
+      "summary": "Rulează un Agent AI integrat în terminalele, browserele rutate prin SSH, bazele de date și clusterele tale — cu aprobări în modul Întreabă, preluare instantanee din tastatură și seifuri de acreditări.",
+      "pageTitle": "Asura pentru fluxuri de server și dezvoltare sigure asistate de AI",
+      "description": "Un Agent AI opțional integrat care operează în terminale SSH reale, browsere private, baze de date și clustere Kubernetes — cu solicitări explicite de aprobare, preluare instantanee din tastatură, acreditări în seif și MCP pe localhost.",
+      "hero": {
+        "headline": "Un agent pe care",
+        "emphasis": "îl poți opri oricând.",
+        "lede": "Inspectează un deployment eșuat cu AI în același spațiu de lucru. Verifică modificările propuse în modul Întreabă și preia terminalul cu o singură tastă.",
+        "alt": "Agentul AI din Asura așteptând aprobarea să deschidă fleet.example.dev în browserul integrat lângă un terminal SSH"
+      },
+      "comparisons": [
+        {
+          "before": "Copierea și lipirea ieșirii din terminal, erorilor SQL și capturilor de ecran într-o fereastră separată de chat AI.",
+          "after": "Agentul vede direct terminalele, paginile browserului rutat prin SSH, bazele de date și clusterele din spațiul de lucru activ — fără niciun agent pe server."
+        },
+        {
+          "before": "Lăsarea unui agent CLI autonom să ruleze comenzi shell neverificate sau să scurgă accidental secrete de mediu.",
+          "after": "Acțiunile care modifică starea așteaptă clicul tău în modul Întreabă, agentul folosește handle-uri de sesiune, iar tastarea preia terminalul instant."
+        },
+        {
+          "before": "Plata unui alt abonament AI captiv sau rutarea jurnalelor sensibile printr-un proxy cloud terț.",
+          "after": "Folosește propria cheie API, rulează 100% local cu Ollama sau conectează Claude Code ori Codex prin serverul MCP opțional pe localhost."
+        }
+      ],
+      "examples": {
+        "approval": {
+          "label": "Aprobări",
+          "title": "Aprobă fiecare modificare având în față ținta exactă și previzualizarea diff-ului",
+          "scenario": "Cere agentului să investigheze un rollout eșuat sau să scaleze un deployment. În modul Întreabă strânge mai întâi dovezi doar pentru citire, apoi se oprește pe un card tipizat de aprobare care arată clusterul, resursa și modificarea exactă înainte de a rula ceva.",
+          "points": [
+            "Patru niveluri de capacități per spațiu de lucru: Oprit, Întreabă (implicit pentru modificări), Automat (rutină și doar citire) și Acces complet limitat în timp.",
+            "Kubernetes și automatizarea aplicațiilor desktop pornesc implicit pe Oprit până le activezi explicit.",
+            "Secretele brute lipite în chat rămân ascunse implicit înainte ca mesajele să părăsească mașina ta."
+          ],
+          "alt": "Aprobare de deployment Kubernetes arătând clusterul țintă și o modificare propusă de la două la trei replici"
+        },
+        "takeover": {
+          "label": "Preluare control",
+          "title": "Controlează TUI-uri interactive și browsere SSH la distanță — și preia comanda cu o tastă",
+          "scenario": "Agentul trimite apăsări reale de taste în terminalul tău (gestionând vim, asistenți CLI și prompturi interactive) și navighează aplicații web prin tunel SSH folosind instantanee semantice de accesibilitate în loc de coordonate ghicite în pixeli.",
+          "points": [
+            "Zero amprentă pe mașinile la distanță: agentul rulează local în proces și comunică prin sesiunea ta SSH normală.",
+            "Apasă orice tastă într-un terminal folosit de agent, iar dreptul lui de intrare este revocat imediat.",
+            "Schimbă modelul în mijlocul conversației fără să pierzi istoricul vizibil al chatului sau contextul spațiului de lucru."
+          ],
+          "alt": "Agentul AI din Asura rulând o comandă în terminalul evidențiat production-api cu un buton Anulează acțiunea"
+        },
+        "models": {
+          "label": "Modele și MCP",
+          "title": "Folosește propriul model — sau conectează Claude Code și Codex prin MCP pe localhost",
+          "scenario": "Folosește cheile tale existente de furnizor, rulează modele locale open-weight prin Ollama sau activează serverul MCP opțional pe localhost al Asura, astfel încât agenții externi de codare să opereze panourile tale sub exact aceleași aprobări ale spațiului de lucru.",
+          "points": [
+            "Furnizori suportați: {providers}.",
+            "Serverul MCP pe localhost este oprit implicit; când este activat, agenții externi moștenesc permisiunile, aprobările și jurnalul de audit ale Asura.",
+            "Oprește AI-ul complet oricând — fiecare panou din Asura este o unealtă nativă completă în sine."
+          ],
+          "alt": "Setări Furnizor AI nou afișând endpoint-ul OpenAI, modelul implicit și autentificarea cu cheie API"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Trimite Asura datele mele către serverele Terion Labs?",
+          "a": "Nu. Asura nu are niciun proxy AI găzduit și nicio telemetrie. Mesajele și contextul partajat merg doar de pe calculatorul tău către furnizorul de model ales — sau nu părăsesc niciodată mașina când folosești Ollama."
+        },
+        {
+          "q": "Poate agentul să îmi citească cheile SSH sau parolele bazelor de date?",
+          "a": "Asura oferă agentului handle-uri de sesiune și păstrează acreditările salvate în seiful tău. Secretele afișate în terminal pot apărea totuși în ieșirea pe care o partajezi cu un model."
+        },
+        {
+          "q": "Cum opresc agentul dacă începe să facă ceva greșit într-un terminal?",
+          "a": "Pur și simplu tastează în acel terminal. În clipa în care apeși o tastă, Asura revocă imediat dreptul de intrare al agentului."
+        }
+      ]
+    }
+  }
+}

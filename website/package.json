@@ -7,7 +7,9 @@
     "build": "nuxt build",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
-    "postinstall": "nuxt prepare"
+    "postinstall": "nuxt prepare",
+    "check:i18n": "node scripts/validate-i18n.mjs",
+    "check:prerender": "node --experimental-strip-types scripts/check-prerender.mjs"
   },
   "devDependencies": {
     "nuxt": "^4.0.3",
@@ -21,5 +23,11 @@
       "@parcel/watcher",
       "unrs-resolver"
     ]
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@fontsource-variable/oxanium": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@lucide/vue": "^1.91.0"
   }
 }

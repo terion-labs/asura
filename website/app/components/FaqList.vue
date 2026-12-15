@@ -4,6 +4,8 @@ const props = defineProps<{
   title?: string
 }>()
 
+const { m } = useI18n()
+
 // Only one answer is open at a time; the first one starts open.
 const open = ref<number | null>(0)
 </script>
@@ -11,12 +13,11 @@ const open = ref<number | null>(0)
 <template>
   <section id="faq" class="section">
     <div class="wrap">
-      <p class="eyebrow">Questions</p>
-      <h2 data-reveal class="section-title">{{ props.title ?? 'FAQ' }}</h2>
+      <h2 data-reveal class="section-title">{{ props.title ?? m.common.faqDefaultTitle }}</h2>
       <div class="faq__list" data-reveal>
         <details
           v-for="(f, i) in props.faqs"
-          :key="f.q"
+          :key="i"
           :open="open === i"
           class="faq__item"
           @toggle="(e: Event) => { if ((e.target as HTMLDetailsElement).open) open = i }"

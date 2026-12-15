@@ -1,0 +1,1068 @@
+{
+  "common": {
+    "brandHomeAria": "Domovská stránka Asura",
+    "navigationAria": "Navigace",
+    "mainNavAria": "Hlavní",
+    "darkModeAria": "Tmavý režim",
+    "switchToLight": "Přepnout do světlého režimu",
+    "switchToDark": "Přepnout do tmavého režimu",
+    "githubAria": "Asura na GitHubu",
+    "languageAria": "Jazyk",
+    "languageMenuAria": "Vybrat jazyk",
+    "languageSearch": "Hledat jazyk",
+    "languageNoResults": "Žádné jazyky nenalezeny",
+    "faqDefaultTitle": "Časté dotazy",
+    "useCaseNotFound": "Scénář nenalezen"
+  },
+  "header": {
+    "workspace": "Pracovní prostor",
+    "ai": "AI a bezpečnost",
+    "security": "Zabezpečení",
+    "useCases": "Scénáře",
+    "getStarted": "Začít",
+    "github": "GitHub",
+    "download": "Stáhnout"
+  },
+  "footer": {
+    "tagline": "Nativní desktopový pracovní prostor pro terminály, servery a vývojářské nástroje.",
+    "useCasesHeading": "Scénáře",
+    "productHeading": "Produkt",
+    "projectHeading": "Projekt",
+    "workspacePanels": "Pracovní prostor a panely",
+    "sessionContinuity": "Kontinuita relací",
+    "vpnsIsolation": "VPN a izolace ve VM",
+    "aiSafety": "AI a bezpečnost",
+    "security": "Zabezpečení",
+    "download": "Stáhnout",
+    "sourceOnGithub": "Zdrojový kód na GitHubu",
+    "releases": "Vydání",
+    "issues": "Problémy",
+    "license": "AGPL-3.0-only",
+    "copyright": "© {year} Terion Labs",
+    "builtWith": "Postaveno nativně na .NET 10, Avalonia, libghostty-vt a Chromium."
+  },
+  "facts": {
+    "archAppleSilicon": "Apple silicon",
+    "fitsMacos": "macOS 13 nebo novější",
+    "fitsDebian": "Debian, Ubuntu",
+    "fitsFedora": "Fedora, RHEL",
+    "fitsAppImage": "Aktualizace v aplikaci",
+    "fitsTar": "Jakákoli distribuce",
+    "providerOpenAiCompatible": "Jakýkoli koncový bod kompatibilní s OpenAI",
+    "fileProviderLocalDisk": "místní disk",
+    "networkRouteTailscale": "výstupní uzel Tailscale",
+    "networkRouteProxy": "proxy SOCKS5, HTTP nebo HTTPS",
+    "platformShipped": "macOS 13 nebo novější na Apple silicon",
+    "platformLinux": "Linux pro x64 a arm64, na X11 nebo přes XWayland",
+    "platformUpcoming": "Verze pro Windows se připravuje"
+  },
+  "downloadButton": {
+    "downloadForOs": "Stáhnout pro {os}",
+    "download": "Stáhnout",
+    "otherDownloadsAria": "Další soubory ke stažení",
+    "downloadsMenuAria": "Ke stažení",
+    "upcomingNote": "{upcoming}."
+  },
+  "downloadSection": {
+    "titleStandalone": "Vše ke stažení",
+    "titleEmbedded": "Stáhnout Asuru",
+    "lede": "Zdarma a open source (AGPL-3.0-only). Raná alfa verze pro macOS a Linux. Windows se připravuje.",
+    "macosSubtitle": "Apple silicon · macOS 13 nebo novější",
+    "downloadZip": "Stáhnout .zip",
+    "macosNote": "Podepsáno a notářsky ověřeno. Aktualizuje se přímo v aplikaci.",
+    "archAria": "Architektura procesoru",
+    "linuxSubtitle": "Nepodepsaná sestavení · X11 nebo XWayland",
+    "linuxNote": "V aplikaci se aktualizuje pouze AppImage. [Průvodce instalací](linuxInstall)",
+    "releaseNotes": "Poznámky k vydání a kontrolní součty SHA-256",
+    "buildFromSource": "Sestavit ze zdrojového kódu"
+  },
+  "screenshot": {
+    "enlargeAria": "Zvětšit snímek obrazovky: {alt}",
+    "previewAria": "Náhled snímku obrazovky",
+    "zoomOutAria": "Oddálit",
+    "zoomInAria": "Přiblížit",
+    "closePreviewAria": "Zavřít náhled"
+  },
+  "useCaseList": {
+    "titleOthers": "Prozkoumejte další scénáře.",
+    "titleDefault": "Reálná nastavení, na která můžete přejít ještě dnes.",
+    "lede": "Ať spravujete linuxové servery přes SSH, provozujete clustery Kubernetes, střídáte klientské VPN nebo lokálně vyvíjíte full-stack aplikace — podívejte se, jak Asura zapadne do vaší každodenní práce."
+  },
+  "sessionContinuity": {
+    "laptop": "Notebook",
+    "server": "Server",
+    "reconnecting": "Znovu se připojuje…",
+    "reattached": "Znovu připojeno",
+    "connected": "Připojeno",
+    "remoteBuild": "Vzdálený build",
+    "complete": "Dokončeno",
+    "running": "Spuštěno",
+    "captionAttached": "Asura se znovu připojí a obnoví výstup, o který jste přišli.",
+    "captionOffline": "Wi-Fi vypadne. Build na serveru běží dál.",
+    "captionStart": "Spusťte build přes SSH se zapnutou kontinuitou relací.",
+    "replayAria": "Přehrát znovupřipojení SSH znovu",
+    "playAria": "Přehrát znovupřipojení SSH",
+    "pauseAria": "Pozastavit znovupřipojení SSH",
+    "description": "Na serveru běží build v tmux, zatímco notebook ztratí Wi-Fi. Asura se znovu připojí ke stejnému shellu a zobrazí dokončený build."
+  },
+  "workflowFilm": {
+    "groupAria": "Animovaná ukázka full-stack nasazení",
+    "showcaseAria": "Náhled desktopové aplikace Asura",
+    "aiAgentTooltip": "AI agent",
+    "staging": "Staging",
+    "development": "Vývoj",
+    "bikeCourier": "Cyklokurýr",
+    "bookingNumber": "Objednávka #1042",
+    "bookingFailed": "Objednávka selhala. Zkuste to znovu.",
+    "courierBooked": "Kurýr objednán",
+    "bookingProgress": "Objednávám…",
+    "tryAgain": "Zkusit znovu",
+    "bookCourier": "Objednat kurýra",
+    "loading": "Načítání…",
+    "ready": "Připraven",
+    "eta": "18 min",
+    "replayAria": "Přehrát animaci znovu",
+    "playAria": "Přehrát animaci",
+    "pauseAria": "Pozastavit animaci",
+    "positionAria": "Pozice animace",
+    "positionValueText": "{current} z {total} sekund",
+    "description": "Vývojář nasadí v42 z remote-dev-server přes Tailnet. Objednání kurýra na stagingu selže. Vývojář přepne do Kubernetes a otevře AI agenta z panelu nástrojů. Agent v lozích najde chybějící sloupec databáze. Vývojář schválí čekající migraci v terminálu stagingového podu. Aplikace zůstává na v42. Opakovaný pokus uspěje. PostgreSQL zobrazí objednávku 1042 se zone_id 7.",
+    "captions": [
+      "Nasaďte v42 ze vzdáleného vývojového serveru.",
+      "Přepněte SSH hosta a vyzkoušejte objednávku na stagingu.",
+      "Objednávka selhala. API vrátilo chybu 500.",
+      "Požádejte AI agenta o prověření v Kubernetes.",
+      "Zkontrolujte čekající migraci pro staging.",
+      "Spusťte migraci 042 ve stagingovém podu. Ponechte v42 v provozu.",
+      "Zopakujte stejnou objednávku na stagingu.",
+      "Ověřte objednávku a její zónu v PostgreSQL.",
+      "PostgreSQL potvrzuje objednávku #1042 se zone_id 7."
+    ]
+  },
+  "rolloutPanel": {
+    "staging": "Staging",
+    "cluster": "Cluster",
+    "nodes": "Uzly",
+    "namespaces": "Jmenné prostory",
+    "events": "Události",
+    "workloads": "Pracovní zátěže",
+    "pods": "Pody",
+    "deployments": "Deployments",
+    "replicaSets": "ReplicaSets",
+    "jobs": "Úlohy",
+    "colName": "Název",
+    "colReady": "Připraven",
+    "colNode": "Uzel",
+    "colStatus": "Stav",
+    "statusRunning": "Spuštěno",
+    "tabOverview": "Přehled",
+    "tabLogs": "Logy",
+    "tabPorts": "Porty",
+    "tabActions": "Akce",
+    "aiAgent": "AI agent",
+    "modeAsk": "Zeptat se",
+    "prompt": "Objednávky po nasazení padají. Oprav staging.",
+    "readingLogs": "Čtení logů podu…",
+    "checkedLogs": "Logy a stav migrací zkontrolovány",
+    "agentSummary": "Verze v42 očekává **zone_id**. Migrace 042 jej přidá do **bookings**. Použít na stagingu?",
+    "approvedOnce": "Schváleno jednou",
+    "approvalRequired": "Vyžadováno schválení",
+    "deny": "Zamítnout",
+    "approveOnce": "Schválit jednou",
+    "migrationApplied": "Migrace 042 použita",
+    "runningMigration": "Probíhá migrace…",
+    "composerPlaceholder": "Zeptejte se Asury…"
+  },
+  "panelTour": {
+    "groupAria": "Panely",
+    "panels": {
+      "terminal": {
+        "label": "Terminál",
+        "alt": "Čtyři panely terminálu v mřížce: dva SSH hosté, místní shell a kontejner Docker",
+        "text": "Nativní terminály poháněné jádrem Ghostty (libghostty-vt) vykreslované přímo v Avalonia. Podporují grafiku Kitty, klikatelné odkazy, sémantické skoky mezi prompty a znovupřipojení tmux nebo GNU Screen přes SSH."
+      },
+      "browser": {
+        "label": "Prohlížeč",
+        "alt": "Vestavěný panel prohlížeče Chromium nasměrovaný na production-api přes SSH načítající localhost:3000",
+        "text": "Vestavěné Chromium s DevTools a WebAuthn. Vyberte SSH připojení ve volbě hosta a otevírejte vzdálené porty localhost nebo interní názvy hostitelů přímo přes tunel. Cookies prohlížeče zůstávají izolované podle pracovního prostoru."
+      },
+      "database": {
+        "label": "Databáze",
+        "alt": "Panel Databáze zobrazující tabulku PostgreSQL, inline editor řádků a SQL lištu",
+        "text": "PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, ClickHouse, DuckDB, Oracle, Firebird, CockroachDB a Amazon Redshift. Procházejte tabulky, upravujte řádky přímo a spouštějte SQL s podporou schématu lokálně i přes SSH tunely."
+      },
+      "redis": {
+        "label": "Redis",
+        "alt": "Panel Redis se stromem klíčů a zobrazením hodnot JSON",
+        "text": "Prohlížeč klíčů s pohledy podle typu, vyhledáváním, TTL a pub/sub. Hodnoty JSON se vykreslují jako stromy, ne jako řetězce. Podporuje režimy Standalone, Sentinel i Cluster."
+      },
+      "docker": {
+        "label": "Docker",
+        "alt": "Panel Docker se streamováním a vyhledáváním logů kontejnerů",
+        "text": "Kontejnery, obrazy, svazky a sítě pro místního daemona i vzdálený engine. Na Linuxu je panel jen pro čtení. Na macOS můžete kontejnery i spravovat. Streamujte a prohledávejte logy nebo prohlížejte detaily kontejnerů."
+      },
+      "kubernetes": {
+        "label": "Kubernetes",
+        "alt": "Panel Kubernetes se seznamem podů napříč jmennými prostory s CPU a pamětí",
+        "text": "Kontexty z vašeho kubeconfigu, jmenné prostory a pracovní zátěže s živými aktualizacemi. Streamování logů podů, exec terminály, přesměrování portů otevíraná v panelu Prohlížeč nebo Databáze, manifesty aplikovatelné po kontrole, vydání Helm a údržba uzlů."
+      },
+      "git": {
+        "label": "Git",
+        "alt": "Panel Git s připravenými soubory a zobrazením rozdílů",
+        "text": "Na macOS připravujte části změn (hunky), pište commity a sledujte graf commitů. Větve, stash, rebase, cherry-pick, bisect, blame, konflikty, submoduly a podepisování. Pracujte přímo ve svém repozitáři."
+      },
+      "files": {
+        "label": "Soubory",
+        "alt": "Panel Soubory vypisující vzdálený adresář",
+        "text": "Jeden panel souborů pro místní disky, SFTP, FTP, S3, WebDAV a SMB. Náhledy pro text, obrázky, PDF, hex a archivy. Přenosy se řadí do fronty na pozadí a přežijí přesouvání panelů."
+      },
+      "monitor": {
+        "label": "Procesy",
+        "alt": "Panel Procesy s vytížením CPU a paměti pro jednotlivé procesy",
+        "text": "Živý seznam procesů s CPU, pamětí a PID, s řazením i vyhledáváním. Nasměrujte jej na vzdáleného hosta a sledujte ho přes běžné SSH. Bez agenta na serveru."
+      },
+      "stats": {
+        "label": "Statistiky",
+        "alt": "Panel Statistiky s grafy CPU, paměti procesů a síťového provozu",
+        "text": "Grafy CPU, paměti procesů a příjmu i odesílání síťového provozu pro vybraný stroj — místní nebo vzdálený. Na server není potřeba nic instalovat."
+      }
+    }
+  },
+  "home": {
+    "metaTitle": "Terminály, servery a vývojářské nástroje v jedné nativní aplikaci",
+    "metaDescription": "Rychlý nativní desktopový pracovní prostor spojující terminály Ghostty, prohlížeč směrovaný přes SSH, automatickou kontinuitu tmux/GNU Screen, klienty SQL a Redis, Docker, Kubernetes, VPN pro každý pracovní prostor a volitelného AI agenta. Na servery nic neinstalujete.",
+    "heroHeadline1": "Terminály, servery a data",
+    "heroHeadline2": "v jednom nativním okně.",
+    "heroLede": "Terminály Ghostty s automatickým znovupřipojením, prohlížeč směrovaný přes SSH, klienty SQL a Redis, Docker, Kubernetes, VPN pro každý pracovní prostor a volitelný AI agent — nativní aplikace, která na vašich serverech nic neinstaluje.",
+    "seeAllPanels": "Zobrazit všech 10 panelů",
+    "availOpenSource": "Open source (AGPL-3.0)",
+    "availEarlyAlpha": "Raná alfa",
+    "availMacos": "macOS",
+    "availAppleSilicon": " (Apple silicon)",
+    "availAndLinux": " a Linux",
+    "availNoElectron": "Bez Electronu",
+    "whyTitle": "Jedna aplikace místo šesti nástrojů a křehké VPN.",
+    "whyLede": "Práce se vzdálenými servery obvykle znamená slepovat terminál, ruční přesměrování portů, databázového klienta, SFTP klienta, dashboard clusteru a celosystémovou VPN. Asura to všechno propojuje hned od začátku.",
+    "advantages": [
+      {
+        "title": "Každý nástroj funguje přes obyčejné SSH",
+        "text": "Každý panel v Asuře má volbu hosta. Přepněte terminál, prohlížeč, databázi, Docker, soubory nebo sledování procesů z Místní na SSH připojení a vše poběží přes tuto relaci. Na serverech nic neinstalujete."
+      },
+      {
+        "title": "Prohlížejte vzdálený localhost bez ssh -L",
+        "text": "Když vývojový server nebo interní rozhraní naslouchá na localhost:3000 na vzdáleném stroji, nasměrujte vestavěný panel Chromium na daného SSH hosta a zadejte adresu. Provoz i DNS se překládají přímo na serveru."
+      },
+      {
+        "title": "Relace přežijí uspání, výpadek Wi-Fi i restart",
+        "text": "Vzdálené terminály běží ve spravovaných relacích tmux nebo GNU Screen, které už na serveru máte. Zavřete víko notebooku, změňte síť nebo restartujte Asuru — úlohy běží dál a automaticky se znovu připojí včetně celé historie výpisu."
+      },
+      {
+        "title": "Oddělené VPN a VM pro každý pracovní prostor",
+        "text": "Připojte jeden pracovní prostor přes WireGuard a druhý současně přes Tailscale nebo Cisco AnyConnect — aniž byste sahali na směrovací tabulku notebooku. Pracovní prostor můžete také spustit ve vlastní trvalé linuxové VM."
+      }
+    ],
+    "engineeringStrip": "Postaveno nativně na **.NET 10**, **Avalonia**, **libghostty-vt** a **Chromium** — bez Electronu, bez Node.js sidecaru, bez telemetrie, [šifrované místní úložiště](security), **AGPL-3.0-only**.",
+    "panelsTitle": "Deset nativních nástrojů. Jedna volba hosta.",
+    "panelsLede": "Ukotvěte, rozdělte a uložte libovolné uspořádání jako obrazovku, kterou znovu otevřete jedním kliknutím. Nasměrujte kterýkoli panel na místní stroj nebo SSH server.",
+    "panelsMore": "Kompletní přehled nástrojů a platforem",
+    "continuityTitle": "Zavřete víko.",
+    "continuityEmphasis": "Build běží dál.",
+    "continuityLede": "Vzdálené terminály zůstávají živé v `tmux` nebo GNU Screen, který už na serveru je — přijďte o Wi-Fi, přepněte síť nebo restartujte Asuru a pokračujte přesně tam, kde jste skončili, s neporušeným scrollbackem.",
+    "continuityPoints": [
+      {
+        "lead": "Automatické znovupřipojení SSH:",
+        "body": "Spravované relace `asura-*` zůstávají oddělené od vašich ostatních relací tmux či GNU Screen a bez problémů se přepnou na obyčejné SSH, pokud není k dispozici ani jedno."
+      },
+      {
+        "lead": "Uložené obrazovky a obnovení relací:",
+        "body": "Otevřete jedním kliknutím celé rozvržení terminálu, prohlížeče, SQL a logů. Zavřené karty lze znovu otevřít a obnova po pádu vrátí váš pracovní prostor zpět."
+      }
+    ],
+    "continuityMore": "Ukázky SSH a kontinuity relací",
+    "networkingTitle": "Dvě VPN. Jeden notebook.",
+    "networkingEmphasis": "Nula konfliktů.",
+    "networkingLede": "Mějte otevřená pracovní, osobní, stagingová i klientská prostředí najednou — každé s vlastními kartami, šifrovanými cookies prohlížeče a síťovou trasou v uživatelském prostoru.",
+    "networkingPoints": [
+      {
+        "lead": "VPN pro každý pracovní prostor:",
+        "body": "Přiřaďte pracovnímu prostoru WireGuard, OpenVPN, Cisco AnyConnect, výstupní uzel Tailscale nebo proxy SOCKS5/HTTP. Směrovací tabulka hostitele i ostatní aplikace zůstanou nedotčené."
+      },
+      {
+        "lead": "Vestavěný kill switch:",
+        "body": "Pokud tunel vypadne, směrovaný provoz pracovního prostoru se zastaví, místo aby potichu přešel na vaše přímé připojení."
+      },
+      {
+        "lead": "Volitelná izolace v linuxové VM:",
+        "body": "Spusťte pracovní prostor ve vlastní trvalé linuxové VM na macOS. Uvnitř jsou viditelné jen složky hostitele, které sami připojíte."
+      }
+    ],
+    "networkingMore": "Ukázky klientských VPN a VM",
+    "isolationTabsAria": "Pohledy izolace pracovního prostoru",
+    "isolationTabNetwork": "VPN pro pracovní prostor",
+    "isolationTabVm": "Izolovaná linuxová VM",
+    "isolationShots": {
+      "network": {
+        "alt": "Nastavení sítě pro pracovní prostor Field s vybranou trasou Corporate AnyConnect, zapnutým kill switchem a VPN trasou pouze pro tento pracovní prostor",
+        "caption": "Field používá Corporate AnyConnect. Při výpadku tunelu kill switch zablokuje směrovaný provoz v tomto pracovním prostoru."
+      },
+      "vm": {
+        "alt": "Editor pracovního prostoru Asura s přepínačem Izolovat pracovní prostor, obrazem ubuntu:24.04 a explicitně připojenými složkami hostitele",
+        "caption": "Izolovaný pracovní prostor dostane vlastní jádro, souborový systém a síťový jmenný prostor."
+      }
+    },
+    "agentTitle": "Agent přímo ve vašich nástrojích.",
+    "agentEmphasis": "Nikdy za vašimi zády.",
+    "agentLede": "Na rozdíl od postranních panelů editorů, které vidí jen místní soubory, pracuje vestavěný agent Asury v terminálech, prohlížečích směrovaných přes SSH, databázích a clusterech, které už máte otevřené — pod přísnými oprávněními.",
+    "agentShotAlt": "Panel Kubernetes v Asuře vedle AI agenta navrhujícího škálování deploymentu ze 2 na 3 repliky s tlačítky Zamítnout a Schválit jednou",
+    "agentShotCaption": "Skutečná schvalovací karta v režimu Zeptat se: přesný cíl i diff čekají na vaše kliknutí a tajné klíče zůstávají před modelem ve výchozím nastavení skryté.",
+    "agentRows": [
+      {
+        "title": "Nulová stopa na vzdálených serverech",
+        "body": "Agent běží lokálně v Asuře a pracuje přes běžné SSH. Posílá skutečné stisky kláves — zvládne tedy interaktivní dotazy, `vim` i TUI — a prohlíží interní webové stránky přes prohlížeč směrovaný přes SSH."
+      },
+      {
+        "title": "Ptá se před každou změnou stavu",
+        "body": "Příkazy, úpravy souborů, zápisy do SQL i změny v Kubernetes čekají na schválení v režimu Zeptat se. Akce pro Kubernetes a desktop jsou na začátku vypnuté. Stisknutím libovolné klávesy v terminálu okamžitě převezmete kontrolu zpět."
+      },
+      {
+        "title": "Vaše klíče, váš model — nebo vypnuto",
+        "body": "Agent používá pro práci s uloženými připojeními pouze handle relací. Připojte Anthropic, OpenAI, Ollama, OpenRouter nebo GitHub Copilot, napojte externí agenty přes lokální MCP, nebo nechte AI zcela vypnutou."
+      }
+    ],
+    "agentMore": "Jak fungují oprávnění, tajné klíče a MCP",
+    "securityTitle": "Zabezpečení nad rámec",
+    "securityEmphasis": "SSH tunelu.",
+    "securityLede": "SSH šifruje provoz na server. Asura chrání i to, co zůstává na vašem notebooku.",
+    "securityPoints": [
+      {
+        "lead": "Šifrování uložených dat.",
+        "body": "Nové profily ve výchozím nastavení šifrují nastavení připojení, uložené náhledy souborů i uložené relace prohlížeče."
+      },
+      {
+        "lead": "Přihlašovací údaje v trezoru.",
+        "body": "Asura ukládá hesla a klíče mimo nastavení připojení a zaznamenává přístup ke každému uloženému tajnému klíči."
+      },
+      {
+        "lead": "Zamknutí při odchodu.",
+        "body": "Nastavte spouštěcí PIN k ochraně šifrovacích klíčů a zvolte, po jaké době nečinnosti se má Asura zamknout."
+      }
+    ],
+    "securityMore": "Jak Asura chrání vaše data",
+    "securityShotAlt": "Nastavení Zabezpečení a tajemství v Asuře se zapnutým šifrováním aplikace a pětiminutovým zámkem při nečinnosti",
+    "securityShotCaption": "Historie relací je ve výchozím nastavení vypnutá. Zapnutím si bude pamatovat názvy a umístění. Příkazy, výstup terminálu ani přihlašovací údaje se do ní neukládají.",
+    "faqTitle": "Časté dotazy",
+    "faqs": [
+      {
+        "q": "Musím na své servery cokoli instalovat?",
+        "a": "Ne. Všechno vzdálené běží přes standardní SSH a SFTP. Kontinuita relací využívá tmux nebo GNU Screen, které už na serveru jsou, monitorování procesů a prostředků čte přes běžné SSH příkazy a agent ovládá standardní PTY. Žádný daemon, žádný sidecar, žádné další otevřené porty."
+      },
+      {
+        "q": "Jak funguje kontinuita relací, když vypadne Wi-Fi?",
+        "a": "Když je u hosta zapnutá kontinuita, Asura připojuje vzdálené shelly ke spravovaným relacím asura-* v tmux nebo GNU Screen na serveru. Pokud se notebook uspí, přepne síť nebo restartuje, vzdálený proces běží dál a znovu se připojí se zachovaným scrollbackem. Pokud není dostupný tmux ani GNU Screen, Asura čistě přejde na obyčejnou SSH relaci."
+      },
+      {
+        "q": "Proč používat Asuru místo Ghostty + Chrome + TablePlus + Lens + Claude Code?",
+        "a": "Nemusíte pokaždé znovu skládat pracovní prostředí, když se připojíte k serveru nebo přepnete klienta. Jedno SSH připojení pohání terminál, soukromý prohlížeč, databázového klienta, soubory i monitor procesů; uložené obrazovky otevřou celou sestavu jedním kliknutím; a VPN pro jednotlivé pracovní prostory zcela oddělují klientské sítě i cookies."
+      },
+      {
+        "q": "Mohu Asuru používat bez AI?",
+        "a": "Ano. Každý panel — terminály, prohlížeč směrovaný přes SSH, 11 databázových enginů, Redis, Docker, Kubernetes, Git, soubory, monitoring, kontinuita relací i VPN pro pracovní prostory — funguje naplno bez jakéhokoli nastaveného poskytovatele AI."
+      },
+      {
+        "q": "Jaké platformy jsou aktuálně podporovány?",
+        "a": "Asura je v rané alfa verzi s podepsanými a notářsky ověřenými sestaveními pro {shipped} a nepodepsanými balíčky (.deb, .rpm, AppImage, .tar.gz) pro {linux}. Linuxový panel Docker je jen pro čtení a panel Git spolu s izolovanými pracovními prostory jsou zatím dostupné na macOS. {upcoming}."
+      }
+    ]
+  },
+  "workspace": {
+    "metaTitle": "Pracovní prostor, panely, kontinuita a izolace",
+    "metaDescription": "Prozkoumejte 10 nativních panelů Asury, automatickou kontinuitu relací tmux/GNU Screen, uložená rozvržení, VPN pro pracovní prostory, trvalou izolaci v linuxové VM, šifrování uložených dat a podporované databáze a protokoly.",
+    "heroHeadline": "Jeden pracovní prostor",
+    "heroEmphasis": "pro každý projekt.",
+    "heroLede": "Uložte rozvržení panelů, SSH relace, profil prohlížeče a síťovou trasu pohromadě. Znovu je otevřete, kdykoli přepnete projekt.",
+    "heroCta": "Prozkoumat všech 10 panelů",
+    "topicsAria": "Témata pracovního prostoru",
+    "topics": {
+      "panels": "Nativní panely",
+      "continuity": "Kontinuita",
+      "isolation": "Izolace",
+      "security": "Místní data",
+      "stack": "Kompatibilita"
+    },
+    "panelsTitle": "Deset nativních nástrojů v jednom okně.",
+    "panelsLede": "Vyberte panel a podívejte se na něj v akci. Kliknutím na libovolný snímek obrazovky si jej přiblížíte.",
+    "continuityTitle": "Zavřete víko. Build běží dál.",
+    "continuityLede": "Nechte vzdálené úlohy běžet dál, i když změníte Wi-Fi síť, uspíte notebook nebo restartujete Asuru.",
+    "continuityRows": [
+      {
+        "title": "Spravovaný tmux a GNU Screen na serveru",
+        "body": "Zapněte na SSH hostovi kontinuitu relací a Asura spustí vzdálené terminály ve spravovaných relacích `asura-*` v tmux nebo GNU Screen, které už na serveru jsou. Po pozdějším připojení se běžící úlohy i scrollback automaticky obnoví — bez serverového daemona a s čistým přechodem na běžné SSH, pokud ani jeden nástroj není nainstalovaný."
+      },
+      {
+        "title": "Uložené obrazovky, obnova po startu a zotavení po pádu",
+        "body": "Rozdělte terminály, prohlížeče, SQL klienty a logy do pojmenovaných obrazovek a otevírejte celé prostředí jedním kliknutím. Otevřené relace se obnoví při spuštění, zavřené karty lze znovu otevřít a zotavení po pádu vrátí pracovní prostor zpět."
+      },
+      {
+        "title": "Paleta příkazů a globální Rychlý terminál",
+        "body": "Přejděte z klávesnice na jakýkoli panel, SSH hosta, uloženou obrazovku nebo nedávnou relaci, nebo vysuňte Rychlý terminál přes cokoli, na čem právě pracujete, globální zkratkou (macOS a Linux X11)."
+      },
+      {
+        "title": "Oddělené šifrované profily prohlížeče",
+        "body": "Každý pracovní prostor má vlastní cookies a úložiště webů, takže staging, produkce i více klientských účtů mohou zůstat přihlášené vedle sebe, naprosto odděleně."
+      }
+    ],
+    "continuityShotAlt": "Nastavení Pracovní prostory a Obrazovky v Asuře s pojmenovanými pracovními prostory a uloženými vícepanelovými rozvrženími",
+    "continuityShotCaption": "Obnovení relací po startu, barevně odlišené pracovní prostory a uložené vícepanelové obrazovky.",
+    "isolationTitle": "Které nástroje potřebují privátní síť?",
+    "isolationLede": "Směrujte jediný panel prohlížeče přes SSH, dejte celému pracovnímu prostoru vlastní VPN, nebo jej spusťte v trvalé linuxové VM.",
+    "boundaries": [
+      {
+        "title": "SSH tunel pro jednotlivý panel",
+        "alt": "Vestavěný panel prohlížeče Chromium nasměrovaný na production-api přes SSH načítající localhost:3000",
+        "text": "Vyberte v panelu Prohlížeč SSH připojení a otevírejte přímo vzdálené porty localhost nebo interní názvy hostitelů. Ostatní panely dál využívají místní síť."
+      },
+      {
+        "title": "VPN nebo proxy pro pracovní prostor",
+        "alt": "Nastavení sítě pro pracovní prostor Field s vybranou trasou Corporate AnyConnect, zapnutým kill switchem a VPN trasou pouze pro tento pracovní prostor",
+        "text": "Přiřaďte pracovnímu prostoru WireGuard, OpenVPN, Cisco AnyConnect, Tailscale nebo proxy. Provoz běží v uživatelském prostoru bez úprav směrovací tabulky hostitele, jištěný kill switchem."
+      },
+      {
+        "title": "Izolovaná trvalá linuxová VM",
+        "alt": "Editor pracovního prostoru se zapnutou volbou Izolovat pracovní prostor, obrazem ubuntu:24.04 a připojenými složkami hostitele",
+        "text": "Spusťte pracovní prostor ve vlastní trvalé linuxové VM na macOS. Vyberte spustitelný obraz OCI, například ubuntu:24.04, a připojte jen složky, které projekt potřebuje."
+      }
+    ],
+    "securityTitle": "Jak jsou uložena data pracovního prostoru?",
+    "securityBody": "Nové profily ve výchozím nastavení šifrují nastavení, uložené náhledy i relace prohlížeče. Uložené přihlašovací údaje zůstávají v trezoru. Můžete také nastavit spouštěcí PIN a dobu nečinnosti před uzamčením Asury.",
+    "securityMore": "Jak Asura chrání vaše data",
+    "stackTitle": "Podporované nástroje a platformy.",
+    "stackDatabasesTitle": "Databáze a cache",
+    "stackDatabasesBody": "{databases} — navíc samostatný prohlížeč Redis s vyhledáváním klíčů, kontrolou TTL a pub/sub.",
+    "stackFilesTitle": "Souborové protokoly",
+    "stackFilesBody": "Procházejte, zobrazujte náhledy a řaďte přenosy na pozadí pro {fileProviders}.",
+    "stackNetworkTitle": "Síťové trasy",
+    "stackNetworkBody": "Vestavěné enginy v uživatelském prostoru pro {networkRoutes}.",
+    "stackPlatformsTitle": "Desktopové platformy",
+    "stackMacos": "**macOS:** {shipped} (podepsáno a notářsky ověřeno, aktualizace v aplikaci).",
+    "stackLinux": "**Linux:** {linux} (nepodepsaná raná alfa; panel Docker je zatím jen pro čtení a panel Git s izolovanými pracovními prostory jsou zatím jen na macOS).",
+    "stackWindows": "**Windows:** {upcoming}.",
+    "stackDownloadMore": "Stáhnout pro vaši platformu"
+  },
+  "security": {
+    "metaTitle": "Zabezpečení a soukromí pracovního prostoru",
+    "metaDescription": "Zjistěte, jak Asura šifruje místní data, pracuje s SSH přihlašovacími údaji, odděluje klientské sítě a řídí, co mohou AI agenti vidět a odesílat modelu.",
+    "heroHeadline": "Jak Asura chrání",
+    "heroEmphasis": "váš pracovní prostor.",
+    "heroLede": "Ukládejte přihlašovací údaje do místního trezoru, oddělte klientské sítě a určete, co může AI agent vidět a dělat.",
+    "heroCta": "Prohlédnout kód šifrování",
+    "topicsAria": "Témata zabezpečení",
+    "topics": {
+      "device": "Místní data",
+      "credentials": "Přihlašovací údaje",
+      "isolation": "Izolace klientů",
+      "vpn": "Kill switch VPN",
+      "agent": "Přístup AI",
+      "data": "Odchozí data"
+    },
+    "deviceTitle": "Co když ztratím notebook?",
+    "deviceP1": "Nové profily Asury ve výchozím nastavení šifrují nastavení připojení i uložené náhledy souborů, každý vlastním náhodným klíčem. Při ukončení Asura zašifruje uložené relace prohlížeče včetně cookies, úložiště webů a historie prohlížení.",
+    "deviceP2": "Pokud odejdete od otevřené Asury, zámek při nečinnosti nepustí k vašim relacím nikoho dalšího. Spouštěcí PIN a časový limit nastavíte v **Nastavení → Zabezpečení a tajemství**.",
+    "deviceShotAlt": "Nastavení Zabezpečení a tajemství se zapnutým šifrováním, pětiminutovým zámkem při nečinnosti a volbami uchovávání historie relací",
+    "deviceShotCaption": "Historie relací je ve výchozím nastavení vypnutá. Tato ukázka uchovává až 100 záznamů po dobu 30 dnů. Historie zaznamenává názvy a umístění a vynechává příkazy, výstup i přihlašovací údaje.",
+    "pinSummary": "Jak PIN chrání moje klíče?",
+    "pinP1": "Se systémovým trezorem Asura spojí váš PIN s tajným klíčem z trezoru a pomocí 600 000 iterací PBKDF2 odvodí klíč, který chrání vaše šifrovací klíče. Opakované chybné pokusy prodlužují prodlevu, která přetrvá i restart.",
+    "pinP2": "Jsou-li klíče při startu zapečetěné, k jejich otevření potřebujete PIN. Na podporovaných Macích lze aplikaci po uzamčení při nečinnosti odemknout přes Touch ID.",
+    "pinLink": "Prohlédnout ochranu při spuštění",
+    "clipboardSummary": "Mohou programy v terminálu měnit moji schránku?",
+    "clipboardP1": "Profily terminálu mají oddělené ovládání pro čtení a zápis do schránky. Nastavte zápis do schránky na Zeptat se, abyste mohli žádost programu zkontrolovat dřív, než přepíše její obsah.",
+    "clipboardP2": "Při vkládání Asura nahrazuje řídicí znaky, jako je Escape, mezerami. Konce řádků zůstávají zachované, proto si víceřádkové příkazy před vložením zkontrolujte.",
+    "credentialsTitle": "Kde jsou uloženy moje přihlašovací údaje?",
+    "credentialsP1": "Asura ukládá přístupové fráze SSH, hesla databází, přihlašovací údaje VPN a klíče API do macOS Keychain nebo Linux Secret Service. Pokud systémové úložiště není k dispozici, může nový profil použít šifrovaný místní trezor chráněný přístupovou frází.",
+    "credentialsFlowTitle": "Jak se uložené heslo dostane k OpenSSH",
+    "credentialsFlow": [
+      {
+        "title": "Připojení",
+        "body": "Profil uchovává pouze odkaz na uložené heslo."
+      },
+      {
+        "title": "Jednorázový lístek",
+        "body": "Platnost lístku pro toto připojení vyprší za 30 sekund."
+      },
+      {
+        "title": "Trezor",
+        "body": "Asura před načtením hesla ověří platnost lístku."
+      },
+      {
+        "title": "OpenSSH",
+        "body": "Pomocný proces odpoví na výzvu, aniž by heslo předával v příkazové řádce."
+      }
+    ],
+    "credentialsP2": "Asura zaznamenává přístupy do trezoru do místního auditního logu. Log používá pro přihlašovací údaj pseudonym a neobsahuje jeho hodnotu.",
+    "credentialsP3": "**Klíče SSH hostitelů.** Asura vás vyzve ke kontrole každého nového klíče hostitele a důvěryhodný klíč připne. Pokud se klíč změní, ověřte jeho otisk u správce serveru dříve, než jej přijmete.",
+    "credentialsLink": "Přečíst návrh brokera přihlašovacích údajů",
+    "isolationTitle": "Jak oddělím dva klienty?",
+    "isolationP1": "Dejte každému klientovi vlastní pracovní prostor s vlastním profilem prohlížeče a síťovou trasou. Můžete zůstat přihlášeni ke dvěma dashboardům na stejné adrese s různými cookies, i když oba klienti používají stejný rozsah privátních IP adres. Pro jednorázové přihlášení se soukromý profil prohlížeče při zavření panelu zahodí.",
+    "isolationP2": "Pro projekty, které potřebují samostatný souborový systém a jádro, spusťte pracovní prostor v trvalé linuxové VM na macOS. Sami vyberete, které složky hostitele připojíte. Připojená složka je sdílená s hostem, připojujte proto jen to, co projekt potřebuje.",
+    "isolationShotAlt": "Editor pracovního prostoru se zapnutou linuxovou izolací, výběrem obrazu OCI a připojenými složkami hostitele",
+    "isolationLink": "Prozkoumat klientská nastavení pracovních prostorů",
+    "vpnTitle": "Co se stane, když vypadne VPN?",
+    "vpnP1": "Se zapnutým kill switchem Asura zablokuje provoz využívající trasu daného pracovního prostoru, dokud se znovu nepřipojí. Ostatní pracovní prostory mohou dál používat vlastní trasy.",
+    "vpnRegularTerm": "Běžný pracovní prostor",
+    "vpnRegularDesc": "Kill switch pokrývá směrovaný provoz. Program, který ignoruje nastavení proxy, se stále může připojit přes síť počítače.",
+    "vpnIsolatedTerm": "Izolovaný pracovní prostor",
+    "vpnIsolatedDesc": "VM vynucuje kill switch přímo na hranici sítě. Použijte tuto možnost, když při výpadku tunelu musí přestat odesílat provoz každý proces uvnitř hosta.",
+    "vpnLink": "Přečíst návrh izolace",
+    "agentTitle": "Co může AI agent vidět a dělat?",
+    "agentP1": "AI je volitelná. Pokud ji zapnete, nastavíte oprávnění pro každou schopnost v pracovním prostoru. V režimu Zeptat se si před kliknutím na Schválit jednou nebo Zamítnout zkontrolujete navrhovanou akci i její cíl. Jakmile začnete psát v terminálu, převezmete kontrolu zpět.",
+    "agentShotAlt": "AI agent žádající o oprávnění otevřít fleet.example.dev v prohlížeči s tlačítky Zamítnout a Schválit jednou",
+    "agentShotCaption": "Schválením této žádosti povolíte jedno otevření zobrazené adresy.",
+    "agentP2": "Asura dává agentovi handle relace, aniž by mu předávala uložené heslo. Rozpoznané tajné údaje vložené do chatu se ve výchozím nastavení začerňují. Sdílený výstup terminálu kontrolujte zvlášť, protože příkazy mohou vypsat citlivé hodnoty.",
+    "agentPermissionsLink": "Porovnat režimy oprávnění",
+    "agentThreatModelLink": "Přečíst model hrozeb agenta",
+    "dataTitle": "Co odchází z mého počítače?",
+    "dataLede": "Asura nevyžaduje žádný cloudový účet a neposílá žádnou telemetrii používání.",
+    "dataItems": [
+      {
+        "term": "Servery a služby",
+        "desc": "Příkazy, dotazy a přenosy souborů směřují na vámi zvolené hosty přes připojení a síťovou trasu nastavenou pro daný panel."
+      },
+      {
+        "term": "Poskytovatelé AI",
+        "desc": "Zprávy a sdílený kontext včetně výstupu terminálu a prohlížených stránek odchází ke zvolenému poskytovateli modelu. Vyberte lokálně běžící model, pokud chcete veškerou inferenci udržet na svém stroji."
+      },
+      {
+        "term": "Externí nástroje",
+        "desc": "Místní MCP server Asury je ve výchozím nastavení vypnutý. Pokud jej zapnete, připojení klienti mohou žádat o nástroje v rámci oprávnění vašeho pracovního prostoru a přijímat jejich výsledky. Každý klient sám řídí, co posílá dál."
+      },
+      {
+        "term": "Kontrola aktualizací",
+        "desc": "Sestavení s aktualizacemi v aplikaci kontaktují GitHub kvůli kontrole nových vydání. [Prohlédnout kód aktualizací](updateCode)."
+      }
+    ],
+    "finishTitle": "Vyzkoušejte Asuru",
+    "finishCta": "Stáhnout pro macOS nebo Linux"
+  },
+  "ai": {
+    "metaTitle": "AI agent, oprávnění a soukromí",
+    "metaDescription": "Zjistěte, jak volitelný vestavěný AI agent Asury pracuje ve vašich terminálech, prohlížeči směrovaném přes SSH, databázích a clusterech Kubernetes s výslovným schvalováním, okamžitým převzetím klávesnice a trezorem přihlašovacích údajů.",
+    "heroHeadline": "AI ve vašich nástrojích,",
+    "heroEmphasis": "podle vašich pravidel.",
+    "heroLede": "Nechte volitelného agenta pracovat v terminálech, prohlížečích, databázích a clusterech. Vyberte si vlastního poskytovatele nebo spusťte lokální model přes Ollama.",
+    "heroCta": "Porovnat oprávnění",
+    "topicsAria": "Témata AI",
+    "topics": {
+      "agent": "Ovládání agenta",
+      "permissions": "Oprávnění",
+      "data": "Sdílení dat"
+    },
+    "agentTitle": "Jak agent funguje?",
+    "agentLede": "Agent běží lokálně uvnitř Asury a pracuje v relacích, které už máte otevřené. Na své servery nemusíte nic instalovat.",
+    "agentShotAlt": "Asura žádající o výslovné schválení škálování deployment/api ze 2 na 3 repliky s tlačítky Zamítnout a Schválit jednou a zapnutým skrýváním tajných údajů",
+    "agentShotCaption": "Schválení v režimu Zeptat se pro změnu v Kubernetes: před provedením vidíte přesný cluster, jmenný prostor i diff, přičemž vpravo dole je aktivní skrývání tajných údajů.",
+    "agentRows": [
+      {
+        "title": "Ovládá skutečné terminály a prohlížeče směrované přes SSH",
+        "body": "Posílá reálné stisky kláves přes vaši stávající SSH relaci — zvládne interaktivní výzvy, `vim` i TUI — a zkoumá webové stránky tunelované přes SSH pomocí sémantických snímků přístupnosti místo odhadovaných souřadnic."
+      },
+      {
+        "title": "Typovaná schválení s přesnými cíli",
+        "body": "V režimu Zeptat se každá akce měnící stav ukáže přesný zdroj, příkaz nebo náhled diffu. Jedním kliknutím schválíte jednou nebo zamítnete."
+      },
+      {
+        "title": "Okamžité převzetí klávesnice",
+        "body": "Stiskněte libovolnou klávesu v terminálu, který agent ovládá, a jeho oprávnění ke vstupu je okamžitě zrušeno. O kontrolu nad shellem s agentem nikdy nemusíte bojovat."
+      },
+      {
+        "title": "Uložené přihlašovací údaje zůstávají v trezoru",
+        "body": "Agent používá pro práci s uloženými připojeními handle relací. Asura si přihlašovací údaje načte z trezoru při připojování a rozpoznané tajné klíče vložené do chatu ve výchozím nastavení skrývá."
+      }
+    ],
+    "permissionsTitle": "Co může agent dělat sám?",
+    "permissionsLede": "Nastavte úroveň oprávnění pro každou schopnost v každém pracovním prostoru.",
+    "permissions": [
+      {
+        "level": "Vypnuto",
+        "badge": "Zakázáno",
+        "text": "Schopnost je pro agenta zcela nedostupná. Kubernetes a automatizace desktopových aplikací jsou ve výchozím nastavení Vypnuto."
+      },
+      {
+        "level": "Zeptat se",
+        "badge": "Výchozí pro změny",
+        "text": "Každý navržený příkaz, úprava souboru, zápis SQL nebo změna clusteru se pozastaví a zobrazí přesný cíl, dokud nekliknete na Schválit jednou nebo Zamítnout."
+      },
+      {
+        "level": "Automaticky",
+        "badge": "Rutinní a jen pro čtení",
+        "text": "Povoluje vybraná pozorování a rutinní akce bez pokaždé nového dotazu. Klikání a psaní v jiných desktopových aplikacích stále vyžaduje schválení."
+      },
+      {
+        "level": "Úplný přístup",
+        "badge": "Časově omezeno",
+        "text": "Výslovně uděluje širší autonomii na zvolené časové okno uvnitř aktuálního pracovního prostoru."
+      }
+    ],
+    "dataTitle": "Kam putují vaše data?",
+    "dataLede": "Sami určíte, který model nebo externí nástroj vidí kontext pracovního prostoru. Asura nemá žádnou hostovanou AI proxy a neposílá telemetrii používání.",
+    "dataLocalTitle": "Zůstává na vašem počítači",
+    "dataLocalBody": "Agent běží uvnitř desktopové aplikace. Asura ukládá přihlašovací údaje do [vašeho trezoru přihlašovacích údajů](credentials). Tajné údaje vypsané v terminálu se však stále mohou objevit ve výstupu, který s modelem sdílíte.",
+    "dataModelTitle": "Odesíláno pouze vámi zvolenému modelu",
+    "dataModelBody": "Zprávy, vybraný výstup terminálu a obsah kontrolovaných stránek putují přímo z vašeho počítače ke zvolenému poskytovateli — nebo zůstávají 100% lokální s Ollama.",
+    "dataSupportedNow": "**Aktuálně podporováno:** {providers}.",
+    "dataComingSoon": "Již brzy: {providersComingSoon}.",
+    "dataMcpTitle": "Externí agenti přes lokální MCP",
+    "dataMcpBody": "Raději používáte Claude Code, Codex nebo jiného klienta MCP? Zapněte volitelný localhost MCP server Asury (ve výchozím nastavení vypnutý). Externí nástroje procházejí naprosto stejnými oprávněními pracovního prostoru, schvalovacími výzvami i auditním záznamem.",
+    "dataMcpLink": "Přečíst průvodce nastavením MCP"
+  },
+  "start": {
+    "metaTitle": "Stáhnout a začít",
+    "metaDescription": "Stáhněte si Asuru pro macOS (Apple silicon) nebo Linux (.deb, .rpm, AppImage, .tar.gz), nainstalujte ji během sekund a vyzkoušejte svůj první pracovní prostor směrovaný přes SSH.",
+    "heroHeadline": "Získejte Asuru pro",
+    "heroEmphasis": "macOS a Linux.",
+    "heroLede": "Zdarma a open source pod licencí AGPL-3.0-only. Raná alfa běží na Apple silicon a Linuxu. Windows se připravuje.",
+    "heroCta": "Průvodce instalací",
+    "installTitle": "Připraveno k práci za minutu.",
+    "installLede": "Na macOS rozbalte archiv a přetáhněte Asuru do Aplikací (podepsáno a notářsky ověřeno, s aktualizacemi v aplikaci). Na Linuxu zkopírujte příkaz balíčku níže.",
+    "installMore": "Podrobné poznámky pro Linux a sandbox",
+    "installTabsAria": "Formát linuxového balíčku",
+    "installTabs": {
+      "deb": {
+        "label": "Debian / Ubuntu (.deb)",
+        "note": "Instaluje do /opt/asura, přidá asura do PATH a nastaví pomocníka sandboxu Chromium. Na ARM nahraďte linux-x64 za linux-arm64."
+      },
+      "rpm": {
+        "label": "Fedora / RHEL (.rpm)",
+        "note": "Instaluje do /opt/asura, přidá asura do PATH a nastaví potřebné knihovny. Na ARM nahraďte linux-x64 za linux-arm64."
+      },
+      "appimage": {
+        "label": "AppImage (aktualizace v aplikaci)",
+        "note": "Aktualizuje se přímo na místě. Vyžaduje FUSE (fuse3) a odemčenou desktopovou klíčenku. Na ARM použijte Asura-aarch64.AppImage."
+      }
+    },
+    "firstSessionTitle": "Vyzkoušejte vzdálený localhost přes SSH.",
+    "firstSessionLede": "Nejrychlejší způsob, jak poznat, v čem je Asura jiná — bez jakéhokoli API klíče k AI.",
+    "firstSessionSteps": [
+      {
+        "title": "01   Připojte SSH terminál",
+        "body": "Vytvořte nové SSH připojení pomocí stávajícího klíče, SSH agenta nebo hesla a otevřete na daném hostovi panel terminálu."
+      },
+      {
+        "title": "02   Nasměrujte panel Prohlížeč na stejného hosta",
+        "body": "Rozdělte vedle terminálu panel Prohlížeč, přepněte jeho volbu hosta z `Místní` na své SSH připojení a otevřete službu naslouchající na vzdáleném serveru (například `http://localhost:3000`)."
+      },
+      {
+        "title": "03   Uložte rozvržení jako obrazovku",
+        "body": "Přidejte panel Databáze, Docker nebo Procesy nasměrovaný na stejného hosta a obrazovku uložte, abyste celé prostředí příště otevřeli jedním kliknutím."
+      }
+    ],
+    "firstSessionMore": "Prozkoumat všechny panely a funkce pracovního prostoru",
+    "faqTitle": "Časté dotazy k instalaci a platformám",
+    "faqs": [
+      {
+        "q": "SSH terminál se připojí, ale panel Prohlížeč se nemůže dostat na localhost na serveru.",
+        "a": "Zkontrolujte, zda je volba hosta v panelu Prohlížeč nastavena na vaše SSH připojení (ne na Místní), zda služba naslouchá na daném portu a zda SSH server povoluje přesměrování TCP (AllowTcpForwarding yes)."
+      },
+      {
+        "q": "Který linuxový balíček mám vybrat?",
+        "a": "Použijte .deb na Debian/Ubuntu a .rpm na Fedora/RHEL — oba automaticky nastaví pomocníka sandboxu Chromium (potřebného na Ubuntu 24.04+, kde jsou omezené neprivilegované uživatelské jmenné prostory). Použijte AppImage, pokud chcete aktualizace v aplikaci, nebo archiv .tar.gz pro ostatní distribuce."
+      },
+      {
+        "q": "Jaké jsou aktuální rozdíly mezi macOS a Linuxem?",
+        "a": "Asura pro {shipped} obsahuje panel Git, izolované pracovní prostory, podepsaná sestavení a aktualizace v aplikaci. Raná sestavení pro {linux} jsou nepodepsaná a obsahují panel Docker jen pro čtení. {upcoming}."
+      },
+      {
+        "q": "Mohu Asuru používat čistě lokálně bez vzdálených serverů a AI?",
+        "a": "Ano. Otevírejte místní terminály Ghostty, nasměrujte Prohlížeč na místní vývojový server, procházejte lokální SQLite, PostgreSQL a Docker a ukládejte vícepanelová rozvržení — zcela bez nastavené AI."
+      }
+    ],
+    "onwardBuild": "Sestavit ze zdrojového kódu na GitHubu",
+    "onwardAi": "Jak fungují AI a oprávnění →"
+  },
+  "useCasePage": {
+    "exploreAllPanels": "Prozkoumat všech 10 panelů",
+    "overviewTopic": "Přehled",
+    "tableBefore": "Předtím",
+    "tableAfter": "S Asurou",
+    "faqTitle": "Časté dotazy: {label}"
+  },
+  "useCases": {
+    "remote-servers": {
+      "label": "SSH a vzdálené servery",
+      "audience": "Backendoví a systémoví inženýři",
+      "summary": "Otevírejte vzdálený localhost v panelu prohlížeče, procházejte soubory přes SFTP, sledujte procesy a udržte buildy v chodu i při výpadku Wi-Fi — bez instalace čehokoli na server.",
+      "pageTitle": "Asura pro SSH a vzdálené linuxové servery",
+      "description": "Spravujte vzdálené linuxové servery z jednoho nativního desktopového okna: SSH terminály Ghostty, prohlížeč směrovaný přes SSH pro vzdálený localhost, soubory SFTP, živé statistiky procesů a automatická kontinuita tmux/GNU Screen bez serverových agentů.",
+      "hero": {
+        "headline": "Jeden SSH host.",
+        "emphasis": "Všechny vaše nástroje.",
+        "lede": "Prohlížejte vzdálený localhost, upravujte soubory, dotazujte databáze a sledujte procesy přes stejné SSH připojení. Na server nic neinstalujete.",
+        "alt": "Čtyři nativní terminály Asury v rozdělené mřížce připojené k production-api, staging-web, local-dev a kontejneru Docker"
+      },
+      "comparisons": [
+        {
+          "before": "Spouštění ssh -L 3000:localhost:3000 pokaždé, když potřebujete vzdálený vývojový server nebo interní administraci.",
+          "after": "Vyberte SSH hosta v panelu Prohlížeč v Asuře a otevřete přímo localhost:3000. DNS i provoz se překládají na serveru."
+        },
+        {
+          "before": "Ztráta 20minutového buildu nebo logu migrace při uspání notebooku nebo výpadku Wi-Fi.",
+          "after": "Spravovaná kontinuita tmux nebo GNU Screen udrží vzdálené procesy naživu a automaticky se znovu připojí s neporušeným scrollbackem."
+        },
+        {
+          "before": "Otevírání Cyberducku pro soubory, TablePlus pro SQL a zvláštních skriptů pro CPU a paměť.",
+          "after": "Přepněte jakýkoli panel z Místní na svého SSH hosta — soubory, databáze, procesy i statistiky fungují přes stejné SSH připojení."
+        }
+      ],
+      "examples": {
+        "localhost": {
+          "label": "Vzdálený prohlížeč",
+          "title": "Zkontrolujte interní vývojový server nebo administraci na cloudové VM",
+          "scenario": "Vaše služba naslouchá na 127.0.0.1:3000 na interním serveru bez veřejného portu. Otevřete panel Prohlížeč vedle SSH terminálu, přepněte jeho volbu hosta na toto SSH připojení a načtěte přímo http://localhost:3000.",
+          "points": [
+            "Interní názvy hostitelů a adresy soukromých podsítí se překládají na vzdáleném stroji, nikoli na vašem notebooku.",
+            "Obnovujte stránku a zároveň hned vedle sledujte živé přístupové logy serveru.",
+            "Uložte rozdělený pohled jako obrazovku, abyste příště otevřeli oba panely jedním kliknutím."
+          ],
+          "alt": "Vestavěný panel prohlížeče Chromium nasměrovaný na production-api přes SSH načítající localhost:3000"
+        },
+        "continuity": {
+          "label": "Kontinuita",
+          "title": "Zavřete notebook uprostřed buildu, aniž byste zabili vzdálenou úlohu",
+          "scenario": "Rozběhněte dlouhou kompilaci, zálohu nebo migraci databáze na vzdáleném serveru, pak přepněte z firemní Wi-Fi na mobilní hotspot nebo zavřete víko. Asura obalí vzdálené shelly do spravovaných relací asura-* v tmux nebo GNU Screen, které už na serveru jsou.",
+          "points": [
+            "Po opětovném připojení nebo otevření Asury se terminál znovu napojí na běžící relaci se zachovaným scrollbackem.",
+            "Žádný serverový daemon ani agent k instalaci — pokud na serveru není tmux ani GNU Screen, Asura čistě přejde na běžné SSH.",
+            "Vyvolejte jakéhokoli uloženého hosta, obrazovku nebo panel okamžitě z palety příkazů nebo globálního Rychlého terminálu."
+          ]
+        },
+        "processes": {
+          "label": "Procesy",
+          "title": "Zkontrolujte přetížené CPU, paměť a vzdálené konfigurační soubory bez instalace agentů",
+          "scenario": "Produkční VM se zpomalila. Nasměrujte Procesy a Statistiky na SSH hosta, seřaďte běžící procesy a sledujte grafy CPU, paměti a sítě — a v sousedním panelu otevřete Soubory přes SFTP pro kontrolu logů či konfigurací.",
+          "points": [
+            "Soubory podporují {fileProviders} s vestavěnými náhledy pro text, obrázky, PDF, hex a archivy.",
+            "Monitoring čte hodnoty běžnými příkazy přes stávající SSH relaci — žádné porty exporteru k otevírání.",
+            "Asura ukládá hesla a SSH přístupové fráze ve vašem trezoru přihlašovacích údajů."
+          ],
+          "alt": "Živý řaditelný monitor procesů s PID, vytížením CPU a paměti v Asuře"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Instaluje Asura cokoli na moje linuxové servery?",
+          "a": "Ne. Vše vzdálené používá standardní SSH a SFTP. Kontinuita relací využívá tmux nebo GNU Screen, které už na hostovi jsou, a monitoring používá standardní systémové příkazy přes SSH."
+        },
+        {
+          "q": "Co potřebuje vzdálený prohlížeč na SSH serveru?",
+          "a": "Pouze standardní přesměrování TCP přes SSH (AllowTcpForwarding yes). Nemusíte otevírat porty firewallu ani spouštět reverzní proxy."
+        },
+        {
+          "q": "Funguje to s mým stávajícím ~/.ssh/config a ssh-agent?",
+          "a": "Ano. Můžete se připojovat pomocí SSH klíčů, ssh-agent nebo hesel, s ověřením klíče hostitele a přihlašovacími údaji uloženými v trezoru."
+        }
+      ]
+    },
+    "devops": {
+      "label": "DevOps a Kubernetes",
+      "audience": "SRE a platformní inženýři",
+      "summary": "Mějte pody Kubernetes, vydání Helm, logy Dockeru, SQL databáze a soukromé dashboardy pohromadě v uložených rozvrženích — s volitelnou pomocí AI podmíněnou výslovným schválením.",
+      "pageTitle": "Asura pro DevOps, Docker a Kubernetes",
+      "description": "Nativní desktopový pracovní prostor pro SRE a platformní inženýry: pracovní zátěže Kubernetes, logy podů, historie Helm, kontejnery Docker, databáze, Redis a dashboardy směrované přes SSH v jednom okně.",
+      "hero": {
+        "headline": "Váš cluster",
+        "emphasis": "v jednom pohledu.",
+        "lede": "Držte pohromadě pody Kubernetes, logy kontejnerů, databázové dotazy a privátní dashboardy. Otevřete celé rozvržení znovu, jakmile přijde další alert.",
+        "alt": "Panel Kubernetes v Asuře zobrazující pody napříč jmennými prostory vedle streamovaných logů kontejneru s přepínačem předchozího kontejneru"
+      },
+      "comparisons": [
+        {
+          "before": "Přeskakování mezi kubectl v jednom terminálu, Lens v jiném okně, Docker Desktopem a prohlížečem s metrikami.",
+          "after": "Prohlížejte pody, logy předchozích kontejnerů, revize Helm, proudy Dockeru i interní webová rozhraní vedle sebe."
+        },
+        {
+          "before": "Znovuvytváření port forwardů a rozdělených terminálů při každém zásahu u stejné služby.",
+          "after": "Jednou uložte rozvržení obrazovky pro danou službu a přesný pracovní prostor pro incident otevřete jedním kliknutím."
+        },
+        {
+          "before": "Obava, že AI asistent bez ptaní spustí destruktivní příkaz kubectl.",
+          "after": "Akce Kubernetes začínají ve stavu Vypnuto; v režimu Zeptat se každé škálování, rollback nebo změna manifestu zobrazí přesný diff a čeká na vaše kliknutí."
+        }
+      ],
+      "examples": {
+        "helm": {
+          "label": "Vydání Helm",
+          "title": "Vystopujte rozbité nasazení od logů CrashLoopBackOff až po historii revizí Helm",
+          "scenario": "Služba po nasazení začne vracet chyby 502. Otevřete uloženou produkční obrazovku: zkontrolujte nepřipravené pody, přečtěte si logy předchozího spadlého kontejneru a porovnejte nedávná vydání Helm bez opuštění okna.",
+          "points": [
+            "Používá stávající kontexty kubeconfig s živými aktualizacemi pracovních zátěží napříč jmennými prostory.",
+            "Streamujte logy podů, otevírejte interaktivní exec shelly, spravujte port forwardy a prohlížejte či aplikujte manifesty po kontrole.",
+            "Sledujte historii vydání Helm, porovnávejte revize a řešte údržbu uzlů ve stejném nativním panelu."
+          ],
+          "alt": "Panel Kubernetes v Asuře zobrazující vydání Helm a historii revizí vedle navigace clusteru"
+        },
+        "docker": {
+          "label": "Logy Dockeru",
+          "title": "Prohlížejte lokální i vzdálené Docker stacky vedle živých logů kontejnerů",
+          "scenario": "Zkontrolujte stagingový stack běžící na vzdáleném hostovi přes SSH nebo na místním Docker daemonu. Seskupujte kontejnery podle projektu Compose, filtrujte živé logy, kontrolujte svazky a sítě nebo vstupte do shellu kontejneru.",
+          "points": [
+            "Funguje proti lokálnímu Docker enginu i vzdáleným daemonům dostupným přes SSH.",
+            "Streamujte a prohledávejte logy kontejnerů s okolními řádky a mějte vedle otevřený panel Databáze nebo Redis.",
+            "Poznámka: na Linuxu je panel Docker aktuálně jen pro čtení; plná správa životního cyklu kontejnerů je dostupná na macOS."
+          ],
+          "alt": "Panel Docker v Asuře vypisující stacky Compose a kontejnery vedle prohledávatelných živých logů"
+        },
+        "approval": {
+          "label": "Schvalování AI",
+          "title": "Nechte volitelného AI agenta projít logy — a zastavit se před změnou clusteru",
+          "scenario": "Požádejte agenta, aby prověřil padající pody nebo navrhl změnu počtu replik. Přečte stav clusteru a zobrazí typovanou schvalovací kartu s přesným clusterem, jmenným prostorem a změnou dřív, než se cokoli provede.",
+          "points": [
+            "Schopnosti Kubernetes a desktopu jsou ve výchozím nastavení Vypnuto — zapněte si jen to, co pro daný pracovní prostor chcete.",
+            "U každé změny vyberte Schválit jednou nebo Zamítnout. Uložené přihlašovací údaje zůstávají v trezoru.",
+            "Dáváte přednost Claude Code nebo Codexu? Zpřístupněte nástroje Asury přes volitelný localhost MCP server se zcela stejným schvalováním."
+          ],
+          "alt": "Panel podů Kubernetes vedle AI agenta Asury se schvalovací kartou pro škálování deployment/api ze 2 na 3 repliky"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Nahrazuje Asura kubectl a Helm, nebo s nimi spolupracuje?",
+          "a": "Obojí. Získáte rychlé nativní rozhraní Kubernetes pro pracovní zátěže, logy, exec, port forwardy, manifesty a historii Helm — a hned vedle terminály Ghostty, kdykoli chcete použít přímo kubectl."
+        },
+        {
+          "q": "Mohu sledovat vzdálené hosty bez agentů Prometheus nebo Datadog?",
+          "a": "Ano. Panely Procesy a Statistiky v Asuře měří CPU, paměť a síť přímo přes obyčejné SSH a Kubernetes se také napojuje na metriky clusteru, pokud jsou k dispozici."
+        },
+        {
+          "q": "Je Docker podporován na macOS i Linuxu?",
+          "a": "Ano, v aktuální rané linuxové alfa verzi je však panel Docker jen pro čtení (inspekce kontejnerů a streamování logů). Plné akce nad kontejnery jsou dostupné na macOS."
+        }
+      ]
+    },
+    "client-work": {
+      "label": "Klientské sítě a VPN",
+      "audience": "Konzultanti a multiklientské týmy",
+      "summary": "Provozujte WireGuard, Tailscale, Cisco AnyConnect a OpenVPN současně v oddělených pracovních prostorech — s izolovanými cookies, SSH připojeními a volitelnými linuxovými VM.",
+      "pageTitle": "Asura pro konzultanty a více klientských VPN",
+      "description": "Mějte na jednom notebooku otevřeno více klientských prostředí najednou: VPN v uživatelském prostoru pro každý pracovní prostor s kill switchem, oddělené šifrované cookies prohlížeče a volitelné trvalé linuxové VM.",
+      "hero": {
+        "headline": "Dvě klientské VPN.",
+        "emphasis": "Jeden notebook.",
+        "lede": "Dejte každému klientovi pracovní prostor s vlastní VPN trasou a profilem prohlížeče. Zůstaňte přihlášeni v obou sítích, zatímco notebook používá běžné připojení.",
+        "alt": "Nastavení sítě pro pracovní prostor Field s vybranou trasou Corporate AnyConnect, zapnutým kill switchem a VPN trasou pouze pro tento pracovní prostor"
+      },
+      "comparisons": [
+        {
+          "before": "Celodenní přepínání systémových VPN klientů, protože dva klienti používají stejné privátní podsítě nebo admin.internal.",
+          "after": "Spusťte současně WireGuard v Pracovním prostoru A a Cisco AnyConnect nebo Tailscale v Pracovním prostoru B — síť hostitele zůstane nedotčená."
+        },
+        {
+          "before": "Odhlašování z AWS, Grafany nebo interních administrací pokaždé, když mezi klienty přepnete profily prohlížeče.",
+          "after": "Každý pracovní prostor má vlastní šifrovaný profil Chromium a cookies, takže každý klientský dashboard zůstává přihlášený zvlášť."
+        },
+        {
+          "before": "Instalování SDK, CLI nástrojů a certifikátů jednoho klienta přímo do hostitelského systému vedle všech ostatních.",
+          "after": "Dejte každému klientovi trvalou linuxovou VM na macOS a připojte pouze složky jeho projektu."
+        }
+      ],
+      "examples": {
+        "vpn": {
+          "label": "Směrování VPN",
+          "title": "Mějte dvě klientské sítě otevřené vedle sebe bez převzetí celého notebooku",
+          "scenario": "Klient A vyžaduje WireGuard; Klient B používá Cisco AnyConnect; vaše vlastní laboratoř běží za výstupním uzlem Tailscale. Přidejte všechny tři trasy jednou v sekci Sítě v Asuře a přiřaďte každému pracovnímu prostoru vlastní tunel.",
+          "points": [
+            "Vestavěné enginy v uživatelském prostoru pro {networkRoutes} — bez jaderného rozšíření ani systémového VPN profilu.",
+            "Přepněte nebo pozastavte trasu pracovního prostoru z titulkové lišty, aniž byste ovlivnili jiné pracovní prostory nebo ostatní aplikace.",
+            "Vestavěný kill switch zastaví směrovaný provoz pracovního prostoru při výpadku tunelu, místo aby unikal přes přímé připojení."
+          ],
+          "alt": "Síťové trasy s Personal WireGuard jako výchozí a Corporate AnyConnect přiřazenou pracovnímu prostoru Field"
+        },
+        "isolation": {
+          "label": "Linuxové VM",
+          "title": "Izolujte citlivý klientský projekt ve vlastní trvalé linuxové VM",
+          "scenario": "Klientský repozitář vyžaduje specifické linuxové nástroje nebo přísné oddělení od hostitele. Zapněte Izolovat pracovní prostor v Nastavení pracovního prostoru na macOS a terminály, provoz prohlížeče, soubory i databázové relace tohoto pracovního prostoru poběží ve vyhrazené linuxové VM.",
+          "points": [
+            "Zavřením pracovního prostoru se VM zastaví. Její disk uchová balíčky i soubory pro příští relaci.",
+            "Připojte jen vybrané složky hostitele — jen pro čtení nebo pro čtení i zápis — případně žádné.",
+            "Spojte izolaci ve VM s VPN pracovního prostoru a každý proces ve VM bude moci komunikovat jen přes tento tunel."
+          ],
+          "alt": "Editor pracovního prostoru se zapnutou volbou Izolovat pracovní prostor, obrazem ubuntu:24.04 a připojenými sdílenými složkami jen pro čtení a pro čtení/zápis"
+        },
+        "switching": {
+          "label": "Pracovní prostory",
+          "title": "Přepínejte mezi klientskými kontexty jedním kliknutím díky barevným pracovním prostorům",
+          "scenario": "Dejte každému klientovi odlišnou ikonu pracovního prostoru, barvu, relaci prohlížeče a uložené obrazovky. Přejděte z ranního standupu pro Klienta A rovnou do kontroly produkce pro Klienta B bez zbytečné mentální zátěže.",
+          "points": [
+            "Připojení, trasy, cookies prohlížeče i uložená rozvržení zůstávají přehledně rozdělené podle pracovního prostoru.",
+            "Asura ukládá VPN přihlašovací údaje do trezoru a může se automaticky zamknout, když odejdete.",
+            "AI agent je přísně omezen na panely v pracovním prostoru, ve kterém žije."
+          ],
+          "alt": "Nastavení Pracovní prostory a Obrazovky s pojmenovanými pracovními prostory, odznaky Izolovaný a Vlastní síť vedle uložených obrazovek"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Mění VPN pracovního prostoru systémovou směrovací tabulku mého notebooku?",
+          "a": "Ne. Asura provozuje každý tunel v uživatelském prostoru uvnitř aplikace. Váš běžný prohlížeč, Slack, videohovory i ostatní pracovní prostory používají dál svoje trasy."
+        },
+        {
+          "q": "Co se stane, když klientská VPN nečekaně vypadne?",
+          "a": "Se zapnutým kill switchem se směrovaný provoz v daném pracovním prostoru zastaví, místo aby potichu přešel na vaše přímé připojení. Uvnitř izolované linuxové VM nemá samotná VM žádnou jinou cestu ven."
+        },
+        {
+          "q": "Kdy kromě VPN potřebuji i VM?",
+          "a": "VPN pracovního prostoru směruje síťový provoz pro daného klienta. VM přidejte, když projekt vyžaduje také vlastní linuxový toolchain, souborový systém nebo omezení toho, jaké složky hostitele smí vidět."
+        }
+      ]
+    },
+    "full-stack": {
+      "label": "Full-stack vývoj",
+      "audience": "Produktoví a full-stack vývojáři",
+      "summary": "Spojte terminály Ghostty, vestavěný prohlížeč, 11 SQL databází, Redis, Git diffy, logy Dockeru a izolované projektové VM v jedné rychlé nativní desktopové aplikaci.",
+      "pageTitle": "Asura pro full-stack vývoj",
+      "description": "Rychlý nativní desktopový pracovní prostor pro full-stack vývojáře: terminály Ghostty, vestavěné Chromium, PostgreSQL, MySQL, SQLite a ClickHouse, Redis, Git diffy a staging, logy Dockeru a izolovaná projektová prostředí.",
+      "hero": {
+        "headline": "Celý váš stack",
+        "emphasis": "v jednom okně.",
+        "lede": "Spusťte server, prohlédněte si aplikaci, zkontrolujte PostgreSQL i Redis a projděte změny v Gitu na jednom místě. Nasměrujte stejné panely přes SSH na staging.",
+        "alt": "Vícehostová mřížka terminálů Asury zobrazující vedle sebe lokální vývoj, staging, produkci a shell Dockeru"
+      },
+      "comparisons": [
+        {
+          "before": "Přepínání Alt+Tab mezi terminálem, Chromem, TablePlus, klientem pro Redis, Docker Desktopem a Git klientem.",
+          "after": "Rozdělte a uložte jedno rozvržení pracovního prostoru na projekt, kde každý nativní nástroj sdílí stejná připojení."
+        },
+        {
+          "before": "Boj s konfliktními verzemi Node.js, Pythonu nebo PostgreSQL mezi projekty na notebooku.",
+          "after": "Dejte každému projektu trvalou linuxovou VM na macOS s vlastními závislostmi a nástroji."
+        },
+        {
+          "before": "Placení oddělených předplatných jen za prohlížení SQL tabulek, klíčů Redis a SFTP serverů.",
+          "after": "11 SQL databázových enginů, Redis, soubory SFTP, S3 a SMB, Docker, Kubernetes i Git jsou vestavěné a open source."
+        }
+      ],
+      "examples": {
+        "sql": {
+          "label": "SQL tabulky",
+          "title": "Prohlížejte a upravujte PostgreSQL, MySQL, SQLite nebo ClickHouse přímo v tabulce",
+          "scenario": "Testujete lokálně nákupní proces nebo ověřujete migraci na stagingu? Otevřete panel Databáze hned vedle terminálu, filtrujte řádky, upravujte hodnoty přímo, kontrolujte strukturu tabulek a spouštějte SQL s podporou schématu.",
+          "points": [
+            "Vestavěná podpora pro {databases}.",
+            "Připojujte se lokálně nebo bez námahy tunelujte přes libovolné uložené SSH připojení.",
+            "Přepínejte mezi Daty, Strukturou a Indexy, aniž byste opustili panel."
+          ],
+          "alt": "Prohlížeč tabulek PostgreSQL s inline editorem řádků a SQL dotazovací lištou v Asuře"
+        },
+        "redis": {
+          "label": "Klíče Redis",
+          "title": "Laďte cachované relace a TTL v Redisu vedle logů API",
+          "scenario": "API pořád vrací zastaralý stav uživatele. Otevřete Redis vedle logů Dockeru nebo terminálu, procházejte klíče, prohlížejte hashe a stromy JSON, zkontrolujte zbývající TTL nebo sledujte živé kanály pub/sub.",
+          "points": [
+            "Pohledy podle typu pro hashe, seznamy, množiny, seřazené množiny, streamy, stromy JSON a časové řady.",
+            "Kontrolujte a upravujte TTL nebo přímo editujte pole; podporuje Standalone, Sentinel i Cluster.",
+            "Mějte databázi, Redis a proud logů Dockeru otevřené vedle sebe na uložené ladicí obrazovce."
+          ],
+          "alt": "Panel Redis v Asuře zobrazující načtené klíče, TTL, hodnoty polí hash a inline editor"
+        },
+        "git": {
+          "label": "Změny v Gitu",
+          "title": "Prohlížejte diffy, připravujte hunky a spravujte worktrees v nativním panelu Git",
+          "scenario": "Než odešlete větev, projděte nepřipravené změny, připravte přesné hunky, prohlédněte historii commitů, přepněte větev nebo přeskočte mezi Git worktrees bez otevírání jiné aplikace.",
+          "points": [
+            "Nativní prohlížeč diffů, příprava po huncích, větve, stashe, worktrees, rebase, cherry-pick, bisect, blame a podepisování commitů.",
+            "Nechte lokální vývojové servery běžet v terminálech Ghostty hned vedle Git diffu a vestavěného prohlížeče.",
+            "Poznámka: panel Git je aktuálně dostupný na macOS, podpora pro Linux je v plánu."
+          ],
+          "alt": "Panel Git v Asuře s větvemi, worktrees, stromem připravených i nepřipravených souborů a prohlížečem diffů se zvýrazněním syntaxe"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Nahrazuje Asura můj editor kódu nebo IDE?",
+          "a": "Ne — klidně dál používejte VS Code, Neovim, JetBrains nebo svůj oblíbený editor. Asura nahrazuje okolní změť terminálů, SSH tunelů, databázových GUI, nástrojů pro Redis, dashboardů Dockeru a Kubernetes a přepínačů VPN."
+        },
+        {
+          "q": "Mohu otevřít složku projektu přímo ze shellu?",
+          "a": "Ano. Nainstalujte pomocníka CLI v Nastavení nebo z linuxového balíčku a poté spusťte asura open PATH pro otevření složky přímo v pracovním prostoru."
+        },
+        {
+          "q": "Které databázové enginy jsou součástí už v základu?",
+          "a": "{databases}, plus vyhrazený prohlížeč klíčů a pub/sub pro Redis."
+        }
+      ]
+    },
+    "ai-agent": {
+      "label": "Bezpečné operace s AI",
+      "audience": "Týmy používající AI na ostrých systémech",
+      "summary": "Používejte vestavěného AI agenta v terminálech, prohlížečích směrovaných přes SSH, databázích a clusterech — se schvalováním v režimu Zeptat se, okamžitým převzetím klávesnice a trezory přihlašovacích údajů.",
+      "pageTitle": "Asura pro bezpečnou práci se servery a vývoj s pomocí AI",
+      "description": "Volitelný vestavěný AI agent pracující ve skutečných SSH terminálech, privátních prohlížečích, databázích a clusterech Kubernetes — s výslovnými výzvami ke schválení, okamžitým převzetím klávesnice, přihlašovacími údaji v trezoru a lokálním MCP.",
+      "hero": {
+        "headline": "Agent, kterého",
+        "emphasis": "můžete přerušit.",
+        "lede": "Prověřte selhávající nasazení s AI ve stejném pracovním prostoru. Zkontrolujte navrhované změny v režimu Zeptat se a jedním stiskem klávesy převezměte terminál zpět.",
+        "alt": "AI agent Asury čekající na schválení k otevření fleet.example.dev ve vestavěném prohlížeči vedle SSH terminálu"
+      },
+      "comparisons": [
+        {
+          "before": "Kopírování výstupu terminálu, SQL chyb a snímků obrazovky do samostatného okna s AI chatem.",
+          "after": "Agent přímo vidí terminály, stránky prohlížeče směrovaného přes SSH, databáze i clustery aktivního pracovního prostoru — bez agenta na serveru."
+        },
+        {
+          "before": "Ponechání autonomního CLI agenta spouštět nezkontrolované příkazy shellu nebo omylem prozradit tajné proměnné prostředí.",
+          "after": "Akce měnící stav čekají v režimu Zeptat se na vaše kliknutí, agent používá handle relací a psaní na klávesnici vám okamžitě vrátí terminál."
+        },
+        {
+          "before": "Placení dalšího uzavřeného předplatného AI nebo posílání citlivých logů přes cloudovou proxy třetí strany.",
+          "after": "Přineste si vlastní API klíč, běžte 100% lokálně s Ollama nebo připojte Claude Code či Codex přes volitelný localhost MCP server."
+        }
+      ],
+      "examples": {
+        "approval": {
+          "label": "Schvalování",
+          "title": "Schvalujte každou změnu s přesným cílem a náhledem diffu před sebou",
+          "scenario": "Požádejte agenta o prověření selhávajícího nasazení nebo škálování deploymentu. V režimu Zeptat se nejprve shromáždí podklady jen pro čtení a pak se zastaví na typované schvalovací kartě s přesným clusterem, zdrojem a změnou dřív, než cokoli spustí.",
+          "points": [
+            "Čtyři úrovně oprávnění pro každý pracovní prostor: Vypnuto, Zeptat se (výchozí pro změny), Automaticky (rutinní a jen pro čtení) a časově omezený Úplný přístup.",
+            "Kubernetes a automatizace desktopových aplikací začínají ve stavu Vypnuto, dokud je výslovně nepovolíte.",
+            "Surové tajné údaje vložené do chatu se ve výchozím nastavení skrývají ještě předtím, než zprávy opustí váš počítač."
+          ],
+          "alt": "Schválení deploymentu Kubernetes s cílovým clusterem a navrhovanou změnou ze dvou replik na tři"
+        },
+        "takeover": {
+          "label": "Převzetí kontroly",
+          "title": "Ovládejte interaktivní TUI a vzdálené SSH prohlížeče — a jedním stiskem klávesy převezměte řízení",
+          "scenario": "Agent zadává do terminálu skutečné stisky kláves (zvládne vim, průvodce CLI i interaktivní výzvy) a v aplikacích tunelovaných přes SSH se orientuje pomocí sémantických snímků přístupnosti místo hádaných souřadnic pixelů.",
+          "points": [
+            "Nulová stopa na vzdálených strojích: agent běží lokálně v procesu a komunikuje přes běžnou SSH relaci.",
+            "Stiskněte jakoukoli klávesu v terminálu, který agent používá, a jeho oprávnění ke vstupu se okamžitě zruší.",
+            "Přepínejte modely uprostřed konverzace bez ztráty viditelné historie chatu nebo kontextu pracovního prostoru."
+          ],
+          "alt": "AI agent Asury spouštějící příkaz ve zvýrazněném terminálu production-api s tlačítkem Zrušit akci"
+        },
+        "models": {
+          "label": "Modely a MCP",
+          "title": "Použijte vlastní model — nebo připojte Claude Code a Codex přes lokální MCP",
+          "scenario": "Využijte stávající klíče poskytovatelů, spusťte lokální open-weight modely přes Ollama nebo zapněte volitelný localhost MCP server Asury, aby externí programovací agenti mohli ovládat vaše panely pod naprosto stejným schvalováním pracovního prostoru.",
+          "points": [
+            "Podporovaní poskytovatelé: {providers}.",
+            "Localhost MCP server je ve výchozím nastavení vypnutý; po zapnutí externí agenti dědí oprávnění, schvalování i auditní záznam Asury.",
+            "AI můžete kdykoli úplně vypnout — každý panel Asury je plnohodnotný nativní nástroj sám o sobě."
+          ],
+          "alt": "Nastavení Nového poskytovatele AI zobrazující koncový bod OpenAI, výchozí model a ověření pomocí klíče API"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Odesílá Asura moje data na servery Terion Labs?",
+          "a": "Ne. Asura nemá žádnou hostovanou AI proxy ani telemetrii. Zprávy a sdílený kontext putují pouze z vašeho počítače ke zvolenému poskytovateli modelu — nebo při použití Ollama vůbec neopustí váš stroj."
+        },
+        {
+          "q": "Může agent číst moje SSH klíče nebo hesla k databázím?",
+          "a": "Asura agentovi dává handle relací a uložené přihlašovací údaje drží v trezoru. Tajné údaje vypsané v terminálu se však stále mohou objevit ve výstupu, který s modelem sdílíte."
+        },
+        {
+          "q": "Jak agenta zastavím, pokud v terminálu začne dělat něco špatně?",
+          "a": "Prostě v tom terminálu začněte psát. V okamžiku stisku klávesy Asura agentovi ihned odebere oprávnění ke vstupu."
+        }
+      ]
+    }
+  }
+}

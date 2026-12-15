@@ -1856,7 +1856,7 @@ internal sealed class QaApplication : Avalonia.Application
         {
             var security = new Asura.App.ViewModels.ApplicationSecurityEditorViewModel(
                 encryption: null,
-                protection: new QaLockedProtection(),
+                protection: new QaStartupProtection(locked: true),
                 biometrics: new QaBiometrics())
             {
                 UnlockPin = "0000",
@@ -2934,7 +2934,10 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
             uiThreadDispatcher: new ImmediateUiDispatcher(),
             recentSessionHistory: new Asura.App.RecentSessionHistory(
                 new QaRecentSessionStore(),
-                new QaTimeProvider()),
+                new QaTimeProvider(),
+                retentionStore: Program.IsWebsiteExport ? new QaRetentionStore() : null),
+            applicationEncryption: Program.IsWebsiteExport ? new QaApplicationEncryption() : null,
+            startupProtection: Program.IsWebsiteExport ? new QaStartupProtection(locked: false) : null,
             fileProviderRuntime: new QaFileProviderRuntime(),
             timeProvider: new QaTimeProvider(),
             aiProviderRuntime: AgentProfiles,

@@ -1,8 +1,9 @@
 <script setup lang="ts">
 import { releasesUrl, repoUrl } from '~/content/facts'
-import { useCases } from '~/content/use-cases'
+import { useLocalizedUseCases } from '~/content/use-cases'
 
-const base = useRuntimeConfig().app.baseURL
+const { m, fmt, localePath } = useI18n()
+const { useCases } = useLocalizedUseCases()
 const year = new Date().getFullYear()
 </script>
 
@@ -13,30 +14,35 @@ const year = new Date().getFullYear()
         <AsuraLogo class="footer__logo" />
         <div>
           <div class="footer__name"><b>Asura</b></div>
-          <p class="footer__tag">Terminals, servers, and an agent in one window.</p>
+          <p class="footer__tag">{{ m.footer.tagline }}</p>
         </div>
       </div>
-      <nav class="footer__links" aria-label="Use cases">
-        <span class="footer__heading">Use cases</span>
-        <NuxtLink
-          v-for="c in useCases"
-          :key="c.slug"
-          :to="`/for/${c.slug}`"
-        >
+      <nav class="footer__links" :aria-label="m.footer.useCasesHeading">
+        <span class="footer__heading">{{ m.footer.useCasesHeading }}</span>
+        <NuxtLink v-for="c in useCases" :key="c.slug" :to="localePath(`/for/${c.slug}`)">
           {{ c.label }}
         </NuxtLink>
       </nav>
-      <nav class="footer__links" aria-label="Project">
-        <span class="footer__heading">Project</span>
-        <a :href="repoUrl">Source on GitHub</a>
-        <a :href="releasesUrl">Releases</a>
-        <a :href="`${repoUrl}/issues`">Issues</a>
-        <a :href="`${repoUrl}/blob/main/LICENSE`">AGPL-3.0-only</a>
+      <nav class="footer__links" :aria-label="m.footer.productHeading">
+        <span class="footer__heading">{{ m.footer.productHeading }}</span>
+        <NuxtLink :to="localePath('/workspace')">{{ m.footer.workspacePanels }}</NuxtLink>
+        <NuxtLink :to="localePath('/workspace#continuity')">{{ m.footer.sessionContinuity }}</NuxtLink>
+        <NuxtLink :to="localePath('/workspace#isolation')">{{ m.footer.vpnsIsolation }}</NuxtLink>
+        <NuxtLink :to="localePath('/ai')">{{ m.footer.aiSafety }}</NuxtLink>
+        <NuxtLink :to="localePath('/security')">{{ m.footer.security }}</NuxtLink>
+        <NuxtLink :to="localePath('/start#download')">{{ m.footer.download }}</NuxtLink>
+      </nav>
+      <nav class="footer__links" :aria-label="m.footer.projectHeading">
+        <span class="footer__heading">{{ m.footer.projectHeading }}</span>
+        <a :href="repoUrl">{{ m.footer.sourceOnGithub }}</a>
+        <a :href="releasesUrl">{{ m.footer.releases }}</a>
+        <a :href="`${repoUrl}/issues`">{{ m.footer.issues }}</a>
+        <a :href="`${repoUrl}/blob/main/LICENSE`">{{ m.footer.license }}</a>
       </nav>
     </div>
     <div class="wrap footer__meta">
-      <span>© {{ year }} Terion</span>
-      <span>Built with .NET, Avalonia, libghostty-vt, and Chromium.</span>
+      <span>{{ fmt(m.footer.copyright, { year }) }}</span>
+      <span>{{ m.footer.builtWith }}</span>
     </div>
   </footer>
 </template>
@@ -57,10 +63,10 @@ const year = new Date().getFullYear()
 }
 
 .footer__brand { display: flex; gap: 12px; align-items: flex-start; max-width: 280px; }
-.footer__logo { width: 30px; height: 24px; color: var(--accent); margin-top: 3px; flex-shrink: 0; }
+.footer__logo { width: 30px; height: 24px; color: var(--orange); margin-top: 3px; flex-shrink: 0; }
 .footer__name { font-size: 16px; }
 .footer__name b { font-weight: 700; }
-.footer__tag { color: var(--faint); font-size: 13.5px; margin-top: 2px; }
+.footer__tag { color: var(--faint); font-size: 13.5px; margin-top: 4px; }
 
 .footer__links {
   display: flex;

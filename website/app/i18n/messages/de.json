@@ -1,0 +1,1068 @@
+{
+  "common": {
+    "brandHomeAria": "Asura Startseite",
+    "navigationAria": "Navigation",
+    "mainNavAria": "Hauptnavigation",
+    "darkModeAria": "Dunkelmodus",
+    "switchToLight": "Zum hellen Modus wechseln",
+    "switchToDark": "Zum dunklen Modus wechseln",
+    "githubAria": "Asura auf GitHub",
+    "languageAria": "Sprache",
+    "languageMenuAria": "Sprache wählen",
+    "languageSearch": "Sprache suchen",
+    "languageNoResults": "Keine Sprachen gefunden",
+    "faqDefaultTitle": "FAQ",
+    "useCaseNotFound": "Anwendungsfall nicht gefunden"
+  },
+  "header": {
+    "workspace": "Arbeitsbereich",
+    "ai": "KI & Sicherheit",
+    "security": "Sicherheit",
+    "useCases": "Anwendungsfälle",
+    "getStarted": "Erste Schritte",
+    "github": "GitHub",
+    "download": "Herunterladen"
+  },
+  "footer": {
+    "tagline": "Nativer Desktop-Arbeitsbereich für Terminals, Server und Entwicklertools.",
+    "useCasesHeading": "Anwendungsfälle",
+    "productHeading": "Produkt",
+    "projectHeading": "Projekt",
+    "workspacePanels": "Arbeitsbereich & Panels",
+    "sessionContinuity": "Sitzungskontinuität",
+    "vpnsIsolation": "VPNs & VM-Isolation",
+    "aiSafety": "KI & Sicherheit",
+    "security": "Sicherheit",
+    "download": "Herunterladen",
+    "sourceOnGithub": "Quellcode auf GitHub",
+    "releases": "Releases",
+    "issues": "Issues",
+    "license": "AGPL-3.0-only",
+    "copyright": "© {year} Terion Labs",
+    "builtWith": "Nativ entwickelt mit .NET 10, Avalonia, libghostty-vt und Chromium."
+  },
+  "facts": {
+    "archAppleSilicon": "Apple silicon",
+    "fitsMacos": "macOS 13 oder neuer",
+    "fitsDebian": "Debian, Ubuntu",
+    "fitsFedora": "Fedora, RHEL",
+    "fitsAppImage": "Updates in der App",
+    "fitsTar": "Jede Distribution",
+    "providerOpenAiCompatible": "Jeder OpenAI-kompatible Endpunkt",
+    "fileProviderLocalDisk": "lokale Festplatte",
+    "networkRouteTailscale": "Tailscale-Exit-Node",
+    "networkRouteProxy": "SOCKS5-, HTTP- oder HTTPS-Proxy",
+    "platformShipped": "macOS 13 oder neuer auf Apple silicon",
+    "platformLinux": "Linux auf x64 und arm64, unter X11 oder über XWayland",
+    "platformUpcoming": "Eine Windows-Version ist in Arbeit"
+  },
+  "downloadButton": {
+    "downloadForOs": "Für {os} herunterladen",
+    "download": "Herunterladen",
+    "otherDownloadsAria": "Weitere Downloads",
+    "downloadsMenuAria": "Downloads",
+    "upcomingNote": "{upcoming}."
+  },
+  "downloadSection": {
+    "titleStandalone": "Alle Downloads",
+    "titleEmbedded": "Asura herunterladen",
+    "lede": "Kostenlos und Open Source (AGPL-3.0-only). Frühe Alpha für macOS und Linux. Windows ist in Arbeit.",
+    "macosSubtitle": "Apple silicon · macOS 13 oder neuer",
+    "downloadZip": ".zip herunterladen",
+    "macosNote": "Signiert und notarisiert. Updates direkt in der App.",
+    "archAria": "Prozessorarchitektur",
+    "linuxSubtitle": "Unsignierte Builds · X11 oder XWayland",
+    "linuxNote": "Nur das AppImage aktualisiert sich in der App. [Installationsanleitung](linuxInstall)",
+    "releaseNotes": "Release Notes und SHA-256-Prüfsummen",
+    "buildFromSource": "Aus dem Quellcode bauen"
+  },
+  "screenshot": {
+    "enlargeAria": "Screenshot vergrößern: {alt}",
+    "previewAria": "Screenshot-Vorschau",
+    "zoomOutAria": "Verkleinern",
+    "zoomInAria": "Vergrößern",
+    "closePreviewAria": "Vorschau schließen"
+  },
+  "useCaseList": {
+    "titleOthers": "Weitere Anwendungsfälle entdecken.",
+    "titleDefault": "Praxisnahe Setups, auf die du sofort umsteigen kannst.",
+    "lede": "Ob du Linux-Server über SSH verwaltest, Kubernetes-Cluster betreibst, zwischen Kunden-VPNs jonglierst oder lokal Full-Stack-Apps entwickelst — sieh dir an, wie Asura in deinen Alltag passt."
+  },
+  "sessionContinuity": {
+    "laptop": "Laptop",
+    "server": "Server",
+    "reconnecting": "Verbindung wird wiederhergestellt…",
+    "reattached": "Wieder verbunden",
+    "connected": "Verbunden",
+    "remoteBuild": "Remote-Build",
+    "complete": "Abgeschlossen",
+    "running": "Wird ausgeführt",
+    "captionAttached": "Asura verbindet sich erneut und stellt die verpasste Ausgabe wieder her.",
+    "captionOffline": "Das WLAN bricht ab. Der Build läuft auf dem Server weiter.",
+    "captionStart": "Starte einen Build über SSH mit aktivierter Sitzungskontinuität.",
+    "replayAria": "SSH-Wiederverbindung erneut abspielen",
+    "playAria": "SSH-Wiederverbindung abspielen",
+    "pauseAria": "SSH-Wiederverbindung pausieren",
+    "description": "Ein Build läuft in tmux auf dem Server, während der Laptop das WLAN verliert. Asura verbindet sich erneut mit derselben Shell und zeigt den abgeschlossenen Build an."
+  },
+  "workflowFilm": {
+    "groupAria": "Animiertes Beispiel eines Full-Stack-Deployments",
+    "showcaseAria": "Vorschau der Asura-Desktop-App",
+    "aiAgentTooltip": "KI-Agent",
+    "staging": "Staging",
+    "development": "Entwicklung",
+    "bikeCourier": "Fahrradkurier",
+    "bookingNumber": "Buchung #1042",
+    "bookingFailed": "Buchung fehlgeschlagen. Bitte versuche es erneut.",
+    "courierBooked": "Kurier gebucht",
+    "bookingProgress": "Wird gebucht…",
+    "tryAgain": "Erneut versuchen",
+    "bookCourier": "Kurier buchen",
+    "loading": "Wird geladen…",
+    "ready": "Bereit",
+    "eta": "18 Min.",
+    "replayAria": "Animation erneut abspielen",
+    "playAria": "Animation abspielen",
+    "pauseAria": "Animation pausieren",
+    "positionAria": "Animationsposition",
+    "positionValueText": "{current} von {total} Sekunden",
+    "description": "Ein Entwickler deployt v42 vom remote-dev-server über Tailnet. Die Buchung eines Kuriers auf Staging schlägt fehl. Der Entwickler wechselt zu Kubernetes und öffnet den KI-Agenten über die Symbolleiste. Der Agent findet in den Logs eine fehlende Datenbankspalte. Der Entwickler genehmigt die ausstehende Migration im Terminal des Staging-Pods. Die App bleibt auf v42. Der neue Versuch gelingt. PostgreSQL zeigt Buchung 1042 mit zone_id 7.",
+    "captions": [
+      "Deploye v42 vom Remote-Dev-Server.",
+      "Wechsle den SSH-Host und teste die Buchung auf Staging.",
+      "Buchung fehlgeschlagen. Die API gab 500 zurück.",
+      "Bitte den KI-Agenten, das Problem in Kubernetes zu untersuchen.",
+      "Prüfe die ausstehende Migration für Staging.",
+      "Führe Migration 042 im Staging-Pod aus. Halte v42 live.",
+      "Wiederhole dieselbe Buchung auf Staging.",
+      "Prüfe die Buchung und ihre Zone in PostgreSQL.",
+      "PostgreSQL bestätigt Buchung #1042 mit zone_id 7."
+    ]
+  },
+  "rolloutPanel": {
+    "staging": "Staging",
+    "cluster": "Cluster",
+    "nodes": "Nodes",
+    "namespaces": "Namespaces",
+    "events": "Ereignisse",
+    "workloads": "Workloads",
+    "pods": "Pods",
+    "deployments": "Deployments",
+    "replicaSets": "Replica Sets",
+    "jobs": "Jobs",
+    "colName": "Name",
+    "colReady": "Bereit",
+    "colNode": "Node",
+    "colStatus": "Status",
+    "statusRunning": "Wird ausgeführt",
+    "tabOverview": "Übersicht",
+    "tabLogs": "Logs",
+    "tabPorts": "Ports",
+    "tabActions": "Aktionen",
+    "aiAgent": "KI-Agent",
+    "modeAsk": "Fragen",
+    "prompt": "Buchungen schlagen nach dem Deploy fehl. Behebe Staging.",
+    "readingLogs": "Pod-Logs werden gelesen…",
+    "checkedLogs": "Logs und Migrationsstatus geprüft",
+    "agentSummary": "v42 erwartet **zone_id**. Migration 042 fügt sie zu **bookings** hinzu. Auf Staging anwenden?",
+    "approvedOnce": "Einmalig genehmigt",
+    "approvalRequired": "Genehmigung erforderlich",
+    "deny": "Ablehnen",
+    "approveOnce": "Einmalig genehmigen",
+    "migrationApplied": "Migration 042 angewendet",
+    "runningMigration": "Migration wird ausgeführt…",
+    "composerPlaceholder": "Asura fragen…"
+  },
+  "panelTour": {
+    "groupAria": "Panels",
+    "panels": {
+      "terminal": {
+        "label": "Terminal",
+        "alt": "Vier Terminal-Panels in einem Raster: zwei SSH-Hosts, eine lokale Shell und ein Docker-Container",
+        "text": "Native Terminals auf Basis von Ghostty (libghostty-vt), direkt in Avalonia gerendert. Unterstützt Kitty-Grafiken, anklickbare Links, semantische Prompt-Sprünge sowie tmux- oder GNU Screen-Wiederverbindungen über SSH."
+      },
+      "browser": {
+        "label": "Browser",
+        "alt": "Eingebettetes Chromium-Browser-Panel, verbunden mit production-api über SSH beim Laden von localhost:3000",
+        "text": "Eingebettetes Chromium mit DevTools und WebAuthn. Wähle eine SSH-Verbindung im Host-Auswahlmenü und lade Remote-localhost-Ports oder interne Hostnamen direkt durch den Tunnel. Browser-Cookies bleiben pro Arbeitsbereich isoliert."
+      },
+      "database": {
+        "label": "Datenbank",
+        "alt": "Datenbank-Panel mit PostgreSQL-Tabellenraster, Inline-Zeileneditor und SQL-Leiste",
+        "text": "PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, ClickHouse, DuckDB, Oracle, Firebird, CockroachDB und Amazon Redshift. Durchsuche Tabellen, bearbeite Zeilen direkt inline und führe schemafähiges SQL lokal oder über deine SSH-Tunnel aus."
+      },
+      "redis": {
+        "label": "Redis",
+        "alt": "Redis-Panel mit Schlüsselbaum und JSON-Wertansicht",
+        "text": "Ein Key-Browser mit typgerechten Darstellungen, Suche, TTLs und Pub/Sub. JSON-Werte werden als Baum statt als Zeichenkette dargestellt. Unterstützt Standalone-, Sentinel- und Cluster-Setups."
+      },
+      "docker": {
+        "label": "Docker",
+        "alt": "Docker-Panel beim Streamen und Durchsuchen von Container-Logs",
+        "text": "Container, Images, Volumes und Netzwerke für einen lokalen Daemon oder eine Remote-Engine. Unter Linux ist das Panel schreibgeschützt. Unter macOS kannst du Container auch verwalten. Streame und durchsuche Logs oder prüfe Container-Details."
+      },
+      "kubernetes": {
+        "label": "Kubernetes",
+        "alt": "Kubernetes-Panel mit einer Liste von Pods über Namespaces hinweg samt CPU und Arbeitsspeicher",
+        "text": "Kontexte aus deiner kubeconfig, Namespaces und Workloads mit Live-Updates. Gestreamte Pod-Logs, Exec-Terminals, Portweiterleitungen, die sich in einem Browser- oder Datenbank-Panel öffnen lassen, Manifeste zum Anwenden nach Prüfung, Helm-Releases und Node-Drains."
+      },
+      "git": {
+        "label": "Git",
+        "alt": "Git-Panel mit gestagten Dateien und Diff-Darstellung",
+        "text": "Unter macOS kannst du Hunks stagen, Commits schreiben und dem Commit-Graphen folgen. Branches, Stash, Rebase, Cherry-Pick, Bisect, Blame, Konflikte, Submodule und Signierung. Arbeite direkt in deinem Repository."
+      },
+      "files": {
+        "label": "Dateien",
+        "alt": "Datei-Panel mit der Auflistung eines entfernten Verzeichnisses",
+        "text": "Ein Datei-Panel für lokale Festplatten, SFTP, FTP, S3, WebDAV und SMB. Vorschauen für Text, Bilder, PDFs, Hex und Archive. Übertragungen laufen in der Hintergrundwarteschlange und bleiben auch beim Verschieben von Panels aktiv."
+      },
+      "monitor": {
+        "label": "Prozesse",
+        "alt": "Prozesse-Panel mit CPU und Arbeitsspeicher pro Prozess",
+        "text": "Eine Live-Prozessliste mit CPU, Arbeitsspeicher und PID, sortier- und durchsuchbar. Richte sie auf einen Remote-Host und sie beobachtet ihn über gewöhnliches SSH. Kein Agent auf dem Server."
+      },
+      "stats": {
+        "label": "Statistiken",
+        "alt": "Statistiken-Panel mit Diagrammen für CPU, Prozessspeicher und Netzwerkverkehr",
+        "text": "Diagramme für CPU, Prozessspeicher sowie empfangenen und gesendeten Netzwerkverkehr für den gewählten Rechner, lokal oder remote. Auf dem Server muss dafür nichts installiert werden."
+      }
+    }
+  },
+  "home": {
+    "metaTitle": "Terminals, Server und Dev-Tools in einer nativen App",
+    "metaDescription": "Ein schneller, nativer Desktop-Arbeitsbereich mit Ghostty-Terminals, SSH-geroutetem Browser, automatischer tmux/Screen-Kontinuität, SQL- und Redis-Clients, Docker, Kubernetes, VPNs pro Arbeitsbereich und optionalem KI-Agenten. Nichts auf deinen Servern zu installieren.",
+    "heroHeadline1": "Terminals, Server und Daten",
+    "heroHeadline2": "in einem nativen Fenster.",
+    "heroLede": "Ghostty-Terminals mit automatischer Wiederverbindung, SSH-gerouteter Browser, SQL- und Redis-Clients, Docker, Kubernetes, VPNs pro Arbeitsbereich und ein optionaler KI-Agent — nativ gebaut, ohne etwas auf deinen Servern zu installieren.",
+    "seeAllPanels": "Alle 10 Panels ansehen",
+    "availOpenSource": "Open Source (AGPL-3.0)",
+    "availEarlyAlpha": "Frühe Alpha",
+    "availMacos": "macOS",
+    "availAppleSilicon": " (Apple silicon)",
+    "availAndLinux": " & Linux",
+    "availNoElectron": "Kein Electron",
+    "whyTitle": "Eine App statt sechs Tools und einem wackeligen VPN.",
+    "whyLede": "Auf Remote-Servern zu arbeiten heißt meist, Terminal, manuelle Portweiterleitungen, Datenbank-GUI, SFTP-Client, Cluster-Dashboard und systemweites VPN zusammenzukleben. Asura verdrahtet alles von Anfang an.",
+    "advantages": [
+      {
+        "title": "Jedes Tool funktioniert über reines SSH",
+        "text": "Jedes Panel in Asura hat eine Host-Auswahl. Schalte Terminal, Browser, Datenbank, Docker, Dateien oder Prozessmonitor von Lokal auf eine SSH-Verbindung um — alles läuft über diese Sitzung. Auf deinen Servern muss nichts installiert werden."
+      },
+      {
+        "title": "Remote-localhost öffnen ohne ssh -L",
+        "text": "Wenn ein Dev-Server oder internes Dashboard auf einer Remote-Maschine auf localhost:3000 lauscht, wähle diesen SSH-Host in Asuras eingebautem Chromium-Panel und gib die Adresse ein. Datenverkehr und DNS werden auf dem Server aufgelöst."
+      },
+      {
+        "title": "Sitzungen überstehen Ruhezustand, WLAN-Ausfälle und Neustarts",
+        "text": "Remote-Terminals laufen in verwalteten tmux- oder GNU Screen-Sitzungen, die bereits auf dem Server vorhanden sind. Deckel zu, Netzwerk wechseln oder Asura neu starten — deine Jobs laufen weiter und verbinden sich samt Scrollback automatisch wieder."
+      },
+      {
+        "title": "Eigene VPNs und VMs pro Arbeitsbereich",
+        "text": "Nutze in einem Arbeitsbereich WireGuard und gleichzeitig in einem anderen Tailscale oder Cisco AnyConnect — ohne die Routing-Tabelle deines Laptops anzufassen. Außerdem kannst du einen Arbeitsbereich in seiner eigenen persistenten Linux-VM ausführen."
+      }
+    ],
+    "engineeringStrip": "Nativ entwickelt mit **.NET 10**, **Avalonia**, **libghostty-vt** und **Chromium** — kein Electron, kein Node.js-Sidecar, keine Telemetrie, [verschlüsselter lokaler Speicher](security), **AGPL-3.0-only**.",
+    "panelsTitle": "Zehn native Tools. Eine Host-Auswahl.",
+    "panelsLede": "Docke, teile und speichere jede Anordnung als Bildschirm, den du mit einem Klick wieder öffnest. Richte jedes Panel auf deinen lokalen Rechner oder einen SSH-Server.",
+    "panelsMore": "Voller Stack & Plattformsupport",
+    "continuityTitle": "Deckel zu.",
+    "continuityEmphasis": "Der Build läuft weiter.",
+    "continuityLede": "Remote-Terminals bleiben in `tmux` oder GNU Screen auf deinem Server am Leben — verliere das WLAN, wechsle das Netz oder starte Asura neu und mach mit vollständigem Scrollback genau dort weiter, wo du aufgehört hast.",
+    "continuityPoints": [
+      {
+        "lead": "Automatische SSH-Wiederverbindungen:",
+        "body": "Verwaltete `asura-*`-Sitzungen bleiben von deinen anderen tmux- oder Screen-Sitzungen getrennt und fallen sauber auf reines SSH zurück, wenn weder tmux noch Screen vorhanden ist."
+      },
+      {
+        "lead": "Gespeicherte Bildschirme & Sitzungswiederherstellung:",
+        "body": "Öffne ein komplettes Layout aus Terminal, Browser, SQL und Logs mit einem Klick erneut. Geschlossene Tabs lassen sich wiederherstellen und die Absturzwiederherstellung bringt deinen Arbeitsbereich zurück."
+      }
+    ],
+    "continuityMore": "SSH- & Kontinuitätsbeispiele ansehen",
+    "networkingTitle": "Zwei VPNs. Ein Laptop.",
+    "networkingEmphasis": "Keine Konflikte.",
+    "networkingLede": "Halte Arbeit, Privat, Staging und Kundenumgebungen gleichzeitig offen — jede mit eigenen Tabs, verschlüsselten Browser-Cookies und eigener Userspace-Netzwerkroute.",
+    "networkingPoints": [
+      {
+        "lead": "VPNs pro Arbeitsbereich:",
+        "body": "Weise jedem Arbeitsbereich WireGuard, OpenVPN, Cisco AnyConnect, einen Tailscale-Exit-Node oder einen SOCKS5/HTTP-Proxy zu. Deine Host-Routing-Tabelle und andere Apps bleiben unberührt."
+      },
+      {
+        "lead": "Eingebauter Kill-Switch:",
+        "body": "Bricht ein Tunnel ab, stoppt der geroutete Datenverkehr des Arbeitsbereichs, statt still auf deine direkte Verbindung zurückzufallen."
+      },
+      {
+        "lead": "Optionale Linux-VM-Isolation:",
+        "body": "Führe einen Arbeitsbereich unter macOS in seiner eigenen persistenten Linux-VM aus. Nur die Host-Ordner, die du einbindest, sind darin sichtbar."
+      }
+    ],
+    "networkingMore": "Multi-Kunden-VPN- & VM-Beispiele ansehen",
+    "isolationTabsAria": "Arbeitsbereich-Isolationsmodi",
+    "isolationTabNetwork": "VPNs pro Arbeitsbereich",
+    "isolationTabVm": "Isolierte Linux-VM",
+    "isolationShots": {
+      "network": {
+        "alt": "Netzwerkeinstellungen für den Arbeitsbereich Field mit ausgewähltem Corporate AnyConnect, aktiviertem Kill-Switch und einer reinen Arbeitsbereichs-VPN-Route",
+        "caption": "Field nutzt Corporate AnyConnect. Bricht der Tunnel ab, blockiert der Kill-Switch den gerouteten Datenverkehr in diesem Arbeitsbereich."
+      },
+      "vm": {
+        "alt": "Asura-Arbeitsbereichseditor mit aktiviertem Schalter Arbeitsbereich isolieren, ubuntu:24.04-Image und explizit eingebundenen Host-Ordnern",
+        "caption": "Ein isolierter Arbeitsbereich erhält seinen eigenen Kernel, ein eigenes Dateisystem und einen eigenen Netzwerk-Namespace."
+      }
+    },
+    "agentTitle": "Ein Agent in deinen Tools.",
+    "agentEmphasis": "Nie hinter deinem Rücken.",
+    "agentLede": "Anders als Editor-Seitenleisten, die nur lokale Dateien sehen, arbeitet Asuras In-Process-Agent direkt in den Terminals, SSH-gerouteten Browsern, Datenbanken und Clustern, die du bereits offen hast — unter strengen Berechtigungsschranken.",
+    "agentShotAlt": "Asura-Kubernetes-Panel neben dem KI-Agenten, der eine Skalierung des Deployments von 2 auf 3 Replikas vorschlägt, mit den Schaltflächen Ablehnen und Einmalig genehmigen",
+    "agentShotCaption": "Echte Genehmigungskarte im Modus Fragen: Genaues Ziel und Diff warten auf deinen Klick, und Geheimnisse bleiben vor dem Modell standardmäßig verborgen.",
+    "agentRows": [
+      {
+        "title": "Null Fußabdruck auf Remote-Servern",
+        "body": "Der Agent läuft lokal in Asura und arbeitet über reines SSH. Er sendet echte Tastendrücke — kommt also mit interaktiven Eingabeaufforderungen, `vim` und TUIs zurecht — und prüft private Webseiten über deinen SSH-gerouteten Browser."
+      },
+      {
+        "title": "Fragen vor jeder Zustandsänderung",
+        "body": "Befehle, Dateibearbeitungen, SQL-Schreibvorgänge und Kubernetes-Änderungen warten im Modus Fragen auf deine Genehmigung. Kubernetes- und Desktop-Aktionen sind standardmäßig deaktiviert. Drücke eine beliebige Taste im Terminal, um die Eingabekontrolle sofort zurückzunehmen."
+      },
+      {
+        "title": "Deine Schlüssel, dein Modell — oder aus",
+        "body": "Der Agent nutzt Sitzungs-Handles, um mit deinen gespeicherten Verbindungen zu arbeiten. Nutze Anthropic, OpenAI, Ollama, OpenRouter oder GitHub Copilot, binde externe Agenten über lokales MCP ein oder lass KI komplett ausgeschaltet."
+      }
+    ],
+    "agentMore": "So funktionieren Berechtigungen, Geheimnisse und MCP",
+    "securityTitle": "Sicherheit über",
+    "securityEmphasis": "den SSH-Tunnel hinaus.",
+    "securityLede": "SSH verschlüsselt den Datenverkehr zu deinem Server. Asura schützt zusätzlich alles, was auf deinem Laptop bleibt.",
+    "securityPoints": [
+      {
+        "lead": "Verschlüsselung im Ruhezustand.",
+        "body": "Neue Profile verschlüsseln Verbindungseinstellungen, zwischengespeicherte Dateivorschauen und gespeicherte Browser-Sitzungen standardmäßig."
+      },
+      {
+        "lead": "Zugangsdaten im Tresor.",
+        "body": "Asura hält Passwörter und Schlüssel aus Verbindungseinstellungen heraus und protokolliert den Zugriff auf jedes gespeicherte Geheimnis."
+      },
+      {
+        "lead": "Sperren, wenn du weggehst.",
+        "body": "Lege eine Start-PIN zum Schutz der Verschlüsselungsschlüssel fest und bestimme, nach wie viel Leerlaufzeit Asura sperrt."
+      }
+    ],
+    "securityMore": "Wie Asura deine Daten schützt",
+    "securityShotAlt": "Asura-Einstellungen für Sicherheit & Geheimnisse mit aktivierter App-Verschlüsselung und einer Leerlauf-Sperre von fünf Minuten",
+    "securityShotCaption": "Der Sitzungsverlauf ist standardmäßig aus. Aktiviere ihn, um Namen und Pfade zu merken. Befehle, Terminalausgaben und Zugangsdaten bleiben aus diesem Verlauf draußen.",
+    "faqTitle": "Häufige Fragen",
+    "faqs": [
+      {
+        "q": "Muss ich etwas auf meinen Servern installieren?",
+        "a": "Nein. Alles Entfernte läuft über Standard-SSH und SFTP. Die Sitzungskontinuität nutzt das bereits auf dem Server vorhandene tmux oder GNU Screen, Prozess- und Ressourcenmonitore lesen über normale SSH-Befehle, und der Agent steuert ein normales PTY. Kein Daemon, kein Sidecar, keine zusätzlichen offenen Ports."
+      },
+      {
+        "q": "Wie funktioniert die Sitzungskontinuität, wenn mein WLAN abbricht?",
+        "a": "Wenn Kontinuität für einen Host aktiviert ist, hängt Asura Remote-Shells an verwaltete asura-*-Sitzungen in tmux oder GNU Screen auf dem Server an. Wenn dein Laptop in den Ruhezustand geht, das Netz wechselt oder neu startet, läuft der Remote-Prozess weiter und verbindet sich samt Scrollback wieder. Ist weder tmux noch Screen verfügbar, fällt Asura sauber auf eine normale SSH-Sitzung zurück."
+      },
+      {
+        "q": "Warum Asura statt Ghostty + Chrome + TablePlus + Lens + Claude Code?",
+        "a": "Du musst deine Umgebung nicht jedes Mal neu zusammenbauen, wenn du dich mit einem Server verbindest oder den Kunden wechselst. Eine einzige SSH-Verbindung speist Terminal, privaten Browser, Datenbank-Client, Dateien und Prozessmonitor gemeinsam; gespeicherte Bildschirme öffnen das gesamte Setup mit einem Klick neu; und VPNs pro Arbeitsbereich halten Kundennetze und Cookies vollständig getrennt."
+      },
+      {
+        "q": "Kann ich Asura ohne KI verwenden?",
+        "a": "Ja. Jedes Panel — Terminals, SSH-gerouteter Browser, 11 Datenbank-Engines, Redis, Docker, Kubernetes, Git, Dateien, Monitoring, Sitzungskontinuität und VPNs pro Arbeitsbereich — funktioniert vollständig ohne konfigurierten KI-Anbieter."
+      },
+      {
+        "q": "Welche Plattformen werden derzeit unterstützt?",
+        "a": "Asura befindet sich in einer frühen Alpha mit signierten, notarisierten Builds für {shipped} sowie unsignierten Builds (.deb, .rpm, AppImage, .tar.gz) für {linux}. Das Docker-Panel unter Linux ist schreibgeschützt, und das Git-Panel sowie isolierte Arbeitsbereiche sind derzeit unter macOS verfügbar. {upcoming}."
+      }
+    ]
+  },
+  "workspace": {
+    "metaTitle": "Arbeitsbereich, Panels, Kontinuität und Isolation",
+    "metaDescription": "Entdecke Asuras 10 native Panels, automatische tmux/Screen-Sitzungskontinuität, gespeicherte Arbeitsbereichs-Layouts, VPNs pro Arbeitsbereich, persistente Linux-VM-Isolation, Verschlüsselung im Ruhezustand sowie unterstützte Datenbanken und Protokolle.",
+    "heroHeadline": "Ein Arbeitsbereich",
+    "heroEmphasis": "für jedes Projekt.",
+    "heroLede": "Speichere Panel-Layout, SSH-Sitzungen, Browser-Profil und Netzwerkroute zusammen. Öffne sie jederzeit wieder, wenn du das Projekt wechselst.",
+    "heroCta": "Alle 10 Panels entdecken",
+    "topicsAria": "Arbeitsbereich-Themen",
+    "topics": {
+      "panels": "Native Panels",
+      "continuity": "Kontinuität",
+      "isolation": "Isolation",
+      "security": "Lokale Daten",
+      "stack": "Kompatibilität"
+    },
+    "panelsTitle": "Zehn native Tools in einem Fenster.",
+    "panelsLede": "Wähle ein Panel, um es in Aktion zu sehen. Klicke auf einen Screenshot für eine genauere Betrachtung.",
+    "continuityTitle": "Deckel zu. Der Build läuft weiter.",
+    "continuityLede": "Lass Remote-Jobs weiterlaufen, wenn du das WLAN wechselst, deinen Laptop schlafen legst oder Asura neu startest.",
+    "continuityRows": [
+      {
+        "title": "Verwaltetes tmux & GNU Screen auf dem Server",
+        "body": "Aktiviere die Sitzungskontinuität für einen SSH-Host und Asura führt Remote-Terminals in verwalteten `asura-*`-Sitzungen von tmux oder Screen aus, die bereits auf dem Server vorhanden sind. Verbinde dich später neu und deine laufenden Jobs samt Scrollback sind automatisch wieder da — ganz ohne Server-Daemon, mit sauberem Fallback auf reines SSH, falls keines von beiden installiert ist."
+      },
+      {
+        "title": "Gespeicherte Bildschirme, Wiederherstellung beim Start & Absturzwiederherstellung",
+        "body": "Teile Terminals, Browser, SQL-Clients und Logs in benannte Bildschirme auf und öffne eine ganze Umgebung mit einem Klick wieder. Offene Sitzungen werden beim Start wiederhergestellt, geschlossene Tabs lassen sich wieder öffnen und die Absturzwiederherstellung holt deinen Arbeitsbereich zurück."
+      },
+      {
+        "title": "Befehlspalette & globales Schnellterminal",
+        "body": "Springe per Tastatur zu jedem Panel, SSH-Host, gespeicherten Bildschirm oder einer letzten Sitzung, oder klappe per globalem Hotkey ein Schnellterminal über deine aktuelle Arbeit (macOS und Linux X11)."
+      },
+      {
+        "title": "Getrennte verschlüsselte Browser-Profile",
+        "body": "Jeder Arbeitsbereich verwaltet eigene Cookies und Website-Daten, sodass Staging, Produktion und mehrere Kundenkonten nebeneinander angemeldet bleiben — sauber getrennt."
+      }
+    ],
+    "continuityShotAlt": "Asura-Einstellungen für Arbeitsbereiche und Bildschirme mit benannten Arbeitsbereichen und gespeicherten Multi-Panel-Layouts",
+    "continuityShotCaption": "Sitzungen beim Start wiederherstellen, farblich codierte Arbeitsbereiche und gespeicherte Multi-Panel-Bildschirme.",
+    "isolationTitle": "Welche Tools brauchen ein privates Netzwerk?",
+    "isolationLede": "Route ein einzelnes Browser-Panel über SSH, gib einem ganzen Arbeitsbereich sein eigenes VPN oder führe ihn in einer persistenten Linux-VM aus.",
+    "boundaries": [
+      {
+        "title": "SSH-Tunnel pro Panel",
+        "alt": "Eingebettetes Chromium-Browser-Panel, verbunden mit production-api über SSH beim Laden von localhost:3000",
+        "text": "Wähle im Browser-Panel eine SSH-Verbindung, um entfernte localhost-Ports oder interne Hostnamen direkt zu öffnen. Andere Panels nutzen weiter dein lokales Netzwerk."
+      },
+      {
+        "title": "VPN oder Proxy pro Arbeitsbereich",
+        "alt": "Netzwerkeinstellungen für den Arbeitsbereich Field mit ausgewähltem Corporate AnyConnect, aktiviertem Kill-Switch und einer reinen Arbeitsbereichs-VPN-Route",
+        "text": "Weise einem Arbeitsbereich WireGuard, OpenVPN, Cisco AnyConnect, Tailscale oder einen Proxy zu. Der Verkehr läuft im Userspace ohne Änderung deiner Host-Routing-Tabelle, abgesichert durch einen Kill-Switch."
+      },
+      {
+        "title": "Isolierte persistente Linux-VM",
+        "alt": "Arbeitsbereichseditor mit aktiviertem Arbeitsbereich isolieren, ubuntu:24.04 und eingebundenen Host-Ordnern",
+        "text": "Führe den Arbeitsbereich unter macOS in einer eigenen persistenten Linux-VM aus. Wähle ein bootfähiges OCI-Image wie ubuntu:24.04 und binde nur die Ordner ein, die dieses Projekt braucht."
+      }
+    ],
+    "securityTitle": "Wie werden Arbeitsbereichsdaten gespeichert?",
+    "securityBody": "Neue Profile verschlüsseln Einstellungen, zwischengespeicherte Vorschauen und gespeicherte Browser-Sitzungen standardmäßig. Gespeicherte Zugangsdaten liegen in deinem Tresor. Außerdem kannst du eine Start-PIN festlegen und wählen, nach welcher Leerlaufzeit Asura sperrt.",
+    "securityMore": "Wie Asura deine Daten schützt",
+    "stackTitle": "Unterstützte Tools und Plattformen.",
+    "stackDatabasesTitle": "Datenbanken & Caches",
+    "stackDatabasesBody": "{databases} — plus ein eigener Redis-Browser mit Schlüsselsuche, TTL-Inspektion und Pub/Sub.",
+    "stackFilesTitle": "Dateiprotokolle",
+    "stackFilesBody": "Durchsuche, prüfe in der Vorschau und stelle Hintergrundübertragungen für {fileProviders} in die Warteschlange.",
+    "stackNetworkTitle": "Netzwerkrouten",
+    "stackNetworkBody": "Eingebaute Userspace-Engines für {networkRoutes}.",
+    "stackPlatformsTitle": "Desktop-Plattformen",
+    "stackMacos": "**macOS:** {shipped} (signiert und notarisiert, Updates in der App).",
+    "stackLinux": "**Linux:** {linux} (unsignierte frühe Alpha; das Docker-Panel ist derzeit schreibgeschützt, und das Git-Panel sowie isolierte Arbeitsbereiche gibt es aktuell nur unter macOS).",
+    "stackWindows": "**Windows:** {upcoming}.",
+    "stackDownloadMore": "Für deine Plattform herunterladen"
+  },
+  "security": {
+    "metaTitle": "Sicherheit und Datenschutz im Arbeitsbereich",
+    "metaDescription": "Erfahre, wie Asura lokale Daten verschlüsselt, SSH-Zugangsdaten verwaltet, Kundennetze trennt und steuert, was KI-Agenten sehen und an ein Modell senden dürfen.",
+    "heroHeadline": "Wie Asura deinen",
+    "heroEmphasis": "Arbeitsbereich schützt.",
+    "heroLede": "Speichere Zugangsdaten in deinem lokalen Tresor, trenne Kundennetze und bestimme selbst, was ein KI-Agent sehen und tun darf.",
+    "heroCta": "Verschlüsselungscode prüfen",
+    "topicsAria": "Sicherheitsthemen",
+    "topics": {
+      "device": "Lokale Daten",
+      "credentials": "Zugangsdaten",
+      "isolation": "Kundentrennung",
+      "vpn": "VPN-Kill-Switch",
+      "agent": "KI-Zugriff",
+      "data": "Ausgehende Daten"
+    },
+    "deviceTitle": "Was passiert, wenn ich meinen Laptop verliere?",
+    "deviceP1": "Neue Asura-Profile verschlüsseln Verbindungseinstellungen und zwischengespeicherte Dateivorschauen standardmäßig mit jeweils einem eigenen Zufallsschlüssel. Beim Beenden verschlüsselt Asura gespeicherte Browser-Sitzungen samt Cookies, Website-Daten und Browserverlauf.",
+    "deviceP2": "Wenn du deinen Platz bei geöffnetem Asura verlässt, hält eine Leerlauf-Sperre Unbefugte von deinen Sitzungen fern. Lege unter **Einstellungen → Sicherheit & Geheimnisse** eine Start-PIN und ein Zeitlimit fest.",
+    "deviceShotAlt": "Einstellungen für Sicherheit & Geheimnisse mit aktivierter Verschlüsselung, einer Leerlauf-Sperre von fünf Minuten und Optionen zur Aufbewahrung des Sitzungsverlaufs",
+    "deviceShotCaption": "Der Sitzungsverlauf ist standardmäßig aus. Dieses Beispiel bewahrt bis zu 100 Einträge für 30 Tage auf. Der Verlauf speichert Namen und Pfade, aber keine Befehle, Ausgaben oder Zugangsdaten.",
+    "pinSummary": "Wie schützt die PIN meine Schlüssel?",
+    "pinP1": "Mit dem System-Tresor kombiniert Asura deine PIN mit einem Geheimnis aus dem Tresor und führt 600.000 Runden PBKDF2 aus, um den Schlüssel abzuleiten, der deine Verschlüsselungsschlüssel schützt. Wiederholte Fehlversuche lösen längere Wartezeiten aus, die auch einen Neustart überdauern.",
+    "pinP2": "Sind die Schlüssel beim Start versiegelt, brauchst du zum Öffnen die PIN. Auf unterstützten Macs kann Touch ID die App nach einer Leerlauf-Sperre entsperren.",
+    "pinLink": "Startschutz prüfen",
+    "clipboardSummary": "Können Terminalprogramme meine Zwischenablage ändern?",
+    "clipboardP1": "Terminalprofile bieten getrennte Kontrollen für das Lesen und Schreiben der Zwischenablage. Stelle Schreibvorgänge in die Zwischenablage auf Fragen, um die Anfrage eines Programms zu prüfen, bevor es deine Zwischenablage überschreibt.",
+    "clipboardP2": "Beim Einfügen ersetzt Asura Steuerzeichen wie Escape durch Leerzeichen. Zeilenumbrüche bleiben erhalten — prüfe mehrzeilige Befehle also vor dem Einfügen.",
+    "credentialsTitle": "Wo werden meine Zugangsdaten gespeichert?",
+    "credentialsP1": "Asura speichert SSH-Passphrasen, Datenbankpasswörter, VPN-Zugangsdaten und API-Schlüssel in macOS Keychain oder Linux Secret Service. Ist der Systemspeicher nicht verfügbar, kann ein neues Profil einen durch eine Passphrase geschützten, verschlüsselten lokalen Tresor nutzen.",
+    "credentialsFlowTitle": "Wie ein gespeichertes Passwort OpenSSH erreicht",
+    "credentialsFlow": [
+      {
+        "title": "Verbindung",
+        "body": "Das Profil enthält lediglich einen Verweis auf das gespeicherte Passwort."
+      },
+      {
+        "title": "Einmal-Ticket",
+        "body": "Ein Ticket für diese Verbindung läuft nach 30 Sekunden ab."
+      },
+      {
+        "title": "Tresor",
+        "body": "Asura prüft das Ticket, bevor das Passwort abgerufen wird."
+      },
+      {
+        "title": "OpenSSH",
+        "body": "Ein Helfer beantwortet die Abfrage, ohne das Passwort über die Kommandozeile zu übergeben."
+      }
+    ],
+    "credentialsP2": "Asura protokolliert Tresorzugriffe in einem lokalen Audit-Log. Das Log verwendet ein Pseudonym für die Zugangsdaten und speichert niemals ihren Wert.",
+    "credentialsP3": "**SSH-Host-Schlüssel.** Asura bittet dich, neue Host-Schlüssel zu prüfen, und pinnt den vertrauenswürdigen Schlüssel. Ändert sich ein Schlüssel, prüfe den Fingerabdruck beim Serverbetreiber, bevor du ihn akzeptierst.",
+    "credentialsLink": "Design des Credential-Brokers lesen",
+    "isolationTitle": "Wie halte ich zwei Kunden getrennt?",
+    "isolationP1": "Gib jedem Kunden einen eigenen Arbeitsbereich mit eigenem Browser-Profil und eigener Netzwerkroute. So bleibst du in zwei Dashboards unter derselben Adresse mit unterschiedlichen Cookies angemeldet — selbst wenn beide Kunden denselben privaten IP-Bereich nutzen. Für einen einmaligen Login wird ein privates Browser-Profil beim Schließen seines Panels verworfen.",
+    "isolationP2": "Für Projekte, die ein eigenes Dateisystem und einen eigenen Kernel benötigen, führe den Arbeitsbereich unter macOS in einer persistenten Linux-VM aus. Wähle aus, welche Host-Ordner eingebunden werden. Ein eingebundener Ordner wird mit dem Gast geteilt — binde also nur ein, was das Projekt braucht.",
+    "isolationShotAlt": "Arbeitsbereichseditor mit aktivierter Linux-Isolation, OCI-Image-Auswahl und eingebundenen Host-Ordnern",
+    "isolationLink": "Kunden-Arbeitsbereich-Setups ansehen",
+    "vpnTitle": "Was passiert, wenn mein VPN abbricht?",
+    "vpnP1": "Bei aktiviertem Kill-Switch blockiert Asura Datenverkehr über die Route des Arbeitsbereichs, bis die Verbindung wieder steht. Andere Arbeitsbereiche nutzen weiter ihre eigenen Routen.",
+    "vpnRegularTerm": "Normaler Arbeitsbereich",
+    "vpnRegularDesc": "Der Kill-Switch deckt gerouteten Datenverkehr ab. Ein Programm, das Proxy-Einstellungen ignoriert, kann weiterhin über das Netzwerk deines Computers verbinden.",
+    "vpnIsolatedTerm": "Isolierter Arbeitsbereich",
+    "vpnIsolatedDesc": "Die VM setzt den Kill-Switch an der Netzwerkgrenze durch. Nutze das, wenn jeder Prozess im Gast sofort keinen Verkehr mehr senden darf, sobald der Tunnel ausfällt.",
+    "vpnLink": "Isolationsdesign lesen",
+    "agentTitle": "Was darf ein KI-Agent sehen und tun?",
+    "agentP1": "KI ist optional. Wenn du sie aktivierst, legst du Berechtigungen für jede Fähigkeit im Arbeitsbereich fest. Im Modus Fragen prüfst du die vorgeschlagene Aktion samt Ziel, bevor du sie einmalig genehmigst oder ablehnst. Ein Tastendruck im Terminal holt dir sofort die Kontrolle zurück.",
+    "agentShotAlt": "KI-Agent fragt nach Genehmigung zum Öffnen von fleet.example.dev im Browser, mit den Schaltflächen Ablehnen und Einmalig genehmigen",
+    "agentShotCaption": "Das Genehmigen dieser Anfrage erlaubt genau eine Navigation zur angezeigten Adresse.",
+    "agentP2": "Asura gibt dem Agenten ein Handle auf eine Sitzung, ohne das gespeicherte Passwort preiszugeben. Erkannte Geheimnisse, die in den Chat eingefügt werden, schwärzt Asura standardmäßig. Prüfe geteilte Terminalausgaben separat, da Befehle sensible Werte ausgeben können.",
+    "agentPermissionsLink": "Berechtigungsmodi vergleichen",
+    "agentThreatModelLink": "Bedrohungsmodell des Agenten lesen",
+    "dataTitle": "Was verlässt meinen Rechner?",
+    "dataLede": "Asura benötigt kein Cloud-Konto und sendet keine Nutzungstelemetrie.",
+    "dataItems": [
+      {
+        "term": "Server und Dienste",
+        "desc": "Befehle, Abfragen und Dateiübertragungen gehen an die von dir gewählten Hosts über die für jedes Panel konfigurierte Verbindung und Netzwerkroute."
+      },
+      {
+        "term": "KI-Anbieter",
+        "desc": "Nachrichten und geteilter Kontext — einschließlich Terminalausgaben und untersuchter Seiten — gehen an deinen konfigurierten Modellanbieter. Wähle ein lokal gehostetes Modell, damit die Inferenz auf deinem Rechner bleibt."
+      },
+      {
+        "term": "Externe Tools",
+        "desc": "Asuras lokaler MCP-Server ist standardmäßig aus. Wenn du ihn aktivierst, können verbundene Clients Tools im Rahmen deiner Arbeitsbereichsberechtigungen anfordern und deren Ergebnisse erhalten. Jeder Client bestimmt selbst, was er weitersendet."
+      },
+      {
+        "term": "Update-Prüfungen",
+        "desc": "Builds mit In-App-Updates fragen auf GitHub nach neuen Releases. [Update-Code prüfen](updateCode)."
+      }
+    ],
+    "finishTitle": "Asura ausprobieren",
+    "finishCta": "Für macOS oder Linux herunterladen"
+  },
+  "ai": {
+    "metaTitle": "KI-Agent, Berechtigungen und Datenschutz",
+    "metaDescription": "Erfahre, wie Asuras optionaler In-Process-KI-Agent in deinen Terminals, dem SSH-gerouteten Browser, Datenbanken und Kubernetes-Clustern mit expliziten Genehmigungen, sofortiger Tastaturübernahme und Tresoren für Zugangsdaten arbeitet.",
+    "heroHeadline": "KI in deinen Tools,",
+    "heroEmphasis": "zu deinen Bedingungen.",
+    "heroLede": "Lass einen optionalen Agenten in deinen Terminals, Browsern, Datenbanken und Clustern mitarbeiten. Wähle deinen eigenen Anbieter oder nutze ein lokales Modell mit Ollama.",
+    "heroCta": "Berechtigungen vergleichen",
+    "topicsAria": "KI-Themen",
+    "topics": {
+      "agent": "Agentensteuerung",
+      "permissions": "Berechtigungen",
+      "data": "Datenweitergabe"
+    },
+    "agentTitle": "Wie arbeitet der Agent?",
+    "agentLede": "Der Agent läuft lokal in Asura und arbeitet in den Sitzungen, die du bereits offen hast. Auf deinen Servern musst du nichts installieren.",
+    "agentShotAlt": "Asura bittet um explizite Genehmigung zum Skalieren von deployment/api von 2 auf 3 Replikas, mit den Schaltflächen Ablehnen und Einmalig genehmigen sowie aktiver Schwärzung von Rohgeheimnissen",
+    "agentShotCaption": "Genehmigung im Modus Fragen für eine Kubernetes-Änderung: Genaues Cluster, Namespace und Diff werden vorab angezeigt, mit aktiver Schwärzung von Geheimnissen unten rechts.",
+    "agentRows": [
+      {
+        "title": "Steuert echte Terminals & SSH-geroutete Browser",
+        "body": "Sendet echte Tastendrücke über deine bestehende SSH-Sitzung — kommt also mit interaktiven Eingabeaufforderungen, `vim` und TUIs zurecht — und untersucht SSH-getunnelte Webseiten über semantische Accessibility-Snapshots statt geratener Koordinaten."
+      },
+      {
+        "title": "Typisierte Genehmigungen mit exaktem Ziel",
+        "body": "Im Modus Fragen zeigt jede zustandsändernde Aktion die exakte Ressource, den Befehl oder das Vorschau-Diff. Mit einem Klick einmalig genehmigen oder ablehnen."
+      },
+      {
+        "title": "Sofortige Tastaturübernahme",
+        "body": "Drücke eine beliebige Taste in einem Terminal, das der Agent gerade steuert, und seine Eingabefreigabe wird sofort entzogen. Du musst nie mit dem Agenten um die Kontrolle über eine Shell kämpfen."
+      },
+      {
+        "title": "Gespeicherte Zugangsdaten bleiben im Tresor",
+        "body": "Der Agent nutzt Sitzungs-Handles für gespeicherte Verbindungen. Asura holt Zugangsdaten erst beim Verbinden aus dem Tresor und schwärzt erkannte Geheimnisse, die in den Chat eingefügt werden, standardmäßig."
+      }
+    ],
+    "permissionsTitle": "Was darf der Agent selbstständig tun?",
+    "permissionsLede": "Lege für jede Fähigkeit in jedem Arbeitsbereich eine Berechtigungsstufe fest.",
+    "permissions": [
+      {
+        "level": "Aus",
+        "badge": "Deaktiviert",
+        "text": "Die Fähigkeit steht dem Agenten überhaupt nicht zur Verfügung. Kubernetes und Desktop-App-Automatisierung stehen standardmäßig auf Aus."
+      },
+      {
+        "level": "Fragen",
+        "badge": "Standard für Änderungen",
+        "text": "Jeder vorgeschlagene Befehl, jede Dateibearbeitung, jeder SQL-Schreibvorgang und jede Cluster-Änderung pausiert und zeigt das genaue Ziel, bis du auf Einmalig genehmigen oder Ablehnen klickst."
+      },
+      {
+        "level": "Automatisch",
+        "badge": "Routine & nur lesend",
+        "text": "Erlaubt geeignete Abfragen und Routineaktionen ohne jedes Mal nachzufragen. Klicks und Tastendrücke in anderen Desktop-Apps erfordern weiterhin eine Genehmigung."
+      },
+      {
+        "level": "Vollzugriff",
+        "badge": "Zeitlich begrenzt",
+        "text": "Gewährt explizit größere Autonomie für ein festes, von dir gewähltes Zeitfenster innerhalb des aktuellen Arbeitsbereichs."
+      }
+    ],
+    "dataTitle": "Wohin gehen deine Daten?",
+    "dataLede": "Du entscheidest, welches Modell oder externe Tool Arbeitsbereichskontext sieht. Asura betreibt keinen gehosteten KI-Proxy und sendet keine Nutzungstelemetrie.",
+    "dataLocalTitle": "Bleibt auf deinem Computer",
+    "dataLocalBody": "Der Agent läuft in der Desktop-App. Asura speichert gesicherte Zugangsdaten in [deinem Zugangsdaten-Tresor](credentials). Geheimnisse, die im Terminal ausgegeben werden, können dennoch in Ausgaben erscheinen, die du mit einem Modell teilst.",
+    "dataModelTitle": "Wird nur an das Modell deiner Wahl gesendet",
+    "dataModelBody": "Nachrichten, ausgewählte Terminalausgaben und untersuchte Seiteninhalte gehen direkt von deinem Rechner an deinen konfigurierten Anbieter — oder bleiben mit Ollama zu 100 % lokal.",
+    "dataSupportedNow": "**Jetzt unterstützt:** {providers}.",
+    "dataComingSoon": "Bald verfügbar: {providersComingSoon}.",
+    "dataMcpTitle": "Externe Agenten über lokales MCP",
+    "dataMcpBody": "Du nutzt lieber Claude Code, Codex oder einen anderen MCP-Client? Aktiviere Asuras optionalen lokalen MCP-Server (standardmäßig aus). Externe Tools durchlaufen exakt dieselben Arbeitsbereichsberechtigungen, Genehmigungsabfragen und Audit-Protokolle.",
+    "dataMcpLink": "MCP-Einrichtungsanleitung lesen"
+  },
+  "start": {
+    "metaTitle": "Herunterladen und loslegen",
+    "metaDescription": "Lade Asura für macOS (Apple silicon) oder Linux (.deb, .rpm, AppImage, .tar.gz) herunter, installiere in Sekunden und teste deinen ersten SSH-gerouteten Arbeitsbereich.",
+    "heroHeadline": "Hol dir Asura für",
+    "heroEmphasis": "macOS und Linux.",
+    "heroLede": "Kostenlos und Open Source unter AGPL-3.0-only. Die frühe Alpha läuft auf Apple silicon und Linux. Windows ist in Arbeit.",
+    "heroCta": "Installationsanleitung",
+    "installTitle": "In einer Minute einsatzbereit.",
+    "installLede": "Unter macOS entpacken und Asura in Programme ziehen (signiert und notarisiert, mit Updates in der App). Unter Linux kopiere den Paketbefehl unten.",
+    "installMore": "Vollständige Linux- & Sandbox-Hinweise",
+    "installTabsAria": "Linux-Paketformat",
+    "installTabs": {
+      "deb": {
+        "label": "Debian / Ubuntu (.deb)",
+        "note": "Installiert nach /opt/asura, legt asura in den PATH und richtet den Sandbox-Helfer von Chromium ein. Auf ARM linux-x64 durch linux-arm64 ersetzen."
+      },
+      "rpm": {
+        "label": "Fedora / RHEL (.rpm)",
+        "note": "Installiert nach /opt/asura, legt asura in den PATH und konfiguriert benötigte Bibliotheken. Auf ARM linux-x64 durch linux-arm64 ersetzen."
+      },
+      "appimage": {
+        "label": "AppImage (Updates in der App)",
+        "note": "Aktualisiert sich direkt vor Ort. Benötigt FUSE (fuse3) und einen entsperrten Desktop-Schlüsselbund. Auf ARM Asura-aarch64.AppImage verwenden."
+      }
+    },
+    "firstSessionTitle": "Teste Remote-localhost über SSH.",
+    "firstSessionLede": "Der schnellste Weg zu erleben, warum sich Asura anders anfühlt — ganz ohne KI-API-Schlüssel.",
+    "firstSessionSteps": [
+      {
+        "title": "01   SSH-Terminal verbinden",
+        "body": "Erstelle eine neue SSH-Verbindung mit deinem vorhandenen Schlüssel, SSH-Agenten oder Passwort und öffne ein Terminal-Panel auf diesem Host."
+      },
+      {
+        "title": "02   Browser-Panel auf denselben Host richten",
+        "body": "Teile ein Browser-Panel neben das Terminal, schalte seine Host-Auswahl von `Lokal` auf deine SSH-Verbindung um und öffne einen Dienst, der auf dem Remote-Server lauscht (zum Beispiel `http://localhost:3000`)."
+      },
+      {
+        "title": "03   Layout als Bildschirm speichern",
+        "body": "Füge ein Datenbank-, Docker- oder Prozesse-Panel für denselben Host hinzu und speichere den Bildschirm, damit die gesamte Umgebung beim nächsten Mal mit einem Klick wieder aufgeht."
+      }
+    ],
+    "firstSessionMore": "Alle Panels & Arbeitsbereichsfunktionen entdecken",
+    "faqTitle": "FAQ zu Installation & Plattformen",
+    "faqs": [
+      {
+        "q": "Mein SSH-Terminal verbindet sich, aber das Browser-Panel erreicht localhost auf dem Server nicht.",
+        "a": "Prüfe, ob die Host-Auswahl des Browser-Panels auf deiner SSH-Verbindung steht (nicht Lokal), ob dein Dienst auf diesem Port lauscht und ob der SSH-Server TCP-Weiterleitung erlaubt (AllowTcpForwarding yes)."
+      },
+      {
+        "q": "Welches Linux-Paket sollte ich wählen?",
+        "a": "Nutze .deb unter Debian/Ubuntu und .rpm unter Fedora/RHEL — beide konfigurieren den Sandbox-Helfer von Chromium automatisch (erforderlich ab Ubuntu 24.04, wo unprivilegierte User-Namespaces eingeschränkt sind). Nutze das AppImage für Updates in der App oder das .tar.gz-Archiv für andere Distributionen."
+      },
+      {
+        "q": "Welche Plattformunterschiede gibt es derzeit zwischen macOS und Linux?",
+        "a": "Asura für {shipped} enthält das Git-Panel, isolierte Arbeitsbereiche, signierte Builds und Updates in der App. Frühe Builds für {linux} sind unsigniert und enthalten ein schreibgeschütztes Docker-Panel. {upcoming}."
+      },
+      {
+        "q": "Kann ich Asura rein lokal ohne Remote-Server oder KI nutzen?",
+        "a": "Ja. Öffne lokale Ghostty-Terminals, richte den Browser auf deinen lokalen Dev-Server, arbeite mit lokalen SQLite-, PostgreSQL- und Docker-Instanzen und speichere Multi-Panel-Layouts — ganz ohne konfigurierte KI."
+      }
+    ],
+    "onwardBuild": "Aus dem Quellcode auf GitHub bauen",
+    "onwardAi": "Lesen, wie KI & Berechtigungen funktionieren →"
+  },
+  "useCasePage": {
+    "exploreAllPanels": "Alle 10 Panels entdecken",
+    "overviewTopic": "Übersicht",
+    "tableBefore": "Vorher",
+    "tableAfter": "Mit Asura",
+    "faqTitle": "{label} – FAQ"
+  },
+  "useCases": {
+    "remote-servers": {
+      "label": "SSH & Remote-Server",
+      "audience": "Backend- & Systemingenieure",
+      "summary": "Öffne Remote-localhost im Browser-Panel, durchsuche Dateien über SFTP, beobachte Prozesse und lass Builds über WLAN-Ausfälle hinweg weiterlaufen — ohne etwas auf dem Server zu installieren.",
+      "pageTitle": "Asura für SSH & entfernte Linux-Server",
+      "description": "Verwalte entfernte Linux-Server in einem nativen Desktop-Fenster: Ghostty-SSH-Terminals, SSH-gerouteter Browser für Remote-localhost, SFTP-Dateien, Live-Prozessstatistiken und automatische tmux/Screen-Kontinuität ohne Server-Agenten.",
+      "hero": {
+        "headline": "Ein SSH-Host.",
+        "emphasis": "Alle deine Tools.",
+        "lede": "Öffne Remote-localhost, bearbeite Dateien, frage Datenbanken ab und beobachte Prozesse über dieselbe SSH-Verbindung. Nichts auf dem Server zu installieren.",
+        "alt": "Vier native Asura-Terminals in einem geteilten Raster, verbunden mit production-api, staging-web, local-dev und einem Docker-Container"
+      },
+      "comparisons": [
+        {
+          "before": "Jedes Mal ssh -L 3000:localhost:3000 ausführen, wenn du einen Remote-Dev-Server oder ein internes Admin-Panel brauchst.",
+          "after": "Wähle den SSH-Host in Asuras Browser-Panel und öffne localhost:3000 direkt. DNS und Verkehr werden auf dem Server aufgelöst."
+        },
+        {
+          "before": "Einen 20-minütigen Build oder ein Migrations-Log verlieren, wenn der Laptop in den Ruhezustand geht oder das WLAN abbricht.",
+          "after": "Verwaltete tmux- oder GNU Screen-Kontinuität hält Remote-Prozesse am Leben und verbindet sich mit intaktem Scrollback automatisch wieder."
+        },
+        {
+          "before": "Cyberduck für Dateien, TablePlus für SQL und eigene Skripte für CPU und Arbeitsspeicher öffnen.",
+          "after": "Schalte jedes Panel von Lokal auf deinen SSH-Host um — Dateien, Datenbanken, Prozesse und Statistiken laufen über dieselbe SSH-Verbindung."
+        }
+      ],
+      "examples": {
+        "localhost": {
+          "label": "Remote-Browser",
+          "title": "Prüfe einen privaten Dev-Server oder ein Admin-Dashboard auf einer Cloud-VM",
+          "scenario": "Dein Dienst lauscht auf 127.0.0.1:3000 auf einem internen Server ohne öffentlichen Port. Öffne ein Browser-Panel neben deinem SSH-Terminal, stelle dessen Host-Auswahl auf diese SSH-Verbindung und lade http://localhost:3000 direkt.",
+          "points": [
+            "Interne Hostnamen und private Subnetz-IPs werden auf dem Remote-Rechner aufgelöst, nicht auf deinem Laptop.",
+            "Lade die Seite neu, während direkt daneben die Zugriffslogs des Servers live mitlaufen.",
+            "Speichere die geteilte Darstellung als Bildschirm, um beim nächsten Mal beide Panels mit einem Klick wieder zu öffnen."
+          ],
+          "alt": "Eingebettetes Chromium-Browser-Panel, verbunden mit production-api über SSH beim Laden von localhost:3000"
+        },
+        "continuity": {
+          "label": "Kontinuität",
+          "title": "Klapp deinen Laptop mitten im Build zu, ohne den Remote-Job abzubrechen",
+          "scenario": "Starte ein langes Kompilieren, Backup oder eine Datenbankmigration auf einem Remote-Server, wechsle dann vom Büro-WLAN zum Tethering oder klapp den Deckel zu. Asura verpackt Remote-Shells in verwaltete asura-*-Sitzungen von tmux oder GNU Screen, die bereits auf dem Server vorhanden sind.",
+          "points": [
+            "Wenn du dich wieder verbindest oder Asura erneut öffnest, hängt sich das Terminal samt erhaltenem Scrollback wieder an die laufende Sitzung an.",
+            "Kein serverseitiger Daemon oder Agent nötig — fehlt sowohl tmux als auch Screen, fällt Asura sauber auf reines SSH zurück.",
+            "Rufe jeden gespeicherten Host, Bildschirm oder jedes Panel sofort über die Befehlspalette oder das globale Schnellterminal auf."
+          ]
+        },
+        "processes": {
+          "label": "Prozesse",
+          "title": "Prüfe ausufernde CPU, Speicher und entfernte Konfigurationsdateien ohne Agenten",
+          "scenario": "Eine Produktions-VM wird langsam. Richte Prozesse und Statistiken auf den SSH-Host, um Live-Prozesse zu sortieren und CPU-, Speicher- und Netzwerkdiagramme zu verfolgen — und öffne im nächsten Panel Dateien über SFTP, um Logs oder Konfigurationen zu prüfen.",
+          "points": [
+            "Dateien unterstützt {fileProviders} mit eingebauten Vorschauen für Text, Bilder, PDFs, Hex und Archive.",
+            "Das Monitoring liest über gewöhnliche Befehle in deiner bestehenden SSH-Sitzung — keine Exporter-Ports zu öffnen.",
+            "Asura speichert Passwörter und SSH-Passphrasen in deinem Zugangsdaten-Tresor."
+          ],
+          "alt": "Live sortierbarer Prozessmonitor in Asura mit PID, CPU und Arbeitsspeicherverbrauch"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Installiert Asura etwas auf meinen Linux-Servern?",
+          "a": "Nein. Alles Entfernte nutzt Standard-SSH und SFTP. Die Sitzungskontinuität verwendet das bereits auf dem Host installierte tmux oder GNU Screen, und das Monitoring nutzt normale Systembefehle über SSH."
+        },
+        {
+          "q": "Was braucht der Remote-Browser auf dem SSH-Server?",
+          "a": "Nur Standard-SSH-TCP-Weiterleitung (AllowTcpForwarding yes). Du musst weder Firewall-Ports öffnen noch einen Reverse-Proxy auf der Maschine betreiben."
+        },
+        {
+          "q": "Funktioniert es mit meiner vorhandenen ~/.ssh/config und ssh-agent?",
+          "a": "Ja. Du kannst dich mit SSH-Schlüsseln, ssh-agent oder Passwörtern verbinden — inklusive Host-Key-Prüfung und im Tresor gespeicherten Zugangsdaten."
+        }
+      ]
+    },
+    "devops": {
+      "label": "DevOps & Kubernetes",
+      "audience": "SREs & Plattform-Engineers",
+      "summary": "Halte Kubernetes-Pods, Helm-Releases, Docker-Logs, SQL-Datenbanken und private Dashboards in gespeicherten Layouts zusammen — mit optionaler KI-Hilfe hinter expliziter Genehmigung.",
+      "pageTitle": "Asura für DevOps, Docker und Kubernetes",
+      "description": "Ein nativer Desktop-Arbeitsbereich für SREs und Plattform-Engineers: Kubernetes-Workloads, Pod-Logs, Helm-Verlauf, Docker-Container, Datenbanken, Redis und SSH-geroutete Dashboards in einem Fenster.",
+      "hero": {
+        "headline": "Dein Cluster",
+        "emphasis": "in einem Blick.",
+        "lede": "Halte Kubernetes-Pods, Container-Logs, Datenbankabfragen und private Dashboards zusammen. Öffne das komplette Layout wieder, wenn der nächste Alert eintrifft.",
+        "alt": "Asura-Kubernetes-Panel mit Pods über Namespaces hinweg neben gestreamten Container-Logs mit Umschalter für den vorherigen Container"
+      },
+      "comparisons": [
+        {
+          "before": "Zwischen kubectl in einem Terminal, Lens in einem anderen Fenster, Docker Desktop und einem Browser für Metriken hin- und herspringen.",
+          "after": "Prüfe Pods, Logs vorheriger Container, Helm-Revisionen, Docker-Streams und interne Web-UIs direkt nebeneinander."
+        },
+        {
+          "before": "Portweiterleitungen und Terminal-Splits bei jedem Bereitschafts-Alarm für denselben Dienst neu zusammenbauen.",
+          "after": "Speichere einmal ein Bildschirm-Layout pro Dienst und öffne deinen exakten Incident-Arbeitsbereich mit einem Klick wieder."
+        },
+        {
+          "before": "Befürchten, dass ein KI-Coding-Assistent ungefragt einen destruktiven kubectl-Befehl ausführt.",
+          "after": "Kubernetes-Aktionen starten auf Aus; im Modus Fragen zeigt jedes Skalieren, Rollback oder jede Manifeständerung das genaue Diff und wartet auf deinen Klick."
+        }
+      ],
+      "examples": {
+        "helm": {
+          "label": "Helm-Releases",
+          "title": "Verfolge ein kaputtes Deployment von CrashLoopBackOff-Logs bis zum Helm-Revisionsverlauf",
+          "scenario": "Nach einem Rollout liefert ein Dienst 502-Fehler. Öffne deinen gespeicherten Produktions-Bildschirm: Prüfe nicht bereite Pods, lies die Logs des zuvor abgestürzten Containers und vergleiche aktuelle Helm-Releases, ohne das Fenster zu verlassen.",
+          "points": [
+            "Nutzt deine vorhandenen kubeconfig-Kontexte mit Live-Workload-Updates über Namespaces hinweg.",
+            "Streame Pod-Logs, starte interaktive Container-Exec-Shells, verwalte Portweiterleitungen und prüfe oder wende Manifeste nach Review an.",
+            "Verfolge den Helm-Release-Verlauf, vergleiche Revisionen und erledige Node-Wartung im selben nativen Panel."
+          ],
+          "alt": "Asura-Kubernetes-Panel mit Helm-Releases und Revisionsverlauf neben der Cluster-Navigation"
+        },
+        "docker": {
+          "label": "Docker-Logs",
+          "title": "Prüfe lokale oder entfernte Docker-Stacks neben Live-Container-Logs",
+          "scenario": "Prüfe einen Staging-Stack auf einem Remote-Host über SSH oder auf deinem lokalen Docker-Daemon. Gruppiere Container nach Compose-Projekt, filtere gestreamte Logs, prüfe Volumes und Netzwerke oder springe in eine Container-Shell.",
+          "points": [
+            "Funktioniert sowohl mit deiner lokalen Docker-Engine als auch mit Remote-Daemons über SSH.",
+            "Streame und durchsuche Container-Logs mit Kontextzeilen, während daneben dein Datenbank- oder Redis-Panel offen bleibt.",
+            "Hinweis: Unter Linux ist das Docker-Panel derzeit schreibgeschützt; vollständige Container-Steuerung gibt es unter macOS."
+          ],
+          "alt": "Asura-Docker-Panel mit Compose-Stacks und Containern neben durchsuchbaren Live-Logs"
+        },
+        "approval": {
+          "label": "KI-Genehmigungen",
+          "title": "Lass den optionalen KI-Agenten Logs prüfen — und vor jeder Cluster-Änderung pausieren",
+          "scenario": "Bitte den Agenten, fehlerhafte Pods zu untersuchen oder eine Replika-Änderung vorzuschlagen. Er liest den Cluster-Zustand und zeigt eine typisierte Genehmigungskarte mit exaktem Cluster, Namespace und Änderung, bevor etwas ausgeführt wird.",
+          "points": [
+            "Kubernetes- und Desktop-Fähigkeiten starten standardmäßig auf Aus — aktiviere pro Arbeitsbereich nur das, was du willst.",
+            "Wähle Einmalig genehmigen oder Ablehnen für jede Änderung. Gespeicherte Zugangsdaten bleiben in deinem Tresor.",
+            "Lieber Claude Code oder Codex? Stelle Asura-Tools über den optionalen lokalen MCP-Server mit genau denselben Genehmigungen bereit."
+          ],
+          "alt": "Kubernetes-Pods-Panel neben dem Asura-KI-Agenten mit einer Genehmigungskarte zum Skalieren von deployment/api von 2 auf 3 Replikas"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Ersetzt Asura kubectl und Helm oder arbeitet es mit ihnen zusammen?",
+          "a": "Beides. Du bekommst eine schnelle native Kubernetes-Oberfläche für Workloads, Logs, Exec, Portweiterleitungen, Manifeste und Helm-Verlauf — plus Ghostty-Terminals direkt daneben, wann immer du pures kubectl willst."
+        },
+        {
+          "q": "Kann ich Remote-Hosts ohne Prometheus- oder Datadog-Agenten überwachen?",
+          "a": "Ja. Asuras Panels Prozesse und Statistiken erfassen CPU, Speicher und Netzwerk direkt über gewöhnliches SSH, und Kubernetes bindet bei Bedarf auch Cluster-Metriken ein."
+        },
+        {
+          "q": "Wird Docker sowohl unter macOS als auch unter Linux unterstützt?",
+          "a": "Ja, allerdings ist das Docker-Panel in der aktuellen frühen Linux-Alpha schreibgeschützt (Container-Inspektion und Log-Streaming). Vollständige Container-Aktionen gibt es unter macOS."
+        }
+      ]
+    },
+    "client-work": {
+      "label": "Kundennetze & VPNs",
+      "audience": "Berater & Multi-Kunden-Teams",
+      "summary": "Betreibe WireGuard, Tailscale, Cisco AnyConnect und OpenVPN gleichzeitig in getrennten Arbeitsbereichen — mit isolierten Cookies, SSH-Verbindungen und optionalen Linux-VMs.",
+      "pageTitle": "Asura für Berater und mehrere Kunden-VPNs",
+      "description": "Halte mehrere Kundenumgebungen gleichzeitig auf einem Laptop offen: Userspace-VPNs pro Arbeitsbereich mit Kill-Switch, getrennte verschlüsselte Browser-Cookies und optionale persistente Linux-VMs.",
+      "hero": {
+        "headline": "Zwei Kunden-VPNs.",
+        "emphasis": "Ein Laptop.",
+        "lede": "Gib jedem Kunden einen Arbeitsbereich mit eigener VPN-Route und eigenem Browser-Profil. Bleib in beiden Netzen angemeldet, während dein Laptop seine normale Verbindung behält.",
+        "alt": "Netzwerkeinstellungen für den Arbeitsbereich Field mit ausgewähltem Corporate AnyConnect, aktiviertem Kill-Switch und einer reinen Arbeitsbereichs-VPN-Route"
+      },
+      "comparisons": [
+        {
+          "before": "Den ganzen Tag systemweite VPN-Clients umschalten, weil zwei Kunden beide private Subnetze oder admin.internal verwenden.",
+          "after": "Nutze WireGuard in Arbeitsbereich A und Cisco AnyConnect oder Tailscale in Arbeitsbereich B gleichzeitig — dein Host-Netzwerk bleibt unberührt."
+        },
+        {
+          "before": "Sich jedes Mal bei AWS, Grafana oder Admin-Dashboards abmelden, wenn du Browser-Profile zwischen Kunden wechselst.",
+          "after": "Jeder Arbeitsbereich hat sein eigenes verschlüsseltes Chromium-Profil samt Cookies, sodass jedes Kunden-Dashboard getrennt angemeldet bleibt."
+        },
+        {
+          "before": "SDKs, CLI-Tools und Zertifikate eines Kunden direkt auf deinem Host-Betriebssystem neben denen aller anderen installieren.",
+          "after": "Gib jedem Kunden unter macOS eine persistente Linux-VM und binde nur dessen Projektordner ein."
+        }
+      ],
+      "examples": {
+        "vpn": {
+          "label": "VPN-Routing",
+          "title": "Halte zwei Kundennetze nebeneinander offen, ohne deinen Laptop zu kapern",
+          "scenario": "Kunde A verlangt WireGuard; Kunde B nutzt Cisco AnyConnect; dein eigenes Lab liegt hinter einem Tailscale-Exit-Node. Füge alle drei Routen einmal im Asura-Netzwerk hinzu und binde jeden Arbeitsbereich an seinen eigenen Tunnel.",
+          "points": [
+            "Eingebaute Userspace-Engines für {networkRoutes} — keine Kernel-Erweiterung und kein System-VPN-Profil erforderlich.",
+            "Wechsle oder pausiere die Route eines Arbeitsbereichs direkt in der Titelleiste, ohne andere Arbeitsbereiche oder Apps auf deinem Rechner zu beeinflussen.",
+            "Der eingebaute Kill-Switch stoppt den gerouteten Arbeitsbereichsverkehr bei Tunnelausfall, statt ihn über deine direkte Verbindung lecken zu lassen."
+          ],
+          "alt": "Netzwerkrouten mit Personal WireGuard als Standard und Corporate AnyConnect für den Arbeitsbereich Field"
+        },
+        "isolation": {
+          "label": "Linux-VMs",
+          "title": "Isoliere ein sensibles Kundenprojekt in seiner eigenen persistenten Linux-VM",
+          "scenario": "Ein Kunden-Repository erfordert bestimmte Linux-Toolchains oder strikte Trennung vom Host. Aktiviere unter macOS in den Arbeitsbereichseinstellungen „Arbeitsbereich isolieren“, damit Terminals, Browser-Verkehr, Dateien und Datenbanksitzungen dieses Arbeitsbereichs in einer eigenen Linux-VM laufen.",
+          "points": [
+            "Das Schließen des Arbeitsbereichs stoppt die VM. Ihre Festplatte bewahrt deine Pakete und Dateien für die nächste Sitzung auf.",
+            "Binde nur die Host-Ordner ein, die du auswählst — schreibgeschützt oder mit Lese-/Schreibzugriff — oder gar keine.",
+            "Kombiniere VM-Isolation mit einem Arbeitsbereichs-VPN, sodass jeder Prozess in der VM nur über diesen Tunnel nach draußen gelangt."
+          ],
+          "alt": "Arbeitsbereichseditor mit aktiviertem Arbeitsbereich isolieren, ubuntu:24.04-Image und schreibgeschützten/beschreibbaren freigegebenen Ordnern"
+        },
+        "switching": {
+          "label": "Arbeitsbereiche",
+          "title": "Wechsle mit einem Klick zwischen Kundenkontexten dank farbcodierter Arbeitsbereiche",
+          "scenario": "Gib jedem Kunden ein eigenes Arbeitsbereichs-Symbol, eine Farbe, eine Browser-Sitzung und gespeicherte Bildschirme. Springe vom Morgen-Standup für Kunde A ohne mentalen Ballast direkt in ein Produktions-Review für Kunde B.",
+          "points": [
+            "Verbindungen, Routen, Browser-Cookies und gespeicherte Layouts bleiben pro Arbeitsbereich sauber geordnet.",
+            "Asura speichert VPN-Zugangsdaten in deinem Tresor und kann sich automatisch sperren, wenn du den Platz verlässt.",
+            "Der KI-Agent ist strikt auf die Panels innerhalb seines Arbeitsbereichs beschränkt."
+          ],
+          "alt": "Einstellungen für Arbeitsbereiche und Bildschirme mit benannten Arbeitsbereichen, den Badges Isoliert und Benutzerdefiniertes Netzwerk sowie gespeicherten Bildschirmen"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Ändert ein Arbeitsbereichs-VPN die System-Routing-Tabelle meines Laptops?",
+          "a": "Nein. Asura betreibt jeden Tunnel im Userspace innerhalb der App. Dein normaler Browser, Slack, Videokonferenzen und andere Arbeitsbereiche nutzen weiterhin ihre eigenen Routen."
+        },
+        {
+          "q": "Was passiert, wenn ein Kunden-VPN unerwartet abbricht?",
+          "a": "Bei aktiviertem Kill-Switch stoppt der geroutete Verkehr in diesem Arbeitsbereich, statt still auf deine direkte Verbindung zurückzufallen. In einer isolierten Linux-VM hat die VM selbst überhaupt keinen anderen Weg nach draußen."
+        },
+        {
+          "q": "Wann brauche ich zusätzlich zu einem VPN eine VM?",
+          "a": "Ein Arbeitsbereichs-VPN routet den Datenverkehr für diesen Kunden. Füge eine VM hinzu, wenn das Projekt außerdem eine eigene Linux-Toolchain, ein eigenes Dateisystem oder eine Begrenzung der sichtbaren Host-Ordner benötigt."
+        }
+      ]
+    },
+    "full-stack": {
+      "label": "Full-Stack-Entwicklung",
+      "audience": "Produkt- & Full-Stack-Entwickler",
+      "summary": "Kombiniere Ghostty-Terminals, eingebetteten Browser, 11 SQL-Datenbanken, Redis, Git-Diffs, Docker-Logs und isolierte Projekt-VMs in einer schnellen nativen Desktop-App.",
+      "pageTitle": "Asura für Full-Stack-Entwicklung",
+      "description": "Ein schneller nativer Desktop-Arbeitsbereich für Full-Stack-Entwickler: Ghostty-Terminals, eingebettetes Chromium, PostgreSQL, MySQL, SQLite und ClickHouse, Redis, Git-Diffs und Staging, Docker-Logs sowie isolierte Projektumgebungen.",
+      "hero": {
+        "headline": "Dein ganzer Stack",
+        "emphasis": "in einem Fenster.",
+        "lede": "Starte einen Server, sieh dir deine App in der Vorschau an, prüfe PostgreSQL und Redis und begutachte Git-Änderungen an einem Ort. Richte dieselben Panels über SSH auf Staging.",
+        "alt": "Asura-Multi-Host-Terminalraster mit lokaler Entwicklung, Staging, Produktion und Docker-Shells nebeneinander"
+      },
+      "comparisons": [
+        {
+          "before": "Ständig per Alt-Tab zwischen Terminal, Chrome, TablePlus, einer Redis-GUI, Docker Desktop und einem Git-Client wechseln.",
+          "after": "Teile und speichere ein Arbeitsbereichs-Layout pro Projekt, in dem jedes Tool nativ läuft und an denselben Verbindungen hängt."
+        },
+        {
+          "before": "Auf deinem Laptop mit widersprüchlichen Node.js-, Python- oder PostgreSQL-Versionen zwischen Projekten kämpfen.",
+          "after": "Gib jedem Projekt unter macOS eine persistente Linux-VM mit eigenen Abhängigkeiten und Tools."
+        },
+        {
+          "before": "Für mehrere separate Abos zahlen, nur um SQL-Tabellen, Redis-Keys und SFTP-Server durchsuchen zu können.",
+          "after": "11 SQL-Datenbank-Engines, Redis, SFTP-, S3- und SMB-Dateien, Docker, Kubernetes und Git sind alle eingebaut und Open Source."
+        }
+      ],
+      "examples": {
+        "sql": {
+          "label": "SQL-Tabellen",
+          "title": "Prüfe und bearbeite PostgreSQL, MySQL, SQLite oder ClickHouse direkt inline",
+          "scenario": "Du testest lokal einen Checkout-Flow oder prüfst eine Migration auf Staging? Öffne Datenbank direkt neben deinem Terminal, um Zeilen zu filtern, Werte inline zu bearbeiten, Tabellenstrukturen zu prüfen und schemafähiges SQL auszuführen.",
+          "points": [
+            "Eingebaute Unterstützung für {databases}.",
+            "Verbinde dich lokal oder tunnele nahtlos durch jede gespeicherte SSH-Verbindung.",
+            "Wechsle zwischen Daten, Struktur und Indizes, ohne das Panel zu verlassen."
+          ],
+          "alt": "PostgreSQL-Tabellenbrowser mit Inline-Zeileneditor und SQL-Abfrageleiste in Asura"
+        },
+        "redis": {
+          "label": "Redis-Keys",
+          "title": "Debugge gecachte Sitzungen und TTLs in Redis direkt neben API-Logs",
+          "scenario": "Eine API liefert ständig veralteten Benutzerstatus. Öffne Redis neben deinen Docker- oder Terminal-Logs, um Keys zu scannen, Hashes und JSON-Bäume zu prüfen, verbleibende TTLs nachzusehen oder Pub/Sub-Kanäle live zu beobachten.",
+          "points": [
+            "Typgerechte Darstellungen für Hashes, Listen, Sets, Sorted Sets, Streams, JSON-Bäume und Zeitreihen.",
+            "Prüfe und passe TTLs an oder bearbeite Felder direkt; funktioniert mit Standalone-, Sentinel- und Cluster-Setups.",
+            "Halte Datenbank, Redis und Docker-Log-Stream nebeneinander in einem gespeicherten Debugging-Bildschirm offen."
+          ],
+          "alt": "Asura-Redis-Panel mit gescannten Keys, TTLs, Hash-Feldwerten und Inline-Editor"
+        },
+        "git": {
+          "label": "Git-Änderungen",
+          "title": "Prüfe Diffs, stage Hunks und verwalte Worktrees im nativen Git-Panel",
+          "scenario": "Prüfe vor dem Push eines Branches ungestagte Änderungen, stage gezielt einzelne Hunks, sieh dir den Commit-Verlauf an, wechsle Branches oder springe zwischen Git-Worktrees, ohne eine andere App zu öffnen.",
+          "points": [
+            "Nativer Diff-Viewer, Hunk-Staging, Branches, Stashes, Worktrees, Rebase, Cherry-Pick, Bisect, Blame und Commit-Signierung.",
+            "Lass lokale Dev-Server in Ghostty-Terminals direkt neben deinem Git-Diff und eingebetteten Browser laufen.",
+            "Hinweis: Das Git-Panel ist derzeit unter macOS verfügbar, Linux-Unterstützung ist geplant."
+          ],
+          "alt": "Asura-Git-Panel mit Branches, Worktrees, Dateibaum für gestagte/ungestagte Dateien und Diff-Viewer mit Syntaxhervorhebung"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Ersetzt Asura meinen Code-Editor oder meine IDE?",
+          "a": "Nein — nutze weiter VS Code, Neovim, JetBrains oder den Editor, den du liebst. Asura ersetzt den Wildwuchs drumherum aus Terminals, SSH-Tunneln, Datenbank-GUIs, Redis-Tools, Docker- und Kubernetes-Dashboards sowie VPN-Switchern."
+        },
+        {
+          "q": "Kann ich einen Projektordner direkt aus meiner Shell öffnen?",
+          "a": "Ja. Installiere den CLI-Helfer über Einstellungen oder das Linux-Paket und führe dann asura open PATH aus, um einen Ordner direkt in einem Arbeitsbereich zu öffnen."
+        },
+        {
+          "q": "Welche Datenbank-Engines sind von Haus aus dabei?",
+          "a": "{databases}, plus ein eigener Redis-Key- und Pub/Sub-Browser."
+        }
+      ]
+    },
+    "ai-agent": {
+      "label": "Sicherer KI-Betrieb",
+      "audience": "Teams, die KI auf echten Systemen nutzen",
+      "summary": "Nutze einen In-Process-KI-Agenten in deinen Terminals, SSH-gerouteten Browsern, Datenbanken und Clustern — mit Genehmigungen im Modus Fragen, sofortiger Tastaturübernahme und Zugangsdaten-Tresor.",
+      "pageTitle": "Asura für sichere KI-gestützte Server- und Dev-Workflows",
+      "description": "Ein optionaler In-Process-KI-Agent, der direkt in echten SSH-Terminals, privaten Browsern, Datenbanken und Kubernetes-Clustern arbeitet — mit expliziten Genehmigungsabfragen, sofortiger Tastaturübernahme, Tresor-gestützten Zugangsdaten und lokalem MCP.",
+      "hero": {
+        "headline": "Ein Agent, den du",
+        "emphasis": "unterbrechen kannst.",
+        "lede": "Untersuche ein fehlerhaftes Deployment mit KI im selben Arbeitsbereich. Prüfe vorgeschlagene Änderungen im Modus Fragen und übernimm das Terminal mit einem Tastendruck wieder selbst.",
+        "alt": "Asura-KI-Agent wartet auf Genehmigung zum Öffnen von fleet.example.dev im eingebetteten Browser neben einem SSH-Terminal"
+      },
+      "comparisons": [
+        {
+          "before": "Terminalausgaben, SQL-Fehler und Screenshots per Copy & Paste in ein separates KI-Chatfenster kopieren.",
+          "after": "Der Agent sieht die Terminals, SSH-gerouteten Browserseiten, Datenbanken und Cluster des aktiven Arbeitsbereichs direkt — ganz ohne Server-Agent."
+        },
+        {
+          "before": "Einen autonomen CLI-Agenten ungeprüfte Shell-Befehle ausführen lassen oder versehentlich Umgebungsgeheimnisse lecken.",
+          "after": "Ändernde Aktionen warten im Modus Fragen auf deinen Klick, der Agent nutzt Sitzungs-Handles und ein Tastendruck holt das Terminal sofort zurück."
+        },
+        {
+          "before": "Für ein weiteres geschlossenes KI-Abo zahlen oder sensible Logs über einen Cloud-Proxy von Drittanbietern leiten.",
+          "after": "Bring deinen eigenen API-Schlüssel mit, arbeite mit Ollama zu 100 % lokal oder verbinde Claude Code oder Codex über den optionalen lokalen MCP-Server."
+        }
+      ],
+      "examples": {
+        "approval": {
+          "label": "Genehmigungen",
+          "title": "Genehmige jede Änderung mit exaktem Ziel und Vorschau-Diff im Blick",
+          "scenario": "Bitte den Agenten, ein fehlgeschlagenes Rollout zu untersuchen oder ein Deployment zu skalieren. Im Modus Fragen sammelt er zunächst rein lesende Belege und stoppt dann an einer typisierten Genehmigungskarte mit exaktem Cluster, Ressource und Änderung, bevor irgendetwas ausgeführt wird.",
+          "points": [
+            "Vier Fähigkeitsstufen pro Arbeitsbereich: Aus, Fragen (Standard für Änderungen), Automatisch (Routine und nur lesend) und zeitlich begrenzter Vollzugriff.",
+            "Kubernetes und Desktop-App-Automatisierung stehen standardmäßig auf Aus, bis du sie ausdrücklich aktivierst.",
+            "Rohe Geheimnisse, die in den Chat eingefügt werden, bleiben standardmäßig geschwärzt, bevor Nachrichten deinen Rechner verlassen."
+          ],
+          "alt": "Genehmigung eines Kubernetes-Deployments mit Ziel-Cluster und vorgeschlagener Änderung von zwei auf drei Replikas"
+        },
+        "takeover": {
+          "label": "Übernahme",
+          "title": "Steuere interaktive TUIs und Remote-SSH-Browser — und übernimm mit einem Tastendruck",
+          "scenario": "Der Agent tippt echte Tastendrücke in dein Terminal (samt vim, CLI-Assistenten und interaktiven Eingabeaufforderungen) und navigiert SSH-getunnelte Web-Apps über semantische Accessibility-Snapshots statt geratener Pixelkoordinaten.",
+          "points": [
+            "Null Fußabdruck auf Remote-Maschinen: Der Agent läuft lokal im Prozess und spricht über deine normale SSH-Sitzung.",
+            "Drücke eine beliebige Taste in einem vom Agenten genutzten Terminal, und seine Eingabefreigabe wird sofort widerrufen.",
+            "Wechsle Modelle mitten im Gespräch, ohne den sichtbaren Chatverlauf oder Arbeitsbereichskontext zu verlieren."
+          ],
+          "alt": "Asura-KI-Agent führt einen Befehl im hervorgehobenen production-api-Terminal mit Schaltfläche Aktion abbrechen aus"
+        },
+        "models": {
+          "label": "Modelle & MCP",
+          "title": "Bring dein eigenes Modell mit — oder verbinde Claude Code und Codex über lokales MCP",
+          "scenario": "Nutze deine vorhandenen Anbieter-Schlüssel, betreibe lokale Open-Weight-Modelle über Ollama oder schalte Asuras optionalen lokalen MCP-Server ein, damit externe Coding-Agenten deine Panels unter genau denselben Arbeitsbereichsgenehmigungen bedienen können.",
+          "points": [
+            "Unterstützte Anbieter: {providers}.",
+            "Der lokale MCP-Server ist standardmäßig aus; ist er aktiv, erben externe Agenten Asuras Berechtigungen, Genehmigungen und Audit-Protokolle.",
+            "Schalte KI jederzeit komplett ab — jedes Panel in Asura ist für sich genommen ein vollwertiges natives Tool."
+          ],
+          "alt": "Einstellungen für neuen KI-Anbieter mit OpenAI-Endpunkt, Standardmodell und API-Schlüssel-Authentifizierung"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Sendet Asura meine Daten an Server von Terion Labs?",
+          "a": "Nein. Asura hat keinen gehosteten KI-Proxy und keine Telemetrie. Nachrichten und geteilter Kontext gehen ausschließlich von deinem Computer an den Modellanbieter deiner Wahl — oder verlassen deinen Rechner mit Ollama überhaupt nicht."
+        },
+        {
+          "q": "Kann der Agent meine SSH-Schlüssel oder Datenbankpasswörter lesen?",
+          "a": "Asura gibt dem Agenten Sitzungs-Handles und bewahrt gespeicherte Zugangsdaten in deinem Tresor auf. Geheimnisse, die im Terminal ausgegeben werden, können dennoch in Ausgaben erscheinen, die du mit einem Modell teilst."
+        },
+        {
+          "q": "Wie stoppe ich den Agenten, wenn er im Terminal das Falsche tut?",
+          "a": "Tippe einfach in dieses Terminal. In dem Moment, in dem du eine Taste drückst, entzieht Asura dem Agenten sofort die Eingabefreigabe."
+        }
+      ]
+    }
+  }
+}

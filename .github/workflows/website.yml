@@ -52,12 +52,16 @@ jobs:
               [.assets[] | select(.name == $current or .name == $legacy)] | first.url' <<< "$release")"
             echo "VITE_APPIMAGE_${cpu^^}_URL=$url" >> "$GITHUB_ENV"
           done
+      - name: Validate i18n catalogs
+        run: pnpm check:i18n
       - name: Generate static site
         run: pnpm generate
         env:
           # The site lives at the root of the custom domain
           # (asura.sh); the repo-path URL redirects there.
           NUXT_APP_BASE_URL: "/"
+      - name: Verify localized static pages
+        run: pnpm check:prerender
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4.0.0
         with:

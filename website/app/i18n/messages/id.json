@@ -1,0 +1,1068 @@
+{
+  "common": {
+    "brandHomeAria": "Beranda Asura",
+    "navigationAria": "Navigasi",
+    "mainNavAria": "Utama",
+    "darkModeAria": "Mode gelap",
+    "switchToLight": "Beralih ke mode terang",
+    "switchToDark": "Beralih ke mode gelap",
+    "githubAria": "Asura di GitHub",
+    "languageAria": "Bahasa",
+    "languageMenuAria": "Pilih bahasa",
+    "languageSearch": "Cari bahasa",
+    "languageNoResults": "Bahasa tidak ditemukan",
+    "faqDefaultTitle": "FAQ",
+    "useCaseNotFound": "Kasus penggunaan tidak ditemukan"
+  },
+  "header": {
+    "workspace": "Ruang Kerja",
+    "ai": "AI & Keamanan",
+    "security": "Keamanan",
+    "useCases": "Kasus Penggunaan",
+    "getStarted": "Mulai",
+    "github": "GitHub",
+    "download": "Unduh"
+  },
+  "footer": {
+    "tagline": "Ruang kerja desktop native untuk terminal, server, dan alat pengembang.",
+    "useCasesHeading": "Kasus Penggunaan",
+    "productHeading": "Produk",
+    "projectHeading": "Proyek",
+    "workspacePanels": "Ruang Kerja & Panel",
+    "sessionContinuity": "Kelangsungan Sesi",
+    "vpnsIsolation": "VPN & Isolasi VM",
+    "aiSafety": "AI & Keamanan",
+    "security": "Keamanan",
+    "download": "Unduh",
+    "sourceOnGithub": "Kode sumber di GitHub",
+    "releases": "Rilis",
+    "issues": "Masalah",
+    "license": "AGPL-3.0-only",
+    "copyright": "© {year} Terion Labs",
+    "builtWith": "Dibangun secara native dengan .NET 10, Avalonia, libghostty-vt, dan Chromium."
+  },
+  "facts": {
+    "archAppleSilicon": "Apple silicon",
+    "fitsMacos": "macOS 13 atau lebih baru",
+    "fitsDebian": "Debian, Ubuntu",
+    "fitsFedora": "Fedora, RHEL",
+    "fitsAppImage": "Pembaruan dalam aplikasi",
+    "fitsTar": "Distribusi apa pun",
+    "providerOpenAiCompatible": "Endpoint apa pun yang kompatibel dengan OpenAI",
+    "fileProviderLocalDisk": "disk lokal",
+    "networkRouteTailscale": "exit node Tailscale",
+    "networkRouteProxy": "proksi SOCKS5, HTTP, atau HTTPS",
+    "platformShipped": "macOS 13 atau lebih baru di Apple silicon",
+    "platformLinux": "Linux pada x64 dan arm64, di X11 atau melalui XWayland",
+    "platformUpcoming": "Versi Windows sedang dalam pengembangan"
+  },
+  "downloadButton": {
+    "downloadForOs": "Unduh untuk {os}",
+    "download": "Unduh",
+    "otherDownloadsAria": "Unduhan lainnya",
+    "downloadsMenuAria": "Unduhan",
+    "upcomingNote": "{upcoming}."
+  },
+  "downloadSection": {
+    "titleStandalone": "Semua unduhan",
+    "titleEmbedded": "Unduh Asura",
+    "lede": "Gratis dan sumber terbuka (AGPL-3.0-only). Alfa awal untuk macOS dan Linux. Windows segera hadir.",
+    "macosSubtitle": "Apple silicon · macOS 13 atau lebih baru",
+    "downloadZip": "Unduh .zip",
+    "macosNote": "Ditandatangani dan dinotariskan. Pembaruan langsung di aplikasi.",
+    "archAria": "Arsitektur prosesor",
+    "linuxSubtitle": "Build tanpa tanda tangan · X11 atau XWayland",
+    "linuxNote": "Hanya AppImage yang diperbarui di dalam aplikasi. [Panduan instalasi](linuxInstall)",
+    "releaseNotes": "Catatan rilis dan checksum SHA-256",
+    "buildFromSource": "Bangun dari kode sumber"
+  },
+  "screenshot": {
+    "enlargeAria": "Perbesar tangkapan layar {alt}",
+    "previewAria": "Pratinjau tangkapan layar",
+    "zoomOutAria": "Perkecil",
+    "zoomInAria": "Perbesar",
+    "closePreviewAria": "Tutup pratinjau"
+  },
+  "useCaseList": {
+    "titleOthers": "Jelajahi kasus penggunaan lainnya.",
+    "titleDefault": "Pengaturan dunia nyata yang bisa Anda pakai hari ini.",
+    "lede": "Baik Anda mengelola server Linux lewat SSH, menjalankan klaster Kubernetes, berpindah-pindah VPN klien, atau membangun aplikasi full-stack secara lokal — lihat bagaimana Asura mendukung pekerjaan harian Anda."
+  },
+  "sessionContinuity": {
+    "laptop": "Laptop",
+    "server": "Server",
+    "reconnecting": "Menyambung ulang…",
+    "reattached": "Tersambung kembali",
+    "connected": "Terhubung",
+    "remoteBuild": "Build jarak jauh",
+    "complete": "Selesai",
+    "running": "Berjalan",
+    "captionAttached": "Asura menyambung kembali dan memulihkan output yang terlewat.",
+    "captionOffline": "Wi-Fi terputus. Build tetap berjalan di server.",
+    "captionStart": "Mulai build lewat SSH dengan kelangsungan sesi aktif.",
+    "replayAria": "Putar ulang sambung ulang SSH",
+    "playAria": "Putar sambung ulang SSH",
+    "pauseAria": "Jeda sambung ulang SSH",
+    "description": "Sebuah build berjalan di server dalam tmux saat laptop kehilangan koneksi Wi-Fi. Asura menyambung kembali ke shell yang sama dan menampilkan build yang telah selesai."
+  },
+  "workflowFilm": {
+    "groupAria": "Contoh animasi deployment full-stack",
+    "showcaseAria": "Pratinjau aplikasi desktop Asura",
+    "aiAgentTooltip": "Agen AI",
+    "staging": "Staging",
+    "development": "Pengembangan",
+    "bikeCourier": "Kurir sepeda",
+    "bookingNumber": "Pemesanan #1042",
+    "bookingFailed": "Pemesanan gagal. Silakan coba lagi.",
+    "courierBooked": "Kurir dipesan",
+    "bookingProgress": "Memesan…",
+    "tryAgain": "Coba lagi",
+    "bookCourier": "Pesan kurir",
+    "loading": "Memuat…",
+    "ready": "Siap",
+    "eta": "18 mnt",
+    "replayAria": "Putar ulang animasi",
+    "playAria": "Putar animasi",
+    "pauseAria": "Jeda animasi",
+    "positionAria": "Posisi animasi",
+    "positionValueText": "{current} dari {total} detik",
+    "description": "Seorang pengembang men-deploy v42 dari remote-dev-server lewat Tailnet. Pemesanan kurir di staging gagal. Pengembang beralih ke Kubernetes dan membuka Agen AI dari bilah alat. Agen menemukan kolom database yang hilang di log. Pengembang menyetujui migrasi tertunda di terminal pod staging. Aplikasi tetap di v42. Percobaan ulang berhasil. PostgreSQL menampilkan pemesanan 1042 dengan zone_id 7.",
+    "captions": [
+      "Deploy v42 dari server dev jarak jauh.",
+      "Ganti host SSH dan uji pemesanan di staging.",
+      "Pemesanan gagal. API mengembalikan 500.",
+      "Minta Agen AI menyelidiki di Kubernetes.",
+      "Tinjau migrasi yang tertunda untuk staging.",
+      "Jalankan migrasi 042 di pod staging. Pertahankan v42 tetap aktif.",
+      "Coba ulang pemesanan yang sama di staging.",
+      "Periksa pemesanan dan zonanya di PostgreSQL.",
+      "PostgreSQL mengonfirmasi pemesanan #1042 dengan zone_id 7."
+    ]
+  },
+  "rolloutPanel": {
+    "staging": "Staging",
+    "cluster": "Klaster",
+    "nodes": "Nodes",
+    "namespaces": "Namespaces",
+    "events": "Event",
+    "workloads": "Beban kerja",
+    "pods": "Pods",
+    "deployments": "Deployments",
+    "replicaSets": "Replica Sets",
+    "jobs": "Jobs",
+    "colName": "Nama",
+    "colReady": "Siap",
+    "colNode": "Node",
+    "colStatus": "Status",
+    "statusRunning": "Berjalan",
+    "tabOverview": "Ringkasan",
+    "tabLogs": "Log",
+    "tabPorts": "Port",
+    "tabActions": "Tindakan",
+    "aiAgent": "Agen AI",
+    "modeAsk": "Tanya",
+    "prompt": "Pemesanan gagal setelah deploy. Perbaiki staging.",
+    "readingLogs": "Membaca log pod…",
+    "checkedLogs": "Log dan status migrasi sudah diperiksa",
+    "agentSummary": "v42 mengharapkan **zone_id**. Migrasi 042 menambahkannya ke **bookings**. Terapkan di staging?",
+    "approvedOnce": "Disetujui sekali",
+    "approvalRequired": "Persetujuan diperlukan",
+    "deny": "Tolak",
+    "approveOnce": "Setujui Sekali",
+    "migrationApplied": "Migrasi 042 diterapkan",
+    "runningMigration": "Menjalankan migrasi…",
+    "composerPlaceholder": "Tanya Asura…"
+  },
+  "panelTour": {
+    "groupAria": "Panel",
+    "panels": {
+      "terminal": {
+        "label": "Terminal",
+        "alt": "Empat panel terminal dalam grid: dua host SSH, satu shell lokal, dan satu kontainer Docker",
+        "text": "Terminal native bertenaga Ghostty (libghostty-vt) yang dirender langsung di Avalonia. Mendukung grafis Kitty, tautan yang bisa diklik, lompatan prompt semantik, serta sambung ulang tmux atau GNU Screen lewat SSH."
+      },
+      "browser": {
+        "label": "Browser",
+        "alt": "Panel browser Chromium tertanam yang diarahkan ke production-api lewat SSH sambil memuat localhost:3000",
+        "text": "Chromium tertanam dengan DevTools dan WebAuthn. Pilih koneksi SSH di pemilih host untuk memuat port localhost jarak jauh atau nama host internal langsung lewat terowongan. Cookie browser tetap terisolasi per ruang kerja."
+      },
+      "database": {
+        "label": "Database",
+        "alt": "Panel Database menampilkan tabel PostgreSQL, editor baris inline, dan bilah SQL",
+        "text": "PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, ClickHouse, DuckDB, Oracle, Firebird, CockroachDB, dan Amazon Redshift. Jelajahi tabel, edit baris secara inline, dan jalankan SQL sadar skema secara lokal atau lewat terowongan SSH Anda."
+      },
+      "redis": {
+        "label": "Redis",
+        "alt": "Panel Redis dengan pohon kunci dan tampilan nilai JSON",
+        "text": "Penjelajah kunci dengan tampilan sesuai tipe, pencarian, TTL, dan pub/sub. Nilai JSON ditampilkan sebagai pohon, bukan string mentah. Mendukung konfigurasi Standalone, Sentinel, dan Klaster."
+      },
+      "docker": {
+        "label": "Docker",
+        "alt": "Panel Docker yang menayangkan dan mencari log kontainer secara langsung",
+        "text": "Kontainer, image, volume, dan jaringan untuk daemon lokal atau engine jarak jauh. Panel di Linux bersifat baca-saja. Di macOS, Anda juga dapat mengelola kontainer. Streaming dan cari log atau inspeksi detail kontainer."
+      },
+      "kubernetes": {
+        "label": "Kubernetes",
+        "alt": "Panel Kubernetes menampilkan daftar pod lintas namespace beserta CPU dan memori",
+        "text": "Konteks dari kubeconfig Anda, namespace, dan beban kerja dengan pembaruan langsung. Streaming log pod, terminal exec, port forward yang terbuka di panel browser atau database, manifest yang dapat diterapkan setelah ditinjau, rilis Helm, dan drain node."
+      },
+      "git": {
+        "label": "Git",
+        "alt": "Panel Git dengan file yang di-stage dan tampilan diff",
+        "text": "Di macOS, stage per hunk, tulis commit, dan ikuti grafik commit. Branch, stash, rebase, cherry-pick, bisect, blame, konflik, submodule, dan penandatanganan commit. Bekerja langsung di repositori Anda."
+      },
+      "files": {
+        "label": "File",
+        "alt": "Panel File menampilkan direktori jarak jauh",
+        "text": "Satu panel file untuk disk lokal, SFTP, FTP, S3, WebDAV, dan SMB. Pratinjau untuk teks, gambar, PDF, hex, dan arsip. Transfer mengantre di latar belakang dan tetap berjalan saat panel dipindahkan."
+      },
+      "monitor": {
+        "label": "Proses",
+        "alt": "Panel Proses dengan CPU dan memori per proses",
+        "text": "Daftar proses langsung dengan CPU, memori, dan PID, dapat diurutkan dan dicari. Arahkan ke host jarak jauh untuk memantau lewat SSH biasa. Tanpa agen di server."
+      },
+      "stats": {
+        "label": "Statistik",
+        "alt": "Panel Statistik menampilkan grafik CPU, memori proses, dan lalu lintas jaringan",
+        "text": "Grafik CPU, memori proses, serta terima dan kirim jaringan untuk mesin yang Anda pilih, lokal maupun jarak jauh. Tidak ada apa pun yang perlu dipasang di server."
+      }
+    }
+  },
+  "home": {
+    "metaTitle": "Terminal, server, dan alat dev dalam satu aplikasi native",
+    "metaDescription": "Ruang kerja desktop native yang cepat menggabungkan terminal Ghostty, browser yang dirutekan lewat SSH, kelangsungan tmux/Screen otomatis, klien SQL dan Redis, Docker, Kubernetes, VPN per ruang kerja, serta Agen AI opsional. Tanpa perlu memasang apa pun di server Anda.",
+    "heroHeadline1": "Terminal, server, dan data",
+    "heroHeadline2": "dalam satu jendela native.",
+    "heroLede": "Terminal Ghostty dengan sambung ulang otomatis, browser yang dirutekan lewat SSH, klien SQL dan Redis, Docker, Kubernetes, VPN per ruang kerja, dan Agen AI opsional — dibangun secara native tanpa perlu memasang apa pun di server Anda.",
+    "seeAllPanels": "Lihat semua 10 panel",
+    "availOpenSource": "Sumber terbuka (AGPL-3.0)",
+    "availEarlyAlpha": "Alfa awal",
+    "availMacos": "macOS",
+    "availAppleSilicon": " (Apple silicon)",
+    "availAndLinux": " & Linux",
+    "availNoElectron": "Tanpa Electron",
+    "whyTitle": "Satu aplikasi menggantikan enam alat dan VPN yang rapuh.",
+    "whyLede": "Bekerja di server jarak jauh biasanya berarti menambal terminal, port forward manual, GUI database, klien SFTP, dasbor klaster, dan VPN seluruh sistem. Asura menghubungkan semuanya sejak awal.",
+    "advantages": [
+      {
+        "title": "Semua alat bekerja lewat SSH biasa",
+        "text": "Setiap panel di Asura memiliki pemilih host. Ubah terminal, browser, database, Docker, file, atau pemantau proses dari Lokal ke koneksi SSH dan langsung bekerja lewat sesi tersebut. Tidak ada yang perlu dipasang di server Anda."
+      },
+      {
+        "title": "Buka localhost jarak jauh tanpa ssh -L",
+        "text": "Saat server dev atau dasbor internal mendengarkan di mesin jarak jauh pada localhost:3000, arahkan panel Chromium bawaan Asura ke host SSH tersebut lalu ketik alamatnya. Lalu lintas dan DNS diselesaikan langsung di server."
+      },
+      {
+        "title": "Sesi bertahan saat sleep, Wi-Fi putus, dan restart",
+        "text": "Terminal jarak jauh berjalan di dalam sesi tmux atau GNU Screen terkelola yang sudah ada di server. Tutup laptop, ganti jaringan, atau mulai ulang Asura — tugas Anda tetap berjalan dan menyambung ulang otomatis dengan scrollback utuh."
+      },
+      {
+        "title": "VPN dan VM terpisah untuk setiap ruang kerja",
+        "text": "Jalankan satu ruang kerja di WireGuard dan ruang kerja lain di Tailscale atau Cisco AnyConnect secara bersamaan — tanpa menyentuh tabel perutean laptop Anda. Anda juga dapat menjalankan ruang kerja di dalam VM Linux persisten miliknya sendiri."
+      }
+    ],
+    "engineeringStrip": "Dibangun secara native dengan **.NET 10**, **Avalonia**, **libghostty-vt**, dan **Chromium** — tanpa Electron, tanpa sidecar Node.js, tanpa telemetri, [penyimpanan lokal terenkripsi](security), **AGPL-3.0-only**.",
+    "panelsTitle": "Sepuluh alat native. Satu pemilih host.",
+    "panelsLede": "Susun, bagi, dan simpan tata letak mana pun sebagai layar yang bisa dibuka kembali dalam satu klik. Arahkan panel mana pun ke mesin lokal Anda atau server SSH.",
+    "panelsMore": "Dukungan teknologi & platform lengkap",
+    "continuityTitle": "Tutup laptop.",
+    "continuityEmphasis": "Build tetap berjalan.",
+    "continuityLede": "Terminal jarak jauh tetap hidup di dalam `tmux` atau GNU Screen yang sudah ada di server Anda — Wi-Fi putus, ganti jaringan, atau mulai ulang Asura, lalu lanjutkan tepat dari posisi terakhir dengan scrollback utuh.",
+    "continuityPoints": [
+      {
+        "lead": "Sambung ulang SSH otomatis:",
+        "body": "Sesi `asura-*` terkelola tetap terpisah dari sesi tmux atau Screen Anda yang lain, dan beralih mulus ke SSH biasa bila tmux maupun Screen tidak tersedia."
+      },
+      {
+        "lead": "Layar tersimpan & pemulihan sesi:",
+        "body": "Buka kembali seluruh tata letak terminal, browser, SQL, dan log dalam satu klik. Tab yang tertutup dapat dibuka lagi dan pemulihan crash mengembalikan ruang kerja Anda."
+      }
+    ],
+    "continuityMore": "Lihat contoh SSH & kelangsungan sesi",
+    "networkingTitle": "Dua VPN. Satu laptop.",
+    "networkingEmphasis": "Tanpa konflik.",
+    "networkingLede": "Buka lingkungan kerja, pribadi, staging, dan klien secara bersamaan — masing-masing dengan tab sendiri, cookie browser terenkripsi, dan rute jaringan userspace sendiri.",
+    "networkingPoints": [
+      {
+        "lead": "VPN per ruang kerja:",
+        "body": "Tetapkan WireGuard, OpenVPN, Cisco AnyConnect, exit node Tailscale, atau proksi SOCKS5/HTTP untuk setiap ruang kerja. Tabel perutean host dan aplikasi lain tetap tidak tersentuh."
+      },
+      {
+        "lead": "Kill switch bawaan:",
+        "body": "Jika terowongan terputus, lalu lintas ruang kerja yang dirutekan langsung berhenti alih-alih diam-diam kembali ke koneksi langsung Anda."
+      },
+      {
+        "lead": "Isolasi VM Linux opsional:",
+        "body": "Jalankan ruang kerja di dalam VM Linux persisten miliknya sendiri di macOS. Hanya folder host yang Anda mount yang terlihat di dalamnya."
+      }
+    ],
+    "networkingMore": "Lihat contoh VPN multi-klien & VM",
+    "isolationTabsAria": "Tampilan isolasi ruang kerja",
+    "isolationTabNetwork": "VPN per ruang kerja",
+    "isolationTabVm": "VM Linux terisolasi",
+    "isolationShots": {
+      "network": {
+        "alt": "Pengaturan jaringan untuk ruang kerja Field dengan Corporate AnyConnect dipilih, kill switch aktif, dan rute VPN khusus ruang kerja",
+        "caption": "Field menggunakan Corporate AnyConnect. Jika terowongan terputus, kill switch memblokir lalu lintas yang dirutekan di ruang kerja ini."
+      },
+      "vm": {
+        "alt": "Editor ruang kerja Asura menampilkan sakelar Isolasi ruang kerja, image ubuntu:24.04, dan mount folder host eksplisit",
+        "caption": "Ruang kerja terisolasi mendapatkan kernel, sistem file, dan namespace jaringan sendiri."
+      }
+    },
+    "agentTitle": "Agen di dalam alat Anda.",
+    "agentEmphasis": "Tak pernah bertindak di belakang Anda.",
+    "agentLede": "Berbeda dengan sidebar editor yang hanya melihat file lokal, agen dalam proses milik Asura bekerja di dalam terminal, browser yang dirutekan SSH, database, dan klaster yang sudah Anda buka — di bawah gerbang izin yang ketat.",
+    "agentShotAlt": "Panel Kubernetes Asura di samping Agen AI yang mengusulkan penskalaan deployment dari 2 ke 3 replika dengan tombol Tolak dan Setujui Sekali",
+    "agentShotCaption": "Kartu persetujuan nyata di mode Tanya: target dan diff yang tepat menunggu klik Anda, sementara rahasia tetap tersembunyi dari model secara default.",
+    "agentRows": [
+      {
+        "title": "Tanpa jejak di server jarak jauh",
+        "body": "Agen berjalan secara lokal di dalam Asura dan bekerja lewat SSH biasa. Ia mengirim penekanan tombol nyata — sehingga mampu menangani prompt interaktif, `vim`, dan TUI — serta memeriksa halaman web privat melalui browser yang dirutekan SSH."
+      },
+      {
+        "title": "Selalu bertanya sebelum mengubah status",
+        "body": "Perintah, pengeditan file, penulisan SQL, dan perubahan Kubernetes menunggu persetujuan Anda di mode Tanya. Tindakan Kubernetes dan desktop dimulai dalam keadaan Nonaktif. Tekan tombol apa pun di terminal untuk langsung mengambil alih kendali input."
+      },
+      {
+        "title": "Kunci Anda, model Anda, atau nonaktifkan",
+        "body": "Agen memakai handle sesi untuk bekerja dengan koneksi tersimpan Anda. Gunakan Anthropic, OpenAI, Ollama, OpenRouter, atau GitHub Copilot, hubungkan agen eksternal lewat MCP localhost, atau biarkan AI tetap nonaktif."
+      }
+    ],
+    "agentMore": "Cara kerja izin, rahasia, dan MCP",
+    "securityTitle": "Keamanan melampaui",
+    "securityEmphasis": "terowongan SSH.",
+    "securityLede": "SSH mengenkripsi lalu lintas ke server Anda. Asura juga melindungi apa yang tersimpan di laptop Anda.",
+    "securityPoints": [
+      {
+        "lead": "Enkripsi saat tersimpan.",
+        "body": "Profil baru mengenkripsi pengaturan koneksi, pratinjau file dalam cache, dan sesi browser tersimpan secara default."
+      },
+      {
+        "lead": "Kredensial di dalam brankas.",
+        "body": "Asura memisahkan kata sandi dan kunci dari pengaturan koneksi serta mencatat akses ke setiap rahasia tersimpan."
+      },
+      {
+        "lead": "Kunci saat Anda meninggalkan meja.",
+        "body": "Atur PIN awal untuk melindungi kunci enkripsi dan tentukan berapa lama Asura boleh menganggur sebelum terkunci otomatis."
+      }
+    ],
+    "securityMore": "Cara Asura melindungi data Anda",
+    "securityShotAlt": "Pengaturan Keamanan & Rahasia Asura dengan enkripsi aplikasi aktif dan kunci otomatis lima menit saat menganggur",
+    "securityShotCaption": "Riwayat sesi nonaktif secara default. Aktifkan untuk mengingat nama dan lokasi. Perintah, output terminal, dan kredensial tidak pernah masuk ke riwayat tersebut.",
+    "faqTitle": "Pertanyaan umum",
+    "faqs": [
+      {
+        "q": "Apakah saya harus memasang sesuatu di server saya?",
+        "a": "Tidak. Semua operasi jarak jauh berjalan lewat SSH dan SFTP standar. Kelangsungan sesi memakai tmux atau GNU Screen yang sudah ada di server, pemantau proses dan sumber daya membaca lewat perintah SSH biasa, dan agen mengendalikan PTY normal. Tanpa daemon, tanpa sidecar, tanpa port terbuka tambahan."
+      },
+      {
+        "q": "Bagaimana kelangsungan sesi bekerja saat Wi-Fi terputus?",
+        "a": "Saat kelangsungan sesi diaktifkan pada suatu host, Asura menempelkan shell jarak jauh ke sesi tmux atau GNU Screen terkelola bernama asura-* di server. Jika laptop sleep, berpindah jaringan, atau restart, proses jarak jauh tetap berjalan dan menyambung kembali dengan scrollback utuh. Jika tmux maupun Screen tidak tersedia, Asura beralih mulus ke sesi SSH biasa."
+      },
+      {
+        "q": "Mengapa memakai Asura daripada Ghostty + Chrome + TablePlus + Lens + Claude Code?",
+        "a": "Anda tidak perlu menyusun ulang lingkungan setiap kali terhubung ke server atau berpindah klien. Satu koneksi SSH melayani terminal, browser privat, klien database, file, dan pemantau proses secara bersamaan; layar tersimpan membuka kembali seluruh rangkaian dalam satu klik; dan VPN per ruang kerja menjaga jaringan serta cookie klien tetap terpisah sepenuhnya."
+      },
+      {
+        "q": "Bisakah saya menggunakan Asura tanpa AI?",
+        "a": "Ya. Setiap panel — terminal, browser yang dirutekan SSH, 11 mesin database, Redis, Docker, Kubernetes, Git, file, pemantauan, kelangsungan sesi, dan VPN per ruang kerja — bekerja penuh tanpa penyedia AI apa pun dikonfigurasi."
+      },
+      {
+        "q": "Platform apa saja yang didukung saat ini?",
+        "a": "Asura berada di tahap alfa awal dengan build yang ditandatangani dan dinotariskan untuk {shipped}, ditambah build tanpa tanda tangan (.deb, .rpm, AppImage, .tar.gz) untuk {linux}. Panel Docker di Linux saat ini baca-saja, sedangkan panel Git dan ruang kerja terisolasi saat ini tersedia di macOS. {upcoming}."
+      }
+    ]
+  },
+  "workspace": {
+    "metaTitle": "Ruang kerja, panel, kelangsungan sesi, dan isolasi",
+    "metaDescription": "Jelajahi 10 panel native Asura, kelangsungan sesi tmux/Screen otomatis, tata letak ruang kerja tersimpan, VPN per ruang kerja, isolasi VM Linux persisten, enkripsi saat tersimpan, serta database dan protokol yang didukung.",
+    "heroHeadline": "Satu ruang kerja",
+    "heroEmphasis": "untuk setiap proyek.",
+    "heroLede": "Simpan tata letak panel, sesi SSH, profil browser, dan rute jaringan bersama-sama. Buka kembali kapan saja Anda berpindah proyek.",
+    "heroCta": "Jelajahi semua 10 panel",
+    "topicsAria": "Topik ruang kerja",
+    "topics": {
+      "panels": "Panel native",
+      "continuity": "Kelangsungan",
+      "isolation": "Isolasi",
+      "security": "Data lokal",
+      "stack": "Kompatibilitas"
+    },
+    "panelsTitle": "Sepuluh alat native dalam satu jendela.",
+    "panelsLede": "Pilih panel untuk melihatnya beraksi. Pilih tangkapan layar mana pun untuk melihat lebih dekat.",
+    "continuityTitle": "Tutup laptop. Build tetap berjalan.",
+    "continuityLede": "Biarkan tugas jarak jauh tetap berjalan saat Anda berganti jaringan Wi-Fi, menidurkan laptop, atau memulai ulang Asura.",
+    "continuityRows": [
+      {
+        "title": "tmux & GNU Screen terkelola di server",
+        "body": "Aktifkan kelangsungan sesi pada host SSH dan Asura menjalankan terminal jarak jauh di dalam sesi tmux atau Screen terkelola `asura-*` yang sudah ada di server. Sambung kembali nanti dan tugas berjalan beserta scrollback otomatis terhubung lagi — tanpa daemon server, dengan peralihan mulus ke SSH biasa jika keduanya tidak terpasang."
+      },
+      {
+        "title": "Layar tersimpan, pulihkan saat mulai & pemulihan crash",
+        "body": "Bagi terminal, browser, klien SQL, dan log menjadi layar bernama lalu buka kembali seluruh lingkungan dalam satu klik. Sesi terbuka dipulihkan saat aplikasi dijalankan, tab yang ditutup bisa dibuka ulang, dan pemulihan crash mengembalikan ruang kerja Anda."
+      },
+      {
+        "title": "Palet perintah & Terminal Cepat global",
+        "body": "Lompat ke panel, host SSH, layar tersimpan, atau sesi terbaru mana pun dari papan ketik, atau turunkan Terminal Cepat di atas apa pun yang sedang Anda kerjakan dengan pintasan global (macOS dan Linux X11)."
+      },
+      {
+        "title": "Profil browser terenkripsi terpisah",
+        "body": "Setiap ruang kerja menyimpan cookie dan penyimpanan situsnya sendiri, sehingga staging, produksi, dan beberapa akun klien tetap masuk berdampingan secara terpisah sepenuhnya."
+      }
+    ],
+    "continuityShotAlt": "Pengaturan Ruang Kerja dan Layar Asura menampilkan ruang kerja bernama dan layar multi-panel tersimpan",
+    "continuityShotCaption": "Pulihkan sesi saat mulai, ruang kerja berkode warna, dan layar multi-panel tersimpan.",
+    "isolationTitle": "Alat mana yang butuh jaringan privat?",
+    "isolationLede": "Rutekan satu panel browser lewat SSH, beri seluruh ruang kerja VPN sendiri, atau jalankan di dalam VM Linux persisten.",
+    "boundaries": [
+      {
+        "title": "Terowongan SSH per panel",
+        "alt": "Panel browser Chromium tertanam yang diarahkan ke production-api lewat SSH sambil memuat localhost:3000",
+        "text": "Pilih koneksi SSH di panel Browser untuk membuka port localhost jarak jauh atau nama host internal secara langsung. Panel lain tetap memakai jaringan lokal Anda."
+      },
+      {
+        "title": "VPN atau proksi per ruang kerja",
+        "alt": "Pengaturan jaringan untuk ruang kerja Field dengan Corporate AnyConnect dipilih, kill switch aktif, dan rute VPN khusus ruang kerja",
+        "text": "Tetapkan WireGuard, OpenVPN, Cisco AnyConnect, Tailscale, atau proksi ke sebuah ruang kerja. Lalu lintas berjalan di userspace tanpa mengubah tabel perutean host, dilindungi oleh kill switch."
+      },
+      {
+        "title": "VM Linux persisten terisolasi",
+        "alt": "Editor ruang kerja menampilkan Isolasi ruang kerja aktif dengan ubuntu:24.04 dan folder host yang di-mount",
+        "text": "Jalankan ruang kerja di dalam VM Linux persisten miliknya sendiri di macOS. Pilih image OCI yang dapat di-boot seperti ubuntu:24.04 dan mount hanya folder yang dibutuhkan proyek tersebut."
+      }
+    ],
+    "securityTitle": "Bagaimana data ruang kerja disimpan?",
+    "securityBody": "Profil baru mengenkripsi pengaturan, pratinjau dalam cache, dan sesi browser tersimpan secara default. Kredensial tersimpan berada di brankas Anda. Anda juga dapat mengatur PIN awal dan memilih berapa lama Asura boleh menganggur sebelum terkunci.",
+    "securityMore": "Cara Asura melindungi data Anda",
+    "stackTitle": "Alat dan platform yang didukung.",
+    "stackDatabasesTitle": "Database & cache",
+    "stackDatabasesBody": "{databases} — ditambah penjelajah Redis khusus dengan pencarian kunci, inspeksi TTL, dan pub/sub.",
+    "stackFilesTitle": "Protokol file",
+    "stackFilesBody": "Jelajahi, pratinjau, dan antrekan transfer latar belakang di {fileProviders}.",
+    "stackNetworkTitle": "Rute jaringan",
+    "stackNetworkBody": "Engine userspace bawaan untuk {networkRoutes}.",
+    "stackPlatformsTitle": "Platform desktop",
+    "stackMacos": "**macOS:** {shipped} (ditandatangani dan dinotariskan, pembaruan dalam aplikasi).",
+    "stackLinux": "**Linux:** {linux} (alfa awal tanpa tanda tangan; panel Docker saat ini baca-saja, sedangkan panel Git dan ruang kerja terisolasi saat ini khusus macOS).",
+    "stackWindows": "**Windows:** {upcoming}.",
+    "stackDownloadMore": "Unduh untuk platform Anda"
+  },
+  "security": {
+    "metaTitle": "Keamanan dan privasi ruang kerja",
+    "metaDescription": "Pelajari cara Asura mengenkripsi data lokal, menangani kredensial SSH, memisahkan jaringan klien, dan mengontrol apa yang dapat diakses serta dikirim Agen AI ke model.",
+    "heroHeadline": "Cara Asura melindungi",
+    "heroEmphasis": "ruang kerja Anda.",
+    "heroLede": "Simpan kredensial di brankas lokal, pisahkan jaringan klien, dan tentukan apa yang boleh dilihat serta dilakukan Agen AI.",
+    "heroCta": "Periksa kode enkripsi",
+    "topicsAria": "Topik keamanan",
+    "topics": {
+      "device": "Data lokal",
+      "credentials": "Kredensial",
+      "isolation": "Isolasi klien",
+      "vpn": "Kill switch VPN",
+      "agent": "Akses AI",
+      "data": "Data keluar"
+    },
+    "deviceTitle": "Bagaimana jika laptop saya hilang?",
+    "deviceP1": "Profil Asura baru mengenkripsi pengaturan koneksi dan pratinjau file cache secara default, dengan kunci acak terpisah untuk masing-masing. Saat Anda keluar, Asura mengenkripsi sesi browser tersimpan, termasuk cookie, penyimpanan situs, dan riwayat penjelajahan.",
+    "deviceP2": "Jika Anda pergi saat Asura masih terbuka, kunci saat menganggur dapat mencegah orang lain mengakses sesi Anda. Atur PIN awal dan pilih batas waktu di **Pengaturan → Keamanan & Rahasia**.",
+    "deviceShotAlt": "Pengaturan Keamanan dan Rahasia dengan enkripsi aktif, kunci otomatis lima menit saat menganggur, dan opsi retensi riwayat sesi",
+    "deviceShotCaption": "Riwayat sesi nonaktif secara default. Contoh ini menyimpan hingga 100 entri selama 30 hari. Riwayat mencatat nama dan lokasi serta mengecualikan perintah, output, dan kredensial.",
+    "pinSummary": "Bagaimana PIN melindungi kunci saya?",
+    "pinP1": "Dengan brankas sistem, Asura menggabungkan PIN Anda dengan rahasia dari brankas lalu menjalankan 600.000 putaran PBKDF2 untuk menurunkan kunci pembungkus kunci enkripsi Anda. Tebakan salah berulang memicu penundaan makin lama yang tetap berlaku meski aplikasi dimulai ulang.",
+    "pinP2": "Saat kunci disegel pada startup, Anda memerlukan PIN untuk membukanya. Di Mac yang didukung, Touch ID dapat membuka kunci aplikasi setelah terkunci karena menganggur.",
+    "pinLink": "Periksa perlindungan startup",
+    "clipboardSummary": "Bisakah program terminal mengubah papan klip saya?",
+    "clipboardP1": "Profil terminal memiliki kontrol terpisah untuk membaca dan menulis papan klip. Atur penulisan papan klip ke Tanya untuk meninjau permintaan program sebelum mengganti isi papan klip Anda.",
+    "clipboardP2": "Saat Anda menempel, Asura mengganti karakter kontrol seperti Escape dengan spasi. Pemisah baris tetap berfungsi, jadi periksa perintah multibaris sebelum menempel.",
+    "credentialsTitle": "Di mana kredensial saya disimpan?",
+    "credentialsP1": "Asura menyimpan frasa sandi SSH, kata sandi database, kredensial VPN, dan kunci API di macOS Keychain atau Linux Secret Service. Jika penyimpanan sistem tidak tersedia, profil baru dapat menggunakan brankas lokal terenkripsi yang dilindungi frasa sandi.",
+    "credentialsFlowTitle": "Cara kata sandi tersimpan dikirim ke OpenSSH",
+    "credentialsFlow": [
+      {
+        "title": "Koneksi",
+        "body": "Profil hanya menyimpan referensi ke kata sandi tersimpan."
+      },
+      {
+        "title": "Tiket sekali pakai",
+        "body": "Tiket untuk koneksi ini kedaluwarsa setelah 30 detik."
+      },
+      {
+        "title": "Brankas",
+        "body": "Asura memverifikasi tiket sebelum mengambil kata sandi."
+      },
+      {
+        "title": "OpenSSH",
+        "body": "Helper menjawab prompt tanpa meletakkan kata sandi di baris perintah."
+      }
+    ],
+    "credentialsP2": "Asura mencatat akses brankas ke dalam log audit lokal. Log memakai pseudonim untuk kredensial dan tidak menyertakan nilainya.",
+    "credentialsP3": "**Kunci host SSH.** Asura meminta Anda meninjau kunci host baru dan menyematkan kunci yang Anda percaya. Jika kunci berubah, verifikasi sidik jarinya dengan pemilik server sebelum menerima.",
+    "credentialsLink": "Baca desain broker kredensial",
+    "isolationTitle": "Bagaimana cara memisahkan dua klien?",
+    "isolationP1": "Beri setiap klien ruang kerja dengan profil browser dan rute jaringannya sendiri. Anda dapat tetap masuk ke dua dasbor di alamat yang sama dengan cookie berbeda, bahkan ketika kedua klien memakai rentang IP privat yang sama. Untuk login sekali pakai, profil browser privat dibuang saat panelnya ditutup.",
+    "isolationP2": "Untuk proyek yang membutuhkan sistem file dan kernel terpisah, jalankan ruang kerja dalam VM Linux persisten di macOS. Pilih folder host mana yang akan di-mount. Folder yang di-mount dibagikan dengan guest, jadi mount hanya yang dibutuhkan proyek.",
+    "isolationShotAlt": "Editor ruang kerja dengan isolasi Linux aktif, pemilih image OCI, dan mount folder host",
+    "isolationLink": "Jelajahi pengaturan ruang kerja klien",
+    "vpnTitle": "Apa yang terjadi jika VPN saya terputus?",
+    "vpnP1": "Dengan kill switch aktif, Asura memblokir lalu lintas yang menggunakan rute ruang kerja hingga tersambung kembali. Ruang kerja lain tetap dapat menggunakan rutenya sendiri.",
+    "vpnRegularTerm": "Ruang kerja reguler",
+    "vpnRegularDesc": "Kill switch mencakup lalu lintas yang dirutekan. Program yang mengabaikan pengaturan proksi masih dapat terhubung melalui jaringan komputer Anda.",
+    "vpnIsolatedTerm": "Ruang kerja terisolasi",
+    "vpnIsolatedDesc": "VM menegakkan kill switch tepat di batas jaringan. Gunakan ini saat setiap proses di dalam guest harus berhenti mengirim lalu lintas jika terowongan gagal.",
+    "vpnLink": "Baca desain isolasi",
+    "agentTitle": "Apa yang dapat dilihat dan dilakukan Agen AI?",
+    "agentP1": "AI bersifat opsional. Jika diaktifkan, atur izin untuk setiap kapabilitas di ruang kerja. Di mode Tanya, tinjau tindakan yang diusulkan beserta targetnya sebelum Anda klik Setujui Sekali atau Tolak. Mengetik di terminal langsung mengambil kembali kendali dari agen.",
+    "agentShotAlt": "Agen AI meminta izin membuka fleet.example.dev di browser, dengan tombol Tolak dan Setujui Sekali",
+    "agentShotCaption": "Menyetujui permintaan ini mengizinkan satu navigasi ke alamat yang ditampilkan.",
+    "agentP2": "Asura memberi agen handle sesi tanpa menyerahkan kata sandi tersimpan. Secara default Asura menyensor rahasia yang dikenali saat ditempel ke obrolan. Tinjau output terminal yang dibagikan secara terpisah, karena perintah bisa saja mencetak nilai sensitif.",
+    "agentPermissionsLink": "Bandingkan mode izin",
+    "agentThreatModelLink": "Baca model ancaman agen",
+    "dataTitle": "Apa yang keluar dari mesin saya?",
+    "dataLede": "Asura tidak memerlukan akun cloud dan tidak mengirim telemetri penggunaan.",
+    "dataItems": [
+      {
+        "term": "Server dan layanan",
+        "desc": "Perintah, kueri, dan transfer file dikirim ke host yang Anda pilih, menggunakan koneksi dan rute jaringan yang dikonfigurasi untuk setiap panel."
+      },
+      {
+        "term": "Penyedia AI",
+        "desc": "Pesan dan konteks bersama, termasuk output terminal dan halaman yang diperiksa, dikirim ke penyedia model yang Anda konfigurasi. Pilih model lokal agar inferensi tetap di mesin Anda."
+      },
+      {
+        "term": "Alat eksternal",
+        "desc": "Server MCP lokal Asura nonaktif secara default. Jika diaktifkan, klien yang terhubung dapat meminta alat di bawah izin ruang kerja Anda dan menerima hasilnya. Setiap klien mengontrol apa yang dikirimkannya lebih lanjut."
+      },
+      {
+        "term": "Pemeriksaan pembaruan",
+        "desc": "Build dengan pembaruan dalam aplikasi menghubungi GitHub untuk memeriksa rilis baru. [Periksa kode pembaruan](updateCode)."
+      }
+    ],
+    "finishTitle": "Coba Asura",
+    "finishCta": "Unduh untuk macOS atau Linux"
+  },
+  "ai": {
+    "metaTitle": "Agen AI, izin, dan privasi",
+    "metaDescription": "Pelajari cara Agen AI dalam proses opsional milik Asura bekerja di terminal, browser yang dirutekan SSH, database, dan klaster Kubernetes Anda dengan persetujuan eksplisit, ambil alih papan ketik instan, dan brankas kredensial.",
+    "heroHeadline": "AI di alat Anda,",
+    "heroEmphasis": "sesuai kendali Anda.",
+    "heroLede": "Izinkan agen opsional membantu di terminal, browser, database, dan klaster Anda. Pilih penyedia sendiri atau jalankan model lokal dengan Ollama.",
+    "heroCta": "Bandingkan izin",
+    "topicsAria": "Topik AI",
+    "topics": {
+      "agent": "Kontrol agen",
+      "permissions": "Izin",
+      "data": "Berbagi data"
+    },
+    "agentTitle": "Bagaimana cara kerja agen?",
+    "agentLede": "Agen berjalan secara lokal di dalam Asura dan bekerja di sesi yang sudah Anda buka. Anda tidak perlu memasang apa pun di server.",
+    "agentShotAlt": "Asura meminta persetujuan eksplisit untuk menskalakan deployment/api dari 2 menjadi 3 replika, dengan tombol Tolak dan Setujui Sekali serta penyensoran rahasia mentah aktif",
+    "agentShotCaption": "Persetujuan mode Tanya untuk perubahan Kubernetes: klaster, namespace, dan diff yang tepat ditampilkan sebelum eksekusi, dengan penyensoran rahasia aktif di kanan bawah.",
+    "agentRows": [
+      {
+        "title": "Mengendalikan terminal nyata & browser lewat SSH",
+        "body": "Mengirim penekanan tombol nyata melalui sesi SSH Anda yang ada — sehingga dapat menangani prompt interaktif, `vim`, dan TUI — serta memeriksa halaman web lewat terowongan SSH melalui snapshot aksesibilitas semantik, bukan menebak koordinat."
+      },
+      {
+        "title": "Persetujuan bertipe dengan target tepat",
+        "body": "Di mode Tanya, setiap tindakan pengubah status menampilkan sumber daya, perintah, atau pratinjau diff yang tepat. Setujui sekali atau tolak dalam satu klik."
+      },
+      {
+        "title": "Ambil alih papan ketik seketika",
+        "body": "Tekan tombol apa pun di terminal yang sedang dikendalikan agen dan hak inputnya langsung dicabut. Anda tidak pernah perlu berebut kendali shell dengan agen."
+      },
+      {
+        "title": "Kredensial tersimpan tetap di brankas Anda",
+        "body": "Agen menggunakan handle sesi untuk bekerja dengan koneksi tersimpan. Asura mengambil kredensial dari brankas saat terhubung dan menyensor rahasia yang dikenali saat ditempel ke obrolan secara default."
+      }
+    ],
+    "permissionsTitle": "Apa yang boleh dilakukan agen secara mandiri?",
+    "permissionsLede": "Atur tingkat izin untuk setiap kapabilitas di setiap ruang kerja.",
+    "permissions": [
+      {
+        "level": "Nonaktif",
+        "badge": "Dinonaktifkan",
+        "text": "Kapabilitas sepenuhnya tidak tersedia bagi agen. Kubernetes dan otomasi aplikasi desktop dimulai dalam status Nonaktif secara default."
+      },
+      {
+        "level": "Tanya",
+        "badge": "Default untuk perubahan",
+        "text": "Setiap perintah, edit file, penulisan SQL, atau perubahan klaster yang diusulkan akan berhenti dan menampilkan target tepatnya sampai Anda mengklik Setujui Sekali atau Tolak."
+      },
+      {
+        "level": "Otomatis",
+        "badge": "Rutin & baca-saja",
+        "text": "Mengizinkan pengamatan yang memenuhi syarat dan tindakan rutin tanpa meminta persetujuan tiap kali. Klik dan penekanan tombol di aplikasi desktop lain tetap memerlukan persetujuan."
+      },
+      {
+        "level": "Akses penuh",
+        "badge": "Berbatas waktu",
+        "text": "Secara eksplisit memberi otonomi lebih luas selama rentang waktu tetap yang Anda pilih di dalam ruang kerja saat ini."
+      }
+    ],
+    "dataTitle": "Ke mana data Anda pergi?",
+    "dataLede": "Anda memilih model atau alat eksternal mana yang melihat konteks ruang kerja. Asura tidak memiliki proksi AI terkelola dan tidak mengirim telemetri penggunaan.",
+    "dataLocalTitle": "Tetap di komputer Anda",
+    "dataLocalBody": "Agen berjalan di dalam aplikasi desktop. Asura menyimpan kredensial tersimpan di [brankas kredensial Anda](credentials). Rahasia yang tercetak di terminal tetap dapat muncul pada output yang Anda bagikan ke model.",
+    "dataModelTitle": "Hanya dikirim ke model pilihan Anda",
+    "dataModelBody": "Pesan, output terminal terpilih, dan konten halaman yang diperiksa dikirim langsung dari mesin Anda ke penyedia yang dikonfigurasi — atau tetap 100% lokal dengan Ollama.",
+    "dataSupportedNow": "**Didukung sekarang:** {providers}.",
+    "dataComingSoon": "Segera hadir: {providersComingSoon}.",
+    "dataMcpTitle": "Agen eksternal lewat MCP localhost",
+    "dataMcpBody": "Lebih suka memakai Claude Code, Codex, atau klien MCP lainnya? Aktifkan server MCP localhost opsional milik Asura (nonaktif secara default). Alat eksternal melewati izin ruang kerja, prompt persetujuan, dan jejak audit yang sama persis.",
+    "dataMcpLink": "Baca panduan pengaturan MCP"
+  },
+  "start": {
+    "metaTitle": "Unduh dan mulai",
+    "metaDescription": "Unduh Asura untuk macOS (Apple silicon) atau Linux (.deb, .rpm, AppImage, .tar.gz), pasang dalam hitungan detik, dan coba ruang kerja pertama Anda yang dirutekan lewat SSH.",
+    "heroHeadline": "Dapatkan Asura untuk",
+    "heroEmphasis": "macOS dan Linux.",
+    "heroLede": "Gratis dan sumber terbuka di bawah AGPL-3.0-only. Alfa awal berjalan di Apple silicon dan Linux. Windows segera hadir.",
+    "heroCta": "Panduan instalasi",
+    "installTitle": "Siap jalan dalam semenit.",
+    "installLede": "Di macOS, ekstrak dan seret Asura ke Applications (ditandatangani dan dinotariskan, dengan pembaruan dalam aplikasi). Di Linux, salin perintah paket di bawah.",
+    "installMore": "Catatan lengkap Linux & sandbox",
+    "installTabsAria": "Format paket Linux",
+    "installTabs": {
+      "deb": {
+        "label": "Debian / Ubuntu (.deb)",
+        "note": "Memasang di /opt/asura, menambahkan asura ke PATH, dan menyiapkan helper sandbox Chromium. Ganti linux-x64 dengan linux-arm64 pada ARM."
+      },
+      "rpm": {
+        "label": "Fedora / RHEL (.rpm)",
+        "note": "Memasang di /opt/asura, menambahkan asura ke PATH, dan mengonfigurasi pustaka yang diperlukan. Ganti linux-x64 dengan linux-arm64 pada ARM."
+      },
+      "appimage": {
+        "label": "AppImage (pembaruan dalam aplikasi)",
+        "note": "Memperbarui diri secara langsung. Memerlukan FUSE (fuse3) dan keyring desktop yang tidak terkunci. Gunakan Asura-aarch64.AppImage pada ARM."
+      }
+    },
+    "firstSessionTitle": "Coba localhost jarak jauh lewat SSH.",
+    "firstSessionLede": "Cara tercepat merasakan perbedaan Asura — tanpa perlu kunci API AI.",
+    "firstSessionSteps": [
+      {
+        "title": "01   Hubungkan terminal SSH",
+        "body": "Buat koneksi SSH baru memakai kunci yang ada, SSH agent, atau kata sandi, lalu buka panel terminal di host tersebut."
+      },
+      {
+        "title": "02   Arahkan panel Browser ke host yang sama",
+        "body": "Bagi panel Browser di samping terminal, ubah pemilih host dari `Lokal` ke koneksi SSH Anda, lalu buka layanan yang mendengarkan di server jarak jauh (misalnya `http://localhost:3000`)."
+      },
+      {
+        "title": "03   Simpan tata letak sebagai layar",
+        "body": "Tambahkan panel Database, Docker, atau Proses yang diarahkan ke host yang sama, lalu simpan layar agar seluruh lingkungan terbuka kembali dalam satu klik lain kali."
+      }
+    ],
+    "firstSessionMore": "Jelajahi semua panel & fitur ruang kerja",
+    "faqTitle": "FAQ instalasi & platform",
+    "faqs": [
+      {
+        "q": "Terminal SSH saya terhubung, tetapi panel Browser tidak bisa menjangkau localhost di server.",
+        "a": "Pastikan pemilih host panel Browser disetel ke koneksi SSH Anda (bukan Lokal), layanan Anda memang mendengarkan di port tersebut, dan server SSH mengizinkan penerusan TCP (AllowTcpForwarding yes)."
+      },
+      {
+        "q": "Paket Linux mana yang sebaiknya saya pilih?",
+        "a": "Gunakan .deb di Debian/Ubuntu dan .rpm di Fedora/RHEL — keduanya mengonfigurasi helper sandbox Chromium secara otomatis (diperlukan di Ubuntu 24.04+ yang membatasi unprivileged user namespace). Gunakan AppImage jika ingin pembaruan dalam aplikasi, atau arsip .tar.gz untuk distribusi lain."
+      },
+      {
+        "q": "Apa perbedaan platform saat ini antara macOS dan Linux?",
+        "a": "Asura untuk {shipped} mencakup panel Git, ruang kerja terisolasi, build bertanda tangan, dan pembaruan dalam aplikasi. Build awal untuk {linux} belum ditandatangani dan memiliki panel Docker baca-saja. {upcoming}."
+      },
+      {
+        "q": "Bisakah saya menggunakan Asura sepenuhnya lokal tanpa server jarak jauh atau AI?",
+        "a": "Ya. Buka terminal Ghostty lokal, arahkan Browser ke server dev lokal Anda, jelajahi SQLite, PostgreSQL, dan Docker lokal, serta simpan tata letak multi-panel — tanpa mengonfigurasi AI sama sekali."
+      }
+    ],
+    "onwardBuild": "Bangun dari kode sumber di GitHub",
+    "onwardAi": "Pelajari cara kerja AI & izin →"
+  },
+  "useCasePage": {
+    "exploreAllPanels": "Jelajahi semua 10 panel",
+    "overviewTopic": "Ringkasan",
+    "tableBefore": "Sebelumnya",
+    "tableAfter": "Dengan Asura",
+    "faqTitle": "FAQ {label}"
+  },
+  "useCases": {
+    "remote-servers": {
+      "label": "SSH & Server Jarak Jauh",
+      "audience": "Insinyur Backend & Sistem",
+      "summary": "Buka localhost jarak jauh di panel browser, jelajahi file lewat SFTP, pantau proses, dan jaga build tetap berjalan meski Wi-Fi putus — tanpa memasang apa pun di server.",
+      "pageTitle": "Asura untuk SSH & server Linux jarak jauh",
+      "description": "Kelola server Linux jarak jauh dari satu jendela desktop native: terminal SSH Ghostty, browser yang dirutekan SSH untuk localhost jarak jauh, file SFTP, statistik proses langsung, dan kelangsungan tmux/Screen otomatis tanpa agen server.",
+      "hero": {
+        "headline": "Satu host SSH.",
+        "emphasis": "Semua alat Anda.",
+        "lede": "Buka localhost jarak jauh, edit file, kueri database, dan pantau proses lewat koneksi SSH yang sama. Tanpa perlu memasang apa pun di server.",
+        "alt": "Empat terminal Asura native dalam grid terpisah yang terhubung ke production-api, staging-web, local-dev, dan kontainer Docker"
+      },
+      "comparisons": [
+        {
+          "before": "Menjalankan ssh -L 3000:localhost:3000 setiap kali butuh server dev jarak jauh atau panel admin internal.",
+          "after": "Pilih host SSH di panel Browser Asura lalu buka localhost:3000 secara langsung. DNS dan lalu lintas diselesaikan di server."
+        },
+        {
+          "before": "Kehilangan build 20 menit atau log migrasi saat laptop sleep atau Wi-Fi terputus.",
+          "after": "Kelangsungan tmux atau GNU Screen terkelola menjaga proses jarak jauh tetap hidup dan menyambung kembali otomatis dengan scrollback utuh."
+        },
+        {
+          "before": "Membuka Cyberduck untuk file, TablePlus untuk SQL, dan skrip terpisah untuk CPU dan memori.",
+          "after": "Ubah panel mana pun dari Lokal ke host SSH Anda — file, database, proses, dan statistik bekerja lewat koneksi SSH yang sama."
+        }
+      ],
+      "examples": {
+        "localhost": {
+          "label": "Browser jarak jauh",
+          "title": "Periksa server dev privat atau dasbor admin di VM cloud",
+          "scenario": "Layanan Anda mendengarkan di 127.0.0.1:3000 pada server internal tanpa port publik. Buka panel Browser di samping terminal SSH Anda, alihkan pemilih host ke koneksi SSH tersebut, lalu muat http://localhost:3000 secara langsung.",
+          "points": [
+            "Nama host internal dan IP subnet privat diselesaikan di mesin jarak jauh, bukan di laptop Anda.",
+            "Muat ulang halaman sambil memantau log akses server mengalir tepat di sebelahnya.",
+            "Simpan tampilan terpisah sebagai layar agar kedua panel dapat dibuka kembali dalam satu klik lain kali."
+          ],
+          "alt": "Panel browser Chromium tertanam yang diarahkan ke production-api lewat SSH sambil memuat localhost:3000"
+        },
+        "continuity": {
+          "label": "Kelangsungan",
+          "title": "Tutup laptop di tengah build tanpa mematikan tugas jarak jauh",
+          "scenario": "Mulai kompilasi panjang, pencadangan, atau migrasi database di server jarak jauh, lalu pindah dari Wi-Fi kantor ke tethering atau tutup laptop. Asura membungkus shell jarak jauh dalam sesi tmux atau GNU Screen terkelola asura-* yang sudah ada di server.",
+          "points": [
+            "Saat Anda menyambung kembali atau membuka ulang Asura, terminal menempel lagi ke sesi yang berjalan dengan scrollback utuh.",
+            "Tanpa daemon atau agen sisi server yang harus dipasang — jika tmux maupun Screen tidak ada, Asura beralih mulus ke SSH biasa.",
+            "Panggil host, layar, atau panel tersimpan mana pun seketika dari palet perintah atau Terminal Cepat global."
+          ]
+        },
+        "processes": {
+          "label": "Proses",
+          "title": "Periksa lonjakan CPU, memori, dan file konfigurasi jarak jauh tanpa memasang agen",
+          "scenario": "VM produksi melambat. Arahkan Proses dan Statistik ke host SSH untuk mengurutkan proses langsung dan melihat grafik CPU, memori, serta jaringan — lalu buka File lewat SFTP di panel sebelah untuk memeriksa log atau konfigurasi.",
+          "points": [
+            "File mendukung {fileProviders} dengan pratinjau bawaan untuk teks, gambar, PDF, hex, dan arsip.",
+            "Pemantauan mengambil sampel lewat perintah biasa di sesi SSH yang ada — tidak ada port exporter yang perlu dibuka.",
+            "Asura menyimpan kata sandi dan frasa sandi SSH di brankas kredensial Anda."
+          ],
+          "alt": "Pemantau proses langsung yang dapat diurutkan menampilkan PID, CPU, dan penggunaan memori di dalam Asura"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Apakah Asura memasang sesuatu di server Linux saya?",
+          "a": "Tidak. Semua yang bersifat jarak jauh memakai SSH dan SFTP standar. Kelangsungan sesi memanfaatkan tmux atau GNU Screen yang sudah terpasang di host, dan pemantauan memakai perintah sistem standar lewat SSH."
+        },
+        {
+          "q": "Apa yang dibutuhkan browser jarak jauh di server SSH?",
+          "a": "Hanya penerusan TCP SSH standar (AllowTcpForwarding yes). Anda tidak perlu membuka port firewall atau menjalankan reverse proxy di mesin tersebut."
+        },
+        {
+          "q": "Apakah kompatibel dengan ~/.ssh/config dan ssh-agent saya yang sudah ada?",
+          "a": "Ya. Anda bisa terhubung memakai kunci SSH, ssh-agent, atau kata sandi, dengan verifikasi kunci host serta kredensial tersimpan di brankas Anda."
+        }
+      ]
+    },
+    "devops": {
+      "label": "DevOps & Kubernetes",
+      "audience": "SRE & Insinyur Platform",
+      "summary": "Satukan pod Kubernetes, rilis Helm, log Docker, database SQL, dan dasbor privat dalam tata letak tersimpan — dengan bantuan AI opsional yang dijaga persetujuan eksplisit.",
+      "pageTitle": "Asura untuk DevOps, Docker, dan Kubernetes",
+      "description": "Ruang kerja desktop native untuk SRE dan insinyur platform: beban kerja Kubernetes, log pod, riwayat Helm, kontainer Docker, database, Redis, dan dasbor yang dirutekan SSH dalam satu jendela.",
+      "hero": {
+        "headline": "Klaster Anda",
+        "emphasis": "dalam satu tampilan.",
+        "lede": "Satukan pod Kubernetes, log kontainer, kueri database, dan dasbor privat. Buka kembali seluruh tata letak saat peringatan berikutnya masuk.",
+        "alt": "Panel Kubernetes Asura menampilkan pod lintas namespace di samping log kontainer streaming dengan tombol kontainer sebelumnya"
+      },
+      "comparisons": [
+        {
+          "before": "Berpindah-pindah antara kubectl di satu terminal, Lens di jendela lain, Docker Desktop, dan browser untuk metrik.",
+          "after": "Periksa pod, log kontainer sebelumnya, revisi Helm, aliran Docker, dan UI web internal berdampingan."
+        },
+        {
+          "before": "Menyiapkan ulang port forward dan pembagian terminal setiap kali mendapat panggilan insiden untuk layanan yang sama.",
+          "after": "Simpan tata letak layar per layanan sekali saja lalu buka kembali ruang kerja insiden persis seperti sebelumnya dalam satu klik."
+        },
+        {
+          "before": "Khawatir asisten coding AI menjalankan perintah kubectl yang merusak tanpa bertanya.",
+          "after": "Tindakan Kubernetes dimulai Nonaktif; di mode Tanya, setiap penskalaan, rollback, atau perubahan manifest menampilkan diff tepatnya dan menunggu klik Anda."
+        }
+      ],
+      "examples": {
+        "helm": {
+          "label": "Rilis Helm",
+          "title": "Lacak deploy yang rusak dari log CrashLoopBackOff hingga riwayat revisi Helm",
+          "scenario": "Layanan mulai mengembalikan 502 setelah rollout. Buka layar produksi tersimpan Anda: periksa pod yang belum siap, baca log kontainer sebelumnya yang crash, dan bandingkan rilis Helm terbaru tanpa meninggalkan jendela.",
+          "points": [
+            "Menggunakan konteks kubeconfig Anda yang ada dengan pembaruan beban kerja langsung lintas namespace.",
+            "Streaming log pod, buka shell exec kontainer interaktif, kelola port forward, dan lihat atau terapkan manifest setelah ditinjau.",
+            "Pantau riwayat rilis Helm, bandingkan revisi, dan tangani pemeliharaan node di panel native yang sama."
+          ],
+          "alt": "Panel Kubernetes Asura menampilkan rilis Helm dan riwayat revisi di samping navigasi klaster"
+        },
+        "docker": {
+          "label": "Log Docker",
+          "title": "Periksa stack Docker lokal atau jarak jauh berdampingan dengan log kontainer langsung",
+          "scenario": "Cek stack staging yang berjalan di host jarak jauh lewat SSH atau daemon Docker lokal. Kelompokkan kontainer menurut proyek Compose, saring log streaming, periksa volume dan jaringan, atau masuk ke shell kontainer.",
+          "points": [
+            "Bekerja dengan engine Docker lokal maupun daemon jarak jauh yang dijangkau lewat SSH.",
+            "Streaming dan cari log kontainer dengan baris konteks sambil tetap membuka panel database atau Redis di sebelahnya.",
+            "Catatan: di Linux panel Docker saat ini baca-saja; kontrol siklus hidup kontainer penuh tersedia di macOS."
+          ],
+          "alt": "Panel Docker Asura menampilkan daftar stack Compose dan kontainer di samping log streaming yang dapat dicari"
+        },
+        "approval": {
+          "label": "Persetujuan AI",
+          "title": "Biarkan Agen AI opsional memeriksa log — dan berhenti sebelum mengubah klaster",
+          "scenario": "Minta agen memeriksa pod yang gagal atau mengusulkan perubahan replika. Ia membaca status klaster lalu menampilkan kartu persetujuan bertipe yang menunjukkan klaster, namespace, dan perubahan tepatnya sebelum apa pun dijalankan.",
+          "points": [
+            "Kapabilitas Kubernetes dan desktop dimulai Nonaktif secara default — aktifkan hanya yang Anda inginkan per ruang kerja.",
+            "Pilih Setujui Sekali atau Tolak untuk setiap perubahan. Kredensial tersimpan tetap berada di brankas Anda.",
+            "Lebih suka Claude Code atau Codex? Ekspos alat Asura melalui server MCP localhost opsional dengan persetujuan yang sama persis."
+          ],
+          "alt": "Panel pod Kubernetes di samping Agen AI Asura menampilkan kartu persetujuan untuk menskalakan deployment/api dari 2 ke 3 replika"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Apakah Asura menggantikan kubectl dan Helm atau bekerja berdampingan?",
+          "a": "Keduanya. Anda mendapatkan UI Kubernetes native yang cepat untuk beban kerja, log, exec, port forward, manifest, dan riwayat Helm — ditambah terminal Ghostty tepat di sebelahnya kapan pun Anda ingin menjalankan kubectl langsung."
+        },
+        {
+          "q": "Bisakah saya memantau host jarak jauh tanpa agen Prometheus atau Datadog?",
+          "a": "Ya. Panel Proses dan Statistik Asura mengambil sampel CPU, memori, dan jaringan langsung lewat SSH biasa, dan Kubernetes juga terintegrasi dengan metrik klaster jika tersedia."
+        },
+        {
+          "q": "Apakah Docker didukung di macOS maupun Linux?",
+          "a": "Ya, namun pada alfa awal Linux saat ini, panel Docker bersifat baca-saja (inspeksi kontainer dan streaming log). Tindakan kontainer penuh tersedia di macOS."
+        }
+      ]
+    },
+    "client-work": {
+      "label": "Jaringan Klien & VPN",
+      "audience": "Konsultan & Tim Multi-Klien",
+      "summary": "Jalankan WireGuard, Tailscale, Cisco AnyConnect, dan OpenVPN di ruang kerja terpisah secara bersamaan — dengan cookie terisolasi, koneksi SSH, dan VM Linux opsional.",
+      "pageTitle": "Asura untuk konsultan dan beberapa VPN klien",
+      "description": "Buka beberapa lingkungan klien secara bersamaan di satu laptop: VPN userspace per ruang kerja dengan kill switch, cookie browser terenkripsi terpisah, dan VM Linux persisten opsional.",
+      "hero": {
+        "headline": "Dua VPN klien.",
+        "emphasis": "Satu laptop.",
+        "lede": "Beri setiap klien ruang kerja dengan rute VPN dan profil browser sendiri. Tetap terhubung ke kedua jaringan sementara laptop Anda mempertahankan koneksi biasanya.",
+        "alt": "Pengaturan jaringan untuk ruang kerja Field dengan Corporate AnyConnect dipilih, kill switch aktif, dan rute VPN khusus ruang kerja"
+      },
+      "comparisons": [
+        {
+          "before": "Menyalakan dan mematikan klien VPN seluruh sistem seharian karena dua klien sama-sama memakai subnet privat atau admin.internal.",
+          "after": "Jalankan WireGuard di Ruang Kerja A dan Cisco AnyConnect atau Tailscale di Ruang Kerja B bersamaan — jaringan host Anda tetap tak tersentuh."
+        },
+        {
+          "before": "Keluar dari AWS, Grafana, atau dasbor admin setiap kali berganti profil browser antar klien.",
+          "after": "Setiap ruang kerja memiliki profil Chromium terenkripsi dan cookie sendiri, sehingga setiap dasbor klien tetap masuk secara terpisah."
+        },
+        {
+          "before": "Memasang SDK, alat CLI, dan sertifikat milik satu klien ke OS host Anda bercampur dengan milik klien lain.",
+          "after": "Beri setiap klien VM Linux persisten di macOS dan mount hanya folder proyek mereka."
+        }
+      ],
+      "examples": {
+        "vpn": {
+          "label": "Perutean VPN",
+          "title": "Buka dua jaringan klien berdampingan tanpa membajak koneksi laptop Anda",
+          "scenario": "Klien A butuh WireGuard; Klien B memakai Cisco AnyConnect; lab pribadi Anda berada di exit node Tailscale. Tambahkan ketiganya sekali di Jaringan Asura lalu ikat masing-masing ruang kerja ke terowongannya sendiri.",
+          "points": [
+            "Engine userspace bawaan untuk {networkRoutes} — tanpa ekstensi kernel atau profil VPN sistem.",
+            "Ganti atau jeda rute ruang kerja dari bilah judul tanpa memengaruhi ruang kerja lain atau aplikasi lain di mesin Anda.",
+            "Kill switch bawaan menghentikan lalu lintas ruang kerja yang dirutekan jika terowongan putus alih-alih bocor ke koneksi langsung Anda."
+          ],
+          "alt": "Rute jaringan dengan Personal WireGuard sebagai default dan Corporate AnyConnect ditetapkan ke ruang kerja Field"
+        },
+        "isolation": {
+          "label": "VM Linux",
+          "title": "Isolasi proyek klien sensitif di dalam VM Linux persisten miliknya sendiri",
+          "scenario": "Repositori klien membutuhkan toolchain Linux tertentu atau pemisahan host yang ketat. Aktifkan Isolasi ruang kerja di Pengaturan Ruang Kerja pada macOS untuk menjalankan terminal, lalu lintas browser, file, dan sesi database ruang kerja tersebut di dalam VM Linux khusus.",
+          "points": [
+            "Menutup ruang kerja akan menghentikan VM. Disk-nya menyimpan paket dan file Anda untuk sesi berikutnya.",
+            "Mount hanya folder host yang Anda pilih — baca-saja atau baca-tulis — atau tidak usah mount sama sekali.",
+            "Padukan isolasi VM dengan VPN ruang kerja agar setiap proses di dalam VM hanya bisa keluar melalui terowongan tersebut."
+          ],
+          "alt": "Editor ruang kerja dengan Isolasi ruang kerja aktif, image ubuntu:24.04, dan mount folder bersama baca-saja/baca-tulis"
+        },
+        "switching": {
+          "label": "Ruang Kerja",
+          "title": "Beralih antar konteks klien dalam satu klik dengan ruang kerja berkode warna",
+          "scenario": "Beri setiap klien ikon ruang kerja, warna, sesi browser, dan layar tersimpan yang berbeda. Melompat dari standup pagi Klien A langsung ke tinjauan produksi Klien B tanpa beban berpindah konteks.",
+          "points": [
+            "Koneksi, rute, cookie browser, dan tata letak tersimpan tetap rapi terpisah per ruang kerja.",
+            "Asura menyimpan kredensial VPN di brankas Anda dan dapat terkunci otomatis saat Anda meninggalkan meja.",
+            "Agen AI dibatasi ketat pada panel-panel di dalam ruang kerja tempatnya berada."
+          ],
+          "alt": "Pengaturan Ruang Kerja dan Layar menampilkan ruang kerja bernama dengan lencana Terisolasi dan Jaringan khusus di samping layar tersimpan"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Apakah VPN ruang kerja mengubah tabel perutean sistem laptop saya?",
+          "a": "Tidak. Asura menjalankan setiap terowongan di userspace di dalam aplikasi. Browser biasa, Slack, panggilan video, dan ruang kerja lain tetap memakai rutenya sendiri."
+        },
+        {
+          "q": "Apa yang terjadi jika VPN klien terputus tiba-tiba?",
+          "a": "Dengan kill switch aktif, lalu lintas yang dirutekan di ruang kerja itu berhenti alih-alih diam-diam beralih ke koneksi langsung Anda. Di dalam VM Linux terisolasi, VM sendiri tidak punya rute keluar lain."
+        },
+        {
+          "q": "Kapan saya membutuhkan VM selain VPN?",
+          "a": "VPN ruang kerja merutekan lalu lintas untuk klien tersebut. Tambahkan VM saat proyek juga memerlukan toolchain Linux sendiri, sistem file sendiri, atau pembatasan folder host mana yang boleh diakses."
+        }
+      ]
+    },
+    "full-stack": {
+      "label": "Pengembangan Full-Stack",
+      "audience": "Pengembang Produk & Full-Stack",
+      "summary": "Gabungkan terminal Ghostty, browser tertanam, 11 database SQL, Redis, diff Git, log Docker, dan VM proyek terisolasi dalam satu aplikasi desktop native yang cepat.",
+      "pageTitle": "Asura untuk pengembangan full-stack",
+      "description": "Ruang kerja desktop native yang cepat untuk pengembang full-stack: terminal Ghostty, Chromium tertanam, PostgreSQL, MySQL, SQLite, dan ClickHouse, Redis, diff dan staging Git, log Docker, serta lingkungan proyek terisolasi.",
+      "hero": {
+        "headline": "Full stack Anda",
+        "emphasis": "dalam satu jendela.",
+        "lede": "Jalankan server, pratinjau aplikasi Anda, periksa PostgreSQL dan Redis, serta tinjau perubahan Git bersama-sama. Arahkan panel yang sama ke staging lewat SSH.",
+        "alt": "Grid terminal multi-host Asura menampilkan shell pengembangan lokal, staging, produksi, dan Docker berdampingan"
+      },
+      "comparisons": [
+        {
+          "before": "Bolak-balik Alt-Tab antara terminal, Chrome, TablePlus, GUI Redis, Docker Desktop, dan klien Git.",
+          "after": "Bagi dan simpan satu tata letak ruang kerja per proyek dengan semua alat native dan terhubung ke koneksi yang sama."
+        },
+        {
+          "before": "Berjibaku dengan konflik versi Node.js, Python, atau PostgreSQL antar proyek di laptop Anda.",
+          "after": "Beri setiap proyek VM Linux persisten di macOS dengan dependensi dan alatnya sendiri."
+        },
+        {
+          "before": "Membayar beberapa langganan terpisah hanya untuk membuka tabel SQL, kunci Redis, dan server SFTP.",
+          "after": "11 mesin database SQL, Redis, file SFTP, S3, dan SMB, Docker, Kubernetes, serta Git semuanya sudah terpasang dan sumber terbuka."
+        }
+      ],
+      "examples": {
+        "sql": {
+          "label": "Tabel SQL",
+          "title": "Periksa dan edit PostgreSQL, MySQL, SQLite, atau ClickHouse secara inline",
+          "scenario": "Menguji alur checkout secara lokal atau memverifikasi migrasi di staging? Buka Database tepat di samping terminal untuk menyaring baris, mengedit nilai inline, memeriksa struktur tabel, dan menjalankan SQL sadar skema.",
+          "points": [
+            "Dukungan bawaan untuk {databases}.",
+            "Hubungkan secara lokal atau lewat terowongan mulus melalui koneksi SSH tersimpan mana pun.",
+            "Beralih antara Data, Struktur, dan Indeks tanpa meninggalkan panel."
+          ],
+          "alt": "Penjelajah tabel PostgreSQL dengan editor baris inline dan bilah kueri SQL di dalam Asura"
+        },
+        "redis": {
+          "label": "Kunci Redis",
+          "title": "Debug sesi cache dan TTL di Redis berdampingan dengan log API",
+          "scenario": "API terus mengembalikan status pengguna lama. Buka Redis di sebelah log Docker atau terminal untuk memindai kunci, memeriksa hash dan pohon JSON, mengecek sisa TTL, atau memantau kanal pub/sub secara langsung.",
+          "points": [
+            "Tampilan sesuai tipe untuk hash, list, set, sorted set, stream, pohon JSON, dan time series.",
+            "Periksa dan sesuaikan TTL atau edit bidang langsung; bekerja dengan konfigurasi Standalone, Sentinel, dan Klaster.",
+            "Biarkan database, Redis, dan aliran log Docker terbuka berdampingan dalam layar debugging tersimpan."
+          ],
+          "alt": "Panel Redis Asura menampilkan kunci yang dipindai, TTL, nilai bidang hash, dan editor inline"
+        },
+        "git": {
+          "label": "Perubahan Git",
+          "title": "Tinjau diff, stage per hunk, dan kelola worktree di panel Git native",
+          "scenario": "Sebelum push branch, tinjau perubahan yang belum di-stage, stage hunk tertentu, periksa riwayat commit, pindah branch, atau lompat antar Git worktree tanpa membuka aplikasi lain.",
+          "points": [
+            "Penampil diff native, staging hunk, branch, stash, worktree, rebase, cherry-pick, bisect, blame, dan penandatanganan commit.",
+            "Biarkan server dev lokal berjalan di terminal Ghostty tepat di samping diff Git dan browser tertanam.",
+            "Catatan: panel Git saat ini tersedia di macOS, dengan dukungan Linux dalam rencana."
+          ],
+          "alt": "Panel Git Asura dengan branch, worktree, pohon file staged/unstaged, dan penampil diff dengan sorotan sintaksis"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Apakah Asura menggantikan editor kode atau IDE saya?",
+          "a": "Tidak — tetap gunakan VS Code, Neovim, JetBrains, atau editor favorit Anda. Asura menggantikan tumpukan alat pendukung di sekitarnya seperti terminal, terowongan SSH, GUI database, alat Redis, dasbor Docker dan Kubernetes, serta pengalih VPN."
+        },
+        {
+          "q": "Bisakah saya membuka folder proyek langsung dari shell saya?",
+          "a": "Ya. Pasang helper CLI dari Pengaturan atau paket Linux, lalu jalankan asura open PATH untuk membuka folder langsung ke ruang kerja."
+        },
+        {
+          "q": "Mesin database apa saja yang sudah disertakan langsung?",
+          "a": "{databases}, ditambah penjelajah kunci dan pub/sub Redis khusus."
+        }
+      ]
+    },
+    "ai-agent": {
+      "label": "Operasi AI yang Aman",
+      "audience": "Tim yang Memakai AI di Sistem Nyata",
+      "summary": "Jalankan Agen AI dalam proses di dalam terminal, browser yang dirutekan SSH, database, dan klaster Anda — dengan persetujuan mode Tanya, ambil alih papan ketik instan, dan brankas kredensial.",
+      "pageTitle": "Asura untuk alur kerja server dan dev berbantuan AI yang aman",
+      "description": "Agen AI dalam proses opsional yang beroperasi di terminal SSH nyata, browser privat, database, dan klaster Kubernetes — dengan prompt persetujuan eksplisit, ambil alih papan ketik instan, kredensial di brankas, dan MCP localhost.",
+      "hero": {
+        "headline": "Agen yang selalu",
+        "emphasis": "bisa Anda hentikan.",
+        "lede": "Selidiki deployment yang gagal dengan AI di ruang kerja yang sama. Tinjau perubahan yang diusulkan di mode Tanya dan ambil alih terminal cukup dengan satu tombol.",
+        "alt": "Agen AI Asura menunggu persetujuan untuk membuka fleet.example.dev di browser tertanam di samping terminal SSH"
+      },
+      "comparisons": [
+        {
+          "before": "Menyalin dan menempel output terminal, error SQL, dan tangkapan layar ke jendela obrolan AI terpisah.",
+          "after": "Agen melihat langsung terminal, halaman browser yang dirutekan SSH, database, dan klaster di ruang kerja aktif — tanpa perlu agen server."
+        },
+        {
+          "before": "Membiarkan agen CLI otonom menjalankan perintah shell tanpa ditinjau atau tak sengaja membocorkan rahasia lingkungan.",
+          "after": "Tindakan yang mengubah status menunggu klik Anda di mode Tanya, agen memakai handle sesi, dan mengetik langsung mengambil alih terminal seketika."
+        },
+        {
+          "before": "Membayar langganan AI terkunci lainnya atau mengirim log sensitif lewat proksi cloud pihak ketiga.",
+          "after": "Bawa kunci API Anda sendiri, jalankan 100% lokal dengan Ollama, atau hubungkan Claude Code maupun Codex lewat server MCP localhost opsional."
+        }
+      ],
+      "examples": {
+        "approval": {
+          "label": "Persetujuan",
+          "title": "Setujui setiap perubahan dengan target tepat dan pratinjau diff di depan mata",
+          "scenario": "Minta agen menyelidiki rollout yang gagal atau menskalakan deployment. Di mode Tanya, agen mengumpulkan bukti baca-saja terlebih dahulu, lalu berhenti pada kartu persetujuan bertipe yang menampilkan klaster, sumber daya, dan perubahan tepatnya sebelum menjalankan apa pun.",
+          "points": [
+            "Empat tingkat kapabilitas per ruang kerja: Nonaktif, Tanya (default untuk perubahan), Otomatis (rutin dan baca-saja), serta Akses penuh berbatas waktu.",
+            "Kubernetes dan otomasi aplikasi desktop dimulai Nonaktif secara default sampai Anda mengaktifkannya secara eksplisit.",
+            "Rahasia mentah yang ditempel ke obrolan tetap disensor secara default sebelum pesan meninggalkan komputer Anda."
+          ],
+          "alt": "Persetujuan deployment Kubernetes menampilkan klaster target dan usulan perubahan dari dua replika menjadi tiga"
+        },
+        "takeover": {
+          "label": "Ambil alih",
+          "title": "Kendalikan TUI interaktif dan browser SSH jarak jauh — ambil alih dalam satu ketukan",
+          "scenario": "Agen mengetik penekanan tombol nyata ke terminal Anda (menangani vim, wizard CLI, dan prompt interaktif) serta menavigasi aplikasi web lewat terowongan SSH melalui snapshot aksesibilitas semantik, bukan menebak koordinat piksel.",
+          "points": [
+            "Tanpa jejak di mesin jarak jauh: agen berjalan lokal dalam proses dan berbicara lewat sesi SSH normal Anda.",
+            "Tekan tombol apa pun di terminal yang sedang dipakai agen dan hak inputnya langsung dicabut.",
+            "Ganti model di tengah percakapan tanpa kehilangan riwayat obrolan yang terlihat atau konteks ruang kerja."
+          ],
+          "alt": "Agen AI Asura menjalankan perintah di terminal production-api yang disorot dengan tombol Batalkan Tindakan"
+        },
+        "models": {
+          "label": "Model & MCP",
+          "title": "Gunakan model Anda sendiri — atau hubungkan Claude Code dan Codex lewat MCP localhost",
+          "scenario": "Pakai kunci penyedia Anda yang ada, jalankan model open-weight lokal lewat Ollama, atau aktifkan server MCP localhost opsional Asura agar agen coding eksternal dapat mengoperasikan panel Anda di bawah persetujuan ruang kerja yang sama persis.",
+          "points": [
+            "Penyedia yang didukung: {providers}.",
+            "Server MCP localhost nonaktif secara default; saat aktif, agen eksternal mewarisi izin, persetujuan, dan jejak audit Asura.",
+            "Nonaktifkan AI sepenuhnya kapan saja — setiap panel di Asura merupakan alat native berfitur lengkap secara mandiri."
+          ],
+          "alt": "Pengaturan Penyedia AI Baru menampilkan endpoint OpenAI, model default, dan autentikasi kunci API"
+        }
+      },
+      "faqs": [
+        {
+          "q": "Apakah Asura mengirim data saya ke server Terion Labs?",
+          "a": "Tidak. Asura tidak memiliki proksi AI terkelola dan tidak ada telemetri. Pesan dan konteks bersama hanya dikirim dari komputer Anda ke penyedia model pilihan Anda — atau tidak pernah meninggalkan mesin Anda saat memakai Ollama."
+        },
+        {
+          "q": "Bisakah agen membaca kunci SSH atau kata sandi database saya?",
+          "a": "Asura memberi agen handle sesi dan menjaga kredensial tersimpan di brankas Anda. Rahasia yang tercetak di terminal tetap bisa muncul di output yang Anda bagikan ke model."
+        },
+        {
+          "q": "Bagaimana cara menghentikan agen jika mulai melakukan hal yang salah di terminal?",
+          "a": "Cukup ketik di terminal tersebut. Begitu Anda menekan tombol, Asura langsung mencabut hak input agen seketika."
+        }
+      ]
+    }
+  }
+}
