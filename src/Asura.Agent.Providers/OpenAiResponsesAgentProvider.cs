@@ -591,7 +591,7 @@ internal sealed class OpenAiResponsesAgentProvider(
         var proposal = message.ToolCalls[toolIndex];
         var callId = AiProviderJson.RequiredBoundedString(item, "call_id", 256);
         var name = AiProviderJson.RequiredBoundedString(item, "name", 128);
-        var arguments = AiProviderJson.RequiredBoundedString(
+        var arguments = RequiredReplayText(
             item,
             "arguments",
             AgentProviderReplayState.MaximumItemBytes);
