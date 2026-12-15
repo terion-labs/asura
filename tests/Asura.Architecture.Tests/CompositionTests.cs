@@ -221,6 +221,8 @@ public sealed class CompositionTests
             var otherDraft = Assert.IsAssignableFrom<IAgentChatSecretRuntime>(secondWorkspaceAgent).ProtectDraft("password=composition-fixture-value");
             Assert.NotEqual(protectedDraft.References[0], otherDraft.References[0]);
             Assert.True(Assert.IsAssignableFrom<IAgentAttachmentRuntime>(firstWorkspaceAgent).SupportsFileAttachments);
+            Assert.IsType<SqliteAgentAutoRouteStore>(
+                Assert.IsAssignableFrom<IAgentAutoRouteRuntime>(firstWorkspaceAgent).AutoRoutes);
         }
         Assert.Equal(
             approvalPrincipal.Actor.ClientId,

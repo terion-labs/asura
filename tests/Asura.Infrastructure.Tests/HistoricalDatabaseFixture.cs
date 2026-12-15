@@ -128,6 +128,10 @@ internal static class HistoricalDatabaseFixture
                 "mcp-legacy-trust-review",
                 "A1148446CB045EFEF35B3544343F7343A584263D18741E41B86E4C845EA217EB",
                 IsDestructive: false),
+            [27] = new(
+                "agent-auto-route-preference",
+                "4E3239E49F6588231A43EE24D6C28D1047E785EBFBEC982B8192E8B38D92E777",
+                IsDestructive: false),
         };
 
     public static readonly DateTimeOffset ReferenceTime =
@@ -459,6 +463,7 @@ internal static class HistoricalDatabaseFixture
             23 => "settings_json",
             24 => "quick_terminal_hotkey_migration_collision",
             25 => "mcp_legacy_trust_migration_collision",
+            26 => "agent_auto_route_preference",
             _ => throw new ArgumentOutOfRangeException(
                 nameof(currentVersion),
                 currentVersion,

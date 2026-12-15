@@ -45,3 +45,14 @@ public interface IAgentModelRouter
         AgentRouteContext context,
         CancellationToken cancellationToken);
 }
+
+/// <summary>
+/// A conversation runtime that can route its own messages. Presentation code
+/// asks for it the way it asks for <see cref="IAgentChatSecretRuntime"/>: it
+/// is a local capability of the runtime, never part of the agent's tools.
+/// </summary>
+public interface IAgentAutoRouteRuntime : IAgentModelRouter
+{
+    /// <summary>Where the Auto route is kept, or null when this runtime has none.</summary>
+    IAgentAutoRouteStore? AutoRoutes { get; }
+}

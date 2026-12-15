@@ -22,6 +22,7 @@ public sealed partial class GovernedAgentRuntime :
     IAgentWorkspaceLayoutRuntime,
     IAgentAttachmentRuntime,
     IAgentChatSecretRuntime,
+    IAgentAutoRouteRuntime,
     IAsyncDisposable
 {
     private const long InitialPolicyGeneration = 1;
@@ -231,7 +232,8 @@ public sealed partial class GovernedAgentRuntime :
         IAgentAttachmentService? attachments = null,
         WorkspaceChatSecrets? chatSecrets = null,
         IAgentDesktopSessionHost? agentDesktopHost = null,
-        AgentDesktopActionComposer? desktopComposer = null)
+        AgentDesktopActionComposer? desktopComposer = null,
+        IAgentAutoRouteStore? autoRouteStore = null)
         : this(
             sessionHost,
             broker,
@@ -274,7 +276,8 @@ public sealed partial class GovernedAgentRuntime :
             attachments,
             chatSecrets,
             agentDesktopHost,
-            desktopComposer)
+            desktopComposer,
+            autoRouteStore)
     {
     }
 
@@ -412,7 +415,8 @@ public sealed partial class GovernedAgentRuntime :
         IAgentAttachmentService? attachments = null,
         WorkspaceChatSecrets? chatSecrets = null,
         IAgentDesktopSessionHost? agentDesktopHost = null,
-        AgentDesktopActionComposer? desktopComposer = null)
+        AgentDesktopActionComposer? desktopComposer = null,
+        IAgentAutoRouteStore? autoRouteStore = null)
     {
         _sessionHost = sessionHost ?? throw new ArgumentNullException(nameof(sessionHost));
         _broker = broker ?? throw new ArgumentNullException(nameof(broker));
@@ -529,6 +533,7 @@ public sealed partial class GovernedAgentRuntime :
             throw new ArgumentException("The hidden-content store must belong to this conversation workspace.", nameof(chatSecrets));
         }
         _chatSecrets = chatSecrets;
+        AutoRoutes = autoRouteStore;
         ArgumentNullException.ThrowIfNull(approvalPrincipal);
         _approvalActor = ValidateApprovalPrincipal(approvalPrincipal.Actor);
         _timeProvider = timeProvider ?? throw new ArgumentNullException(nameof(timeProvider));
