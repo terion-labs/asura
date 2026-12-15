@@ -171,6 +171,69 @@
   <data name="AiAskButton" xml:space="preserve">
     <value>Spørg</value>
   </data>
+  <data name="AiAutoAddModelButton" xml:space="preserve">
+    <value>Tilføj model</value>
+  </data>
+  <data name="AiAutoCandidateEffortAccessibleName" xml:space="preserve">
+    <value>Ræsonneringsindsats for denne model</value>
+  </data>
+  <data name="AiAutoCandidateModelAccessibleName" xml:space="preserve">
+    <value>Model at vælge mellem</value>
+  </data>
+  <data name="AiAutoCandidateUseForPlaceholder" xml:space="preserve">
+    <value>Hvad den skal bruges til</value>
+  </data>
+  <data name="AiAutoCandidatesDescription" xml:space="preserve">
+    <value>Angiv, hvad hver model er til. Den første bruges, når beslutningsmodellen er usikker eller utilgængelig.</value>
+  </data>
+  <data name="AiAutoCandidatesLabel" xml:space="preserve">
+    <value>Modeller at vælge mellem</value>
+  </data>
+  <data name="AiAutoDecisionModelDescription" xml:space="preserve">
+    <value>En lille, hurtig model, der træffer valget.</value>
+  </data>
+  <data name="AiAutoDecisionModelLabel" xml:space="preserve">
+    <value>Beslutningsmodel</value>
+  </data>
+  <data name="AiAutoDecisionProviderAccessibleName" xml:space="preserve">
+    <value>Beslutningsmodellens udbyder</value>
+  </data>
+  <data name="AiAutoDescription" xml:space="preserve">
+    <value>En beslutningsmodel læser hver besked og vælger en af dine modeller til den. Din besked sendes til beslutningsmodellens udbyder.</value>
+  </data>
+  <data name="AiAutoIncomplete" xml:space="preserve">
+    <value>Tilføj mindst to forskellige modeller, og angiv, hvad hver af dem er til.</value>
+  </data>
+  <data name="AiAutoLabel" xml:space="preserve">
+    <value>Vælg en model til hver besked</value>
+  </data>
+  <data name="AiAutoLoadFailed" xml:space="preserve">
+    <value>Auto-indstillingerne kunne ikke indlæses.</value>
+  </data>
+  <data name="AiAutoModelIdPlaceholder" xml:space="preserve">
+    <value>Model-id</value>
+  </data>
+  <data name="AiAutoProtocolChatModel" xml:space="preserve">
+    <value>Chatmodel</value>
+  </data>
+  <data name="AiAutoProtocolDescription" xml:space="preserve">
+    <value>Hvordan Asura spørger beslutningsmodellen. Brug Chatmodel til en model uden beslutnings-API.</value>
+  </data>
+  <data name="AiAutoProtocolLabel" xml:space="preserve">
+    <value>Beslutnings-API</value>
+  </data>
+  <data name="AiAutoProtocolOpenAiDecisions" xml:space="preserve">
+    <value>OpenAI Decisions</value>
+  </data>
+  <data name="AiAutoProtocolSystemOne" xml:space="preserve">
+    <value>System One</value>
+  </data>
+  <data name="AiAutoRemoveModelTooltip" xml:space="preserve">
+    <value>Fjern denne model</value>
+  </data>
+  <data name="AiAutoSaveFailed" xml:space="preserve">
+    <value>Auto-indstillingerne kunne ikke gemmes.</value>
+  </data>
   <data name="AiBaseInstructionsAddedEveryDescription" xml:space="preserve">
     <value>Grundinstruktioner, der føjes til hver ny agentsamtale. Et arbejdsområde eller en gemt skærm kan tilsidesætte dem.</value>
   </data>

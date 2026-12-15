@@ -174,6 +174,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         IGitRepositoryMutationCoordinator? gitMutationCoordinator = null,
         TerminalMultiplexerCoordinator? terminalMultiplexerCoordinator = null,
         IAgentModelFavoriteStore? agentModelFavoriteStore = null,
+        IAgentAutoRouteStore? agentAutoRouteStore = null,
         AgentPolicyCoordinator? agentPolicyCoordinator = null,
         IAgentWorkspaceRuntimeFactory? agentRuntimeFactory = null,
         IBrowserProfilePreferences? browserProfilePreferences = null,
@@ -483,6 +484,12 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             ClearError);
         DefaultAgentPolicySettings.PropertyChanged +=
             OnDefaultAgentPolicySettingsPropertyChanged;
+        AgentAutoRouteSettings = new AgentAutoRouteSettingsViewModel(
+            agentAutoRouteStore,
+            _aiProviderRuntime?.Profiles,
+            _uiThreadDispatcher,
+            SetError,
+            ClearError);
         DefaultAgentPolicySettings.PolicyChanged +=
             OnDefaultAgentPolicyChanged;
         Onboarding = role == MainWindowRole.Primary ? onboarding : null;
@@ -604,6 +611,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
     }
 
     public DefaultAgentPolicySettingsViewModel DefaultAgentPolicySettings { get; }
+
+    public AgentAutoRouteSettingsViewModel AgentAutoRouteSettings { get; }
 
     /// <summary>
     /// The workspaces that keep AI settings of their own, so the default's
@@ -1646,6 +1655,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         _ = sender;
         _ = eventArgs;
         RefreshDefaultAgentPolicyOptions();
+        AgentAutoRouteSettings.RefreshProviders(_aiProviderRuntime?.Profiles);
     }
 
     private void OnAgentWorkspaceScopePropertyChanged(
@@ -13496,6 +13506,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         DefaultAgentPolicySettings.PolicyChanged -=
             OnDefaultAgentPolicyChanged;
         DefaultAgentPolicySettings.Dispose();
+        AgentAutoRouteSettings.Dispose();
         WorkspaceAutoSave.Seal();
         RuntimeRecovery.Seal();
         _navigation.PropertyChanged -= OnShellNavigationPropertyChanged;

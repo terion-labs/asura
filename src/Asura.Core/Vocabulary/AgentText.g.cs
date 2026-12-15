@@ -484,6 +484,18 @@ public static partial class AgentText
     /// <summary>Allowed by full access</summary>
     public static string AuthorizedByYoloPolicy => Catalog.Get(nameof(AuthorizedByYoloPolicy));
 
+    /// <summary>Choosing a model…</summary>
+    public static string AutoChoosingModel => Catalog.Get(nameof(AutoChoosingModel));
+
+    /// <summary>Auto · {model}</summary>
+    public static string AutoModelChosenName(string model) => Catalog.Format(nameof(AutoModelChosenName), MessageArgument.Of(model));
+
+    /// <summary>Asura chooses a model for each message.</summary>
+    public static string AutoModelDescription => Catalog.Get(nameof(AutoModelDescription));
+
+    /// <summary>Auto</summary>
+    public static string AutoModelName => Catalog.Get(nameof(AutoModelName));
+
     /// <summary>Browser tools are available.</summary>
     public static string BrowserToolsAvailableNotice => Catalog.Get(nameof(BrowserToolsAvailableNotice));
 

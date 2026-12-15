@@ -1866,6 +1866,126 @@
                         Text="{Binding DefaultAgentPolicy.SelectedTitleModel.DisplayName}" />
                   </Panel>
                 </controls:SettingRow>
+                <!-- Auto: a decision model picks one of these models for each
+                     message. Saved as it changes, once it is complete. -->
+                <controls:SettingRow
+                    Label="{x:Static v:SettingsText.AiAutoLabel}"
+                    Description="{x:Static v:SettingsText.AiAutoDescription}">
+                  <controls:SettingRow.IsVisible>
+                    <MultiBinding Converter="{x:Static BoolConverters.And}">
+                      <Binding Path="AgentAutoRouteSettings.IsAvailable" FallbackValue="False" />
+                      <Binding Path="HasAiProviders" FallbackValue="False" />
+                    </MultiBinding>
+                  </controls:SettingRow.IsVisible>
+                  <ToggleSwitch
+                      AutomationProperties.Name="{x:Static v:SettingsText.AiAutoLabel}"
+                      IsChecked="{Binding AgentAutoRouteSettings.IsOn, Mode=TwoWay}" />
+                </controls:SettingRow>
+                <controls:SettingRow
+                    Label="{x:Static v:SettingsText.AiAutoDecisionModelLabel}"
+                    Description="{x:Static v:SettingsText.AiAutoDecisionModelDescription}"
+                    IsVisible="{Binding AgentAutoRouteSettings.IsOn}">
+                  <StackPanel HorizontalAlignment="Right" Spacing="{DynamicResource ShellSpaceXs}">
+                    <ComboBox
+                        ItemsSource="{Binding AgentAutoRouteSettings.Providers}"
+                        SelectedItem="{Binding AgentAutoRouteSettings.DecisionProvider, Mode=TwoWay}"
+                        AutomationProperties.Name="{x:Static v:SettingsText.AiAutoDecisionProviderAccessibleName}">
+                      <ComboBox.ItemTemplate>
+                        <DataTemplate><TextBlock Text="{Binding Name}" /></DataTemplate>
+                      </ComboBox.ItemTemplate>
+                    </ComboBox>
+                    <TextBox
+                        MinWidth="{controls:TextScaled 200}"
+                        PlaceholderText="{x:Static v:SettingsText.AiAutoModelIdPlaceholder}"
+                        Text="{Binding AgentAutoRouteSettings.DecisionModelId, Mode=TwoWay}"
+                        MaxLength="256"
+                        AutomationProperties.Name="{x:Static v:SettingsText.AiAutoModelIdPlaceholder}" />
+                  </StackPanel>
+                </controls:SettingRow>
+                <controls:SettingRow
+                    Label="{x:Static v:SettingsText.AiAutoProtocolLabel}"
+                    Description="{x:Static v:SettingsText.AiAutoProtocolDescription}"
+                    IsVisible="{Binding AgentAutoRouteSettings.IsOn}">
+                  <ComboBox
+                      ItemsSource="{Binding AgentAutoRouteSettings.Protocols}"
+                      SelectedItem="{Binding AgentAutoRouteSettings.SelectedProtocol, Mode=TwoWay}"
+                      AutomationProperties.Name="{x:Static v:SettingsText.AiAutoProtocolLabel}">
+                    <ComboBox.ItemTemplate>
+                      <DataTemplate><TextBlock Text="{Binding Label}" /></DataTemplate>
+                    </ComboBox.ItemTemplate>
+                  </ComboBox>
+                </controls:SettingRow>
+                <StackPanel
+                    Margin="{DynamicResource ShellSettingsGroupContentPadding}"
+                    Spacing="{DynamicResource ShellSpaceSm}"
+                    IsVisible="{Binding AgentAutoRouteSettings.IsOn}">
+                  <StackPanel Spacing="{DynamicResource ShellSettingsLabelSpacing}">
+                    <TextBlock Text="{x:Static v:SettingsText.AiAutoCandidatesLabel}" TextWrapping="Wrap" />
+                    <TextBlock
+                        Classes="Muted"
+                        FontSize="{DynamicResource ShellSecondaryFontSize}"
+                        Text="{x:Static v:SettingsText.AiAutoCandidatesDescription}"
+                        TextWrapping="Wrap" />
+                  </StackPanel>
+                  <ItemsControl x:Name="AutoRouteCandidates" ItemsSource="{Binding AgentAutoRouteSettings.Candidates}">
+                    <ItemsControl.ItemTemplate>
+                      <DataTemplate x:DataType="vm:AgentAutoRouteSettingsViewModel+CandidateViewModel">
+                        <!-- The model and its effort share a line; what it is
+                             for gets the full width below, so a sentence fits. -->
+                        <Grid
+                            Margin="{controls:Inset Vertical=Xs}"
+                            ColumnDefinitions="*,Auto,Auto"
+                            RowDefinitions="Auto,Auto"
+                            ColumnSpacing="{DynamicResource ShellSpaceSm}"
+                            RowSpacing="{DynamicResource ShellSpaceXs}">
+                          <ComboBox
+                              HorizontalAlignment="Stretch"
+                              ItemsSource="{Binding Models}"
+                              SelectedItem="{Binding SelectedModel, Mode=TwoWay}"
+                              AutomationProperties.Name="{x:Static v:SettingsText.AiAutoCandidateModelAccessibleName}">
+                            <ComboBox.ItemTemplate>
+                              <DataTemplate><TextBlock Text="{Binding DisplayName}" TextTrimming="CharacterEllipsis" /></DataTemplate>
+                            </ComboBox.ItemTemplate>
+                          </ComboBox>
+                          <ComboBox
+                              Grid.Column="1"
+                              ItemsSource="{Binding Efforts}"
+                              SelectedItem="{Binding SelectedEffort, Mode=TwoWay}"
+                              AutomationProperties.Name="{x:Static v:SettingsText.AiAutoCandidateEffortAccessibleName}">
+                            <ComboBox.ItemTemplate>
+                              <DataTemplate><TextBlock Text="{Binding Label}" /></DataTemplate>
+                            </ComboBox.ItemTemplate>
+                          </ComboBox>
+                          <Button
+                              Grid.Column="2"
+                              Classes="DestructiveButton"
+                              Content="{x:Static v:CommonText.Remove}"
+                              Command="{Binding RemoveCommand}"
+                              ToolTip.Tip="{x:Static v:SettingsText.AiAutoRemoveModelTooltip}"
+                              AutomationProperties.Name="{x:Static v:SettingsText.AiAutoRemoveModelTooltip}" />
+                          <TextBox
+                              Grid.Row="1"
+                              Grid.ColumnSpan="3"
+                              PlaceholderText="{x:Static v:SettingsText.AiAutoCandidateUseForPlaceholder}"
+                              Text="{Binding UseFor, Mode=TwoWay}"
+                              MaxLength="{Binding MaximumUseForLength}"
+                              AutomationProperties.Name="{x:Static v:SettingsText.AiAutoCandidateUseForPlaceholder}" />
+                        </Grid>
+                      </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                  </ItemsControl>
+                  <Button
+                      HorizontalAlignment="Left"
+                      Classes="SecondaryButton"
+                      Content="{x:Static v:SettingsText.AiAutoAddModelButton}"
+                      Command="{Binding AgentAutoRouteSettings.AddModelCommand}" />
+                  <TextBlock
+                      Classes="Muted"
+                      FontSize="{DynamicResource ShellSecondaryFontSize}"
+                      Text="{x:Static v:SettingsText.AiAutoIncomplete}"
+                      TextWrapping="Wrap"
+                      IsVisible="{Binding AgentAutoRouteSettings.ShowsIncomplete}" />
+                </StackPanel>
                 <!-- The permissions are a list of their own, folded until
                      asked for: each capability's Off, Ask, and Auto. -->
                 <Expander

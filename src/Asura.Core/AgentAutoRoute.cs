@@ -122,12 +122,18 @@ public sealed record AgentAutoRoute
 
     public AgentRouteCandidate Default => Candidates[0];
 
+    /// <summary>
+    /// False when the person has switched Auto off but kept what they set up.
+    /// </summary>
+    public bool IsEnabled { get; init; } = true;
+
     public bool Equals(AgentAutoRoute? other) =>
         other is not null
         && DecisionModel == other.DecisionModel
         && Protocol == other.Protocol
+        && IsEnabled == other.IsEnabled
         && Candidates.SequenceEqual(other.Candidates);
 
     public override int GetHashCode() =>
-        HashCode.Combine(DecisionModel, Protocol, Candidates.Length);
+        HashCode.Combine(DecisionModel, Protocol, IsEnabled, Candidates.Length);
 }

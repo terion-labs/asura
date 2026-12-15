@@ -34,17 +34,23 @@ public sealed class SqliteAgentAutoRouteStoreTests
 
         Assert.Equal(Route, Success(await store.ReadAsync(CancellationToken.None)));
 
+        var switchedOff = Route with { IsEnabled = false };
+        Assert.True((await store.WriteAsync(switchedOff, CancellationToken.None)).IsSuccess);
+        Assert.Equal(switchedOff, Success(await store.ReadAsync(CancellationToken.None)));
+        Assert.NotEqual(Route, switchedOff);
+
         Assert.True((await store.WriteAsync(null, CancellationToken.None)).IsSuccess);
         Assert.Null(Success(await store.ReadAsync(CancellationToken.None)));
-        Assert.Equal(1, changeCount);
+        Assert.Equal(3, changeCount);
     }
 
     [Theory]
     [InlineData("""{"schemaVersion":2}""")]
-    [InlineData("""{"schemaVersion":1,"protocol":"0","decisionModel":{"provider":"a","model":"b"},"candidates":[]}""")]
-    [InlineData("""{"schemaVersion":1,"protocol":"SystemOne","decisionModel":{"provider":"","model":"b"},"candidates":[]}""")]
-    [InlineData("""{"schemaVersion":1,"protocol":"SystemOne","decisionModel":{"provider":"a","model":"b"},"candidates":[{"provider":"a","model":"b","effort":"Low","useFor":"x"}]}""")]
-    [InlineData("""{"schemaVersion":1,"protocol":"SystemOne","decisionModel":{"provider":"a","model":"b"},"candidates":[{"provider":"a","model":"b","effort":"Low, High","useFor":"x"},{"provider":"a","model":"c","effort":"Low","useFor":"y"}]}""")]
+    [InlineData("""{"schemaVersion":1,"protocol":"SystemOne","decisionModel":{"provider":"a","model":"b"},"candidates":[{"provider":"a","model":"b","effort":"Low","useFor":"x"},{"provider":"a","model":"c","effort":"Low","useFor":"y"}]}""")]
+    [InlineData("""{"schemaVersion":1,"enabled":true,"protocol":"0","decisionModel":{"provider":"a","model":"b"},"candidates":[]}""")]
+    [InlineData("""{"schemaVersion":1,"enabled":true,"protocol":"SystemOne","decisionModel":{"provider":"","model":"b"},"candidates":[]}""")]
+    [InlineData("""{"schemaVersion":1,"enabled":true,"protocol":"SystemOne","decisionModel":{"provider":"a","model":"b"},"candidates":[{"provider":"a","model":"b","effort":"Low","useFor":"x"}]}""")]
+    [InlineData("""{"schemaVersion":1,"enabled":true,"protocol":"SystemOne","decisionModel":{"provider":"a","model":"b"},"candidates":[{"provider":"a","model":"b","effort":"Low, High","useFor":"x"},{"provider":"a","model":"c","effort":"Low","useFor":"y"}]}""")]
     [InlineData("[]")]
     public void A_payload_that_is_not_a_route_this_version_wrote_is_not_read(string json)
     {

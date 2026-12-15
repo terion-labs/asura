@@ -109,6 +109,7 @@ public sealed class SqliteAgentAutoRouteStore : IAgentAutoRouteStore
         {
             writer.WriteStartObject();
             writer.WriteNumber("schemaVersion", SchemaVersion);
+            writer.WriteBoolean("enabled", route.IsEnabled);
             writer.WriteString("protocol", route.Protocol.ToString());
             WriteSelection(writer, "decisionModel", route.DecisionModel);
             writer.WriteStartArray("candidates");
@@ -139,6 +140,8 @@ public sealed class SqliteAgentAutoRouteStore : IAgentAutoRouteStore
             || version.ValueKind != JsonValueKind.Number
             || !version.TryGetInt32(out var schemaVersion)
             || schemaVersion != SchemaVersion
+            || !root.TryGetProperty("enabled", out var enabled)
+            || enabled.ValueKind is not (JsonValueKind.True or JsonValueKind.False)
             || !TryReadEnum<AgentDecisionProtocol>(root, "protocol", out var protocol)
             || !root.TryGetProperty("decisionModel", out var decisionModel)
             || ReadSelection(decisionModel) is not { } decision
@@ -170,7 +173,10 @@ public sealed class SqliteAgentAutoRouteStore : IAgentAutoRouteStore
 
         try
         {
-            return new AgentAutoRoute(decision, protocol, parsed.ToImmutable());
+            return new AgentAutoRoute(decision, protocol, parsed.ToImmutable())
+            {
+                IsEnabled = enabled.GetBoolean(),
+            };
         }
         catch (ArgumentException)
         {

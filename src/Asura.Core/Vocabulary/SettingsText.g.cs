@@ -169,6 +169,69 @@ public static partial class SettingsText
     /// <summary>Ask</summary>
     public static string AiAskButton => Catalog.Get(nameof(AiAskButton));
 
+    /// <summary>Add Model</summary>
+    public static string AiAutoAddModelButton => Catalog.Get(nameof(AiAutoAddModelButton));
+
+    /// <summary>Reasoning effort for this model</summary>
+    public static string AiAutoCandidateEffortAccessibleName => Catalog.Get(nameof(AiAutoCandidateEffortAccessibleName));
+
+    /// <summary>Model to choose from</summary>
+    public static string AiAutoCandidateModelAccessibleName => Catalog.Get(nameof(AiAutoCandidateModelAccessibleName));
+
+    /// <summary>What to use it for</summary>
+    public static string AiAutoCandidateUseForPlaceholder => Catalog.Get(nameof(AiAutoCandidateUseForPlaceholder));
+
+    /// <summary>Say what each model is for. The first one is used when the decision model is unsure or unavailable.</summary>
+    public static string AiAutoCandidatesDescription => Catalog.Get(nameof(AiAutoCandidatesDescription));
+
+    /// <summary>Models to choose from</summary>
+    public static string AiAutoCandidatesLabel => Catalog.Get(nameof(AiAutoCandidatesLabel));
+
+    /// <summary>A small, fast model that makes the choice.</summary>
+    public static string AiAutoDecisionModelDescription => Catalog.Get(nameof(AiAutoDecisionModelDescription));
+
+    /// <summary>Decision model</summary>
+    public static string AiAutoDecisionModelLabel => Catalog.Get(nameof(AiAutoDecisionModelLabel));
+
+    /// <summary>Provider of the decision model</summary>
+    public static string AiAutoDecisionProviderAccessibleName => Catalog.Get(nameof(AiAutoDecisionProviderAccessibleName));
+
+    /// <summary>A decision model reads each message and picks one of your models for it. Your message is sent to the decision model’s provider.</summary>
+    public static string AiAutoDescription => Catalog.Get(nameof(AiAutoDescription));
+
+    /// <summary>Add at least two different models and say what each one is for.</summary>
+    public static string AiAutoIncomplete => Catalog.Get(nameof(AiAutoIncomplete));
+
+    /// <summary>Choose a model for each message</summary>
+    public static string AiAutoLabel => Catalog.Get(nameof(AiAutoLabel));
+
+    /// <summary>The Auto settings could not be loaded.</summary>
+    public static string AiAutoLoadFailed => Catalog.Get(nameof(AiAutoLoadFailed));
+
+    /// <summary>Model ID</summary>
+    public static string AiAutoModelIdPlaceholder => Catalog.Get(nameof(AiAutoModelIdPlaceholder));
+
+    /// <summary>Chat Model</summary>
+    public static string AiAutoProtocolChatModel => Catalog.Get(nameof(AiAutoProtocolChatModel));
+
+    /// <summary>How Asura asks the decision model. Use Chat Model for a model that has no decision API.</summary>
+    public static string AiAutoProtocolDescription => Catalog.Get(nameof(AiAutoProtocolDescription));
+
+    /// <summary>Decision API</summary>
+    public static string AiAutoProtocolLabel => Catalog.Get(nameof(AiAutoProtocolLabel));
+
+    /// <summary>OpenAI Decisions</summary>
+    public static string AiAutoProtocolOpenAiDecisions => Catalog.Get(nameof(AiAutoProtocolOpenAiDecisions));
+
+    /// <summary>System One</summary>
+    public static string AiAutoProtocolSystemOne => Catalog.Get(nameof(AiAutoProtocolSystemOne));
+
+    /// <summary>Remove this model</summary>
+    public static string AiAutoRemoveModelTooltip => Catalog.Get(nameof(AiAutoRemoveModelTooltip));
+
+    /// <summary>The Auto settings could not be saved.</summary>
+    public static string AiAutoSaveFailed => Catalog.Get(nameof(AiAutoSaveFailed));
+
     /// <summary>Base instructions added to every new agent conversation. A workspace or saved screen can override them.</summary>
     public static string AiBaseInstructionsAddedEveryDescription => Catalog.Get(nameof(AiBaseInstructionsAddedEveryDescription));
 

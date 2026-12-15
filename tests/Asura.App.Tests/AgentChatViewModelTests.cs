@@ -4097,6 +4097,114 @@ public sealed partial class AgentChatViewModelTests
             Assert.Single(current.Details, fact => fact.Label == "Result code").Value);
     }
 
+    [Fact]
+    public async Task Auto_sends_each_message_to_the_model_the_router_chose()
+    {
+        var small = new AiProviderModelDescriptor("small", "Small");
+        var large = new AiProviderModelDescriptor(
+            "large",
+            "Large",
+            [AgentReasoningEffort.Automatic, AgentReasoningEffort.High]);
+        var first = Provider("first", "First", order: 0, models: [new("model", "model"), small]);
+        var second = Provider("second", "Second", order: 1, models: [new("model", "model"), large]);
+        var quick = new AgentRouteCandidate(
+            new AgentModelSelection("first", "small"),
+            AgentReasoningEffort.Automatic,
+            "Quick questions");
+        var hard = new AgentRouteCandidate(
+            new AgentModelSelection("second", "large"),
+            AgentReasoningEffort.High,
+            "Hard problems");
+        var route = new AgentAutoRoute(
+            new AgentModelSelection("first", "decider"),
+            AgentDecisionProtocol.SystemOne,
+            [quick, hard]);
+        using var runtime = new StubGovernedRuntime
+        {
+            AutoRoutes = new InMemoryAgentAutoRouteStore(route),
+            Route = _ => new AgentRouteDecision(hard, AgentRouteReason.Decided),
+        };
+        using var profiles = new StubProfileRuntime { Profiles = [first, second] };
+        using var viewModel = new AgentChatViewModel(
+            runtime,
+            profiles,
+            ImmediateUiThreadDispatcher.Instance);
+
+        Assert.True(viewModel.IsAutoAvailable);
+        Assert.True(viewModel.IsAutoSelected);
+        Assert.Equal("Auto", viewModel.SelectedModelName);
+
+        viewModel.Prompt = "Find the race in the scheduler.";
+        await viewModel.SendAsync(Target(), Policy(first), CancellationToken.None);
+
+        var context = Assert.Single(runtime.RouteContexts);
+        Assert.Equal("Find the race in the scheduler.", context.Prompt);
+        Assert.Null(context.Previous);
+        Assert.Equal("second", runtime.LastRequest!.ProviderId.Value);
+        Assert.Equal("large", runtime.LastRequest.Model);
+        Assert.Equal(AgentReasoningEffort.High, runtime.LastRequest.ReasoningEffort);
+        Assert.True(viewModel.IsAutoSelected);
+    }
+
+    [Fact]
+    public async Task Auto_sends_to_the_selected_model_when_the_router_has_no_answer()
+    {
+        var provider = Provider("first", "First", order: 0);
+        var route = new AgentAutoRoute(
+            new AgentModelSelection("gone", "decider"),
+            AgentDecisionProtocol.SystemOne,
+            [
+                new AgentRouteCandidate(new AgentModelSelection("gone", "a"), AgentReasoningEffort.Automatic, "One"),
+                new AgentRouteCandidate(new AgentModelSelection("gone", "b"), AgentReasoningEffort.Automatic, "Two"),
+            ]);
+        using var runtime = new StubGovernedRuntime { AutoRoutes = new InMemoryAgentAutoRouteStore(route) };
+        using var profiles = new StubProfileRuntime { Profiles = [provider] };
+        using var viewModel = new AgentChatViewModel(
+            runtime,
+            profiles,
+            ImmediateUiThreadDispatcher.Instance);
+
+        viewModel.Prompt = "Hello.";
+        await viewModel.SendAsync(Target(), Policy(provider), CancellationToken.None);
+
+        Assert.Single(runtime.RouteContexts);
+        Assert.Equal("first", runtime.LastRequest!.ProviderId.Value);
+        Assert.Equal("model", runtime.LastRequest.Model);
+    }
+
+    [Fact]
+    public async Task Choosing_a_model_turns_Auto_off_and_a_switched_off_route_never_routes()
+    {
+        var provider = Provider("first", "First", order: 0);
+        var route = new AgentAutoRoute(
+            new AgentModelSelection("first", "decider"),
+            AgentDecisionProtocol.SystemOne,
+            [
+                new AgentRouteCandidate(new AgentModelSelection("first", "model"), AgentReasoningEffort.Automatic, "One"),
+                new AgentRouteCandidate(new AgentModelSelection("first", "other"), AgentReasoningEffort.Automatic, "Two"),
+            ]);
+        var store = new InMemoryAgentAutoRouteStore(route);
+        using var runtime = new StubGovernedRuntime { AutoRoutes = store };
+        using var profiles = new StubProfileRuntime { Profiles = [provider] };
+        using var viewModel = new AgentChatViewModel(
+            runtime,
+            profiles,
+            ImmediateUiThreadDispatcher.Instance);
+
+        await viewModel.SelectModelAsync(viewModel.Models[0], CancellationToken.None);
+        Assert.False(viewModel.IsAutoSelected);
+        viewModel.Prompt = "Hello.";
+        await viewModel.SendAsync(Target(), Policy(provider), CancellationToken.None);
+        Assert.Empty(runtime.RouteContexts);
+        Assert.NotNull(runtime.LastRequest);
+
+        viewModel.IsAutoSelected = true;
+        Assert.True(viewModel.IsAutoSelected);
+        await store.WriteAsync(route with { IsEnabled = false }, CancellationToken.None);
+        Assert.False(viewModel.IsAutoAvailable);
+        Assert.False(viewModel.IsAutoSelected);
+    }
+
     private static AiProviderProfileDescriptor Provider(
         string id,
         string name,
@@ -4349,8 +4457,23 @@ public sealed partial class AgentChatViewModelTests
             fileProviderProfileId,
             fileRootDisplay);
 
-    private sealed class StubGovernedRuntime : IGovernedAgentRuntime, IAgentAttachmentRuntime, IAgentChatSecretRuntime
+    private sealed class StubGovernedRuntime : IGovernedAgentRuntime, IAgentAttachmentRuntime, IAgentChatSecretRuntime, IAgentAutoRouteRuntime
     {
+        public IAgentAutoRouteStore? AutoRoutes { get; init; }
+
+        public Func<AgentRouteContext, AgentRouteDecision?> Route { get; set; } = _ => null;
+
+        public List<AgentRouteContext> RouteContexts { get; } = [];
+
+        public ValueTask<AgentRouteDecision?> RouteAsync(
+            AgentAutoRoute route,
+            AgentRouteContext context,
+            CancellationToken cancellationToken)
+        {
+            RouteContexts.Add(context);
+            return ValueTask.FromResult(Route(context));
+        }
+
         public bool SupportsFileAttachments { get; set; }
         public Dictionary<string, byte[]> ImportedFiles { get; } = new(StringComparer.Ordinal);
         public ValueTask<AgentFileAttachment> ImportAttachmentAsync(string fileName, ReadOnlyMemory<byte> content, CancellationToken token)
