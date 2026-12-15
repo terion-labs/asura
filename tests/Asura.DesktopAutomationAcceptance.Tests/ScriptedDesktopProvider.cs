@@ -1,6 +1,7 @@
 using System.Collections.Concurrent;
 using System.Runtime.CompilerServices;
 using Asura.Agent;
+using Asura.Agent.Runtime;
 using Asura.Application;
 
 namespace Asura.DesktopAutomationAcceptance.Tests;
@@ -74,11 +75,21 @@ internal sealed class ScriptedDesktopProvider(params Func<AgentProviderRequest, 
     public static string ProviderName(string toolName) =>
         new AgentToolDefinition(toolName, "Evidence tool.", "{\"type\":\"object\"}"u8.ToArray()).ProviderName;
 
-    /// <summary>The desktop tools the first request offered the model.</summary>
+    /// <summary>
+    /// The desktop tools the first request offered the model, by the internal
+    /// name each is authorized under. The model is shown them under
+    /// provider-facing names, several folded into one (ADR 0063).
+    /// </summary>
     public string[] AdvertisedDesktopTools(int request = 0) =>
-        [.. Requests.ToArray()[request].Tools
+        [.. ProviderToolManifest.InternalToolsBehind(Requests.ToArray()[request].Tools)
             .Select(tool => tool.Name)
             .Where(DesktopAgentToolNames.Owns)];
+
+    /// <summary>The desktop tools as the first request named them to the model.</summary>
+    public string[] ProviderFacingDesktopTools(int request = 0) =>
+        [.. Requests.ToArray()[request].Tools
+            .Select(tool => tool.Name)
+            .Where(name => name.StartsWith("desktop_", StringComparison.Ordinal))];
 
     /// <summary>The result the runtime gave the model for one call, from the latest request that carries it.</summary>
     public AgentToolResult ToolResultOf(string providerCallId) =>
