@@ -166,14 +166,14 @@ public sealed partial class GovernedAgentRuntimeTests
             screenResult.Content,
             StringComparison.Ordinal);
 
-        var advertisedTools = requests[0].Tools
+        var advertisedTools = requests[0].InternalTools()
             .Select(tool => (tool.Name, Schema: tool.InputSchema.GetRawText()))
             .ToArray();
         Assert.All(
             requests,
             request => Assert.Equal(
                 advertisedTools,
-                request.Tools.Select(tool =>
+                request.InternalTools().Select(tool =>
                     (tool.Name, Schema: tool.InputSchema.GetRawText()))));
 
         var action = Assert.Single(fixture.Terminal.Actions);
@@ -277,7 +277,7 @@ public sealed partial class GovernedAgentRuntimeTests
         Assert.Equal(GovernedAgentState.Ready, fixture.Runtime.Snapshot.State);
         Assert.Null(fixture.Runtime.Snapshot.PendingApproval);
         Assert.Contains(
-            fixture.Provider.Requests.First().Tools,
+            fixture.Provider.Requests.First().InternalTools(),
             tool => string.Equals(tool.Name, BuiltInAgentTools.TerminalPaste, StringComparison.Ordinal));
 
         var requests = fixture.Provider.Requests.ToArray();

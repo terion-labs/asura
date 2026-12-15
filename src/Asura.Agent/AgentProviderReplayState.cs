@@ -245,6 +245,151 @@ internal sealed record AgentProviderReplayState
                 StringComparison.Ordinal);
     }
 
+    /// <summary>
+    /// The tool calls this state records, by tool slot: the name and arguments
+    /// exactly as the provider wrote them. A slot is empty when no item
+    /// records it or its arguments are not a JSON object.
+    /// </summary>
+    internal ImmutableArray<(string ProviderName, JsonElement Arguments)?> ReadToolCalls()
+    {
+        var slots = Items.Select(item => item.ToolIndex ?? -1).DefaultIfEmpty(-1).Max() + 1;
+        var calls = new (string ProviderName, JsonElement Arguments)?[slots];
+        foreach (var item in Items)
+        {
+            if (item.ToolIndex is { } slot)
+            {
+                calls[slot] = ReadToolCall(item);
+            }
+        }
+
+        return [.. calls];
+    }
+
+    /// <summary>
+    /// Returns this state with the name and arguments of each tool item
+    /// replaced by the entry for its tool slot. Reasoning and text items are
+    /// untouched, and so is a tool item whose slot has no entry. A
+    /// provider-facing tool surface uses this, with
+    /// <see cref="ReadToolCalls"/>, to keep a replayed call identical to the
+    /// call it shows on the other side of the surface. Returns null when the
+    /// respelled items no longer fit the limits of a replay state.
+    /// </summary>
+    internal AgentProviderReplayState? WithToolCalls(
+        ImmutableArray<(string ProviderName, JsonElement Arguments)?> calls)
+    {
+        try
+        {
+            var items = ImmutableArray.CreateBuilder<AgentProviderReplayItem>(Items.Length);
+            foreach (var item in Items)
+            {
+                items.Add(
+                    item.ToolIndex is { } slot
+                    && !calls.IsDefault
+                    && slot < calls.Length
+                    && calls[slot] is { } call
+                        ? WithToolCall(item, call.ProviderName, call.Arguments)
+                        : item);
+            }
+
+            return new AgentProviderReplayState(Binding, Format, items.MoveToImmutable());
+        }
+        catch (ArgumentException)
+        {
+            // The item and state constructors are the one place the limits
+            // are defined; a respelled call that crosses one has no state.
+            return null;
+        }
+    }
+
+    // The provider adapters write payloads with this encoder. The default one
+    // would turn every quote inside an arguments string, and every non-ASCII
+    // character, into a six-byte escape and grow the item past its limits.
+    private static readonly JsonWriterOptions ToolCallWriterOptions = new()
+    {
+        Encoder = System.Text.Encodings.Web.JavaScriptEncoder.UnsafeRelaxedJsonEscaping,
+    };
+
+    private static string ToolArgumentsProperty(AgentProviderReplayItem item) =>
+        item.Kind == AgentProviderReplayItemKind.AnthropicToolUse ? "input" : "arguments";
+
+    private static (string ProviderName, JsonElement Arguments)? ReadToolCall(
+        AgentProviderReplayItem item)
+    {
+        using var document = JsonDocument.Parse(item.PayloadJson);
+        var payload = document.RootElement;
+        if (!TryGetString(payload, "name", allowEmpty: false, out var name)
+            || !payload.TryGetProperty(ToolArgumentsProperty(item), out var arguments))
+        {
+            return null;
+        }
+
+        if (item.Kind == AgentProviderReplayItemKind.AnthropicToolUse)
+        {
+            return arguments.ValueKind == JsonValueKind.Object
+                ? (name, arguments.Clone())
+                : null;
+        }
+
+        if (arguments.ValueKind != JsonValueKind.String)
+        {
+            return null;
+        }
+
+        try
+        {
+            using var parsed = JsonDocument.Parse(arguments.GetString()!);
+            return parsed.RootElement.ValueKind == JsonValueKind.Object
+                ? (name, parsed.RootElement.Clone())
+                : null;
+        }
+        catch (JsonException)
+        {
+            return null;
+        }
+    }
+
+    private static AgentProviderReplayItem WithToolCall(
+        AgentProviderReplayItem item,
+        string providerName,
+        JsonElement arguments)
+    {
+        var argumentsProperty = ToolArgumentsProperty(item);
+        using var document = JsonDocument.Parse(item.PayloadJson);
+        var buffer = new System.Buffers.ArrayBufferWriter<byte>();
+        using (var writer = new Utf8JsonWriter(buffer, ToolCallWriterOptions))
+        {
+            writer.WriteStartObject();
+            foreach (var property in document.RootElement.EnumerateObject())
+            {
+                if (property.NameEquals("name"))
+                {
+                    writer.WriteString("name", providerName);
+                }
+                else if (!property.NameEquals(argumentsProperty))
+                {
+                    property.WriteTo(writer);
+                }
+                else if (item.Kind == AgentProviderReplayItemKind.AnthropicToolUse)
+                {
+                    writer.WritePropertyName(argumentsProperty);
+                    arguments.WriteTo(writer);
+                }
+                else
+                {
+                    writer.WriteString(argumentsProperty, arguments.GetRawText());
+                }
+            }
+
+            writer.WriteEndObject();
+        }
+
+        return new AgentProviderReplayItem(
+            item.Index,
+            item.Kind,
+            Encoding.UTF8.GetString(buffer.WrittenSpan),
+            item.ToolIndex);
+    }
+
     internal bool MatchesMessage(AgentMessage message)
     {
         ArgumentNullException.ThrowIfNull(message);

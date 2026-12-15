@@ -20,7 +20,7 @@ public sealed partial class GovernedAgentRuntimeTests
 
         Assert.True(result.IsSuccess);
         var tool = Assert.Single(
-            Assert.Single(provider.Requests).Tools,
+            Assert.Single(provider.Requests).InternalTools(),
             candidate => string.Equals(candidate.Name
 , IntrinsicAgentTools.ReportProgress, StringComparison.Ordinal));
         Assert.Contains(

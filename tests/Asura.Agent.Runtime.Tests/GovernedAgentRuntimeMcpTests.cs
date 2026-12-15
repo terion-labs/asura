@@ -83,7 +83,7 @@ public sealed partial class GovernedAgentRuntimeProcessTests
         Assert.Equal(1, mcp.CallCount);
         var request = fixture.Provider.Requests.ToArray()[0];
         var tool = Assert.Single(
-            request.Tools,
+            request.InternalTools(),
             candidate => string.Equals(candidate.Name, mcp.Manifest.ProviderAlias, StringComparison.Ordinal));
         Assert.Equal(
             mcp.Manifest.InputSchema.GetRawText(),
@@ -173,7 +173,7 @@ public sealed partial class GovernedAgentRuntimeProcessTests
         Assert.Equal(0, mcp.OpenCount);
         Assert.Equal(0, mcp.CallCount);
         Assert.DoesNotContain(
-            fixture.Provider.Requests.ToArray()[0].Tools,
+            fixture.Provider.Requests.ToArray()[0].InternalTools(),
             tool => string.Equals(tool.Name, mcp.Manifest.ProviderAlias, StringComparison.Ordinal));
     }
 
@@ -234,7 +234,7 @@ public sealed partial class GovernedAgentRuntimeProcessTests
             CancellationToken.None)).IsSuccess);
         Assert.Equal(1, mcp.OpenCount);
         Assert.Contains(
-            fixture.Provider.Requests.ToArray()[0].Tools,
+            fixture.Provider.Requests.ToArray()[0].InternalTools(),
             tool => string.Equals(tool.Name, mcp.Manifest.ProviderAlias, StringComparison.Ordinal));
 
         var enabled = await fixture.Runtime.EnableYoloAsync(
@@ -248,7 +248,7 @@ public sealed partial class GovernedAgentRuntimeProcessTests
             CancellationToken.None)).IsSuccess);
         Assert.Equal(2, mcp.OpenCount);
         Assert.Contains(
-            fixture.Provider.Requests.ToArray()[1].Tools,
+            fixture.Provider.Requests.ToArray()[1].InternalTools(),
             tool => string.Equals(tool.Name, mcp.Manifest.ProviderAlias, StringComparison.Ordinal));
     }
 

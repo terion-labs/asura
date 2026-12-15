@@ -73,8 +73,8 @@ public sealed partial class GovernedAgentRuntimeTests
         Assert.Equal(2, requests.Length);
         Assert.Equal(requests[0].RunId, requests[1].RunId);
         Assert.Equal(
-            requests[0].Tools.Select(ToolFingerprint),
-            requests[1].Tools.Select(ToolFingerprint), StringComparer.Ordinal);
+            requests[0].InternalTools().Select(ToolFingerprint),
+            requests[1].InternalTools().Select(ToolFingerprint), StringComparer.Ordinal);
         Assert.Equal(
             $"{original}\n\nSteering update:\n{update}",
             Assert.Single(

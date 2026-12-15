@@ -67,7 +67,7 @@ public sealed partial class GovernedAgentRuntimeProcessTests
         Assert.Equal(capabilityRequest.Id.Value, requestedAudit.CorrelationId);
         var initialRequest = provider.Requests.ToArray()[0];
         var intrinsic = Assert.Single(
-            initialRequest.Tools,
+            initialRequest.InternalTools(),
             tool => string.Equals(tool.Name, IntrinsicAgentTools.RequestCapability, StringComparison.Ordinal));
         Assert.Equal(
             [AgentCapabilityProtocol.ProcessData],
@@ -104,7 +104,7 @@ public sealed partial class GovernedAgentRuntimeProcessTests
             """{"ok":true,"capability":"process_data","permission":"ask","scope":"run","action_approval_required":true}""",
             receipt.Value.Content);
         Assert.DoesNotContain(
-            provider.Requests.ToArray()[1].Tools,
+            provider.Requests.ToArray()[1].InternalTools(),
             tool => string.Equals(tool.Name, IntrinsicAgentTools.RequestCapability, StringComparison.Ordinal));
         Assert.Single(
             fixture.Audit.Events,

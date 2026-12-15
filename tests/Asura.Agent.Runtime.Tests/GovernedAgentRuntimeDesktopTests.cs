@@ -153,7 +153,7 @@ public sealed class GovernedAgentRuntimeDesktopTests
         Assert.True((await fixture.SendAsync("Look again.")).IsSuccess);
 
         Assert.Contains(
-            provider.Requests.ToArray()[1].Tools,
+            provider.Requests.ToArray()[1].InternalTools(),
             tool => string.Equals(tool.Name, DesktopAgentToolNames.ListApps, StringComparison.Ordinal));
         AssertRefusal(ToolResultOf(provider, "revoked"), stableCode, retryable: false, requiresSnapshot: false);
         AssertNothingReachedAuthority(fixture);
@@ -249,7 +249,7 @@ public sealed class GovernedAgentRuntimeDesktopTests
         Assert.True((await fixture.SendAsync("Quit TextEdit.")).IsSuccess);
 
         var offered = Assert.Single(
-                provider.Requests.ToArray()[0].Tools,
+                provider.Requests.ToArray()[0].InternalTools(),
                 tool => string.Equals(tool.Name, IntrinsicAgentTools.RequestCapability, StringComparison.Ordinal))
             .InputSchema
             .GetProperty("properties")
@@ -1655,7 +1655,7 @@ public sealed class GovernedAgentRuntimeDesktopTests
     }
 
     private static string[] AdvertisedDesktopTools(ScriptedProvider provider) =>
-        [.. provider.Requests.ToArray()[0].Tools
+        [.. provider.Requests.ToArray()[0].InternalTools()
             .Select(tool => tool.Name)
             .Where(DesktopAgentToolNames.Owns)];
 

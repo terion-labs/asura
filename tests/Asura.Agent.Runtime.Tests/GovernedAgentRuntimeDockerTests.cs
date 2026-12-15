@@ -32,7 +32,7 @@ public sealed partial class GovernedAgentRuntimeProcessTests
             Assert.Single(fixture.Docker.Actions).Request.PanelId);
         var initial = fixture.Provider.Requests.ToArray()[0];
         Assert.Contains(
-            initial.Tools,
+            initial.InternalTools(),
             candidate => string.Equals(candidate.Name, BuiltInAgentTools.DockerReadState, StringComparison.Ordinal));
         var system = Assert.Single(
             initial.Messages,
