@@ -2,6 +2,7 @@ using System.IO.Pipes;
 using System.Security.Cryptography;
 using System.Text;
 using Asura.Core.Vocabulary;
+using Asura.Infrastructure;
 
 namespace Asura.Desktop;
 
@@ -591,7 +592,7 @@ internal sealed class SingleInstanceCoordinator : IAsyncDisposable
     {
         await using var pipe = new NamedPipeClientStream(
             ".",
-            pipeName,
+            ActivationPipePath(pipeName),
             PipeDirection.InOut,
             PipeOptions.Asynchronous);
         using var connectionLifetime =
@@ -650,11 +651,20 @@ internal sealed class SingleInstanceCoordinator : IAsyncDisposable
 
     private static NamedPipeServerStream CreateServer(string pipeName) =>
         new(
-            pipeName,
+            ActivationPipePath(pipeName),
             PipeDirection.InOut,
             maxNumberOfServerInstances: 1,
             PipeTransmissionMode.Byte,
             PipeOptions.Asynchronous | PipeOptions.CurrentUserOnly);
+
+    // A restarted app can inherit the profile's private TMPDIR. It may be too
+    // long for a Unix socket, and another launch may have a different TMPDIR.
+    // Use the user's Darwin temp directory on both ends, preserving the .NET
+    // socket name used by earlier versions launched with the system default.
+    private static string ActivationPipePath(string pipeName) =>
+        OperatingSystem.IsMacOS()
+            ? Path.Combine(MacOsAppGroupStorage.SystemTemporaryDirectory(), "CoreFxPipe_" + pipeName)
+            : pipeName;
 
     private static string CreatePipeName()
     {

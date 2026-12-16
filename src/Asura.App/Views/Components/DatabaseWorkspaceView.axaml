@@ -1238,6 +1238,7 @@
           <Grid IsVisible="{Binding IsDatabaseDiagramOverview}">
             <local:DatabaseWorkerDiagramView
                 x:Name="MermaidDiagramRenderer"
+                AutomationProperties.Name="{x:Static v:DatabaseText.DiagramName}"
                 Session="{Binding DiagramSession}" />
             <Border
                 x:Name="DiagramHeaderBar"

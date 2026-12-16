@@ -26,7 +26,8 @@ public sealed class DatabaseSqlLanguageViewModelTests
         var catalog = Assert.IsType<SqlCatalogSnapshot>(language.LastCatalog);
         Assert.Equal("sqlite", catalog.DriverId);
         Assert.Equal("main", catalog.DefaultSchema);
-        Assert.Same(language.Session, panel.SqlLanguageSession);
+        var editorHost = Assert.IsAssignableFrom<ISqlQueryEditorHost>(panel);
+        Assert.Same(language.Session, editorHost.SqlLanguageSession);
         Assert.True(panel.HasSqlLanguageSession);
         Assert.Contains("2 database objects", panel.SqlLanguageStatus, StringComparison.Ordinal);
         Assert.Contains("1 server routine", panel.SqlLanguageStatus, StringComparison.Ordinal);

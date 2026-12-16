@@ -1,3 +1,4 @@
+using System.Text;
 using Asura.App.ViewModels;
 using Asura.App.Views.Components;
 using Asura.App.Views.RuntimePanels;
@@ -201,6 +202,7 @@ public sealed partial class DatabaseViewerConformanceTests
         CancellationToken cancellationToken)
     {
         var editor = fixture.QueryEditor;
+        Assert.True(editor.IsEffectivelyVisible);
         Assert.True(panel.HasSqlLanguageSession, panel.SqlLanguageStatus);
         Assert.Same(panel.SqlLanguageSession, editor.SqlLanguageSession);
         Assert.Equal(TimeSpan.FromMilliseconds(20), editor.CompletionDebounceForTesting);
@@ -978,36 +980,44 @@ public sealed partial class DatabaseViewerConformanceTests
         Assert.True(fixture.ObjectsOverviewButton.IsChecked);
 
         fixture.Click(fixture.DiagramOverviewButton);
-        await WaitOnDispatcherAsync(
-            () => !panel.IsBusy
-                && panel.IsDatabaseDiagramOverview
-                && panel.HasMermaidDiagram
-                && fixture.MermaidDiagramView.HasRenderedDiagram,
-            cancellationToken);
-
+        await WaitOnDispatcherAsync(() => !panel.IsBusy, cancellationToken);
+        Assert.False(panel.HasError, panel.ErrorMessage);
+        Assert.True(panel.IsDatabaseDiagramOverview);
+        Assert.True(panel.HasMermaidDiagram);
         Assert.True(fixture.DiagramOverviewButton.IsChecked);
-        Assert.True(fixture.MermaidDiagramView.IsEffectivelyVisible);
-        Assert.True(fixture.MermaidDiagramView.HasRenderedDiagram);
-        Assert.Contains("<svg", fixture.MermaidDiagramView.RenderedSvg, StringComparison.Ordinal);
-        Assert.DoesNotContain("erDiagram", fixture.MermaidDiagramView.RenderedSvg, StringComparison.Ordinal);
+        var diagram = fixture.MermaidDiagramView;
+        Assert.True(diagram.IsEffectivelyVisible);
+        Assert.Same(panel.DiagramSession, diagram.Session);
+        var image = Assert.Single(diagram.GetVisualDescendants().OfType<Image>());
+        await WaitOnDispatcherAsync(() => image.Source is not null, cancellationToken);
+        Assert.True(image.IsEffectivelyVisible);
+
+        // The panel displays the worker's bitmap. Compare both copy actions with
+        // the complete exports from that same live session.
+        var markdown = await ExportAsync(DatabaseDiagramExport.MermaidMarkdown);
+        Assert.StartsWith("```mermaid\nerDiagram", markdown, StringComparison.Ordinal);
+        var svg = await ExportAsync(DatabaseDiagramExport.Svg);
+        Assert.Contains("<svg", svg, StringComparison.Ordinal);
+        Assert.DoesNotContain("erDiagram", svg, StringComparison.Ordinal);
         await fixture.SetClipboardTextAsync("diagram clipboard sentinel");
         fixture.InvokeClickHandler(fixture.CopyMermaidDiagramButton);
-        await WaitForClipboardTextAsync(
-            fixture,
-            panel.MermaidDiagramText,
-            cancellationToken);
+        await WaitForClipboardTextAsync(fixture, markdown, cancellationToken);
         fixture.InvokeClickHandler(fixture.CopyMermaidSvgButton);
-        await WaitForClipboardTextAsync(
-            fixture,
-            fixture.MermaidDiagramView.RenderedSvg,
-            cancellationToken);
+        await WaitForClipboardTextAsync(fixture, svg, cancellationToken);
 
         fixture.Click(fixture.ObjectsOverviewButton);
         await WaitOnDispatcherAsync(
             () => panel.IsDatabaseObjectsOverview,
             cancellationToken);
         Assert.True(fixture.ObjectsOverviewButton.IsChecked);
-        Assert.False(fixture.MermaidDiagramView.IsEffectivelyVisible);
+        Assert.False(diagram.IsEffectivelyVisible);
+
+        async Task<string> ExportAsync(DatabaseDiagramExport format)
+        {
+            using var destination = new MemoryStream();
+            await panel.ExportDatabaseDiagramAsync(destination, format, cancellationToken);
+            return Encoding.UTF8.GetString(destination.ToArray());
+        }
     }
 
     private static async Task RunHeadlessFixtureSessionAsync(
@@ -2061,8 +2071,8 @@ public sealed partial class DatabaseViewerConformanceTests
         public ToggleButton DiagramOverviewButton =>
             NamedControl<ToggleButton>("Show database Mermaid ER diagram");
 
-        public DatabaseMermaidDiagramView MermaidDiagramView =>
-            NamedControl<DatabaseMermaidDiagramView>("Rendered Mermaid ER diagram");
+        public DatabaseWorkerDiagramView MermaidDiagramView =>
+            NamedControl<DatabaseWorkerDiagramView>("Rendered Mermaid ER diagram");
 
         public Button CopyMermaidDiagramButton =>
             NamedControl<Button>("Copy the Mermaid ER diagram source");

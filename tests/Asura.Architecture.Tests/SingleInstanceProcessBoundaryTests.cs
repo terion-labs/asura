@@ -10,13 +10,32 @@ public sealed class SingleInstanceProcessBoundaryTests
     private static readonly TimeSpan ProcessTimeout = TimeSpan.FromSeconds(10);
 
     [Fact]
-    public async Task SecondaryProcessActivatesThePrimaryProcess()
+    public Task SecondaryProcessActivatesThePrimaryProcess() =>
+        VerifyActivationAsync(null, null);
+
+    [Fact]
+    public async Task MacRestartAndLaterLaunchAgreeOnThePipeDespitePrivateTemporaryDirectories()
+    {
+        if (!OperatingSystem.IsMacOS())
+        {
+            return;
+        }
+
+        // A restart inherits the private profile temp directory. A later
+        // launch from Finder or the CLI can inherit a different one.
+        await using var first = TemporaryProfile.Create();
+        await using var second = TemporaryProfile.Create();
+        await VerifyActivationAsync(first.DirectoryPath, second.DirectoryPath);
+    }
+
+    private static async Task VerifyActivationAsync(string? primaryTemp, string? secondaryTemp)
     {
         await using var profile = TemporaryProfile.Create();
         var readyPath = Path.Combine(profile.DirectoryPath, "primary.ready");
         var activatedPath = Path.Combine(profile.DirectoryPath, "primary.activated");
         var stopPath = Path.Combine(profile.DirectoryPath, "primary.stop");
         using var primary = StartTestHost(
+            primaryTemp,
             "primary",
             profile.DirectoryPath,
             readyPath,
@@ -28,7 +47,7 @@ public sealed class SingleInstanceProcessBoundaryTests
         {
             await WaitForFileAsync(readyPath, ProcessTimeout);
 
-            secondary = StartTestHost("activate", profile.DirectoryPath);
+            secondary = StartTestHost(secondaryTemp, "activate", profile.DirectoryPath);
             Assert.NotEqual(primary.Id, secondary.Id);
             var secondaryResult = await WaitForExitAsync(secondary, ProcessTimeout);
 
@@ -59,7 +78,7 @@ public sealed class SingleInstanceProcessBoundaryTests
         }
     }
 
-    private static Process StartTestHost(params string[] arguments)
+    private static Process StartTestHost(string? temporaryDirectory, params string[] arguments)
     {
         var start = new ProcessStartInfo
         {
@@ -68,6 +87,11 @@ public sealed class SingleInstanceProcessBoundaryTests
             RedirectStandardOutput = true,
             UseShellExecute = false,
         };
+        if (temporaryDirectory is not null)
+        {
+            start.Environment["TMPDIR"] = temporaryDirectory;
+        }
+
         start.ArgumentList.Add(ResolveTestHostPath());
         foreach (var argument in arguments)
         {

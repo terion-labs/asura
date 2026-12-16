@@ -46,6 +46,7 @@ done < <(find "${repository_dir}/src" -name '*.csproj' -print | sort)
 for project in \
     "${repository_dir}/src/Asura.Desktop/Asura.Desktop.csproj" \
     "${repository_dir}/tests/Asura.Architecture.Tests/Asura.Architecture.Tests.csproj" \
+    "${repository_dir}/tests/Asura.Databases.IntegrationTests/Asura.Databases.IntegrationTests.csproj" \
     "${repository_dir}/tools/Asura.SingleInstanceTestHost/Asura.SingleInstanceTestHost.csproj"
 do
     lock_file="$(dirname "${project}")/packages.windows.lock.json"
