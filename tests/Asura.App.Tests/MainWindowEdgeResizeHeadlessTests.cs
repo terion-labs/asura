@@ -231,6 +231,40 @@ public sealed class MainWindowEdgeResizeHeadlessTests
         });
 
     [Fact]
+    public Task Top_tabs_leave_one_gutter_and_the_sidebar_shares_the_panel_header_axis() =>
+        RunInMainWindowAsync(window =>
+        {
+            var model = (MainWindowViewModel)window.DataContext!;
+            Place(model, TabStripPlacement.Top, WorkspacePanelPlacement.Left);
+            model.ShowCliAgents = true;
+            Settle(window);
+            var borders = window.GetVisualDescendants().OfType<Border>().Where(item => item.IsEffectivelyVisible).ToArray();
+            var chrome = borders.Single(item => item.Classes.Contains("TopChrome"));
+            var sidebar = borders.Single(item => item.Name == "WorkspaceSidebar");
+            var heading = sidebar.GetVisualDescendants().OfType<Grid>().Single(item => item.Name == "CliAgentsHeader");
+            var tab = chrome.GetVisualDescendants().OfType<Grid>().First(item => item.Classes.Contains("RuntimeTabDropTarget"));
+            var gap = Assert.IsType<double>(window.FindResource("ShellSpaceSm"));
+            var panelHeaderHeight = Assert.IsType<double>(window.FindResource("ShellPanelHeaderHeight"));
+
+            foreach (var height in new[] { 34d, 44d, 56d })
+            {
+                chrome.MinHeight = height;
+                Settle(window);
+                var tabBottom = tab.TranslatePoint(new Point(0, tab.Bounds.Height), window)!.Value.Y;
+                var bandBottom = chrome.TranslatePoint(new Point(0, chrome.Bounds.Height), window)!.Value.Y;
+                var top = sidebar.TranslatePoint(default, window)!.Value.Y;
+                Assert.Equal(Math.Max(bandBottom, tabBottom + gap), top, 0.5);
+                var headingCenter = heading.TranslatePoint(new Point(0, heading.Bounds.Height / 2), sidebar)!.Value.Y;
+                Assert.Equal(sidebar.BorderThickness.Top + panelHeaderHeight / 2, headingCenter, 0.5);
+            }
+
+            Place(model, TabStripPlacement.Left, WorkspacePanelPlacement.Left);
+            Settle(window);
+            Assert.Equal(chrome.Bounds.Bottom, sidebar.TranslatePoint(default, window)!.Value.Y, 0.5);
+            return Task.CompletedTask;
+        });
+
+    [Fact]
     public Task Vertical_tabs_share_one_resizable_column_with_CLI_agents_on_either_edge() =>
         RunInMainWindowAsync(window =>
         {

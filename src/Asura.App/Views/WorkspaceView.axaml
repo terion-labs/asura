@@ -50,7 +50,14 @@
          preserves the tab scroll position and the user's splitter position. -->
     <Style Selector="Border#WorkspaceSidebar">
       <Setter Property="Width" Value="190" />
+      <Setter Property="Padding" Value="{controls:Inset Horizontal=Sm, Bottom=Sm}" />
       <Setter Property="IsVisible" Value="False" />
+    </Style>
+    <Style Selector="Border#WorkspaceSidebar.hasTabs">
+      <Setter Property="Padding" Value="{controls:Inset Sm}" />
+    </Style>
+    <Style Selector="Window.materials-enabled:not(.high-contrast) Border#WorkspaceSidebar">
+      <Setter Property="BorderBrush" Value="{DynamicResource ShellWorkspaceGlassEdgeBrush}" />
     </Style>
     <Style Selector="Border#WorkspaceSidebar.hasTabs, Border#WorkspaceSidebar.hasAgents">
       <Setter Property="IsVisible" Value="True" />
@@ -118,8 +125,16 @@
     </Style>
   </UserControl.Styles>
   <Grid RowDefinitions="Auto,Auto,*,Auto">
+    <!-- Reserve only the space missing below the actual tabs. The native
+         title bar keeps its own height and the window buttons stay centred. -->
+    <Border
+        Height="{Binding #RuntimeTabStrip.Bounds.Bottom}"
+        Margin="{controls:Inset Bottom=Sm}"
+        IsVisible="{Binding IsTabStripVisibleOnTop}"
+        IsHitTestVisible="False" />
     <Border
         Classes="TopChrome"
+        VerticalAlignment="Top"
         MinHeight="{Binding $parent[views:MainWindow].TitleBarChromeHeight}"
         WindowDecorationProperties.ElementRole="TitleBar">
       <Grid ColumnDefinitions="Auto,*,Auto" Margin="{Binding $parent[views:MainWindow].WindowTitleBarContentMargin}" ColumnSpacing="{DynamicResource ShellSpaceSm}">
@@ -161,6 +176,7 @@
             x:Name="RuntimeTabStrip"
             Grid.Column="1"
             HorizontalAlignment="Left"
+            VerticalAlignment="Center"
             Tabs="{Binding RuntimeWorkspace.Tabs}"
             Orientation="Horizontal"
             IconPickerPlacement="BottomEdgeAlignedLeft"
@@ -557,7 +573,6 @@
           Classes.hasTabs="{Binding IsTabStripVisibleOnSide}"
           Classes.hasAgents="{Binding ShowCliAgents}"
           controls:Concentric.IsEnabled="True"
-          Padding="{controls:Inset Sm}"
           DockPanel.Dock="{Binding WorkspaceSidebarDock}">
         <Grid>
           <Grid.RowDefinitions>

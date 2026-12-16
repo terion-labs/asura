@@ -10,6 +10,9 @@
     xmlns:components="using:Asura.App.Views.Components"
     HorizontalContentAlignment="Stretch" VerticalContentAlignment="Stretch">
   <UserControl.Styles>
+    <Style Selector="Grid#CliAgentsHeader.standalone">
+      <Setter Property="MinHeight" Value="{DynamicResource ShellPanelHeaderHeight}" />
+    </Style>
     <Style Selector="Button.IconButton > icons|SymbolIcon">
       <Setter Property="FontSize" Value="{DynamicResource ShellIconSizeMd}" />
     </Style>
@@ -47,7 +50,8 @@
     </Style>
   </UserControl.Styles>
   <Grid RowDefinitions="Auto,Auto,*,Auto" RowSpacing="{DynamicResource ShellSpaceSm}">
-    <Grid ColumnDefinitions="*,Auto,Auto,Auto" Margin="{controls:Inset Left=Sm}">
+    <Grid x:Name="CliAgentsHeader" Classes.standalone="{Binding !IsTabStripVisibleOnSide}"
+        ColumnDefinitions="*,Auto,Auto,Auto" Margin="{controls:Inset Left=Sm}">
       <TextBlock Text="{x:Static v:ShellText.CliAgents}" FontWeight="SemiBold" FontSize="{DynamicResource ShellFontSize14}"
           TextWrapping="Wrap" VerticalAlignment="Center" />
       <Button Grid.Column="1" Classes="IconButton" Click="OnNext"
