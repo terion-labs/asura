@@ -11,10 +11,13 @@ public sealed partial class MainWindowViewModel
         string executable,
         string arguments,
         string directory,
-        bool split)
+        bool split,
+        CliAgentProfile? profile = null,
+        CancellationToken cancellationToken = default)
     {
         if (RuntimeWorkspace is not { ActiveTab: { } tab } workspace
             || target is not { CanOpen: true }
+            || target.Family != SavedConnectionFamily.Terminal
             || !Connections.Contains(target)
             || FindConnection(target.Id) is not { } connection
             || WorkspaceRuntimeServicesFor(workspace.Id)?.Backends.CommandExecutor is not { } executor)
@@ -30,9 +33,18 @@ public sealed partial class MainWindowViewModel
             return false;
         }
 
-        var token = _runtimeGraphLifetime.Token;
-        var windows = OperatingSystem.IsWindows() && connection.ConnectionKind == ConnectionKind.Local
-            && workspace.IsolationBinding is null;
+        if (profile is not null && (profile.Connection != target.Id
+            || !string.Equals(profile.Executable, executable, StringComparison.Ordinal)
+            || !string.Equals(profile.Arguments, arguments, StringComparison.Ordinal)
+            || !string.Equals(profile.Directory, directory, StringComparison.Ordinal)
+            || !CliRegistry.ForConnection(target.Id).Any(item => item.Profile == profile)))
+        {
+            return false;
+        }
+
+        using var linked = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken, _runtimeGraphLifetime.Token);
+        var token = linked.Token;
+        var windows = IsLocalWindowsShell(workspace, connection);
         // Ask the target runtime, including its isolation and connection
         // adapters. Never probe a remote executable against the host PATH.
         var probe = windows
@@ -40,6 +52,7 @@ public sealed partial class MainWindowViewModel
             : new ConnectionCommand(connection, "sh", ["-lc", "command -v \"$1\"", "sh", executable],
                 TimeSpan.FromSeconds(10), 4096);
         var availability = await executor.ExecuteAsync(probe, token);
+        token.ThrowIfCancellationRequested();
         if (availability is not { Outcome: ConnectionCommandOutcome.Exited, ExitCode: 0 })
         {
             SetError(ShellText.CliInvalid);
@@ -47,12 +60,13 @@ public sealed partial class MainWindowViewModel
         }
 
         if (!ReferenceEquals(workspace, RuntimeWorkspace) || !ReferenceEquals(tab, workspace.ActiveTab)
-            || !Connections.Contains(target) || HasOverlay)
+            || !Connections.Contains(target) || HasOverlay
+            || (profile is not null && !CliRegistry.ForConnection(target.Id).Any(item => item.Profile == profile)))
         {
             return false;
         }
 
-        var title = CliAgentRow.KnownProvider(executable) ?? executable;
+        var title = profile?.Name ?? CliRegistry.Recognize(executable, target.Id) ?? executable;
         var startup = new PanelStartupBehavior(directory, [command],
             StartupCommandDeliveryFailurePolicy.StopAfterFirstDeliveryFailure);
         TerminalRuntimePanelViewModel CreateAgent(TabInstanceId id)

@@ -3724,4 +3724,100 @@ Automatically runs:
     <value>Claude Code</value>
     <comment>Product name in the terminal agent list. Keep the name unchanged.</comment>
   </data>
+  <data name="CliPi" xml:space="preserve">
+    <value>Pi</value>
+    <comment>CLI product name. Keep unchanged.</comment>
+  </data>
+  <data name="CliPig" xml:space="preserve">
+    <value>PiG</value>
+    <comment>CLI product name. Keep unchanged.</comment>
+  </data>
+  <data name="CliOpenCode" xml:space="preserve">
+    <value>OpenCode</value>
+    <comment>CLI product name. Keep unchanged.</comment>
+  </data>
+  <data name="CliCursor" xml:space="preserve">
+    <value>Cursor</value>
+    <comment>CLI product name. Keep unchanged.</comment>
+  </data>
+  <data name="CliCopilot" xml:space="preserve">
+    <value>GitHub Copilot</value>
+    <comment>CLI product name. Keep unchanged.</comment>
+  </data>
+  <data name="CliAmp" xml:space="preserve">
+    <value>Amp</value>
+    <comment>CLI product name. Keep unchanged.</comment>
+  </data>
+  <data name="CliGemini" xml:space="preserve">
+    <value>Gemini CLI</value>
+    <comment>CLI product name. Keep unchanged.</comment>
+  </data>
+  <data name="CliGrok" xml:space="preserve">
+    <value>Grok</value>
+    <comment>CLI product name. Keep unchanged.</comment>
+  </data>
+  <data name="CliDeepSeek" xml:space="preserve">
+    <value>DeepSeek Harness</value>
+    <comment>CLI product name. Keep unchanged.</comment>
+  </data>
+  <data name="CliGoose" xml:space="preserve">
+    <value>Goose</value>
+    <comment>CLI product name. Keep unchanged.</comment>
+  </data>
+  <data name="CliAntigravity" xml:space="preserve">
+    <value>Antigravity</value>
+    <comment>CLI product name. Keep unchanged.</comment>
+  </data>
+  <data name="CliKimi" xml:space="preserve">
+    <value>Kimi Code</value>
+    <comment>CLI product name. Keep unchanged.</comment>
+  </data>
+  <data name="CliKiro" xml:space="preserve">
+    <value>Kiro</value>
+    <comment>CLI product name. Keep unchanged.</comment>
+  </data>
+  <data name="CliHermes" xml:space="preserve">
+    <value>Hermes</value>
+    <comment>CLI product name. Keep unchanged.</comment>
+  </data>
+  <data name="CliQoder" xml:space="preserve">
+    <value>Qoder</value>
+    <comment>CLI product name. Keep unchanged.</comment>
+  </data>
+  <data name="CliCrush" xml:space="preserve">
+    <value>Crush</value>
+    <comment>CLI product name. Keep unchanged.</comment>
+  </data>
+  <data name="CliOmp" xml:space="preserve">
+    <value>oh-my-pi</value>
+    <comment>CLI product name. Keep unchanged.</comment>
+  </data>
+  <data name="CliAdvanced" xml:space="preserve">
+    <value>Advanced…</value>
+    <comment>Button opening the custom CLI launch form.</comment>
+  </data>
+  <data name="CliMissing" xml:space="preserve">
+    <value>Not installed</value>
+    <comment>Disabled launcher entry when its executable was not found.</comment>
+  </data>
+  <data name="CliChecking" xml:space="preserve">
+    <value>Checking for agents…</value>
+    <comment>Checking the selected machine for available CLI agents.</comment>
+  </data>
+  <data name="CliCheckFailed" xml:space="preserve">
+    <value>Couldn’t check installed agents.</value>
+    <comment>The selected machine could not report which CLI agents it has.</comment>
+  </data>
+  <data name="CliSaveProfile" xml:space="preserve">
+    <value>Save Profile</value>
+    <comment>Button saving a custom CLI launch profile for this connection.</comment>
+  </data>
+  <data name="CliProfileError" xml:space="preserve">
+    <value>Couldn’t update profiles.</value>
+    <comment>A custom CLI agent profile could not be saved, deleted or loaded.</comment>
+  </data>
+  <data name="CliNoSecrets" xml:space="preserve">
+    <value>Don’t save secrets in arguments.</value>
+    <comment>Reminder beside the arguments field in a saved profile.</comment>
+  </data>
 </root>

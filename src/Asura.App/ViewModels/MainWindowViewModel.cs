@@ -193,8 +193,10 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         IBrowserHistory? browserHistory = null,
         IKubernetesPanelSessionFactory? kubernetesPanelSessionFactory = null,
         IAgentDesktopSessionHost? agentDesktopSessionHost = null,
-        LocaleSettings? localeSettings = null)
+        LocaleSettings? localeSettings = null,
+        CliAgentRegistry? cliAgentRegistry = null)
     {
+        CliRegistry = cliAgentRegistry ?? new CliAgentRegistry();
         SessionClient = sessionClient ?? throw new ArgumentNullException(nameof(sessionClient));
         _workspaceDefinitionOccupancy = workspaceDefinitionOccupancy
             ?? new WorkspaceDefinitionOccupancy();
@@ -4171,6 +4173,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
     public async Task<bool> RestoreSessionOnStartupAsync(
         CancellationToken cancellationToken = default)
     {
+        await CliRegistry.LoadAsync(cancellationToken);
         _ = await LoadTerminalMultiplexingAsync(cancellationToken);
         if (_sessionRestoreCoordinator is null)
         {

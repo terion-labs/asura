@@ -15,6 +15,12 @@
     <Style Selector="Button.IconButton > icons|SymbolIcon">
       <Setter Property="FontSize" Value="{DynamicResource ShellIconSizeMd}" />
     </Style>
+    <Style Selector="Grid.LaunchChoice:pointerover">
+      <Setter Property="Background" Value="{DynamicResource ShellSurfaceHoverBrush}" />
+    </Style>
+    <Style Selector="Grid.LaunchChoice Button:disabled">
+      <Setter Property="Opacity" Value="0.65" />
+    </Style>
     <Style Selector="Border.AgentRow:pointerover">
       <Setter Property="Background" Value="{DynamicResource ShellSurfaceHoverBrush}" />
     </Style>
@@ -98,38 +104,126 @@
     </Grid>
     <ScrollViewer Grid.Row="2" HorizontalScrollBarVisibility="Disabled">
       <Panel>
-        <StackPanel x:Name="LaunchForm" IsVisible="False" Spacing="{DynamicResource ShellSpaceSm}" Margin="{controls:Inset Horizontal=Xs}">
-          <Grid ColumnDefinitions="*,Auto">
+        <StackPanel x:Name="LaunchForm" IsVisible="False" Spacing="{DynamicResource ShellSpaceSm}"
+            KeyDown="OnLauncherKeyDown">
+          <Grid ColumnDefinitions="*,Auto" Margin="{controls:Inset Left=Xs}">
             <TextBlock Text="{x:Static v:ShellText.CliNewAgent}" FontWeight="SemiBold" TextWrapping="Wrap" VerticalAlignment="Center" />
             <Button Grid.Column="1" Classes="TextButton Dense" Click="OnCancel" Content="{x:Static v:CommonText.Cancel}" />
           </Grid>
-          <ComboBox x:Name="Connection" ItemsSource="{Binding Connections}" HorizontalAlignment="Stretch"
-              PlaceholderText="{x:Static v:CommonText.Connection}" AutomationProperties.Name="{x:Static v:CommonText.Connection}">
-            <ComboBox.ItemTemplate>
-              <DataTemplate x:DataType="vm:LauncherConnectionViewModel">
-                <TextBlock Text="{Binding Name}" TextTrimming="CharacterEllipsis" />
-              </DataTemplate>
-            </ComboBox.ItemTemplate>
-          </ComboBox>
-          <Grid ColumnDefinitions="*,*" ColumnSpacing="{DynamicResource ShellSpaceSm}">
-            <Button Classes="Dense" Click="OnCodex" HorizontalAlignment="Stretch" Content="{x:Static v:ShellText.CliCodex}" />
-            <Button Grid.Column="1" Classes="Dense" Click="OnClaude" HorizontalAlignment="Stretch" Content="{x:Static v:ShellText.CliClaude}" />
-          </Grid>
-          <TextBox x:Name="Executable" MaxLength="128" PlaceholderText="{x:Static v:AgentText.McpExecutableLabel}"
-              AutomationProperties.Name="{x:Static v:AgentText.McpExecutableLabel}" />
-          <TextBox x:Name="Arguments" AcceptsReturn="True" MaxLength="4096" TextWrapping="Wrap"
-              PlaceholderText="{x:Static v:GitText.CustomCommandArgumentsField}"
-              AutomationProperties.Name="{x:Static v:GitText.CustomCommandArgumentsField}" />
-          <TextBox x:Name="DirectoryInput" PlaceholderText="{x:Static v:ConnectionsText.WorkingDirectoryLabel}"
-              AutomationProperties.Name="{x:Static v:ConnectionsText.WorkingDirectoryLabel}" />
-          <Grid ColumnDefinitions="*,*" ColumnSpacing="{DynamicResource ShellSpaceSm}" Margin="{controls:Inset Top=Xs}">
-            <Button Click="OnTab" Classes="PrimaryButton" HorizontalAlignment="Stretch">
-              <TextBlock Text="{x:Static v:CommonText.NewTab}" TextWrapping="Wrap" TextAlignment="Center" />
-            </Button>
-            <Button Grid.Column="1" Click="OnSplit" HorizontalAlignment="Stretch">
-              <TextBlock Text="{x:Static v:TerminalText.MenuSplitRight}" TextWrapping="Wrap" TextAlignment="Center" />
+          <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceXs}">
+            <ComboBox x:Name="Connection" HorizontalAlignment="Stretch" SelectionChanged="OnSelectConnection"
+                PlaceholderText="{x:Static v:CommonText.Connection}" AutomationProperties.Name="{x:Static v:CommonText.Connection}">
+              <ComboBox.ItemTemplate>
+                <DataTemplate x:DataType="vm:LauncherConnectionViewModel">
+                  <TextBlock Text="{Binding Name}" TextTrimming="CharacterEllipsis" />
+                </DataTemplate>
+              </ComboBox.ItemTemplate>
+            </ComboBox>
+            <Button Grid.Column="1" Classes="IconButton Compact" Click="OnRefreshAgents" VerticalAlignment="Center"
+                IsVisible="{Binding !#ProfileEditor.IsVisible}"
+                AutomationProperties.Name="{x:Static v:CommonText.Refresh}" ToolTip.Tip="{x:Static v:CommonText.Refresh}">
+              <icons:SymbolIcon Symbol="ArrowClockwise" FontSize="{DynamicResource ShellIconSizeSm}" />
             </Button>
           </Grid>
+          <StackPanel IsVisible="{Binding !#ProfileEditor.IsVisible}" Spacing="{DynamicResource ShellSpaceSm}">
+            <controls:SearchField x:Name="LaunchSearch" TextChanged="OnLaunchSearch"
+                PlaceholderText="{x:Static v:CommonText.Search}" AutomationProperties.Name="{x:Static v:CommonText.Search}" />
+            <TextBlock x:Name="LaunchNotice" Classes="Muted" IsVisible="False" TextWrapping="Wrap"
+                Margin="{controls:Inset Horizontal=Xs}" FontSize="{DynamicResource ShellFontSize12}" />
+            <TextBlock x:Name="NoAgents" Classes="Muted" IsVisible="False" TextWrapping="Wrap" Margin="{controls:Inset Sm}"
+                TextAlignment="Center" Text="{x:Static v:ShellText.StateNoResults}" />
+            <ItemsControl x:Name="AgentChoices">
+              <ItemsControl.ItemTemplate>
+                <DataTemplate x:DataType="vm:CliAgentChoice">
+                  <Grid Classes="LaunchChoice" ColumnDefinitions="*,Auto,Auto" Background="Transparent"
+                      Margin="{controls:Inset Bottom=Xs}">
+                    <Button Classes="AgentTarget" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch"
+                        Click="OnQuickLaunch" IsEnabled="{Binding Installed}" ToolTip.Tip="{Binding Agent.Executable}"
+                        AutomationProperties.Name="{Binding Agent.Name}" AutomationProperties.HelpText="{x:Static v:CommonText.NewTab}"
+                        Padding="{controls:Inset Xs}">
+                      <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
+                        <Border Classes="ProviderMark" Classes.codex="{Binding Agent.IsCodex}" Classes.claude="{Binding Agent.IsClaude}"
+                            Width="{controls:TextScaled 28}" Height="{controls:TextScaled 28}" VerticalAlignment="Center">
+                          <Panel VerticalAlignment="Center" HorizontalAlignment="Center">
+                            <icons:SymbolIcon Symbol="{Binding Agent.Icon}" IsVisible="{Binding Agent.UsesSymbol}"
+                                FontSize="{DynamicResource ShellIconSizeMd}" />
+                            <PathIcon IsVisible="{Binding Agent.IsCodex}" Width="{controls:TextScaled 16}" Height="{controls:TextScaled 12}"
+                                Foreground="{DynamicResource ShellInfoBrush}" Data="M1,2 L3,0 L11,8 L3,16 L1,14 L7,8 Z M11,13 H22 V16 H11 Z" />
+                            <Viewbox IsVisible="{Binding Agent.IsClaude}" Width="{controls:TextScaled 18}" Height="{controls:TextScaled 18}">
+                              <Path Width="24" Height="24" Stroke="{DynamicResource ShellWarningBrush}" StrokeThickness="2.4"
+                                  Data="M11,1 L13,23 M1,13 L23,11 M5,3 L19,21 M3,19 L21,5 M2,7 L22,17 M7,22 L17,2" />
+                            </Viewbox>
+                          </Panel>
+                        </Border>
+                        <StackPanel Grid.Column="1" VerticalAlignment="Center" Spacing="{DynamicResource ShellSpaceXs}">
+                          <TextBlock Text="{Binding Agent.Name}" TextTrimming="CharacterEllipsis" />
+                          <TextBlock IsVisible="{Binding !Installed}" Classes="Muted" Text="{Binding Hint}" TextWrapping="Wrap"
+                              FontSize="{DynamicResource ShellFontSize12}" />
+                        </StackPanel>
+                        <TextBlock Grid.Column="2" IsVisible="{Binding Installed}" Text="{Binding Hint}" Classes="Muted"
+                            FontSize="{DynamicResource ShellFontSize12}" VerticalAlignment="Center" />
+                      </Grid>
+                    </Button>
+                    <Button Grid.Column="1" Classes="IconButton Compact SplitAgent" IsVisible="{Binding Installed}"
+                        Click="OnQuickLaunch" VerticalAlignment="Center" ToolTip.Tip="{x:Static v:TerminalText.MenuSplitRight}"
+                        AutomationProperties.Name="{x:Static v:TerminalText.MenuSplitRight}">
+                      <icons:SymbolIcon Symbol="SplitVertical" FontSize="{DynamicResource ShellIconSizeSm}" />
+                    </Button>
+                    <Button Grid.Column="2" Classes="IconButton Compact" VerticalAlignment="Center" Click="OnAdvanced"
+                        AutomationProperties.Name="{x:Static v:ShellText.CliAdvanced}" ToolTip.Tip="{x:Static v:ShellText.CliAdvanced}">
+                      <icons:SymbolIcon Symbol="Options" FontSize="{DynamicResource ShellIconSizeSm}" />
+                    </Button>
+                  </Grid>
+                </DataTemplate>
+              </ItemsControl.ItemTemplate>
+            </ItemsControl>
+            <Border BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="0,1,0,0" Padding="{controls:Inset Top=Xs}">
+              <Button x:Name="AdvancedButton" Classes="TextButton Dense" Click="OnAdvanced" HorizontalAlignment="Stretch"
+                  HorizontalContentAlignment="Left" IsEnabled="{Binding #Connection.SelectedItem, Converter={x:Static ObjectConverters.IsNotNull}}">
+                <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
+                  <icons:SymbolIcon Symbol="WindowConsole" FontSize="{DynamicResource ShellIconSizeSm}" VerticalAlignment="Center" />
+                  <TextBlock Text="{x:Static v:ShellText.CliAdvanced}" VerticalAlignment="Center" />
+                </StackPanel>
+              </Button>
+            </Border>
+          </StackPanel>
+          <StackPanel x:Name="ProfileEditor" IsVisible="False" Spacing="{DynamicResource ShellSpaceSm}">
+            <Button Classes="TextButton Dense" Click="OnBack" HorizontalAlignment="Left" Padding="{controls:Inset Horizontal=Xs}">
+              <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
+                <icons:SymbolIcon Symbol="ArrowLeft" FontSize="{DynamicResource ShellIconSizeSm}" VerticalAlignment="Center" />
+                <TextBlock Text="{x:Static v:CommonText.Back}" VerticalAlignment="Center" />
+              </StackPanel>
+            </Button>
+            <TextBox x:Name="Executable" MaxLength="128" PlaceholderText="{x:Static v:AgentText.McpExecutableLabel}"
+                AutomationProperties.Name="{x:Static v:AgentText.McpExecutableLabel}" />
+            <TextBox x:Name="Arguments" AcceptsReturn="True" MaxLength="4096" TextWrapping="Wrap" MinLines="2" MaxLines="5"
+                PlaceholderText="{x:Static v:GitText.CustomCommandArgumentsField}"
+                AutomationProperties.Name="{x:Static v:GitText.CustomCommandArgumentsField}" />
+            <TextBox x:Name="DirectoryInput" MaxLength="4096" PlaceholderText="{x:Static v:ConnectionsText.WorkingDirectoryLabel}"
+                AutomationProperties.Name="{x:Static v:ConnectionsText.WorkingDirectoryLabel}" />
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="{DynamicResource ShellSpaceSm}" Margin="{controls:Inset Top=Xs}">
+              <Button Click="OnTab" Classes="PrimaryButton" HorizontalAlignment="Stretch">
+                <TextBlock Text="{x:Static v:CommonText.NewTab}" TextWrapping="Wrap" TextAlignment="Center" />
+              </Button>
+              <Button Grid.Column="1" Click="OnSplit" HorizontalAlignment="Stretch">
+                <TextBlock Text="{x:Static v:TerminalText.MenuSplitRight}" TextWrapping="Wrap" TextAlignment="Center" />
+              </Button>
+            </Grid>
+            <Border BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="0,1,0,0" Margin="{controls:Inset Top=Xs}" />
+            <TextBox x:Name="ProfileName" MaxLength="80" PlaceholderText="{x:Static v:SettingsText.BrowserProfileNameLabel}"
+                AutomationProperties.Name="{x:Static v:SettingsText.BrowserProfileNameLabel}" />
+            <TextBlock Text="{x:Static v:ShellText.CliNoSecrets}" Classes="Muted" TextWrapping="Wrap" FontSize="{DynamicResource ShellFontSize12}" />
+            <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
+              <Button Click="OnSaveProfile" HorizontalAlignment="Stretch"
+                  IsEnabled="{Binding #ProfileName.Text, Converter={x:Static StringConverters.IsNotNullOrEmpty}}">
+                <TextBlock Text="{x:Static v:ShellText.CliSaveProfile}" TextWrapping="Wrap" TextAlignment="Center" />
+              </Button>
+              <Button x:Name="RemoveProfile" Grid.Column="1" Classes="IconButton Danger" Click="OnRemoveProfile"
+                  AutomationProperties.Name="{x:Static v:CommonText.Delete}" ToolTip.Tip="{x:Static v:CommonText.Delete}">
+                <icons:SymbolIcon Symbol="Delete" />
+              </Button>
+            </Grid>
+          </StackPanel>
         </StackPanel>
         <StackPanel IsVisible="{Binding !#LaunchForm.IsVisible}">
           <ItemsControl x:Name="Rows" ItemsSource="{Binding CliAgents}">
@@ -152,7 +246,7 @@
                                 Width="{controls:TextScaled 32}" Height="{controls:TextScaled 32}" VerticalAlignment="Center"
                                 ToolTip.Tip="{Binding Provider}">
                               <Panel HorizontalAlignment="Center" VerticalAlignment="Center">
-                                <icons:SymbolIcon IsVisible="{Binding IsGeneric}" Symbol="WindowConsole" FontSize="{DynamicResource ShellIconSizeMd}" />
+                                <icons:SymbolIcon IsVisible="{Binding IsGeneric}" Symbol="{Binding ProviderIcon}" FontSize="{DynamicResource ShellIconSizeMd}" />
                                 <PathIcon IsVisible="{Binding IsCodex}" Width="{controls:TextScaled 18}" Height="{controls:TextScaled 14}"
                                     Foreground="{DynamicResource ShellInfoBrush}"
                                     Data="M1,2 L3,0 L11,8 L3,16 L1,14 L7,8 Z M11,13 H22 V16 H11 Z" />

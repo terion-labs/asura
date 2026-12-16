@@ -124,14 +124,53 @@ public static partial class ShellText
     /// <summary>Latest {latest}, lowest {lowest}, highest {highest}, {trend, select, rising {rising} falling {falling} other {steady}}</summary>
     public static string ChartSummary(string latest, string lowest, string highest, string trend) => Catalog.Format(nameof(ChartSummary), MessageArgument.Of(latest), MessageArgument.Of(lowest), MessageArgument.Of(highest), MessageArgument.Of(trend));
 
+    /// <summary>Advanced…</summary>
+    public static string CliAdvanced => Catalog.Get(nameof(CliAdvanced));
+
     /// <summary>CLI Agents</summary>
     public static string CliAgents => Catalog.Get(nameof(CliAgents));
+
+    /// <summary>Amp</summary>
+    public static string CliAmp => Catalog.Get(nameof(CliAmp));
+
+    /// <summary>Antigravity</summary>
+    public static string CliAntigravity => Catalog.Get(nameof(CliAntigravity));
+
+    /// <summary>Couldn’t check installed agents.</summary>
+    public static string CliCheckFailed => Catalog.Get(nameof(CliCheckFailed));
+
+    /// <summary>Checking for agents…</summary>
+    public static string CliChecking => Catalog.Get(nameof(CliChecking));
 
     /// <summary>Claude Code</summary>
     public static string CliClaude => Catalog.Get(nameof(CliClaude));
 
     /// <summary>Codex</summary>
     public static string CliCodex => Catalog.Get(nameof(CliCodex));
+
+    /// <summary>GitHub Copilot</summary>
+    public static string CliCopilot => Catalog.Get(nameof(CliCopilot));
+
+    /// <summary>Crush</summary>
+    public static string CliCrush => Catalog.Get(nameof(CliCrush));
+
+    /// <summary>Cursor</summary>
+    public static string CliCursor => Catalog.Get(nameof(CliCursor));
+
+    /// <summary>DeepSeek Harness</summary>
+    public static string CliDeepSeek => Catalog.Get(nameof(CliDeepSeek));
+
+    /// <summary>Gemini CLI</summary>
+    public static string CliGemini => Catalog.Get(nameof(CliGemini));
+
+    /// <summary>Goose</summary>
+    public static string CliGoose => Catalog.Get(nameof(CliGoose));
+
+    /// <summary>Grok</summary>
+    public static string CliGrok => Catalog.Get(nameof(CliGrok));
+
+    /// <summary>Hermes</summary>
+    public static string CliHermes => Catalog.Get(nameof(CliHermes));
 
     /// <summary>Include current terminal</summary>
     public static string CliInclude => Catalog.Get(nameof(CliInclude));
@@ -157,6 +196,15 @@ public static partial class ShellText
     /// <summary>Check the executable and arguments.</summary>
     public static string CliInvalid => Catalog.Get(nameof(CliInvalid));
 
+    /// <summary>Kimi Code</summary>
+    public static string CliKimi => Catalog.Get(nameof(CliKimi));
+
+    /// <summary>Kiro</summary>
+    public static string CliKiro => Catalog.Get(nameof(CliKiro));
+
+    /// <summary>Not installed</summary>
+    public static string CliMissing => Catalog.Get(nameof(CliMissing));
+
     /// <summary>Mute alerts</summary>
     public static string CliMute => Catalog.Get(nameof(CliMute));
 
@@ -169,11 +217,35 @@ public static partial class ShellText
     /// <summary>Next Agent Needing Input</summary>
     public static string CliNextInput => Catalog.Get(nameof(CliNextInput));
 
+    /// <summary>Don’t save secrets in arguments.</summary>
+    public static string CliNoSecrets => Catalog.Get(nameof(CliNoSecrets));
+
+    /// <summary>oh-my-pi</summary>
+    public static string CliOmp => Catalog.Get(nameof(CliOmp));
+
+    /// <summary>OpenCode</summary>
+    public static string CliOpenCode => Catalog.Get(nameof(CliOpenCode));
+
+    /// <summary>Pi</summary>
+    public static string CliPi => Catalog.Get(nameof(CliPi));
+
+    /// <summary>PiG</summary>
+    public static string CliPig => Catalog.Get(nameof(CliPig));
+
     /// <summary>Pin</summary>
     public static string CliPin => Catalog.Get(nameof(CliPin));
 
     /// <summary>Pinned</summary>
     public static string CliPinned => Catalog.Get(nameof(CliPinned));
+
+    /// <summary>Couldn’t update profiles.</summary>
+    public static string CliProfileError => Catalog.Get(nameof(CliProfileError));
+
+    /// <summary>Qoder</summary>
+    public static string CliQoder => Catalog.Get(nameof(CliQoder));
+
+    /// <summary>Save Profile</summary>
+    public static string CliSaveProfile => Catalog.Get(nameof(CliSaveProfile));
 
     /// <summary>Mark as Seen</summary>
     public static string CliSeen => Catalog.Get(nameof(CliSeen));

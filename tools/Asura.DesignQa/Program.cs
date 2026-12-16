@@ -550,9 +550,14 @@ internal sealed class QaApplication : Avalonia.Application
         new("workspace-cli-agents-minimum", ShowCliAgents, Width: 640, Height: 480),
         new(
             "workspace-cli-launch",
-            ShowCliAgents,
+            vm => ShowCliList(vm, TabStripPlacement.Top),
             ClickFirst: ShellText.CliNewAgent,
-            PrepareCapture: CloseCliLaunchAfterRoute),
+            PrepareCapture: window => PrepareCliLaunch(window, advanced: false)),
+        new(
+            "workspace-cli-advanced",
+            vm => ShowCliList(vm, TabStripPlacement.Top),
+            ClickFirst: ShellText.CliNewAgent,
+            PrepareCapture: window => PrepareCliLaunch(window, advanced: true)),
         // The agent panel's conversation layout is otherwise unreviewable: the
         // harness has no provider and reaches no endpoint, so every other route
         // can only render the panel's empty state.
@@ -1703,8 +1708,21 @@ internal sealed class QaApplication : Avalonia.Application
         }
     }
 
-    private static void CloseCliLaunchAfterRoute(MainWindow window)
+    private static void PrepareCliLaunch(MainWindow window, bool advanced)
     {
+        // This host has no shell. Render representative results without probing the machine.
+        var controls = window.GetVisualDescendants().OfType<Control>().ToList();
+        controls.OfType<ItemsControl>().Single(item => item.Name is "AgentChoices").ItemsSource =
+            CliAgentChoice.Filter(CliAgentRegistry.BuiltIns,
+                new HashSet<string>(StringComparer.Ordinal) { "codex", "claude", "opencode" }, string.Empty);
+        controls.Single(item => item.Name is "LaunchNotice").IsVisible = false;
+        controls.Single(item => item.Name is "NoAgents").IsVisible = false;
+        if (advanced)
+        {
+            controls.OfType<Button>().Single(item => item.Name is "AdvancedButton")
+                .RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+        }
+
         var button = NamedControl<Button>(window, ShellText.CliNewAgent);
         s_undoAfterRoute.Add(() => button.RaiseEvent(new RoutedEventArgs(Button.ClickEvent)));
     }

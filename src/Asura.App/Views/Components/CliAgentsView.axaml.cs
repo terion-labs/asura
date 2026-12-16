@@ -17,7 +17,12 @@ public sealed partial class CliAgentsView : UserControl
         InitializeComponent();
         Rows.GotFocus += (_, _) => Model?.IsInteractingWithCliRow = true;
         Rows.LostFocus += (_, _) => Model?.IsInteractingWithCliRow = false;
-        DetachedFromVisualTree += (_, _) => Model?.IsInteractingWithCliRow = false;
+        DetachedFromVisualTree += (_, _) =>
+        {
+            Model?.IsInteractingWithCliRow = false;
+            CloseLauncher();
+        };
+        DataContextChanged += (_, _) => CloseLauncher();
     }
 
     private MainWindowViewModel? Model => DataContext as MainWindowViewModel;
@@ -57,69 +62,6 @@ public sealed partial class CliAgentsView : UserControl
     private void OnDismiss(object? sender, RoutedEventArgs args) => Model?.ShowCliAgents = false;
 
     private void OnInclude(object? sender, RoutedEventArgs args) => Model?.IncludeCurrentTerminal();
-
-    private void OnNew(object? sender, RoutedEventArgs args)
-    {
-        if (Model is not { } model)
-        {
-            return;
-        }
-
-        LaunchForm.IsVisible = !LaunchForm.IsVisible;
-        if (LaunchForm.IsVisible)
-        {
-            var panel = model.ActivePanel as TerminalRuntimePanelViewModel;
-            Connection.SelectedItem = model.Connections.FirstOrDefault(item => item.Id == panel?.ConnectionId)
-                ?? model.Connections.FirstOrDefault(item => item.CanOpen);
-            Executable.Text = "codex";
-            Arguments.Clear();
-            DirectoryInput.Clear();
-            Executable.Focus();
-        }
-    }
-
-    private void OnCodex(object? sender, RoutedEventArgs args) => Executable.Text = "codex";
-
-    private void OnClaude(object? sender, RoutedEventArgs args) => Executable.Text = "claude";
-
-    private void OnCancel(object? sender, RoutedEventArgs args) => LaunchForm.IsVisible = false;
-
-    private async void OnTab(object? sender, RoutedEventArgs args) => await LaunchAsync(split: false);
-
-    private async void OnSplit(object? sender, RoutedEventArgs args) => await LaunchAsync(split: true);
-
-    private async Task LaunchAsync(bool split)
-    {
-        if (Model is not { } model || !LaunchForm.IsEnabled)
-        {
-            return;
-        }
-
-        LaunchForm.IsEnabled = false;
-        try
-        {
-            if (await model.LaunchCliAgentAsync(Connection.SelectedItem as LauncherConnectionViewModel,
-                Executable.Text?.Trim() ?? string.Empty, Arguments.Text ?? string.Empty,
-                DirectoryInput.Text ?? string.Empty, split))
-            {
-                Arguments.Clear();
-                LaunchForm.IsVisible = false;
-                FocusTerminal();
-            }
-        }
-        catch (OperationCanceledException)
-        {
-            // Window closed while the connection was being prepared.
-        }
-        catch (Exception exception) when (exception is not OutOfMemoryException)
-        {
-            model.SetError(ShellText.CliInvalid);
-        }
-        finally
-        {
-            LaunchForm.IsEnabled = true;
-        }
-    }
 
     private void FocusTerminal()
     {

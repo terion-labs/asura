@@ -18,6 +18,11 @@ public sealed partial class MainWindowViewModel
     private WeakReference<TerminalActivityView>? _lastRequest;
     private DateTimeOffset _nextListRefresh;
 
+    internal CliAgentRegistry CliRegistry { get; }
+
+    private string? IdentifyAgent(TerminalRuntimePanelViewModel panel) =>
+        CliAgentRow.Identify(panel.TerminalActivity, CliRegistry, panel.ConnectionId);
+
     public ObservableCollection<CliAgentRow> CliAgents { get; } = [];
 
     public IReadOnlyList<string> CliFilters { get; } =
@@ -133,7 +138,7 @@ public sealed partial class MainWindowViewModel
             {
                 foreach (var panel in tab.Panels.OfType<TerminalRuntimePanelViewModel>())
                 {
-                    if (CliAgentRow.Identify(panel.TerminalActivity) is not { } provider)
+                    if (IdentifyAgent(panel) is not { } provider)
                     {
                         continue;
                     }
@@ -158,7 +163,7 @@ public sealed partial class MainWindowViewModel
 
         var active = ActivePanel as TerminalRuntimePanelViewModel;
         SetProperty(ref _canIncludeTerminal, active is { HasObservedActiveSession: true }
-            && CliAgentRow.Identify(active.TerminalActivity) is null, nameof(CanIncludeTerminal));
+            && IdentifyAgent(active) is null, nameof(CanIncludeTerminal));
         var search = CliSearch.Trim();
         // Next searches the whole window, including rows hidden by a filter.
         var sessions = AgentSessions().ToArray();
@@ -225,7 +230,7 @@ public sealed partial class MainWindowViewModel
 
     internal bool IsCurrentAgent(CliAgentRow row) =>
         ReferenceEquals(row.Panel.TerminalActivity, row.Session)
-        && CliAgentRow.Identify(row.Session) is not null
+        && IdentifyAgent(row.Panel) is not null
         && FindAcceptedPanelOwner(row.Panel) is { } owner
         && (row.Panel.SessionRequest?.Owner == owner || row.Session.Snapshot.IsExited);
 

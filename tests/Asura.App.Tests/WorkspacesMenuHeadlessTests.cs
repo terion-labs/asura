@@ -30,6 +30,62 @@ namespace Asura.App.Tests;
 [Collection(AvaloniaUiCollection.Name)]
 public sealed class WorkspacesMenuHeadlessTests
 {
+    [Theory]
+    [InlineData(true)]
+    [InlineData(false)]
+    public Task CliLauncherFiltersAndLaunchesAnInstalledAgentFromTheKeyboard(bool saveProfile) => RunAsync(async () =>
+    {
+        using var model = await MainWindowRuntimeGraphIntegrationTests.CreateCliLauncherModelAsync();
+        var (view, window, _) = Show(model);
+        try
+        {
+            await Settle(window);
+            var open = Assert.Single(view.GetVisualDescendants().OfType<Button>(),
+                item => AutomationProperties.GetName(item) == ShellText.CliNewAgent);
+            var point = Center(open, window);
+            window.MouseDown(point, MouseButton.Left);
+            window.MouseUp(point, MouseButton.Left);
+            await Settle(window);
+            var search = Assert.Single(view.GetVisualDescendants().OfType<TextBox>(), item => item.Name == "LaunchSearch");
+            var choices = Assert.Single(view.GetVisualDescendants().OfType<ItemsControl>(), item => item.Name == "AgentChoices");
+            Assert.True(search.IsFocused);
+            Assert.Equal(5, choices.ItemCount);
+            if (saveProfile)
+            {
+                var controls = view.GetVisualDescendants().OfType<Control>().ToArray();
+                var advanced = Assert.Single(controls.OfType<Button>(), button => button.Name == "AdvancedButton");
+                advanced.RaiseEvent(new Avalonia.Interactivity.RoutedEventArgs(Button.ClickEvent));
+                await Settle(window);
+                Assert.Single(controls.OfType<TextBox>(), item => item.Name == "Executable").Text = "opencode";
+                Assert.Single(controls.OfType<TextBox>(), item => item.Name == "ProfileName").Text = "Review";
+                await Settle(window);
+                var save = Assert.Single(controls.OfType<Button>(), button =>
+                    button.Content is TextBlock text && text.Text == ShellText.CliSaveProfile);
+                Assert.True(save.IsEnabled);
+                save.RaiseEvent(new Avalonia.Interactivity.RoutedEventArgs(Button.ClickEvent));
+                await Settle(window);
+                Assert.Equal("Review", Assert.IsType<CliAgentChoice>(choices.Items[0]).Agent.Name);
+                Assert.True(search.IsFocused);
+                window.KeyPress(Key.D1, RawInputModifiers.None, PhysicalKey.Digit1, "1");
+            }
+            else
+            {
+                search.Text = "open-code";
+                await Settle(window);
+                var choice = Assert.IsType<CliAgentChoice>(Assert.Single(choices.Items));
+                Assert.Equal("opencode", choice.Agent.Executable);
+                window.KeyPress(Key.Enter, RawInputModifiers.None, PhysicalKey.Enter, "\r");
+            }
+
+            await Settle(window);
+            Assert.False(search.IsEffectivelyVisible);
+            var launched = Assert.IsType<TerminalRuntimePanelViewModel>(model.ActivePanel);
+            Assert.Equal("opencode", Assert.Single(launched.StartupCommands));
+            await launched.Initialization;
+        }
+        finally { window.Close(); }
+    });
+
     [Fact]
     public Task Next_agent_tracks_input_requests_even_when_a_filter_hides_them() => RunAsync(async () =>
     {

@@ -44,6 +44,9 @@ public sealed class CliAgentRow : ObservableObject
     public string State => $"{Status} · {Elapsed}";
     public string Provider => _provider;
     public ActivitySummary Activity => _activity;
+    public FluentIcons.Common.Symbol ProviderIcon =>
+        CliAgentRegistry.BuiltIns.FirstOrDefault(agent => string.Equals(agent.Name, Provider, StringComparison.Ordinal))?.Icon
+        ?? FluentIcons.Common.Symbol.WindowConsole;
     public bool IsGeneric => !IsCodex && !IsClaude;
     public bool IsClaude => string.Equals(Provider, ShellText.CliClaude, StringComparison.Ordinal);
     public bool IsCodex => string.Equals(Provider, ShellText.CliCodex, StringComparison.Ordinal);
@@ -143,21 +146,22 @@ public sealed class CliAgentRow : ObservableObject
 
     // Protocol identifiers select presentation only. They cannot select a
     // command, grant a lease or choose a terminal to send input to.
-    internal static string? KnownProvider(string? app) => app?.ToUpperInvariant() switch
-    {
-        "CODEX" or "CODEX-CLI" or "OPENAI-CODEX" => ShellText.CliCodex,
-        "CLAUDE" or "CLAUDE-CODE" or "CLAUDE_CODE" => ShellText.CliClaude,
-        _ => null,
-    };
+    internal static string? KnownProvider(string? app) => CliAgentRegistry.FindBuiltIn(app)?.Name;
 
-    internal static string? Identify(TerminalActivityView session)
+    internal static string? Identify(
+        TerminalActivityView session,
+        CliAgentRegistry? registry = null,
+        ConnectionId connection = default)
     {
+        string? Resolve(string? app) =>
+            registry is null ? KnownProvider(app) : registry.Recognize(app, connection);
+
         string? retained = null;
         foreach (var item in session.Snapshot.Records)
         {
             if (item.Source == TerminalActivitySource.Program
                 && (item.IsLive || session.HasUnseen(item))
-                && KnownProvider(item.App) is { } name)
+                && Resolve(item.App) is { } name)
             {
                 if (item.IsLive)
                 {
@@ -168,13 +172,14 @@ public sealed class CliAgentRow : ObservableObject
             }
         }
 
-        return KnownProvider(session.IncludedApp) ?? session.IncludedApp ?? retained;
+        return Resolve(session.IncludedApp) ?? session.IncludedApp ?? retained;
     }
 
     internal void Refresh(string provider, string workspace, string tab, DateTimeOffset now)
     {
         if (SetProperty(ref _provider, provider, nameof(Provider)))
         {
+            OnPropertyChanged(nameof(ProviderIcon));
             OnPropertyChanged(nameof(IsGeneric));
             OnPropertyChanged(nameof(IsClaude));
             OnPropertyChanged(nameof(IsCodex));

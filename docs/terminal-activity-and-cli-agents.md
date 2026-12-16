@@ -34,11 +34,17 @@ The list covers all open workspaces in this window. Each row shows the session n
 - Select a row to open its workspace and tab, restore the panel if collapsed and focus the terminal. Answer the request there. Child task names cannot route input.
 - Run **Next Agent Needing Input** to cycle through waiting terminals, starting with the oldest request. The default macOS keymap uses **Control+Command+I**. The prefix keymap uses **Control+B**, then **I**. The command works with the list closed.
 
-Asura recognizes Codex and Claude Code when they report a known app ID through [OSC 7501](https://www.superlogical.com/rex/docs/build/program-status). An idle report or an identified child can establish identity. A capability query alone creates no row. Ordinary programs can report the same states without appearing as agents. To follow another CLI, focus its terminal and choose **Include current terminal**. A CLI with no structured status shows **Status unavailable**.
+Asura uses the same catalog for launching agents and recognizing them when they report a known app ID through [OSC 7501](https://www.superlogical.com/rex/docs/build/program-status). An idle report or an identified child can establish identity. A capability query alone creates no row. Ordinary programs can report the same states without appearing as agents. To follow another CLI, focus its terminal and choose **Include current terminal**. A CLI with no structured status shows **Status unavailable**.
 
 ## Launch and manage
 
-Choose **New CLI agent**, select the workspace connection, and enter an executable available on that connection's PATH. The Codex and Claude Code buttons fill in the executable. Optionally enter a working directory and one argument per line. Choose a new tab or a side-by-side split.
+Choose **New CLI agent** and select the terminal connection. Asura shows cached results while checking the connection’s PATH in the current workspace. This check looks up executable names without starting the agents. Refresh after installing a CLI. Installed agents appear first. Search by name, executable or alias to find other entries in the catalog.
+
+Select a row to open a new tab, or use its split button to open the agent alongside the current panel. With search empty, keys **1–9** launch the corresponding installed agent. Type a search and press **Enter** to launch the first installed match.
+
+Use the options button on a row to customize it, or choose **Advanced** for another executable. Supply one argument per line and an optional working directory. Launch once or give the profile a name and save it for that connection. The options button also lets you edit or delete a saved profile. Asura stores these fields in its settings database. Keep passwords and tokens out of profiles.
+
+Availability and status reporting are independent. A custom profile can identify an agent when its reported app ID matches the saved executable on that connection. Launching an agent adds its terminal to the list even if it sends no status reports.
 
 The launcher accepts a simple executable name and quotes each argument separately. It rejects shell expressions. It checks availability on the target through the workspace's command executor before creating a terminal. Launch uses the existing terminal startup command path. A failed availability check leaves the current panel untouched.
 

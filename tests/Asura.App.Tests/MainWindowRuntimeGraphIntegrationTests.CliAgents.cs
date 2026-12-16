@@ -103,8 +103,59 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
         Assert.Equal("Claude Code", CliAgentRow.Identify(launched.TerminalActivity));
     }
 
+    internal static async Task<MainWindowViewModel> CreateCliLauncherModelAsync()
+    {
+        var (client, _) = CreateSessionClient();
+        var probe = new AgentLaunchRuntime { ExitCode = 0, Output = "codex\nclaude\nopencode\n" };
+        var model = CreateViewModel(client, CreateCatalogSnapshot(), workspaceRuntimeServicesFactory: probe);
+        Assert.True(await model.OpenWorkspaceAsync(WorkspaceId));
+        model.ShowCliAgents = true;
+        return model;
+    }
+
+    [Fact]
+    public async Task CliDiscoveryChecksNamesOnlyAndScopesResultsToTheRuntime()
+    {
+        var (client, _) = CreateSessionClient();
+        var probe = new AgentLaunchRuntime { ExitCode = 0, Output = "codex\nreview-cli\nunknown\n" };
+        using var model = CreateViewModel(client, CreateCatalogSnapshot(), workspaceRuntimeServicesFactory: probe);
+        Assert.True(await model.OpenWorkspaceAsync(WorkspaceId));
+        var target = model.Connections.First(item => item.CanOpen && item.Family == SavedConnectionFamily.Terminal);
+        var profile = new CliAgentProfile(Guid.NewGuid(), target.Id, "Review", "review-cli", "--review\nmy code", "/work");
+        Assert.True(await model.CliRegistry.UpdateAsync(profile, false, CancellationToken.None));
+        Assert.Null(model.CachedCliAgents(target));
+        var result = await model.DiscoverCliAgentsAsync(target, CancellationToken.None);
+        Assert.NotNull(result);
+        Assert.True(result.SetEquals(["codex", "review-cli"]));
+        Assert.Same(result, model.CachedCliAgents(target));
+        Assert.NotNull(probe.LastCommand);
+        Assert.Equal(target.Id, probe.LastCommand.Connection.Id);
+        Assert.Contains("review-cli", probe.LastCommand.Arguments, StringComparer.Ordinal);
+        Assert.Contains("claude", probe.LastCommand.Arguments, StringComparer.Ordinal);
+        Assert.DoesNotContain("--review", probe.LastCommand.Arguments, StringComparer.Ordinal);
+        Assert.DoesNotContain("/work", probe.LastCommand.Arguments, StringComparer.Ordinal);
+
+        Assert.True(await model.LaunchCliAgentAsync(target, profile.Executable, profile.Arguments,
+            profile.Directory, true, profile));
+        var launched = Assert.IsType<TerminalRuntimePanelViewModel>(model.ActivePanel);
+        Assert.Equal("/work", launched.Connection.Startup.Directory);
+        Assert.Equal("review-cli \"--review\" \"my code\"", Assert.Single(launched.StartupCommands));
+        await launched.Initialization;
+        probe.Pending = new TaskCompletionSource<ConnectionCommandResult>(TaskCreationOptions.RunContinuationsAsynchronously);
+        using var cancellation = new CancellationTokenSource();
+        var pending = model.DiscoverCliAgentsAsync(target, cancellation.Token);
+        cancellation.Cancel();
+        probe.Pending.SetResult(new ConnectionCommandResult(ConnectionCommandOutcome.Exited, 0, "claude\n"));
+        await Assert.ThrowsAnyAsync<OperationCanceledException>(() => pending);
+        Assert.Same(result, model.CachedCliAgents(target));
+        Assert.True(await model.OpenWorkspaceAsync(SecondWorkspaceId));
+        Assert.Null(model.CachedCliAgents(target));
+    }
+
     private sealed class AgentLaunchRuntime : IWorkspaceRuntimeServicesFactory, IConnectionCommandExecutor
     {
+        public string Output { get; init; } = string.Empty;
+        public TaskCompletionSource<ConnectionCommandResult>? Pending { get; set; }
         public int ExitCode { get; set; } = 1;
         public ConnectionCommand? LastCommand { get; private set; }
 
@@ -114,7 +165,9 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
         public ValueTask<ConnectionCommandResult> ExecuteAsync(ConnectionCommand request, CancellationToken cancellationToken)
         {
             LastCommand = request;
-            return ValueTask.FromResult(new ConnectionCommandResult(ConnectionCommandOutcome.Exited, ExitCode, string.Empty));
+            return Pending is null
+                ? ValueTask.FromResult(new ConnectionCommandResult(ConnectionCommandOutcome.Exited, ExitCode, Output))
+                : new ValueTask<ConnectionCommandResult>(Pending.Task);
         }
 
         public ValueTask<ConnectionBinaryCommandResult> ExecuteBinaryAsync(

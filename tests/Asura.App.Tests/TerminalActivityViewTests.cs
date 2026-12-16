@@ -1,5 +1,6 @@
 using Asura.App.ViewModels;
 using Asura.Application;
+using Asura.Core;
 using Asura.Core.Vocabulary;
 
 namespace Asura.App.Tests;
@@ -11,6 +12,50 @@ public sealed class TerminalActivityViewTests
     private static TerminalActivityRecord Report(
         string id, TerminalActivityState state, long revision, string app = "codex") =>
         new(id, state, TerminalActivitySource.Program, revision, Start, App: app);
+
+    [Fact]
+    public async Task CliAgentRecognitionAndLaunchShareDefinitionsAndRespectProfileConnections()
+    {
+        var registry = new CliAgentRegistry();
+        var connection = new ConnectionId("local");
+        var profile = new CliAgentProfile(Guid.NewGuid(), connection, "Review", "review-cli", "", "");
+        Assert.False(await registry.UpdateAsync(profile with { Executable = "bad;name" }, false, CancellationToken.None));
+        Assert.True(await registry.UpdateAsync(profile, false, CancellationToken.None));
+        Assert.False(await registry.UpdateAsync(profile with { Id = Guid.NewGuid() }, false, CancellationToken.None));
+        foreach (var agent in registry.ForConnection(connection))
+        {
+            foreach (var app in agent.Aliases.Prepend(agent.Executable))
+            {
+                var view = new TerminalActivityView();
+                view.Apply(new(1, [Report("", TerminalActivityState.Working, 1, app)]));
+                Assert.Equal(agent.Name, CliAgentRow.Identify(view, registry, connection));
+            }
+        }
+
+        Assert.Null(registry.Recognize("review-cli", new ConnectionId("remote")));
+        Assert.True(await registry.UpdateAsync(profile, true, CancellationToken.None));
+        Assert.Null(registry.Recognize("review-cli", connection));
+    }
+
+    [Fact]
+    public void CliDiscoveryFiltersKnownExecutablesAndRanksInstalledChoices()
+    {
+        var agents = CliAgentRegistry.BuiltIns;
+        var names = agents.Select(item => item.Executable).ToArray();
+        var available = MainWindowViewModel.ParseCliDiscovery(names,
+            "C:\\Tools\\OPENCODE.cmd\r\nD:\\other\\random.exe\r\nC:\\Apps\\pi.exe\r\n", true);
+        Assert.True(available.SetEquals(["opencode", "pi"]));
+        var rows = CliAgentChoice.Filter(agents, available, string.Empty);
+        Assert.Equal(4, rows.Count);
+        Assert.Equal("opencode", rows[0].Agent.Executable);
+        Assert.Equal("2", rows[1].Hint);
+        Assert.All(rows.Skip(2), row => Assert.False(row.Installed));
+        Assert.Equal("kiro-cli", Assert.Single(CliAgentChoice.Filter(agents, available, "KIRO")).Agent.Executable);
+        Assert.Empty(CliAgentChoice.Filter(agents, null, string.Empty));
+        var all = CliAgentChoice.Filter(agents, names.ToHashSet(StringComparer.Ordinal), string.Empty);
+        Assert.Equal("9", all[8].Hint);
+        Assert.Empty(all[9].Hint);
+    }
 
     [Fact]
     public void SubstantiveTransitionsControlDelayAndAcknowledgement()
