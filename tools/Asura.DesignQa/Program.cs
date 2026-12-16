@@ -536,8 +536,10 @@ internal sealed class QaApplication : Avalonia.Application
             ClickFirst: WorkspacesText.ViewOpenTransfers,
             PrepareCapture: CloseTransferManagerAfterRoute),
         new("workspace-cli-agents", ShowCliAgents),
-        new("workspace-cli-list", ShowCliList),
-        new("workspace-cli-list-light", ShowCliList, Theme: new ThemePreference(
+        new("workspace-cli-stacked", vm => ShowCliList(vm, TabStripPlacement.Left)),
+        new("workspace-cli-stacked-right", vm => ShowCliList(vm, TabStripPlacement.Right)),
+        new("workspace-cli-list", vm => ShowCliList(vm, TabStripPlacement.Top)),
+        new("workspace-cli-list-light", vm => ShowCliList(vm, TabStripPlacement.Top), Theme: new ThemePreference(
             ThemePreference.Default.Id, ThemePreference.Default.Name, AppearanceMode.Light,
             PlatformProfile.Automatic, AccentPreference.FollowHost)),
         new("workspace-cli-agents-minimum", ShowCliAgents, Width: 640, Height: 480),
@@ -1702,11 +1704,11 @@ internal sealed class QaApplication : Avalonia.Application
         s_undoAfterRoute.Add(() => button.RaiseEvent(new RoutedEventArgs(Button.ClickEvent)));
     }
 
-    private static void ShowCliList(MainWindowViewModel viewModel)
+    private static void ShowCliList(MainWindowViewModel viewModel, TabStripPlacement placement)
     {
         ShowCliAgents(viewModel);
         viewModel.CliAgents[0].Expanded = false;
-        ApplyTabPlacement(viewModel, TabStripPlacement.Top);
+        ApplyTabPlacement(viewModel, placement);
         if (viewModel.Workspaces.FirstOrDefault(item => item.IsInFront) is { } tile)
         {
             var attention = tile.HasAttention;

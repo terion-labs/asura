@@ -148,6 +148,9 @@ public sealed class WorkspacesMenuHeadlessTests
             Assert.True(add.Focus(NavigationMethod.Tab));
             window.KeyPress(Key.Tab, RawInputModifiers.None, PhysicalKey.Tab, null);
             await Settle(window);
+            Assert.Same(view.FindControl<Button>("RailCliAgentsButton"), window.FocusManager?.GetFocusedElement());
+            window.KeyPress(Key.Tab, RawInputModifiers.None, PhysicalKey.Tab, null);
+            await Settle(window);
             Assert.Same(gear, window.FocusManager?.GetFocusedElement());
 
             var center = Center(gear, window);
@@ -166,6 +169,46 @@ public sealed class WorkspacesMenuHeadlessTests
             Assert.False(model.IsWorkspaceRailVisible);
             Assert.False(gear.IsEffectivelyVisible);
             Assert.True(titleBarGear.IsEffectivelyVisible);
+        }
+        finally { window.Close(); }
+    });
+
+    [Fact]
+    public Task Cli_agents_toggle_sits_above_Settings_and_follows_it_when_the_rail_hides() => RunAsync(async () =>
+    {
+        using var model = WorkspaceOrderHeadlessTests.CreateModel(out _);
+        var (view, window, _) = Show(model);
+        view.ToggleCliAgentsRequested += (_, _) => model.ShowCliAgents = !model.ShowCliAgents;
+        try
+        {
+            var rail = view.FindControl<Button>("RailCliAgentsButton")!;
+            var title = view.FindControl<Button>("TitleBarCliAgentsButton")!;
+            var gear = view.FindControl<Button>("RailSettingsButton")!;
+            Assert.True(rail.IsEffectivelyVisible);
+            Assert.False(title.IsEffectivelyVisible);
+            Assert.Equal(Center(gear, window).X, Center(rail, window).X, 0.5);
+            Assert.InRange(Center(gear, window).Y - Center(rail, window).Y - rail.Bounds.Height, 0, 12);
+            Assert.Equal(ShortcutTips.Current.ToggleCliAgents, ToolTip.GetTip(rail));
+            Assert.DoesNotContain("active", rail.Classes, StringComparer.Ordinal);
+
+            var center = Center(rail, window);
+            window.MouseDown(center, MouseButton.Left);
+            window.MouseUp(center, MouseButton.Left);
+            await Settle(window);
+            Assert.True(model.ShowCliAgents);
+            Assert.Contains("active", rail.Classes, StringComparer.Ordinal);
+
+            model.UpdateWindowWidth(700);
+            await Settle(window);
+            Assert.False(rail.IsEffectivelyVisible);
+            Assert.True(title.IsEffectivelyVisible);
+            Assert.Contains("active", title.Classes, StringComparer.Ordinal);
+            center = Center(title, window);
+            window.MouseDown(center, MouseButton.Left);
+            window.MouseUp(center, MouseButton.Left);
+            await Settle(window);
+            Assert.False(model.ShowCliAgents);
+            Assert.DoesNotContain("active", title.Classes, StringComparer.Ordinal);
         }
         finally { window.Close(); }
     });

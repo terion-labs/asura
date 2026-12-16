@@ -1,5 +1,6 @@
 using Asura.App.ViewModels;
 using Asura.App.Views;
+using Asura.App.Views.Components;
 using Asura.Application;
 using Asura.Core;
 using Avalonia;
@@ -226,6 +227,56 @@ public sealed class MainWindowEdgeResizeHeadlessTests
             ((Panel)grip.GetVisualParent()!).Children.Remove(grip);
             Dispatcher.UIThread.RunJobs();
             Assert.False(window.IsResizingFromEdge);
+            return Task.CompletedTask;
+        });
+
+    [Fact]
+    public Task Vertical_tabs_share_one_resizable_column_with_CLI_agents_on_either_edge() =>
+        RunInMainWindowAsync(window =>
+        {
+            var model = (MainWindowViewModel)window.DataContext!;
+            var sidebar = window.GetVisualDescendants().OfType<Border>().Single(item => item.Name == "WorkspaceSidebar");
+            var tabs = sidebar.GetVisualDescendants().OfType<RuntimeTabStripView>().Single();
+            var agents = sidebar.GetVisualDescendants().OfType<CliAgentsView>().Single();
+            var splitter = sidebar.GetVisualDescendants().OfType<GridSplitter>().Single();
+            foreach (var edge in new[] { TabStripPlacement.Left, TabStripPlacement.Right })
+            {
+                Place(model, edge, edge == TabStripPlacement.Left ? WorkspacePanelPlacement.Right : WorkspacePanelPlacement.Left);
+                model.ShowCliAgents = true;
+                Settle(window);
+                Assert.Equal(edge == TabStripPlacement.Left ? Avalonia.Controls.Dock.Left : Avalonia.Controls.Dock.Right, DockPanel.GetDock(sidebar));
+                Assert.True(tabs.IsEffectivelyVisible && agents.IsEffectivelyVisible && splitter.IsEffectivelyVisible);
+                Assert.Equal(tabs.Bounds.Width, agents.Bounds.Width, 1);
+                Assert.True(tabs.Bounds.Bottom <= splitter.Bounds.Top);
+                Assert.True(splitter.Bounds.Bottom <= agents.Bounds.Top);
+
+                var height = tabs.Bounds.Height;
+                var start = splitter.TranslatePoint(new Point(splitter.Bounds.Width / 2, splitter.Bounds.Height / 2), window)!.Value;
+                var end = start + new Vector(0, 32);
+                window.MouseDown(start, MouseButton.Left);
+                window.MouseMove(end);
+                window.MouseUp(end, MouseButton.Left);
+                Settle(window);
+                Assert.True(tabs.Bounds.Height > height);
+                var resized = tabs.Bounds.Height;
+                model.ShowCliAgents = false;
+                Settle(window);
+                Assert.False(splitter.IsEffectivelyVisible);
+                Assert.True(tabs.Bounds.Height > resized);
+                model.ShowCliAgents = true;
+                Settle(window);
+                Assert.Equal(resized, tabs.Bounds.Height, 1);
+            }
+
+            Place(model, TabStripPlacement.Top, WorkspacePanelPlacement.Left);
+            Settle(window);
+            Assert.False(tabs.IsEffectivelyVisible || splitter.IsEffectivelyVisible);
+            Assert.True(agents.IsEffectivelyVisible);
+            Assert.Equal(Avalonia.Controls.Dock.Left, DockPanel.GetDock(sidebar));
+            Assert.True(agents.Bounds.Height > sidebar.Bounds.Height * 0.9);
+            model.ShowCliAgents = false;
+            Settle(window);
+            Assert.False(sidebar.IsEffectivelyVisible);
             return Task.CompletedTask;
         });
 

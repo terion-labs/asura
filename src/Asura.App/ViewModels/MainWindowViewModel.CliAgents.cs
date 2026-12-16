@@ -74,7 +74,6 @@ public sealed partial class MainWindowViewModel
         {
             if (SetProperty(ref _showCliAgents, value))
             {
-                OnPropertyChanged(nameof(IsTabStripVisibleOnSide));
                 RefreshCliAgents();
             }
         }

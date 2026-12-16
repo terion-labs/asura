@@ -22,7 +22,11 @@ SQL queries, Git operations, file transfers with a known panel owner and built-i
 
 ## Find an agent
 
-Open **CLI Agents** from the workspace rail, View menu or command palette. Press **Control+Shift+Command+A** on the default macOS keymap or **Control+B**, then **A** on the prefix keymap to show or hide the list. The list covers open workspaces in this window. Each row corresponds to one terminal and shows the provider, session name, workspace path and time in the current state. Expand the row for progress, the reason for a request, messages and nested tasks.
+Click the terminal icon above Settings on the workspace rail to toggle **CLI Agents**. When the rail is hidden, look beside Settings in the title bar. You can also use the View menu, the command palette, **Control+Shift+Command+A** on the default macOS keymap or **Control+B**, then **A** on the prefix keymap.
+
+With vertical tabs, CLI Agents sits below the tabs on the same side of the window. Drag the divider to give either list more room. With horizontal or hidden tabs, CLI Agents uses the full height of the sidebar on the workspace rail's side.
+
+The list covers all open workspaces in this window. Each row shows the session name, status and time in the current state. Expand it to see the provider, workspace path, progress, requests, messages and nested tasks.
 
 - Search by name, path or provider. Group by workspace or priority and filter for input requests, running work, unseen results or idle sessions.
 - Pin a row, rename it, mute its status alerts or choose **Mark as seen**. These choices belong to the live session and follow it when moved. They are not saved across restarts.

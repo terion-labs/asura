@@ -1485,6 +1485,13 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             OnPropertyChanged(eventArgs.PropertyName);
         }
 
+        if (eventArgs.PropertyName is nameof(IsTabStripVisibleOnSide) or nameof(WorkspacePanelDock)
+            or nameof(AppearanceSettings.TabStripDock))
+        {
+            OnPropertyChanged(nameof(WorkspaceSidebarDock));
+            OnPropertyChanged(nameof(IsWorkspaceSidebarOnLeft));
+        }
+
         if (string.Equals(eventArgs.PropertyName, nameof(ShowWorkspacesPanel), StringComparison.Ordinal))
         {
             OnPropertyChanged(nameof(IsWorkspaceRailVisible));
@@ -2747,16 +2754,12 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
     public bool IsTabStripVisibleOnBottom => AppearanceSettings.IsTabStripVisibleOnBottom;
 
     /// <summary>A side strip is one control docked to whichever edge is chosen.</summary>
-    public bool IsTabStripVisibleOnSide => AppearanceSettings.IsTabStripVisibleOnSide && !(IsNarrowWindow && ShowCliAgents);
+    public bool IsTabStripVisibleOnSide => AppearanceSettings.IsTabStripVisibleOnSide;
 
-    public Avalonia.Controls.Dock TabStripDock => AppearanceSettings.TabStripDock;
+    public Avalonia.Controls.Dock WorkspaceSidebarDock =>
+        IsTabStripVisibleOnSide ? AppearanceSettings.TabStripDock : WorkspacePanelDock;
 
-    /// <summary>Which side the strip touches, as booleans, because the strip's
-    /// floating margin belongs on the window side only — the canvas supplies
-    /// the gap on the inner side, the same contract the other sidebars keep.</summary>
-    public bool IsTabStripDockedLeft => AppearanceSettings.IsTabStripDockedLeft;
-
-    public bool IsTabStripDockedRight => AppearanceSettings.IsTabStripDockedRight;
+    public bool IsWorkspaceSidebarOnLeft => WorkspaceSidebarDock == Avalonia.Controls.Dock.Left;
 
     public Avalonia.Controls.PlacementMode SideTabIconPickerPlacement =>
         AppearanceSettings.SideTabIconPickerPlacement;

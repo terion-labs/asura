@@ -33,7 +33,6 @@ public sealed partial class MainWindowViewModel
             {
                 OnPropertyChanged(nameof(IsAgentPanelDockedVisible));
                 OnPropertyChanged(nameof(IsAgentPanelFloating));
-                OnPropertyChanged(nameof(IsTabStripVisibleOnSide));
             }
         }
     }
