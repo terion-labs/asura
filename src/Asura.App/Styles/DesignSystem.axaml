@@ -692,15 +692,24 @@
                   BorderThickness="2"
                   CornerRadius="{TemplateBinding CornerRadius}" />
             </Border>
-            <controls:ActivityIndicator
-                Activity="{TemplateBinding LiveActivity}"
+            <!-- Both badges straddle the tile at the same height. Only the
+                 rail needs an opaque mask over arbitrary workspace colours. -->
+            <Border
+                Width="16" Height="16"
                 Margin="{controls:Inset Left=Xs, Top=Xs, Scale=-1}"
-                HorizontalAlignment="Left"
-                VerticalAlignment="Top"
-                IsHitTestVisible="False"
-                AutomationProperties.AccessibilityView="Raw" />
+                HorizontalAlignment="Left" VerticalAlignment="Top"
+                CornerRadius="{DynamicResource ShellPillCornerRadius}"
+                Background="{DynamicResource ShellBackgroundBrush}"
+                IsVisible="{Binding LiveActivity.HasMark, RelativeSource={RelativeSource TemplatedParent}}"
+                IsHitTestVisible="False">
+              <controls:ActivityIndicator
+                  Activity="{TemplateBinding LiveActivity}"
+                  AutomationProperties.AccessibilityView="Raw" />
+            </Border>
             <controls:SignalDot
                 Name="PART_Attention"
+                Width="16" Height="16"
+                Margin="{controls:Inset Right=Xs, Top=Xs, Scale=-1}"
                 HorizontalAlignment="Right"
                 VerticalAlignment="Top"
                 IsVisible="False" />

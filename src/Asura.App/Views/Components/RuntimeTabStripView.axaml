@@ -260,7 +260,7 @@
                 Classes.active="{Binding IsActive}"
                 IsSelected="{Binding IsActive}"
                 Click="OnActivate"
-                HorizontalContentAlignment="Left"
+                HorizontalContentAlignment="Stretch"
                 VerticalContentAlignment="Center"
                 AutomationProperties.ItemStatus="{Binding LiveActivity.Description}"
                 AutomationProperties.HelpText="{x:Static v:ShellText.TabButtonHelp}">
@@ -337,6 +337,7 @@
                     Orientation="Horizontal"
                     Spacing="{DynamicResource ShellSpaceXs}">
                   <controls:ActivityIndicator
+                      IsVisible="{Binding LiveActivity.HasMark}"
                       Activity="{Binding LiveActivity}"
                       AutomationProperties.AccessibilityView="Raw" />
                   <icons:SymbolIcon

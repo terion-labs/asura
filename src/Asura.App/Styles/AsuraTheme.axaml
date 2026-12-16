@@ -1274,6 +1274,15 @@
     workspace's own, so the strip says which workspace you are in as well as
     which tab, without spending a word on either.
   -->
+  <Style Selector="controls|ContextWindowDonut.LiveActivityRing">
+    <Setter Property="IndicatorBrush" Value="{DynamicResource ShellInfoBrush}" />
+    <Setter Property="TrackBrush" Value="{DynamicResource ShellInfoSoftBrush}" />
+  </Style>
+  <Style Selector="Grid.RuntimeTabDropTarget.active controls|ContextWindowDonut.LiveActivityRing">
+    <Setter Property="IndicatorBrush" Value="{DynamicResource ShellAccentForegroundBrush}" />
+    <Setter Property="TrackBrush" Value="Transparent" />
+  </Style>
+
   <Style Selector="Button.RuntimeTabActivator">
     <Setter Property="Background" Value="{DynamicResource ShellSurfaceBrush}" />
     <Setter Property="Foreground" Value="{DynamicResource ShellMutedBrush}" />

@@ -3,7 +3,6 @@ using Avalonia;
 using Avalonia.Automation;
 using Avalonia.Automation.Peers;
 using Avalonia.Controls;
-using Avalonia.Controls.Shapes;
 using Avalonia.Layout;
 using Avalonia.Media;
 using FluentIcons.Avalonia;
@@ -12,9 +11,8 @@ using FluentIcons.Common;
 namespace Asura.App.Controls;
 
 /// <summary>
-/// A fixed slot for a single source or a rollup. The track and glyphs sit
-/// on a small neutral disc so the mark remains legible on any workspace
-/// colour. The enclosing button can carry the same description.
+/// A transparent, fixed slot for a single source or rollup. Hosts supply
+/// any contrast backing needed when overlaying another glyph.
 /// </summary>
 internal sealed class ActivityIndicator : Panel
 {
@@ -71,10 +69,6 @@ internal sealed class ActivityIndicator : Panel
             return;
         }
 
-        var backing = new Ellipse();
-        backing.Bind(Shape.FillProperty, backing.GetResourceObservable("ShellBackgroundBrush"));
-        Children.Add(backing);
-
         if (mark == ActivityMark.Running)
         {
             _ring = new ContextWindowDonut
@@ -91,8 +85,7 @@ internal sealed class ActivityIndicator : Panel
                 UpdateMotion();
             };
             AutomationProperties.SetAccessibilityView(_ring, AccessibilityView.Raw);
-            _ring.Bind(ContextWindowDonut.IndicatorBrushProperty, _ring.GetResourceObservable("ShellInfoBrush"));
-            _ring.Bind(ContextWindowDonut.TrackBrushProperty, _ring.GetResourceObservable("ShellBorderBrush"));
+            _ring.Classes.Add("LiveActivityRing");
             Children.Add(_ring);
             return;
         }

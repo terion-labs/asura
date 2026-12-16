@@ -40,6 +40,12 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
         Assert.Equal(2, model.CliAgents.Count);
         var row = model.CliAgents[0];
         Assert.Same(agent, row.Panel);
+        Assert.False(row.IsCurrent);
+        Assert.True(row.IsCodex);
+        Assert.True(model.CliAgents[1].IsCurrent);
+        Assert.True(model.CliAgents[1].IsClaude);
+        Assert.False(model.CanIncludeTerminal);
+        Assert.True(model.HasCliFilter);
         Assert.Equal(1, first.LiveActivity.Blocked);
         Assert.Equal(1, first.LiveActivity.Running);
         Assert.Equal(string.Empty, row.Details);
@@ -55,6 +61,8 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
         Assert.True(row.Blocked);
         Assert.True(await model.FocusNextCliAgentAsync());
         Assert.Same(agent, model.ActivePanel);
+        model.RefreshCliAgents();
+        Assert.True(row.IsCurrent);
         Assert.False(agent.IsCollapsed);
         Assert.Equal(1, agent.LiveActivity.Blocked);
         Assert.True(await model.FocusNextCliAgentAsync());

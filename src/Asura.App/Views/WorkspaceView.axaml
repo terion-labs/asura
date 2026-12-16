@@ -516,9 +516,8 @@
 
       <components:CliAgentsView
           DockPanel.Dock="{Binding WorkspacePanelDock}"
-          Width="{controls:TextScaled 304}"
+          Width="{controls:TextScaled 288}"
           MaxWidth="{Binding #WorkspaceBody.Bounds.Width}"
-          Margin="{controls:Inset Horizontal=Sm}"
           IsVisible="{Binding ShowCliAgents}" />
 
       <!-- Margin on the window side only, by dock class: the canvas already

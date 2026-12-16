@@ -536,6 +536,10 @@ internal sealed class QaApplication : Avalonia.Application
             ClickFirst: WorkspacesText.ViewOpenTransfers,
             PrepareCapture: CloseTransferManagerAfterRoute),
         new("workspace-cli-agents", ShowCliAgents),
+        new("workspace-cli-list", ShowCliList),
+        new("workspace-cli-list-light", ShowCliList, Theme: new ThemePreference(
+            ThemePreference.Default.Id, ThemePreference.Default.Name, AppearanceMode.Light,
+            PlatformProfile.Automatic, AccentPreference.FollowHost)),
         new("workspace-cli-agents-minimum", ShowCliAgents, Width: 640, Height: 480),
         new(
             "workspace-cli-launch",
@@ -1185,11 +1189,16 @@ internal sealed class QaApplication : Avalonia.Application
             ActivateTab(workspace, first);
         }
 
+        ApplyTabPlacement(viewModel, TabStripPlacement.Left);
+    }
+
+    private static void ApplyTabPlacement(MainWindowViewModel viewModel, TabStripPlacement placement)
+    {
         // Published to the window's appearance only, never saved: a saved
         // theme would be re-applied over every later route's own appearance.
         var appearance = viewModel.AppearanceSettings;
         var current = appearance.ActiveTheme;
-        var side = new ThemePreference(
+        var theme = new ThemePreference(
             current.Id,
             current.Name,
             current.Appearance,
@@ -1199,7 +1208,7 @@ internal sealed class QaApplication : Avalonia.Application
             current.Density,
             current.ShowTabBar,
             current.ShowWorkspacesPanel,
-            TabStripPlacement.Left,
+            placement,
             current.WorkspacePanelPlacement,
             current.IsTranslucent,
             current.BackdropOpacityPercent,
@@ -1211,8 +1220,8 @@ internal sealed class QaApplication : Avalonia.Application
         {
             Themes =
             [
-                .. snapshot.Themes.Where(item => item.Value.Id != side.Id),
-                new StoredDefinition<ThemePreference>(side, 1, QaData.Now, QaData.Now),
+                .. snapshot.Themes.Where(item => item.Value.Id != theme.Id),
+                new StoredDefinition<ThemePreference>(theme, 1, QaData.Now, QaData.Now),
             ],
         });
         s_undoAfterRoute.Add(() => appearance.ApplyCatalog(s_catalog.Snapshot));
@@ -1691,6 +1700,19 @@ internal sealed class QaApplication : Avalonia.Application
     {
         var button = NamedControl<Button>(window, ShellText.CliNewAgent);
         s_undoAfterRoute.Add(() => button.RaiseEvent(new RoutedEventArgs(Button.ClickEvent)));
+    }
+
+    private static void ShowCliList(MainWindowViewModel viewModel)
+    {
+        ShowCliAgents(viewModel);
+        viewModel.CliAgents[0].Expanded = false;
+        ApplyTabPlacement(viewModel, TabStripPlacement.Top);
+        if (viewModel.Workspaces.FirstOrDefault(item => item.IsInFront) is { } tile)
+        {
+            var attention = tile.HasAttention;
+            tile.HasAttention = true;
+            s_undoAfterRoute.Add(() => tile.HasAttention = attention);
+        }
     }
 
     // Two real terminal view models, both offscreen. The fixture presents

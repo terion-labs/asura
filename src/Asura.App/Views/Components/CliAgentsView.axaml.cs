@@ -1,3 +1,4 @@
+using Asura.App.Controls;
 using Asura.App.ViewModels;
 using Asura.Core;
 using Asura.Core.Vocabulary;
@@ -18,6 +19,38 @@ public sealed partial class CliAgentsView : UserControl
     }
 
     private MainWindowViewModel? Model => DataContext as MainWindowViewModel;
+
+    private void OnFilterOpening(object? sender, EventArgs args)
+    {
+        if (sender is not DynamicMenuFlyout menu || Model is not { } model)
+        {
+            return;
+        }
+
+        var items = new List<Control>();
+        foreach (var (name, index) in model.CliFilters.Select((label, position) => (label, position)))
+        {
+            var item = new MenuItem
+            {
+                Header = name,
+                ToggleType = MenuItemToggleType.Radio,
+                IsChecked = model.CliFilter == index,
+            };
+            item.Click += (_, _) => model.CliFilter = index;
+            items.Add(item);
+        }
+
+        var priority = new MenuItem
+        {
+            Header = AgentText.ServiceTierPriority,
+            ToggleType = MenuItemToggleType.CheckBox,
+            IsChecked = model.CliByPriority,
+        };
+        priority.Click += (_, _) => model.CliByPriority = priority.IsChecked;
+        items.Add(new Separator());
+        items.Add(priority);
+        menu.ReplaceItems(items);
+    }
 
     private void OnDismiss(object? sender, RoutedEventArgs args) => Model?.ShowCliAgents = false;
 

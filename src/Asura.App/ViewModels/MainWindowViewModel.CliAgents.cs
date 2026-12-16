@@ -10,6 +10,7 @@ public sealed partial class MainWindowViewModel
 {
     private DispatcherTimer? _activityClock;
     private bool _showCliAgents;
+    private bool _canIncludeTerminal;
     private bool _byPriority;
     private string _cliSearch = string.Empty;
     private int _cliFilter;
@@ -36,6 +37,10 @@ public sealed partial class MainWindowViewModel
         }
     }
 
+    public bool HasCliFilter => CliFilter != 0 || CliByPriority;
+
+    public bool CanIncludeTerminal => _canIncludeTerminal;
+
     public int CliFilter
     {
         get => _cliFilter;
@@ -43,6 +48,7 @@ public sealed partial class MainWindowViewModel
         {
             if (SetProperty(ref _cliFilter, value))
             {
+                OnPropertyChanged(nameof(HasCliFilter));
                 RefreshCliAgents();
             }
         }
@@ -55,6 +61,7 @@ public sealed partial class MainWindowViewModel
         {
             if (SetProperty(ref _byPriority, value))
             {
+                OnPropertyChanged(nameof(HasCliFilter));
                 RefreshCliAgents();
             }
         }
@@ -144,6 +151,9 @@ public sealed partial class MainWindowViewModel
             return;
         }
 
+        var active = ActivePanel as TerminalRuntimePanelViewModel;
+        SetProperty(ref _canIncludeTerminal, active is { HasObservedActiveSession: true }
+            && CliAgentRow.Identify(active.TerminalActivity) is null, nameof(CanIncludeTerminal));
         var search = CliSearch.Trim();
         var ordered = AgentSessions().Where(pair =>
             (pair.Row.Label.Contains(search, StringComparison.CurrentCultureIgnoreCase)
@@ -176,6 +186,7 @@ public sealed partial class MainWindowViewModel
         string? previous = null;
         foreach (var (row, workspace) in ordered)
         {
+            row.IsCurrent = row.Panel == active;
             var group = row.Pinned ? ShellText.CliPinned : !CliByPriority ? workspace : row.Priority switch
             {
                 0 => ShellText.ActivityNeedsInput,

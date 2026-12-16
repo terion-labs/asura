@@ -28,6 +28,8 @@ public readonly record struct ActivitySummary(
         _ => ActivityMark.None,
     };
 
+    public bool HasMark => Mark != ActivityMark.None;
+
     public string Description
     {
         get

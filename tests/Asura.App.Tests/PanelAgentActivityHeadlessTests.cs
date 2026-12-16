@@ -13,6 +13,30 @@ namespace Asura.App.Tests;
 public sealed class PanelAgentActivityHeadlessTests
 {
     [Fact]
+    public Task Workspace_activity_and_attention_share_a_baseline_and_mirrored_insets() =>
+        RunHeadlessAsync(() =>
+        {
+            var tile = new WorkspaceRailTile { HasAttention = true, LiveActivity = new ActivitySummary(Completed: 1) };
+            var window = new Window { Width = 200, Height = 100, Content = tile };
+            window.Show();
+            window.UpdateLayout();
+            var activity = Assert.Single(tile.GetVisualDescendants().OfType<ActivityIndicator>());
+            var signal = Assert.Single(tile.GetVisualDescendants().OfType<SignalDot>());
+            Assert.True(activity.IsEffectivelyVisible);
+            Assert.True(signal.IsEffectivelyVisible);
+            var left = Assert.NotNull(activity.TranslatePoint(new Point(activity.Bounds.Width / 2, activity.Bounds.Height / 2), tile));
+            var right = Assert.NotNull(signal.TranslatePoint(new Point(signal.Bounds.Width / 2, signal.Bounds.Height / 2), tile));
+            Assert.Equal(left.Y, right.Y);
+            Assert.Equal(left.X, tile.Bounds.Width - right.X);
+            tile.LiveActivity = default;
+            window.UpdateLayout();
+            Assert.False(activity.IsEffectivelyVisible);
+            Assert.True(signal.IsEffectivelyVisible);
+            window.Close();
+            return Task.CompletedTask;
+        });
+
+    [Fact]
     public Task Live_work_has_a_fixed_accessible_slot_and_is_independent_of_attention() =>
         RunHeadlessAsync(() =>
         {

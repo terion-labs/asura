@@ -1,6 +1,5 @@
 using Asura.Application;
 using Asura.Core.Vocabulary;
-using FluentIcons.Common;
 
 namespace Asura.App.ViewModels;
 
@@ -10,7 +9,9 @@ public sealed class CliAgentRow : ObservableObject
     private TerminalActivitySnapshot? _displayed;
     private string _label = string.Empty;
     private string _path = string.Empty;
-    private string _state = string.Empty;
+    private string _status = string.Empty;
+    private string _elapsed = string.Empty;
+    private bool _current;
     private string _group = string.Empty;
     private string _provider = string.Empty;
     private ActivitySummary _activity;
@@ -35,15 +36,20 @@ public sealed class CliAgentRow : ObservableObject
     public bool HasUnseen => _hasUnseen;
     public string Label => _label;
     public string Path => _path;
-    public string State => _state;
+    public string Status => _status;
+    public string Elapsed => _elapsed;
+    public string State => $"{Status} · {Elapsed}";
     public string Provider => _provider;
     public ActivitySummary Activity => _activity;
-    public Symbol Icon => Provider switch
+    public bool IsGeneric => !IsCodex && !IsClaude;
+    public bool IsClaude => string.Equals(Provider, ShellText.CliClaude, StringComparison.Ordinal);
+    public bool IsCodex => string.Equals(Provider, ShellText.CliCodex, StringComparison.Ordinal);
+
+    public bool IsCurrent
     {
-        var name when string.Equals(name, ShellText.CliCodex, StringComparison.Ordinal) => Symbol.Code,
-        var name when string.Equals(name, ShellText.CliClaude, StringComparison.Ordinal) => Symbol.Star,
-        _ => Symbol.WindowConsole,
-    };
+        get => _current;
+        internal set => SetProperty(ref _current, value);
+    }
 
     public string Group
     {
@@ -147,10 +153,21 @@ public sealed class CliAgentRow : ObservableObject
     {
         if (SetProperty(ref _provider, provider, nameof(Provider)))
         {
-            OnPropertyChanged(nameof(Icon));
+            OnPropertyChanged(nameof(IsGeneric));
+            OnPropertyChanged(nameof(IsClaude));
+            OnPropertyChanged(nameof(IsCodex));
         }
 
-        SetProperty(ref _label, string.IsNullOrWhiteSpace(Name) ? Panel.Title : Name.Trim(), nameof(Label));
+        // A default terminal or a tab named for the executable needs only
+        // the provider's display name. Preserve explicit names and task titles.
+        var title = Panel.Title;
+        if (string.Equals(title, ShellText.MainTerminalTitle, StringComparison.Ordinal)
+            || string.Equals(KnownProvider(title), provider, StringComparison.Ordinal))
+        {
+            title = provider;
+        }
+
+        SetProperty(ref _label, string.IsNullOrWhiteSpace(Name) ? title : Name.Trim(), nameof(Label));
         SetProperty(ref _path, string.Equals(tab, Panel.Title, StringComparison.Ordinal)
             ? $"{workspace} › {tab}"
             : $"{workspace} › {tab} › {Panel.Title}", nameof(Path));
@@ -179,7 +196,11 @@ public sealed class CliAgentRow : ObservableObject
 
         var status = _primary is null ? ShellText.CliUnavailable : TerminalActivityView.StateLabel(_primary);
         var percent = _primary?.Progress is { } progress ? $" · {PercentText.Format(progress)}" : string.Empty;
-        SetProperty(ref _state, $"{status}{percent} · {DurationText.Abbreviated(now - WaitingSince)}", nameof(State));
+        var changed = SetProperty(ref _status, status + percent, nameof(Status));
+        if (SetProperty(ref _elapsed, DurationText.Abbreviated(now - WaitingSince), nameof(Elapsed)) || changed)
+        {
+            OnPropertyChanged(nameof(State));
+        }
     }
 
     internal void MarkSeen() => Session.MarkSeen(_displayed?.Revision ?? 0);
