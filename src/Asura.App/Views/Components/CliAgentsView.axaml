@@ -210,7 +210,7 @@
                                       FontSize="{DynamicResource ShellFontSize12}" VerticalAlignment="Center" />
                                 </Grid>
                               </Button>
-                              <ToggleButton Grid.Column="1" Classes="SessionAction" IsChecked="{Binding Pinned, Mode=TwoWay}"
+                              <ToggleButton Grid.Column="1" x:Name="PinButton" Classes="SessionAction" Click="OnPin" IsChecked="{Binding Pinned, Mode=TwoWay}"
                                   AutomationProperties.Name="{x:Static v:ShellText.CliPinned}" ToolTip.Tip="{Binding PinAction}">
                                 <icons:SymbolIcon Symbol="Pin" FontSize="{DynamicResource ShellIconSizeMd}" />
                               </ToggleButton>

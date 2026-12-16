@@ -105,7 +105,9 @@ public sealed partial class MainWindowViewModel
             if (ShowCliAgents && now >= _nextListRefresh)
             {
                 _nextListRefresh = now.AddMilliseconds(300);
-                RefreshCliAgents();
+                // Background activity must not shift the controls under the user.
+                // Explicit actions such as pinning should regroup immediately.
+                RefreshCliAgents(preserveOrder: IsInteractingWithCliRow);
             }
         }
     }
@@ -142,7 +144,7 @@ public sealed partial class MainWindowViewModel
         }
     }
 
-    internal void RefreshCliAgents()
+    internal void RefreshCliAgents(bool preserveOrder = false)
     {
         if (!ShowCliAgents)
         {
@@ -199,12 +201,12 @@ public sealed partial class MainWindowViewModel
             {
                 CliAgents.Insert(position, row);
             }
-            else if (index != position && !IsInteractingWithCliRow)
+            else if (index != position && !preserveOrder)
             {
                 CliAgents.Move(index, position);
             }
 
-            if (!IsInteractingWithCliRow || index < 0)
+            if (!preserveOrder || index < 0)
             {
                 row.Group = string.Equals(previous, group, StringComparison.Ordinal) ? string.Empty : group;
             }

@@ -6,6 +6,7 @@ using Avalonia.Controls;
 using Avalonia.Input;
 using Avalonia.Interactivity;
 using Avalonia.Threading;
+using Avalonia.VisualTree;
 
 namespace Asura.App.Views.Components;
 
@@ -133,6 +134,26 @@ public sealed partial class CliAgentsView : UserControl
         if (TopLevel.GetTopLevel(this) is MainWindow window)
         {
             await window.ExecuteCommandAsync(BuiltInCommands.NextCliAgent);
+        }
+    }
+
+    private void OnPin(object? sender, RoutedEventArgs args)
+    {
+        if (sender is not Button { DataContext: CliAgentRow row } pin || Model is not { } model)
+        {
+            return;
+        }
+
+        var focused = pin.IsFocused;
+        model.RefreshCliAgents();
+        if (focused && !pin.IsFocused)
+        {
+            // Moving an item can rebuild its template. Keep the same action
+            // focused so the next key press still addresses this session.
+            Dispatcher.UIThread.Post(() => Rows.ContainerFromItem(row)?
+                .GetVisualDescendants().OfType<Button>()
+                .FirstOrDefault(button => string.Equals(button.Name, pin.Name, StringComparison.Ordinal))?.Focus(),
+                DispatcherPriority.Loaded);
         }
     }
 

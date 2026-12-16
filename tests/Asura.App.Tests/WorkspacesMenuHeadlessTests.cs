@@ -31,6 +31,60 @@ namespace Asura.App.Tests;
 public sealed class WorkspacesMenuHeadlessTests
 {
     [Fact]
+    public Task Pinning_an_agent_moves_it_to_the_top_and_back_without_leaving_the_sidebar() => RunAsync(async () =>
+    {
+        using var model = await MainWindowRuntimeGraphIntegrationTests.CreateViewModelWithOpenWorkspaceAsync();
+        var first = Assert.Single(model.RuntimeWorkspace!.Tabs[0].Panels.OfType<TerminalRuntimePanelViewModel>());
+        await first.Initialization;
+        Assert.True(await model.OpenWorkspaceAsync(model.Workspaces.First(item => !item.IsInFront).Id));
+        var second = Assert.IsType<TerminalRuntimePanelViewModel>(model.ActivePanel);
+        await second.Initialization;
+        first.TerminalActivity.Apply(new(1, [
+            new("", TerminalActivityState.Working, TerminalActivitySource.Program, 1, DateTimeOffset.UtcNow, App: "codex"),
+        ]));
+        second.TerminalActivity.Apply(new(1, [
+            new("", TerminalActivityState.Working, TerminalActivitySource.Program, 1, DateTimeOffset.UtcNow, App: "claude"),
+        ]));
+        model.ShowCliAgents = true;
+        model.RefreshCliAgents();
+        Assert.Equal(2, model.CliAgents.Count);
+        var row = model.CliAgents[1];
+        var group = row.Group;
+        row.Expanded = true;
+
+        var (view, window, _) = Show(model);
+        try
+        {
+            await Settle(window);
+            await Toggle();
+            Assert.True(row.Pinned);
+            Assert.Same(row, model.CliAgents[0]);
+            Assert.Equal(ShellText.CliPinned, row.Group);
+            Assert.True(row.Expanded);
+            Assert.True(Pin().IsFocused);
+
+            await Toggle();
+            Assert.False(row.Pinned);
+            Assert.Same(row, model.CliAgents[1]);
+            Assert.Equal(group, row.Group);
+            Assert.True(row.Expanded);
+            Assert.True(Pin().IsFocused);
+
+            Button Pin() => Assert.Single(view.GetVisualDescendants().OfType<Button>(),
+                button => button.DataContext == row && AutomationProperties.GetName(button) == ShellText.CliPinned);
+
+            async Task Toggle()
+            {
+                var point = Center(Pin(), window);
+                window.MouseDown(point, MouseButton.Left);
+                window.MouseUp(point, MouseButton.Left);
+                await Settle(window);
+            }
+        }
+        finally { window.Close(); }
+    });
+
+    [Fact]
     public Task Completed_agent_shows_one_result_and_edits_its_name_in_place() => RunAsync(async () =>
     {
         using var model = await MainWindowRuntimeGraphIntegrationTests.CreateViewModelWithOpenWorkspaceAsync();
