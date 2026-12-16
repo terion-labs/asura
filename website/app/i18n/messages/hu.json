@@ -24,7 +24,7 @@
     "download": "Letöltés"
   },
   "footer": {
-    "tagline": "Natív asztali munkaterület terminálokhoz, szerverekhez és fejlesztői eszközökhöz.",
+    "tagline": "Natív asztali munkaterület terminálokhoz, kiszolgálókhoz és fejlesztői eszközökhöz — a saját AI-ddal.",
     "useCasesHeading": "Felhasználási esetek",
     "productHeading": "Termék",
     "projectHeading": "Projekt",
@@ -66,7 +66,7 @@
   "downloadSection": {
     "titleStandalone": "Összes letöltés",
     "titleEmbedded": "Az Asura letöltése",
-    "lede": "Ingyenes és nyílt forráskódú (AGPL-3.0-only). Korai alfa macOS-re és Linuxra. A Windows-verzió már készül.",
+    "lede": "Ingyenes és nyílt forráskódú (AGPL-3.0-only) — hozd a saját AI-dat tokenfelár nélkül. Korai alfa macOS-re és Linuxra. A Windows-verzió már készül.",
     "macosSubtitle": "Apple silicon · macOS 13 vagy újabb",
     "downloadZip": ".zip letöltése",
     "macosNote": "Aláírt és hitelesített. Az alkalmazáson belül frissül.",
@@ -229,11 +229,11 @@
     }
   },
   "home": {
-    "metaTitle": "Terminálok, szerverek és fejlesztői eszközök egy natív alkalmazásban",
-    "metaDescription": "Gyors, natív asztali munkaterület Ghostty terminálokkal, SSH-n irányított böngészővel, automatikus tmux/Screen folytonossággal, SQL- és Redis-kliensekkel, Dockerrel, Kubernetesszel, munkaterületenkénti VPN-ekkel és opcionális AI-ügynökkel. Semmit sem kell telepíteni a szerverekre.",
+    "metaTitle": "Terminálok, kiszolgálók és fejlesztői eszközök — a saját AI-ddal",
+    "metaDescription": "Gyors, natív asztali munkaterület Ghostty-terminálokkal, SSH-n irányított böngészővel, automatikus tmux/Screen-folytonossággal, SQL- és Redis-kliensekkel, Dockerrel, Kubernetesszel, munkaterületenkénti VPN-ekkel és opcionális, saját AI-t használó ügynökkel, tokenfelár nélkül. Semmit sem kell telepíteni a kiszolgálóidra.",
     "heroHeadline1": "Terminálok, szerverek és adatok",
-    "heroHeadline2": "egyetlen natív ablakban.",
-    "heroLede": "Ghostty terminálok automatikus újracsatlakozással, SSH-n irányított böngésző, SQL- és Redis-kliensek, Docker, Kubernetes, munkaterületenkénti VPN-ek és opcionális AI-ügynök — natívan megépítve, szerveroldali telepítés nélkül.",
+    "heroHeadline2": "egyetlen ablakban, a saját AI-ddal.",
+    "heroLede": "Ghostty-terminálok automatikus újracsatlakozással, SSH-n irányított böngésző, SQL- és Redis-kliensek, Docker, Kubernetes, munkaterületenkénti VPN-ek és opcionális, saját AI-ddal működő ügynök — natívan megépítve, tokenfelár és kiszolgálóoldali telepítés nélkül.",
     "seeAllPanels": "Mind a 10 panel megtekintése",
     "availOpenSource": "Nyílt forráskódú (AGPL-3.0)",
     "availEarlyAlpha": "Korai alfa",
@@ -261,7 +261,7 @@
         "text": "Futtass egy munkaterületet WireGuardon, egy másikat pedig Tailscale-en vagy Cisco AnyConnecten egyszerre — anélkül, hogy hozzányúlnál a laptopod útválasztási táblájához. A munkaterületet saját, perzisztens Linux VM-ben is futtathatod."
       }
     ],
-    "engineeringStrip": "Natív alapokon: **.NET 10**, **Avalonia**, **libghostty-vt** és **Chromium** — nincs Electron, nincs Node.js háttérfolyamat, nincs telemetria, [titkosított helyi tárolás](security), **AGPL-3.0-only**.",
+    "engineeringStrip": "Natív alapokon: **.NET 10**, **Avalonia**, **libghostty-vt** és **Chromium** — nincs Electron, nincs Node.js-háttérfolyamat, nincs telemetria, nincs beépített AI-számlázás, [titkosított helyi tárolás](security), **AGPL-3.0-only**.",
     "panelsTitle": "Tíz natív eszköz. Egy gépválasztó.",
     "panelsLede": "Dokkolj, ossz meg és ments el bármilyen elrendezést egy képernyőként, amelyet egy kattintással újranyithatsz. Irányíts bármely panelt a helyi gépedre vagy egy SSH-szerverre.",
     "panelsMore": "Teljes technológiai és platformtámogatás",
@@ -312,7 +312,7 @@
     },
     "agentTitle": "Ügynök az eszközeidben.",
     "agentEmphasis": "Soha nem a hátad mögött.",
-    "agentLede": "A csak helyi fájlokat látó szerkesztői oldalsávokkal szemben az Asura beépített ügynöke a már megnyitott terminálokban, SSH-n irányított böngészőkben, adatbázisokban és klaszterekben dolgozik — szigorú jogosultsági korlátok között.",
+    "agentLede": "A csak helyi fájlokat látó szerkesztői oldalsávokkal — vagy a saját tokenszámlázásukhoz láncoló eszközökkel — szemben az Asura beépített ügynöke a saját AI-ddal dolgozik a már megnyitott terminálokban, SSH-n irányított böngészőkben, adatbázisokban és klaszterekben, szigorú jogosultsági korlátok között.",
     "agentShotAlt": "Az Asura Kubernetes panelje az AI-ügynök mellett, amely egy deployment 2-ről 3 replikára skálázását javasolja Elutasítás és Jóváhagyás egyszer gombokkal",
     "agentShotCaption": "Valódi jóváhagyási kártya Kérdezés módban: a pontos cél és a diff megvárja a kattintásodat, a titkok pedig alapértelmezés szerint rejtve maradnak a modell elől.",
     "agentRows": [
@@ -325,8 +325,8 @@
         "body": "A parancsok, fájlmódosítások, SQL-írások és Kubernetes-változtatások Kérdezés módban jóváhagyásra várnak. A Kubernetes és asztali műveletek alapértelmezés szerint ki vannak kapcsolva. Bármely billentyű lenyomásával azonnal visszaveheted a terminál irányítását."
       },
       {
-        "title": "A te kulcsaid, a te modelled — vagy kikapcsolva",
-        "body": "Az ügynök munkamenet-azonosítókkal dolgozik a mentett kapcsolataidon. Használj Anthropic, OpenAI, Ollama, OpenRouter vagy GitHub Copilot szolgáltatót, csatlakoztass külső ügynököket helyi MCP-n, vagy hagyd az AI-t kikapcsolva."
+        "title": "Hozd a saját AI-dat — soha ne vegyél tőlünk tokeneket",
+        "body": "Használd közvetlenül a saját API-kulcsaidat, előfizetéseidet vagy helyi Ollama-modelljeidet — az Asura soha nem értékesít tovább tokeneket, és nem áll közétek. Csatlakoztass Anthropic, OpenAI, OpenRouter, GitHub Copilot vagy külső ügynököket helyi MCP-n keresztül, vagy hagyd az AI-t kikapcsolva."
       }
     ],
     "agentMore": "Így működnek a jogosultságok, titkok és az MCP",
@@ -365,8 +365,8 @@
         "a": "Nem kell minden szervercsatlakozáskor vagy ügyfélváltáskor újra összeraknod a környezetedet. Egyetlen SSH-kapcsolat táplálja együtt a terminált, a privát böngészőt, az adatbázis-klienst, a fájlokat és a folyamatfigyelőt; a mentett képernyők egy kattintással újranyitják az egész összeállítást; a munkaterületenkénti VPN-ek pedig teljesen elválasztják az ügyfélhálózatokat és sütiket."
       },
       {
-        "q": "Használhatom az Asurát AI nélkül?",
-        "a": "Igen. Minden panel — terminálok, SSH-n irányított böngésző, 11 adatbázismotor, Redis, Docker, Kubernetes, Git, fájlok, figyelés, munkamenet-folytonosság és munkaterületenkénti VPN-ek — teljes mértékben működik AI-szolgáltató beállítása nélkül is."
+        "q": "Az Asura megköveteli, hogy AI-tokeneket vegyek — vagy egyáltalán használjak AI-t?",
+        "a": "Egyiket sem. Az Asura soha nem árul tokeneket, és nem kényszerít AI-előfizetésre: használd közvetlenül a saját API-kulcsaidat, a GitHub Copilotot vagy helyi Ollama-modelleket, vagy hagyd az AI-t teljesen beállítatlanul. Minden panel — terminálok, SSH-n irányított böngésző, 11 adatbázismotor, Redis, Docker, Kubernetes, Git, fájlok, figyelés, munkamenet-folytonosság és munkaterületenkénti VPN-ek — teljes mértékben működik AI nélkül is."
       },
       {
         "q": "Mely platformok támogatottak jelenleg?",
@@ -545,9 +545,9 @@
   "ai": {
     "metaTitle": "AI-ügynök, jogosultságok és adatvédelem",
     "metaDescription": "Ismerd meg, hogyan dolgozik az Asura opcionális, folyamaton belüli AI-ügynöke a termináljaidban, az SSH-n irányított böngészőben, adatbázisokban és Kubernetes-klaszterekben kifejezett jóváhagyásokkal, azonnali billentyűzet-átvétellel és trezorral.",
-    "heroHeadline": "AI az eszközeidben,",
-    "heroEmphasis": "a te feltételeiddel.",
-    "heroLede": "Engedd meg egy opcionális ügynöknek, hogy a termináljaidban, böngészőidben, adatbázisaidban és klasztereidben dolgozzon. Válassz saját szolgáltatót, vagy futtass helyi modellt Ollamával.",
+    "heroHeadline": "A saját AI-d,",
+    "heroEmphasis": "az eszközeidben.",
+    "heroLede": "Hozd a saját API-kulcsaidat, meglévő szolgáltatói csomagodat vagy helyi Ollama-modelljeidet — az Asura soha nem árul tokeneket, és nem kényszerít üzemeltetett proxy használatára. Engedd, hogy egy opcionális ügynök a termináljaidban, böngészőidben, adatbázisaidban és klasztereidben dolgozzon.",
     "heroCta": "Jogosultságok összehasonlítása",
     "topicsAria": "AI témakörök",
     "topics": {
@@ -602,11 +602,11 @@
       }
     ],
     "dataTitle": "Hová kerülnek az adataid?",
-    "dataLede": "Te választod meg, melyik modell vagy külső eszköz látja a munkaterület kontextusát. Az Asurának nincs saját felhős AI-proxyja, és nem küld használati telemetriát.",
+    "dataLede": "Közvetlenül a modellszolgáltatódnak fizetsz — vagy ingyen futtatsz helyben Ollama segítségével. Az Asura nem üzemeltet AI-proxyt, nem számít fel tokenfelárat, és nem küld használati telemetriát.",
     "dataLocalTitle": "A gépeden marad",
     "dataLocalBody": "Az ügynök az asztali alkalmazáson belül fut. Az Asura a mentett hitelesítő adatokat a [trezorodban](credentials) tárolja. A terminálba kiírt titkok ettől függetlenül megjelenhetnek a modellel megosztott kimenetben.",
-    "dataModelTitle": "Csak az általad választott modellhez kerül",
-    "dataModelBody": "Az üzenetek, a kijelölt terminálkimenet és a megvizsgált oldaltartalom közvetlenül a gépedről megy a beállított szolgáltatóhoz — vagy Ollamával 100%-ban helyben marad.",
+    "dataModelTitle": "Közvetlenül a saját modelledhez — közvetítő nélkül",
+    "dataModelBody": "Hozd a saját kulcsaidat vagy helyi modelljeidet. Az üzenetek, a kijelölt terminálkimenet és a megvizsgált oldaltartalom közvetlenül a gépedről megy a beállított szolgáltatóhoz — soha nem Asura-proxyn vagy tokenszámlázási rétegen át —, vagy Ollama használatával 100%-ban helyben marad.",
     "dataSupportedNow": "**Jelenleg támogatott:** {providers}.",
     "dataComingSoon": "Hamarosan: {providersComingSoon}.",
     "dataMcpTitle": "Külső ügynökök helyi MCP-n keresztül",
@@ -991,13 +991,13 @@
     "ai-agent": {
       "label": "Biztonságos AI-műveletek",
       "audience": "Valós rendszereken AI-t használó csapatok",
-      "summary": "Futtass folyamaton belüli AI-ügynököt a termináljaidban, SSH-n irányított böngészőidben, adatbázisaidban és klasztereidben — Kérdezés módú jóváhagyásokkal, azonnali billentyűzet-átvétellel és trezorral.",
+      "summary": "Hozd a saját AI-ügynöködet a termináljaidba, SSH-n irányított böngészőidbe, adatbázisaidba és klasztereidbe — tokenfelár nélkül, Kérdezés módú jóváhagyásokkal, azonnali billentyűzet-átvétellel és hitelesítőadat-trezorokkal.",
       "pageTitle": "Asura biztonságos, AI-támogatott szerver- és fejlesztői munkafolyamatokhoz",
-      "description": "Opcionális, folyamaton belüli AI-ügynök, amely valódi SSH-terminálokban, privát böngészőkben, adatbázisokban és Kubernetes-klaszterekben dolgozik — kifejezett jóváhagyásokkal, azonnali billentyűzet-átvétellel, trezoros hitelesítő adatokkal és helyi MCP-vel.",
+      "description": "Opcionális, saját AI-t használó, folyamaton belüli ügynök tokenfelár nélkül, amely valódi SSH-terminálokban, privát böngészőkben, adatbázisokban és Kubernetes-klaszterekben dolgozik — kifejezett jóváhagyási kérdésekkel, azonnali billentyűzet-átvétellel, trezoros hitelesítő adatokkal és helyi MCP-vel.",
       "hero": {
         "headline": "Egy ügynök, amelyet",
         "emphasis": "bármikor megszakíthatsz.",
-        "lede": "Vizsgálj meg egy hibás telepítést AI-val ugyanabban a munkaterületben. Ellenőrizd a javasolt változtatásokat Kérdezés módban, és egyetlen billentyűleütéssel vedd vissza a terminált.",
+        "lede": "Vizsgálj meg egy hibás telepítést a saját AI-ddal — API-kulcsokkal, Copilot használatával vagy helyi Ollama-modellekkel, tokenfelár nélkül tőlünk. Ellenőrizd a javasolt változtatásokat Kérdezés módban, és egyetlen billentyűleütéssel vedd vissza a terminált.",
         "alt": "Az Asura AI-ügynök jóváhagyásra vár a fleet.example.dev megnyitásához a beágyazott böngészőben egy SSH-terminál mellett"
       },
       "comparisons": [
@@ -1010,8 +1010,8 @@
           "after": "A módosító műveletek megvárják a kattintásodat Kérdezés módban, az ügynök munkamenet-azonosítókat használ, gépeléssel pedig azonnal visszaveszed a terminált."
         },
         {
-          "before": "Fizetés még egy zárt AI-előfizetésért, vagy érzékeny naplók átirányítása egy harmadik fél felhős proxyján.",
-          "after": "Hozd a saját API-kulcsodat, futtass 100%-ban helyben Ollamával, vagy csatlakoztasd a Claude Code-ot vagy Codexet az opcionális helyi MCP-szerveren át."
+          "before": "Kénytelen vagy feláras AI-tokeneket vagy még egy zárt előfizetést vásárolni egy harmadik fél felhős proxyján keresztül.",
+          "after": "Hozd a saját API-kulcsodat vagy meglévő csomagodat, futtass 100%-ban helyben Ollama segítségével, vagy csatlakoztasd a Claude Code-ot vagy Codexet helyi MCP-n keresztül — mi soha nem értékesítünk tovább tokeneket."
         }
       ],
       "examples": {
@@ -1039,8 +1039,8 @@
         },
         "models": {
           "label": "Modellek és MCP",
-          "title": "Hozd a saját modelledet — vagy csatlakoztasd a Claude Code-ot és Codexet helyi MCP-n",
-          "scenario": "Használd a meglévő szolgáltatói kulcsaidat, futtass helyi nyílt súlyú modelleket Ollamán keresztül, vagy kapcsold be az Asura opcionális helyi MCP-szerverét, hogy külső kódoló ügynökök pontosan ugyanazokkal a munkaterületi jóváhagyásokkal kezelhessék a paneljeidet.",
+          "title": "Hozd a saját AI-dat — tokenfelár nélkül, vagy csatlakoztasd a Claude Code-ot és Codexet MCP-n",
+          "scenario": "Az Asura soha nem kényszerít rá, hogy tokeneket vegyél tőlünk. Csatlakoztasd a meglévő szolgáltatói kulcsaidat vagy előfizetéseidet, futtass helyi nyílt súlyú modelleket Ollama révén, vagy kapcsold be az Asura opcionális helyi MCP-kiszolgálóját, hogy külső kódoló ügynökök pontosan ugyanazokkal a munkaterületi jóváhagyásokkal kezelhessék a paneljeidet.",
           "points": [
             "Támogatott szolgáltatók: {providers}.",
             "A helyi MCP-szerver alapértelmezés szerint ki van kapcsolva; engedélyezésekor a külső ügynökök öröklik az Asura jogosultságait, jóváhagyásait és naplózását.",
@@ -1051,8 +1051,8 @@
       },
       "faqs": [
         {
-          "q": "Küld az Asura adatokat a Terion Labs szervereire?",
-          "a": "Nem. Az Asurának nincs üzemeltetett AI-proxyja és nincs telemetriája. Az üzenetek és a megosztott kontextus csak a gépedről az általad választott modellszolgáltatóhoz jutnak el — Ollamával pedig sosem hagyják el a gépedet."
+          "q": "Árul az Asura AI-tokeneket, vagy a Terion Labs kiszolgálóin irányítja át az adataimat?",
+          "a": "Nem. Az Asura nem használ tokenszámlázást, nem üzemeltet AI-proxyt, és nincs benne telemetria. Hozd a saját API-kulcsaidat, előfizetéseidet vagy helyi Ollama-modelljeidet — az üzenetek és a megosztott kontextus közvetlenül a számítógépedről jutnak el az általad választott szolgáltatóhoz, vagy Ollama használatával sosem hagyják el a gépedet."
         },
         {
           "q": "Elolvashatja az ügynök az SSH-kulcsaimat vagy adatbázis-jelszavaimat?",

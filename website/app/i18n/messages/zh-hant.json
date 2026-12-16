@@ -24,7 +24,7 @@
     "download": "下載"
   },
   "footer": {
-    "tagline": "整合終端機、伺服器與開發者工具的原生桌面工作區。",
+    "tagline": "整合終端機、伺服器與開發者工具的原生桌面工作區——搭配你自己的 AI。",
     "useCasesHeading": "使用情境",
     "productHeading": "產品",
     "projectHeading": "專案",
@@ -66,7 +66,7 @@
   "downloadSection": {
     "titleStandalone": "所有下載項目",
     "titleEmbedded": "下載 Asura",
-    "lede": "免費且開源（AGPL-3.0-only）。現已推出 macOS 與 Linux 早期 Alpha 版本，Windows 版本開發中。",
+    "lede": "免費且開源（AGPL-3.0-only）——自備 AI，零 Token 加價。現已推出 macOS 與 Linux 早期 Alpha 版本，Windows 版本開發中。",
     "macosSubtitle": "Apple silicon · macOS 13 或以上版本",
     "downloadZip": "下載 .zip",
     "macosNote": "已完成簽章與公證，支援應用程式內自動更新。",
@@ -229,11 +229,11 @@
     }
   },
   "home": {
-    "metaTitle": "終端機、伺服器與開發工具，盡在單一原生應用程式",
-    "metaDescription": "高速原生桌面工作區，結合 Ghostty 終端機、SSH 路由瀏覽器、自動 tmux/Screen 工作階段延續、SQL 與 Redis 用戶端、Docker、Kubernetes、工作區獨立 VPN 與選用 AI 代理程式。伺服器端零安裝。",
+    "metaTitle": "終端機、伺服器與開發工具——搭配你自己的 AI",
+    "metaDescription": "高速原生桌面工作區，結合 Ghostty 終端機、SSH 路由瀏覽器、自動 tmux/Screen 工作階段延續、SQL 與 Redis 用戶端、Docker、Kubernetes、工作區獨立 VPN，以及零 Token 加價的選用自備 AI 代理程式。伺服器端零安裝。",
     "heroHeadline1": "終端機、伺服器與資料，",
-    "heroHeadline2": "收進同一個原生視窗。",
-    "heroLede": "自動重連的 Ghostty 終端機、SSH 路由瀏覽器、SQL 與 Redis 用戶端、Docker、Kubernetes、工作區獨立 VPN 與選用 AI 代理程式——全面原生打造，伺服器端完全免安裝。",
+    "heroHeadline2": "收進同一個視窗，搭配你自己的 AI。",
+    "heroLede": "自動重連的 Ghostty 終端機、SSH 路由瀏覽器、SQL 與 Redis 用戶端、Docker、Kubernetes、工作區獨立 VPN，以及由你自己的 AI 驅動的選用代理程式——全面原生打造，零 Token 加價，伺服器端完全免安裝。",
     "seeAllPanels": "查看全部 10 個面板",
     "availOpenSource": "開源（AGPL-3.0）",
     "availEarlyAlpha": "早期 Alpha",
@@ -261,7 +261,7 @@
         "text": "無須更動筆電路由表，就能同時讓一個工作區走 WireGuard、另一個走 Tailscale 或 Cisco AnyConnect，還能將整個工作區放進專屬的持續性 Linux VM 中執行。"
       }
     ],
-    "engineeringStrip": "採用 **.NET 10**、**Avalonia**、**libghostty-vt** 與 **Chromium** 原生建置 — 無 Electron、無 Node.js 輔助程序、無遙測、[本機加密儲存](security)、**AGPL-3.0-only**。",
+    "engineeringStrip": "採用 **.NET 10**、**Avalonia**、**libghostty-vt** 與 **Chromium** 原生建置 — 無 Electron、無 Node.js 輔助程序、無遙測、無綁定式 AI 計費、[本機加密儲存](security)、**AGPL-3.0-only**。",
     "panelsTitle": "十個原生工具，單一主機選取器。",
     "panelsLede": "自由停靠、分割並將任意配置存為畫面，按一下即可重開。每個面板都能隨時切換至本機或 SSH 伺服器。",
     "panelsMore": "完整技術堆疊與平台支援",
@@ -312,7 +312,7 @@
     },
     "agentTitle": "就在工具裡的代理程式，",
     "agentEmphasis": "絕不擅作主張。",
-    "agentLede": "不同於只能讀取本機檔案的編輯器側邊欄，Asura 的同程序代理程式直接在你已開啟的終端機、SSH 路由瀏覽器、資料庫與叢集中協作，全程受嚴格權限把關。",
+    "agentLede": "不同於只能讀取本機檔案的編輯器側邊欄，也不同於把你綁在自家 Token 計費的工具，Asura 的同程序代理程式採用你自己的 AI，直接在你已開啟的終端機、SSH 路由瀏覽器、資料庫與叢集中協作，全程受嚴格權限把關。",
     "agentShotAlt": "Asura Kubernetes 面板旁的 AI 代理程式提議將 Deployment 從 2 個複本擴展至 3 個，並提供拒絕與核准一次按鈕",
     "agentShotCaption": "詢問模式下的真實核准卡片：明確列出目標與變更差異等你點選，機密資訊預設對模型隱藏。",
     "agentRows": [
@@ -325,8 +325,8 @@
         "body": "在詢問模式下，指令執行、檔案編輯、SQL 寫入與 Kubernetes 變更都須經你核准。Kubernetes 與桌面動作預設關閉。在終端機按下任何鍵即可立刻取回輸入控制權。"
       },
       {
-        "title": "自備金鑰、自選模型，或徹底關閉",
-        "body": "代理程式僅透過工作階段控制代碼操作已儲存的連線。可串接 Anthropic、OpenAI、Ollama、OpenRouter 或 GitHub Copilot，透過 localhost MCP 連接外部代理程式，或完全停用 AI。"
+        "title": "自備你的 AI——絕不向你賣 Token",
+        "body": "直接使用自己的 API 金鑰、訂閱方案或本機 Ollama 模型——Asura 絕不轉售 Token，也不介入中間層。可串接 Anthropic、OpenAI、OpenRouter、GitHub Copilot，或透過 localhost MCP 連接外部代理程式，也能讓 AI 保持關閉。"
       }
     ],
     "agentMore": "了解權限、機密與 MCP 的運作方式",
@@ -365,8 +365,8 @@
         "a": "你不必每次連上伺服器或切換客戶時重新拼裝環境。一條 SSH 連線即可同時服務終端機、私密瀏覽器、資料庫工具、檔案與處理程序監控；已儲存的畫面一鍵還原整套配置；工作區獨立 VPN 則徹底區隔客戶網路與 Cookie。"
       },
       {
-        "q": "可以不使用 AI，單純使用 Asura 嗎？",
-        "a": "可以。終端機、SSH 路由瀏覽器、11 種資料庫引擎、Redis、Docker、Kubernetes、Git、檔案、監控、工作階段延續性與工作區獨立 VPN 等所有面板，完全不設定任何 AI 服務提供者也能完整運作。"
+        "q": "我必須向 Asura 購買 AI Token 嗎？或一定要使用 AI 嗎？",
+        "a": "兩者都不用。Asura 絕不販售 Token，也不強迫訂閱 AI：你可以直接使用自己的 API 金鑰、GitHub Copilot 或本機 Ollama 模型，也可以完全不設定 AI。終端機、SSH 路由瀏覽器、11 種資料庫引擎、Redis、Docker、Kubernetes、Git、檔案、監控、工作階段延續性與工作區獨立 VPN 等所有面板，不需要 AI 也能完整運作。"
       },
       {
         "q": "目前支援哪些作業平台？",
@@ -545,9 +545,9 @@
   "ai": {
     "metaTitle": "AI 代理程式、權限與隱私權",
     "metaDescription": "了解 Asura 選用的同程序 AI 代理程式如何在終端機、SSH 路由瀏覽器、資料庫與 Kubernetes 叢集中運作，並提供明確核准、即時鍵盤接管與憑證保管庫。",
-    "heroHeadline": "工具裡的 AI，",
-    "heroEmphasis": "照你的規矩來。",
-    "heroLede": "讓選用代理程式在你的終端機、瀏覽器、資料庫與叢集中協助作業。自由選擇模型提供者，或透過 Ollama 執行本機模型。",
+    "heroHeadline": "屬於你的 AI，",
+    "heroEmphasis": "就在你的工具裡。",
+    "heroLede": "自備 API 金鑰、既有模型提供者方案或本機 Ollama 模型——Asura 絕不販售 Token，也不強迫經過託管式代理伺服器。讓選用代理程式在你的終端機、瀏覽器、資料庫與叢集中協助作業。",
     "heroCta": "比較權限層級",
     "topicsAria": "AI 主題",
     "topics": {
@@ -602,11 +602,11 @@
       }
     ],
     "dataTitle": "你的資料會傳到哪裡？",
-    "dataLede": "哪些模型或外部工具能看見工作區上下文由你決定。Asura 沒有託管式 AI 代理伺服器，也不會傳送使用遙測。",
+    "dataLede": "直接向模型提供者付費——或用 Ollama 在本機免費執行。Asura 沒有託管式 AI 代理伺服器、沒有 Token 加價，也不會傳送使用遙測。",
     "dataLocalTitle": "留在你的電腦上",
     "dataLocalBody": "代理程式在桌面應用程式內部執行，已儲存憑證存放於[你的憑證保管庫](credentials)。需注意，終端機輸出的機密仍可能出現在你分享給模型的內容裡。",
-    "dataModelTitle": "僅傳送給你指定的模型",
-    "dataModelBody": "訊息、選取的終端機輸出與檢視過的網頁內容會從你的電腦直接傳給設定好的模型提供者——使用 Ollama 則 100% 留在本機。",
+    "dataModelTitle": "直連你自己的模型——零中間商",
+    "dataModelBody": "自備金鑰或本機模型。訊息、選取的終端機輸出與檢視過的網頁內容會從你的電腦直接傳給設定好的模型提供者——絕不經過 Asura 代理伺服器或 Token 計費層——使用 Ollama 則 100% 留在本機。",
     "dataSupportedNow": "**現已支援：** {providers}。",
     "dataComingSoon": "即將推出：{providersComingSoon}。",
     "dataMcpTitle": "透過 localhost MCP 串接外部代理程式",
@@ -991,13 +991,13 @@
     "ai-agent": {
       "label": "安全的 AI 維運",
       "audience": "在真實系統導入 AI 的團隊",
-      "summary": "在終端機、SSH 路由瀏覽器、資料庫與叢集中運行同程序 AI 代理程式——具備詢問模式核准、即時鍵盤接管與憑證保管庫。",
+      "summary": "把你自己的 AI 代理程式帶進終端機、SSH 路由瀏覽器、資料庫與叢集——零 Token 加價，具備詢問模式核准、即時鍵盤接管與憑證保管庫。",
       "pageTitle": "專為安全 AI 輔助伺服器與開發流程打造的 Asura",
-      "description": "選用的同程序 AI 代理程式，直接操作真實 SSH 終端機、私密瀏覽器、資料庫與 Kubernetes 叢集——內建明確核准提示、即時鍵盤接管、保管庫保護憑證與 localhost MCP。",
+      "description": "選用的自備 AI 同程序代理程式，零 Token 加價，直接操作真實 SSH 終端機、私密瀏覽器、資料庫與 Kubernetes 叢集——內建明確核准提示、即時鍵盤接管、保管庫保護憑證與 localhost MCP。",
       "hero": {
         "headline": "隨時能打斷的",
         "emphasis": "AI 代理程式。",
-        "lede": "在同一個工作區裡與 AI 一起排查失敗部署。透過詢問模式逐項審查變更提案，敲一下鍵盤就能立即取回終端機。",
+        "lede": "用你自己的 AI 排查失敗部署——支援 API 金鑰、Copilot 或本機 Ollama，我們絕不加收 Token 費用。透過詢問模式逐項審查變更提案，敲一下鍵盤就能立即取回終端機。",
         "alt": "在 SSH 終端機旁的內嵌瀏覽器中等待核准開啟 fleet.example.dev 的 Asura AI 代理程式"
       },
       "comparisons": [
@@ -1010,8 +1010,8 @@
           "after": "異動操作在詢問模式下須點選核准，代理程式僅持有工作階段控制代碼，打字即可瞬間接管終端機。"
         },
         {
-          "before": "再多買一份綁定平台的 AI 訂閱，或把敏感記錄導經第三方雲端代理伺服器。",
-          "after": "自備 API 金鑰、用 Ollama 100% 本機執行，或透過選用 localhost MCP 伺服器連接 Claude Code 與 Codex。"
+          "before": "被迫透過第三方雲端代理伺服器購買加價的 AI Token，或再綁定另一份訂閱方案。",
+          "after": "自備 API 金鑰或既有方案、用 Ollama 100% 本機執行，或透過 localhost MCP 連接 Claude Code 與 Codex——我們絕不轉售 Token。"
         }
       ],
       "examples": {
@@ -1039,8 +1039,8 @@
         },
         "models": {
           "label": "模型與 MCP",
-          "title": "自備模型——或透過 localhost MCP 串接 Claude Code 與 Codex",
-          "scenario": "使用現有的模型提供者金鑰、以 Ollama 執行本機開源權重模型，或開啟 Asura 選用的 localhost MCP 伺服器，讓外部寫程式代理程式在同樣的工作區核准機制下操作面板。",
+          "title": "自備你的 AI——零 Token 加價，或透過 MCP 串接 Claude Code 與 Codex",
+          "scenario": "Asura 絕不強迫你向我們購買 Token。接入現有的模型提供者金鑰或訂閱方案、以 Ollama 執行本機開源權重模型，或開啟 Asura 選用的 localhost MCP 伺服器，讓外部寫程式代理程式在同樣的工作區核准機制下操作面板。",
           "points": [
             "支援的模型提供者：{providers}。",
             "localhost MCP 伺服器預設關閉；啟用後外部代理程式自動沿用 Asura 的權限、核准流程與稽核軌跡。",
@@ -1051,8 +1051,8 @@
       },
       "faqs": [
         {
-          "q": "Asura 會把我的資料傳送到 Terion Labs 伺服器嗎？",
-          "a": "不會。Asura 沒有託管式 AI 代理伺服器，也沒有任何遙測。訊息與分享的上下文只會從你的電腦直接傳給你選擇的模型提供者；使用 Ollama 時則完全不離開本機。"
+          "q": "Asura 會販售 AI Token，或將我的資料路由經過 Terion Labs 伺服器嗎？",
+          "a": "不會。Asura 沒有 Token 計費、沒有託管式 AI 代理伺服器，也沒有任何遙測。自備你的 API 金鑰、訂閱方案或本機 Ollama 模型——訊息與分享的上下文只會從你的電腦直接傳給你選擇的模型提供者；使用 Ollama 時則完全不離開本機。"
         },
         {
           "q": "代理程式能讀取我的 SSH 金鑰或資料庫密碼嗎？",

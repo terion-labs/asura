@@ -24,7 +24,7 @@
     "download": "Downloaden"
   },
   "footer": {
-    "tagline": "Native desktop-werkruimte voor terminals, servers en ontwikkeltools.",
+    "tagline": "Native desktop-werkruimte voor terminals, servers en ontwikkeltools — met je eigen AI.",
     "useCasesHeading": "Toepassingen",
     "productHeading": "Product",
     "projectHeading": "Project",
@@ -66,7 +66,7 @@
   "downloadSection": {
     "titleStandalone": "Alle downloads",
     "titleEmbedded": "Download Asura",
-    "lede": "Gratis en open source (AGPL-3.0-only). Vroege alfa voor macOS en Linux. Windows is onderweg.",
+    "lede": "Gratis en open source (AGPL-3.0-only) — gebruik je eigen AI zonder toeslag op tokens. Vroege alfa voor macOS en Linux. Windows is onderweg.",
     "macosSubtitle": "Apple silicon · macOS 13 of nieuwer",
     "downloadZip": "Download .zip",
     "macosNote": "Ondertekend en genotariseerd. Updates in de app.",
@@ -229,11 +229,11 @@
     }
   },
   "home": {
-    "metaTitle": "Terminals, servers en dev-tools in één native app",
-    "metaDescription": "Een snelle, native desktop-werkruimte die Ghostty-terminals, een via SSH gerouteerde browser, automatische tmux/Screen-continuïteit, SQL- en Redis-clients, Docker, Kubernetes, VPN's per werkruimte en een optionele AI-agent combineert. Niets te installeren op je servers.",
+    "metaTitle": "Terminals, servers en dev-tools — met je eigen AI",
+    "metaDescription": "Een snelle, native desktop-werkruimte die Ghostty-terminals, een via SSH gerouteerde browser, automatische tmux/Screen-continuïteit, SQL- en Redis-clients, Docker, Kubernetes, VPN's per werkruimte en een optionele eigen-AI-agent zonder toeslag op tokens combineert. Niets te installeren op je servers.",
     "heroHeadline1": "Terminals, servers en data",
-    "heroHeadline2": "in één native venster.",
-    "heroLede": "Ghostty-terminals met automatische herverbinding, een via SSH gerouteerde browser, SQL- en Redis-clients, Docker, Kubernetes, VPN's per werkruimte en een optionele AI-agent — native gebouwd, zonder iets op je servers te installeren.",
+    "heroHeadline2": "in één venster, met je eigen AI.",
+    "heroLede": "Ghostty-terminals met automatische herverbinding, een via SSH gerouteerde browser, SQL- en Redis-clients, Docker, Kubernetes, VPN's per werkruimte en een optionele agent op basis van je eigen AI — native gebouwd, zonder toeslag op tokens en zonder iets op je servers te installeren.",
     "seeAllPanels": "Bekijk alle 10 panelen",
     "availOpenSource": "Open source (AGPL-3.0)",
     "availEarlyAlpha": "Vroege alfa",
@@ -261,7 +261,7 @@
         "text": "Zet de ene werkruimte op WireGuard en tegelijk een andere op Tailscale of Cisco AnyConnect — zonder de routeringstabel van je laptop aan te raken. Je kunt een werkruimte ook in een eigen persistente Linux-VM draaien."
       }
     ],
-    "engineeringStrip": "Native gebouwd met **.NET 10**, **Avalonia**, **libghostty-vt** en **Chromium** — geen Electron, geen Node.js-sidecar, geen telemetrie, [versleutelde lokale opslag](security), **AGPL-3.0-only**.",
+    "engineeringStrip": "Native gebouwd met **.NET 10**, **Avalonia**, **libghostty-vt** en **Chromium** — geen Electron, geen Node.js-sidecar, geen telemetrie, geen gebundelde AI-facturering, [versleutelde lokale opslag](security), **AGPL-3.0-only**.",
     "panelsTitle": "Tien native tools. Eén hostkiezer.",
     "panelsLede": "Dock, splits en bewaar elke indeling als een scherm dat je met één klik opnieuw opent. Richt elk paneel op je lokale machine of op een SSH-server.",
     "panelsMore": "Volledige stack & platformondersteuning",
@@ -312,7 +312,7 @@
     },
     "agentTitle": "Een agent in je tools.",
     "agentEmphasis": "Nooit achter je rug om.",
-    "agentLede": "Anders dan zijbalken in editors die alleen lokale bestanden zien, werkt Asura's in-process agent direct in de terminals, via SSH gerouteerde browsers, databases en clusters die je al open hebt — achter strikte toestemmingsdrempels.",
+    "agentLede": "Anders dan zijbalken in editors die alleen lokale bestanden zien — of tools die je vastzetten in hun eigen tokenfacturering — draait Asura's in-process agent op je eigen AI direct in de terminals, via SSH gerouteerde browsers, databases en clusters die je al open hebt, achter strikte toestemmingsdrempels.",
     "agentShotAlt": "Kubernetespaneel in Asura naast de AI-agent die voorstelt een deployment te schalen van 2 naar 3 replica's met knoppen voor Weigeren en Eenmalig goedkeuren",
     "agentShotCaption": "Echte goedkeuringskaart in de modus Vragen: het exacte doel en de diff wachten op jouw klik, en geheimen blijven standaard verborgen voor het model.",
     "agentRows": [
@@ -325,8 +325,8 @@
         "body": "Opdrachten, bestandsbewerkingen, SQL-schrijfacties en Kubernetes-wijzigingen wachten in de modus Vragen op jouw goedkeuring. Kubernetes- en desktopacties staan standaard uit. Druk op een willekeurige toets in een terminal om de invoer direct terug te nemen."
       },
       {
-        "title": "Jouw sleutels, jouw model, of uit",
-        "body": "De agent gebruikt sessie-handles om met je opgeslagen verbindingen te werken. Gebruik Anthropic, OpenAI, Ollama, OpenRouter of GitHub Copilot, koppel externe agents via localhost MCP of laat AI helemaal uit staan."
+        "title": "Gebruik je eigen AI — koop nooit tokens bij ons",
+        "body": "Gebruik rechtstreeks je eigen API-sleutels, abonnementen of lokale Ollama-modellen — Asura verkoopt nooit tokens door en zit er niet tussen. Koppel Anthropic, OpenAI, OpenRouter, GitHub Copilot of externe agents via localhost MCP, of laat AI uit staan."
       }
     ],
     "agentMore": "Hoe machtigingen, geheimen en MCP werken",
@@ -365,8 +365,8 @@
         "a": "Je hoeft je omgeving niet telkens opnieuw op te bouwen wanneer je met een server verbindt of van klant wisselt. Eén SSH-verbinding voedt samen je terminal, privébrowser, databaseclient, bestanden en procesmonitor; opgeslagen schermen heropenen de hele opstelling in één klik; en VPN's per werkruimte houden klantnetwerken en cookies volledig gescheiden."
       },
       {
-        "q": "Kan ik Asura zonder AI gebruiken?",
-        "a": "Ja. Elk paneel — terminals, via SSH gerouteerde browser, 11 database-engines, Redis, Docker, Kubernetes, Git, bestanden, monitoring, sessiecontinuïteit en VPN's per werkruimte — werkt volledig zonder geconfigureerde AI-provider."
+        "q": "Moet ik AI-tokens kopen bij Asura — of überhaupt AI gebruiken?",
+        "a": "Nee op beide. Asura verkoopt nooit tokens en dwingt geen AI-abonnement af: gebruik rechtstreeks je eigen API-sleutels, GitHub Copilot of lokale Ollama-modellen, of laat AI helemaal ongeconfigureerd. Elk paneel — terminals, via SSH gerouteerde browser, 11 database-engines, Redis, Docker, Kubernetes, Git, bestanden, monitoring, sessiecontinuïteit en VPN's per werkruimte — werkt volledig zonder AI."
       },
       {
         "q": "Welke platforms worden nu ondersteund?",
@@ -545,9 +545,9 @@
   "ai": {
     "metaTitle": "AI-agent, machtigingen en privacy",
     "metaDescription": "Ontdek hoe de optionele in-process AI-agent van Asura werkt in je terminals, via SSH gerouteerde browser, databases en Kubernetes-clusters met expliciete goedkeuringen, directe overname via het toetsenbord en kluizen voor inloggegevens.",
-    "heroHeadline": "AI in je tools,",
-    "heroEmphasis": "op jouw voorwaarden.",
-    "heroLede": "Laat een optionele agent meewerken in je terminals, browsers, databases en clusters. Kies je eigen provider of draai een lokaal model met Ollama.",
+    "heroHeadline": "Je eigen AI,",
+    "heroEmphasis": "in je tools.",
+    "heroLede": "Gebruik je eigen API-sleutels, bestaande provider-abonnement of lokale Ollama-modellen — Asura verkoopt nooit tokens en dwingt geen gehoste proxy af. Laat een optionele agent meewerken in je terminals, browsers, databases en clusters.",
     "heroCta": "Vergelijk machtigingen",
     "topicsAria": "AI-onderwerpen",
     "topics": {
@@ -602,11 +602,11 @@
       }
     ],
     "dataTitle": "Waar gaan je gegevens naartoe?",
-    "dataLede": "Jij kiest welk model of welke externe tool werkruimtecontext ziet. Asura heeft geen gehoste AI-proxy en verstuurt geen gebruikstelemetrie.",
+    "dataLede": "Je betaalt je modelprovider rechtstreeks — of draait gratis lokaal met Ollama. Asura heeft geen gehoste AI-proxy, rekent geen toeslag op tokens en verstuurt geen gebruikstelemetrie.",
     "dataLocalTitle": "Blijft op jouw computer",
     "dataLocalBody": "De agent draait binnen de desktopapp. Asura bewaart opgeslagen inloggegevens in [je kluis voor inloggegevens](credentials). Geheimen die in de terminal worden afgedrukt kunnen wel zichtbaar zijn in uitvoer die je met een model deelt.",
-    "dataModelTitle": "Alleen verzonden naar het model dat jij kiest",
-    "dataModelBody": "Berichten, geselecteerde terminaluitvoer en geïnspecteerde paginainhoud gaan rechtstreeks van jouw machine naar je ingestelde provider — of blijven 100% lokaal met Ollama.",
+    "dataModelTitle": "Rechtstreeks naar je eigen model — zonder tussenpersoon",
+    "dataModelBody": "Gebruik je eigen sleutels of lokale modellen. Berichten, geselecteerde terminaluitvoer en geïnspecteerde paginainhoud gaan rechtstreeks van jouw machine naar je ingestelde provider — nooit via een Asura-proxy of tokenfactureringslaag — of blijven 100% lokaal met Ollama.",
     "dataSupportedNow": "**Nu ondersteund:** {providers}.",
     "dataComingSoon": "Binnenkort: {providersComingSoon}.",
     "dataMcpTitle": "Externe agents via localhost MCP",
@@ -991,13 +991,13 @@
     "ai-agent": {
       "label": "Veilig werken met AI",
       "audience": "Teams die AI gebruiken op echte systemen",
-      "summary": "Draai een in-process AI-agent in je terminals, via SSH gerouteerde browsers, databases en clusters — met goedkeuringen in de modus Vragen, directe overname via het toetsenbord en kluizen voor inloggegevens.",
+      "summary": "Gebruik je eigen AI-agent in je terminals, via SSH gerouteerde browsers, databases en clusters — zonder toeslag op tokens, met goedkeuringen in de modus Vragen, directe overname via het toetsenbord en kluizen voor inloggegevens.",
       "pageTitle": "Asura voor veilige AI-ondersteunde server- en dev-workflows",
-      "description": "Een optionele, in-process AI-agent die werkt in echte SSH-terminals, privé-browsers, databases en Kubernetes-clusters — met expliciete goedkeuringsprompts, directe toetsenbordovername, kluisbeveiligde inloggegevens en localhost MCP.",
+      "description": "Een optionele, eigen-AI in-process agent zonder toeslag op tokens die werkt in echte SSH-terminals, privé-browsers, databases en Kubernetes-clusters — met expliciete goedkeuringsprompts, directe toetsenbordovername, kluisbeveiligde inloggegevens en localhost MCP.",
       "hero": {
         "headline": "Een agent die je",
         "emphasis": "kunt onderbreken.",
-        "lede": "Onderzoek een mislukte deployment met AI in dezelfde werkruimte. Controleer voorgestelde wijzigingen in de modus Vragen en neem de terminal terug met één toetsaanslag.",
+        "lede": "Onderzoek een mislukte deployment met je eigen AI — API-sleutels, Copilot of lokale Ollama, zonder toeslag op tokens van ons. Controleer voorgestelde wijzigingen in de modus Vragen en neem de terminal terug met één toetsaanslag.",
         "alt": "AI-agent van Asura wachtend op goedkeuring om fleet.example.dev te openen in de ingebouwde browser naast een SSH-terminal"
       },
       "comparisons": [
@@ -1010,8 +1010,8 @@
           "after": "Wijzigende acties wachten in de modus Vragen op jouw klik, de agent gebruikt sessie-handles en typen neemt de terminal meteen terug."
         },
         {
-          "before": "Betalen voor nog een afgesloten AI-abonnement of gevoelige logs door een cloudproxy van derden sturen.",
-          "after": "Gebruik je eigen API-sleutel, draai 100% lokaal met Ollama of koppel Claude Code of Codex via de opt-in localhost MCP-server."
+          "before": "Gedwongen worden AI-tokens met toeslag of nog een afgesloten abonnement te kopen via een cloudproxy van derden.",
+          "after": "Gebruik je eigen API-sleutel of bestaande abonnement, draai 100% lokaal met Ollama of koppel Claude Code of Codex via localhost MCP — wij verkopen nooit tokens door."
         }
       ],
       "examples": {
@@ -1039,8 +1039,8 @@
         },
         "models": {
           "label": "Modellen & MCP",
-          "title": "Breng je eigen model mee — of koppel Claude Code en Codex via localhost MCP",
-          "scenario": "Gebruik je bestaande providersleutels, draai lokale open-weight modellen via Ollama of schakel Asura's opt-in localhost MCP-server in zodat externe codeeragents je panelen bedienen onder exact dezelfde werkruimtegoedkeuringen.",
+          "title": "Gebruik je eigen AI — zonder toeslag op tokens, of koppel Claude Code en Codex via MCP",
+          "scenario": "Asura dwingt je nooit om tokens bij ons te kopen. Sluit je bestaande providersleutels of abonnementen aan, draai lokale open-weight modellen via Ollama of schakel Asura's opt-in localhost MCP-server in zodat externe codeeragents je panelen bedienen onder exact dezelfde werkruimtegoedkeuringen.",
           "points": [
             "Ondersteunde providers: {providers}.",
             "De localhost MCP-server staat standaard uit; eenmaal ingeschakeld erven externe agents de machtigingen, goedkeuringen en het auditlogboek van Asura.",
@@ -1051,8 +1051,8 @@
       },
       "faqs": [
         {
-          "q": "Stuurt Asura mijn gegevens naar servers van Terion Labs?",
-          "a": "Nee. Asura heeft geen gehoste AI-proxy en geen telemetrie. Berichten en gedeelde context gaan uitsluitend van jouw computer naar de modelprovider die jij kiest — of verlaten je machine helemaal niet wanneer je Ollama gebruikt."
+          "q": "Verkoopt Asura AI-tokens of stuurt het mijn gegevens via servers van Terion Labs?",
+          "a": "Nee. Asura heeft geen tokenfacturering, geen gehoste AI-proxy en geen telemetrie. Gebruik je eigen API-sleutels, abonnementen of lokale Ollama-modellen — berichten en gedeelde context gaan rechtstreeks van jouw computer naar de provider die jij kiest, of verlaten je machine nooit met Ollama."
         },
         {
           "q": "Kan de agent mijn SSH-sleutels of databasewachtwoorden lezen?",

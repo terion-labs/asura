@@ -24,7 +24,7 @@
     "download": "İndir"
   },
   "footer": {
-    "tagline": "Terminaller, sunucular ve geliştirici araçları için yerel masaüstü çalışma alanı.",
+    "tagline": "Terminaller, sunucular ve geliştirici araçları için yerel masaüstü çalışma alanı — kendi yapay zekanızla.",
     "useCasesHeading": "Kullanım Senaryoları",
     "productHeading": "Ürün",
     "projectHeading": "Proje",
@@ -66,7 +66,7 @@
   "downloadSection": {
     "titleStandalone": "Tüm indirmeler",
     "titleEmbedded": "Asura'yı İndir",
-    "lede": "Ücretsiz ve açık kaynaklı (AGPL-3.0-only). macOS ve Linux için erken alfa. Windows yolda.",
+    "lede": "Ücretsiz ve açık kaynaklı (AGPL-3.0-only) — token komisyonu olmadan kendi yapay zekanızı getirin. macOS ve Linux için erken alfa. Windows yolda.",
     "macosSubtitle": "Apple silicon · macOS 13 veya üzeri",
     "downloadZip": ".zip indir",
     "macosNote": "İmzalı ve noter onaylı. Uygulama içinden güncellenir.",
@@ -229,11 +229,11 @@
     }
   },
   "home": {
-    "metaTitle": "Terminaller, sunucular ve geliştirici araçları tek yerel uygulamada",
-    "metaDescription": "Ghostty terminalleri, SSH üzerinden yönlendirilen tarayıcı, otomatik tmux/Screen sürekliliği, SQL ve Redis istemcileri, Docker, Kubernetes, çalışma alanı bazlı VPN'ler ve isteğe bağlı Yapay Zeka Ajanını birleştiren hızlı, yerel masaüstü çalışma alanı. Sunucularınıza kurulum gerekmez.",
+    "metaTitle": "Terminaller, sunucular ve geliştirici araçları — kendi yapay zekanızla",
+    "metaDescription": "Ghostty terminalleri, SSH üzerinden yönlendirilen tarayıcı, otomatik tmux/Screen sürekliliği, SQL ve Redis istemcileri, Docker, Kubernetes, çalışma alanı bazlı VPN'ler ve token komisyonu olmadan kendi yapay zekanızla çalışan isteğe bağlı Yapay Zeka Ajanını birleştiren hızlı, yerel masaüstü çalışma alanı. Sunucularınıza kurulum gerekmez.",
     "heroHeadline1": "Terminaller, sunucular ve veriler",
-    "heroHeadline2": "tek yerel pencerede.",
-    "heroLede": "Otomatik yeniden bağlanan Ghostty terminalleri, SSH yönlendirmeli tarayıcı, SQL ve Redis istemcileri, Docker, Kubernetes, çalışma alanı bazlı VPN'ler ve isteğe bağlı Yapay Zeka Ajanı — sunucularınıza hiçbir şey kurmadan, tamamen yerel.",
+    "heroHeadline2": "tek pencerede, kendi yapay zekanızla.",
+    "heroLede": "Otomatik yeniden bağlanan Ghostty terminalleri, SSH yönlendirmeli tarayıcı, SQL ve Redis istemcileri, Docker, Kubernetes, çalışma alanı bazlı VPN'ler ve kendi yapay zekanızla çalışan isteğe bağlı ajan — tamamen yerel, token komisyonu olmadan ve sunucularınıza hiçbir şey kurmadan.",
     "seeAllPanels": "10 panelin tamamını gör",
     "availOpenSource": "Açık kaynak (AGPL-3.0)",
     "availEarlyAlpha": "Erken alfa",
@@ -261,7 +261,7 @@
         "text": "Dizüstünüzün yönlendirme tablosuna dokunmadan aynı anda bir çalışma alanını WireGuard, diğerini Tailscale veya Cisco AnyConnect üzerinden çalıştırın. Ayrıca bir çalışma alanını kendi kalıcı Linux VM'i içinde de çalıştırabilirsiniz."
       }
     ],
-    "engineeringStrip": "**.NET 10**, **Avalonia**, **libghostty-vt** ve **Chromium** ile yerel olarak geliştirildi — Electron yok, Node.js yan süreci yok, telemetri yok, [şifreli yerel depolama](security), **AGPL-3.0-only**.",
+    "engineeringStrip": "**.NET 10**, **Avalonia**, **libghostty-vt** ve **Chromium** ile yerel olarak geliştirildi — Electron yok, Node.js yan süreci yok, telemetri yok, dahili yapay zeka faturalandırması yok, [şifreli yerel depolama](security), **AGPL-3.0-only**.",
     "panelsTitle": "On yerel araç. Tek sunucu seçici.",
     "panelsLede": "Herhangi bir düzeni sabitleyin, bölün ve tek tıkla yeniden açabileceğiniz bir ekran olarak kaydedin. İstediğiniz paneli yerel makinenize veya bir SSH sunucusuna yönlendirin.",
     "panelsMore": "Tam yığın ve platform desteği",
@@ -312,7 +312,7 @@
     },
     "agentTitle": "Araçlarınızın içinde bir ajan.",
     "agentEmphasis": "Asla arkanızdan iş çevirmez.",
-    "agentLede": "Yalnızca yerel dosyaları gören editör kenar çubuklarının aksine, Asura'nın uygulama içi ajanı zaten açık olan terminallerinizde, SSH yönlendirmeli tarayıcılarınızda, veritabanlarınızda ve kümelerinizde sıkı izin kapıları altında çalışır.",
+    "agentLede": "Yalnızca yerel dosyaları gören editör kenar çubuklarının — veya sizi kendi token faturalandırmasına kilitleyen araçların — aksine, Asura'nın uygulama içi ajanı zaten açık olan terminallerinizde, SSH yönlendirmeli tarayıcılarınızda, veritabanlarınızda ve kümelerinizde kendi yapay zekanızla, sıkı izin kapıları altında çalışır.",
     "agentShotAlt": "Reddet ve Bir Kez Onayla düğmeleriyle bir dağıtımı 2 replikadan 3 replikaya ölçeklendirmeyi öneren Yapay Zeka Ajanının yanında Asura Kubernetes paneli",
     "agentShotCaption": "Sor modunda gerçek onay kartı: tam hedef ve fark tıklamanızı bekler, gizli bilgiler ise varsayılan olarak modelden gizlenir.",
     "agentRows": [
@@ -325,8 +325,8 @@
         "body": "Komutlar, dosya düzenlemeleri, SQL yazma işlemleri ve Kubernetes değişiklikleri Sor modunda onayınızı bekler. Kubernetes ve masaüstü eylemleri varsayılan olarak Kapalı başlar. Giriş kontrolünü anında geri almak için terminalde herhangi bir tuşa basın."
       },
       {
-        "title": "Kendi anahtarınız, kendi modeliniz veya tamamen kapalı",
-        "body": "Ajan kayıtlı bağlantılarınızla oturum tanıtıcıları üzerinden çalışır. Anthropic, OpenAI, Ollama, OpenRouter veya GitHub Copilot bağlayın, localhost MCP üzerinden harici ajanlar kullanın ya da yapay zekayı kapalı bırakın."
+        "title": "Kendi yapay zekanızı getirin — bizden asla token almayın",
+        "body": "Kendi API anahtarlarınızı, aboneliklerinizi veya yerel Ollama modellerinizi doğrudan kullanın — Asura asla token satmaz ya da arada durmaz. Anthropic, OpenAI, OpenRouter, GitHub Copilot veya localhost MCP üzerinden harici ajanlar bağlayın ya da yapay zekayı kapalı bırakın."
       }
     ],
     "agentMore": "İzinler, gizli bilgiler ve MCP nasıl çalışır",
@@ -365,8 +365,8 @@
         "a": "Bir sunucuya her bağlandığınızda veya müşteri değiştirdiğinizde çalışma ortamınızı sıfırdan kurmak zorunda kalmazsınız. Tek bir SSH bağlantısı terminalinizi, özel tarayıcınızı, veritabanı istemcinizi, dosyalarınızı ve işlem izleyicinizi birlikte besler; kayıtlı ekranlar tüm kurulumu tek tıkla geri açar ve çalışma alanı bazlı VPN'ler müşteri ağlarıyla çerezlerini tamamen ayrı tutar."
       },
       {
-        "q": "Asura'yı yapay zeka olmadan kullanabilir miyim?",
-        "a": "Evet. Her panel — terminaller, SSH yönlendirmeli tarayıcı, 11 veritabanı motoru, Redis, Docker, Kubernetes, Git, dosyalar, izleme, oturum sürekliliği ve çalışma alanı bazlı VPN'ler — herhangi bir yapay zeka sağlayıcısı yapılandırmadan eksiksiz çalışır."
+        "q": "Asura'dan yapay zeka tokenları almam — veya yapay zeka kullanmam — gerekiyor mu?",
+        "a": "İkisine de hayır. Asura asla token satmaz veya yapay zeka aboneliği dayatmaz: kendi API anahtarlarınızı, GitHub Copilot'ı veya yerel Ollama modellerinizi doğrudan bağlayın ya da yapay zekayı hiç yapılandırmadan bırakın. Her panel — terminaller, SSH yönlendirmeli tarayıcı, 11 veritabanı motoru, Redis, Docker, Kubernetes, Git, dosyalar, izleme, oturum sürekliliği ve çalışma alanı bazlı VPN'ler — yapay zeka olmadan eksiksiz çalışır."
       },
       {
         "q": "Şu anda hangi platformlar destekleniyor?",
@@ -545,9 +545,9 @@
   "ai": {
     "metaTitle": "Yapay Zeka Ajanı, izinler ve gizlilik",
     "metaDescription": "Asura'nın isteğe bağlı uygulama içi Yapay Zeka Ajanının açık onaylar, anında klavye devralma ve kimlik bilgisi kasalarıyla terminallerinizde, SSH yönlendirmeli tarayıcınızda, veritabanlarınızda ve Kubernetes kümelerinizde nasıl çalıştığını öğrenin.",
-    "heroHeadline": "Araçlarınızda yapay zeka,",
-    "heroEmphasis": "sizin kurallarınızla.",
-    "heroLede": "İsteğe bağlı bir ajanın terminallerinizde, tarayıcılarınızda, veritabanlarınızda ve kümelerinizde çalışmasına izin verin. Kendi sağlayıcınızı seçin veya Ollama ile yerel bir model çalıştırın.",
+    "heroHeadline": "Kendi yapay zekanız,",
+    "heroEmphasis": "araçlarınızın içinde.",
+    "heroLede": "Kendi API anahtarlarınızı, mevcut sağlayıcı planınızı veya yerel Ollama modellerinizi getirin — Asura asla token satmaz veya barındırılan bir proxy dayatmaz. İsteğe bağlı bir ajanın terminallerinizde, tarayıcılarınızda, veritabanlarınızda ve kümelerinizde çalışmasına izin verin.",
     "heroCta": "İzinleri karşılaştır",
     "topicsAria": "Yapay zeka konuları",
     "topics": {
@@ -602,11 +602,11 @@
       }
     ],
     "dataTitle": "Verileriniz nereye gider?",
-    "dataLede": "Çalışma alanı bağlamını hangi modelin veya harici aracın göreceğini siz seçersiniz. Asura'nın barındırılan bir yapay zeka proxy'si yoktur ve kullanım telemetrisi göndermez.",
+    "dataLede": "Ödemeyi doğrudan model sağlayıcınıza yaparsınız — ya da Ollama ile yerelde ücretsiz çalıştırırsınız. Asura'nın barındırılan bir yapay zeka proxy'si yoktur, token komisyonu almaz ve kullanım telemetrisi göndermez.",
     "dataLocalTitle": "Bilgisayarınızda kalır",
     "dataLocalBody": "Ajan masaüstü uygulamasının içinde çalışır. Asura kayıtlı kimlik bilgilerini [kimlik bilgisi kasanızda](credentials) saklar. Terminalde yazdırılan gizli bilgiler bir modelle paylaştığınız çıktıda yine de görünebilir.",
-    "dataModelTitle": "Yalnızca seçtiğiniz modele gönderilir",
-    "dataModelBody": "Mesajlar, seçilen terminal çıktısı ve incelenen sayfa içeriği doğrudan makinenizden yapılandırdığınız sağlayıcıya gider — ya da Ollama ile %100 yerelde kalır.",
+    "dataModelTitle": "Doğrudan kendi modelinize — aracısız",
+    "dataModelBody": "Kendi anahtarlarınızı veya yerel modellerinizi getirin. Mesajlar, seçilen terminal çıktısı ve incelenen sayfa içeriği doğrudan makinenizden yapılandırdığınız sağlayıcıya gider — asla bir Asura proxy'sinden veya token faturalandırma katmanından geçmez — ya da Ollama ile %100 yerelde kalır.",
     "dataSupportedNow": "**Şimdi desteklenenler:** {providers}.",
     "dataComingSoon": "Yakında: {providersComingSoon}.",
     "dataMcpTitle": "localhost MCP üzerinden harici ajanlar",
@@ -991,13 +991,13 @@
     "ai-agent": {
       "label": "Güvenli Yapay Zeka Operasyonları",
       "audience": "Gerçek Sistemlerde Yapay Zeka Kullanan Ekipler",
-      "summary": "Sor modu onayları, anında klavye devralma ve kimlik bilgisi kasalarıyla terminallerinizde, SSH yönlendirmeli tarayıcılarınızda, veritabanlarınızda ve kümelerinizde uygulama içi bir Yapay Zeka Ajanı çalıştırın.",
+      "summary": "Terminallerinizde, SSH yönlendirmeli tarayıcılarınızda, veritabanlarınızda ve kümelerinizde kendi Yapay Zeka Ajanınızı getirin — token komisyonu olmadan, Sor modu onayları, anında klavye devralma ve kimlik bilgisi kasalarıyla.",
       "pageTitle": "Güvenli yapay zeka destekli sunucu ve geliştirme iş akışları için Asura",
-      "description": "Gerçek SSH terminallerinde, özel tarayıcılarda, veritabanlarında ve Kubernetes kümelerinde çalışan isteğe bağlı uygulama içi Yapay Zeka Ajanı — açık onay istemleri, anında klavye devralma, kasa destekli kimlik bilgileri ve localhost MCP ile.",
+      "description": "Gerçek SSH terminallerinde, özel tarayıcılarda, veritabanlarında ve Kubernetes kümelerinde token komisyonu olmadan kendi yapay zekanızla çalışan isteğe bağlı uygulama içi Yapay Zeka Ajanı — açık onay istemleri, anında klavye devralma, kasa destekli kimlik bilgileri ve localhost MCP ile.",
       "hero": {
         "headline": "İstediğiniz an",
         "emphasis": "durdurabileceğiniz ajan.",
-        "lede": "Aynı çalışma alanında başarısız bir dağıtımı yapay zeka ile inceleyin. Sor modunda önerilen değişiklikleri gözden geçirin ve tek tuşla terminali geri alın.",
+        "lede": "Başarısız bir dağıtımı kendi yapay zekanızla inceleyin — API anahtarları, Copilot veya yerel Ollama, bizden token komisyonu olmadan. Sor modunda önerilen değişiklikleri gözden geçirin ve tek tuşla terminali geri alın.",
         "alt": "Bir SSH terminalinin yanında gömülü tarayıcıda fleet.example.dev adresini açmak için onay bekleyen Asura Yapay Zeka Ajanı"
       },
       "comparisons": [
@@ -1010,8 +1010,8 @@
           "after": "Durum değiştiren eylemler Sor modunda tıklamanızı bekler, ajan oturum tanıtıcılarını kullanır ve yazmaya başladığınızda terminal anında size döner."
         },
         {
-          "before": "Başka bir kapalı yapay zeka aboneliğine ödeme yapmak veya hassas günlükleri üçüncü taraf bulut proxy'sinden geçirmek.",
-          "after": "Kendi API anahtarınızı getirin, Ollama ile %100 yerel çalıştırın veya isteğe bağlı localhost MCP sunucusuyla Claude Code ya da Codex bağlayın."
+          "before": "Üçüncü taraf bir bulut proxy'si üzerinden komisyonlu yapay zeka tokenları veya başka bir kapalı abonelik almaya zorlanmak.",
+          "after": "Kendi API anahtarınızı veya mevcut planınızı getirin, Ollama ile %100 yerel çalıştırın ya da localhost MCP üzerinden Claude Code veya Codex bağlayın — asla token satmıyoruz."
         }
       ],
       "examples": {
@@ -1039,8 +1039,8 @@
         },
         "models": {
           "label": "Modeller ve MCP",
-          "title": "Kendi modelinizi getirin — veya localhost MCP üzerinden Claude Code ve Codex bağlayın",
-          "scenario": "Mevcut sağlayıcı anahtarlarınızı kullanın, Ollama üzerinden yerel açık ağırlıklı modeller çalıştırın ya da harici kodlama ajanlarının birebir aynı çalışma alanı onaylarıyla panellerinizi kullanabilmesi için Asura'nın isteğe bağlı localhost MCP sunucusunu açın.",
+          "title": "Kendi yapay zekanızı getirin — token komisyonu yok, veya MCP üzerinden Claude Code ve Codex bağlayın",
+          "scenario": "Asura sizi asla bizden token almaya zorlamaz. Mevcut sağlayıcı anahtarlarınızı veya aboneliklerinizi bağlayın, Ollama üzerinden yerel açık ağırlıklı modeller çalıştırın ya da harici kodlama ajanlarının birebir aynı çalışma alanı onaylarıyla panellerinizi kullanabilmesi için Asura'nın isteğe bağlı localhost MCP sunucusunu açın.",
           "points": [
             "Desteklenen sağlayıcılar: {providers}.",
             "localhost MCP sunucusu varsayılan olarak kapalıdır; etkinleştirildiğinde harici ajanlar Asura'nın izinlerini, onaylarını ve denetim günlüğünü devralır.",
@@ -1051,8 +1051,8 @@
       },
       "faqs": [
         {
-          "q": "Asura verilerimi Terion Labs sunucularına gönderir mi?",
-          "a": "Hayır. Asura'nın barındırılan bir yapay zeka proxy'si ve telemetrisi yoktur. Mesajlar ve paylaşılan bağlam yalnızca bilgisayarınızdan seçtiğiniz model sağlayıcısına gider — veya Ollama kullanırken makinenizden hiç çıkmaz."
+          "q": "Asura yapay zeka tokenları satıyor mu veya verilerimi Terion Labs sunucularından yönlendiriyor mu?",
+          "a": "Hayır. Asura'da token faturalandırması, barındırılan bir yapay zeka proxy'si ve telemetri yoktur. Kendi API anahtarlarınızı, aboneliklerinizi veya yerel Ollama modellerinizi getirin — mesajlar ve paylaşılan bağlam doğrudan bilgisayarınızdan seçtiğiniz sağlayıcıya gider ya da Ollama ile makinenizden hiç çıkmaz."
         },
         {
           "q": "Ajan SSH anahtarlarımı veya veritabanı parolalarımı okuyabilir mi?",
