@@ -289,8 +289,7 @@
                     DoubleTapped="OnIconDoubleTapped"
                     ToolTip.Tip="{x:Static v:ShellText.TabIconTooltip}"
                     AutomationProperties.AccessibilityView="Raw">
-                  <!-- Fluent's visible glyph sits one DIP below Inter's optical
-                       centre even though both controls are geometrically centred. -->
+                  <!-- Centre the visible Fluent glyph within the icon slot. -->
                   <icons:SymbolIcon VerticalAlignment="Center" Symbol="{Binding IconSymbol}" FontSize="{DynamicResource ShellIconSizeXs}">
                     <icons:SymbolIcon.RenderTransform>
                       <TranslateTransform Y="-1" />
@@ -311,6 +310,11 @@
                   </FlyoutBase.AttachedFlyout>
                 </Border>
                 <Grid Grid.Column="1" Background="Transparent">
+                  <!-- Lower the title's ink to the centre of the activity ring.
+                       Keep the same baseline when renaming, without resizing the tab. -->
+                  <Grid.RenderTransform>
+                    <TranslateTransform Y="1" />
+                  </Grid.RenderTransform>
                   <TextBlock
                       Classes="RuntimeTabTitle"
                       VerticalAlignment="Center"
