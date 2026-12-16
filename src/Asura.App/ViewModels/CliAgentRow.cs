@@ -1,4 +1,5 @@
 using Asura.Application;
+using Asura.Core;
 using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
@@ -9,6 +10,7 @@ public sealed class CliAgentRow : ObservableObject
     private TerminalActivitySnapshot? _displayed;
     private string _label = string.Empty;
     private string _path = string.Empty;
+    private string _location = string.Empty;
     private string _status = string.Empty;
     private string _elapsed = string.Empty;
     private bool _current;
@@ -36,6 +38,7 @@ public sealed class CliAgentRow : ObservableObject
     public bool HasUnseen => _hasUnseen;
     public string Label => _label;
     public string Path => _path;
+    public string Location => _location;
     public string Status => _status;
     public string Elapsed => _elapsed;
     public string State => $"{Status} · {Elapsed}";
@@ -82,6 +85,9 @@ public sealed class CliAgentRow : ObservableObject
         }
     }
 
+    public string PinAction => Pinned ? ShellText.CliUnpin : ShellText.CliPin;
+    public string MuteAction => Muted ? ShellText.CliUnmute : ShellText.CliMute;
+
     public bool Pinned
     {
         get => Session.IsPinned;
@@ -89,6 +95,7 @@ public sealed class CliAgentRow : ObservableObject
         {
             Session.IsPinned = value;
             OnPropertyChanged();
+            OnPropertyChanged(nameof(PinAction));
         }
     }
 
@@ -99,17 +106,32 @@ public sealed class CliAgentRow : ObservableObject
         {
             Session.IsMuted = value;
             OnPropertyChanged();
+            OnPropertyChanged(nameof(MuteAction));
         }
     }
 
     public string Details => !Expanded ? string.Empty : string.Join(
         Environment.NewLine,
         Session.Snapshot.Records
+            .Where(item => item.Source is TerminalActivitySource.Program or TerminalActivitySource.Interactive)
             .OrderBy(item => item.Id, StringComparer.Ordinal)
-            .Select(DescribeRecord));
+            .Select(DescribeRecord)
+            .Where(value => !string.IsNullOrWhiteSpace(value)));
 
-    private static string DescribeRecord(TerminalActivityRecord record)
+    private string DescribeRecord(TerminalActivityRecord record)
     {
+        // The summary already carries the root state and progress. Keep
+        // additional messages and each child task's identity and state.
+        if (record == _primary && record.Id.Length == 0)
+        {
+            return string.Join(" · ", new[] { record.Title, record.Message }
+                .Where(value => !string.IsNullOrWhiteSpace(value)
+                    && !string.Equals(value, Label, StringComparison.OrdinalIgnoreCase)
+                    && !string.Equals(value, Provider, StringComparison.OrdinalIgnoreCase)
+                    && !string.Equals(value, TerminalActivityView.StateLabel(record), StringComparison.OrdinalIgnoreCase))
+                .Distinct(StringComparer.Ordinal));
+        }
+
         var indent = record.Id.Length == 0 ? string.Empty : new string(' ', 2 + (record.Id.Count(c => c == '/') * 2));
         return indent + string.Join(" · ", new[]
         {
@@ -162,19 +184,26 @@ public sealed class CliAgentRow : ObservableObject
         // the provider's display name. Preserve explicit names and task titles.
         var title = Panel.Title;
         if (string.Equals(title, ShellText.MainTerminalTitle, StringComparison.Ordinal)
-            || string.Equals(KnownProvider(title), provider, StringComparison.Ordinal))
+            || string.Equals(KnownProvider(title), provider, StringComparison.Ordinal)
+            || (Panel.Connection.Endpoint is ConnectionEndpoint.Local
+                && string.Equals(title, Panel.Connection.Name, StringComparison.Ordinal)))
         {
             title = provider;
         }
 
-        SetProperty(ref _label, string.IsNullOrWhiteSpace(Name) ? title : Name.Trim(), nameof(Label));
+        var renamed = SetProperty(ref _label, string.IsNullOrWhiteSpace(Name) ? title : Name.Trim(), nameof(Label));
         SetProperty(ref _path, string.Equals(tab, Panel.Title, StringComparison.Ordinal)
             ? $"{workspace} › {tab}"
             : $"{workspace} › {tab} › {Panel.Title}", nameof(Path));
-        SetProperty(ref _activity, Panel.LiveActivity, nameof(Activity));
+        var location = string.Equals(tab, Label, StringComparison.OrdinalIgnoreCase)
+            ? workspace
+            : $"{workspace} › {tab}";
+        SetProperty(ref _location, string.Equals(Label, provider, StringComparison.OrdinalIgnoreCase)
+            ? location
+            : $"{provider} · {location}", nameof(Location));
         var snapshot = Session.Snapshot;
         var unseen = snapshot.Records.Any(Session.HasUnseen);
-        if (!ReferenceEquals(snapshot, _displayed) || unseen != HasUnseen)
+        if (renamed || !ReferenceEquals(snapshot, _displayed) || unseen != HasUnseen)
         {
             _displayed = snapshot;
             SetProperty(ref _hasUnseen, unseen, nameof(HasUnseen));
@@ -194,6 +223,15 @@ public sealed class CliAgentRow : ObservableObject
             OnPropertyChanged(nameof(Details));
         }
 
+        // A result stays identifiable in the list after it has been seen.
+        // Its panel, tab and workspace still clear their attention marks.
+        var activity = (Panel.LiveActivity.HasMark, _primary?.State) switch
+        {
+            (false, TerminalActivityState.Done) => new ActivitySummary(Completed: 1),
+            (false, TerminalActivityState.Error) => new ActivitySummary(Failed: 1),
+            _ => Panel.LiveActivity,
+        };
+        SetProperty(ref _activity, activity, nameof(Activity));
         var status = _primary is null ? ShellText.CliUnavailable : TerminalActivityView.StateLabel(_primary);
         var percent = _primary?.Progress is { } progress ? $" · {PercentText.Format(progress)}" : string.Empty;
         var changed = SetProperty(ref _status, status + percent, nameof(Status));

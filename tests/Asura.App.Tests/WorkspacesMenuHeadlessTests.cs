@@ -3,6 +3,7 @@ using Asura.App.ViewModels;
 using Asura.App.Views;
 using Asura.Application;
 using Asura.Application.ApplicationUpdates;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Automation;
 using Avalonia.Controls;
@@ -29,6 +30,85 @@ namespace Asura.App.Tests;
 [Collection(AvaloniaUiCollection.Name)]
 public sealed class WorkspacesMenuHeadlessTests
 {
+    [Fact]
+    public Task Completed_agent_shows_one_result_and_edits_its_name_in_place() => RunAsync(async () =>
+    {
+        using var model = await MainWindowRuntimeGraphIntegrationTests.CreateViewModelWithOpenWorkspaceAsync();
+        var agent = Assert.Single(model.RuntimeWorkspace!.Tabs[0].Panels.OfType<TerminalRuntimePanelViewModel>());
+        await agent.Initialization;
+        agent.TerminalActivity.Apply(new(1, [
+            new("", TerminalActivityState.Done, TerminalActivitySource.Program, 1,
+                DateTimeOffset.UtcNow, App: "codex"),
+        ], IsInitial: true));
+        model.ShowCliAgents = true;
+        model.RefreshActivity();
+        model.RefreshCliAgents();
+        var row = Assert.Single(model.CliAgents);
+        row.Expanded = true;
+        Assert.Empty(row.Details);
+        Assert.False(row.HasUnseen);
+        Assert.Equal(1, row.Activity.Completed);
+        Assert.Equal(0, agent.LiveActivity.Completed);
+
+        var (view, window, _) = Show(model);
+        try
+        {
+            await Settle(window);
+            var editor = Assert.Single(view.GetVisualDescendants().OfType<TextBox>(),
+                box => box.Name == "RenameEditor" && box.DataContext == row);
+            Assert.False(editor.IsVisible);
+            var buttons = view.GetVisualDescendants().OfType<Button>().Where(button => button.DataContext == row).ToList();
+            var rename = Assert.Single(buttons, button => button.Tag == editor);
+            await Click(rename);
+            Assert.True(editor.IsFocused);
+            Assert.Equal(row.Label, editor.Text);
+            editor.Text = "Discard";
+            window.KeyPress(Key.Escape, RawInputModifiers.None, PhysicalKey.Escape, null);
+            window.KeyRelease(Key.Escape, RawInputModifiers.None, PhysicalKey.Escape, null);
+            await Settle(window);
+            Assert.False(editor.IsVisible);
+            Assert.Null(row.Name);
+            Assert.True(rename.IsFocused);
+
+            await Click(rename);
+            editor.Text = "  Review  ";
+            window.KeyPress(Key.Enter, RawInputModifiers.None, PhysicalKey.Enter, "\r");
+            window.KeyRelease(Key.Enter, RawInputModifiers.None, PhysicalKey.Enter, "\r");
+            await Settle(window);
+            Assert.False(editor.IsVisible);
+            Assert.Equal("Review", row.Label);
+            Assert.Contains(row.Provider, row.Location, StringComparison.Ordinal);
+
+            var pin = Assert.Single(buttons, button => Equals(ToolTip.GetTip(button), ShellText.CliPin));
+            await Click(pin);
+            Assert.True(row.Pinned);
+            Assert.Equal(ShellText.CliUnpin, ToolTip.GetTip(pin));
+            var mute = Assert.Single(buttons, button => Equals(ToolTip.GetTip(button), ShellText.CliMute));
+            await Click(mute);
+            Assert.True(row.Muted);
+            Assert.Equal(ShellText.CliUnmute, ToolTip.GetTip(mute));
+
+            var more = Assert.Single(buttons, button => button.Flyout is DynamicMenuFlyout);
+            await Click(more);
+            var flyout = Assert.IsType<DynamicMenuFlyout>(more.Flyout);
+            Assert.True(flyout.IsOpen);
+            var actions = flyout.ItemsSource!.OfType<MenuItem>().ToArray();
+            Assert.Contains(actions, item => Equals(item.Header, CommonText.Close) && item.Bounds.Width > 0);
+            Assert.DoesNotContain(actions, item => Equals(item.Header, ShellText.CliSeen)
+                || Equals(item.Header, ShellText.TabMenuMoveToWorkspace));
+            flyout.Hide();
+
+            async Task Click(Button button)
+            {
+                var point = Center(button, window);
+                window.MouseDown(point, MouseButton.Left);
+                window.MouseUp(point, MouseButton.Left);
+                await Settle(window);
+            }
+        }
+        finally { window.Close(); }
+    });
+
     [Fact]
     public Task Clicking_the_Workspaces_button_opens_a_menu_of_workspaces_and_a_click_opens_one() => RunAsync(async () =>
     {

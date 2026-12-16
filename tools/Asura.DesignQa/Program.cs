@@ -536,6 +536,11 @@ internal sealed class QaApplication : Avalonia.Application
             ClickFirst: WorkspacesText.ViewOpenTransfers,
             PrepareCapture: CloseTransferManagerAfterRoute),
         new("workspace-cli-agents", ShowCliAgents),
+        new("workspace-cli-completed", vm =>
+        {
+            ShowCliAgents(vm, completed: true);
+            ApplyTabPlacement(vm, TabStripPlacement.Top);
+        }),
         new("workspace-cli-stacked", vm => ShowCliList(vm, TabStripPlacement.Left)),
         new("workspace-cli-stacked-right", vm => ShowCliList(vm, TabStripPlacement.Right)),
         new("workspace-cli-list", vm => ShowCliList(vm, TabStripPlacement.Top)),
@@ -1719,7 +1724,9 @@ internal sealed class QaApplication : Avalonia.Application
 
     // Two real terminal view models, both offscreen. The fixture presents
     // activity records without opening a PTY or invoking either CLI.
-    private static void ShowCliAgents(MainWindowViewModel viewModel)
+    private static void ShowCliAgents(MainWindowViewModel viewModel) => ShowCliAgents(viewModel, completed: false);
+
+    private static void ShowCliAgents(MainWindowViewModel viewModel, bool completed)
     {
         viewModel.ShowWorkspace();
         var workspace = viewModel.RuntimeWorkspace
@@ -1727,7 +1734,11 @@ internal sealed class QaApplication : Avalonia.Application
         var build = workspace.Tabs[0].Panels[0];
         var before = build.LiveActivity;
         build.LiveActivity = new ActivitySummary(Running: 1, Progress: 64);
-        var waiting = AddAgent("review", "Review migration",
+        var waiting = completed ? AddAgent("done", BuiltInConnections.Local.Name,
+        [
+            new("", TerminalActivityState.Done, TerminalActivitySource.Program,
+                1, QaData.Now.AddMinutes(-1), App: "codex"),
+        ]) : AddAgent("review", "Review migration",
         [
             new("", TerminalActivityState.Working, TerminalActivitySource.Program,
                 1, QaData.Now.AddMinutes(-4), 75, "codex", "Review"),

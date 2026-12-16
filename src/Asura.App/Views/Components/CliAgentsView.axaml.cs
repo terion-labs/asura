@@ -3,6 +3,7 @@ using Asura.App.ViewModels;
 using Asura.Core;
 using Asura.Core.Vocabulary;
 using Avalonia.Controls;
+using Avalonia.Input;
 using Avalonia.Interactivity;
 using Avalonia.Threading;
 
@@ -135,28 +136,118 @@ public sealed partial class CliAgentsView : UserControl
         }
     }
 
-    private void OnSeen(object? sender, RoutedEventArgs args)
+    private void OnRename(object? sender, RoutedEventArgs args)
     {
-        if (sender is Control { DataContext: CliAgentRow row } && Model?.IsCurrentAgent(row) == true)
+        if (sender is Button { Tag: TextBox editor, DataContext: CliAgentRow row })
         {
-            row.MarkSeen();
-            Model.RefreshActivity();
+            editor.Text = row.Label;
+            editor.IsVisible = true;
+            editor.Focus();
+            editor.SelectAll();
+        }
+    }
+
+    private void OnRenameKeyDown(object? sender, KeyEventArgs args)
+    {
+        if (sender is TextBox editor && args.Key is Key.Escape or Key.Enter)
+        {
+            args.Handled = true;
+            FinishRename(editor, args.Key == Key.Enter);
+            (editor.Tag as Button)?.Focus();
+        }
+    }
+
+    private void OnRenameLostFocus(object? sender, RoutedEventArgs args)
+    {
+        if (sender is TextBox editor)
+        {
+            FinishRename(editor, save: true);
+        }
+    }
+
+    private void FinishRename(TextBox editor, bool save)
+    {
+        if (!editor.IsVisible)
+        {
+            return;
+        }
+
+        editor.IsVisible = false;
+        if (save && editor.DataContext is CliAgentRow row && Model?.IsCurrentAgent(row) == true
+            && !string.Equals(editor.Text?.Trim(), row.Label, StringComparison.Ordinal))
+        {
+            row.Name = editor.Text?.Trim();
             Model.RefreshCliAgents();
         }
     }
 
-    private async void OnFocus(object? sender, RoutedEventArgs args) => await ActAsync(sender, ActionKind.Focus);
-
-    private async void OnInterrupt(object? sender, RoutedEventArgs args) => await ActAsync(sender, ActionKind.Interrupt);
-
-    private async void OnClose(object? sender, RoutedEventArgs args) => await ActAsync(sender, ActionKind.Close);
-
-    private async void OnMove(object? sender, SelectionChangedEventArgs args)
+    private void OnSessionMenuOpening(object? sender, EventArgs args)
     {
-        if (sender is ComboBox { SelectedItem: RuntimeWorkspaceViewModel destination } selector)
+        if (sender is not DynamicMenuFlyout { Target.DataContext: CliAgentRow row } menu
+            || Model is not { } model || !model.IsCurrentAgent(row))
         {
-            selector.SelectedIndex = -1;
-            await ActAsync(sender, ActionKind.Move, destination);
+            return;
+        }
+
+        var items = new List<Control>();
+        if (row.HasUnseen)
+        {
+            var seen = new MenuItem { Header = ShellText.CliSeen };
+            seen.Click += (_, _) =>
+            {
+                if (model.IsCurrentAgent(row))
+                {
+                    row.MarkSeen();
+                    model.RefreshActivity();
+                    model.RefreshCliAgents();
+                }
+            };
+            items.Add(seen);
+        }
+
+        var source = model.OpenWorkspaces.FirstOrDefault(workspace =>
+            workspace.Tabs.Any(tab => tab.Panels.Contains(row.Panel)));
+        if (source is not null && (source.Tabs.Count > 1
+            || source.Tabs.Any(tab => tab.Panels.Count > 1 && tab.Panels.Contains(row.Panel))))
+        {
+            var move = new MenuItem { Header = ShellText.TabMenuMoveToWorkspace };
+            foreach (var destination in model.OpenWorkspaces.Where(workspace =>
+                workspace != source && MainWindowViewModel.SharesExecutionScope(source, workspace)))
+            {
+                var option = new MenuItem { Header = destination.Name };
+                option.Click += async (_, _) => await ActAsync(row, ActionKind.Move, destination);
+                move.Items.Add(option);
+            }
+
+            if (move.Items.Count > 0)
+            {
+                items.Add(move);
+            }
+        }
+
+        if (row.Panel.HasObservedActiveSession && row.Panel.SessionRequest is { Launch.MultiplexerSession: null })
+        {
+            var interrupt = new MenuItem { Header = WorkspacesText.CommandSendInterrupt };
+            interrupt.Click += async (_, _) => await ActAsync(row, ActionKind.Interrupt);
+            items.Add(interrupt);
+        }
+
+        if (items.Count > 0)
+        {
+            items.Add(new Separator());
+        }
+
+        var close = new MenuItem { Header = CommonText.Close };
+        close.Click += async (_, _) => await ActAsync(row, ActionKind.Close);
+        items.Add(close);
+        menu.ReplaceItems(items);
+    }
+
+    private async void OnFocus(object? sender, RoutedEventArgs args)
+    {
+        if (sender is Control { DataContext: CliAgentRow row })
+        {
+            await ActAsync(row, ActionKind.Focus);
         }
     }
 
@@ -168,9 +259,9 @@ public sealed partial class CliAgentsView : UserControl
         Close,
     }
 
-    private async Task ActAsync(object? sender, ActionKind action, RuntimeWorkspaceViewModel? destination = null)
+    private async Task ActAsync(CliAgentRow row, ActionKind action, RuntimeWorkspaceViewModel? destination = null)
     {
-        if (sender is not Control { DataContext: CliAgentRow row } || Model is not { } model
+        if (Model is not { } model
             || TopLevel.GetTopLevel(this) is not MainWindow window)
         {
             return;

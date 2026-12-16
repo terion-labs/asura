@@ -29,7 +29,8 @@ With vertical tabs, CLI Agents sits below the tabs on the same side of the windo
 The list covers all open workspaces in this window. Each row shows the session name, status and time in the current state. Expand it to see the provider, workspace path, progress, requests, messages and nested tasks.
 
 - Search by name, path or provider. Group by workspace or priority and filter for input requests, running work, unseen results or idle sessions.
-- Pin a row, rename it, mute its status alerts or choose **Mark as seen**. These choices belong to the live session and follow it when moved. They are not saved across restarts.
+- Expand a row to pin it, mute alerts or rename it. Press Enter to save a name or Escape to cancel. Clear the name to restore the default. These choices follow the live session when moved and reset on restart.
+- Open **…** for **Mark as Seen**, workspace moves, interrupt and close. The menu shows actions available for that session.
 - Select a row to open its workspace and tab, restore the panel if collapsed and focus the terminal. Answer the request there. Child task names cannot route input.
 - Run **Next Agent Needing Input** to cycle through waiting terminals, starting with the oldest request. The default macOS keymap uses **Control+Command+I**. The prefix keymap uses **Control+B**, then **I**. The command works with the list closed.
 

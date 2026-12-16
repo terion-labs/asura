@@ -157,6 +157,9 @@ public static partial class ShellText
     /// <summary>Check the executable and arguments.</summary>
     public static string CliInvalid => Catalog.Get(nameof(CliInvalid));
 
+    /// <summary>Mute alerts</summary>
+    public static string CliMute => Catalog.Get(nameof(CliMute));
+
     /// <summary>Muted</summary>
     public static string CliMuted => Catalog.Get(nameof(CliMuted));
 
@@ -166,14 +169,23 @@ public static partial class ShellText
     /// <summary>Next Agent Needing Input</summary>
     public static string CliNextInput => Catalog.Get(nameof(CliNextInput));
 
+    /// <summary>Pin</summary>
+    public static string CliPin => Catalog.Get(nameof(CliPin));
+
     /// <summary>Pinned</summary>
     public static string CliPinned => Catalog.Get(nameof(CliPinned));
 
-    /// <summary>Mark as seen</summary>
+    /// <summary>Mark as Seen</summary>
     public static string CliSeen => Catalog.Get(nameof(CliSeen));
 
     /// <summary>Status unavailable</summary>
     public static string CliUnavailable => Catalog.Get(nameof(CliUnavailable));
+
+    /// <summary>Unmute alerts</summary>
+    public static string CliUnmute => Catalog.Get(nameof(CliUnmute));
+
+    /// <summary>Unpin</summary>
+    public static string CliUnpin => Catalog.Get(nameof(CliUnpin));
 
     /// <summary>Unseen results</summary>
     public static string CliUnseen => Catalog.Get(nameof(CliUnseen));

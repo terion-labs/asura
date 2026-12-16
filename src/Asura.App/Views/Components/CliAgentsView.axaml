@@ -7,7 +7,6 @@
     xmlns:vm="using:Asura.App.ViewModels"
     xmlns:controls="using:Asura.App.Controls"
     xmlns:icons="using:FluentIcons.Avalonia"
-    xmlns:components="using:Asura.App.Views.Components"
     HorizontalContentAlignment="Stretch" VerticalContentAlignment="Stretch">
   <UserControl.Styles>
     <Style Selector="Grid#CliAgentsHeader.standalone">
@@ -33,6 +32,25 @@
     <Style Selector="ToggleButton.TreeDisclosure:pointerover /template/ Border">
       <Setter Property="Background" Value="{DynamicResource ShellControlHoverBrush}" />
       <Setter Property="CornerRadius" Value="{DynamicResource ShellInnerCornerRadius}" />
+    </Style>
+    <Style Selector="ToggleButton.SessionAction">
+      <Setter Property="Width" Value="{controls:TextScaled 28}" />
+      <Setter Property="Height" Value="{controls:TextScaled 28}" />
+      <Setter Property="MinHeight" Value="0" />
+      <Setter Property="Padding" Value="0" />
+      <Setter Property="BorderThickness" Value="0" />
+      <Setter Property="CornerRadius" Value="{DynamicResource ShellInnerCornerRadius}" />
+      <Setter Property="Background" Value="Transparent" />
+      <Setter Property="Foreground" Value="{DynamicResource ShellMutedBrush}" />
+      <Setter Property="HorizontalContentAlignment" Value="Center" />
+      <Setter Property="VerticalContentAlignment" Value="Center" />
+    </Style>
+    <Style Selector="ToggleButton.SessionAction:pointerover /template/ ContentPresenter">
+      <Setter Property="Background" Value="{DynamicResource ShellControlHoverBrush}" />
+    </Style>
+    <Style Selector="ToggleButton.SessionAction:checked /template/ ContentPresenter">
+      <Setter Property="Background" Value="{DynamicResource ShellAccentSoftBrush}" />
+      <Setter Property="Foreground" Value="{DynamicResource ShellAccentTextBrush}" />
     </Style>
     <Style Selector="Button.filtered">
       <Setter Property="Background" Value="{DynamicResource ShellAccentSoftBrush}" />
@@ -127,7 +145,7 @@
                       <Grid ColumnDefinitions="*,Auto" Margin="{controls:Inset Right=Xs}">
                         <Button Classes="AgentTarget" Padding="{controls:Inset Left=Sm, Vertical=Sm, Right=Xs}"
                             HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch"
-                            Click="OnFocus" ToolTip.Tip="{Binding Path}" AutomationProperties.Name="{Binding Path}"
+                            Click="OnFocus" ToolTip.Tip="{Binding Path}" AutomationProperties.Name="{Binding Label}" AutomationProperties.HelpText="{Binding Path}"
                             AutomationProperties.ItemStatus="{Binding State}">
                           <Grid ColumnDefinitions="Auto,*" ColumnSpacing="{DynamicResource ShellSpaceSm}">
                             <Border Classes="ProviderMark" Classes.codex="{Binding IsCodex}" Classes.claude="{Binding IsClaude}"
@@ -165,37 +183,58 @@
                             Height="{controls:TextScaled 28}" VerticalAlignment="Center" IsChecked="{Binding Expanded, Mode=TwoWay}"
                             AutomationProperties.Name="{x:Static v:CommonText.Details}" ToolTip.Tip="{x:Static v:CommonText.Details}" />
                       </Grid>
-                      <Border IsVisible="{Binding Expanded}" BorderBrush="{DynamicResource ShellBorderBrush}"
-                          BorderThickness="0,1,0,0" Margin="{controls:Inset Horizontal=Sm}" Padding="{controls:Inset Vertical=Sm}">
-                        <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
-                          <TextBlock Text="{Binding Provider}" FontWeight="SemiBold" FontSize="{DynamicResource ShellFontSize12}" />
-                          <TextBlock Text="{Binding Path}" TextWrapping="Wrap" Classes="Muted" FontSize="{DynamicResource ShellFontSize12}" />
-                          <SelectableTextBlock Text="{Binding Details}" TextWrapping="Wrap" FontSize="{DynamicResource ShellFontSize12}"
-                              IsVisible="{Binding Details, Converter={x:Static StringConverters.IsNotNullOrEmpty}}" />
-                          <TextBox Text="{Binding Name, Mode=TwoWay}" MaxLength="80"
-                              PlaceholderText="{x:Static v:CommonText.Rename}" AutomationProperties.Name="{x:Static v:CommonText.Rename}" />
-                          <WrapPanel ItemSpacing="{DynamicResource ShellSpaceSm}" LineSpacing="{DynamicResource ShellSpaceXs}">
-                            <CheckBox IsChecked="{Binding Pinned, Mode=TwoWay}"><TextBlock Text="{x:Static v:ShellText.CliPinned}" TextWrapping="Wrap" /></CheckBox>
-                            <CheckBox IsChecked="{Binding Muted, Mode=TwoWay}"><TextBlock Text="{x:Static v:ShellText.CliMuted}" TextWrapping="Wrap" /></CheckBox>
-                          </WrapPanel>
-                          <Button IsVisible="{Binding HasUnseen}" Click="OnSeen">
-                            <TextBlock Text="{x:Static v:ShellText.CliSeen}" TextWrapping="Wrap" />
-                          </Button>
-                          <TextBlock Classes="Muted" FontSize="{DynamicResource ShellFontSize12}" TextWrapping="Wrap"
-                              Text="{x:Static v:ShellText.TabMenuMoveToWorkspace}" />
-                          <ComboBox HorizontalAlignment="Stretch" ItemsSource="{Binding $parent[components:CliAgentsView].DataContext.OpenWorkspaces}"
-                              PlaceholderText="{x:Static v:CommonText.Workspace}" SelectionChanged="OnMove"
-                              AutomationProperties.Name="{x:Static v:ShellText.TabMenuMoveToWorkspace}">
-                            <ComboBox.ItemTemplate>
-                              <DataTemplate x:DataType="vm:RuntimeWorkspaceViewModel"><TextBlock Text="{Binding Name}" TextTrimming="CharacterEllipsis" /></DataTemplate>
-                            </ComboBox.ItemTemplate>
-                          </ComboBox>
-                          <WrapPanel ItemSpacing="{DynamicResource ShellSpaceSm}" LineSpacing="{DynamicResource ShellSpaceXs}">
-                            <Button Classes="Dense" Click="OnInterrupt"><TextBlock Text="{x:Static v:WorkspacesText.CommandSendInterrupt}" TextWrapping="Wrap" /></Button>
-                            <Button Classes="TextButton Dense" Click="OnClose" Content="{x:Static v:CommonText.Close}" />
-                          </WrapPanel>
-                        </StackPanel>
-                      </Border>
+                      <StackPanel IsVisible="{Binding Expanded}" Margin="{controls:Inset Horizontal=Sm, Bottom=Xs}" Spacing="{DynamicResource ShellSpaceSm}">
+                        <Grid ColumnDefinitions="Auto,*" ColumnSpacing="{DynamicResource ShellSpaceSm}" Margin="{controls:Inset Horizontal=Xs}">
+                          <icons:SymbolIcon Symbol="Window" FontSize="{DynamicResource ShellIconSizeSm}"
+                              Foreground="{DynamicResource ShellMutedBrush}" VerticalAlignment="Center" />
+                          <TextBlock Grid.Column="1" Text="{Binding Location}" Classes="Muted" FontSize="{DynamicResource ShellFontSize12}"
+                              TextTrimming="CharacterEllipsis" ToolTip.Tip="{Binding Path}" VerticalAlignment="Center" />
+                        </Grid>
+                        <Border BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="2,0,0,0"
+                            Margin="{controls:Inset Left=Sm, Right=Xs}" Padding="{controls:Inset Left=Sm}"
+                            IsVisible="{Binding Details, Converter={x:Static StringConverters.IsNotNullOrEmpty}}">
+                          <SelectableTextBlock Text="{Binding Details}" FontSize="{DynamicResource ShellFontSize12}"
+                              TextWrapping="Wrap" />
+                        </Border>
+                        <Border BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="0,1,0,0"
+                            Padding="{controls:Inset Top=Xs}">
+                          <Panel>
+                            <Grid ColumnDefinitions="*,Auto,Auto,Auto" ColumnSpacing="{DynamicResource ShellSpaceXs}"
+                                IsVisible="{Binding !#RenameEditor.IsVisible}">
+                              <Button x:Name="RenameButton" Classes="TextButton Dense" HorizontalAlignment="Left" Click="OnRename"
+                                  Tag="{Binding #RenameEditor}" AutomationProperties.Name="{x:Static v:CommonText.Rename}"
+                                  Padding="{controls:Inset Horizontal=Xs}">
+                                <Grid ColumnDefinitions="Auto,*" ColumnSpacing="{DynamicResource ShellSpaceXs}">
+                                  <icons:SymbolIcon Symbol="Edit" FontSize="{DynamicResource ShellIconSizeSm}" VerticalAlignment="Center" />
+                                  <TextBlock Grid.Column="1" Text="{x:Static v:CommonText.Rename}" TextWrapping="Wrap"
+                                      FontSize="{DynamicResource ShellFontSize12}" VerticalAlignment="Center" />
+                                </Grid>
+                              </Button>
+                              <ToggleButton Grid.Column="1" Classes="SessionAction" IsChecked="{Binding Pinned, Mode=TwoWay}"
+                                  AutomationProperties.Name="{x:Static v:ShellText.CliPinned}" ToolTip.Tip="{Binding PinAction}">
+                                <icons:SymbolIcon Symbol="Pin" FontSize="{DynamicResource ShellIconSizeMd}" />
+                              </ToggleButton>
+                              <ToggleButton Grid.Column="2" Classes="SessionAction" IsChecked="{Binding Muted, Mode=TwoWay}"
+                                  AutomationProperties.Name="{x:Static v:ShellText.CliMuted}" ToolTip.Tip="{Binding MuteAction}">
+                                <Panel>
+                                  <icons:SymbolIcon Symbol="Alert" IsVisible="{Binding !Muted}" FontSize="{DynamicResource ShellIconSizeMd}" />
+                                  <icons:SymbolIcon Symbol="AlertOff" IsVisible="{Binding Muted}" FontSize="{DynamicResource ShellIconSizeMd}" />
+                                </Panel>
+                              </ToggleButton>
+                              <Button Grid.Column="3" Classes="IconButton" AutomationProperties.Name="{x:Static v:ShellText.PanelMoreActions}"
+                                  ToolTip.Tip="{x:Static v:ShellText.PanelMoreActions}">
+                                <icons:SymbolIcon Symbol="MoreHorizontal" />
+                                <Button.Flyout>
+                                  <controls:DynamicMenuFlyout Placement="BottomEdgeAlignedRight" Opening="OnSessionMenuOpening" />
+                                </Button.Flyout>
+                              </Button>
+                            </Grid>
+                            <TextBox x:Name="RenameEditor" Tag="{Binding #RenameButton}" MaxLength="80" IsVisible="False"
+                                PlaceholderText="{Binding Label}" AutomationProperties.Name="{x:Static v:CommonText.Rename}"
+                                KeyDown="OnRenameKeyDown" LostFocus="OnRenameLostFocus" />
+                          </Panel>
+                        </Border>
+                      </StackPanel>
                     </StackPanel>
                   </Border>
                 </StackPanel>
