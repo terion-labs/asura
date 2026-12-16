@@ -2,6 +2,7 @@ using Asura.App.Controls;
 using Asura.App.ViewModels;
 using Asura.App.Views.Components;
 using Asura.Core;
+using Avalonia;
 using Avalonia.Automation;
 using Avalonia.Controls;
 using Avalonia.Headless;
@@ -20,6 +21,56 @@ namespace Asura.App.Tests;
 [Collection(AvaloniaUiCollection.Name)]
 public sealed class LauncherLabelsHeadlessTests
 {
+    [Fact]
+    public async Task Launcher_keeps_workspace_badges_inside_both_ends_of_the_scroll_viewport()
+    {
+        await RunAsync(window =>
+        {
+            using var model = WorkspaceOrderHeadlessTests.CreateModel(out _);
+            foreach (var workspace in model.Workspaces)
+            {
+                workspace.LiveActivity = new ActivitySummary(Running: 1);
+                workspace.HasAttention = true;
+            }
+
+            window.Resources["ShellTileSizeMd"] = 32d;
+            window.Resources["ShellSpaceXs"] = 4d;
+            window.Resources["ShellSpaceSm"] = 8d;
+            var launcher = Show(window, new LauncherView { DataContext = model });
+            var tiles = launcher.GetVisualDescendants().OfType<WorkspaceRailTile>().ToArray();
+            var scroller = tiles[0].GetVisualAncestors().OfType<ScrollViewer>().First();
+            scroller.Width = 80;
+            window.UpdateLayout();
+            Assert.True(scroller.ScrollBarMaximum.X > 0);
+            CheckBadges(tiles[0]);
+            scroller.Offset = scroller.ScrollBarMaximum;
+            window.UpdateLayout();
+            CheckBadges(tiles[^1]);
+
+            void CheckBadges(WorkspaceRailTile tile)
+            {
+                var activity = Assert.Single(tile.GetVisualDescendants().OfType<ActivityIndicator>());
+                var mask = Assert.IsType<Border>(activity.GetVisualParent());
+                var signal = Assert.Single(tile.GetVisualDescendants().OfType<SignalDot>());
+                foreach (var badge in new Control[] { mask, signal })
+                {
+                    Assert.True(badge.IsEffectivelyVisible);
+                    var containers = badge.GetVisualAncestors()
+                        .TakeWhile(parent => parent != scroller)
+                        .Where(parent => parent.ClipToBounds)
+                        .Append(scroller);
+                    foreach (var parent in containers)
+                    {
+                        var origin = Assert.NotNull(badge.TranslatePoint(default, parent));
+                        var bounds = new Rect(origin, badge.Bounds.Size);
+                        Assert.True(new Rect(parent.Bounds.Size).Contains(bounds),
+                            $"{parent.GetType().Name} {parent.Bounds.Size} clips {badge.GetType().Name} {bounds}");
+                    }
+                }
+            }
+        });
+    }
+
     [Fact]
     public async Task Launcher_labels_name_connection_actions_with_an_ellipsis()
     {

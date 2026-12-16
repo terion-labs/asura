@@ -134,13 +134,16 @@
         <TextBlock VerticalAlignment="Center" Classes="Headline" Text="{x:Static v:ShellText.LauncherWorkspacesHeading}" />
         <components:CountPill Value="{Binding Workspaces.Count}" />
       </StackPanel>
+      <!-- Both corner badges extend Xs beyond the tile. Expand the viewport
+           into the surrounding gap and keep the tiles on their original line. -->
       <ScrollViewer
           Grid.Column="1"
+          Margin="{controls:Inset All=Xs, Scale=-1}"
           HorizontalScrollBarVisibility="Auto"
           VerticalScrollBarVisibility="Disabled"
           IsVisible="{Binding HasWorkspaces}"
           AutomationProperties.Name="{x:Static v:ShellText.LauncherSavedWorkspacesName}">
-        <ItemsControl ItemsSource="{Binding Workspaces}">
+        <ItemsControl ClipToBounds="False" Margin="{controls:Inset Xs}" ItemsSource="{Binding Workspaces}">
           <ItemsControl.ItemsPanel><ItemsPanelTemplate><StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}" /></ItemsPanelTemplate></ItemsControl.ItemsPanel>
           <ItemsControl.ItemTemplate>
             <DataTemplate>

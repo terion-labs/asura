@@ -2714,33 +2714,15 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
         // The same chooser the placeholder panel embeds, at a split-panel width,
         // so the adaptive tile grid is reviewable at the size that used to crush
         // its labels to one letter.
-        ("chooser-narrow", () => new Window
+        ("chooser-narrow", () => ChooserWindow(CreateViewModel(), 820), null),
+        ("chooser-workspaces", () =>
         {
-            Width = 480,
-            Height = 820,
-            CanResize = false,
-            ShowInTaskbar = false,
-            // Hosted as the main window hosts it for an empty tab: in a
-            // scroller, so the tiles a narrow window stands in five rows can
-            // be reached. Without one this capture cut the last row off, in
-            // English too, and reported a fault the app does not have.
-            Content = new SurfaceCard
-            {
-                Tone = SurfaceTone.Panel,
-                Padding = new Thickness(0),
-                ClipsContent = true,
-                Content = new ScrollViewer
-                {
-                    HorizontalScrollBarVisibility = Avalonia.Controls.Primitives.ScrollBarVisibility.Disabled,
-                    VerticalScrollBarVisibility = Avalonia.Controls.Primitives.ScrollBarVisibility.Auto,
-                    Content = new Asura.App.Views.Components.LauncherView
-                    {
-                        Margin = new Thickness(24),
-                        ShowCloseAction = false,
-                        DataContext = CreateViewModel(),
-                    },
-                },
-            },
+            var model = CreateViewModel();
+            // The taller capture exposes both badges at the edge of the workspace strip.
+            var first = model.Workspaces[0];
+            first.LiveActivity = new ActivitySummary(Running: 1);
+            first.HasAttention = true;
+            return ChooserWindow(model, 1440);
         }, null),
         ("dialog-connection-password", () =>
         {
@@ -3022,6 +3004,36 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
         QaData.Workspaces
             .Select(stored => stored.Value)
             .Single(workspace => string.Equals(workspace.Id.Value, "operations", StringComparison.Ordinal));
+
+    private static Window ChooserWindow(MainWindowViewModel model, int height) =>
+        new()
+        {
+            Width = 480,
+            Height = height,
+            CanResize = false,
+            ShowInTaskbar = false,
+            // Hosted as the main window hosts it for an empty tab: in a
+            // scroller, so the tiles a narrow window stands in five rows can
+            // be reached. Without one this capture cut the last row off, in
+            // English too, and reported a fault the app does not have.
+            Content = new SurfaceCard
+            {
+                Tone = SurfaceTone.Panel,
+                Padding = new Thickness(0),
+                ClipsContent = true,
+                Content = new ScrollViewer
+                {
+                    HorizontalScrollBarVisibility = Avalonia.Controls.Primitives.ScrollBarVisibility.Disabled,
+                    VerticalScrollBarVisibility = Avalonia.Controls.Primitives.ScrollBarVisibility.Auto,
+                    Content = new Asura.App.Views.Components.LauncherView
+                    {
+                        Margin = new Thickness(24),
+                        ShowCloseAction = false,
+                        DataContext = model,
+                    },
+                },
+            },
+        };
 
     private static MainWindowViewModel CreateViewModel()
     {
