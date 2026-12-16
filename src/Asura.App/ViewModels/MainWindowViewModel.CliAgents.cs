@@ -11,6 +11,7 @@ public sealed partial class MainWindowViewModel
     private DispatcherTimer? _activityClock;
     private bool _showCliAgents;
     private bool _canIncludeTerminal;
+    private bool _canFocusNextCliAgent;
     private bool _byPriority;
     private string _cliSearch = string.Empty;
     private int _cliFilter;
@@ -40,6 +41,8 @@ public sealed partial class MainWindowViewModel
     public bool HasCliFilter => CliFilter != 0 || CliByPriority;
 
     public bool CanIncludeTerminal => _canIncludeTerminal;
+
+    public bool CanFocusNextCliAgent => _canFocusNextCliAgent;
 
     public int CliFilter
     {
@@ -148,6 +151,7 @@ public sealed partial class MainWindowViewModel
     {
         if (!ShowCliAgents)
         {
+            SetProperty(ref _canFocusNextCliAgent, false, nameof(CanFocusNextCliAgent));
             CliAgents.Clear();
             return;
         }
@@ -156,7 +160,10 @@ public sealed partial class MainWindowViewModel
         SetProperty(ref _canIncludeTerminal, active is { HasObservedActiveSession: true }
             && CliAgentRow.Identify(active.TerminalActivity) is null, nameof(CanIncludeTerminal));
         var search = CliSearch.Trim();
-        var ordered = AgentSessions().Where(pair =>
+        // Next searches the whole window, including rows hidden by a filter.
+        var sessions = AgentSessions().ToArray();
+        SetProperty(ref _canFocusNextCliAgent, sessions.Any(pair => NeedsCliInput(pair.Row)), nameof(CanFocusNextCliAgent));
+        var ordered = sessions.Where(pair =>
             (pair.Row.Label.Contains(search, StringComparison.CurrentCultureIgnoreCase)
                 || pair.Row.Provider.Contains(search, StringComparison.OrdinalIgnoreCase)
                 || pair.Row.Path.Contains(search, StringComparison.CurrentCultureIgnoreCase))
@@ -271,10 +278,12 @@ public sealed partial class MainWindowViewModel
         return ActivatePanelAsync(panel.Id, _runtimeGraphLifetime.Token);
     }
 
+    private bool NeedsCliInput(CliAgentRow row) => row.Blocked && IsCurrentAgent(row);
+
     internal async Task<bool> FocusNextCliAgentAsync()
     {
         var waiting = AgentSessions().Select(pair => pair.Row)
-            .Where(row => row.Blocked && IsCurrentAgent(row))
+            .Where(NeedsCliInput)
             .OrderBy(row => row.WaitingSince)
             .ToList();
         var last = _lastRequest is not null && _lastRequest.TryGetTarget(out var previous)

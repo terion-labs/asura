@@ -31,6 +31,46 @@ namespace Asura.App.Tests;
 public sealed class WorkspacesMenuHeadlessTests
 {
     [Fact]
+    public Task Next_agent_tracks_input_requests_even_when_a_filter_hides_them() => RunAsync(async () =>
+    {
+        using var model = await MainWindowRuntimeGraphIntegrationTests.CreateViewModelWithOpenWorkspaceAsync();
+        var agent = Assert.Single(model.RuntimeWorkspace!.Tabs[0].Panels.OfType<TerminalRuntimePanelViewModel>());
+        await agent.Initialization;
+        model.ShowCliAgents = true;
+        var (view, window, _) = Show(model);
+        try
+        {
+            // The headless host does not publish the desktop's scaled icon sizes.
+            window.Resources["ShellIconSizeSm"] = 13d;
+            await Settle(window);
+            var header = Assert.Single(view.GetVisualDescendants().OfType<Grid>(), grid => grid.Name == "CliAgentsHeader");
+            var actions = header.GetVisualDescendants().OfType<Button>().ToArray();
+            var next = Assert.Single(actions, action => AutomationProperties.GetName(action) == ShellText.CliNextInput);
+            Assert.False(next.IsEnabled);
+            Assert.Equal(3, actions.Length);
+            Assert.All(actions, action =>
+            {
+                Assert.Contains("Compact", action.Classes, StringComparer.Ordinal);
+                Assert.Equal(13d, Assert.IsType<SymbolIcon>(action.Content).FontSize);
+            });
+
+            var request = new TerminalActivityRecord("", TerminalActivityState.Blocked,
+                TerminalActivitySource.Program, 1, DateTimeOffset.UtcNow, App: "codex", Kind: "question");
+            agent.TerminalActivity.Apply(new(1, [request]));
+            model.CliSearch = "hidden-by-search";
+            await Settle(window);
+            Assert.Empty(model.CliAgents);
+            Assert.True(next.IsEnabled);
+
+            agent.TerminalActivity.Apply(new(2, [request with { Revision = 2, State = TerminalActivityState.Working }]));
+            model.RefreshCliAgents();
+            await Settle(window);
+            Assert.False(next.IsEnabled);
+        }
+        finally { window.Close(); }
+    });
+
+    [Fact]
     public Task Pinning_an_agent_moves_it_to_the_top_and_back_without_leaving_the_sidebar() => RunAsync(async () =>
     {
         using var model = await MainWindowRuntimeGraphIntegrationTests.CreateViewModelWithOpenWorkspaceAsync();

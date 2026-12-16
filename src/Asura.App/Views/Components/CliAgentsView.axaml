@@ -72,17 +72,17 @@
         ColumnDefinitions="*,Auto,Auto,Auto" Margin="{controls:Inset Left=Sm}">
       <TextBlock Text="{x:Static v:ShellText.CliAgents}" FontWeight="SemiBold" FontSize="{DynamicResource ShellFontSize14}"
           TextWrapping="Wrap" VerticalAlignment="Center" />
-      <Button Grid.Column="1" Classes="IconButton" Click="OnNext"
+      <Button Grid.Column="1" Classes="IconButton Compact" Click="OnNext" IsEnabled="{Binding CanFocusNextCliAgent}"
           AutomationProperties.Name="{x:Static v:ShellText.CliNextInput}" ToolTip.Tip="{x:Static v:ShellText.CliNextInput}">
-        <icons:SymbolIcon Symbol="ArrowNext" />
+        <icons:SymbolIcon FontSize="{DynamicResource ShellIconSizeSm}" Symbol="ArrowNext" />
       </Button>
-      <Button Grid.Column="2" Classes="IconButton" Click="OnNew"
+      <Button Grid.Column="2" Classes="IconButton Compact" Click="OnNew"
           AutomationProperties.Name="{x:Static v:ShellText.CliNewAgent}" ToolTip.Tip="{x:Static v:ShellText.CliNewAgent}">
-        <icons:SymbolIcon Symbol="Add" />
+        <icons:SymbolIcon FontSize="{DynamicResource ShellIconSizeSm}" Symbol="Add" />
       </Button>
-      <Button Grid.Column="3" Classes="IconButton" Click="OnDismiss"
+      <Button Grid.Column="3" Classes="IconButton Compact" Click="OnDismiss"
           AutomationProperties.Name="{x:Static v:CommonText.Close}" ToolTip.Tip="{x:Static v:CommonText.Close}">
-        <icons:SymbolIcon Symbol="Dismiss" />
+        <icons:SymbolIcon FontSize="{DynamicResource ShellIconSizeSm}" Symbol="Dismiss" />
       </Button>
     </Grid>
     <Grid Grid.Row="1" ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceXs}" IsVisible="{Binding !#LaunchForm.IsVisible}">
