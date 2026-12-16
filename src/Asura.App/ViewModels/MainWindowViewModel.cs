@@ -507,8 +507,6 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             // up. Subsequent edits are persisted by OnDefaultAgentPolicyChanged.
             DefaultAgentPolicySettings.QueuePersistence(onlyWhenMissing: true);
         }
-
-        StartActivityClock();
     }
 
     public ISessionHostClient SessionClient { get; }
@@ -13359,7 +13357,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         QueueRemainingRecentSessionCompletions(RecentSessionOutcome.GracefullyClosed);
 
         var openWorkspaces = _openWorkspaces.ToArray();
-        _activityClock?.Stop();
+        StopActivityClock();
         Notifications.ForgetAll();
         foreach (var workspace in openWorkspaces)
         {
@@ -13549,7 +13547,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         StopTrackingRecovery(_runtimeWorkspace);
         // Every open workspace, not only the one in front: the others are just
         // as alive, and leaving them behind leaks their sessions.
-        _activityClock?.Stop();
+        StopActivityClock();
         Notifications.ForgetAll();
         foreach (var workspace in _openWorkspaces.ToArray())
         {

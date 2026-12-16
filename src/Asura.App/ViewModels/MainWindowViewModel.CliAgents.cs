@@ -75,15 +75,20 @@ public sealed partial class MainWindowViewModel
 
     internal bool IsInteractingWithCliRow { get; set; }
 
-    private void StartActivityClock()
+    // The desktop constructs the first window model before Application.Current
+    // exists. Bind the clock to the window's dispatcher when the window opens.
+    internal void StartActivityClock()
     {
-        if (Avalonia.Application.Current is not null)
+        if (_activityClock is null)
         {
             _activityClock = new DispatcherTimer { Interval = TimeSpan.FromMilliseconds(150) };
             _activityClock.Tick += OnActivityTick;
-            _activityClock.Start();
         }
+
+        _activityClock.Start();
     }
+
+    internal void StopActivityClock() => _activityClock?.Stop();
 
     private void OnActivityTick(object? sender, EventArgs args)
     {
