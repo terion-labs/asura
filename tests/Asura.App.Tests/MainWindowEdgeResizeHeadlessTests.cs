@@ -237,23 +237,28 @@ public sealed class MainWindowEdgeResizeHeadlessTests
             var model = (MainWindowViewModel)window.DataContext!;
             Place(model, TabStripPlacement.Top, WorkspacePanelPlacement.Left);
             model.ShowCliAgents = true;
+            model.RuntimeWorkspace!.Tabs.Add(new RuntimeTabViewModel(new TabInstanceId("gap-neighbor"), "Neighbor", "local"));
             Settle(window);
             var borders = window.GetVisualDescendants().OfType<Border>().Where(item => item.IsEffectivelyVisible).ToArray();
             var chrome = borders.Single(item => item.Classes.Contains("TopChrome"));
             var sidebar = borders.Single(item => item.Name == "WorkspaceSidebar");
             var heading = sidebar.GetVisualDescendants().OfType<Grid>().Single(item => item.Name == "CliAgentsHeader");
-            var tab = chrome.GetVisualDescendants().OfType<Grid>().First(item => item.Classes.Contains("RuntimeTabDropTarget"));
-            var gap = Assert.IsType<double>(window.FindResource("ShellSpaceSm"));
+            var tabs = chrome.GetVisualDescendants().OfType<Button>()
+                .Where(item => item.Classes.Contains("RuntimeTabActivator")).Take(2).ToArray();
+            Assert.Equal(2, tabs.Length);
+            var gap = Assert.IsType<double>(window.FindResource("ShellSpaceXs"));
             var panelHeaderHeight = Assert.IsType<double>(window.FindResource("ShellPanelHeaderHeight"));
 
             foreach (var height in new[] { 34d, 44d, 56d })
             {
                 chrome.MinHeight = height;
                 Settle(window);
-                var tabBottom = tab.TranslatePoint(new Point(0, tab.Bounds.Height), window)!.Value.Y;
-                var bandBottom = chrome.TranslatePoint(new Point(0, chrome.Bounds.Height), window)!.Value.Y;
+                var first = new Rect(tabs[0].TranslatePoint(default, window)!.Value, tabs[0].Bounds.Size);
+                var neighbor = tabs[1].TranslatePoint(default, window)!.Value;
                 var top = sidebar.TranslatePoint(default, window)!.Value.Y;
-                Assert.Equal(Math.Max(bandBottom, tabBottom + gap), top, 0.5);
+                Assert.Equal(gap, neighbor.X - first.Right, 0.5);
+                Assert.Equal(gap, first.Y - chrome.TranslatePoint(default, window)!.Value.Y, 0.5);
+                Assert.Equal(gap, top - first.Bottom, 0.5);
                 var headingCenter = heading.TranslatePoint(new Point(0, heading.Bounds.Height / 2), sidebar)!.Value.Y;
                 Assert.Equal(sidebar.BorderThickness.Top + panelHeaderHeight / 2, headingCenter, 0.5);
             }

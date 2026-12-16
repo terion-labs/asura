@@ -71,6 +71,20 @@
     <Style Selector="Border#WorkspaceSidebar.hasTabs components|CliAgentsView">
       <Setter Property="Grid.Row" Value="2" />
     </Style>
+    <!-- Leave the terminal outline open around the bot so the two silhouettes
+         stay distinct on every button background. -->
+    <Style Selector="Path.CliAgentsGlyph">
+      <Setter Property="Width" Value="18" />
+      <Setter Property="Height" Value="18" />
+      <Setter Property="Stroke" Value="{Binding $parent[Button].Foreground}" />
+      <Setter Property="StrokeThickness" Value="1.15" />
+      <Setter Property="StrokeLineCap" Value="Round" />
+      <Setter Property="StrokeJoin" Value="Round" />
+      <Setter Property="Data" Value="M6,14.5 H3.5 Q1,14.5 1,12 V4 Q1,1.5 3.5,1.5 H12.5 Q15,1.5 15,4 V7
+          M1,5 H15 M4,7.5 L6,9.5 L4,11.5
+          M12.5,7.5 V10 M10.5,10 H14.5 Q17,10 17,12.5 V14 Q17,16.5 14.5,16.5 H10.5 Q8,16.5 8,14 V12.5 Q8,10 10.5,10 Z
+          M11,12.8 V13.8 M14,12.8 V13.8" />
+    </Style>
     <Style Selector="Button.CliAgentsToggle.active">
       <Setter Property="Background" Value="{DynamicResource ShellAccentSoftBrush}" />
       <Setter Property="Foreground" Value="{DynamicResource ShellAccentTextBrush}" />
@@ -125,13 +139,6 @@
     </Style>
   </UserControl.Styles>
   <Grid RowDefinitions="Auto,Auto,*,Auto">
-    <!-- Reserve only the space missing below the actual tabs. The native
-         title bar keeps its own height and the window buttons stay centred. -->
-    <Border
-        Height="{Binding #RuntimeTabStrip.Bounds.Bottom}"
-        Margin="{controls:Inset Bottom=Sm}"
-        IsVisible="{Binding IsTabStripVisibleOnTop}"
-        IsHitTestVisible="False" />
     <Border
         Classes="TopChrome"
         VerticalAlignment="Top"
@@ -174,9 +181,10 @@
         </Button>
         <components:RuntimeTabStripView
             x:Name="RuntimeTabStrip"
+            Classes="top"
             Grid.Column="1"
             HorizontalAlignment="Left"
-            VerticalAlignment="Center"
+            Margin="{controls:Inset Vertical=Xs}"
             Tabs="{Binding RuntimeWorkspace.Tabs}"
             Orientation="Horizontal"
             IconPickerPlacement="BottomEdgeAlignedLeft"
@@ -351,7 +359,9 @@
               Click="OnToggleCliAgents"
               ToolTip.Tip="{Binding ToggleCliAgents, Source={x:Static vm:ShortcutTips.Current}}"
               AutomationProperties.Name="{x:Static v:ShellText.CliAgents}">
-            <icons:SymbolIcon Symbol="WindowConsole" FontSize="{DynamicResource ShellIconSizeMd}" />
+            <Viewbox Width="{controls:TextScaled 18}" Height="{controls:TextScaled 18}" IsHitTestVisible="False">
+              <Path Classes="CliAgentsGlyph" />
+            </Viewbox>
           </Button>
           <Button x:Name="TitleBarSettingsButton" Classes="IconButton" Click="OnShowSettingsClick" ToolTip.Tip="{Binding Settings, Source={x:Static vm:ShortcutTips.Current}}" AutomationProperties.Name="{x:Static v:CommonText.Settings}" IsVisible="{Binding !IsWorkspaceRailVisible}"><icons:SymbolIcon Symbol="Settings" FontSize="{DynamicResource ShellIconSizeMd}" /></Button>
           <Button Classes="IconButton" Click="OnLockShellClick" ToolTip.Tip="{x:Static v:WorkspacesText.ViewLockAsura}" AutomationProperties.Name="{x:Static v:WorkspacesText.ViewLockAsura}" IsVisible="{Binding ApplicationSecurityEditor.IsProtectionEnabled}"><icons:SymbolIcon Symbol="LockClosed" FontSize="{DynamicResource ShellIconSizeMd}" /></Button>
@@ -545,7 +555,9 @@
                 Click="OnToggleCliAgents"
                 ToolTip.Tip="{Binding ToggleCliAgents, Source={x:Static vm:ShortcutTips.Current}}"
                 AutomationProperties.Name="{x:Static v:ShellText.CliAgents}">
-              <icons:SymbolIcon Symbol="WindowConsole" FontSize="{DynamicResource ShellIconSizeMd}" />
+              <Viewbox Width="{controls:TextScaled 18}" Height="{controls:TextScaled 18}" IsHitTestVisible="False">
+                <Path Classes="CliAgentsGlyph" />
+              </Viewbox>
             </Button>
             <Button
                 x:Name="RailSettingsButton"

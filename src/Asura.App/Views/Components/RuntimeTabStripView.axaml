@@ -33,6 +33,10 @@
       <Setter Property="MinHeight" Value="{controls:TextScaled 22}" />
       <Setter Property="VerticalAlignment" Value="Center" />
     </Style>
+    <!-- Top tabs fill the title bar inside the same inset used between tabs. -->
+    <Style Selector="components|RuntimeTabStripView.top Grid.RuntimeTabDropTarget">
+      <Setter Property="VerticalAlignment" Value="Stretch" />
+    </Style>
     <!-- The trailing inset keeps the label clear of the close button, which
          sits over the chip's end: a label that ran under it could not be
          read on the one tab that always shows it. -->
