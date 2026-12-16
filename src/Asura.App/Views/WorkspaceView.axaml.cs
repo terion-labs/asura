@@ -311,6 +311,8 @@ public sealed partial class WorkspaceView : UserControl
 
     public event EventHandler<RoutedEventArgs>? SubmitAgentQuestionRequested;
 
+    public event EventHandler<RoutedEventArgs>? ToggleCliAgentsRequested;
+
     public event EventHandler<RoutedEventArgs>? ToggleAgentRequested;
 
     public event EventHandler<RoutedEventArgs>? ToggleAgentPinRequested;
@@ -503,6 +505,9 @@ public sealed partial class WorkspaceView : UserControl
 
     private void OnShowAgentSettingsClick(object? sender, RoutedEventArgs e) =>
         ShowAgentSettingsRequested?.Invoke(sender, e);
+
+    private void OnToggleCliAgents(object? sender, RoutedEventArgs e) =>
+        ToggleCliAgentsRequested?.Invoke(sender, e);
 
     private void OnShowCommandPaletteClick(object? sender, RoutedEventArgs e) =>
         ShowCommandPaletteRequested?.Invoke(sender, e);

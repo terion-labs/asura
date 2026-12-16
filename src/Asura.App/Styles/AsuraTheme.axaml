@@ -225,7 +225,7 @@
   <!-- Each ring carries its own RotateTransform, which this turns. Under
        Reduce Motion the ring stands still: still plainly not the download
        arrow, so the click still shows. -->
-  <Style Selector="Window:not(.motion-disabled) Arc.UpdateSpinner">
+  <Style Selector="Window:not(.motion-disabled) Arc.UpdateSpinner, Window:not(.motion-disabled) controls|ContextWindowDonut.LiveActivitySpin">
     <Style.Animations>
       <Animation Duration="0:0:0.9" IterationCount="INFINITE">
         <KeyFrame Cue="0%">

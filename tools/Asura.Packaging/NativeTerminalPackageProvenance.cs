@@ -159,7 +159,8 @@ internal static class NativeTerminalPackageProvenance
         RequireBoolean(build, "testsPassed", expected: true);
 
         var abi = RequireObject(receipt.RootElement, "abi");
-        if (RequireInt64(abi, "asuraExtension") != 1)
+        if (RequireInt64(abi, "asuraExtension") != 2
+            || RequireInt64(catalogComponent, "asuraExtensionAbi") != 2)
         {
             throw new InvalidDataException(
                 "The native terminal receipt has an incompatible Asura extension ABI.");

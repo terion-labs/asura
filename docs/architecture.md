@@ -287,12 +287,13 @@ calculation rather than a copied managed algorithm.
 Asura pins Ghostty commit
 `08f039fbb3dea9c6b1cdb5ff4550666598122346`. The native build applies the
 small reviewed overlay under `native/ghostty-vt/patches` to a disposable
-checkout. It adds a size-checked OSC 133 lifecycle callback, exposes canonical
+checkout. It adds a size-checked OSC 133 lifecycle callback, frames OSC 7501
+program status, answers capability probes in stream order, exposes canonical
 virtual Kitty geometry and full-scrollback `ScreenSearch`, enables Ghostty's
 existing Wuffs PNG decoder for libghostty-vt, and publishes an exact extension
-ABI checked together with the complete managed import set. The C ABI and
-safe-handle lifetime remain private to
-`Asura.Terminal`. Updating the pin requires clean patch application,
+ABI (currently `2`) checked together with the complete managed import set.
+The C ABI and safe-handle lifetime remain private to `Asura.Terminal`.
+Updating the pin requires clean patch application,
 upstream Zig/lib-vt tests, C header validation, managed interop tests, and
 desktop conformance.
 

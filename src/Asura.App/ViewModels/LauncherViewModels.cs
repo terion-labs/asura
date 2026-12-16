@@ -125,6 +125,14 @@ public sealed class LauncherWorkspaceViewModel(
         internal set => SetProperty(ref _isInFront, value);
     }
 
+    private ActivitySummary _liveActivity;
+
+    public ActivitySummary LiveActivity
+    {
+        get => _liveActivity;
+        internal set => SetProperty(ref _liveActivity, value);
+    }
+
     /// <summary>Whether anything inside it asked to be noticed.</summary>
     public bool HasAttention
     {

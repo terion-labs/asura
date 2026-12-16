@@ -116,6 +116,9 @@ public sealed partial class FileRuntimePanelViewModel : RuntimePanelViewModel, I
     private readonly IFileTransferQueueClient? _transferQueue;
     private readonly object _transferNotificationGate = new();
     private readonly HashSet<FilePanelTransferId> _notifiedTransfers = [];
+    private readonly HashSet<FilePanelTransferId> _ownedTransfers = [];
+    private readonly ForegroundActivity _transferActivity = new();
+    private int? _transferProgress;
     private long _notificationSequence;
     private readonly IFileProviderProfileRuntime? _profileRuntime;
     private readonly string? _initialProfileId;
@@ -2171,6 +2174,15 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
             return false;
         }
 
+        // An isolated workspace can share one queue among several panels.
+        // Only the panel that queued a transfer owns its activity. A fast
+        // transfer may already have completed before EnqueueAsync returned.
+        lock (_transferNotificationGate)
+        {
+            var transfer = result.Value!;
+            ObserveTransfer(_transferQueue.Transfers.FirstOrDefault(item => item.Id == transfer.Id) ?? transfer);
+        }
+
         Status = result.Value!.State == FilePanelTransferState.Skipped
             ? FilesText.TransferSkippedExists
             : FilesText.TransferQueued;
@@ -2188,6 +2200,39 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
     public void ReportValidationError(string message) =>
         SetOperationIssue(FileOperationIssue.Validation(message));
 
+    internal ActivitySummary TransferActivity(DateTimeOffset now, bool seen)
+    {
+        lock (_transferNotificationGate)
+        {
+            return _transferActivity.Snapshot(now, seen, progress: _transferProgress);
+        }
+    }
+
+    private void ObserveTransfer(FilePanelTransferSnapshot transfer)
+    {
+        if (_ownedTransfers.Add(transfer.Id))
+        {
+            _transferActivity.Start(transfer.StartedAt ?? transfer.QueuedAt);
+        }
+
+        if (transfer.State is FilePanelTransferState.Queued or FilePanelTransferState.Running)
+        {
+            _transferProgress = transfer.TotalBytes is > 0 and var total
+                ? (int)Math.Clamp(100d * transfer.BytesTransferred / total, 0, 100)
+                : null;
+        }
+        else
+        {
+            _ownedTransfers.Remove(transfer.Id);
+            _transferActivity.End(transfer.State switch
+            {
+                FilePanelTransferState.Completed => true,
+                FilePanelTransferState.Failed => false,
+                _ => null,
+            });
+        }
+    }
+
     private void OnTransfersChanged(object? sender, EventArgs eventArgs)
     {
         _ = sender;
@@ -2202,6 +2247,15 @@ string.Equals(SelectedProfile?.Id, BuiltInFileProviders.HomeId.Value, StringComp
         {
             foreach (var transfer in _transferQueue.Transfers)
             {
+                // Hosted queues are already session-scoped. Include retries
+                // launched from the transfer manager on that same session.
+                if (_ownedTransfers.Contains(transfer.Id)
+                    || (ReferenceEquals(_transferQueue, _hostedClient)
+                        && transfer.State is FilePanelTransferState.Running or FilePanelTransferState.Queued))
+                {
+                    ObserveTransfer(transfer);
+                }
+
                 if (transfer.State is not (FilePanelTransferState.Completed
                     or FilePanelTransferState.Failed)
                     || !_notifiedTransfers.Add(transfer.Id))

@@ -320,7 +320,8 @@ public sealed class NativeTerminalPackageProvenanceTests : IDisposable
     }
 
     [Theory]
-    [InlineData("asuraExtension", 2)]
+    [InlineData("asuraExtension", 1)]
+    [InlineData("asuraExtension", 3)]
     [InlineData("testsPassed", false)]
     public void Libghostty_vt_receipt_rejects_unverified_native_evidence(
         string property,
@@ -406,6 +407,7 @@ public sealed class NativeTerminalPackageProvenanceTests : IDisposable
             component = new
             {
                 sourceCommit = Commit,
+                asuraExtensionAbi = 2,
             },
         });
         File.WriteAllBytes(catalogPath, catalog);
@@ -475,7 +477,7 @@ public sealed class NativeTerminalPackageProvenanceTests : IDisposable
             },
             abi = new
             {
-                asuraExtension = 1,
+                asuraExtension = 2,
                 asuraExtensionExport = "ghostty_asura_extension_abi",
                 requiredExportsPath = "ghostty-vt-required-exports.txt",
                 requiredExportsCount = 3,

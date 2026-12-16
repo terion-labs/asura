@@ -82,6 +82,8 @@ public static class BuiltInCommands
     public static CommandId ReopenClosedTab { get; } = new("tab.reopen-closed");
 
     public static CommandId ToggleSidebar { get; } = new("view.toggle-sidebar");
+    public static CommandId ToggleCliAgents { get; } = new("view.cli-agents");
+    public static CommandId NextCliAgent { get; } = new("view.next-cli-agent-input");
     public static CommandId ToggleAgentPanel { get; } = new("view.toggle-agent-panel");
     public static CommandId ShowCommandPalette { get; } = new("view.command-palette");
     public static CommandId ToggleQuickTerminal { get; } = new("view.toggle-quick-terminal");
@@ -662,6 +664,8 @@ public static class BuiltInCommands
                 "View",
                 CommandContext.Workspace,
                 stateTitle: (CommandStates.IsAgentPanelVisible, WorkspacesText.MenuHideAgentPanel)),
+            Define(ToggleCliAgents, ShellText.CliAgents, "View", CommandContext.Workspace),
+            Define(NextCliAgent, ShellText.CliNextInput, "View", CommandContext.Workspace),
             Define(ShowCommandPalette, WorkspacesText.MenuCommandPaletteEllipsis, "View", CommandContext.Window),
             Define(
                 ToggleQuickTerminal,

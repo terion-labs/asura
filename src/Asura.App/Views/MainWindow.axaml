@@ -498,6 +498,7 @@
         CanAddBrowserPanel="{Binding CanCreateBrowserPanel}"
         ShowNewPanelRequested="OnShowNewPanelClick"
         SubmitAgentQuestionRequested="OnSubmitAgentQuestionClick"
+        ToggleCliAgentsRequested="OnToggleCliAgentsClick"
         ToggleAgentRequested="OnToggleAgentClick"
         ToggleAgentPinRequested="OnToggleAgentPinClick"
         WorkspaceNetworkConnectionSelected="OnWorkspaceNetworkConnectionSelected"

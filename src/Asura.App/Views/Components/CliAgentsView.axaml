@@ -1,0 +1,134 @@
+<UserControl
+    x:Class="Asura.App.Views.Components.CliAgentsView"
+    x:DataType="vm:MainWindowViewModel"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:v="using:Asura.Core.Vocabulary"
+    xmlns:vm="using:Asura.App.ViewModels"
+    xmlns:controls="using:Asura.App.Controls"
+    xmlns:icons="using:FluentIcons.Avalonia"
+    xmlns:components="using:Asura.App.Views.Components"
+    HorizontalContentAlignment="Stretch" VerticalContentAlignment="Stretch">
+  <Border Classes="FloatingSidebar" Padding="{controls:Inset Md}" controls:Concentric.IsEnabled="True">
+    <Grid RowDefinitions="Auto,*" RowSpacing="{DynamicResource ShellSpaceSm}">
+      <Grid ColumnDefinitions="*,Auto,Auto,Auto" ColumnSpacing="{DynamicResource ShellSpaceXs}">
+        <TextBlock Text="{x:Static v:ShellText.CliAgents}" FontWeight="SemiBold" TextWrapping="Wrap" VerticalAlignment="Center" />
+        <Button Grid.Column="1" Classes="IconButton" Click="OnNext"
+            AutomationProperties.Name="{x:Static v:ShellText.CliNextInput}" ToolTip.Tip="{x:Static v:ShellText.CliNextInput}">
+          <icons:SymbolIcon Symbol="ArrowRight" />
+        </Button>
+        <Button Grid.Column="2" Classes="IconButton" Click="OnNew"
+            AutomationProperties.Name="{x:Static v:ShellText.CliNewAgent}" ToolTip.Tip="{x:Static v:ShellText.CliNewAgent}">
+          <icons:SymbolIcon Symbol="Add" />
+        </Button>
+        <Button Grid.Column="3" Classes="IconButton" Click="OnDismiss"
+            AutomationProperties.Name="{x:Static v:CommonText.Close}" ToolTip.Tip="{x:Static v:CommonText.Close}">
+          <icons:SymbolIcon Symbol="Dismiss" />
+        </Button>
+      </Grid>
+      <ScrollViewer Grid.Row="1" HorizontalScrollBarVisibility="Disabled">
+        <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
+          <StackPanel x:Name="LaunchForm" IsVisible="False" Spacing="{DynamicResource ShellSpaceSm}">
+            <TextBlock Text="{x:Static v:ShellText.CliNewAgent}" FontWeight="SemiBold" TextWrapping="Wrap" />
+            <ComboBox x:Name="Connection" ItemsSource="{Binding Connections}" HorizontalAlignment="Stretch"
+                PlaceholderText="{x:Static v:CommonText.Connection}" AutomationProperties.Name="{x:Static v:CommonText.Connection}">
+              <ComboBox.ItemTemplate>
+                <DataTemplate x:DataType="vm:LauncherConnectionViewModel">
+                  <TextBlock Text="{Binding Name}" TextTrimming="CharacterEllipsis" />
+                </DataTemplate>
+              </ComboBox.ItemTemplate>
+            </ComboBox>
+            <WrapPanel ItemSpacing="{DynamicResource ShellSpaceSm}" LineSpacing="{DynamicResource ShellSpaceXs}">
+              <Button Click="OnCodex" Content="{x:Static v:ShellText.CliCodex}" />
+              <Button Click="OnClaude" Content="{x:Static v:ShellText.CliClaude}" />
+            </WrapPanel>
+            <TextBox x:Name="Executable" MaxLength="128" PlaceholderText="{x:Static v:AgentText.McpExecutableLabel}"
+                AutomationProperties.Name="{x:Static v:AgentText.McpExecutableLabel}" />
+            <TextBox x:Name="Arguments" AcceptsReturn="True" MaxLength="4096" TextWrapping="Wrap"
+                PlaceholderText="{x:Static v:GitText.CustomCommandArgumentsField}"
+                AutomationProperties.Name="{x:Static v:GitText.CustomCommandArgumentsField}" />
+            <TextBox x:Name="DirectoryInput" PlaceholderText="{x:Static v:ConnectionsText.WorkingDirectoryLabel}"
+                AutomationProperties.Name="{x:Static v:ConnectionsText.WorkingDirectoryLabel}" />
+            <WrapPanel ItemSpacing="{DynamicResource ShellSpaceSm}" LineSpacing="{DynamicResource ShellSpaceXs}">
+              <Button Click="OnTab" Classes="PrimaryButton"><TextBlock Text="{x:Static v:CommonText.NewTab}" TextWrapping="Wrap" /></Button>
+              <Button Click="OnSplit"><TextBlock Text="{x:Static v:TerminalText.MenuSplitRight}" TextWrapping="Wrap" /></Button>
+              <Button Click="OnCancel" Content="{x:Static v:CommonText.Cancel}" />
+            </WrapPanel>
+          </StackPanel>
+          <controls:SearchField Text="{Binding CliSearch, Mode=TwoWay}" PlaceholderText="{x:Static v:CommonText.Search}"
+              AutomationProperties.Name="{x:Static v:CommonText.Search}" />
+          <ComboBox HorizontalAlignment="Stretch" ItemsSource="{Binding CliFilters}" SelectedIndex="{Binding CliFilter, Mode=TwoWay}"
+              AutomationProperties.Name="{x:Static v:CommonText.Status}">
+            <ComboBox.ItemTemplate>
+              <DataTemplate x:DataType="x:String"><TextBlock Text="{Binding}" TextWrapping="Wrap" /></DataTemplate>
+            </ComboBox.ItemTemplate>
+          </ComboBox>
+          <CheckBox IsChecked="{Binding CliByPriority, Mode=TwoWay}">
+            <TextBlock Text="{x:Static v:AgentText.ServiceTierPriority}" TextWrapping="Wrap" />
+          </CheckBox>
+          <ItemsControl x:Name="Rows" ItemsSource="{Binding CliAgents}">
+            <ItemsControl.ItemTemplate>
+              <DataTemplate x:DataType="vm:CliAgentRow">
+                <StackPanel Spacing="{DynamicResource ShellSpaceXs}" Margin="{controls:Inset Bottom=Sm}">
+                  <TextBlock Classes="Muted" FontWeight="SemiBold" Text="{Binding Group}" TextWrapping="Wrap"
+                      IsVisible="{Binding Group, Converter={x:Static StringConverters.IsNotNullOrEmpty}}" />
+                  <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceXs}">
+                    <Button Background="Transparent" BorderThickness="0" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch"
+                        Click="OnFocus" ToolTip.Tip="{Binding Path}" AutomationProperties.Name="{Binding Path}"
+                        AutomationProperties.ItemStatus="{Binding State}">
+                      <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
+                        <icons:SymbolIcon Symbol="{Binding Icon}" VerticalAlignment="Center" />
+                        <StackPanel Grid.Column="1">
+                          <TextBlock Text="{Binding Label}" FontWeight="SemiBold" TextTrimming="CharacterEllipsis" />
+                          <TextBlock Classes="Muted" Text="{Binding Provider}" TextWrapping="Wrap" />
+                          <TextBlock Text="{Binding State}" TextWrapping="Wrap" />
+                        </StackPanel>
+                        <controls:ActivityIndicator Grid.Column="2" Activity="{Binding Activity}" />
+                      </Grid>
+                    </Button>
+                    <ToggleButton Grid.Column="1" Padding="{controls:Inset Xs}" IsChecked="{Binding Expanded, Mode=TwoWay}"
+                        AutomationProperties.Name="{x:Static v:CommonText.Details}" ToolTip.Tip="{x:Static v:CommonText.Details}">
+                      <Panel>
+                        <icons:SymbolIcon Symbol="ChevronDown" IsVisible="{Binding !Expanded}" FontSize="{DynamicResource ShellIconSizeSm}" />
+                        <icons:SymbolIcon Symbol="ChevronUp" IsVisible="{Binding Expanded}" FontSize="{DynamicResource ShellIconSizeSm}" />
+                      </Panel>
+                    </ToggleButton>
+                  </Grid>
+                  <StackPanel IsVisible="{Binding Expanded}" Spacing="{DynamicResource ShellSpaceSm}">
+                    <TextBlock Text="{Binding Path}" TextWrapping="Wrap" Classes="Muted" />
+                    <SelectableTextBlock Text="{Binding Details}" TextWrapping="Wrap" />
+                    <TextBox Text="{Binding Name, Mode=TwoWay}" MaxLength="80"
+                        PlaceholderText="{x:Static v:CommonText.Rename}" AutomationProperties.Name="{x:Static v:CommonText.Rename}" />
+                    <WrapPanel ItemSpacing="{DynamicResource ShellSpaceSm}" LineSpacing="{DynamicResource ShellSpaceXs}">
+                      <CheckBox IsChecked="{Binding Pinned, Mode=TwoWay}"><TextBlock Text="{x:Static v:ShellText.CliPinned}" TextWrapping="Wrap" /></CheckBox>
+                      <CheckBox IsChecked="{Binding Muted, Mode=TwoWay}"><TextBlock Text="{x:Static v:ShellText.CliMuted}" TextWrapping="Wrap" /></CheckBox>
+                    </WrapPanel>
+                    <Button IsVisible="{Binding HasUnseen}" Click="OnSeen">
+                      <TextBlock Text="{x:Static v:ShellText.CliSeen}" TextWrapping="Wrap" />
+                    </Button>
+                    <TextBlock Classes="Muted" TextWrapping="Wrap" Text="{x:Static v:ShellText.TabMenuMoveToWorkspace}" />
+                    <ComboBox HorizontalAlignment="Stretch" ItemsSource="{Binding $parent[components:CliAgentsView].DataContext.OpenWorkspaces}"
+                        PlaceholderText="{x:Static v:CommonText.Workspace}" SelectionChanged="OnMove"
+                        AutomationProperties.Name="{x:Static v:ShellText.TabMenuMoveToWorkspace}">
+                      <ComboBox.ItemTemplate>
+                        <DataTemplate x:DataType="vm:RuntimeWorkspaceViewModel"><TextBlock Text="{Binding Name}" TextTrimming="CharacterEllipsis" /></DataTemplate>
+                      </ComboBox.ItemTemplate>
+                    </ComboBox>
+                    <WrapPanel ItemSpacing="{DynamicResource ShellSpaceSm}" LineSpacing="{DynamicResource ShellSpaceXs}">
+                      <Button Click="OnInterrupt"><TextBlock Text="{x:Static v:WorkspacesText.CommandSendInterrupt}" TextWrapping="Wrap" /></Button>
+                      <Button Click="OnClose" Content="{x:Static v:CommonText.Close}" />
+                    </WrapPanel>
+                  </StackPanel>
+                </StackPanel>
+              </DataTemplate>
+            </ItemsControl.ItemTemplate>
+          </ItemsControl>
+          <TextBlock Classes="Muted" TextWrapping="Wrap" Text="{x:Static v:ShellText.PaletteNoResults}" IsVisible="{Binding !CliAgents.Count}" />
+          <Button Click="OnInclude" HorizontalAlignment="Stretch">
+            <TextBlock TextWrapping="Wrap" Text="{x:Static v:ShellText.CliInclude}" />
+          </Button>
+        </StackPanel>
+      </ScrollViewer>
+    </Grid>
+  </Border>
+</UserControl>

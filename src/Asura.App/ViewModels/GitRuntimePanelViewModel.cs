@@ -2246,9 +2246,10 @@ public sealed partial class GitRuntimePanelViewModel : RuntimePanelViewModel
     }
 
     private async Task RepositoryActionAsync(
-        Func<GitRepositoryHandle, ValueTask<GitResult<GitUnit>>> operation)
+        Func<GitRepositoryHandle, ValueTask<GitResult<GitUnit>>> operation,
+        bool background = false)
     {
-        var succeeded = await MutateAsync(operation);
+        var succeeded = await MutateAsync(operation, background: background);
 
         // Every one of these can move what history shows — HEAD itself, or
         // the decorations on rows — so the loaded pages are re-read.
@@ -2287,7 +2288,8 @@ public sealed partial class GitRuntimePanelViewModel : RuntimePanelViewModel
 
     private async Task<bool> MutateAsync(
         Func<GitRepositoryHandle, ValueTask<GitResult<GitUnit>>> operation,
-        bool workingSetOnly = false)
+        bool workingSetOnly = false,
+        bool background = false)
     {
         if (_disposed || !CanMutateRepository || _repository is not { } repository)
         {
@@ -2300,6 +2302,9 @@ public sealed partial class GitRuntimePanelViewModel : RuntimePanelViewModel
         using var cancellation = CancellationTokenSource.CreateLinkedTokenSource(_lifetime.Token);
         _operationCancellation = cancellation;
         var started = DateTimeOffset.UtcNow;
+        var activity = background ? null : OperationActivity;
+        activity?.Start(started);
+        bool? succeeded = null;
         try
         {
             if (_mutationCoordinator is not null && _sessionTarget is { } target)
@@ -2319,10 +2324,12 @@ public sealed partial class GitRuntimePanelViewModel : RuntimePanelViewModel
             RecordActivity(started, result);
             if (result is GitResult<GitUnit>.Failure failure)
             {
+                succeeded = failure.Error.Code == GitErrorCode.Cancelled ? null : false;
                 PresentFailure(failure.Error, GitText.IssueOperationFailed);
                 return false;
             }
 
+            succeeded = true;
             ClearIssue();
             return true;
         }
@@ -2337,6 +2344,7 @@ public sealed partial class GitRuntimePanelViewModel : RuntimePanelViewModel
         }
         catch (ArgumentException exception)
         {
+            succeeded = false;
             PresentFailure(GitRequestRefusal.Error(exception, GitRequestRefusal.Operation), GitText.IssueActionNotStarted);
             return false;
         }
@@ -2364,6 +2372,7 @@ public sealed partial class GitRuntimePanelViewModel : RuntimePanelViewModel
             }
             finally
             {
+                activity?.End(succeeded);
                 _operationCancellation = null;
                 IsMutating = false;
             }

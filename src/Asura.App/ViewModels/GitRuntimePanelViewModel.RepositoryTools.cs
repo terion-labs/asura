@@ -31,6 +31,8 @@ public sealed partial class GitRuntimePanelViewModel
         IsMutating = true;
         using var cancellation = CancellationTokenSource.CreateLinkedTokenSource(_lifetime.Token);
         _operationCancellation = cancellation;
+        OperationActivity.Start(DateTimeOffset.UtcNow);
+        bool? succeeded = null;
         try
         {
             var result = cloneUrl is null
@@ -40,6 +42,7 @@ public sealed partial class GitRuntimePanelViewModel
                     : await _client.CloneHostedRepositoryWithExecutableAsync(_connection, account, cloneUrl, path, _gitPreferences.GitExecutable, ActionToken);
             if (result is GitResult<GitRepositoryHandle>.Failure failure)
             {
+                succeeded = failure.Error.Code == GitErrorCode.Cancelled ? null : false;
                 if (cloneUrl is not null && failure.Error.Code == GitErrorCode.CredentialStorageFailed)
                 {
                     await OpenRepositoryAsync(path);
@@ -50,6 +53,7 @@ public sealed partial class GitRuntimePanelViewModel
                 return;
             }
             await OpenRepositoryAsync(((GitResult<GitRepositoryHandle>.Success)result).Value.WorkingTreeRoot);
+            succeeded = true;
         }
         catch (OperationCanceledException) when (cancellation.IsCancellationRequested)
         {
@@ -60,10 +64,12 @@ public sealed partial class GitRuntimePanelViewModel
         }
         catch (ArgumentException exception)
         {
+            succeeded = false;
             PresentFailure(GitRequestRefusal.Error(exception, GitRequestRefusal.RepositoryDestination), GitText.IssueCreateRepository);
         }
         finally
         {
+            OperationActivity.End(succeeded);
             _operationCancellation = null;
             IsMutating = false;
         }
@@ -123,16 +129,20 @@ public sealed partial class GitRuntimePanelViewModel
         }
 
         var started = DateTimeOffset.UtcNow;
+        OperationActivity.Start(started);
+        bool? succeeded = null;
         try
         {
             var result = await _client.RunRepositoryTaskAsync(repository, request, _lifetime.Token);
             if (result is GitResult<GitTaskOutput>.Failure failure)
             {
+                succeeded = failure.Error.Code == GitErrorCode.Cancelled ? null : false;
                 RecordActivity(started, new GitResult<GitUnit>.Failure(failure.Error));
                 PresentFailure(failure.Error, GitText.IssueOperationFailed);
                 return null;
             }
 
+            succeeded = true;
             return ((GitResult<GitTaskOutput>.Success)result).Value.Text;
         }
         catch (OperationCanceledException) when (_lifetime.IsCancellationRequested)
@@ -141,8 +151,13 @@ public sealed partial class GitRuntimePanelViewModel
         }
         catch (ArgumentException exception)
         {
+            succeeded = false;
             PresentFailure(GitRequestRefusal.Error(exception, GitRequestRefusal.Operation), GitText.IssueActionNotStarted);
             return null;
+        }
+        finally
+        {
+            OperationActivity.End(succeeded);
         }
     }
 

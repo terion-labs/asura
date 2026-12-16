@@ -40,6 +40,18 @@ public static partial class ShellText
     /// <summary>The active panel isn't a terminal.</summary>
     public static string ActivePanelNotTerminalShort => Catalog.Get(nameof(ActivePanelNotTerminalShort));
 
+    /// <summary>Idle</summary>
+    public static string ActivityIdle => Catalog.Get(nameof(ActivityIdle));
+
+    /// <summary>Needs input</summary>
+    public static string ActivityNeedsInput => Catalog.Get(nameof(ActivityNeedsInput));
+
+    /// <summary>Paused</summary>
+    public static string ActivityPaused => Catalog.Get(nameof(ActivityPaused));
+
+    /// <summary>Recent output</summary>
+    public static string ActivityRecentOutput => Catalog.Get(nameof(ActivityRecentOutput));
+
     /// <summary>Open a workspace tab before adding a panel.</summary>
     public static string AddPanelNoTab => Catalog.Get(nameof(AddPanelNoTab));
 
@@ -112,6 +124,18 @@ public static partial class ShellText
     /// <summary>Latest {latest}, lowest {lowest}, highest {highest}, {trend, select, rising {rising} falling {falling} other {steady}}</summary>
     public static string ChartSummary(string latest, string lowest, string highest, string trend) => Catalog.Format(nameof(ChartSummary), MessageArgument.Of(latest), MessageArgument.Of(lowest), MessageArgument.Of(highest), MessageArgument.Of(trend));
 
+    /// <summary>CLI Agents</summary>
+    public static string CliAgents => Catalog.Get(nameof(CliAgents));
+
+    /// <summary>Claude Code</summary>
+    public static string CliClaude => Catalog.Get(nameof(CliClaude));
+
+    /// <summary>Codex</summary>
+    public static string CliCodex => Catalog.Get(nameof(CliCodex));
+
+    /// <summary>Include current terminal</summary>
+    public static string CliInclude => Catalog.Get(nameof(CliInclude));
+
     /// <summary>Couldn't install the command line tool: {reason}</summary>
     public static string CliInstallFailedReason(string reason) => Catalog.Format(nameof(CliInstallFailedReason), MessageArgument.Of(reason));
 
@@ -129,6 +153,30 @@ public static partial class ShellText
 
     /// <summary>Command Line Tool Installed</summary>
     public static string CliInstalledTitle => Catalog.Get(nameof(CliInstalledTitle));
+
+    /// <summary>Check the executable and arguments.</summary>
+    public static string CliInvalid => Catalog.Get(nameof(CliInvalid));
+
+    /// <summary>Muted</summary>
+    public static string CliMuted => Catalog.Get(nameof(CliMuted));
+
+    /// <summary>New CLI agent</summary>
+    public static string CliNewAgent => Catalog.Get(nameof(CliNewAgent));
+
+    /// <summary>Next Agent Needing Input</summary>
+    public static string CliNextInput => Catalog.Get(nameof(CliNextInput));
+
+    /// <summary>Pinned</summary>
+    public static string CliPinned => Catalog.Get(nameof(CliPinned));
+
+    /// <summary>Mark as seen</summary>
+    public static string CliSeen => Catalog.Get(nameof(CliSeen));
+
+    /// <summary>Status unavailable</summary>
+    public static string CliUnavailable => Catalog.Get(nameof(CliUnavailable));
+
+    /// <summary>Unseen results</summary>
+    public static string CliUnseen => Catalog.Get(nameof(CliUnseen));
 
     /// <summary>Asura couldn't save that setting, so it will keep asking before closing.</summary>
     public static string CloseConfirmationSaveFailed => Catalog.Get(nameof(CloseConfirmationSaveFailed));

@@ -937,6 +937,39 @@ public sealed class FileRuntimePanelViewModelTests
     }
 
     [Fact]
+    public async Task Transfer_activity_counts_only_its_owner_and_survives_overlapping_work()
+    {
+        var client = new StubFilePanelClient();
+        var queue = new StubTransferQueue();
+        using var owner = new FileRuntimePanelViewModel(
+            PanelInstanceId.New(), "Source", client, queue, deferInitialization: true);
+        using var other = new FileRuntimePanelViewModel(
+            PanelInstanceId.New(), "Other", client, queue, deferInitialization: true);
+        var request = new FilePanelTransferRequest(
+            client.Root.Child(new FilePanelPathSegment("source.txt")),
+            client.Root.Child(new FilePanelPathSegment("copy.txt")),
+            FilePanelTransferOperation.Copy,
+            FilePanelConflictPolicy.Fail);
+        var now = DateTimeOffset.UnixEpoch.AddSeconds(2);
+
+        await owner.QueueTransferAsync(request);
+        var first = Assert.Single(queue.Transfers).Id;
+        queue.Transition(first, FilePanelTransferState.Running);
+        await owner.QueueTransferAsync(request);
+        var second = queue.Transfers.Single(item => item.Id != first).Id;
+        queue.Transition(second, FilePanelTransferState.Running);
+        Assert.Equal(1, owner.TransferActivity(now, false).Running);
+        Assert.Equal(default, other.TransferActivity(now, false));
+
+        queue.Transition(first, FilePanelTransferState.Failed);
+        Assert.Equal(new ActivitySummary(Running: 1, Failed: 1, Animate: true), owner.TransferActivity(now, false));
+        Assert.Equal(ActivityMark.Running, owner.TransferActivity(now, true).Mark);
+        queue.Transition(second, FilePanelTransferState.Cancelled);
+        Assert.Equal(default, owner.TransferActivity(now, false));
+        Assert.Equal(default, other.TransferActivity(now, false));
+    }
+
+    [Fact]
     public async Task CompletedAndFailedTransfersNotifyExactlyOnce()
     {
         var client = new StubFilePanelClient();

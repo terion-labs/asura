@@ -51,6 +51,7 @@ public sealed class WorkspaceViewContractTests
             ["TerminateWorkspaceRequested"] = "OnTerminateWorkspaceClick",
             ["ToggleSidebarRequested"] = "OnToggleSidebarClick",
             ["ToggleAgentRequested"] = "OnToggleAgentClick",
+            ["ToggleCliAgentsRequested"] = "OnToggleCliAgentsClick",
         };
 
     [Fact]

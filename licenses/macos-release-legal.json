@@ -23,7 +23,7 @@
     "nativeTerminalAndShell": {
       "status": "accepted-by-owner-for-macos",
       "scope": "macos-arm64",
-      "comment": "The project owner accepts the pinned libghostty-vt closure and retained GPL-covered shell resources for this exact macOS closure, including the pinned MIT Porta.Pty-native 1.0.7-asura.1 descriptor-boundary patch and its retained source, license and build evidence."
+      "comment": "The project owner accepts the pinned libghostty-vt closure and retained GPL-covered shell resources for this exact macOS closure, including the pinned MIT Porta.Pty-native 1.0.7-asura.1 descriptor-boundary patch and its retained source, license and build evidence. The catalog digest was refreshed for Asura extension ABI 2 (OSC 7501). This first-party overlay uses the same upstream revision, third-party dependencies, licenses and shell resources. The refresh records no new owner decision or legal review."
     },
     "cefMacos": {
       "status": "accepted-by-owner-for-macos",
@@ -79,7 +79,7 @@
     },
     {
       "path": "licenses/native-terminal-components.json",
-      "sha256": "7c3639b433450fad2187387858b920b0922a56f88167a63799f5600a6abac0c3"
+      "sha256": "0659c61e673cde1171e0c1eb7341c3b4f07d7e26eb891e9e3d0b5af683eb7d74"
     },
     {
       "path": "licenses/terminal-font-assets.json",

@@ -171,6 +171,12 @@ public interface ISessionHostClient
         CancellationToken cancellationToken) =>
         EmptyAsyncEnumerable<PanelNotificationEvent>.Instance;
 
+    IAsyncEnumerable<TerminalActivitySnapshot> WatchTerminalActivityAsync(
+        WatchTerminalActivityRequest request,
+        OperationContext context,
+        CancellationToken cancellationToken) =>
+        EmptyAsyncEnumerable<TerminalActivitySnapshot>.Instance;
+
     ValueTask<HostResult<InputLeaseDecision>> AcquireInputLeaseAsync(
         AcquireInputLeaseRequest request,
         OperationContext context,

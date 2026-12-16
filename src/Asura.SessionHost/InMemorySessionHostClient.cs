@@ -368,7 +368,8 @@ public sealed partial class InMemorySessionHostClient :
                     _eventRetention,
                     _timeProvider,
                     TerminalSessionMetadata.FromLaunch(request.Launch),
-                    role: request.Role);
+                    role: request.Role,
+                    terminalClientId: context.Actor.ClientId);
                 lock (_gate)
                 {
                     _sessions.Add(request.SessionId, hosted);
@@ -771,6 +772,38 @@ public sealed partial class InMemorySessionHostClient :
         catch (Exception exception)
         {
             return EngineFailure<SessionSnapshot>(exception, revision);
+        }
+    }
+
+    public async IAsyncEnumerable<TerminalActivitySnapshot> WatchTerminalActivityAsync(
+        WatchTerminalActivityRequest request,
+        OperationContext context,
+        [EnumeratorCancellation] CancellationToken cancellationToken)
+    {
+        ArgumentNullException.ThrowIfNull(request);
+        ArgumentNullException.ThrowIfNull(context);
+        if (context.Actor is not { Kind: ActorKind.Human, ClientId: { } clientId }
+            || ValidateContext<Unit>(context, cancellationToken, 0) is not null
+            || !TryGetTerminalPort<Unit, ITerminalActivitySource>(
+                request.SessionId, out var session, out var activity, out _)
+            || !session.CanWatchTerminalActivity(request.Owner, clientId))
+        {
+            yield break;
+        }
+
+        // The engine owns one multicast feed. Nothing is retained in descriptor
+        // history, and a stale watcher cannot follow a transfer or replacement.
+        await foreach (var snapshot in activity.WatchActivityAsync(cancellationToken).ConfigureAwait(false))
+        {
+            if (!TryGetSession(request.SessionId, out var current)
+                || !ReferenceEquals(session, current)
+                || !session.CanWatchTerminalActivity(request.Owner, clientId)
+                || ValidateContext<Unit>(context, cancellationToken, 0) is not null)
+            {
+                yield break;
+            }
+
+            yield return snapshot;
         }
     }
 

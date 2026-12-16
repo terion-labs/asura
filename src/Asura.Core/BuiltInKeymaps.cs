@@ -60,6 +60,8 @@ public static class BuiltInKeymaps
 
         var bindings = new List<CommandBinding>
         {
+            Prefixed(BuiltInCommands.ToggleCliAgents, "A", CommandContext.Workspace),
+            Prefixed(BuiltInCommands.NextCliAgent, "I", CommandContext.Workspace),
             Prefixed(BuiltInCommands.NewTab, "C", CommandContext.Workspace),
             Prefixed(BuiltInCommands.SplitPanel, "%", CommandContext.Panel, ("orientation", "left-right")),
             Prefixed(BuiltInCommands.SplitPanel, "\"", CommandContext.Panel, ("orientation", "top-bottom")),
@@ -149,6 +151,12 @@ public static class BuiltInKeymaps
     {
         var bindings = new List<CommandBinding>
         {
+            Direct(
+                BuiltInCommands.ToggleCliAgents,
+                "A",
+                KeyModifiers.Control | KeyModifiers.Meta | KeyModifiers.Shift,
+                CommandContext.Workspace),
+            Direct(BuiltInCommands.NextCliAgent, "I", KeyModifiers.Control | KeyModifiers.Meta, CommandContext.Workspace),
             Direct(BuiltInCommands.NewTab, "T", KeyModifiers.Alt | KeyModifiers.Meta, CommandContext.Workspace),
             Direct(BuiltInCommands.CloseTab, "W", KeyModifiers.Meta, CommandContext.Tab),
             Direct(BuiltInCommands.ClosePanel, "W", KeyModifiers.Alt | KeyModifiers.Meta, CommandContext.Panel),

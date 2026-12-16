@@ -165,7 +165,14 @@
           IsVisible="False"
           ToolTip.Tip="{x:Static v:ShellText.TabStripShowAllTabs}"
           AutomationProperties.Name="{x:Static v:ShellText.TabStripShowAllTabs}">
-        <icons:SymbolIcon Symbol="ChevronDown" FontSize="{DynamicResource ShellIconSizeXs}" />
+        <Panel>
+          <icons:SymbolIcon Symbol="ChevronDown" FontSize="{DynamicResource ShellIconSizeXs}" />
+          <controls:ActivityIndicator x:Name="OverflowActivity"
+              Margin="{controls:Inset Left=Sm, Top=Sm, Scale=-1}"
+              HorizontalAlignment="Left" VerticalAlignment="Top"
+              IsHitTestVisible="False"
+              AutomationProperties.AccessibilityView="Raw" />
+        </Panel>
         <Button.Flyout>
           <controls:DynamicMenuFlyout Placement="BottomEdgeAlignedRight" Opening="OnOverflowMenuOpening" />
         </Button.Flyout>
@@ -255,8 +262,14 @@
                 Click="OnActivate"
                 HorizontalContentAlignment="Left"
                 VerticalContentAlignment="Center"
-                ToolTip.Tip="{Binding DisplayTitle}"
+                AutomationProperties.ItemStatus="{Binding LiveActivity.Description}"
                 AutomationProperties.HelpText="{x:Static v:ShellText.TabButtonHelp}">
+              <ToolTip.Tip>
+                <MultiBinding Converter="{x:Static converters:ActivityLabelConverter.Instance}">
+                  <Binding Path="DisplayTitle" />
+                  <Binding Path="LiveActivity" />
+                </MultiBinding>
+              </ToolTip.Tip>
               <AutomationProperties.Name>
                 <MultiBinding Converter="{x:Static converters:AttentionLabelConverter.Instance}">
                   <Binding Path="DisplayTitle" />
@@ -323,6 +336,9 @@
                     IsHitTestVisible="False"
                     Orientation="Horizontal"
                     Spacing="{DynamicResource ShellSpaceXs}">
+                  <controls:ActivityIndicator
+                      Activity="{Binding LiveActivity}"
+                      AutomationProperties.AccessibilityView="Raw" />
                   <icons:SymbolIcon
                       AutomationProperties.AccessibilityView="Raw"
                       Classes="PanelAgentActivity RuntimeTabAgentActivity"

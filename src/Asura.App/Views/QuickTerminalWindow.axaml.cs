@@ -54,6 +54,27 @@ public sealed partial class QuickTerminalWindow : Window
         SizeChanged += (_, _) => UpdateNativeAgentMaterial();
         QuickTerminalAgentSurface.SizeChanged += (_, _) =>
             UpdateNativeAgentMaterial();
+        QuickTerminalHost.SessionSnapshotChanged += (_, args) =>
+        {
+            if (DataContext is QuickTerminalViewModel model)
+            {
+                model.ActiveTab?.ObserveActivity(model.SessionClient, model.ClientId, args.Snapshot);
+            }
+        };
+        var activityClock = new DispatcherTimer { Interval = TimeSpan.FromMilliseconds(150) };
+        activityClock.Tick += (_, _) =>
+        {
+            if (DataContext is QuickTerminalViewModel model)
+            {
+                var now = DateTimeOffset.UtcNow;
+                foreach (var tab in model.Tabs)
+                {
+                    tab.RefreshActivity(now, IsActive && IsVisible && tab.IsActive);
+                }
+            }
+        };
+        Opened += (_, _) => activityClock.Start();
+        Closed += (_, _) => activityClock.Stop();
         Deactivated += OnWindowDeactivated;
         Closing += OnWindowClosing;
     }

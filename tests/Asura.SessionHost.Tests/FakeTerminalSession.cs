@@ -10,7 +10,7 @@ internal sealed class FakeTerminalSession(
     TerminalLaunchRequest launch,
     bool hasActiveWork,
     PanelCloseOutcome? closeOutcomeOverride,
-    bool throwWhenClosing) : ITerminalPanelSession
+    bool throwWhenClosing) : ITerminalPanelSession, ITerminalActivitySource
 {
     private readonly Channel<PanelNotificationEvent> _notifications =
         Channel.CreateUnbounded<PanelNotificationEvent>();
@@ -730,6 +730,19 @@ internal sealed class FakeTerminalSession(
         await Task.CompletedTask;
         cancellationToken.ThrowIfCancellationRequested();
         yield break;
+    }
+
+    public IReadOnlyList<TerminalActivitySnapshot> Activity { get; set; } = [];
+
+    public async IAsyncEnumerable<TerminalActivitySnapshot> WatchActivityAsync(
+        [EnumeratorCancellation] CancellationToken cancellationToken)
+    {
+        await Task.CompletedTask;
+        foreach (var item in Activity)
+        {
+            cancellationToken.ThrowIfCancellationRequested();
+            yield return item;
+        }
     }
 
     public async IAsyncEnumerable<PanelNotificationEvent> WatchNotificationsAsync(

@@ -1,5 +1,7 @@
 using Asura.App.Controls;
+using Asura.App.ViewModels;
 using Avalonia;
+using Avalonia.Automation;
 using Avalonia.Controls;
 using Avalonia.Headless;
 using Avalonia.VisualTree;
@@ -10,6 +12,46 @@ namespace Asura.App.Tests;
 [Collection(AvaloniaUiCollection.Name)]
 public sealed class PanelAgentActivityHeadlessTests
 {
+    [Fact]
+    public Task Live_work_has_a_fixed_accessible_slot_and_is_independent_of_attention() =>
+        RunHeadlessAsync(() =>
+        {
+            var chrome = new PanelChrome { Title = "Build", HasAttention = true };
+            var tile = new WorkspaceRailTile { IsRunning = true };
+            var window = new Window
+            {
+                Width = 500,
+                Height = 300,
+                Content = new StackPanel { Children = { chrome, tile } },
+                Classes = { "motion-disabled" },
+            };
+            window.Show();
+            window.UpdateLayout();
+
+            var slot = Assert.Single(chrome.GetVisualDescendants().OfType<ActivityIndicator>());
+            var size = slot.Bounds.Size;
+            Assert.Empty(slot.Children);
+            chrome.LiveActivity = new ActivitySummary(Running: 1, Progress: 23);
+            window.UpdateLayout();
+            Assert.Equal(23, Assert.Single(slot.Children.OfType<ContextWindowDonut>()).Percentage);
+            Assert.Equal(chrome.LiveActivity.Description, AutomationProperties.GetName(slot));
+            Assert.Equal(chrome.LiveActivity.Description, ToolTip.GetTip(slot));
+            Assert.Equal(size, slot.Bounds.Size);
+            Assert.True(Assert.Single(chrome.GetVisualDescendants().OfType<SignalDot>()).IsVisible);
+
+            chrome.LiveActivity = new ActivitySummary(Blocked: 1, Running: 1);
+            tile.LiveActivity = chrome.LiveActivity;
+            window.UpdateLayout();
+            Assert.Equal(FluentIcons.Common.Symbol.QuestionCircle, Assert.Single(slot.Children.OfType<SymbolIcon>()).Symbol);
+            Assert.Contains(chrome.LiveActivity.Description, tile.StatusDescription, StringComparison.Ordinal);
+            Assert.Equal(size, slot.Bounds.Size);
+            chrome.LiveActivity = default;
+            Assert.Empty(slot.Children);
+            Assert.True(chrome.HasAttention);
+            window.Close();
+            return Task.CompletedTask;
+        });
+
     [Fact]
     public Task Only_the_exact_leased_panel_shows_the_activity_glow() =>
         RunHeadlessAsync(() =>

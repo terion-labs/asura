@@ -1,0 +1,117 @@
+using Asura.Application;
+using Asura.Core;
+using Asura.Core.Vocabulary;
+
+namespace Asura.App.ViewModels;
+
+public sealed partial class MainWindowViewModel
+{
+    internal async Task<bool> LaunchCliAgentAsync(
+        LauncherConnectionViewModel? target,
+        string executable,
+        string arguments,
+        string directory,
+        bool split)
+    {
+        if (RuntimeWorkspace is not { ActiveTab: { } tab } workspace
+            || target is not { CanOpen: true }
+            || !Connections.Contains(target)
+            || FindConnection(target.Id) is not { } connection
+            || WorkspaceRuntimeServicesFor(workspace.Id)?.Backends.CommandExecutor is not { } executor)
+        {
+            SetError(ShellText.MainConnectionUnavailableOnPlatform);
+            return false;
+        }
+
+        if (HasOverlay || !TryCliCommand(executable, arguments, out var command)
+            || directory.Any(char.IsControl))
+        {
+            SetError(ShellText.CliInvalid);
+            return false;
+        }
+
+        var token = _runtimeGraphLifetime.Token;
+        var windows = OperatingSystem.IsWindows() && connection.ConnectionKind == ConnectionKind.Local
+            && workspace.IsolationBinding is null;
+        // Ask the target runtime, including its isolation and connection
+        // adapters. Never probe a remote executable against the host PATH.
+        var probe = windows
+            ? new ConnectionCommand(connection, "where.exe", [executable], TimeSpan.FromSeconds(10), 4096)
+            : new ConnectionCommand(connection, "sh", ["-lc", "command -v \"$1\"", "sh", executable],
+                TimeSpan.FromSeconds(10), 4096);
+        var availability = await executor.ExecuteAsync(probe, token);
+        if (availability is not { Outcome: ConnectionCommandOutcome.Exited, ExitCode: 0 })
+        {
+            SetError(ShellText.CliInvalid);
+            return false;
+        }
+
+        if (!ReferenceEquals(workspace, RuntimeWorkspace) || !ReferenceEquals(tab, workspace.ActiveTab)
+            || !Connections.Contains(target) || HasOverlay)
+        {
+            return false;
+        }
+
+        var title = CliAgentRow.KnownProvider(executable) ?? executable;
+        var startup = new PanelStartupBehavior(directory, [command],
+            StartupCommandDeliveryFailurePolicy.StopAfterFirstDeliveryFailure);
+        TerminalRuntimePanelViewModel CreateAgent(TabInstanceId id)
+        {
+            var panel = CreateTerminalPanel(workspace.Id, id, connection, title, startup);
+            panel.IncludeAgentOnLaunch(executable);
+            return panel;
+        }
+
+        if (!split)
+        {
+            return await AppendRuntimeTabAsync(
+                workspace,
+                runtime =>
+                {
+                    var created = new RuntimeTabViewModel(
+                        TabInstanceId.New(), title, CommonText.Connection, agentPolicy: runtime.AgentPolicy);
+                    AddPanelOrDispose(created, CreateAgent(created.Id));
+                    return created;
+                },
+                RuntimeGraphOperation.TabCreation,
+                token);
+        }
+
+        var agent = CreateAgent(tab.Id);
+        return await AddRuntimePanelUnderReceiptAsync(workspace, tab, agent, RuntimeGraphOperation.PanelSplit,
+            () =>
+            {
+                tab.SplitActivePanel(agent, PanelSplitOrientation.LeftRight);
+                StartTrackingRecovery(agent);
+                TrackRecentSession(agent);
+            }, token);
+    }
+
+    // Dispatch through the existing one-shot audited startup batch. Restrict
+    // tokens to a portable shell-safe alphabet. The UI takes one argument per
+    // line and quotes embedded spaces, never a shell expression.
+    internal static bool TryCliCommand(string executable, string arguments, out string command)
+    {
+        command = string.Empty;
+        if (executable.Length is 0 or > 128 || !char.IsAsciiLetterOrDigit(executable[0])
+            || executable.Any(c => !char.IsAsciiLetterOrDigit(c) && c is not ('-' or '_' or '.'))
+            || arguments.Length > 4096)
+        {
+            return false;
+        }
+
+        var tokens = new List<string> { executable };
+        foreach (var argument in arguments.ReplaceLineEndings("\n").Split('\n', StringSplitOptions.RemoveEmptyEntries))
+        {
+            if (argument.Any(c => !char.IsLetterOrDigit(c) && !" -_./:=+,@".Contains(c, StringComparison.Ordinal)))
+            {
+                return false;
+            }
+
+            tokens.Add($"\"{argument}\"");
+        }
+
+        command = string.Join(' ', tokens);
+        return true;
+    }
+}

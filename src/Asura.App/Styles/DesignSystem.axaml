@@ -171,6 +171,9 @@
                       DockPanel.Dock="Right"
                       VerticalAlignment="Center"
                       Orientation="Horizontal">
+                    <controls:ActivityIndicator
+                        VerticalAlignment="Center"
+                        Activity="{TemplateBinding LiveActivity}" />
                     <controls:SignalDot
                         Margin="{controls:Inset Right=Xs}"
                         IsVisible="{TemplateBinding HasAttention}"
@@ -689,6 +692,13 @@
                   BorderThickness="2"
                   CornerRadius="{TemplateBinding CornerRadius}" />
             </Border>
+            <controls:ActivityIndicator
+                Activity="{TemplateBinding LiveActivity}"
+                Margin="{controls:Inset Left=Xs, Top=Xs, Scale=-1}"
+                HorizontalAlignment="Left"
+                VerticalAlignment="Top"
+                IsHitTestVisible="False"
+                AutomationProperties.AccessibilityView="Raw" />
             <controls:SignalDot
                 Name="PART_Attention"
                 HorizontalAlignment="Right"

@@ -4,6 +4,7 @@ using Asura.App.Controls;
 using Asura.App.ViewModels;
 using Asura.Core.Vocabulary;
 using Avalonia;
+using Avalonia.Automation;
 using Avalonia.Controls;
 using Avalonia.Interactivity;
 using Avalonia.VisualTree;
@@ -268,10 +269,15 @@ public sealed partial class RuntimeTabStripView
             var item = new MenuItem
             {
                 Header = tab.DisplayTitle,
+                Icon = tab.LiveActivity.Mark == ActivityMark.None
+                    ? null
+                    : new ActivityIndicator { Activity = tab.LiveActivity },
                 DataContext = tab,
                 ToggleType = MenuItemToggleType.Radio,
                 IsChecked = tab.IsActive,
             };
+            AutomationProperties.SetName(item, tab.LiveActivity.Describe(
+                AttentionLabel.Compose(tab.DisplayTitle, tab.HasAttention, tab.AgentActivity)));
             item.Click += OnActivate;
             items.Add(item);
         }

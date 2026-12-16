@@ -26,6 +26,7 @@
       MinimumHeaderContentWidth="220"
       CloseLabel="{x:Static v:BrowserText.ClosePanel}"
       CloseRequested="OnCloseClick"
+      LiveActivity="{Binding LiveActivity}"
       HasAttention="{Binding HasAttention}"
       IsActive="{Binding IsActive}"
       IsAgentActive="{Binding IsAgentActive}"

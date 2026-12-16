@@ -152,6 +152,7 @@
                   IsRunning="{Binding IsOpen}"
                   IsCurrent="{Binding IsInFront}"
                   IsIsolated="{Binding IsIsolated}"
+                  LiveActivity="{Binding LiveActivity}"
                   HasAttention="{Binding HasAttention}"
                   HasAgentActivity="{Binding HasAgentActivity}"
                   OpenRequested="OnOpenWorkspaceClick"

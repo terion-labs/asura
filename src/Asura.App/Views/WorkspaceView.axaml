@@ -121,6 +121,11 @@
             AutomationProperties.Name="{Binding WorkspacesMenuName}">
           <Panel>
             <icons:SymbolIcon Symbol="CalendarWeekNumbers" FontSize="{DynamicResource ShellIconSizeMd}" />
+            <controls:ActivityIndicator
+                Activity="{Binding MenuActivity}"
+                Margin="{controls:Inset Left=Sm, Bottom=Sm, Scale=-1}"
+                HorizontalAlignment="Left" VerticalAlignment="Bottom"
+                IsHitTestVisible="False" AutomationProperties.AccessibilityView="Raw" />
             <controls:SignalDot
                 HorizontalAlignment="Right"
                 VerticalAlignment="Top"
@@ -393,6 +398,15 @@
              screen below them, reading as an unrelated control. -->
         <DockPanel ClipToBounds="False" LastChildFill="False">
           <StackPanel DockPanel.Dock="Top" ClipToBounds="False" Spacing="{DynamicResource ShellSpaceSm}">
+            <Button
+                x:Name="RailCliAgentsButton"
+                Classes="IconButton"
+                HorizontalAlignment="Center"
+                Click="OnToggleCliAgents"
+                ToolTip.Tip="{x:Static v:ShellText.CliAgents}"
+                AutomationProperties.Name="{x:Static v:ShellText.CliAgents}">
+              <icons:SymbolIcon Symbol="WindowConsole" FontSize="{DynamicResource ShellIconSizeMd}" />
+            </Button>
             <ItemsControl ClipToBounds="False" ItemsSource="{Binding Workspaces}">
               <ItemsControl.ItemsPanel>
                 <ItemsPanelTemplate>
@@ -412,6 +426,7 @@
                       IsRunning="{Binding IsOpen}"
                       IsCurrent="{Binding IsInFront}"
                       IsIsolated="{Binding IsIsolated}"
+                      LiveActivity="{Binding LiveActivity}"
                       HasAttention="{Binding HasAttention}"
                       HasAgentActivity="{Binding HasAgentActivity}"
                       CanClose="{Binding CanClose}"
@@ -499,6 +514,13 @@
         </DockPanel>
       </Border>
 
+      <components:CliAgentsView
+          DockPanel.Dock="{Binding WorkspacePanelDock}"
+          Width="{controls:TextScaled 304}"
+          MaxWidth="{Binding #WorkspaceBody.Bounds.Width}"
+          Margin="{controls:Inset Horizontal=Sm}"
+          IsVisible="{Binding ShowCliAgents}" />
+
       <!-- Margin on the window side only, by dock class: the canvas already
            keeps the gap on its side, and carrying Sm on both edges made the
            strip stand twice as far from the panels as anything else does. -->
@@ -568,7 +590,13 @@
                     PointerExited="OnCollapsedPanelPointerExited"
                     GotFocus="OnCollapsedPanelGotFocus"
                     LostFocus="OnCollapsedPanelLostFocus"
-                    ToolTip.Tip="{Binding Title}">
+                    AutomationProperties.ItemStatus="{Binding LiveActivity.Description}">
+                  <ToolTip.Tip>
+                    <MultiBinding Converter="{x:Static converters:ActivityLabelConverter.Instance}">
+                      <Binding Path="Title" />
+                      <Binding Path="LiveActivity" />
+                    </MultiBinding>
+                  </ToolTip.Tip>
                   <!-- Heard as "Restore Terminal, needs attention": the dot
                        and the robot are drawn for the eye, and the name is
                        where a screen reader learns the same. -->
@@ -581,6 +609,11 @@
                   </AutomationProperties.Name>
                   <Panel>
                     <icons:SymbolIcon Symbol="{Binding IconSymbol}" FontSize="{controls:TextScaled 18}" />
+                    <controls:ActivityIndicator
+                        Activity="{Binding LiveActivity}"
+                        Margin="{controls:Inset Left=Sm, Top=Sm, Scale=-1}"
+                        HorizontalAlignment="Left" VerticalAlignment="Top"
+                        IsHitTestVisible="False" AutomationProperties.AccessibilityView="Raw" />
                     <controls:SignalDot
                         HorizontalAlignment="Right" VerticalAlignment="Top"
                         IsVisible="{Binding HasAttention}" />

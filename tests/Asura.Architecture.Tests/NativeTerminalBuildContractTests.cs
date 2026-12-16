@@ -41,6 +41,8 @@ public sealed partial class NativeTerminalBuildContractTests
             StringComparison.Ordinal);
         Assert.Contains("zig_archive_extension=\"zip\"", script, StringComparison.Ordinal);
         Assert.Contains("zig_executable=\"zig.exe\"", script, StringComparison.Ordinal);
+        Assert.Contains("installed_import_library=\"lib/ghostty-vt.lib\"", script, StringComparison.Ordinal);
+        Assert.Contains("objdump -p", script, StringComparison.Ordinal);
     }
 
     [Fact]
@@ -467,13 +469,15 @@ public sealed partial class NativeTerminalBuildContractTests
             .Select(match => match.Groups["type"].Value)
             .ToArray();
 
-        Assert.Equal(28, rootedLayouts.Length);
+        Assert.Equal(29, rootedLayouts.Length);
         Assert.Equal(
             rootedLayouts.Length,
             rootedLayouts.Distinct(StringComparer.Ordinal).Count());
         Assert.Contains("GhosttyVtString", rootedLayouts, StringComparer.Ordinal);
         Assert.Contains("GhosttyVtClipboardWrite", rootedLayouts, StringComparer.Ordinal);
         Assert.Contains("GhosttyVtClipboardContent", rootedLayouts, StringComparer.Ordinal);
+        Assert.Contains("GhosttyVtProgressReport", rootedLayouts, StringComparer.Ordinal);
+        Assert.Contains("Marshal.SizeOf<GhosttyVtProgressReport>(), 16", source, StringComparison.Ordinal);
         Assert.Contains(
             "GhosttyVtKittyVirtualPlacementRenderInfo",
             rootedLayouts,

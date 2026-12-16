@@ -535,6 +535,13 @@ internal sealed class QaApplication : Avalonia.Application
             },
             ClickFirst: WorkspacesText.ViewOpenTransfers,
             PrepareCapture: CloseTransferManagerAfterRoute),
+        new("workspace-cli-agents", ShowCliAgents),
+        new("workspace-cli-agents-minimum", ShowCliAgents, Width: 640, Height: 480),
+        new(
+            "workspace-cli-launch",
+            ShowCliAgents,
+            ClickFirst: ShellText.CliNewAgent,
+            PrepareCapture: CloseCliLaunchAfterRoute),
         // The agent panel's conversation layout is otherwise unreviewable: the
         // harness has no provider and reaches no endpoint, so every other route
         // can only render the panel's empty state.
@@ -1677,6 +1684,66 @@ internal sealed class QaApplication : Avalonia.Application
         foreach (var workspaceItem in viewModel.Workspaces)
         {
             workspaceItem.HasAgentActivity = false;
+        }
+    }
+
+    private static void CloseCliLaunchAfterRoute(MainWindow window)
+    {
+        var button = NamedControl<Button>(window, ShellText.CliNewAgent);
+        s_undoAfterRoute.Add(() => button.RaiseEvent(new RoutedEventArgs(Button.ClickEvent)));
+    }
+
+    // Two real terminal view models, both offscreen. The fixture presents
+    // activity records without opening a PTY or invoking either CLI.
+    private static void ShowCliAgents(MainWindowViewModel viewModel)
+    {
+        viewModel.ShowWorkspace();
+        var workspace = viewModel.RuntimeWorkspace
+            ?? throw new InvalidOperationException("The CLI agent capture needs a workspace.");
+        var build = workspace.Tabs[0].Panels[0];
+        var before = build.LiveActivity;
+        build.LiveActivity = new ActivitySummary(Running: 1, Progress: 64);
+        var waiting = AddAgent("review", "Review migration",
+        [
+            new("", TerminalActivityState.Working, TerminalActivitySource.Program,
+                1, QaData.Now.AddMinutes(-4), 75, "codex", "Review"),
+            new("auth", TerminalActivityState.Blocked, TerminalActivitySource.Program,
+                2, QaData.Now.AddSeconds(-42), App: "codex", Kind: "permission"),
+        ]);
+        var running = AddAgent("build", "Integration tests",
+        [
+            new("", TerminalActivityState.Working, TerminalActivitySource.Program,
+                1, QaData.Now.AddMinutes(-2), 36, "claude-code"),
+        ]);
+        s_undoAfterRoute.Add(() =>
+        {
+            viewModel.ShowCliAgents = false;
+            build.LiveActivity = before;
+            workspace.Tabs.Remove(waiting);
+            workspace.Tabs.Remove(running);
+            waiting.DisposePanels();
+            running.DisposePanels();
+            viewModel.RefreshActivity();
+        });
+
+        viewModel.ShowCliAgents = true;
+        viewModel.RefreshActivity();
+        viewModel.RefreshCliAgents();
+        viewModel.CliAgents[0].Expanded = true;
+
+        RuntimeTabViewModel AddAgent(string id, string title, IReadOnlyList<TerminalActivityRecord> records)
+        {
+            var tab = new RuntimeTabViewModel(new TabInstanceId($"qa-cli-{id}"), title, "local");
+            var panelId = new PanelInstanceId($"qa-cli-{id}");
+            var terminal = new TerminalRuntimePanelViewModel(
+                panelId, title, new UnusedConnectionRuntime(offline: true), BuiltInConnections.Local,
+                new SessionOwner(HostMode.Desktop, viewModel.WindowId, workspace.Id, tab.Id, panelId),
+                PanelStartupBehavior.None, null, viewModel.SessionClient, viewModel.ClientId,
+                new TerminalStartupCommandDispatcher(new MemoryOnlyAuditStore(), new QaTimeProvider()));
+            terminal.TerminalActivity.Apply(new TerminalActivitySnapshot(records.Count, records, IsInitial: true));
+            tab.AddPanel(terminal);
+            workspace.Tabs.Add(tab);
+            return tab;
         }
     }
 

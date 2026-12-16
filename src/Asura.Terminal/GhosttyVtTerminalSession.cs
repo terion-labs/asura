@@ -13,9 +13,10 @@ namespace Asura.Terminal;
 /// Cross-platform terminal session whose one canonical VT state is owned by
 /// libghostty-vt and whose presentation is drawn by Asura/Avalonia.
 /// </summary>
-internal sealed partial class GhosttyVtTerminalSession : ITerminalPanelSession
+internal sealed partial class GhosttyVtTerminalSession : ITerminalPanelSession, ITerminalActivitySource
 {
     private readonly object _gate = new();
+    private readonly TerminalActivityTracker _activity = new();
     private readonly TerminalLaunchRequest _launch;
     private readonly IPortablePtyConnection _pty;
     private readonly bool _shellIntegrationApplied;
@@ -162,6 +163,7 @@ internal sealed partial class GhosttyVtTerminalSession : ITerminalPanelSession
         catch (Exception exception)
         {
             var original = ExceptionDispatchInfo.Capture(exception);
+            _activity.Dispose();
             try
             {
                 DisposeNativeHandles();
@@ -483,6 +485,15 @@ internal sealed partial class GhosttyVtTerminalSession : ITerminalPanelSession
         }
     }
 
+    public IAsyncEnumerable<TerminalActivitySnapshot> WatchActivityAsync(CancellationToken cancellationToken) =>
+        _activity.WatchAsync(cancellationToken);
+
+    private void CaptureProgramStatusUnsafe(TerminalProgramReport report) => _activity.Program(report);
+
+    private void CaptureProgramResetUnsafe() => _activity.Reset();
+
+    private void CaptureProgressUnsafe(int state, int? progress) => _activity.Progress(state, progress);
+
     public async IAsyncEnumerable<PanelNotificationEvent> WatchNotificationsAsync(
         long afterSequence,
         [EnumeratorCancellation] CancellationToken cancellationToken)
@@ -573,6 +584,7 @@ internal sealed partial class GhosttyVtTerminalSession : ITerminalPanelSession
             {
                 _interactiveStateSequence = update.Sequence;
                 _interactiveState = update.Snapshot;
+                _activity.Interactive(update.Snapshot);
             }
         }
 
@@ -626,6 +638,7 @@ internal sealed partial class GhosttyVtTerminalSession : ITerminalPanelSession
             else
             {
                 _closed = true;
+                _activity.Dispose();
                 _rendererAttached = false;
                 _clipboardWriteRequested = null;
             }
@@ -789,6 +802,7 @@ internal sealed partial class GhosttyVtTerminalSession : ITerminalPanelSession
             if (!_processExited)
             {
                 _processExited = true;
+                _activity.Exit();
                 _writes.Writer.TryComplete();
             }
 
@@ -826,6 +840,7 @@ internal sealed partial class GhosttyVtTerminalSession : ITerminalPanelSession
                 exception);
             var detail = FailureDetail(stableCode);
             _failure = new SessionFailure(stableCode, detail, true);
+            _activity.Exit();
             _writes.Writer.TryComplete(exception);
             PublishUnsafe(SessionLifecycle.Failed, SessionHealth.Failed, detail);
         }
