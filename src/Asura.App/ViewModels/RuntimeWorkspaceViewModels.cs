@@ -2150,6 +2150,8 @@ public sealed class TerminalRuntimePanelViewModel : RuntimePanelViewModel, IPane
     private EnsureTerminalSessionRequest? _sessionRequest;
     private readonly Func<TerminalRuntimePanelViewModel, SessionId, CancellationToken, IReadOnlyDictionary<string, string>>? _cliEnvironment;
     internal bool HasCliChannel => _cliEnvironment is not null;
+    internal Func<TerminalRuntimePanelViewModel, SessionId, string[], CancellationToken, Task<CliResponse>>? CliCommandHandler { get; set; }
+
     private CancellationTokenSource? _notificationWatch;
     private CancellationTokenSource? _activityWatch;
     private SessionId? _notificationWatchSessionId;

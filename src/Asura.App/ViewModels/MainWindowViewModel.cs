@@ -11344,6 +11344,9 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             multiplexerSession ??= TerminalMultiplexerSession.CreateAutomatic();
         }
 
+        var cliEnvironment = _cliChannel is not null && multiplexerSession is null && sessionRole == PanelSessionRole.Primary
+            && connection.ConnectionKind == ConnectionKind.Local && !WorkspaceUsesIsolation(workspaceId)
+            ? CreateCliRegistration(_cliChannel, _uiThreadDispatcher) : null;
         return new TerminalRuntimePanelViewModel(
             resolvedPanelId,
             title,
@@ -11371,10 +11374,10 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             multiplexerCoordinator: _terminalMultiplexerCoordinator,
             multiplexerSession: multiplexerSession,
             connectionDisplayName: WorkspaceConnectionDisplayName(workspaceId, connection),
-            cliEnvironment: _cliChannel is not null && multiplexerSession is null && sessionRole == PanelSessionRole.Primary
-                && connection.ConnectionKind == ConnectionKind.Local
-                && !WorkspaceUsesIsolation(workspaceId)
-                ? RegisterCliTerminal : null);
+            cliEnvironment: cliEnvironment)
+        {
+            CliCommandHandler = cliEnvironment is null ? null : HandleCliCommandAsync,
+        };
     }
 
     private static KeymapProfile? ResolveTerminalKeymap(

@@ -10,16 +10,18 @@ public sealed partial class MainWindowViewModel
 {
     private readonly ICliAgentChannel? _cliChannel;
 
-    private IReadOnlyDictionary<string, string> RegisterCliTerminal(
-        TerminalRuntimePanelViewModel panel, SessionId session, CancellationToken lifetime) =>
-        _cliChannel!.Register(async (args, token) =>
+    // The channel and UI dispatcher are shared by desktop windows. Resolve the
+    // handler only on the UI thread, after any queued tab transfer has committed.
+    private static Func<TerminalRuntimePanelViewModel, SessionId, CancellationToken, IReadOnlyDictionary<string, string>>
+        CreateCliRegistration(ICliAgentChannel channel, IUiThreadDispatcher dispatcher) =>
+        (panel, session, lifetime) => channel.Register(async (args, token) =>
         {
             Task<CliResponse>? operation = null;
-            await _uiThreadDispatcher.InvokeAsync(() =>
+            await dispatcher.InvokeAsync(() =>
             {
-                operation = HandleCliCommandAsync(panel, session, args, token);
+                operation = panel.CliCommandHandler?.Invoke(panel, session, args, token);
             }, token);
-            return await (operation ?? throw new InvalidOperationException());
+            return operation is null ? CliResponse.Error("invalid_session") : await operation;
         }, lifetime);
 
     internal void SetCliAccess(CliAgentRow row, bool enabled)
