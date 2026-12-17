@@ -6,6 +6,27 @@ namespace Asura.Architecture.Tests;
 public sealed class AgentCommandChannelTests
 {
     [Fact]
+    public void TerminalMcpConfigurationPassesNoCredentialsOnTheCommandLine()
+    {
+        using var channel = new AgentCommandChannel();
+        var environment = channel.Register((_, _) => throw new InvalidOperationException(), CancellationToken.None);
+        var codex = environment["ASURA_CODEX_MCP"];
+        var claude = environment["ASURA_CLAUDE_MCP"];
+        foreach (var value in new[] { codex, claude })
+        {
+            Assert.DoesNotContain(environment["ASURA_SESSION_KEY"], value, StringComparison.Ordinal);
+            Assert.DoesNotContain(environment["ASURA_PIPE"], value, StringComparison.Ordinal);
+        }
+
+        Assert.StartsWith("mcp_servers.asura_terminal=", codex, StringComparison.Ordinal);
+        Assert.Contains("ASURA_SESSION_KEY", codex, StringComparison.Ordinal);
+        using var config = System.Text.Json.JsonDocument.Parse(claude);
+        var server = config.RootElement.GetProperty("mcpServers").GetProperty("asura_terminal");
+        Assert.Equal(environment["ASURA_CLI"], server.GetProperty("command").GetString());
+        Assert.Equal("[\"agent\",\"mcp\"]", server.GetProperty("args").GetRawText());
+    }
+
+    [Fact]
     public async Task LivePipeBindsEachKeyToOneTerminalAndRejectsExpiredKeys()
     {
         using var channel = new AgentCommandChannel();

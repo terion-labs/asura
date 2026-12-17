@@ -26,7 +26,7 @@ public sealed partial class MainWindowViewModel
             return false;
         }
 
-        if (HasOverlay || !TryCliCommand(executable, arguments, out var command)
+        if (HasOverlay || !TryAgentLaunchCommand(workspace, connection, executable, arguments, out var command)
             || directory.Any(char.IsControl))
         {
             SetError(ShellText.CliInvalid);
@@ -100,6 +100,37 @@ public sealed partial class MainWindowViewModel
                 TrackRecentSession(agent);
             }, token);
     }
+
+    private bool TryAgentLaunchCommand(RuntimeWorkspaceViewModel workspace, ConnectionProfile connection,
+        string executable, string arguments, out string command)
+    {
+        if (!TryCliCommand(executable, arguments, out command))
+        {
+            return false;
+        }
+
+        if (_cliChannel is null || workspace.IsolationBinding is not null || WorkspaceUsesIsolation(workspace.Id)
+            || connection.Endpoint is not ConnectionEndpoint.Local local)
+        {
+            return true;
+        }
+
+        // The only expansions in this command are fixed references to
+        // Asura's per-terminal configuration. Keep profile arguments literal.
+        string Variable(string name) => !OperatingSystem.IsWindows() ? $"\"${name}\""
+            : IsPowerShell(local.ShellPath) ? $"\"$env:{name}\"" : $"\"%{name}_CMD%\"";
+        var flags = executable switch
+        {
+            "codex" => $" -c {Variable("ASURA_CODEX_MCP")}",
+            "claude" => $" --mcp-config={Variable("ASURA_CLAUDE_MCP")}",
+            _ => string.Empty,
+        };
+        command = command.Insert(executable.Length, flags);
+        return true;
+    }
+
+    private static bool IsPowerShell(string? path) =>
+        Path.GetFileNameWithoutExtension(path)?.ToUpperInvariant() is "PWSH" or "POWERSHELL";
 
     // Dispatch through the existing one-shot audited startup batch. Restrict
     // tokens to a portable shell-safe alphabet. The UI takes one argument per

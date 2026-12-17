@@ -99,7 +99,8 @@ public sealed partial class MainWindowViewModel
         var agent = CliRegistry.ForConnection(target.Id).FirstOrDefault(item =>
             string.Equals(item.Name, options.Profile, StringComparison.OrdinalIgnoreCase))
             ?? CliAgentRegistry.FindBuiltIn(options.Profile);
-        if (agent is null || !TryCliCommand(agent.Executable, agent.LaunchArguments(target.Id), out var command))
+        if (agent is null || FindConnection(target.Id) is not { } connection
+            || !TryAgentLaunchCommand(workspace, connection, agent.Executable, agent.LaunchArguments(target.Id), out var command))
         {
             return CliResponse.Error("unknown_profile");
         }

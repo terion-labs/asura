@@ -8,6 +8,7 @@ using System.Text.Json.Nodes;
 using Asura.App.ViewModels;
 using Asura.Application;
 using Asura.Infrastructure;
+using Asura.Mcp.Server;
 
 namespace Asura.Desktop;
 
@@ -53,12 +54,30 @@ public sealed class AgentCommandChannel : ICliAgentChannel, IDisposable
         var key = RandomNumberGenerator.GetHexString(64);
         _registrations[key] = new(handle, lifetime);
         lifetime.Register(() => _registrations.TryRemove(key, out _));
-        return new Dictionary<string, string>(StringComparer.Ordinal)
+        var executable = Environment.ProcessPath ?? "asura";
+        // Pass only the names of environment variables to Codex. Neither
+        // provider's command line or saved shell history should contain a key.
+        var path = JsonValue.Create(executable).ToJsonString();
+        var environment = new Dictionary<string, string>(StringComparer.Ordinal)
         {
             [PipeVariable] = _name,
             [KeyVariable] = key,
-            ["ASURA_CLI"] = Environment.ProcessPath ?? "asura",
+            ["ASURA_CLI"] = executable,
+            ["ASURA_CODEX_MCP"] = "mcp_servers.asura_terminal={command=" + path
+                + ",args=[\"agent\",\"mcp\"],env_vars=[\"ASURA_PIPE\",\"ASURA_SESSION_KEY\",\"DOTNET_ROOT\",\"DOTNET_ROOT_ARM64\"],tool_timeout_sec=300}",
+            ["ASURA_CLAUDE_MCP"] = "{\"mcpServers\":{\"asura_terminal\":{\"command\":" + path
+                + ",\"args\":[\"agent\",\"mcp\"]}}}",
         };
+        if (OperatingSystem.IsWindows())
+        {
+            // cmd.exe expands variables into the raw Windows argument string.
+            foreach (var variable in new[] { "ASURA_CODEX_MCP", "ASURA_CLAUDE_MCP" })
+            {
+                environment[variable + "_CMD"] = environment[variable].Replace("\"", "\\\"", StringComparison.Ordinal);
+            }
+        }
+
+        return environment;
     }
 
     public void Dispose()
@@ -128,6 +147,7 @@ public sealed class AgentCommandChannel : ICliAgentChannel, IDisposable
 
     public static async Task<int> RunAsync(string[] args, CancellationToken cancellationToken)
     {
+        var stdio = args is ["agent", "mcp"];
         try
         {
             if (args is ["skill", "show"] or ["agent", "--help"])
@@ -146,8 +166,19 @@ public sealed class AgentCommandChannel : ICliAgentChannel, IDisposable
             if (name is null || !name.StartsWith("asura-", StringComparison.Ordinal)
                 || name.Length != 22 || !name[6..].All(char.IsAsciiHexDigit) || key is not { Length: 64 })
             {
-                Console.WriteLine(CliResponse.Error("outside_asura_terminal").Json);
+                if (!stdio)
+                {
+                    Console.WriteLine(CliResponse.Error("outside_asura_terminal").Json);
+                }
+
                 return 1;
+            }
+
+            if (stdio)
+            {
+                await TerminalMcpServer.RunAsync(
+                    (command, token) => ExchangeAsync(name, key, command, token), cancellationToken).ConfigureAwait(false);
+                return 0;
             }
 
             var result = await ExchangeAsync(name, key, args, cancellationToken).ConfigureAwait(false);
@@ -157,7 +188,11 @@ public sealed class AgentCommandChannel : ICliAgentChannel, IDisposable
         catch (Exception error) when (error is IOException or TimeoutException or UnauthorizedAccessException
             or OperationCanceledException or InvalidDataException or JsonException or ArgumentOutOfRangeException)
         {
-            Console.WriteLine(CliResponse.Error("channel_unavailable").Json);
+            if (!stdio)
+            {
+                Console.WriteLine(CliResponse.Error("channel_unavailable").Json);
+            }
+
             return 1;
         }
     }
@@ -208,14 +243,24 @@ public sealed class AgentCommandChannel : ICliAgentChannel, IDisposable
         return Encoding.UTF8.GetString(bytes);
     }
 
-    private const string Guide = """
+    internal const string InstalledSkill = """
         ---
         name: asura
-        description: Delegate work in Asura terminals and use the current workspace's approved tools.
+        description: In an Asura terminal, use this when asked to task Claude, Codex or another agent, coordinate panels or use workspace tools.
         ---
+        Check whether ASURA_CLI is set without printing the environment. If absent, this skill does not apply.
+        For the current commands and delegation workflow run "$ASURA_CLI" skill show
+        (PowerShell: & $env:ASURA_CLI skill show). Never print the session key.
+        """;
+
+    private const string Guide = """
         Use "$ASURA_CLI" as the executable inside an Asura terminal. Never print the session key.
         Run whoami first. Local agents have access by default. If enabled is false, ask the human
         to check Allow Asura Tools in the CLI Agents session menu.
+        For a request like "task Claude to write a story", use delegate_to_agent if available or run
+        "$ASURA_CLI" agent run claude --task "Write a story". Wait for the returned id with
+        "$ASURA_CLI" agent wait ID. If blocked, point the user to that panel for approval or sign-in.
+        Prefer this workflow over a nested CLI or another app unless the user specifies otherwise.
         agents list | panels list | agent profiles
         agent run PROFILE [--name NAME] [--role TEXT] [--task TEXT] [--split right|down | --background] [--connection REF]
         agent send TARGET TEXT | agent reply TEXT | agent inbox | agent wait TARGET | agent wait --children any|all
@@ -240,7 +285,7 @@ public sealed class AgentCommandChannel : ICliAgentChannel, IDisposable
             if (!File.Exists(path))
             {
                 using var file = new FileStream(path, FileMode.CreateNew, FileAccess.Write);
-                file.Write(Encoding.UTF8.GetBytes(Guide));
+                file.Write(Encoding.UTF8.GetBytes(InstalledSkill));
             }
         }
 

@@ -100,7 +100,8 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
         Assert.NotSame(previous, launched);
         Assert.Equal(split, ReferenceEquals(tab, model.RuntimeWorkspace.ActiveTab));
         Assert.Equal("/project", launched.Connection.Startup.Directory);
-        Assert.Equal("claude \"--debug\"", Assert.Single(launched.StartupCommands));
+        var config = OperatingSystem.IsWindows() ? "%ASURA_CLAUDE_MCP_CMD%" : "$ASURA_CLAUDE_MCP";
+        Assert.Equal($"claude --mcp-config=\"{config}\" \"--debug\"", Assert.Single(launched.StartupCommands));
         Assert.Equal(target.Id, probe.LastCommand.Connection.Id);
         await launched.Initialization;
         Assert.Equal("Claude Code", CliAgentRow.Identify(launched.TerminalActivity));

@@ -102,6 +102,7 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
         Assert.False((await call(["agent", "limits", "2", "1"], token)).Success);
         var receipt = await call(["agent", "run", "claude", "--name", "review"], token);
         Assert.True(receipt.Success, receipt.Json);
+        Assert.Contains("ASURA_CLAUDE_MCP", Assert.Single(texts), StringComparison.Ordinal);
         Assert.Equal(2, waits);
         var child = Assert.IsType<TerminalRuntimePanelViewModel>(model.ActivePanel);
         Assert.NotSame(panel, child);

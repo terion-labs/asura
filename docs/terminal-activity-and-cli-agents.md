@@ -74,6 +74,19 @@ The tool list follows the workspace’s live panels and can include browser acti
 
 ## Delegate work between panels
 
+For a local **Codex** or **Claude Code** session started from **CLI Agents**, try “Task Claude to write a story.” Asura registers a terminal-specific MCP server named `asura_terminal` for the new process. It offers `delegate_to_agent`, `wait_for_agent`, `reply_to_parent` and `asura_cli`. Workers launched from these agents get the same tools. A provider may require approval before using a tool.
+
+The server communicates over standard input and output and routes each request through the terminal’s existing command channel. It opens no network port, writes no provider settings and works independently of the optional HTTP MCP server. The usual Asura permissions apply. Turning off **Allow Asura Tools** revokes access even if the provider still displays the tools.
+
+When launching by hand in a local Asura terminal, use the following commands in a POSIX shell to register the same tools.
+
+```sh
+codex --no-daemon -c "$ASURA_CODEX_MCP"
+claude --mcp-config="$ASURA_CLAUDE_MCP"
+```
+
+For other skill-aware agents or plain shell launches, run `"$ASURA_CLI" skill install` once, then start a new agent session. The installed skill checks for Asura and reads the current guide from the CLI. An existing conversation may need an explicit request to use `"$ASURA_CLI" skill show`. Recognition of an already running process cannot add tools to its startup configuration.
+
 List participating agents and available profiles. Profiles include the built-in catalog and saved launch settings for the connection. A catalog entry alone does not verify installation.
 
 ```sh
