@@ -283,6 +283,15 @@ internal sealed class ShellCommandExecutor(
             case ApplicationCommandActionKind.ToggleSidebar:
                 presentation.ToggleSidebar();
                 return;
+            case ApplicationCommandActionKind.ToggleCliAgents:
+                viewModel.ShowCliAgents = !viewModel.ShowCliAgents;
+                break;
+            case ApplicationCommandActionKind.NextCliAgent:
+                if (await viewModel.FocusNextCliAgentAsync())
+                {
+                    presentation.FocusActivePanel();
+                }
+                break;
             case ApplicationCommandActionKind.ToggleAgentPanel:
                 presentation.ToggleAgentPanel();
                 return;

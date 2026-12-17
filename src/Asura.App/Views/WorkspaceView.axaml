@@ -46,6 +46,49 @@
     </ControlTheme>
   </UserControl.Resources>
   <UserControl.Styles>
+    <!-- Keep both views mounted so changing the tab edge or closing the list
+         preserves the tab scroll position and the user's splitter position. -->
+    <Style Selector="Border#WorkspaceSidebar">
+      <Setter Property="Width" Value="190" />
+      <Setter Property="Padding" Value="{controls:Inset Horizontal=Sm, Bottom=Sm}" />
+      <Setter Property="IsVisible" Value="False" />
+    </Style>
+    <Style Selector="Border#WorkspaceSidebar.hasTabs">
+      <Setter Property="Padding" Value="{controls:Inset Sm}" />
+    </Style>
+    <Style Selector="Window.materials-enabled:not(.high-contrast) Border#WorkspaceSidebar">
+      <Setter Property="BorderBrush" Value="{DynamicResource ShellWorkspaceGlassEdgeBrush}" />
+    </Style>
+    <Style Selector="Border#WorkspaceSidebar.hasTabs, Border#WorkspaceSidebar.hasAgents">
+      <Setter Property="IsVisible" Value="True" />
+    </Style>
+    <Style Selector="Border#WorkspaceSidebar.hasAgents">
+      <Setter Property="Width" Value="{controls:TextScaled 280}" />
+    </Style>
+    <Style Selector="Border#WorkspaceSidebar:not(.hasAgents) components|RuntimeTabStripView#RuntimeTabStripSide, Border#WorkspaceSidebar:not(.hasTabs) components|CliAgentsView">
+      <Setter Property="Grid.RowSpan" Value="3" />
+    </Style>
+    <Style Selector="Border#WorkspaceSidebar.hasTabs components|CliAgentsView">
+      <Setter Property="Grid.Row" Value="2" />
+    </Style>
+    <!-- Leave the terminal outline open around the bot so the two silhouettes
+         stay distinct on every button background. -->
+    <Style Selector="Path.CliAgentsGlyph">
+      <Setter Property="Width" Value="18" />
+      <Setter Property="Height" Value="18" />
+      <Setter Property="Stroke" Value="{Binding $parent[Button].Foreground}" />
+      <Setter Property="StrokeThickness" Value="1.15" />
+      <Setter Property="StrokeLineCap" Value="Round" />
+      <Setter Property="StrokeJoin" Value="Round" />
+      <Setter Property="Data" Value="M6,14.5 H3.5 Q1,14.5 1,12 V4 Q1,1.5 3.5,1.5 H12.5 Q15,1.5 15,4 V7
+          M1,5 H15 M4,7.5 L6,9.5 L4,11.5
+          M12.5,7.5 V10 M10.5,10 H14.5 Q17,10 17,12.5 V14 Q17,16.5 14.5,16.5 H10.5 Q8,16.5 8,14 V12.5 Q8,10 10.5,10 Z
+          M11,12.8 V13.8 M14,12.8 V13.8" />
+    </Style>
+    <Style Selector="Button.CliAgentsToggle.active">
+      <Setter Property="Background" Value="{DynamicResource ShellAccentSoftBrush}" />
+      <Setter Property="Foreground" Value="{DynamicResource ShellAccentTextBrush}" />
+    </Style>
     <!-- All of the panel's geometry lives here, not on the element: an inline
          value would silence whichever of these the state asks for, and the
          resize handle needs local values it can set and clear. Docked is the
@@ -98,6 +141,7 @@
   <Grid RowDefinitions="Auto,Auto,*,Auto">
     <Border
         Classes="TopChrome"
+        VerticalAlignment="Top"
         MinHeight="{Binding $parent[views:MainWindow].TitleBarChromeHeight}"
         WindowDecorationProperties.ElementRole="TitleBar">
       <Grid ColumnDefinitions="Auto,*,Auto" Margin="{Binding $parent[views:MainWindow].WindowTitleBarContentMargin}" ColumnSpacing="{DynamicResource ShellSpaceSm}">
@@ -121,6 +165,11 @@
             AutomationProperties.Name="{Binding WorkspacesMenuName}">
           <Panel>
             <icons:SymbolIcon Symbol="CalendarWeekNumbers" FontSize="{DynamicResource ShellIconSizeMd}" />
+            <controls:ActivityIndicator
+                Activity="{Binding MenuActivity}"
+                Margin="{controls:Inset Left=Sm, Bottom=Sm, Scale=-1}"
+                HorizontalAlignment="Left" VerticalAlignment="Bottom"
+                IsHitTestVisible="False" AutomationProperties.AccessibilityView="Raw" />
             <controls:SignalDot
                 HorizontalAlignment="Right"
                 VerticalAlignment="Top"
@@ -132,8 +181,10 @@
         </Button>
         <components:RuntimeTabStripView
             x:Name="RuntimeTabStrip"
+            Classes="top"
             Grid.Column="1"
             HorizontalAlignment="Left"
+            Margin="{controls:Inset Vertical=Xs}"
             Tabs="{Binding RuntimeWorkspace.Tabs}"
             Orientation="Horizontal"
             IconPickerPlacement="BottomEdgeAlignedLeft"
@@ -300,6 +351,18 @@
               </Arc>
             </Panel>
           </Button>
+          <Button
+              x:Name="TitleBarCliAgentsButton"
+              Classes="IconButton CliAgentsToggle"
+              Classes.active="{Binding ShowCliAgents}"
+              IsVisible="{Binding !IsWorkspaceRailVisible}"
+              Click="OnToggleCliAgents"
+              ToolTip.Tip="{Binding ToggleCliAgents, Source={x:Static vm:ShortcutTips.Current}}"
+              AutomationProperties.Name="{x:Static v:ShellText.CliAgents}">
+            <Viewbox Width="{controls:TextScaled 18}" Height="{controls:TextScaled 18}" IsHitTestVisible="False">
+              <Path Classes="CliAgentsGlyph" />
+            </Viewbox>
+          </Button>
           <Button x:Name="TitleBarSettingsButton" Classes="IconButton" Click="OnShowSettingsClick" ToolTip.Tip="{Binding Settings, Source={x:Static vm:ShortcutTips.Current}}" AutomationProperties.Name="{x:Static v:CommonText.Settings}" IsVisible="{Binding !IsWorkspaceRailVisible}"><icons:SymbolIcon Symbol="Settings" FontSize="{DynamicResource ShellIconSizeMd}" /></Button>
           <Button Classes="IconButton" Click="OnLockShellClick" ToolTip.Tip="{x:Static v:WorkspacesText.ViewLockAsura}" AutomationProperties.Name="{x:Static v:WorkspacesText.ViewLockAsura}" IsVisible="{Binding ApplicationSecurityEditor.IsProtectionEnabled}"><icons:SymbolIcon Symbol="LockClosed" FontSize="{DynamicResource ShellIconSizeMd}" /></Button>
         </StackPanel>
@@ -412,6 +475,7 @@
                       IsRunning="{Binding IsOpen}"
                       IsCurrent="{Binding IsInFront}"
                       IsIsolated="{Binding IsIsolated}"
+                      LiveActivity="{Binding LiveActivity}"
                       HasAttention="{Binding HasAttention}"
                       HasAgentActivity="{Binding HasAgentActivity}"
                       CanClose="{Binding CanClose}"
@@ -460,11 +524,8 @@
               <icons:SymbolIcon HorizontalAlignment="Center" VerticalAlignment="Center" Symbol="Add" FontSize="{DynamicResource ShellIconSizeSm}" />
             </Button>
           </StackPanel>
-          <!-- Settings, at the foot of the rail on every platform, after the
-               workspaces in the Tab order. On a Mac the app menu and ⌘, reach
-               it too. An update Asura has found waits just above it until it
-               is installed: one click downloads it and restarts into it, the
-               button turning a spinner until Asura restarts. -->
+          <!-- Keep CLI Agents and Settings together at the foot of the rail.
+               Updates appear above the pair without moving either button. -->
           <StackPanel DockPanel.Dock="Bottom" Spacing="{DynamicResource ShellSpaceSm}">
             <Button
                 x:Name="RailUpdateButton"
@@ -485,6 +546,20 @@
               </Panel>
             </Button>
             <Button
+                x:Name="RailCliAgentsButton"
+                Classes="IconButton CliAgentsToggle"
+                Classes.active="{Binding ShowCliAgents}"
+                Width="{DynamicResource ShellTileSizeMd}"
+                Height="{DynamicResource ShellTileSizeMd}"
+                HorizontalAlignment="Center"
+                Click="OnToggleCliAgents"
+                ToolTip.Tip="{Binding ToggleCliAgents, Source={x:Static vm:ShortcutTips.Current}}"
+                AutomationProperties.Name="{x:Static v:ShellText.CliAgents}">
+              <Viewbox Width="{controls:TextScaled 18}" Height="{controls:TextScaled 18}" IsHitTestVisible="False">
+                <Path Classes="CliAgentsGlyph" />
+              </Viewbox>
+            </Button>
+            <Button
                 x:Name="RailSettingsButton"
                 Classes="IconButton"
                 Width="{DynamicResource ShellTileSizeMd}"
@@ -499,41 +574,64 @@
         </DockPanel>
       </Border>
 
-      <!-- Margin on the window side only, by dock class: the canvas already
-           keeps the gap on its side, and carrying Sm on both edges made the
-           strip stand twice as far from the panels as anything else does. -->
+      <!-- The canvas supplies the inner gap. Standalone CLI Agents follows
+           the workspace rail, and vertical tabs choose the shared edge. -->
       <Border
-          Width="190"
+          x:Name="WorkspaceSidebar"
+          MaxWidth="{Binding #WorkspaceBody.Bounds.Width}"
           Classes="FloatingSidebar"
-          Classes.workspaceLeft="{Binding IsTabStripDockedLeft}"
-          Classes.workspaceRight="{Binding IsTabStripDockedRight}"
+          Classes.workspaceLeft="{Binding IsWorkspaceSidebarOnLeft}"
+          Classes.workspaceRight="{Binding !IsWorkspaceSidebarOnLeft}"
+          Classes.hasTabs="{Binding IsTabStripVisibleOnSide}"
+          Classes.hasAgents="{Binding ShowCliAgents}"
           controls:Concentric.IsEnabled="True"
-          Padding="{controls:Inset Sm}"
-          DockPanel.Dock="{Binding TabStripDock}"
-          IsVisible="{Binding IsTabStripVisibleOnSide}">
-        <components:RuntimeTabStripView
-            x:Name="RuntimeTabStripSide"
-            Tabs="{Binding RuntimeWorkspace.Tabs}"
-            Orientation="Vertical"
-            IconPickerPlacement="{Binding SideTabIconPickerPlacement}"
-            AutomationProperties.Name="{x:Static v:ShellText.TabStripTabsName}"
-            AddTabRequested="OnShowNewItemClick"
-            ActivateRequested="OnActivateTabClick"
-            CloseRequested="OnCloseRuntimeTabClick"
-            TitleEditRequested="OnRuntimeTabTitleEditRequested"
-            IconEditRequested="OnRuntimeTabIconEditRequested"
-            MoveTargets="{Binding OpenWorkspaces}"
-            CurrentMoveTarget="{Binding RuntimeWorkspace}"
-            CloseOtherTabsRequested="OnCloseOtherRuntimeTabsClick"
-            MoveToWorkspaceRequested="OnMoveRuntimeTabToWorkspaceRequested"
-            TabDragEnter="OnRuntimeTabDragEnter"
-            TabDragLeave="OnRuntimeTabDragLeave"
-            TabDragOver="OnRuntimeTabDragOver"
-            TabDrop="OnRuntimeTabDrop"
-            ReorderPointerCaptureLost="OnRuntimeTabDragPointerCaptureLost"
-            ReorderPointerMoved="OnRuntimeTabDragPointerMoved"
-            ReorderPointerPressed="OnRuntimeTabDragPointerPressed"
-            ReorderPointerReleased="OnRuntimeTabDragPointerReleased" />
+          DockPanel.Dock="{Binding WorkspaceSidebarDock}">
+        <Grid>
+          <Grid.RowDefinitions>
+            <RowDefinition Height="2*" MinHeight="88" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="3*" MinHeight="180" />
+          </Grid.RowDefinitions>
+          <components:RuntimeTabStripView
+              x:Name="RuntimeTabStripSide"
+              IsVisible="{Binding IsTabStripVisibleOnSide}"
+              Tabs="{Binding RuntimeWorkspace.Tabs}"
+              Orientation="Vertical"
+              IconPickerPlacement="{Binding SideTabIconPickerPlacement}"
+              AutomationProperties.Name="{x:Static v:ShellText.TabStripTabsName}"
+              AddTabRequested="OnShowNewItemClick"
+              ActivateRequested="OnActivateTabClick"
+              CloseRequested="OnCloseRuntimeTabClick"
+              TitleEditRequested="OnRuntimeTabTitleEditRequested"
+              IconEditRequested="OnRuntimeTabIconEditRequested"
+              MoveTargets="{Binding OpenWorkspaces}"
+              CurrentMoveTarget="{Binding RuntimeWorkspace}"
+              CloseOtherTabsRequested="OnCloseOtherRuntimeTabsClick"
+              MoveToWorkspaceRequested="OnMoveRuntimeTabToWorkspaceRequested"
+              TabDragEnter="OnRuntimeTabDragEnter"
+              TabDragLeave="OnRuntimeTabDragLeave"
+              TabDragOver="OnRuntimeTabDragOver"
+              TabDrop="OnRuntimeTabDrop"
+              ReorderPointerCaptureLost="OnRuntimeTabDragPointerCaptureLost"
+              ReorderPointerMoved="OnRuntimeTabDragPointerMoved"
+              ReorderPointerPressed="OnRuntimeTabDragPointerPressed"
+              ReorderPointerReleased="OnRuntimeTabDragPointerReleased" />
+          <GridSplitter
+              x:Name="CliAgentsSplitter" Grid.Row="1"
+              Height="{DynamicResource ShellSpaceMd}" HorizontalAlignment="Stretch"
+              Background="Transparent" ResizeDirection="Rows" ResizeBehavior="PreviousAndNext"
+              AutomationProperties.Name="{x:Static v:ShellText.PanelResizeName}">
+            <GridSplitter.IsVisible>
+              <MultiBinding Converter="{x:Static BoolConverters.And}">
+                <Binding Path="IsTabStripVisibleOnSide" />
+                <Binding Path="ShowCliAgents" />
+              </MultiBinding>
+            </GridSplitter.IsVisible>
+          </GridSplitter>
+          <Border Grid.Row="1" Height="1" VerticalAlignment="Center" IsHitTestVisible="False"
+              Background="{DynamicResource ShellBorderBrush}" IsVisible="{Binding #CliAgentsSplitter.IsVisible}" />
+          <components:CliAgentsView IsVisible="{Binding ShowCliAgents}" />
+        </Grid>
       </Border>
 
       <!-- Not the agent panel — the space for it. The panel itself is one
@@ -568,7 +666,13 @@
                     PointerExited="OnCollapsedPanelPointerExited"
                     GotFocus="OnCollapsedPanelGotFocus"
                     LostFocus="OnCollapsedPanelLostFocus"
-                    ToolTip.Tip="{Binding Title}">
+                    AutomationProperties.ItemStatus="{Binding LiveActivity.Description}">
+                  <ToolTip.Tip>
+                    <MultiBinding Converter="{x:Static converters:ActivityLabelConverter.Instance}">
+                      <Binding Path="Title" />
+                      <Binding Path="LiveActivity" />
+                    </MultiBinding>
+                  </ToolTip.Tip>
                   <!-- Heard as "Restore Terminal, needs attention": the dot
                        and the robot are drawn for the eye, and the name is
                        where a screen reader learns the same. -->
@@ -581,6 +685,11 @@
                   </AutomationProperties.Name>
                   <Panel>
                     <icons:SymbolIcon Symbol="{Binding IconSymbol}" FontSize="{controls:TextScaled 18}" />
+                    <controls:ActivityIndicator
+                        Activity="{Binding LiveActivity}"
+                        Margin="{controls:Inset Left=Sm, Top=Sm, Scale=-1}"
+                        HorizontalAlignment="Left" VerticalAlignment="Top"
+                        IsHitTestVisible="False" AutomationProperties.AccessibilityView="Raw" />
                     <controls:SignalDot
                         HorizontalAlignment="Right" VerticalAlignment="Top"
                         IsVisible="{Binding HasAttention}" />

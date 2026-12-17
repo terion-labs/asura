@@ -45,7 +45,8 @@ public sealed partial class GovernedAgentRuntime
         var selected = (TerminalAgentIntentResult.Parsed)parsed;
         var panel = context.Panels.SingleOrDefault(
             candidate => candidate.PanelId == selected.PanelId);
-        if (panel?.SessionId is not { } sessionId)
+        var delivery = _cliDelivery;
+        if (panel?.SessionId is not { } sessionId || (delivery is not null && delivery.Session != sessionId))
         {
             return CreateRejectedResult(proposal, "target_changed");
         }
@@ -140,6 +141,8 @@ public sealed partial class GovernedAgentRuntime
         {
             try
             {
+                delivery?.OnDispatch();
+                actionCancellation.Token.ThrowIfCancellationRequested();
                 hostResult = await _agentTerminalHost.RunAgentTerminalActionAsync(
                         authorized.Id,
                         action,

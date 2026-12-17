@@ -267,6 +267,7 @@
     <Content Include="$(AsuraNativeTerminalArtifactDirectory)/ghostty-vt-required-exports.txt" Link="ghostty-vt-required-exports.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
     <Content Include="$(AsuraNativeTerminalArtifactDirectory)/native-terminal-build-receipt.json" Link="native-terminal-build-receipt.json" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
     <Content Include="../../licenses/native-terminal-components.json" Link="native-terminal-components.json" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="ShellIntegration/**/*" Link="ghostty/asura/%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
     <Content Include="$(AsuraNativeTerminalShellIntegrationDirectory)/MANIFEST.sha256" Link="ghostty/shell-integration/MANIFEST.sha256" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
     <Content Include="$(AsuraNativeTerminalShellIntegrationDirectory)/SHELL-INTEGRATION-NOTICE.md" Link="ghostty/shell-integration/SHELL-INTEGRATION-NOTICE.md" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
     <Content Include="$(AsuraNativeTerminalShellIntegrationDirectory)/bash/bash-preexec.sh" Link="ghostty/shell-integration/bash/bash-preexec.sh" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />

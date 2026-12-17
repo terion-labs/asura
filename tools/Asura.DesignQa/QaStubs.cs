@@ -596,13 +596,16 @@ internal sealed class MemoryOnlyAuditStore : IAuditStore
         ValueTask.FromResult(AuditStoreResult<IReadOnlyList<AuditEventRecord>>.Success([]));
 }
 
-internal sealed class UnusedConnectionRuntime : IConnectionRuntime
+internal sealed class UnusedConnectionRuntime(bool offline = false) : IConnectionRuntime
 {
     public ValueTask<ConnectionRuntimeResult<ConnectionOpenPlan>> PlanOpenAsync(
         ConnectionProfile profile,
         IProgress<ConnectionProgress>? progress,
         CancellationToken cancellationToken) =>
-        throw new NotSupportedException();
+        offline
+            ? ValueTask.FromResult(ConnectionRuntimeResult<ConnectionOpenPlan>.Fail(
+                ConnectionRuntimeError.Create(ConnectionRuntimeErrorCode.Cancelled)))
+            : throw new NotSupportedException();
 
     public ValueTask<ConnectionRuntimeResult<ConnectionTestReport>> TestAsync(
         ConnectionProfile profile,

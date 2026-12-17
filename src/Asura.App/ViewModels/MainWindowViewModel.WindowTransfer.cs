@@ -239,7 +239,11 @@ public sealed partial class MainWindowViewModel
                     foreach (var panel in movedTab.Panels)
                     {
                         _recentSessionIds.Remove(panel.Id);
-                        if (panel is BrowserRuntimePanelViewModel browser)
+                        if (panel is TerminalRuntimePanelViewModel { HasCliChannel: true } terminal)
+                        {
+                            terminal.CliCommandHandler = window.HandleCliCommandAsync;
+                        }
+                        else if (panel is BrowserRuntimePanelViewModel browser)
                         {
                             // A link the page opens in a new tab opens in the
                             // window the page is now in.

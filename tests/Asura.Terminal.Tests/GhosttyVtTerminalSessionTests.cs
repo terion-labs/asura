@@ -18,7 +18,7 @@ public sealed class GhosttyVtTerminalSessionTests
         var availability = GhosttyVtTestRuntime.RequireStagedRuntime();
 
         Assert.NotEmpty(availability.Version!);
-        Assert.Equal(1u, availability.ExtensionAbi);
+        Assert.Equal(2u, availability.ExtensionAbi);
         Assert.True(availability.SupportsKittyGraphics);
         Assert.NotNull(availability.LibraryPath);
     }
@@ -48,6 +48,8 @@ public sealed class GhosttyVtTerminalSessionTests
         Assert.True(
             GhosttyVtAbi.TryValidateManagedLayouts(out var detail),
             detail);
+        Assert.Equal(16, Marshal.SizeOf<GhosttyVtProgressReport>());
+        Assert.Equal(12, Marshal.OffsetOf<GhosttyVtProgressReport>(nameof(GhosttyVtProgressReport.Progress)).ToInt32());
         Assert.Equal(24, Marshal.SizeOf<GhosttyVtSemanticPromptEvent>());
         Assert.Equal(40, Marshal.SizeOf<GhosttyVtTerminalSearchOptions>());
         Assert.Equal(32, Marshal.SizeOf<GhosttyVtTerminalSearchResult>());
@@ -605,6 +607,119 @@ public sealed class GhosttyVtTerminalSessionTests
         Assert.Equal("Waiting for input", notifications[1].Body);
         Assert.Equal(string.Empty, notifications[2].Body);
         Assert.Equal([1L, 2L, 3L], notifications.Select(notification => notification.Sequence));
+    }
+
+    [Fact]
+    public async Task Program_status_probes_reply_inline_and_never_become_notifications()
+    {
+        var harness = await CreateAsync();
+        await using var session = harness.Session;
+        using var lifetime = new CancellationTokenSource(TimeSpan.FromSeconds(10));
+        const string reply = "\u001b]7501;?:states=idle,working,done,blocked,error:kinds=permission,question,auth";
+
+        await harness.Pty.WriteOutputAsync("\u001b]7501;?\u0007\u001b]7501;?\u001b");
+        await harness.Pty.WriteOutputAsync("\\\u001b[c\u001b]9;normal notification\u0007");
+
+        await WaitUntilAsync(() => Task.FromResult(harness.Pty.InputWriteCount >= 3));
+        Assert.Equal(reply + "\u0007" + reply + "\u001b\\\u001b[?62;22c", harness.Pty.WrittenText);
+        await using var notifications = session.WatchNotificationsAsync(0, lifetime.Token).GetAsyncEnumerator(lifetime.Token);
+        Assert.True(await notifications.MoveNextAsync());
+        Assert.Equal("normal notification", notifications.Current.Body);
+        await using var activity = session.WatchActivityAsync(lifetime.Token).GetAsyncEnumerator(lifetime.Token);
+        Assert.True(await activity.MoveNextAsync());
+        Assert.Empty(activity.Current.Records);
+    }
+
+    [Fact]
+    public async Task Program_status_probe_flood_uses_the_existing_bounded_reply_queue()
+    {
+        var harness = await CreateAsync();
+        await using var session = harness.Session;
+        harness.Pty.PauseInputWrites();
+        try
+        {
+            await harness.Pty.WriteOutputAsync(string.Concat(Enumerable.Repeat("\u001b]7501;?\u0007", 300)));
+            await WaitUntilAsync(async () => (await session.SnapshotAsync(default)).Lifecycle == SessionLifecycle.Failed);
+            Assert.Equal("ghostty_vt_terminal_read_failed", (await session.SnapshotAsync(default)).Failure?.StableCode);
+        }
+        finally
+        {
+            harness.Pty.ResumeInputWrites();
+        }
+    }
+
+    [Fact]
+    public async Task Unsolicited_status_survives_screen_changes_and_disables_legacy_progress_until_reset()
+    {
+        var harness = await CreateAsync();
+        harness.Pty.Foreground = "cat";
+        await using var session = harness.Session;
+        using var lifetime = new CancellationTokenSource(TimeSpan.FromSeconds(10));
+        await using var activity = session.WatchActivityAsync(lifetime.Token).GetAsyncEnumerator(lifetime.Token);
+        Assert.True(await activity.MoveNextAsync());
+
+        var message = new string('a', 2048);
+        var encoded = Convert.ToBase64String(Encoding.UTF8.GetBytes(message));
+        await harness.Pty.WriteOutputAsync(
+            "\u001b]9;4;1;84\u0007\u001b]7501;state=blocked:id=task:app=codex:kind=permission:msg=" + encoded
+            + "\u001b\\\u001b[?1049h\u001b[!p\u001b[?1049l\u001b]7501;state=clear:msg=AA==\u0007"
+            + "\u001b]9;4;1;12\u0007\u001bc\u001b]9;4;4;56\u0007");
+
+        Assert.True(await activity.MoveNextAsync());
+        var working = Assert.Single(activity.Current.Records);
+        Assert.Equal(TerminalActivitySource.Progress, working.Source);
+        Assert.Equal(84, working.Progress);
+        Assert.True(await activity.MoveNextAsync());
+        var blocked = Assert.Single(activity.Current.Records);
+        Assert.Equal(TerminalActivitySource.Program, blocked.Source);
+        Assert.Equal(TerminalActivityState.Blocked, blocked.State);
+        Assert.Equal("task", blocked.Id);
+        Assert.Equal("codex", blocked.App);
+        Assert.Equal("cat", activity.Current.ForegroundProgram);
+        Assert.Equal("permission", blocked.Kind);
+        Assert.Equal(message, blocked.Message);
+        Assert.True(await activity.MoveNextAsync());
+        Assert.Empty(activity.Current.Records);
+        Assert.True(await activity.MoveNextAsync());
+        var paused = Assert.Single(activity.Current.Records);
+        Assert.Equal(TerminalActivityState.Paused, paused.State);
+        Assert.Equal(56, paused.Progress);
+        Assert.Empty(harness.Pty.WrittenText);
+    }
+
+    [Fact]
+    public async Task Unix_pty_receives_status_capabilities_before_primary_device_attributes()
+    {
+        if (!OperatingSystem.IsMacOS() && !OperatingSystem.IsLinux())
+        {
+            return;
+        }
+
+        _ = GhosttyVtTestRuntime.RequireStagedRuntime();
+        using var lifetime = new CancellationTokenSource(TimeSpan.FromSeconds(15));
+        const string expected = "\u001b]7501;?:states=idle,working,done,blocked,error:kinds=permission,question,auth\u0007\u001b[?62;22c";
+        var script = "stty raw -echo && printf '\\033]7501;?\\007\\033[c' && "
+            + $"response=$(dd bs=1 count={expected.Length} 2>/dev/null) && "
+            + $"[ \"$response\" = '{expected}' ] && printf '\\033]7501;state=blocked:kind=question:app=codex\\007'; read hold";
+        var factory = new GhosttyVtTerminalSessionFactory(new PortaPtyFactory());
+        await using var session = await factory.CreateAsync(
+            SessionId.New(),
+            new TerminalLaunchRequest(Environment.CurrentDirectory, "/bin/sh", ["-c", script]),
+            lifetime.Token);
+
+        var activity = Assert.IsAssignableFrom<ITerminalActivitySource>(session);
+        await foreach (var update in activity.WatchActivityAsync(lifetime.Token))
+        {
+            if (update.Records.FirstOrDefault() is { } record)
+            {
+                Assert.Equal(TerminalActivityState.Blocked, record.State);
+                Assert.Equal("question", record.Kind);
+                Assert.Equal("codex", record.App);
+                return;
+            }
+        }
+
+        Assert.Fail("The probe did not receive the expected responses through the PTY.");
     }
 
     [Fact]

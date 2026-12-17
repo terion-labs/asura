@@ -2,6 +2,8 @@ using System.Collections;
 using System.Collections.Specialized;
 using System.ComponentModel;
 using Asura.App.Controls;
+using Asura.App.ViewModels;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Automation;
 using Avalonia.Controls;
@@ -65,6 +67,7 @@ public sealed partial class RuntimeTabStripView
             }
         }
 
+        UpdateOverflowActivity();
         InvalidateMeasure();
         QueueOverflowPresentation();
     }
@@ -92,9 +95,34 @@ public sealed partial class RuntimeTabStripView
     private void OnTabPropertyChanged(object? sender, PropertyChangedEventArgs e)
     {
         _ = sender;
+        if (e.PropertyName is null or nameof(IRuntimeTabStripItem.LiveActivity) or nameof(IRuntimeTabStripItem.IsActive))
+        {
+            UpdateOverflowActivity();
+        }
+
         if (e.PropertyName is null or "IsActive" or "Title" or "IconSymbol")
         {
             QueueOverflowPresentation();
+        }
+    }
+
+    private void UpdateOverflowActivity()
+    {
+        var summary = default(ActivitySummary);
+        foreach (var item in _observedTabs)
+        {
+            if (item is IRuntimeTabStripItem { IsActive: false } tab)
+            {
+                summary = summary.Combine(tab.LiveActivity);
+            }
+        }
+
+        if (OverflowActivity.Activity != summary)
+        {
+            OverflowActivity.Activity = summary;
+            var name = summary.Describe(ShellText.TabStripShowAllTabs);
+            AutomationProperties.SetName(OverflowMenuButton, name);
+            ToolTip.SetTip(OverflowMenuButton, name);
         }
     }
 

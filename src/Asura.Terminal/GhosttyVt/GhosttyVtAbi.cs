@@ -21,6 +21,7 @@ internal static class GhosttyVtAbi
             (nameof(GhosttyVtStyleColorValue), Marshal.SizeOf<GhosttyVtStyleColorValue>(), 8),
             (nameof(GhosttyVtStyleColor), Marshal.SizeOf<GhosttyVtStyleColor>(), 16),
             (nameof(GhosttyVtStyle), Marshal.SizeOf<GhosttyVtStyle>(), 72),
+            (nameof(GhosttyVtProgressReport), Marshal.SizeOf<GhosttyVtProgressReport>(), 16),
             (nameof(GhosttyVtSemanticPromptEvent), Marshal.SizeOf<GhosttyVtSemanticPromptEvent>(), 24),
             (nameof(GhosttyVtTerminalScrollbar), Marshal.SizeOf<GhosttyVtTerminalScrollbar>(), 24),
             (nameof(GhosttyVtScrollViewport), Marshal.SizeOf<GhosttyVtScrollViewport>(), 24),

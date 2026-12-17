@@ -435,6 +435,7 @@ public sealed class QuickTerminalViewModel : ObservableObject, IDisposable, IAge
             return;
         }
 
+        tab.StopActivity();
         tab.PropertyChanged -= OnTabPropertyChanged;
         Tabs.RemoveAt(index);
         if (ReferenceEquals(ActiveTab, tab))
@@ -482,6 +483,7 @@ public sealed class QuickTerminalViewModel : ObservableObject, IDisposable, IAge
         {
             foreach (var tab in Tabs)
             {
+                tab.StopActivity();
                 tab.PropertyChanged -= OnTabPropertyChanged;
             }
 
@@ -564,6 +566,11 @@ public sealed class QuickTerminalViewModel : ObservableObject, IDisposable, IAge
         _disposed = true;
         _mainWindow.PropertyChanged -= OnMainWindowPropertyChanged;
         AgentChat?.PropertyChanged -= OnAgentChatPropertyChanged;
+        foreach (var tab in Tabs)
+        {
+            tab.StopActivity();
+        }
+
         _lifetime.Cancel();
         AgentChat?.Dispose();
         _ownedAgentRuntime?.Dispose();

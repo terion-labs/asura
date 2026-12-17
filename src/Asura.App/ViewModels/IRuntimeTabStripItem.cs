@@ -23,6 +23,8 @@ public interface IRuntimeTabStripItem
 
     bool CanClose { get; }
 
+    ActivitySummary LiveActivity => default;
+
     bool HasAttention { get; }
 
     string AgentActivity { get; }

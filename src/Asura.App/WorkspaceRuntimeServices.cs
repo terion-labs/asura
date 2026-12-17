@@ -36,6 +36,8 @@ public sealed record WorkspaceRuntimeBackends
         KubernetesPanelSessionFactory = kubernetesPanelSessionFactory;
     }
 
+    public IConnectionCommandExecutor? CommandExecutor { get; init; }
+
     public IDockerEngineClient? DockerEngineClient { get; }
 
     public IGitRepositoryClient? GitRepositoryClient { get; }

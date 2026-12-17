@@ -40,6 +40,18 @@ public static partial class ShellText
     /// <summary>The active panel isn't a terminal.</summary>
     public static string ActivePanelNotTerminalShort => Catalog.Get(nameof(ActivePanelNotTerminalShort));
 
+    /// <summary>Idle</summary>
+    public static string ActivityIdle => Catalog.Get(nameof(ActivityIdle));
+
+    /// <summary>Needs input</summary>
+    public static string ActivityNeedsInput => Catalog.Get(nameof(ActivityNeedsInput));
+
+    /// <summary>Paused</summary>
+    public static string ActivityPaused => Catalog.Get(nameof(ActivityPaused));
+
+    /// <summary>Recent output</summary>
+    public static string ActivityRecentOutput => Catalog.Get(nameof(ActivityRecentOutput));
+
     /// <summary>Open a workspace tab before adding a panel.</summary>
     public static string AddPanelNoTab => Catalog.Get(nameof(AddPanelNoTab));
 
@@ -112,6 +124,57 @@ public static partial class ShellText
     /// <summary>Latest {latest}, lowest {lowest}, highest {highest}, {trend, select, rising {rising} falling {falling} other {steady}}</summary>
     public static string ChartSummary(string latest, string lowest, string highest, string trend) => Catalog.Format(nameof(ChartSummary), MessageArgument.Of(latest), MessageArgument.Of(lowest), MessageArgument.Of(highest), MessageArgument.Of(trend));
 
+    /// <summary>Advanced…</summary>
+    public static string CliAdvanced => Catalog.Get(nameof(CliAdvanced));
+
+    /// <summary>CLI Agents</summary>
+    public static string CliAgents => Catalog.Get(nameof(CliAgents));
+
+    /// <summary>Amp</summary>
+    public static string CliAmp => Catalog.Get(nameof(CliAmp));
+
+    /// <summary>Antigravity</summary>
+    public static string CliAntigravity => Catalog.Get(nameof(CliAntigravity));
+
+    /// <summary>Couldn’t check installed agents.</summary>
+    public static string CliCheckFailed => Catalog.Get(nameof(CliCheckFailed));
+
+    /// <summary>Checking for agents…</summary>
+    public static string CliChecking => Catalog.Get(nameof(CliChecking));
+
+    /// <summary>Claude Code</summary>
+    public static string CliClaude => Catalog.Get(nameof(CliClaude));
+
+    /// <summary>Codex</summary>
+    public static string CliCodex => Catalog.Get(nameof(CliCodex));
+
+    /// <summary>GitHub Copilot</summary>
+    public static string CliCopilot => Catalog.Get(nameof(CliCopilot));
+
+    /// <summary>Crush</summary>
+    public static string CliCrush => Catalog.Get(nameof(CliCrush));
+
+    /// <summary>Cursor</summary>
+    public static string CliCursor => Catalog.Get(nameof(CliCursor));
+
+    /// <summary>DeepSeek Harness</summary>
+    public static string CliDeepSeek => Catalog.Get(nameof(CliDeepSeek));
+
+    /// <summary>Gemini CLI</summary>
+    public static string CliGemini => Catalog.Get(nameof(CliGemini));
+
+    /// <summary>Goose</summary>
+    public static string CliGoose => Catalog.Get(nameof(CliGoose));
+
+    /// <summary>Grok</summary>
+    public static string CliGrok => Catalog.Get(nameof(CliGrok));
+
+    /// <summary>Hermes</summary>
+    public static string CliHermes => Catalog.Get(nameof(CliHermes));
+
+    /// <summary>Include current terminal</summary>
+    public static string CliInclude => Catalog.Get(nameof(CliInclude));
+
     /// <summary>Couldn't install the command line tool: {reason}</summary>
     public static string CliInstallFailedReason(string reason) => Catalog.Format(nameof(CliInstallFailedReason), MessageArgument.Of(reason));
 
@@ -129,6 +192,81 @@ public static partial class ShellText
 
     /// <summary>Command Line Tool Installed</summary>
     public static string CliInstalledTitle => Catalog.Get(nameof(CliInstalledTitle));
+
+    /// <summary>Check the executable and arguments.</summary>
+    public static string CliInvalid => Catalog.Get(nameof(CliInvalid));
+
+    /// <summary>Kimi Code</summary>
+    public static string CliKimi => Catalog.Get(nameof(CliKimi));
+
+    /// <summary>Kiro</summary>
+    public static string CliKiro => Catalog.Get(nameof(CliKiro));
+
+    /// <summary>Not installed</summary>
+    public static string CliMissing => Catalog.Get(nameof(CliMissing));
+
+    /// <summary>Mute alerts</summary>
+    public static string CliMute => Catalog.Get(nameof(CliMute));
+
+    /// <summary>Muted</summary>
+    public static string CliMuted => Catalog.Get(nameof(CliMuted));
+
+    /// <summary>New CLI agent</summary>
+    public static string CliNewAgent => Catalog.Get(nameof(CliNewAgent));
+
+    /// <summary>Next Agent Needing Input</summary>
+    public static string CliNextInput => Catalog.Get(nameof(CliNextInput));
+
+    /// <summary>Don’t save secrets in arguments.</summary>
+    public static string CliNoSecrets => Catalog.Get(nameof(CliNoSecrets));
+
+    /// <summary>oh-my-pi</summary>
+    public static string CliOmp => Catalog.Get(nameof(CliOmp));
+
+    /// <summary>OpenCode</summary>
+    public static string CliOpenCode => Catalog.Get(nameof(CliOpenCode));
+
+    /// <summary>Pi</summary>
+    public static string CliPi => Catalog.Get(nameof(CliPi));
+
+    /// <summary>PiG</summary>
+    public static string CliPig => Catalog.Get(nameof(CliPig));
+
+    /// <summary>Pin</summary>
+    public static string CliPin => Catalog.Get(nameof(CliPin));
+
+    /// <summary>Pinned</summary>
+    public static string CliPinned => Catalog.Get(nameof(CliPinned));
+
+    /// <summary>Couldn’t update profiles.</summary>
+    public static string CliProfileError => Catalog.Get(nameof(CliProfileError));
+
+    /// <summary>Qoder</summary>
+    public static string CliQoder => Catalog.Get(nameof(CliQoder));
+
+    /// <summary>Save Profile</summary>
+    public static string CliSaveProfile => Catalog.Get(nameof(CliSaveProfile));
+
+    /// <summary>Mark as Seen</summary>
+    public static string CliSeen => Catalog.Get(nameof(CliSeen));
+
+    /// <summary>Allow Asura Tools</summary>
+    public static string CliToolAccess => Catalog.Get(nameof(CliToolAccess));
+
+    /// <summary>Programs in this terminal and their workers can use tools in this workspace. Tool permissions still apply.</summary>
+    public static string CliToolAccessDetail => Catalog.Get(nameof(CliToolAccessDetail));
+
+    /// <summary>Status unavailable</summary>
+    public static string CliUnavailable => Catalog.Get(nameof(CliUnavailable));
+
+    /// <summary>Unmute alerts</summary>
+    public static string CliUnmute => Catalog.Get(nameof(CliUnmute));
+
+    /// <summary>Unpin</summary>
+    public static string CliUnpin => Catalog.Get(nameof(CliUnpin));
+
+    /// <summary>Unseen results</summary>
+    public static string CliUnseen => Catalog.Get(nameof(CliUnseen));
 
     /// <summary>Asura couldn't save that setting, so it will keep asking before closing.</summary>
     public static string CloseConfirmationSaveFailed => Catalog.Get(nameof(CloseConfirmationSaveFailed));

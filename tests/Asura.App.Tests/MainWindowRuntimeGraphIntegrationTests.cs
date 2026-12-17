@@ -9,6 +9,7 @@ using Asura.App.Controls;
 using Asura.App.ViewModels;
 using Asura.App.Views;
 using Asura.App.Views.Components;
+using Asura.App.Views.RuntimePanels;
 using Asura.Application;
 using Asura.Application.ApplicationUpdates;
 using Asura.Browser;
@@ -20,6 +21,7 @@ using Asura.SessionHost.Tests;
 using Avalonia;
 using Avalonia.Automation;
 using Avalonia.Controls;
+using Avalonia.Controls.Templates;
 using Avalonia.Headless;
 using Avalonia.Input;
 using Avalonia.Interactivity;
@@ -34,6 +36,59 @@ namespace Asura.App.Tests;
 [Collection(AvaloniaUiCollection.Name)]
 public sealed partial class MainWindowRuntimeGraphIntegrationTests
 {
+    [Fact]
+    public async Task FirstWindowProjectsActivityWhenItsModelPredatesAvalonia()
+    {
+        // Desktop DI constructs the first window model as an argument to App.
+        // The later windows are constructed after the framework has started.
+        await using var host = new InMemorySessionHostClient(
+            new FakeTerminalSessionFactory(), new DesktopLifecyclePolicy(),
+            browserPanelFactory: new BrowserPanelSessionFactory());
+        var startupModel = CreateViewModel(host, CreateCatalogSnapshot());
+        using var timeout = new CancellationTokenSource(TimeSpan.FromSeconds(20));
+        await using var session = HeadlessSessions.StartNew(typeof(SqlEditorHeadlessApplication));
+        Assert.True(await session.Dispatch(async () =>
+        {
+            using var model = startupModel;
+            Assert.True(await model.OpenWorkspaceAsync(WorkspaceId));
+            var workspace = model.RuntimeWorkspace!;
+            var tab = workspace.Tabs[0];
+            var panel = Assert.Single(tab.Panels.OfType<TerminalRuntimePanelViewModel>());
+            await panel.Initialization;
+            var window = new MainWindow { DataContext = model, Width = 1400, Height = 900 };
+            // Keep the real header and bindings without attaching a native
+            // renderer to the fake terminal in the headless window.
+            window.DataTemplates.Insert(0, new FuncDataTemplate<TerminalRuntimePanelViewModel>((_, _) =>
+            {
+                var view = new TerminalRuntimePanelView();
+                Assert.IsType<PanelChrome>(view.Content).Content = null;
+                return view;
+            }));
+            window.Show();
+            try
+            {
+                window.UpdateLayout();
+                var work = new TerminalActivityRecord("", TerminalActivityState.Working,
+                    TerminalActivitySource.Program, 1, DateTimeOffset.UtcNow.AddSeconds(-2), App: "codex");
+                panel.TerminalActivity.Apply(new(1, [work]));
+                await WaitForAsync(() => workspace.LiveActivity.Running == 1);
+                Assert.Equal(1, panel.LiveActivity.Running);
+                Assert.Equal(1, tab.LiveActivity.Running);
+                window.UpdateLayout();
+                var indicators = window.GetVisualDescendants().OfType<ActivityIndicator>()
+                    .Where(item => item.IsEffectivelyVisible && item.Activity.Running == 1).ToArray();
+                Assert.Contains(indicators, item => item.FindAncestorOfType<PanelChrome>() is not null);
+                Assert.Contains(indicators, item => item.FindAncestorOfType<WorkspaceRailTile>() is not null);
+                Assert.Contains(indicators, item => ReferenceEquals(item.DataContext, tab));
+                return true;
+            }
+            finally
+            {
+                window.Close();
+            }
+        }, timeout.Token));
+    }
+
     [Fact]
     public async Task Panel_move_preserves_browser_renderer_and_updates_its_session_owner()
     {
@@ -9659,7 +9714,8 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
         IWorkspaceNetworkRuntime? workspaceNetworkRuntime = null,
         RecentSessionHistory? recentSessionHistory = null,
         RuntimeRecoveryWriter? runtimeRecoveryWriter = null,
-        IAgentDesktopSessionHost? agentDesktopSessionHost = null) =>
+        IAgentDesktopSessionHost? agentDesktopSessionHost = null,
+        ICliAgentChannel? cliAgentChannel = null) =>
         CreateViewModel(
             sessionClient,
             CreateFixedCatalog(snapshot),
@@ -9689,7 +9745,7 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
             workspaceNetworkRuntime,
             recentSessionHistory,
             runtimeRecoveryWriter,
-            agentDesktopSessionHost);
+            agentDesktopSessionHost, cliAgentChannel);
 
     private static MainWindowViewModel CreateViewModel(
         ISessionHostClient sessionClient,
@@ -9720,7 +9776,8 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
         IWorkspaceNetworkRuntime? workspaceNetworkRuntime = null,
         RecentSessionHistory? recentSessionHistory = null,
         RuntimeRecoveryWriter? runtimeRecoveryWriter = null,
-        IAgentDesktopSessionHost? agentDesktopSessionHost = null)
+        IAgentDesktopSessionHost? agentDesktopSessionHost = null,
+        ICliAgentChannel? cliAgentChannel = null)
     {
         var files = new EmptyFileClients();
         agentPolicyCoordinator ??= CreateConfiguredPolicyCoordinator(aiProfiles);
@@ -9754,7 +9811,7 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
             workspaceNetworkRuntime: workspaceNetworkRuntime,
             recentSessionHistory: recentSessionHistory,
             runtimeRecoveryWriter: runtimeRecoveryWriter,
-            agentDesktopSessionHost: agentDesktopSessionHost);
+            agentDesktopSessionHost: agentDesktopSessionHost, cliAgentChannel: cliAgentChannel);
     }
 
     private sealed class PanelMoveRecoveryStore : IRuntimeRecoveryStore
@@ -12587,7 +12644,7 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
         }
     }
 
-    private sealed class RecordingGovernedAgentRuntime
+    private sealed partial class RecordingGovernedAgentRuntime
         : IGovernedAgentRuntime,
           IAgentWorkspaceLayoutRuntime
     {

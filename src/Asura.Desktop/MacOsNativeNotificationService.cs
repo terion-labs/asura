@@ -87,7 +87,7 @@ internal sealed class MacOsNativeNotificationService :
         {
             using var process = ChildProcess.Start(new ProcessStartInfo(
                 "/usr/bin/open",
-                [$"x-apple.systempreferences:com.apple.Notifications-Settings.extension?id={ProductIdentity.BundleIdentifier}"])
+                [$"x-apple.systempreferences:com.apple.Notifications-Settings.extension?id={Uri.EscapeDataString(_notificationCenter.BundleIdentifier)}"])
             {
                 UseShellExecute = false,
             });

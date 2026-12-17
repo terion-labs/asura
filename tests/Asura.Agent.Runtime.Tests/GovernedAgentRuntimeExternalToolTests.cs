@@ -8,6 +8,27 @@ namespace Asura.Agent.Runtime.Tests;
 public sealed partial class GovernedAgentRuntimeTests
 {
     [Fact]
+    public async Task CliCommandsUseOnlyTheAttachedWorkspaceAndItsCurrentPolicy()
+    {
+        var provider = ScriptedWorkspaceGraphProvider.Create(WorkspaceGraphProviderRound.Answer("Unused"));
+        await using var fixture = await WorkspaceGraphRuntimeFixture.CreateAsync(provider,
+            WorkspaceGraphFixtureKind.GraphBackedWorkspaceLauncher, ExactWorkspaceGraphPolicy(AgentPermission.Auto));
+        ICliWorkspaceTools tools = fixture.Runtime;
+        var token = CancellationToken.None;
+        var name = BuiltInAgentTools.WorkspaceInspect;
+        Assert.Contains(name, (await tools.DescribeAsync(null, token)).Json, StringComparison.Ordinal);
+        Assert.Contains("inputSchema", (await tools.DescribeAsync(name, token)).Json, StringComparison.Ordinal);
+        Assert.False((await tools.DescribeAsync(IntrinsicAgentTools.RequestCapability, token)).Success);
+        using var forged = JsonDocument.Parse("""{"workspace_id":"other"}""");
+        Assert.False((await tools.InvokeAsync(name, forged.RootElement, token)).Success);
+        using var empty = JsonDocument.Parse("{}");
+        Assert.True((await tools.InvokeAsync(name, empty.RootElement, token)).Success);
+        fixture.LayoutPort.CurrentPolicy = ExactWorkspaceGraphPolicy(AgentPermission.Off);
+        Assert.Equal(CliResponse.Error("policy_denied"), await tools.InvokeAsync(name, empty.RootElement, token));
+        Assert.Empty(provider.Requests);
+    }
+
+    [Fact]
     public async Task ExternalMutationRequiresVisibleApprovalAndRejectsConcurrentCalls()
     {
         var provider = ScriptedWorkspaceGraphProvider.Create(WorkspaceGraphProviderRound.Answer("Unused"));

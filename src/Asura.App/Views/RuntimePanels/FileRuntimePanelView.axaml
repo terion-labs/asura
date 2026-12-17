@@ -117,6 +117,7 @@
       Classes.embedded="{Binding IsEmbedded, ElementName=FileRuntimePanelRoot}"
       CloseLabel="{x:Static v:FilesText.ClosePanel}"
       CloseRequested="OnCloseClick"
+      LiveActivity="{Binding LiveActivity}"
       HasAttention="{Binding HasAttention}"
       IsActive="{Binding IsActive}"
       IsAgentActive="{Binding IsAgentActive}"

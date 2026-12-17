@@ -3644,4 +3644,188 @@ Automatically runs:
   <data name="WorkspaceStartCancelName" xml:space="preserve">
     <value>Cancel starting the workspace</value>
   </data>
+  <data name="ActivityPaused" xml:space="preserve">
+    <value>Paused</value>
+    <comment>Terminal progress is paused.</comment>
+  </data>
+  <data name="ActivityRecentOutput" xml:space="preserve">
+    <value>Recent output</value>
+    <comment>Terminal has recently produced output.</comment>
+  </data>
+  <data name="ActivityNeedsInput" xml:space="preserve">
+    <value>Needs input</value>
+    <comment>A terminal program is waiting for the user.</comment>
+  </data>
+  <data name="ActivityIdle" xml:space="preserve">
+    <value>Idle</value>
+    <comment>A program is waiting for its next instruction.</comment>
+  </data>
+  <data name="CliAgents" xml:space="preserve">
+    <value>CLI Agents</value>
+    <comment>Title of the list of command-line agents.</comment>
+  </data>
+  <data name="CliNewAgent" xml:space="preserve">
+    <value>New CLI agent</value>
+    <comment>Opens the launch form for a command-line agent.</comment>
+  </data>
+  <data name="CliNextInput" xml:space="preserve">
+    <value>Next Agent Needing Input</value>
+    <comment>Command to reveal the next terminal agent waiting for input.</comment>
+  </data>
+  <data name="CliUnavailable" xml:space="preserve">
+    <value>Status unavailable</value>
+    <comment>An agent is open but has not reported a status.</comment>
+  </data>
+  <data name="CliUnseen" xml:space="preserve">
+    <value>Unseen results</value>
+    <comment>Filter for results the user has not seen yet.</comment>
+  </data>
+  <data name="CliSeen" xml:space="preserve">
+    <value>Mark as Seen</value>
+    <comment>Acknowledge results from this terminal.</comment>
+  </data>
+  <data name="CliPinned" xml:space="preserve">
+    <value>Pinned</value>
+    <comment>Toggle to keep this agent at the top of the list.</comment>
+  </data>
+  <data name="CliMuted" xml:space="preserve">
+    <value>Muted</value>
+    <comment>Toggle to mute status notifications from this agent.</comment>
+  </data>
+  <data name="CliPin" xml:space="preserve">
+    <value>Pin</value>
+    <comment>Tooltip for keeping a CLI agent at the top of the list.</comment>
+  </data>
+  <data name="CliUnpin" xml:space="preserve">
+    <value>Unpin</value>
+    <comment>Tooltip for returning a pinned CLI agent to its group.</comment>
+  </data>
+  <data name="CliMute" xml:space="preserve">
+    <value>Mute alerts</value>
+    <comment>Tooltip for silencing status alerts from this CLI agent.</comment>
+  </data>
+  <data name="CliUnmute" xml:space="preserve">
+    <value>Unmute alerts</value>
+    <comment>Tooltip for restoring status alerts from this CLI agent.</comment>
+  </data>
+  <data name="CliInclude" xml:space="preserve">
+    <value>Include current terminal</value>
+    <comment>Add the current terminal to the list of agents.</comment>
+  </data>
+  <data name="CliInvalid" xml:space="preserve">
+    <value>Check the executable and arguments.</value>
+    <comment>Launch profile validation error.</comment>
+  </data>
+  <data name="CliCodex" xml:space="preserve">
+    <value>Codex</value>
+    <comment>Product name in the terminal agent list. Keep the name unchanged.</comment>
+  </data>
+  <data name="CliClaude" xml:space="preserve">
+    <value>Claude Code</value>
+    <comment>Product name in the terminal agent list. Keep the name unchanged.</comment>
+  </data>
+  <data name="CliPi" xml:space="preserve">
+    <value>Pi</value>
+    <comment>CLI product name. Keep unchanged.</comment>
+  </data>
+  <data name="CliPig" xml:space="preserve">
+    <value>PiG</value>
+    <comment>CLI product name. Keep unchanged.</comment>
+  </data>
+  <data name="CliOpenCode" xml:space="preserve">
+    <value>OpenCode</value>
+    <comment>CLI product name. Keep unchanged.</comment>
+  </data>
+  <data name="CliCursor" xml:space="preserve">
+    <value>Cursor</value>
+    <comment>CLI product name. Keep unchanged.</comment>
+  </data>
+  <data name="CliCopilot" xml:space="preserve">
+    <value>GitHub Copilot</value>
+    <comment>CLI product name. Keep unchanged.</comment>
+  </data>
+  <data name="CliAmp" xml:space="preserve">
+    <value>Amp</value>
+    <comment>CLI product name. Keep unchanged.</comment>
+  </data>
+  <data name="CliGemini" xml:space="preserve">
+    <value>Gemini CLI</value>
+    <comment>CLI product name. Keep unchanged.</comment>
+  </data>
+  <data name="CliGrok" xml:space="preserve">
+    <value>Grok</value>
+    <comment>CLI product name. Keep unchanged.</comment>
+  </data>
+  <data name="CliDeepSeek" xml:space="preserve">
+    <value>DeepSeek Harness</value>
+    <comment>CLI product name. Keep unchanged.</comment>
+  </data>
+  <data name="CliGoose" xml:space="preserve">
+    <value>Goose</value>
+    <comment>CLI product name. Keep unchanged.</comment>
+  </data>
+  <data name="CliAntigravity" xml:space="preserve">
+    <value>Antigravity</value>
+    <comment>CLI product name. Keep unchanged.</comment>
+  </data>
+  <data name="CliKimi" xml:space="preserve">
+    <value>Kimi Code</value>
+    <comment>CLI product name. Keep unchanged.</comment>
+  </data>
+  <data name="CliKiro" xml:space="preserve">
+    <value>Kiro</value>
+    <comment>CLI product name. Keep unchanged.</comment>
+  </data>
+  <data name="CliHermes" xml:space="preserve">
+    <value>Hermes</value>
+    <comment>CLI product name. Keep unchanged.</comment>
+  </data>
+  <data name="CliQoder" xml:space="preserve">
+    <value>Qoder</value>
+    <comment>CLI product name. Keep unchanged.</comment>
+  </data>
+  <data name="CliCrush" xml:space="preserve">
+    <value>Crush</value>
+    <comment>CLI product name. Keep unchanged.</comment>
+  </data>
+  <data name="CliOmp" xml:space="preserve">
+    <value>oh-my-pi</value>
+    <comment>CLI product name. Keep unchanged.</comment>
+  </data>
+  <data name="CliAdvanced" xml:space="preserve">
+    <value>Advanced…</value>
+    <comment>Button opening the custom CLI launch form.</comment>
+  </data>
+  <data name="CliMissing" xml:space="preserve">
+    <value>Not installed</value>
+    <comment>Disabled launcher entry when its executable was not found.</comment>
+  </data>
+  <data name="CliChecking" xml:space="preserve">
+    <value>Checking for agents…</value>
+    <comment>Checking the selected machine for available CLI agents.</comment>
+  </data>
+  <data name="CliCheckFailed" xml:space="preserve">
+    <value>Couldn’t check installed agents.</value>
+    <comment>The selected machine could not report which CLI agents it has.</comment>
+  </data>
+  <data name="CliSaveProfile" xml:space="preserve">
+    <value>Save Profile</value>
+    <comment>Button saving a custom CLI launch profile for this connection.</comment>
+  </data>
+  <data name="CliProfileError" xml:space="preserve">
+    <value>Couldn’t update profiles.</value>
+    <comment>A custom CLI agent profile could not be saved, deleted or loaded.</comment>
+  </data>
+  <data name="CliNoSecrets" xml:space="preserve">
+    <value>Don’t save secrets in arguments.</value>
+    <comment>Reminder beside the arguments field in a saved profile.</comment>
+  </data>
+  <data name="CliToolAccess" xml:space="preserve">
+    <value>Allow Asura Tools</value>
+    <comment>Session menu toggle for access to workspace tools.</comment>
+  </data>
+  <data name="CliToolAccessDetail" xml:space="preserve">
+    <value>Programs in this terminal and their workers can use tools in this workspace. Tool permissions still apply.</value>
+    <comment>Confirmation before granting a local terminal and delegated workers access to workspace tools.</comment>
+  </data>
 </root>

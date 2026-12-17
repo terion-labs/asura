@@ -13,6 +13,7 @@
     IsVisible="{Binding IsVisibleInLayout}">
   <controls:PanelChrome
       CloseRequested="OnCloseClick"
+      LiveActivity="{Binding LiveActivity}"
       HasAttention="{Binding HasAttention}"
       IsActive="{Binding IsActive}"
       IsAgentActive="{Binding IsAgentActive}"

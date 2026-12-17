@@ -6,6 +6,51 @@ namespace Asura.SessionHost.Tests;
 public sealed class WorkspaceGraphTransferOperationTests
 {
     [Fact]
+    public async Task Terminal_activity_is_scoped_to_the_current_human_owner_without_changing_descriptor_history()
+    {
+        await using var harness = new SessionHostTestHarness();
+        var source = SourceWithMovableTab(harness);
+        _ = await Register(harness, harness.WindowId, source);
+        var open = await harness.OpenAsync();
+        var engine = harness.Factory[harness.SessionId];
+        var observation = new TerminalActivityRecord(
+            string.Empty, TerminalActivityState.Blocked, TerminalActivitySource.Program,
+            1, DateTimeOffset.UnixEpoch, App: "codex", Message: "private status");
+        engine.Activity = [new TerminalActivitySnapshot(1, [observation], IsInitial: true), new(2, [])];
+
+        IAsyncEnumerable<TerminalActivitySnapshot> Watch(SessionOwner owner, OperationContext context) =>
+            harness.Client.WatchTerminalActivityAsync(
+                new WatchTerminalActivityRequest(harness.SessionId, owner), context, CancellationToken.None);
+
+        var owner = open.Descriptor.Owner;
+        Assert.Empty(await Watch(owner, SessionHostTestHarness.AgentContext()).ToArrayAsync());
+        Assert.Empty(await Watch(owner, harness.HumanContext(new ClientId("elsewhere"))).ToArrayAsync());
+        Assert.Empty(await Watch(owner with { PanelId = new PanelInstanceId("stale") }, harness.HumanContext()).ToArrayAsync());
+
+        await using var watcher = Watch(owner, harness.HumanContext()).GetAsyncEnumerator();
+        Assert.True(await watcher.MoveNextAsync());
+        Assert.Same(observation, Assert.Single(watcher.Current.Records));
+        var unchanged = (await harness.Client.GetSnapshotAsync(
+            harness.SessionId, harness.HumanContext(), CancellationToken.None)).Value();
+        Assert.Equal(open.LastSequence, unchanged.LastSequence);
+        Assert.Equal(open.Descriptor, unchanged.Descriptor);
+
+        var before = await Get(harness, source.Id);
+        var target = before.Workspace.Tabs[1];
+        var after = before.Workspace.MovePanel(harness.TabId, target.Id, harness.PanelId);
+        var result = (await harness.Client.TransferWorkspacePanelAsync(
+            new TransferWorkspacePanelRequest(
+                harness.WindowId, after, before.Revision, harness.TabId,
+                harness.WindowId, after, before.Revision, target.Id, harness.PanelId),
+            harness.HumanContext(), CancellationToken.None)).Value();
+
+        Assert.False(await watcher.MoveNextAsync());
+        Assert.Empty(await Watch(owner, harness.HumanContext()).ToArrayAsync());
+        var moved = Assert.Single(result.Sessions);
+        Assert.Equal(engine.Activity, await Watch(moved.Destination, harness.HumanContext()).ToArrayAsync());
+    }
+
+    [Fact]
     public async Task Tab_transfer_commits_both_receipts_and_preserves_live_session_identity()
     {
         await using var harness = new SessionHostTestHarness();

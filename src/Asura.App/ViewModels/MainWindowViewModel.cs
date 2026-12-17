@@ -193,8 +193,12 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         IBrowserHistory? browserHistory = null,
         IKubernetesPanelSessionFactory? kubernetesPanelSessionFactory = null,
         IAgentDesktopSessionHost? agentDesktopSessionHost = null,
-        LocaleSettings? localeSettings = null)
+        LocaleSettings? localeSettings = null,
+        CliAgentRegistry? cliAgentRegistry = null,
+        ICliAgentChannel? cliAgentChannel = null)
     {
+        _cliChannel = cliAgentChannel;
+        CliRegistry = cliAgentRegistry ?? new CliAgentRegistry();
         SessionClient = sessionClient ?? throw new ArgumentNullException(nameof(sessionClient));
         _workspaceDefinitionOccupancy = workspaceDefinitionOccupancy
             ?? new WorkspaceDefinitionOccupancy();
@@ -1356,6 +1360,12 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
     internal void MarkVisibleNotificationsSeen()
     {
         Notifications.MarkVisibleSeen();
+        if (IsWindowFocused && IsWorkspaceCanvasVisible
+            && ActivePanel is TerminalRuntimePanelViewModel { IsCollapsed: false, IsVisibleInLayout: true } terminal)
+        {
+            terminal.LiveActivity = terminal.ProjectTerminalActivity(_timeProvider.GetUtcNow(), visible: true);
+        }
+
         if (IsAgentPanelVisible && IsWorkspaceCanvasVisible)
         {
             Notifications.MarkWorkspaceSourceSeen(RuntimeWorkspace);
@@ -1477,6 +1487,13 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         if (eventArgs.PropertyName is not null)
         {
             OnPropertyChanged(eventArgs.PropertyName);
+        }
+
+        if (eventArgs.PropertyName is nameof(IsTabStripVisibleOnSide) or nameof(WorkspacePanelDock)
+            or nameof(AppearanceSettings.TabStripDock))
+        {
+            OnPropertyChanged(nameof(WorkspaceSidebarDock));
+            OnPropertyChanged(nameof(IsWorkspaceSidebarOnLeft));
         }
 
         if (string.Equals(eventArgs.PropertyName, nameof(ShowWorkspacesPanel), StringComparison.Ordinal))
@@ -1732,13 +1749,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             return;
         }
 
-        if (DefaultAgentPolicySettings.Policy is not { } configuredPolicy)
-        {
-            AgentChat = null;
-            return;
-        }
-
-        if (workspaceId is not { } id)
+        if (workspaceId is not { } id || CliPolicy(id) is not { } configuredPolicy)
         {
             AgentChat = null;
             return;
@@ -1778,6 +1789,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                         AgentDesktopAccessSettingsViewModel.OpenMacSystemSettingsOnThisPlatform,
                         AgentDesktopAccessSettingsViewModel.MacSystemSettingsListOnThisPlatform,
                         FileProviderName),
+                    _timeProvider,
                     () => NotifyAgentRunFinished(id),
                     NotifyAgentRunningStateChanged,
                     isNewDecision => OnAgentDecisionChanged(id, isNewDecision),
@@ -1888,7 +1900,16 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         if (route.PanelId is { } panelId
             && workspace.Tabs.Any(tab => tab.Panels.Any(panel => panel.Id == panelId)))
         {
-            await ActivatePanelAsync(panelId, _runtimeGraphLifetime.Token);
+            if (workspace.Tabs.SelectMany(tab => tab.Panels).First(panel => panel.Id == panelId)
+                is TerminalRuntimePanelViewModel terminal)
+            {
+                await RevealTerminalAsync(workspace, terminal);
+            }
+            else
+            {
+                await ActivatePanelAsync(panelId, _runtimeGraphLifetime.Token);
+            }
+
             return;
         }
 
@@ -2733,14 +2754,10 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
     /// <summary>A side strip is one control docked to whichever edge is chosen.</summary>
     public bool IsTabStripVisibleOnSide => AppearanceSettings.IsTabStripVisibleOnSide;
 
-    public Avalonia.Controls.Dock TabStripDock => AppearanceSettings.TabStripDock;
+    public Avalonia.Controls.Dock WorkspaceSidebarDock =>
+        IsTabStripVisibleOnSide ? AppearanceSettings.TabStripDock : WorkspacePanelDock;
 
-    /// <summary>Which side the strip touches, as booleans, because the strip's
-    /// floating margin belongs on the window side only — the canvas supplies
-    /// the gap on the inner side, the same contract the other sidebars keep.</summary>
-    public bool IsTabStripDockedLeft => AppearanceSettings.IsTabStripDockedLeft;
-
-    public bool IsTabStripDockedRight => AppearanceSettings.IsTabStripDockedRight;
+    public bool IsWorkspaceSidebarOnLeft => WorkspaceSidebarDock == Avalonia.Controls.Dock.Left;
 
     public Avalonia.Controls.PlacementMode SideTabIconPickerPlacement =>
         AppearanceSettings.SideTabIconPickerPlacement;
@@ -4152,6 +4169,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
     public async Task<bool> RestoreSessionOnStartupAsync(
         CancellationToken cancellationToken = default)
     {
+        await CliRegistry.LoadAsync(cancellationToken);
         _ = await LoadTerminalMultiplexingAsync(cancellationToken);
         if (_sessionRestoreCoordinator is null)
         {
@@ -8330,6 +8348,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 ? item.Id == startingId
                 : runtime is not null && ReferenceEquals(runtime, RuntimeWorkspace);
             item.HasAttention = runtime?.HasAttention == true;
+            item.LiveActivity = runtime?.LiveActivity ?? default;
             item.HasAgentActivity = runtime?.HasAgentActivity == true;
             // An open workspace reports the execution boundary it actually
             // acquired. Once closed, the tile returns to current durable intent.
@@ -8360,9 +8379,9 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
     /// needs attention" while it carries the mark. The mark is a dot, and a
     /// dot says nothing to a screen reader.
     /// </summary>
-    public string WorkspacesMenuName => AttentionLabel.Count(
+    public string WorkspacesMenuName => MenuActivity.Describe(AttentionLabel.Count(
         ShellText.MainWorkspacesMenuName,
-        HasWorkspaceAttention ? Workspaces.Count(item => item.HasAttention) : 0);
+        HasWorkspaceAttention ? Workspaces.Count(item => item.HasAttention) : 0));
 
     public bool HasWorkspaceAgentActivity =>
         Workspaces.Any(item => item.HasAgentActivity);
@@ -11325,6 +11344,9 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             multiplexerSession ??= TerminalMultiplexerSession.CreateAutomatic();
         }
 
+        var cliEnvironment = _cliChannel is not null && multiplexerSession is null && sessionRole == PanelSessionRole.Primary
+            && connection.ConnectionKind == ConnectionKind.Local && !WorkspaceUsesIsolation(workspaceId)
+            ? CreateCliRegistration(_cliChannel, _uiThreadDispatcher) : null;
         return new TerminalRuntimePanelViewModel(
             resolvedPanelId,
             title,
@@ -11351,7 +11373,11 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             sessionRole: sessionRole,
             multiplexerCoordinator: _terminalMultiplexerCoordinator,
             multiplexerSession: multiplexerSession,
-            connectionDisplayName: WorkspaceConnectionDisplayName(workspaceId, connection));
+            connectionDisplayName: WorkspaceConnectionDisplayName(workspaceId, connection),
+            cliEnvironment: cliEnvironment)
+        {
+            CliCommandHandler = cliEnvironment is null ? null : HandleCliCommandAsync,
+        };
     }
 
     private static KeymapProfile? ResolveTerminalKeymap(
@@ -13340,6 +13366,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         QueueRemainingRecentSessionCompletions(RecentSessionOutcome.GracefullyClosed);
 
         var openWorkspaces = _openWorkspaces.ToArray();
+        StopActivityClock();
         Notifications.ForgetAll();
         foreach (var workspace in openWorkspaces)
         {
@@ -13529,6 +13556,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         StopTrackingRecovery(_runtimeWorkspace);
         // Every open workspace, not only the one in front: the others are just
         // as alive, and leaving them behind leaks their sessions.
+        StopActivityClock();
         Notifications.ForgetAll();
         foreach (var workspace in _openWorkspaces.ToArray())
         {
@@ -13587,6 +13615,9 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
     {
         private readonly IGovernedAgentRuntime _runtime;
         private readonly Action _runFinished;
+        private readonly TimeProvider _clock;
+        private bool _running;
+
         private readonly Action _runningStateChanged;
         private readonly Action<bool> _decisionChanged;
         private readonly Action<AgentToolActivityViewModel?> _activityChanged;
@@ -13595,6 +13626,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         public WorkspaceAgentChat(
             IGovernedAgentRuntime runtime,
             AgentChatViewModel viewModel,
+            TimeProvider clock,
             Action runFinished,
             Action runningStateChanged,
             Action<bool> decisionChanged,
@@ -13602,7 +13634,9 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         {
             _runtime = runtime;
             ViewModel = viewModel;
+            _clock = clock;
             _runFinished = runFinished;
+            NoteRunStart();
             _runningStateChanged = runningStateChanged;
             _decisionChanged = decisionChanged;
             _activityChanged = activityChanged;
@@ -13611,6 +13645,9 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             ViewModel.PropertyChanged += OnViewModelPropertyChanged;
         }
 
+        public ForegroundActivity Activity { get; } = new();
+
+        public ICliWorkspaceTools? Tools => _runtime as ICliWorkspaceTools;
         public AgentChatViewModel ViewModel { get; }
 
         public Task QuiesceAsync() =>
@@ -13630,7 +13667,23 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         {
             _ = sender;
             _ = e;
+            _running = false;
+            Activity.End(ViewModel.State switch
+            {
+                GovernedAgentState.Failed => false,
+                GovernedAgentState.Ready => true,
+                _ => null,
+            });
             _runFinished();
+        }
+
+        private void NoteRunStart()
+        {
+            if (!_running && ViewModel.IsBusy)
+            {
+                _running = true;
+                Activity.Start(_clock.GetUtcNow());
+            }
         }
 
         private void OnViewModelPropertyChanged(
@@ -13645,6 +13698,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
 
             if (string.Equals(eventArgs.PropertyName, nameof(AgentChatViewModel.IsBusy), StringComparison.Ordinal))
             {
+                NoteRunStart();
                 _runningStateChanged();
             }
 

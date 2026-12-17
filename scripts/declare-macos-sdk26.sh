@@ -7,9 +7,8 @@ if [[ $# -ne 1 ]]; then
 fi
 
 executable="$1"
-# Keep the Mach-O identity aligned with the development/release bundle. Without
-# an explicit identifier, ad-hoc signing invents a content hash and macOS cannot
-# associate UserNotifications authorization with sh.asura consistently.
+# Use the release identity here. The development runner re-signs its staged
+# copy with the development bundle identifier for UserNotifications.
 signing_identifier="sh.asura"
 if [[ "$(uname -s)" != "Darwin" ]]; then
     echo "The SDK declaration helper can only run on macOS." >&2

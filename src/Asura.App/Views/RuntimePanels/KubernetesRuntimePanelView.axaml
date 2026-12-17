@@ -231,6 +231,7 @@
   <controls:PanelChrome
       CloseLabel="{x:Static v:KubernetesText.ClosePanel}"
       CloseRequested="OnCloseClick"
+      LiveActivity="{Binding LiveActivity}"
       HasAttention="{Binding HasAttention}"
       IsActive="{Binding IsActive}"
       IsAgentActive="{Binding IsAgentActive}"

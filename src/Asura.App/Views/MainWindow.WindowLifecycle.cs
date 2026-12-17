@@ -51,6 +51,7 @@ public sealed partial class MainWindow
 
         DetachWindowLifecycle();
         _lifecycleViewModel = viewModel;
+        viewModel.StartActivityClock();
         _windowTitle = new ShellWindowTitle(
             viewModel,
             title => Title = title,
@@ -64,6 +65,7 @@ public sealed partial class MainWindow
     {
         _windowTitle?.Dispose();
         _windowTitle = null;
+        _lifecycleViewModel?.StopActivityClock();
         _lifecycleViewModel?.PropertyChanged -= OnLifecycleViewModelPropertyChanged;
         _lifecycleViewModel = null;
         FollowWorkspaceBody(follow: false);

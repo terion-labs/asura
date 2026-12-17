@@ -847,6 +847,9 @@ public sealed partial class App : Avalonia.Application
             WithAlpha(resources.SidebarSurface, overlay.SidebarOverlay));
         Publish("ShellBlurBehindEnabled", overlay.BlurBehind);
         Publish("ShellSidebarBorderBrush", Brush(resources.SidebarBorder));
+        // A solid separator can match the desktop showing through the gap.
+        // Let the workspace outline adapt to the backdrop like a native hairline.
+        Publish("ShellWorkspaceGlassEdgeBrush", WithAlpha(resources.Text, 0x38));
         Publish("ShellSidebarSelectionBrush", Brush(resources.SidebarSelectionSurface));
         Publish("ShellSurfaceBrush", Content(resources.Surface));
         Publish("ShellSurfaceRaisedBrush", Content(resources.RaisedSurface));

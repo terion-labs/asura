@@ -33,6 +33,10 @@
       <Setter Property="MinHeight" Value="{controls:TextScaled 22}" />
       <Setter Property="VerticalAlignment" Value="Center" />
     </Style>
+    <!-- Top tabs fill the title bar inside the same inset used between tabs. -->
+    <Style Selector="components|RuntimeTabStripView.top Grid.RuntimeTabDropTarget">
+      <Setter Property="VerticalAlignment" Value="Stretch" />
+    </Style>
     <!-- The trailing inset keeps the label clear of the close button, which
          sits over the chip's end: a label that ran under it could not be
          read on the one tab that always shows it. -->
@@ -165,7 +169,14 @@
           IsVisible="False"
           ToolTip.Tip="{x:Static v:ShellText.TabStripShowAllTabs}"
           AutomationProperties.Name="{x:Static v:ShellText.TabStripShowAllTabs}">
-        <icons:SymbolIcon Symbol="ChevronDown" FontSize="{DynamicResource ShellIconSizeXs}" />
+        <Panel>
+          <icons:SymbolIcon Symbol="ChevronDown" FontSize="{DynamicResource ShellIconSizeXs}" />
+          <controls:ActivityIndicator x:Name="OverflowActivity"
+              Margin="{controls:Inset Left=Sm, Top=Sm, Scale=-1}"
+              HorizontalAlignment="Left" VerticalAlignment="Top"
+              IsHitTestVisible="False"
+              AutomationProperties.AccessibilityView="Raw" />
+        </Panel>
         <Button.Flyout>
           <controls:DynamicMenuFlyout Placement="BottomEdgeAlignedRight" Opening="OnOverflowMenuOpening" />
         </Button.Flyout>
@@ -253,10 +264,16 @@
                 Classes.active="{Binding IsActive}"
                 IsSelected="{Binding IsActive}"
                 Click="OnActivate"
-                HorizontalContentAlignment="Left"
+                HorizontalContentAlignment="Stretch"
                 VerticalContentAlignment="Center"
-                ToolTip.Tip="{Binding DisplayTitle}"
+                AutomationProperties.ItemStatus="{Binding LiveActivity.Description}"
                 AutomationProperties.HelpText="{x:Static v:ShellText.TabButtonHelp}">
+              <ToolTip.Tip>
+                <MultiBinding Converter="{x:Static converters:ActivityLabelConverter.Instance}">
+                  <Binding Path="DisplayTitle" />
+                  <Binding Path="LiveActivity" />
+                </MultiBinding>
+              </ToolTip.Tip>
               <AutomationProperties.Name>
                 <MultiBinding Converter="{x:Static converters:AttentionLabelConverter.Instance}">
                   <Binding Path="DisplayTitle" />
@@ -276,8 +293,7 @@
                     DoubleTapped="OnIconDoubleTapped"
                     ToolTip.Tip="{x:Static v:ShellText.TabIconTooltip}"
                     AutomationProperties.AccessibilityView="Raw">
-                  <!-- Fluent's visible glyph sits one DIP below Inter's optical
-                       centre even though both controls are geometrically centred. -->
+                  <!-- Centre the visible Fluent glyph within the icon slot. -->
                   <icons:SymbolIcon VerticalAlignment="Center" Symbol="{Binding IconSymbol}" FontSize="{DynamicResource ShellIconSizeXs}">
                     <icons:SymbolIcon.RenderTransform>
                       <TranslateTransform Y="-1" />
@@ -298,6 +314,11 @@
                   </FlyoutBase.AttachedFlyout>
                 </Border>
                 <Grid Grid.Column="1" Background="Transparent">
+                  <!-- Lower the title's ink to the centre of the activity ring.
+                       Keep the same baseline when renaming, without resizing the tab. -->
+                  <Grid.RenderTransform>
+                    <TranslateTransform Y="1" />
+                  </Grid.RenderTransform>
                   <TextBlock
                       Classes="RuntimeTabTitle"
                       VerticalAlignment="Center"
@@ -323,6 +344,10 @@
                     IsHitTestVisible="False"
                     Orientation="Horizontal"
                     Spacing="{DynamicResource ShellSpaceXs}">
+                  <controls:ActivityIndicator
+                      IsVisible="{Binding LiveActivity.HasMark}"
+                      Activity="{Binding LiveActivity}"
+                      AutomationProperties.AccessibilityView="Raw" />
                   <icons:SymbolIcon
                       AutomationProperties.AccessibilityView="Raw"
                       Classes="PanelAgentActivity RuntimeTabAgentActivity"

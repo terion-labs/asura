@@ -3702,6 +3702,8 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel, ISqlQ
         or TimeoutException
         or IOException;
 
+    internal ForegroundActivity QueryActivity { get; } = new();
+
     /// <summary>
     /// Runs one database operation with the panel busy. A failure shows as a
     /// sentence about <paramref name="kind"/> with a next step; the
@@ -3715,22 +3717,28 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel, ISqlQ
             return;
         }
 
+        var activity = kind == DatabaseOperation.RunStatement ? QueryActivity : null;
+        activity?.Start(DateTimeOffset.UtcNow);
+        bool? succeeded = null;
         IsBusy = true;
         ErrorMessage = null;
         OnPropertyChanged(nameof(StatusText));
         try
         {
             await operation(_lifetime.Token);
+            succeeded = true;
         }
         catch (OperationCanceledException) when (_lifetime.IsCancellationRequested)
         {
         }
         catch (Exception exception) when (IsRecoverableDatabaseException(exception))
         {
+            succeeded = false;
             ErrorMessage = DatabaseErrorText.Describe(kind, exception);
         }
         finally
         {
+            activity?.End(succeeded);
             IsBusy = false;
             OnPropertyChanged(nameof(StatusText));
         }

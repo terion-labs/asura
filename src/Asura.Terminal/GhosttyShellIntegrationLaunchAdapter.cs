@@ -165,7 +165,9 @@ internal sealed class GhosttyShellIntegrationLaunchAdapter
         var environment = SnapshotEnvironment(launch);
         SetCommonEnvironment(environment, launch);
         PreserveEnvironment(environment, "ENV", "GHOSTTY_BASH_ENV");
-        environment["ENV"] = script;
+        environment["ENV"] = UseCodexIntegration(launch, "bash.bash")
+            ? Path.Combine(_resourceDirectory, "asura", "bash.bash")
+            : script;
         environment["GHOSTTY_BASH_INJECT"] = rewrittenArguments.InjectionFlags;
         if (rewrittenArguments.RcFile is not null)
         {
@@ -210,6 +212,11 @@ internal sealed class GhosttyShellIntegrationLaunchAdapter
 
         var environment = SnapshotEnvironment(launch);
         SetCommonEnvironment(environment, launch);
+        if (UseCodexIntegration(launch, "fish/vendor_conf.d/asura-codex.fish"))
+        {
+            integrationDirectory = Path.Combine(_resourceDirectory, "asura");
+        }
+
         environment["GHOSTTY_SHELL_INTEGRATION_XDG_DIR"] = integrationDirectory;
         var current = ReadEnvironment(environment, "XDG_DATA_DIRS")
             ?? "/usr/local/share:/usr/share";
@@ -241,7 +248,9 @@ internal sealed class GhosttyShellIntegrationLaunchAdapter
         var environment = SnapshotEnvironment(launch);
         SetCommonEnvironment(environment, launch);
         PreserveEnvironment(environment, "ZDOTDIR", "GHOSTTY_ZSH_ZDOTDIR");
-        environment["ZDOTDIR"] = integrationDirectory;
+        environment["ZDOTDIR"] = UseCodexIntegration(launch, "zsh/.zshenv")
+            ? Path.Combine(_resourceDirectory, "asura", "zsh")
+            : integrationDirectory;
         return Applied(
             launch,
             executable,
@@ -249,6 +258,15 @@ internal sealed class GhosttyShellIntegrationLaunchAdapter
             environment,
             TerminalShellIntegrationMode.Zsh);
     }
+
+    // Only a local PTY registered by the desktop gets this launch environment.
+    // Never opt in based on variables inherited by the desktop itself.
+    private bool UseCodexIntegration(TerminalLaunchRequest launch, string bootstrap) =>
+        launch.Environment.ContainsKey("ASURA_CODEX_MCP")
+        && launch.Environment.ContainsKey("ASURA_PIPE")
+        && launch.Environment.ContainsKey("ASURA_SESSION_KEY")
+        && File.Exists(Path.Combine(_resourceDirectory, "asura", bootstrap))
+        && File.Exists(Path.Combine(_resourceDirectory, "asura", "codex.sh"));
 
     private void SetCommonEnvironment(
         Dictionary<string, string> environment,

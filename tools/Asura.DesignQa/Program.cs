@@ -535,6 +535,29 @@ internal sealed class QaApplication : Avalonia.Application
             },
             ClickFirst: WorkspacesText.ViewOpenTransfers,
             PrepareCapture: CloseTransferManagerAfterRoute),
+        new("workspace-cli-agents", ShowCliAgents),
+        new("workspace-cli-completed", vm =>
+        {
+            ShowCliAgents(vm, completed: true);
+            ApplyTabPlacement(vm, TabStripPlacement.Top);
+        }),
+        new("workspace-cli-stacked", vm => ShowCliList(vm, TabStripPlacement.Left)),
+        new("workspace-cli-stacked-right", vm => ShowCliList(vm, TabStripPlacement.Right)),
+        new("workspace-cli-list", vm => ShowCliList(vm, TabStripPlacement.Top)),
+        new("workspace-cli-list-light", vm => ShowCliList(vm, TabStripPlacement.Top), Theme: new ThemePreference(
+            ThemePreference.Default.Id, ThemePreference.Default.Name, AppearanceMode.Light,
+            PlatformProfile.Automatic, AccentPreference.FollowHost)),
+        new("workspace-cli-agents-minimum", ShowCliAgents, Width: 640, Height: 480),
+        new(
+            "workspace-cli-launch",
+            vm => ShowCliList(vm, TabStripPlacement.Top),
+            ClickFirst: ShellText.CliNewAgent,
+            PrepareCapture: window => PrepareCliLaunch(window, advanced: false)),
+        new(
+            "workspace-cli-advanced",
+            vm => ShowCliList(vm, TabStripPlacement.Top),
+            ClickFirst: ShellText.CliNewAgent,
+            PrepareCapture: window => PrepareCliLaunch(window, advanced: true)),
         // The agent panel's conversation layout is otherwise unreviewable: the
         // harness has no provider and reaches no endpoint, so every other route
         // can only render the panel's empty state.
@@ -1178,11 +1201,16 @@ internal sealed class QaApplication : Avalonia.Application
             ActivateTab(workspace, first);
         }
 
+        ApplyTabPlacement(viewModel, TabStripPlacement.Left);
+    }
+
+    private static void ApplyTabPlacement(MainWindowViewModel viewModel, TabStripPlacement placement)
+    {
         // Published to the window's appearance only, never saved: a saved
         // theme would be re-applied over every later route's own appearance.
         var appearance = viewModel.AppearanceSettings;
         var current = appearance.ActiveTheme;
-        var side = new ThemePreference(
+        var theme = new ThemePreference(
             current.Id,
             current.Name,
             current.Appearance,
@@ -1192,7 +1220,7 @@ internal sealed class QaApplication : Avalonia.Application
             current.Density,
             current.ShowTabBar,
             current.ShowWorkspacesPanel,
-            TabStripPlacement.Left,
+            placement,
             current.WorkspacePanelPlacement,
             current.IsTranslucent,
             current.BackdropOpacityPercent,
@@ -1204,8 +1232,8 @@ internal sealed class QaApplication : Avalonia.Application
         {
             Themes =
             [
-                .. snapshot.Themes.Where(item => item.Value.Id != side.Id),
-                new StoredDefinition<ThemePreference>(side, 1, QaData.Now, QaData.Now),
+                .. snapshot.Themes.Where(item => item.Value.Id != theme.Id),
+                new StoredDefinition<ThemePreference>(theme, 1, QaData.Now, QaData.Now),
             ],
         });
         s_undoAfterRoute.Add(() => appearance.ApplyCatalog(s_catalog.Snapshot));
@@ -1677,6 +1705,103 @@ internal sealed class QaApplication : Avalonia.Application
         foreach (var workspaceItem in viewModel.Workspaces)
         {
             workspaceItem.HasAgentActivity = false;
+        }
+    }
+
+    private static void PrepareCliLaunch(MainWindow window, bool advanced)
+    {
+        // This host has no shell. Render representative results without probing the machine.
+        var controls = window.GetVisualDescendants().OfType<Control>().ToList();
+        controls.OfType<ItemsControl>().Single(item => item.Name is "AgentChoices").ItemsSource =
+            CliAgentChoice.Filter(CliAgentRegistry.BuiltIns,
+                new HashSet<string>(StringComparer.Ordinal) { "codex", "claude", "opencode" }, string.Empty);
+        controls.Single(item => item.Name is "LaunchNotice").IsVisible = false;
+        controls.Single(item => item.Name is "NoAgents").IsVisible = false;
+        if (advanced)
+        {
+            controls.OfType<Button>().Single(item => item.Name is "AdvancedButton")
+                .RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+        }
+
+        var button = NamedControl<Button>(window, ShellText.CliNewAgent);
+        s_undoAfterRoute.Add(() => button.RaiseEvent(new RoutedEventArgs(Button.ClickEvent)));
+    }
+
+    private static void ShowCliList(MainWindowViewModel viewModel, TabStripPlacement placement)
+    {
+        ShowCliAgents(viewModel);
+        viewModel.CliAgents[0].Expanded = false;
+        ApplyTabPlacement(viewModel, placement);
+        if (viewModel.Workspaces.FirstOrDefault(item => item.IsInFront) is { } tile)
+        {
+            var attention = tile.HasAttention;
+            tile.HasAttention = true;
+            s_undoAfterRoute.Add(() => tile.HasAttention = attention);
+        }
+    }
+
+    // Two real terminal view models, both offscreen. The fixture presents
+    // activity records without opening a PTY or invoking either CLI.
+    private static void ShowCliAgents(MainWindowViewModel viewModel) => ShowCliAgents(viewModel, completed: false);
+
+    private static void ShowCliAgents(MainWindowViewModel viewModel, bool completed)
+    {
+        viewModel.ShowWorkspace();
+        var workspace = viewModel.RuntimeWorkspace
+            ?? throw new InvalidOperationException("The CLI agent capture needs a workspace.");
+        var build = workspace.Tabs[0].Panels[0];
+        var before = build.LiveActivity;
+        build.LiveActivity = new ActivitySummary(Running: 1, Progress: 64);
+        var waiting = completed ? AddAgent("done", BuiltInConnections.Local.Name,
+        [
+            new("", TerminalActivityState.Done, TerminalActivitySource.Program,
+                1, QaData.Now.AddMinutes(-1), App: "codex"),
+        ]) : AddAgent("review", "Review migration",
+        [
+            new("", TerminalActivityState.Working, TerminalActivitySource.Program,
+                1, QaData.Now.AddMinutes(-4), 75, "codex", "Review"),
+            new("auth", TerminalActivityState.Blocked, TerminalActivitySource.Program,
+                2, QaData.Now.AddSeconds(-42), App: "codex", Kind: "permission"),
+        ]);
+        var running = AddAgent("build", "Integration tests",
+        [
+            new("", TerminalActivityState.Working, TerminalActivitySource.Program,
+                1, QaData.Now.AddMinutes(-2), 36, "claude-code"),
+        ]);
+        var parent = new CliParticipant(workspace.Id, SessionId.New(), waiting.Title);
+        ((TerminalRuntimePanelViewModel)waiting.Panels[0]).TerminalActivity.SetParticipant(parent);
+        ((TerminalRuntimePanelViewModel)running.Panels[0]).TerminalActivity.SetParticipant(
+            new CliParticipant(workspace.Id, SessionId.New(), running.Title, parent));
+        s_undoAfterRoute.Add(() =>
+        {
+            viewModel.ShowCliAgents = false;
+            build.LiveActivity = before;
+            workspace.Tabs.Remove(waiting);
+            workspace.Tabs.Remove(running);
+            waiting.DisposePanels();
+            running.DisposePanels();
+            viewModel.RefreshActivity();
+        });
+
+        viewModel.ShowCliAgents = true;
+        viewModel.RefreshActivity();
+        viewModel.RefreshCliAgents();
+        viewModel.CliAgents[0].Expanded = true;
+
+        RuntimeTabViewModel AddAgent(string id, string title, IReadOnlyList<TerminalActivityRecord> records)
+        {
+            var tab = new RuntimeTabViewModel(new TabInstanceId($"qa-cli-{id}"), title, "local");
+            var panelId = new PanelInstanceId($"qa-cli-{id}");
+            var terminal = new TerminalRuntimePanelViewModel(
+                panelId, title, new UnusedConnectionRuntime(offline: true), BuiltInConnections.Local,
+                new SessionOwner(HostMode.Desktop, viewModel.WindowId, workspace.Id, tab.Id, panelId),
+                PanelStartupBehavior.None, null, viewModel.SessionClient, viewModel.ClientId,
+                new TerminalStartupCommandDispatcher(new MemoryOnlyAuditStore(), new QaTimeProvider()),
+                cliEnvironment: (_, _, _) => new Dictionary<string, string>(StringComparer.Ordinal));
+            terminal.TerminalActivity.Apply(new TerminalActivitySnapshot(records.Count, records, IsInitial: true));
+            tab.AddPanel(terminal);
+            workspace.Tabs.Add(tab);
+            return tab;
         }
     }
 
@@ -2594,33 +2719,15 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
         // The same chooser the placeholder panel embeds, at a split-panel width,
         // so the adaptive tile grid is reviewable at the size that used to crush
         // its labels to one letter.
-        ("chooser-narrow", () => new Window
+        ("chooser-narrow", () => ChooserWindow(CreateViewModel(), 820), null),
+        ("chooser-workspaces", () =>
         {
-            Width = 480,
-            Height = 820,
-            CanResize = false,
-            ShowInTaskbar = false,
-            // Hosted as the main window hosts it for an empty tab: in a
-            // scroller, so the tiles a narrow window stands in five rows can
-            // be reached. Without one this capture cut the last row off, in
-            // English too, and reported a fault the app does not have.
-            Content = new SurfaceCard
-            {
-                Tone = SurfaceTone.Panel,
-                Padding = new Thickness(0),
-                ClipsContent = true,
-                Content = new ScrollViewer
-                {
-                    HorizontalScrollBarVisibility = Avalonia.Controls.Primitives.ScrollBarVisibility.Disabled,
-                    VerticalScrollBarVisibility = Avalonia.Controls.Primitives.ScrollBarVisibility.Auto,
-                    Content = new Asura.App.Views.Components.LauncherView
-                    {
-                        Margin = new Thickness(24),
-                        ShowCloseAction = false,
-                        DataContext = CreateViewModel(),
-                    },
-                },
-            },
+            var model = CreateViewModel();
+            // The taller capture exposes both badges at the edge of the workspace strip.
+            var first = model.Workspaces[0];
+            first.LiveActivity = new ActivitySummary(Running: 1);
+            first.HasAttention = true;
+            return ChooserWindow(model, 1440);
         }, null),
         ("dialog-connection-password", () =>
         {
@@ -2902,6 +3009,36 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
         QaData.Workspaces
             .Select(stored => stored.Value)
             .Single(workspace => string.Equals(workspace.Id.Value, "operations", StringComparison.Ordinal));
+
+    private static Window ChooserWindow(MainWindowViewModel model, int height) =>
+        new()
+        {
+            Width = 480,
+            Height = height,
+            CanResize = false,
+            ShowInTaskbar = false,
+            // Hosted as the main window hosts it for an empty tab: in a
+            // scroller, so the tiles a narrow window stands in five rows can
+            // be reached. Without one this capture cut the last row off, in
+            // English too, and reported a fault the app does not have.
+            Content = new SurfaceCard
+            {
+                Tone = SurfaceTone.Panel,
+                Padding = new Thickness(0),
+                ClipsContent = true,
+                Content = new ScrollViewer
+                {
+                    HorizontalScrollBarVisibility = Avalonia.Controls.Primitives.ScrollBarVisibility.Disabled,
+                    VerticalScrollBarVisibility = Avalonia.Controls.Primitives.ScrollBarVisibility.Auto,
+                    Content = new Asura.App.Views.Components.LauncherView
+                    {
+                        Margin = new Thickness(24),
+                        ShowCloseAction = false,
+                        DataContext = model,
+                    },
+                },
+            },
+        };
 
     private static MainWindowViewModel CreateViewModel()
     {

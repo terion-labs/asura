@@ -21,6 +21,40 @@ public sealed class QuickTerminalTabViewModel : ObservableObject, IRuntimeTabStr
     private bool _isInitializing;
     private string _terminalUnavailableMessage = string.Empty;
     private long _initializationGeneration;
+    private CancellationTokenSource? _activityWatch;
+    private TerminalActivityView? _activity;
+
+    internal void ObserveActivity(ISessionHostClient client, ClientId clientId, SessionSnapshot snapshot)
+    {
+        if (TerminalRequest is not { } request || request.SessionId != snapshot.Descriptor.Id
+            || request.Owner != snapshot.Descriptor.Owner)
+        {
+            return;
+        }
+
+        if (snapshot.Descriptor.Lifecycle is SessionLifecycle.Closed or SessionLifecycle.Failed)
+        {
+            StopActivity();
+        }
+        else if (_activityWatch is null && snapshot.Descriptor.Lifecycle == SessionLifecycle.Active)
+        {
+            _activityWatch = new CancellationTokenSource();
+            _activity = new TerminalActivityView();
+            _ = _activity.WatchAsync(client, clientId, request, AvaloniaUiThreadDispatcher.Instance, _activityWatch.Token);
+        }
+    }
+
+    internal void RefreshActivity(DateTimeOffset now, bool visible) =>
+        LiveActivity = _activity?.Project(now, visible) ?? default;
+
+    internal void StopActivity()
+    {
+        _activityWatch?.Cancel();
+        _activityWatch?.Dispose();
+        _activityWatch = null;
+        _activity = null;
+        LiveActivity = default;
+    }
 
     internal QuickTerminalTabViewModel(ConnectionId? connectionId, string title)
     {
@@ -71,6 +105,7 @@ public sealed class QuickTerminalTabViewModel : ObservableObject, IRuntimeTabStr
         {
             if (SetProperty(ref _terminalRequest, value))
             {
+                StopActivity();
                 OnPropertyChanged(nameof(IsTerminalAvailable));
                 OnPropertyChanged(nameof(ShowTerminalPlaceholder));
             }
@@ -89,6 +124,14 @@ public sealed class QuickTerminalTabViewModel : ObservableObject, IRuntimeTabStr
     {
         get => _canClose;
         internal set => SetProperty(ref _canClose, value);
+    }
+
+    private ActivitySummary _liveActivity;
+
+    public ActivitySummary LiveActivity
+    {
+        get => _liveActivity;
+        internal set => SetProperty(ref _liveActivity, value);
     }
 
     public bool HasAttention => false;

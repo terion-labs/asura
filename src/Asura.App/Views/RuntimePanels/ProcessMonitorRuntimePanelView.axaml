@@ -26,6 +26,7 @@
   <controls:PanelChrome
       CloseLabel="{x:Static v:MonitorText.CloseProcessesPanel}"
       CloseRequested="OnCloseClick"
+      LiveActivity="{Binding LiveActivity}"
       HasAttention="{Binding HasAttention}"
       IsActive="{Binding IsActive}"
       IsAgentActive="{Binding IsAgentActive}"

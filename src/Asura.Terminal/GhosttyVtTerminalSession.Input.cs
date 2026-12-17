@@ -348,6 +348,7 @@ internal sealed partial class GhosttyVtTerminalSession
 
                     ObserveMultiplexerScrollMarkerUnsafe(bytes.AsSpan(0, count));
                     WriteTerminalBytesUnsafe(bytes, count);
+                    _activity.Output(bytes.AsSpan(0, count));
 
                     MarkContentChangedUnsafe();
                 }

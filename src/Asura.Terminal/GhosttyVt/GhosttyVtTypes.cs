@@ -181,6 +181,15 @@ internal enum GhosttyVtTerminalOption : int
     DesktopNotification = 29,
     ProgressReport = 30,
     SemanticPrompt = 31,
+    ProgramStatus = 32,
+}
+
+[StructLayout(LayoutKind.Sequential)]
+internal struct GhosttyVtProgressReport
+{
+    internal nuint Size;
+    internal int State;
+    internal sbyte Progress;
 }
 
 internal enum GhosttyVtSemanticPromptPhase : int

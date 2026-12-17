@@ -34,8 +34,8 @@ enables one existing upstream implementation for the library build:
 fail closed and delegates search semantics to Ghostty itself:
 
 - `ghostty_asura_extension_abi()` returns the exact Asura extension
-  ABI (`1`). The managed runtime probe requires that exact value in addition
-  to every C entry point imported by the binding, so an upstream or stale
+  ABI (initially `1`, now `2`). The managed runtime probe requires that exact
+  value and every C entry point imported by the binding, so an upstream or stale
   library cannot pass discovery and fail later at first use.
 - `ghostty_terminal_search()` is a synchronous, bounded wrapper over Ghostty's
   canonical `ScreenSearch`. It searches active content and scrollback,
@@ -80,3 +80,25 @@ retain their existing default. The patch includes native tests for output reflow
 wrapped input, and wide characters. Managed tests replay actual Bash resize output
 at the top and bottom of the terminal. No C ABI layout or export changes are
 required.
+
+`0004-program-status.patch` adds OSC 7501 to the pinned VT parser and
+advances the extension ABI to `2`. It keeps the current progress (`30`) and
+semantic prompt (`31`) callbacks intact. Newer upstream versions assign
+different option numbers and use a different prompt layout. Revisit the
+entire option table before changing the pin.
+
+- `GHOSTTY_TERMINAL_OPT_PROGRAM_STATUS` (`32`) installs a synchronous
+  `GhosttyTerminalProgramStatusFn`. It receives a borrowed body of at most
+  4088 bytes, or a null pointer and zero length on full reset. Alternate
+  screens and soft resets preserve records.
+- Ghostty frames the sequence and checks its complete 4096-byte wire
+  budget. The managed callback validates the fields and copies any retained
+  text before returning. Other OSC limits stay unchanged.
+- While the callback is installed, the VT parser answers capability queries
+  through the existing write-PTY callback in stream order. It matches BEL
+  or ESC-backslash termination and returns only a fixed capabilities list.
+  Without a callback, queries produce no reply.
+
+The native tests cover split queries, DA1 ordering, the frame size boundary,
+reset and callback removal. Rebuild with `./scripts/build-libghostty-vt.sh`
+before running managed terminal tests or launching the app.

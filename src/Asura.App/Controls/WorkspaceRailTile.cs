@@ -1,3 +1,4 @@
+using Asura.App.ViewModels;
 using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Automation;
@@ -45,6 +46,9 @@ internal sealed class WorkspaceRailTile : TemplatedControl
 
     public static readonly StyledProperty<bool> IsIsolatedProperty =
         AvaloniaProperty.Register<WorkspaceRailTile, bool>(nameof(IsIsolated));
+
+    public static readonly StyledProperty<ActivitySummary> LiveActivityProperty =
+        AvaloniaProperty.Register<WorkspaceRailTile, ActivitySummary>(nameof(LiveActivity));
 
     public static readonly StyledProperty<bool> HasAttentionProperty =
         AvaloniaProperty.Register<WorkspaceRailTile, bool>(nameof(HasAttention));
@@ -109,6 +113,8 @@ internal sealed class WorkspaceRailTile : TemplatedControl
             (tile, _) => tile.RefreshStateClasses());
         IsCurrentProperty.Changed.AddClassHandler<WorkspaceRailTile>(
             (tile, _) => tile.RefreshStateClasses());
+        LiveActivityProperty.Changed.AddClassHandler<WorkspaceRailTile>(
+            (tile, _) => tile.RefreshAutomation());
         HasAttentionProperty.Changed.AddClassHandler<WorkspaceRailTile>(
             (tile, _) => tile.RefreshStateClasses());
         HasAgentActivityProperty.Changed.AddClassHandler<WorkspaceRailTile>(
@@ -176,6 +182,12 @@ internal sealed class WorkspaceRailTile : TemplatedControl
     {
         get => GetValue(HasAgentActivityProperty);
         set => SetValue(HasAgentActivityProperty, value);
+    }
+
+    public ActivitySummary LiveActivity
+    {
+        get => GetValue(LiveActivityProperty);
+        set => SetValue(LiveActivityProperty, value);
     }
 
     public bool HasAttention
@@ -254,6 +266,11 @@ internal sealed class WorkspaceRailTile : TemplatedControl
             if (IsIsolated)
             {
                 parts.Add(WorkspacesText.RailStatusIsolated);
+            }
+
+            if (LiveActivity.Mark != ActivityMark.None)
+            {
+                parts.Add(LiveActivity.Description);
             }
 
             return ListText.Join(parts);
@@ -484,6 +501,7 @@ internal sealed class WorkspaceRailTile : TemplatedControl
         {
             AutomationProperties.SetName(_open, unnamed ? WorkspacesText.RailOpenThisWorkspace : WorkspacesText.RailOpenWorkspace(name!));
             AutomationProperties.SetItemStatus(_open, status);
+            ToolTip.SetTip(_open, unnamed ? null : LiveActivity.Describe(name!));
         }
 
         if (_close is not null)

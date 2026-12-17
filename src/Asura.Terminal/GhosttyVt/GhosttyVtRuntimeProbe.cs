@@ -21,7 +21,7 @@ public sealed record GhosttyVtRuntimeAvailability(
 public static class GhosttyVtRuntimeProbe
 {
     private const string ConfiguredPathVariable = "ASURA_GHOSTTY_VT_PATH";
-    private const uint RequiredExtensionAbi = 1;
+    private const uint RequiredExtensionAbi = 2;
 
     // The probe derives its compatibility closure from the binding itself so a
     // newly imported native call cannot silently bypass startup validation.

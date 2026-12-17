@@ -55,9 +55,19 @@ public sealed class TerminalNotificationHostIntegrationTests
             TaskCreationOptions.RunContinuationsAsynchronously);
         panel.NotificationReceived += (_, notification) =>
             received.TrySetResult(notification);
+        var engine = factory[request.SessionId];
+        engine.Activity =
+        [
+            new TerminalActivitySnapshot(1,
+                [new TerminalActivityRecord("child", TerminalActivityState.Blocked,
+                    TerminalActivitySource.Program, 1, DateTimeOffset.UtcNow, App: "codex", Kind: "question")],
+                IsInitial: true),
+        ];
         panel.ObserveSessionSnapshot(opened.Value);
 
-        var engine = factory[request.SessionId];
+        Assert.Equal("Codex", CliAgentRow.Identify(panel.TerminalActivity));
+        Assert.Equal(1, panel.ProjectTerminalActivity(DateTimeOffset.UtcNow.AddMinutes(1), visible: false).Blocked);
+        Assert.False(received.Task.IsCompleted);
         await engine.NotificationWatchStarted.Task.WaitAsync(TimeSpan.FromSeconds(2));
         engine.PublishNotification(new PanelNotificationEvent(
             1,

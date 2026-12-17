@@ -70,6 +70,7 @@ internal static class NativeTerminalTestProvenance
             {
                 identity = "libghostty-vt/0.1.0-dev",
                 sourceCommit = Commit,
+                asuraExtensionAbi = 2,
             },
         });
         File.WriteAllBytes(catalogPath, catalog);
@@ -91,7 +92,7 @@ internal static class NativeTerminalTestProvenance
             },
             abi = new
             {
-                asuraExtension = 1,
+                asuraExtension = 2,
                 asuraExtensionExport = "ghostty_asura_extension_abi",
                 requiredExportsPath = "ghostty-vt-required-exports.txt",
                 requiredExportsCount = 3,

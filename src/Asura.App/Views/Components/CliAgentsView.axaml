@@ -1,0 +1,360 @@
+<UserControl
+    x:Class="Asura.App.Views.Components.CliAgentsView"
+    x:DataType="vm:MainWindowViewModel"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:v="using:Asura.Core.Vocabulary"
+    xmlns:vm="using:Asura.App.ViewModels"
+    xmlns:controls="using:Asura.App.Controls"
+    xmlns:icons="using:FluentIcons.Avalonia"
+    HorizontalContentAlignment="Stretch" VerticalContentAlignment="Stretch">
+  <UserControl.Styles>
+    <Style Selector="Grid#CliAgentsHeader.standalone">
+      <Setter Property="MinHeight" Value="{DynamicResource ShellPanelHeaderHeight}" />
+    </Style>
+    <Style Selector="Button.IconButton > icons|SymbolIcon">
+      <Setter Property="FontSize" Value="{DynamicResource ShellIconSizeMd}" />
+    </Style>
+    <Style Selector="Grid.LaunchChoice:pointerover">
+      <Setter Property="Background" Value="{DynamicResource ShellSurfaceHoverBrush}" />
+    </Style>
+    <Style Selector="Grid.LaunchChoice Button:disabled">
+      <Setter Property="Opacity" Value="0.65" />
+    </Style>
+    <Style Selector="Border.AgentRow.worker">
+      <Setter Property="Margin" Value="{controls:Inset Left=Md}" />
+    </Style>
+    <Style Selector="Border.AgentRow:pointerover">
+      <Setter Property="Background" Value="{DynamicResource ShellSurfaceHoverBrush}" />
+    </Style>
+    <Style Selector="Border.AgentRow.expanded">
+      <Setter Property="Background" Value="{DynamicResource ShellSurfaceBrush}" />
+      <Setter Property="BorderBrush" Value="{DynamicResource ShellSidebarBorderBrush}" />
+    </Style>
+    <Style Selector="Border.AgentRow.current">
+      <Setter Property="Background" Value="{DynamicResource ShellSidebarSelectionBrush}" />
+    </Style>
+    <Style Selector="Button.AgentTarget /template/ ContentPresenter#PART_ContentPresenter">
+      <Setter Property="Background" Value="Transparent" />
+      <Setter Property="BorderThickness" Value="0" />
+    </Style>
+    <Style Selector="ToggleButton.TreeDisclosure:pointerover /template/ Border">
+      <Setter Property="Background" Value="{DynamicResource ShellControlHoverBrush}" />
+      <Setter Property="CornerRadius" Value="{DynamicResource ShellInnerCornerRadius}" />
+    </Style>
+    <Style Selector="ToggleButton.SessionAction">
+      <Setter Property="Width" Value="{controls:TextScaled 28}" />
+      <Setter Property="Height" Value="{controls:TextScaled 28}" />
+      <Setter Property="MinHeight" Value="0" />
+      <Setter Property="Padding" Value="0" />
+      <Setter Property="BorderThickness" Value="0" />
+      <Setter Property="CornerRadius" Value="{DynamicResource ShellInnerCornerRadius}" />
+      <Setter Property="Background" Value="Transparent" />
+      <Setter Property="Foreground" Value="{DynamicResource ShellMutedBrush}" />
+      <Setter Property="HorizontalContentAlignment" Value="Center" />
+      <Setter Property="VerticalContentAlignment" Value="Center" />
+    </Style>
+    <Style Selector="ToggleButton.SessionAction:pointerover /template/ ContentPresenter">
+      <Setter Property="Background" Value="{DynamicResource ShellControlHoverBrush}" />
+    </Style>
+    <Style Selector="ToggleButton.SessionAction:checked /template/ ContentPresenter">
+      <Setter Property="Background" Value="{DynamicResource ShellAccentSoftBrush}" />
+      <Setter Property="Foreground" Value="{DynamicResource ShellAccentTextBrush}" />
+    </Style>
+    <Style Selector="Button.filtered">
+      <Setter Property="Background" Value="{DynamicResource ShellAccentSoftBrush}" />
+      <Setter Property="Foreground" Value="{DynamicResource ShellAccentTextBrush}" />
+    </Style>
+    <Style Selector="Border.ProviderMark">
+      <Setter Property="Background" Value="{DynamicResource ShellControlSurfaceBrush}" />
+      <Setter Property="CornerRadius" Value="{DynamicResource ShellControlCornerRadius}" />
+    </Style>
+    <Style Selector="Border.ProviderMark.codex">
+      <Setter Property="Background" Value="{DynamicResource ShellInfoSoftBrush}" />
+    </Style>
+    <Style Selector="Border.ProviderMark.claude">
+      <Setter Property="Background" Value="{DynamicResource ShellWarningSoftBrush}" />
+    </Style>
+  </UserControl.Styles>
+  <Grid RowDefinitions="Auto,Auto,*,Auto" RowSpacing="{DynamicResource ShellSpaceSm}">
+    <Grid x:Name="CliAgentsHeader" Classes.standalone="{Binding !IsTabStripVisibleOnSide}"
+        ColumnDefinitions="*,Auto,Auto,Auto" Margin="{controls:Inset Left=Sm}">
+      <TextBlock Text="{x:Static v:ShellText.CliAgents}" FontWeight="SemiBold" FontSize="{DynamicResource ShellFontSize14}"
+          TextWrapping="Wrap" VerticalAlignment="Center" />
+      <Button Grid.Column="1" Classes="IconButton Compact" Click="OnNext" IsEnabled="{Binding CanFocusNextCliAgent}"
+          AutomationProperties.Name="{x:Static v:ShellText.CliNextInput}" ToolTip.Tip="{x:Static v:ShellText.CliNextInput}">
+        <icons:SymbolIcon FontSize="{DynamicResource ShellIconSizeSm}" Symbol="ArrowNext" />
+      </Button>
+      <Button Grid.Column="2" Classes="IconButton Compact" Click="OnNew"
+          AutomationProperties.Name="{x:Static v:ShellText.CliNewAgent}" ToolTip.Tip="{x:Static v:ShellText.CliNewAgent}">
+        <icons:SymbolIcon FontSize="{DynamicResource ShellIconSizeSm}" Symbol="Add" />
+      </Button>
+      <Button Grid.Column="3" Classes="IconButton Compact" Click="OnDismiss"
+          AutomationProperties.Name="{x:Static v:CommonText.Close}" ToolTip.Tip="{x:Static v:CommonText.Close}">
+        <icons:SymbolIcon FontSize="{DynamicResource ShellIconSizeSm}" Symbol="Dismiss" />
+      </Button>
+    </Grid>
+    <Grid Grid.Row="1" ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceXs}" IsVisible="{Binding !#LaunchForm.IsVisible}">
+      <controls:SearchField Text="{Binding CliSearch, Mode=TwoWay}" PlaceholderText="{x:Static v:CommonText.Search}"
+          AutomationProperties.Name="{x:Static v:CommonText.Search}" />
+      <Button Grid.Column="1" Classes="IconButton" Classes.filtered="{Binding HasCliFilter}" VerticalAlignment="Center"
+          AutomationProperties.Name="{x:Static v:CommonText.Status}" ToolTip.Tip="{x:Static v:CommonText.Status}">
+        <icons:SymbolIcon Symbol="Filter" />
+        <Button.Flyout>
+          <controls:DynamicMenuFlyout Placement="BottomEdgeAlignedRight" Opening="OnFilterOpening" />
+        </Button.Flyout>
+      </Button>
+    </Grid>
+    <ScrollViewer Grid.Row="2" HorizontalScrollBarVisibility="Disabled">
+      <Panel>
+        <StackPanel x:Name="LaunchForm" IsVisible="False" Spacing="{DynamicResource ShellSpaceSm}"
+            KeyDown="OnLauncherKeyDown">
+          <Grid ColumnDefinitions="*,Auto" Margin="{controls:Inset Left=Xs}">
+            <TextBlock Text="{x:Static v:ShellText.CliNewAgent}" FontWeight="SemiBold" TextWrapping="Wrap" VerticalAlignment="Center" />
+            <Button Grid.Column="1" Classes="TextButton Dense" Click="OnCancel" Content="{x:Static v:CommonText.Cancel}" />
+          </Grid>
+          <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceXs}">
+            <ComboBox x:Name="Connection" HorizontalAlignment="Stretch" SelectionChanged="OnSelectConnection"
+                PlaceholderText="{x:Static v:CommonText.Connection}" AutomationProperties.Name="{x:Static v:CommonText.Connection}">
+              <ComboBox.ItemTemplate>
+                <DataTemplate x:DataType="vm:LauncherConnectionViewModel">
+                  <TextBlock Text="{Binding Name}" TextTrimming="CharacterEllipsis" />
+                </DataTemplate>
+              </ComboBox.ItemTemplate>
+            </ComboBox>
+            <Button Grid.Column="1" Classes="IconButton Compact" Click="OnRefreshAgents" VerticalAlignment="Center"
+                IsVisible="{Binding !#ProfileEditor.IsVisible}"
+                AutomationProperties.Name="{x:Static v:CommonText.Refresh}" ToolTip.Tip="{x:Static v:CommonText.Refresh}">
+              <icons:SymbolIcon Symbol="ArrowClockwise" FontSize="{DynamicResource ShellIconSizeSm}" />
+            </Button>
+          </Grid>
+          <StackPanel IsVisible="{Binding !#ProfileEditor.IsVisible}" Spacing="{DynamicResource ShellSpaceSm}">
+            <controls:SearchField x:Name="LaunchSearch" TextChanged="OnLaunchSearch"
+                PlaceholderText="{x:Static v:CommonText.Search}" AutomationProperties.Name="{x:Static v:CommonText.Search}" />
+            <TextBlock x:Name="LaunchNotice" Classes="Muted" IsVisible="False" TextWrapping="Wrap"
+                Margin="{controls:Inset Horizontal=Xs}" FontSize="{DynamicResource ShellFontSize12}" />
+            <TextBlock x:Name="NoAgents" Classes="Muted" IsVisible="False" TextWrapping="Wrap" Margin="{controls:Inset Sm}"
+                TextAlignment="Center" Text="{x:Static v:ShellText.StateNoResults}" />
+            <ItemsControl x:Name="AgentChoices">
+              <ItemsControl.ItemTemplate>
+                <DataTemplate x:DataType="vm:CliAgentChoice">
+                  <Grid Classes="LaunchChoice" ColumnDefinitions="*,Auto,Auto" Background="Transparent"
+                      Margin="{controls:Inset Bottom=Xs}">
+                    <Button Classes="AgentTarget" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch"
+                        Click="OnQuickLaunch" IsEnabled="{Binding Installed}" ToolTip.Tip="{Binding Agent.Executable}"
+                        AutomationProperties.Name="{Binding Agent.Name}" AutomationProperties.HelpText="{x:Static v:CommonText.NewTab}"
+                        Padding="{controls:Inset Xs}">
+                      <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
+                        <Border Classes="ProviderMark" Classes.codex="{Binding Agent.IsCodex}" Classes.claude="{Binding Agent.IsClaude}"
+                            Width="{controls:TextScaled 28}" Height="{controls:TextScaled 28}" VerticalAlignment="Center">
+                          <Panel VerticalAlignment="Center" HorizontalAlignment="Center">
+                            <icons:SymbolIcon Symbol="{Binding Agent.Icon}" IsVisible="{Binding Agent.UsesSymbol}"
+                                FontSize="{DynamicResource ShellIconSizeMd}" />
+                            <PathIcon IsVisible="{Binding Agent.IsCodex}" Width="{controls:TextScaled 16}" Height="{controls:TextScaled 12}"
+                                Foreground="{DynamicResource ShellInfoBrush}" Data="M1,2 L3,0 L11,8 L3,16 L1,14 L7,8 Z M11,13 H22 V16 H11 Z" />
+                            <Viewbox IsVisible="{Binding Agent.IsClaude}" Width="{controls:TextScaled 18}" Height="{controls:TextScaled 18}">
+                              <Path Width="24" Height="24" Stroke="{DynamicResource ShellWarningBrush}" StrokeThickness="2.4"
+                                  Data="M11,1 L13,23 M1,13 L23,11 M5,3 L19,21 M3,19 L21,5 M2,7 L22,17 M7,22 L17,2" />
+                            </Viewbox>
+                          </Panel>
+                        </Border>
+                        <StackPanel Grid.Column="1" VerticalAlignment="Center" Spacing="{DynamicResource ShellSpaceXs}">
+                          <TextBlock Text="{Binding Agent.Name}" TextTrimming="CharacterEllipsis" />
+                          <TextBlock IsVisible="{Binding !Installed}" Classes="Muted" Text="{Binding Hint}" TextWrapping="Wrap"
+                              FontSize="{DynamicResource ShellFontSize12}" />
+                        </StackPanel>
+                        <TextBlock Grid.Column="2" IsVisible="{Binding Installed}" Text="{Binding Hint}" Classes="Muted"
+                            FontSize="{DynamicResource ShellFontSize12}" VerticalAlignment="Center" />
+                      </Grid>
+                    </Button>
+                    <Button Grid.Column="1" Classes="IconButton Compact SplitAgent" IsVisible="{Binding Installed}"
+                        Click="OnQuickLaunch" VerticalAlignment="Center" ToolTip.Tip="{x:Static v:TerminalText.MenuSplitRight}"
+                        AutomationProperties.Name="{x:Static v:TerminalText.MenuSplitRight}">
+                      <icons:SymbolIcon Symbol="SplitVertical" FontSize="{DynamicResource ShellIconSizeSm}" />
+                    </Button>
+                    <Button Grid.Column="2" Classes="IconButton Compact" VerticalAlignment="Center" Click="OnAdvanced"
+                        AutomationProperties.Name="{x:Static v:ShellText.CliAdvanced}" ToolTip.Tip="{x:Static v:ShellText.CliAdvanced}">
+                      <icons:SymbolIcon Symbol="Options" FontSize="{DynamicResource ShellIconSizeSm}" />
+                    </Button>
+                  </Grid>
+                </DataTemplate>
+              </ItemsControl.ItemTemplate>
+            </ItemsControl>
+            <Border BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="0,1,0,0" Padding="{controls:Inset Top=Xs}">
+              <Button x:Name="AdvancedButton" Classes="TextButton Dense" Click="OnAdvanced" HorizontalAlignment="Stretch"
+                  HorizontalContentAlignment="Left" IsEnabled="{Binding #Connection.SelectedItem, Converter={x:Static ObjectConverters.IsNotNull}}">
+                <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
+                  <icons:SymbolIcon Symbol="WindowConsole" FontSize="{DynamicResource ShellIconSizeSm}" VerticalAlignment="Center" />
+                  <TextBlock Text="{x:Static v:ShellText.CliAdvanced}" VerticalAlignment="Center" />
+                </StackPanel>
+              </Button>
+            </Border>
+          </StackPanel>
+          <StackPanel x:Name="ProfileEditor" IsVisible="False" Spacing="{DynamicResource ShellSpaceSm}">
+            <Button Classes="TextButton Dense" Click="OnBack" HorizontalAlignment="Left" Padding="{controls:Inset Horizontal=Xs}">
+              <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
+                <icons:SymbolIcon Symbol="ArrowLeft" FontSize="{DynamicResource ShellIconSizeSm}" VerticalAlignment="Center" />
+                <TextBlock Text="{x:Static v:CommonText.Back}" VerticalAlignment="Center" />
+              </StackPanel>
+            </Button>
+            <TextBox x:Name="Executable" MaxLength="128" PlaceholderText="{x:Static v:AgentText.McpExecutableLabel}"
+                AutomationProperties.Name="{x:Static v:AgentText.McpExecutableLabel}" />
+            <TextBox x:Name="Arguments" AcceptsReturn="True" MaxLength="4096" TextWrapping="Wrap" MinLines="2" MaxLines="5"
+                PlaceholderText="{x:Static v:GitText.CustomCommandArgumentsField}"
+                AutomationProperties.Name="{x:Static v:GitText.CustomCommandArgumentsField}" />
+            <TextBox x:Name="DirectoryInput" MaxLength="4096" PlaceholderText="{x:Static v:ConnectionsText.WorkingDirectoryLabel}"
+                AutomationProperties.Name="{x:Static v:ConnectionsText.WorkingDirectoryLabel}" />
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="{DynamicResource ShellSpaceSm}" Margin="{controls:Inset Top=Xs}">
+              <Button Click="OnTab" Classes="PrimaryButton" HorizontalAlignment="Stretch">
+                <TextBlock Text="{x:Static v:CommonText.NewTab}" TextWrapping="Wrap" TextAlignment="Center" />
+              </Button>
+              <Button Grid.Column="1" Click="OnSplit" HorizontalAlignment="Stretch">
+                <TextBlock Text="{x:Static v:TerminalText.MenuSplitRight}" TextWrapping="Wrap" TextAlignment="Center" />
+              </Button>
+            </Grid>
+            <Border BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="0,1,0,0" Margin="{controls:Inset Top=Xs}" />
+            <TextBox x:Name="ProfileName" MaxLength="80" PlaceholderText="{x:Static v:SettingsText.BrowserProfileNameLabel}"
+                AutomationProperties.Name="{x:Static v:SettingsText.BrowserProfileNameLabel}" />
+            <TextBlock Text="{x:Static v:ShellText.CliNoSecrets}" Classes="Muted" TextWrapping="Wrap" FontSize="{DynamicResource ShellFontSize12}" />
+            <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
+              <Button Click="OnSaveProfile" HorizontalAlignment="Stretch"
+                  IsEnabled="{Binding #ProfileName.Text, Converter={x:Static StringConverters.IsNotNullOrEmpty}}">
+                <TextBlock Text="{x:Static v:ShellText.CliSaveProfile}" TextWrapping="Wrap" TextAlignment="Center" />
+              </Button>
+              <Button x:Name="RemoveProfile" Grid.Column="1" Classes="IconButton Danger" Click="OnRemoveProfile"
+                  AutomationProperties.Name="{x:Static v:CommonText.Delete}" ToolTip.Tip="{x:Static v:CommonText.Delete}">
+                <icons:SymbolIcon Symbol="Delete" />
+              </Button>
+            </Grid>
+          </StackPanel>
+        </StackPanel>
+        <StackPanel IsVisible="{Binding !#LaunchForm.IsVisible}">
+          <ItemsControl x:Name="Rows" ItemsSource="{Binding CliAgents}">
+            <ItemsControl.ItemTemplate>
+              <DataTemplate x:DataType="vm:CliAgentRow">
+                <StackPanel Margin="{controls:Inset Bottom=Xs}">
+                  <TextBlock Classes="Muted" FontWeight="SemiBold" FontSize="{DynamicResource ShellFontSize12}"
+                      Margin="{controls:Inset Horizontal=Sm, Vertical=Sm}" Text="{Binding Group}" TextWrapping="Wrap"
+                      IsVisible="{Binding Group, Converter={x:Static StringConverters.IsNotNullOrEmpty}}" />
+                  <Border Classes="AgentRow" Classes.worker="{Binding IsWorker}" Classes.current="{Binding IsCurrent}" Classes.expanded="{Binding Expanded}"
+                      BorderThickness="1" CornerRadius="{DynamicResource ShellControlCornerRadius}">
+                    <StackPanel>
+                      <Grid ColumnDefinitions="*,Auto" Margin="{controls:Inset Right=Xs}">
+                        <Button Classes="AgentTarget" Padding="{controls:Inset Left=Sm, Vertical=Sm, Right=Xs}"
+                            HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch"
+                            Click="OnFocus" ToolTip.Tip="{Binding Path}" AutomationProperties.Name="{Binding Label}" AutomationProperties.HelpText="{Binding Path}"
+                            AutomationProperties.ItemStatus="{Binding State}">
+                          <Grid ColumnDefinitions="Auto,*" ColumnSpacing="{DynamicResource ShellSpaceSm}">
+                            <Border Classes="ProviderMark" Classes.codex="{Binding IsCodex}" Classes.claude="{Binding IsClaude}"
+                                Width="{controls:TextScaled 32}" Height="{controls:TextScaled 32}" VerticalAlignment="Center"
+                                ToolTip.Tip="{Binding Provider}">
+                              <Panel HorizontalAlignment="Center" VerticalAlignment="Center">
+                                <icons:SymbolIcon IsVisible="{Binding IsGeneric}" Symbol="{Binding ProviderIcon}" FontSize="{DynamicResource ShellIconSizeMd}" />
+                                <PathIcon IsVisible="{Binding IsCodex}" Width="{controls:TextScaled 18}" Height="{controls:TextScaled 14}"
+                                    Foreground="{DynamicResource ShellInfoBrush}"
+                                    Data="M1,2 L3,0 L11,8 L3,16 L1,14 L7,8 Z M11,13 H22 V16 H11 Z" />
+                                <Viewbox Width="{controls:TextScaled 20}" Height="{controls:TextScaled 20}" IsVisible="{Binding IsClaude}">
+                                  <Path Width="24" Height="24" Stroke="{DynamicResource ShellWarningBrush}" StrokeThickness="2.4"
+                                      Data="M11,1 L13,23 M1,13 L23,11 M5,3 L19,21 M3,19 L21,5 M2,7 L22,17 M7,22 L17,2" />
+                                </Viewbox>
+                              </Panel>
+                            </Border>
+                            <Grid Grid.Column="1" RowDefinitions="Auto,Auto" RowSpacing="{DynamicResource ShellSpaceXs}">
+                              <Grid ColumnDefinitions="*,Auto,Auto,Auto" ColumnSpacing="{DynamicResource ShellSpaceXs}">
+                                <TextBlock Text="{Binding Label}" FontWeight="SemiBold" TextTrimming="CharacterEllipsis" />
+                                <icons:SymbolIcon Grid.Column="1" Symbol="Pin" IsVisible="{Binding Pinned}" FontSize="{DynamicResource ShellIconSizeSm}" />
+                                <icons:SymbolIcon Grid.Column="2" Symbol="AlertOff" IsVisible="{Binding Muted}" FontSize="{DynamicResource ShellIconSizeSm}" />
+                                <icons:SymbolIcon Grid.Column="3" Symbol="Key" IsVisible="{Binding HasToolAccess}"
+                                    ToolTip.Tip="{x:Static v:ShellText.CliToolAccess}" Foreground="{DynamicResource ShellInfoBrush}"
+                                    FontSize="{DynamicResource ShellIconSizeSm}" />
+                              </Grid>
+                              <Grid Grid.Row="1" ColumnDefinitions="Auto,*,Auto">
+                                <controls:ActivityIndicator Activity="{Binding Activity}" IsVisible="{Binding Activity.HasMark}"
+                                    VerticalAlignment="Center" Margin="{controls:Inset Right=Xs}" />
+                                <TextBlock Grid.Column="1" Text="{Binding Status}" FontSize="{DynamicResource ShellFontSize12}"
+                                    Classes="Muted" VerticalAlignment="Center" TextWrapping="Wrap" />
+                                <TextBlock Grid.Column="2" Text="{Binding Elapsed}" FontSize="{DynamicResource ShellFontSize12}"
+                                    Margin="{controls:Inset Left=Xs}" Classes="Muted" VerticalAlignment="Center" />
+                              </Grid>
+                            </Grid>
+                          </Grid>
+                        </Button>
+                        <ToggleButton Grid.Column="1" Classes="TreeDisclosure" Focusable="True" Width="{controls:TextScaled 24}"
+                            Height="{controls:TextScaled 28}" VerticalAlignment="Center" IsChecked="{Binding Expanded, Mode=TwoWay}"
+                            AutomationProperties.Name="{x:Static v:CommonText.Details}" ToolTip.Tip="{x:Static v:CommonText.Details}" />
+                      </Grid>
+                      <StackPanel IsVisible="{Binding Expanded}" Margin="{controls:Inset Horizontal=Sm, Bottom=Xs}" Spacing="{DynamicResource ShellSpaceSm}">
+                        <Grid ColumnDefinitions="Auto,*" ColumnSpacing="{DynamicResource ShellSpaceSm}" Margin="{controls:Inset Horizontal=Xs}">
+                          <icons:SymbolIcon Symbol="Window" FontSize="{DynamicResource ShellIconSizeSm}"
+                              Foreground="{DynamicResource ShellMutedBrush}" VerticalAlignment="Center" />
+                          <TextBlock Grid.Column="1" Text="{Binding Location}" Classes="Muted" FontSize="{DynamicResource ShellFontSize12}"
+                              TextTrimming="CharacterEllipsis" ToolTip.Tip="{Binding Path}" VerticalAlignment="Center" />
+                        </Grid>
+                        <Border BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="2,0,0,0"
+                            Margin="{controls:Inset Left=Sm, Right=Xs}" Padding="{controls:Inset Left=Sm}"
+                            IsVisible="{Binding Details, Converter={x:Static StringConverters.IsNotNullOrEmpty}}">
+                          <SelectableTextBlock Text="{Binding Details}" FontSize="{DynamicResource ShellFontSize12}"
+                              TextWrapping="Wrap" />
+                        </Border>
+                        <Border BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="0,1,0,0"
+                            Padding="{controls:Inset Top=Xs}">
+                          <Panel>
+                            <Grid ColumnDefinitions="*,Auto,Auto,Auto" ColumnSpacing="{DynamicResource ShellSpaceXs}"
+                                IsVisible="{Binding !#RenameEditor.IsVisible}">
+                              <Button x:Name="RenameButton" Classes="TextButton Dense" HorizontalAlignment="Left" Click="OnRename"
+                                  Tag="{Binding #RenameEditor}" AutomationProperties.Name="{x:Static v:CommonText.Rename}"
+                                  Padding="{controls:Inset Horizontal=Xs}">
+                                <Grid ColumnDefinitions="Auto,*" ColumnSpacing="{DynamicResource ShellSpaceXs}">
+                                  <icons:SymbolIcon Symbol="Edit" FontSize="{DynamicResource ShellIconSizeSm}" VerticalAlignment="Center" />
+                                  <TextBlock Grid.Column="1" Text="{x:Static v:CommonText.Rename}" TextWrapping="Wrap"
+                                      FontSize="{DynamicResource ShellFontSize12}" VerticalAlignment="Center" />
+                                </Grid>
+                              </Button>
+                              <ToggleButton Grid.Column="1" x:Name="PinButton" Classes="SessionAction" Click="OnPin" IsChecked="{Binding Pinned, Mode=TwoWay}"
+                                  AutomationProperties.Name="{x:Static v:ShellText.CliPinned}" ToolTip.Tip="{Binding PinAction}">
+                                <icons:SymbolIcon Symbol="Pin" FontSize="{DynamicResource ShellIconSizeMd}" />
+                              </ToggleButton>
+                              <ToggleButton Grid.Column="2" Classes="SessionAction" IsChecked="{Binding Muted, Mode=TwoWay}"
+                                  AutomationProperties.Name="{x:Static v:ShellText.CliMuted}" ToolTip.Tip="{Binding MuteAction}">
+                                <Panel>
+                                  <icons:SymbolIcon Symbol="Alert" IsVisible="{Binding !Muted}" FontSize="{DynamicResource ShellIconSizeMd}" />
+                                  <icons:SymbolIcon Symbol="AlertOff" IsVisible="{Binding Muted}" FontSize="{DynamicResource ShellIconSizeMd}" />
+                                </Panel>
+                              </ToggleButton>
+                              <Button Grid.Column="3" Classes="IconButton" AutomationProperties.Name="{x:Static v:ShellText.PanelMoreActions}"
+                                  ToolTip.Tip="{x:Static v:ShellText.PanelMoreActions}">
+                                <icons:SymbolIcon Symbol="MoreHorizontal" />
+                                <Button.Flyout>
+                                  <controls:DynamicMenuFlyout Placement="BottomEdgeAlignedRight" Opening="OnSessionMenuOpening" />
+                                </Button.Flyout>
+                              </Button>
+                            </Grid>
+                            <TextBox x:Name="RenameEditor" Tag="{Binding #RenameButton}" MaxLength="80" IsVisible="False"
+                                PlaceholderText="{Binding Label}" AutomationProperties.Name="{x:Static v:CommonText.Rename}"
+                                KeyDown="OnRenameKeyDown" LostFocus="OnRenameLostFocus" />
+                          </Panel>
+                        </Border>
+                      </StackPanel>
+                    </StackPanel>
+                  </Border>
+                </StackPanel>
+              </DataTemplate>
+            </ItemsControl.ItemTemplate>
+          </ItemsControl>
+          <TextBlock Classes="Muted" TextWrapping="Wrap" Text="{x:Static v:ShellText.PaletteNoResults}"
+              Margin="{controls:Inset Md}" TextAlignment="Center" IsVisible="{Binding !CliAgents.Count}" />
+        </StackPanel>
+      </Panel>
+    </ScrollViewer>
+    <Border Grid.Row="3" IsVisible="{Binding CanIncludeTerminal}" BorderThickness="0,1,0,0"
+        BorderBrush="{DynamicResource ShellBorderBrush}" Padding="{controls:Inset Top=Sm}">
+      <Button Click="OnInclude" Background="Transparent" BorderThickness="0" HorizontalAlignment="Stretch"
+          IsVisible="{Binding !#LaunchForm.IsVisible}" HorizontalContentAlignment="Stretch" Padding="{controls:Inset Horizontal=Sm, Vertical=Xs}">
+        <Grid ColumnDefinitions="Auto,*" ColumnSpacing="{DynamicResource ShellSpaceSm}">
+          <icons:SymbolIcon Symbol="Add" FontSize="{DynamicResource ShellIconSizeSm}" />
+          <TextBlock Grid.Column="1" TextWrapping="Wrap" Text="{x:Static v:ShellText.CliInclude}" />
+        </Grid>
+      </Button>
+    </Border>
+  </Grid>
+</UserControl>

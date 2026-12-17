@@ -40,6 +40,8 @@ internal enum ApplicationCommandActionKind
     FocusPreviousArea,
     ShowCommandPalette,
     ToggleSidebar,
+    ToggleCliAgents,
+    NextCliAgent,
     ToggleAgentPanel,
 
     /// <summary>A terminal command run by the focused or active terminal.</summary>
@@ -114,6 +116,8 @@ internal static class ApplicationCommandRouter
         [BuiltInCommands.SendPrefix] = ApplicationCommandActionKind.SendPrefix,
         [BuiltInCommands.ShowCommandPalette] = ApplicationCommandActionKind.ShowCommandPalette,
         [BuiltInCommands.ToggleSidebar] = ApplicationCommandActionKind.ToggleSidebar,
+        [BuiltInCommands.ToggleCliAgents] = ApplicationCommandActionKind.ToggleCliAgents,
+        [BuiltInCommands.NextCliAgent] = ApplicationCommandActionKind.NextCliAgent,
         [BuiltInCommands.ToggleAgentPanel] = ApplicationCommandActionKind.ToggleAgentPanel,
     };
 

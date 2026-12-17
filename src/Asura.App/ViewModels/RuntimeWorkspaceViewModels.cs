@@ -170,6 +170,14 @@ public sealed class RuntimeWorkspaceViewModel : ObservableObject, IStackedCanvas
 
     public ObservableCollection<RuntimeTabViewModel> Tabs { get; } = [];
 
+    private ActivitySummary _liveActivity;
+
+    public ActivitySummary LiveActivity
+    {
+        get => _liveActivity;
+        internal set => SetProperty(ref _liveActivity, value);
+    }
+
     /// <summary>
     /// Whether anything inside this workspace asked to be noticed. Set by the
     /// shell's notification centre; see <see cref="RuntimePanelViewModel.HasAttention"/>.
@@ -652,6 +660,14 @@ public sealed partial class RuntimeTabViewModel : ObservableObject, IRuntimeTabS
     {
         get => _canClose;
         internal set => SetProperty(ref _canClose, value);
+    }
+
+    private ActivitySummary _liveActivity;
+
+    public ActivitySummary LiveActivity
+    {
+        get => _liveActivity;
+        internal set => SetProperty(ref _liveActivity, value);
     }
 
     /// <summary>
@@ -1965,6 +1981,14 @@ public abstract class RuntimePanelViewModel(
         internal set => SetProperty(ref _isActive, value);
     }
 
+    private ActivitySummary _liveActivity;
+
+    public ActivitySummary LiveActivity
+    {
+        get => _liveActivity;
+        internal set => SetProperty(ref _liveActivity, value);
+    }
+
     /// <summary>
     /// Whether this asked to be noticed and has not been looked at since.
     ///
@@ -2124,8 +2148,26 @@ public sealed class TerminalRuntimePanelViewModel : RuntimePanelViewModel, IPane
     private IReadOnlyList<string> _startupCommands;
     private CancellationTokenSource? _attempt;
     private EnsureTerminalSessionRequest? _sessionRequest;
+    private readonly Func<TerminalRuntimePanelViewModel, SessionId, CancellationToken, IReadOnlyDictionary<string, string>>? _cliEnvironment;
+    internal bool HasCliChannel => _cliEnvironment is not null;
+    internal Func<TerminalRuntimePanelViewModel, SessionId, string[], CancellationToken, Task<CliResponse>>? CliCommandHandler { get; set; }
+
     private CancellationTokenSource? _notificationWatch;
+    private CancellationTokenSource? _activityWatch;
     private SessionId? _notificationWatchSessionId;
+
+    internal TerminalActivityView TerminalActivity { get; private set; } = new();
+
+    internal ActivitySummary ProjectTerminalActivity(DateTimeOffset now, bool visible)
+    {
+        var summary = TerminalActivity.Project(now, visible);
+        if (TerminalActivity.TakeAlert(now) is { } alert)
+        {
+            PublishNotification(alert);
+        }
+
+        return summary;
+    }
     private bool _hasObservedActiveSession;
     private ConnectionPanelState _connectionState;
     private ConnectionRuntimeError? _connectionError;
@@ -2168,13 +2210,15 @@ public sealed class TerminalRuntimePanelViewModel : RuntimePanelViewModel, IPane
         TerminalMultiplexerCoordinator? multiplexerCoordinator = null,
         TerminalMultiplexerSession? multiplexerSession = null,
         string? connectionDisplayName = null,
-        KubernetesTerminalTarget? kubernetesTarget = null)
+        KubernetesTerminalTarget? kubernetesTarget = null,
+        Func<TerminalRuntimePanelViewModel, SessionId, CancellationToken, IReadOnlyDictionary<string, string>>? cliEnvironment = null)
         : base(
             id,
             PanelKind.Terminal,
             title,
             kubernetesTarget is null ? KindBadges.Connection(connection.ConnectionKind) : "Kubernetes")
     {
+        _cliEnvironment = cliEnvironment;
         KubernetesTarget = kubernetesTarget;
         _connectionRuntime = connectionRuntime ?? throw new ArgumentNullException(nameof(connectionRuntime));
         _connectionSecurityRuntime = connectionSecurityRuntime;
@@ -2236,13 +2280,38 @@ public sealed class TerminalRuntimePanelViewModel : RuntimePanelViewModel, IPane
 
     internal override void UpdateSessionOwner(SessionOwner owner)
     {
+        if (_owner.WorkspaceId != owner.WorkspaceId)
+        {
+            TerminalActivity.StopAutomaticAccess();
+            TerminalActivity.SetParticipant(null);
+        }
+
         _owner = owner;
         if (_sessionRequest is { } request)
         {
             // Ownership changes neither the process nor its startup/notification
             // state. The normal request setter deliberately resets those.
             _sessionRequest = request with { Owner = owner };
+            if (_activityWatch is not null)
+            {
+                StartActivityWatch(_sessionRequest);
+            }
+
             OnPropertyChanged(nameof(SessionRequest));
+        }
+    }
+
+    internal string? LaunchApp { get; private set; }
+
+    internal void IncludeAgentOnLaunch(string app)
+    {
+        if (SessionRequest is null)
+        {
+            LaunchApp = app;
+        }
+        else
+        {
+            TerminalActivity.EnableIncludedAgent(app);
         }
     }
 
@@ -2255,6 +2324,19 @@ public sealed class TerminalRuntimePanelViewModel : RuntimePanelViewModel, IPane
         {
             if (!ReferenceEquals(_sessionRequest, value))
             {
+                TerminalActivity.End();
+                if (value is not null)
+                {
+                    TerminalActivity = new TerminalActivityView { IncludedApp = LaunchApp };
+                    if (HasCliChannel && value.Launch is { KubernetesTarget: null, MultiplexerSession: null })
+                    {
+                        TerminalActivity.RegisterLocalCli(value.Owner.WorkspaceId, value.SessionId);
+                    }
+
+                    LaunchApp = null;
+                    LiveActivity = default;
+                }
+
                 _sessionRequest = value;
                 IsContinuityActive = false;
                 HasObservedActiveSession = false;
@@ -2293,11 +2375,34 @@ public sealed class TerminalRuntimePanelViewModel : RuntimePanelViewModel, IPane
         var watch = CancellationTokenSource.CreateLinkedTokenSource(_lifetime.Token);
         _notificationWatchSessionId = sessionId;
         Volatile.Write(ref _notificationWatch, watch);
+        if (SessionRequest is { } request)
+        {
+            StartActivityWatch(request);
+        }
+
         _ = WatchNotificationsAsync(sessionId, watch);
+    }
+
+    private void StartActivityWatch(EnsureTerminalSessionRequest request)
+    {
+        // The activity port is owner-scoped. Rebind it on a move without
+        // disturbing the independent notification stream and its cursor.
+        StopActivityWatch();
+        _activityWatch = CancellationTokenSource.CreateLinkedTokenSource(_lifetime.Token);
+        _ = TerminalActivity.WatchAsync(
+            SessionClient, ClientId, request, AvaloniaUiThreadDispatcher.Instance, _activityWatch.Token);
+    }
+
+    private void StopActivityWatch()
+    {
+        _activityWatch?.Cancel();
+        _activityWatch?.Dispose();
+        _activityWatch = null;
     }
 
     private void StopWatchingNotifications()
     {
+        StopActivityWatch();
         _notificationWatchSessionId = null;
         var previous = Interlocked.Exchange(ref _notificationWatch, null);
         previous?.Cancel();
@@ -2333,6 +2438,11 @@ public sealed class TerminalRuntimePanelViewModel : RuntimePanelViewModel, IPane
                         }
 
                         afterSequence = Math.Max(afterSequence, notification.Sequence);
+                        if (notification.Kind == PanelNotificationKind.Notification)
+                        {
+                            TerminalActivity.ExplicitNotification(notification.TimestampUtc);
+                        }
+
                         var configured = ConfigureEffects(notification);
                         if (configured.Effects != PanelNotificationEffects.None)
                         {
@@ -3268,8 +3378,15 @@ public sealed class TerminalRuntimePanelViewModel : RuntimePanelViewModel, IPane
                 TerminalShellActivityFallback.PromptShape);
         }
 
+        var sessionId = SessionId.New();
+        if (_cliEnvironment is not null && _connection.ConnectionKind == ConnectionKind.Local
+            && launch is { KubernetesTarget: null, MultiplexerSession: null })
+        {
+            launch = launch.WithProcessEnvironment(_cliEnvironment(this, sessionId, attempt.Token));
+        }
+
         return ConnectionAttemptOutcome.Succeed(new EnsureTerminalSessionRequest(
-            SessionId.New(),
+            sessionId,
             _owner,
             Title,
             launch,

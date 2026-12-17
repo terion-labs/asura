@@ -31,6 +31,8 @@ internal sealed partial class GhosttyVtTerminalSession
                 callback),
             "set terminal protocol-response callback");
 
+        ConfigureActivityUnsafe();
+
         var semanticPromptCallback =
             (void*)(delegate* unmanaged[Cdecl]<
                 nint,
@@ -456,6 +458,7 @@ internal sealed partial class GhosttyVtTerminalSession
         _shellActivity = eventData.Phase == GhosttyVtSemanticPromptPhase.Executed
             ? TerminalShellActivityState.Running
             : TerminalShellActivityState.Idle;
+        _activity.Shell(kind, eventData.HasExitStatus != 0 ? eventData.ExitStatus : null);
 
         ushort cursorX = 0;
         ushort cursorY = 0;

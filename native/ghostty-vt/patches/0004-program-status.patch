@@ -1,0 +1,483 @@
+diff --git a/include/ghostty/vt/build_info.h b/include/ghostty/vt/build_info.h
+index 03e1f7f..44641a4 100644
+--- a/include/ghostty/vt/build_info.h
++++ b/include/ghostty/vt/build_info.h
+@@ -39,7 +39,7 @@ extern "C" {
+  * version. Embedders must require an exact value before calling extension
+  * entry points added by the Asura patch set.
+  */
+-#define GHOSTTY_ASURA_EXTENSION_ABI 1u
++#define GHOSTTY_ASURA_EXTENSION_ABI 2u
+ 
+ /** Return the exact Asura extension ABI implemented by this library. */
+ GHOSTTY_API uint32_t ghostty_asura_extension_abi(void);
+diff --git a/include/ghostty/vt/osc.h b/include/ghostty/vt/osc.h
+index 9409ebc..438d069 100644
+--- a/include/ghostty/vt/osc.h
++++ b/include/ghostty/vt/osc.h
+@@ -63,6 +63,7 @@ typedef enum GHOSTTY_ENUM_TYPED {
+   GHOSTTY_OSC_COMMAND_CONEMU_XTERM_EMULATION = 20,
+   GHOSTTY_OSC_COMMAND_CONEMU_COMMENT = 21,
+   GHOSTTY_OSC_COMMAND_KITTY_TEXT_SIZING = 22,
++  GHOSTTY_OSC_COMMAND_PROGRAM_STATUS = 26,
+   GHOSTTY_OSC_COMMAND_TYPE_MAX_VALUE = GHOSTTY_ENUM_MAX_VALUE,
+ } GhosttyOscCommandType;
+ 
+diff --git a/include/ghostty/vt/terminal.h b/include/ghostty/vt/terminal.h
+index a9109b4..4ef65d3 100644
+--- a/include/ghostty/vt/terminal.h
++++ b/include/ghostty/vt/terminal.h
+@@ -96,6 +96,7 @@ extern "C" {
+  * | `GHOSTTY_TERMINAL_OPT_CLIPBOARD_WRITE`  | `GhosttyTerminalClipboardWriteFn` | Clipboard write via OSC 52 / OSC 1337     |
+  * | `GHOSTTY_TERMINAL_OPT_DESKTOP_NOTIFICATION`| `GhosttyTerminalDesktopNotificationFn` | Desktop notification via OSC 9 / OSC 777 |
+  * | `GHOSTTY_TERMINAL_OPT_PROGRESS_REPORT`  | `GhosttyTerminalProgressReportFn` | Progress report via OSC 9;4               |
++ * | `GHOSTTY_TERMINAL_OPT_PROGRAM_STATUS`   | `GhosttyTerminalProgramStatusFn`  | Bounded OSC 7501 body or full reset       |
+  * | `GHOSTTY_TERMINAL_OPT_SEMANTIC_PROMPT`  | `GhosttyTerminalSemanticPromptFn` | Normalized command lifecycle via OSC 133  |
+  *
+  * ### Defining a write_pty callback
+@@ -610,6 +611,18 @@ typedef void (*GhosttyTerminalSemanticPromptFn)(
+     void* userdata,
+     const GhosttyTerminalSemanticPromptEvent* event);
+ 
++/**
++ * The body excludes the OSC prefix and terminator. It is untrusted, at
++ * most 4088 bytes, and borrowed for the duration of the callback. A full
++ * reset delivers NULL and zero bytes. With this callback enabled, OSC
++ * 7501 probes are answered inline through WRITE_PTY and never forwarded.
++ */
++typedef void (*GhosttyTerminalProgramStatusFn)(
++    GhosttyTerminal terminal,
++    void* userdata,
++    const uint8_t* body,
++    size_t len);
++
+ /**
+  * Callback function type for color scheme queries (CSI ? 996 n).
+  *
+@@ -1103,6 +1116,9 @@ typedef enum GHOSTTY_ENUM_TYPED {
+    * Input type: GhosttyTerminalSemanticPromptFn
+    */
+   GHOSTTY_TERMINAL_OPT_SEMANTIC_PROMPT = 31,
++
++  /** Input type: GhosttyTerminalProgramStatusFn. NULL disables probe replies. */
++  GHOSTTY_TERMINAL_OPT_PROGRAM_STATUS = 32,
+   GHOSTTY_TERMINAL_OPT_MAX_VALUE = GHOSTTY_ENUM_MAX_VALUE,
+ } GhosttyTerminalOption;
+ 
+diff --git a/src/terminal/Parser.zig b/src/terminal/Parser.zig
+index 88e7edf..25a1d85 100644
+--- a/src/terminal/Parser.zig
++++ b/src/terminal/Parser.zig
+@@ -218,6 +218,8 @@ param_acc_idx: u8,
+ 
+ /// Parser for OSC sequences
+ osc_parser: osc.Parser,
++status_escape: bool = false,
++osc_ignored_byte: bool = false,
+ 
+ pub fn init() Parser {
+     var result: Parser = .{
+@@ -249,7 +251,31 @@ pub fn deinit(self: *Parser) void {
+ /// Up to 3 actions may need to be executed -- in order -- representing
+ /// the state exit, transition, and entry actions.
+ pub fn next(self: *Parser, c: u8) [3]?Action {
++    // A status probe sends input to the PTY. Wait for the entire ST
++    // before answering, including when a read ends at the ESC byte.
++    if (self.status_escape) {
++        self.status_escape = false;
++        self.clear();
++        if (c == '\\') {
++            self.state = .ground;
++            const cmd = self.osc_parser.end(0x1b) orelse return .{ null, null, null };
++            return .{ .{ .osc_dispatch = cmd.* }, null, null };
++        }
++        self.state = .escape;
++    }
++
+     const effect = table[c][@intFromEnum(self.state)];
++    if (self.state == .osc_string) {
++        if (effect.action == .ignore) self.osc_ignored_byte = true;
++        if (self.osc_parser.state == .@"7501") {
++            if (self.osc_ignored_byte) {
++                self.osc_parser.state = .invalid;
++            } else if (c == 0x1b) {
++                self.status_escape = true;
++                return .{ null, null, null };
++            }
++        }
++    }
+ 
+     // log.info("next: {x}", .{c});
+ 
+@@ -286,6 +312,7 @@ pub fn next(self: *Parser, c: u8) [3]?Action {
+             },
+             .osc_string => osc_string: {
+                 self.osc_parser.reset();
++                self.osc_ignored_byte = false;
+                 break :osc_string null;
+             },
+             .dcs_passthrough => dcs_hook: {
+diff --git a/src/terminal/c/build_info.zig b/src/terminal/c/build_info.zig
+index dfeee74..a3d603f 100644
+--- a/src/terminal/c/build_info.zig
++++ b/src/terminal/c/build_info.zig
+@@ -8,11 +8,11 @@ const log = std.log.scoped(.build_info_c);
+ 
+ /// ABI marker for Asura-specific C entry points in the patch set.
+ pub fn asuraExtensionAbi() callconv(lib.calling_conv) u32 {
+-    return 1;
++    return 2;
+ }
+ 
+ test "asura extension ABI" {
+-    try std.testing.expectEqual(@as(u32, 1), asuraExtensionAbi());
++    try std.testing.expectEqual(@as(u32, 2), asuraExtensionAbi());
+ }
+ 
+ /// C: GhosttyOptimizeMode
+diff --git a/src/terminal/c/terminal.zig b/src/terminal/c/terminal.zig
+index 2bf2d6d..f6f4f71 100644
+--- a/src/terminal/c/terminal.zig
++++ b/src/terminal/c/terminal.zig
+@@ -137,6 +137,7 @@ const Effects = struct {
+     pwd_changed: ?PwdChangedFn = null,
+     progress_report: ?ProgressReportFn = null,
+     semantic_prompt: ?SemanticPromptFn = null,
++    program_status: ?ProgramStatusFn = null,
+     size_cb: ?SizeFn = null,
+     clipboard_write: ?ClipboardWriteFn = null,
+ 
+@@ -187,6 +188,7 @@ const Effects = struct {
+     pub const ProgressReportFn = *const fn (Terminal, ?*anyopaque, *const ProgressReport) callconv(lib.calling_conv) void;
+ 
+     /// C function pointer type for normalized OSC 133 lifecycle events.
++    pub const ProgramStatusFn = *const fn (Terminal, ?*anyopaque, ?[*]const u8, usize) callconv(lib.calling_conv) void;
+     pub const SemanticPromptFn = *const fn (Terminal, ?*anyopaque, *const SemanticPromptEvent) callconv(lib.calling_conv) void;
+ 
+     /// C function pointer type for the size callback.
+@@ -372,6 +374,20 @@ const Effects = struct {
+         func(@ptrCast(wrapper), wrapper.effects.userdata, &c_report);
+     }
+ 
++    fn programStatusTrampoline(handler: *Handler, value: ?osc.Command.ProgramStatus) void {
++        const wrapper = TerminalWrapper.fromHandler(handler);
++        const func = wrapper.effects.program_status orelse return;
++        const report = value orelse return func(@ptrCast(wrapper), wrapper.effects.userdata, null, 0);
++        if (std.mem.eql(u8, report.body, "?")) {
++            const reply = "\x1b]7501;?:states=idle,working,done,blocked,error:kinds=permission,question,auth";
++            return writePtyTrampoline(handler, switch (report.terminator) {
++                .st => reply ++ "\x1b\\",
++                .bel => reply ++ "\x07",
++            });
++        }
++        func(@ptrCast(wrapper), wrapper.effects.userdata, report.body.ptr, report.body.len);
++    }
++
+     fn semanticPromptTrampoline(
+         handler: *Handler,
+         command: osc.Command.SemanticPrompt,
+@@ -496,6 +512,7 @@ fn new_(
+         .pwd_changed = &Effects.pwdChangedTrampoline,
+         .progress_report = &Effects.progressReportTrampoline,
+         .semantic_prompt = &Effects.semanticPromptTrampoline,
++        .program_status = &Effects.programStatusTrampoline,
+         .size = &Effects.sizeTrampoline,
+         .clipboard_write = &Effects.clipboardWriteTrampoline,
+     };
+@@ -575,6 +592,7 @@ pub const Option = enum(c_int) {
+     desktop_notification = 29,
+     progress_report = 30,
+     semantic_prompt = 31,
++    program_status = 32,
+ 
+     /// Input type expected for setting the option.
+     pub fn InType(comptime self: Option) type {
+@@ -591,6 +609,7 @@ pub const Option = enum(c_int) {
+             .pwd_changed => ?Effects.PwdChangedFn,
+             .progress_report => ?Effects.ProgressReportFn,
+             .semantic_prompt => ?Effects.SemanticPromptFn,
++            .program_status => ?Effects.ProgramStatusFn,
+             .size_cb => ?Effects.SizeFn,
+             .clipboard_write => ?Effects.ClipboardWriteFn,
+             .title, .pwd => ?*const lib.String,
+@@ -655,6 +674,7 @@ fn setTyped(
+         .pwd_changed => wrapper.effects.pwd_changed = value,
+         .progress_report => wrapper.effects.progress_report = value,
+         .semantic_prompt => wrapper.effects.semantic_prompt = value,
++        .program_status => wrapper.effects.program_status = value,
+         .size_cb => wrapper.effects.size_cb = value,
+         .clipboard_write => wrapper.effects.clipboard_write = value,
+         .title => {
+@@ -836,8 +856,8 @@ pub fn resize(
+ }
+ 
+ pub fn reset(terminal_: Terminal) callconv(lib.calling_conv) void {
+-    const t: *ZigTerminal = (terminal_ orelse return).terminal;
+-    t.fullReset();
++    const wrapper = terminal_ orelse return;
++    wrapper.stream.handler.vt(.full_reset, {});
+ }
+ 
+ pub fn mode_get(
+@@ -4303,3 +4323,84 @@ test "resize never retains scrollback-sized cursor row offsets" {
+     try testing.expect(t.?.terminal.screens.active.pages.total_rows < 20);
+     try testing.expect(t.?.terminal.screens.active.cursor.y < 4);
+ }
++
++test "OSC 7501 replies are opt-in, ordered and independent of read boundaries" {
++    var t: Terminal = null;
++    try testing.expectEqual(Result.success, new(&lib.alloc.test_allocator, &t, 80, 24));
++    defer free(t);
++
++    const S = struct {
++        var output: [512]u8 = undefined;
++        var used: usize = 0;
++        var reports: usize = 0;
++        var last_len: usize = 0;
++        var resets: usize = 0;
++        var bells: usize = 0;
++
++        fn writePty(_: Terminal, _: ?*anyopaque, ptr: [*]const u8, len: usize) callconv(lib.calling_conv) void {
++            @memcpy(output[used..][0..len], ptr[0..len]);
++            used += len;
++        }
++
++        fn bell(_: Terminal, _: ?*anyopaque) callconv(lib.calling_conv) void {
++            bells += 1;
++        }
++
++        fn status(_: Terminal, _: ?*anyopaque, ptr: ?[*]const u8, len: usize) callconv(lib.calling_conv) void {
++            if (ptr == null) {
++                resets += 1;
++                return;
++            }
++            reports += 1;
++            last_len = len;
++        }
++
++        fn send(terminal: Terminal, bytes: []const u8) void {
++            vt_write(terminal, bytes.ptr, bytes.len);
++        }
++    };
++    try testing.expectEqual(Result.success, set(t, .write_pty, @ptrCast(&S.writePty)));
++    try testing.expectEqual(Result.success, set(t, .bell, @ptrCast(&S.bell)));
++    const probe = "\x1b]7501;?";
++    const reply = "\x1b]7501;?:states=idle,working,done,blocked,error:kinds=permission,question,auth";
++    S.send(t, probe ++ "\x07");
++    try testing.expectEqual(0, S.used);
++    try testing.expectEqual(Result.success, set(t, .program_status, @ptrCast(&S.status)));
++    S.send(t, "\x1b]7501;state=blocked:app=codex\x07");
++    try testing.expectEqual(1, S.reports);
++    try testing.expectEqual(0, S.used);
++
++    const input = probe ++ "\x07" ++ probe ++ "\x1b\\\x1b[c";
++    const expected = reply ++ "\x07" ++ reply ++ "\x1b\\\x1b[?62;22c";
++    for (0..input.len + 1) |split| {
++        S.used = 0;
++        S.send(t, input[0..split]);
++        if (split == probe.len * 2 + 2) try testing.expectEqualStrings(reply ++ "\x07", S.output[0..S.used]);
++        S.send(t, input[split..]);
++        try testing.expectEqualStrings(expected, S.output[0..S.used]);
++    }
++
++    S.used = 0;
++    S.send(t, probe ++ "\x1b[1m" ++ probe ++ "\x18" ++ probe ++ "\x00\x07");
++    try testing.expectEqual(0, S.used);
++    try testing.expectEqual(1, S.reports);
++    try testing.expectEqual(0, S.bells);
++    S.send(t, "\x1b]7501;" ++ "x" ** 4088 ++ "\x07");
++    try testing.expectEqual(4088, S.last_len);
++    S.send(t, "\x1b]7501;" ++ "x" ** 4087 ++ "\x1b\\");
++    try testing.expectEqual(4087, S.last_len);
++    S.send(t, "\x1b]7501;" ++ "x" ** 4088 ++ "\x1b\\");
++    S.send(t, "\x1b]7501;" ++ "x" ** 4089 ++ "\x07");
++    try testing.expectEqual(3, S.reports);
++
++    S.send(t, "\x1b[?1049h\x1b[!p\x1b[?1049l");
++    try testing.expectEqual(0, S.resets);
++    S.send(t, "\x1bc");
++    try testing.expectEqual(1, S.resets);
++    reset(t);
++    try testing.expectEqual(2, S.resets);
++    try testing.expectEqual(Result.success, set(t, .program_status, null));
++    S.send(t, probe ++ "\x1b\\\x1bc");
++    try testing.expectEqual(2, S.resets);
++    try testing.expectEqual(0, S.used);
++}
+diff --git a/src/terminal/osc.zig b/src/terminal/osc.zig
+index e3d3239..e0f67ca 100644
+--- a/src/terminal/osc.zig
++++ b/src/terminal/osc.zig
+@@ -163,6 +163,14 @@ pub const Command = union(Key) {
+     /// https://uapi-group.org/specifications/specs/osc_context/
+     context_signal: parsers.context_signal.Command,
+ 
++    /// OSC 7501. Keep the body opaque until the session has copied it.
++    program_status: ProgramStatus,
++
++    pub const ProgramStatus = struct {
++        body: []const u8,
++        terminator: Terminator,
++    };
++
+     pub const SemanticPrompt = parsers.semantic_prompt.Command;
+ 
+     pub const KittyClipboardProtocol = parsers.kitty_clipboard_protocol.OSC;
+@@ -199,6 +207,7 @@ pub const Command = union(Key) {
+             "kitty_clipboard_protocol",
+             "kitty_dnd_protocol",
+             "context_signal",
++            "program_status",
+         },
+     );
+ 
+@@ -300,6 +309,10 @@ pub const Parser = struct {
+     /// Maximum size of a "normal" OSC.
+     pub const MAX_BUF = 2048;
+ 
++    // The longest accepted frame uses BEL. Other fixed-size OSCs keep
++    // their original budget even though they share this backing array.
++    const max_status_body = 4096 - "\x1b]7501;\x07".len;
++
+     /// Optional allocator used to accept data longer than MAX_BUF.
+     /// This only applies to some commands (e.g. OSC 52) that can
+     /// reasonably exceed MAX_BUF.
+@@ -309,7 +322,7 @@ pub const Parser = struct {
+     state: State,
+ 
+     /// Buffer for temporary storage of OSC data
+-    buffer: [MAX_BUF]u8,
++    buffer: [max_status_body]u8,
+ 
+     /// Capture state. If this is set then we're actively capturing the
+     /// bytes coming into the parser.
+@@ -354,6 +367,9 @@ pub const Parser = struct {
+         @"55",
+         @"66",
+         @"72",
++        @"75",
++        @"750",
++        @"7501",
+         @"77",
+         @"104",
+         @"110",
+@@ -435,6 +451,7 @@ pub const Parser = struct {
+             .kitty_clipboard_protocol,
+             .kitty_dnd_protocol,
+             .context_signal,
++            .program_status,
+             => {},
+         }
+ 
+@@ -521,7 +538,7 @@ pub const Parser = struct {
+         switch (mode) {
+             .fixed => Capture.fixed(
+                 &self.capture,
+-                &self.buffer,
++                self.buffer[0..MAX_BUF],
+             ),
+ 
+             .allocating => {
+@@ -705,6 +722,7 @@ pub const Parser = struct {
+             .@"7" => switch (c) {
+                 ';' => self.captureTrailing(.fixed),
+                 '2' => self.state = .@"72",
++                '5' => self.state = .@"75",
+                 '7' => self.state = .@"77",
+                 else => self.state = .invalid,
+             },
+@@ -714,6 +732,21 @@ pub const Parser = struct {
+                 else => self.state = .invalid,
+             },
+ 
++            .@"75" => switch (c) {
++                '0' => self.state = .@"750",
++                else => self.state = .invalid,
++            },
++
++            .@"750" => switch (c) {
++                '1' => self.state = .@"7501",
++                else => self.state = .invalid,
++            },
++
++            .@"7501" => switch (c) {
++                ';' => Capture.fixed(&self.capture, &self.buffer),
++                else => self.state = .invalid,
++            },
++
+             .@"77" => switch (c) {
+                 '7' => self.state = .@"777",
+                 else => self.state = .invalid,
+@@ -826,7 +859,19 @@ pub const Parser = struct {
+ 
+             .@"72" => parsers.kitty_dnd_protocol.parse(self, terminator_ch),
+ 
+-            .@"77" => null,
++            .@"75", .@"750", .@"77" => null,
++
++            .@"7501" => {
++                const terminator: Terminator = switch (terminator_ch orelse return null) {
++                    0x07 => .bel,
++                    0x1b => .st,
++                    else => return null,
++                };
++                const body = if (self.capture) |*cap| cap.trailing() else return null;
++                if (body.len == 0 or body.len + "\x1b]7501;".len + terminator.string().len > 4096) return null;
++                self.command = .{ .program_status = .{ .body = body, .terminator = terminator } };
++                return &self.command;
++            },
+ 
+             .@"133" => parsers.semantic_prompt.parse(self, terminator_ch),
+ 
+diff --git a/src/terminal/stream.zig b/src/terminal/stream.zig
+index 791d0c5..5ae142c 100644
+--- a/src/terminal/stream.zig
++++ b/src/terminal/stream.zig
+@@ -2382,6 +2382,10 @@ pub fn Stream(comptime H: type) type {
+                     self.handler.vt(.end_hyperlink, {});
+                 },
+ 
++                .program_status => |v| {
++                    if (@hasDecl(T, "programStatus")) self.handler.programStatus(v);
++                },
++
+                 .conemu_progress_report => |v| {
+                     self.handler.vt(.progress_report, v);
+                 },
+diff --git a/src/terminal/stream_terminal.zig b/src/terminal/stream_terminal.zig
+index 13bdf86..b2a84f9 100644
+--- a/src/terminal/stream_terminal.zig
++++ b/src/terminal/stream_terminal.zig
+@@ -112,6 +112,9 @@ pub const Handler = struct {
+         /// Called when the running program reports progress via OSC 9;4.
+         progress_report: ?*const fn (*Handler, osc.Command.ProgressReport) void,
+ 
++        /// A null value signals full reset of all program records.
++        program_status: ?*const fn (*Handler, ?osc.Command.ProgramStatus) void = null,
++
+         /// Called after an OSC 133 semantic prompt command has been applied to
+         /// terminal state. The command borrows parser-owned option bytes and is
+         /// only valid for the duration of the call.
+@@ -309,7 +312,10 @@ pub const Handler = struct {
+             },
+             .active_status_display => self.terminal.status_display = value,
+             .decaln => try self.terminal.decaln(),
+-            .full_reset => self.terminal.fullReset(),
++            .full_reset => {
++                self.terminal.fullReset();
++                if (self.effects.program_status) |effect| effect(self, null);
++            },
+             .start_hyperlink => try self.terminal.screens.active.startHyperlink(value.uri, value.id),
+             .end_hyperlink => self.terminal.screens.active.endHyperlink(),
+             .semantic_prompt => {
+@@ -423,6 +429,10 @@ pub const Handler = struct {
+         func(self, notification);
+     }
+ 
++    pub fn programStatus(self: *Handler, report: osc.Command.ProgramStatus) void {
++        if (self.effects.program_status) |effect| effect(self, report);
++    }
++
+     fn progressReport(self: *Handler, report: osc.Command.ProgressReport) void {
+         const func = self.effects.progress_report orelse return;
+         func(self, report);

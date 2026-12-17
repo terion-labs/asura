@@ -802,5 +802,19 @@ internal static class SqliteSchema
             INSERT INTO agent_auto_route_preference(singleton_id, route_json)
             VALUES (1, NULL);
             """),
+        new(
+            28,
+            "cli-agent-launch-profiles",
+            """
+            CREATE TABLE cli_agent_profiles (
+                id TEXT PRIMARY KEY NOT NULL,
+                connection_id TEXT NOT NULL,
+                name TEXT NOT NULL CHECK (length(name) BETWEEN 1 AND 80),
+                executable TEXT NOT NULL CHECK (length(executable) BETWEEN 1 AND 128),
+                arguments TEXT NOT NULL CHECK (length(arguments) <= 4096),
+                directory TEXT NOT NULL CHECK (length(directory) <= 4096),
+                UNIQUE(connection_id, name COLLATE NOCASE)
+            ) WITHOUT ROWID;
+            """),
     ];
 }

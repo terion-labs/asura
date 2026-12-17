@@ -14,6 +14,7 @@ internal sealed class HostedSession
     private readonly SemaphoreSlim _resizeGate = new(1, 1);
     private readonly int _eventRetention;
     private readonly TimeProvider _timeProvider;
+    private readonly ClientId? _terminalClientId;
     private TaskCompletionSource _changed = NewSignal();
     private SessionDescriptor _descriptor;
     private InputLease? _inputLease;
@@ -30,7 +31,8 @@ internal sealed class HostedSession
         TimeProvider timeProvider,
         TerminalSessionMetadata? terminalMetadata = null,
         FileSessionMetadata? fileMetadata = null,
-        PanelSessionRole role = PanelSessionRole.Primary)
+        PanelSessionRole role = PanelSessionRole.Primary,
+        ClientId? terminalClientId = null)
     {
         ArgumentNullException.ThrowIfNull(engine);
         ArgumentNullException.ThrowIfNull(owner);
@@ -93,6 +95,7 @@ internal sealed class HostedSession
         Title = title;
         _eventRetention = eventRetention;
         _timeProvider = timeProvider;
+        _terminalClientId = terminalClientId;
         _descriptor = new SessionDescriptor(
             engine.Id,
             engine.Kind,
@@ -120,6 +123,14 @@ internal sealed class HostedSession
     public string Title { get; }
 
     public SessionId Id => Engine.Id;
+
+    public bool CanWatchTerminalActivity(SessionOwner owner, ClientId clientId)
+    {
+        lock (_gate)
+        {
+            return Owner == owner && _terminalClientId == clientId;
+        }
+    }
 
     public SessionSnapshot Snapshot()
     {

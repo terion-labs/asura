@@ -21,7 +21,7 @@ ghostty_repository="https://github.com/ghostty-org/ghostty.git"
 ghostty_commit="08f039fbb3dea9c6b1cdb5ff4550666598122346"
 zig_version="0.16.0"
 library_version="0.1.0-dev"
-asura_extension_abi="1"
+asura_extension_abi="2"
 asura_extension_export="ghostty_asura_extension_abi"
 target_rid=""
 
@@ -123,7 +123,7 @@ case "${target_rid}" in
         zig_target="x86_64-windows-gnu"
         installed_library="bin/ghostty-vt.dll"
         artifact_library="ghostty-vt.dll"
-        installed_import_library="lib/libghostty-vt.dll.a"
+        installed_import_library="lib/ghostty-vt.lib"
         ;;
     *)
         echo "Unsupported target RID ${target_rid}." >&2
@@ -337,9 +337,18 @@ cp "${build_source_dir}/LICENSE" "${artifact_dir}/GHOSTTY-LICENSE"
 cp "${required_exports_manifest}" \
     "${artifact_dir}/ghostty-vt-required-exports.txt"
 
+# A release DLL has a PE export table even when it has no symbol table.
+# Check the DLL itself, independently of the import library used for linking.
+terminal_exports() {
+    if [[ "${target_rid}" == "win-x64" ]]; then
+        LC_ALL=C objdump -p "$1" | awk '/Export Table/ { exports=1 } exports && $NF ~ /^_?ghostty_[a-z0-9_]+$/ { print $NF }'
+    else
+        nm -g -P "$1" 2>/dev/null | awk '{ print $1 }'
+    fi
+}
+
 exported_symbols="${build_run_dir}/exported-symbols.txt"
-if ! nm -g -P "${artifact_dir}/${artifact_library}" 2>/dev/null \
-        | awk '{ print $1 }' \
+if ! terminal_exports "${artifact_dir}/${artifact_library}" \
         | sed -E 's/^_(ghostty_)/\1/' \
         | LC_ALL=C sort -u > "${exported_symbols}"; then
     echo "The staged libghostty-vt exports could not be inspected." >&2

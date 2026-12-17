@@ -107,7 +107,8 @@ internal sealed class DesktopWorkspaceRuntimeServicesFactory(
                     hostRedis,
                     routedBrowserFactory,
                     hostSecurity,
-                    hostKubernetes),
+                    hostKubernetes)
+                { CommandExecutor = hostExecutor },
                 request.HostServices.NetworkRoute,
                 hostLifetime,
                 new WorkspaceNetworkEgressFanout(
@@ -189,7 +190,8 @@ internal sealed class DesktopWorkspaceRuntimeServicesFactory(
                 redis,
                 browserFactory,
                 workspaceSecurity,
-                kubernetes),
+                kubernetes)
+            { CommandExecutor = executor },
             WorkspaceNetworkRoute.ViaProxy(new Uri(
                 $"socks5://127.0.0.1:{socksProxy.LocalPort}",
                 UriKind.Absolute)),

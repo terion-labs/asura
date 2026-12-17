@@ -1,3 +1,4 @@
+using System.Text.Json;
 using Asura.App.ViewModels;
 using Asura.Application;
 using Asura.Browser;
@@ -13,6 +14,71 @@ namespace Asura.App.Tests;
 /// </summary>
 public sealed partial class MainWindowRuntimeGraphIntegrationTests
 {
+    [Fact]
+    public async Task Moved_terminal_routes_its_existing_cli_channel_to_the_new_window()
+    {
+        await using var host = new InMemorySessionHostClient(
+            new FakeTerminalSessionFactory
+            {
+                AfterCreateAsync = (terminal, token) => terminal.AttachRendererAsync(
+                    new NativeRendererHost("fake", 1, ViewportDescriptor.Empty), token),
+            }, new DesktopLifecyclePolicy(),
+            browserPanelFactory: new BrowserPanelSessionFactory());
+        var principal = DesktopPrincipal();
+        var channel = new RecordingChannel();
+        using var source = CreateViewModel(host, CreateCatalogSnapshot(),
+            approvalPrincipal: principal, cliAgentChannel: channel);
+        using var profiles = new FixedAiProfileRuntime([]);
+        var factory = new RecordingAgentWorkspaceRuntimeFactory();
+        using var destination = CreateViewModel(host, CreateCatalogSnapshot(),
+            approvalPrincipal: principal, cliAgentChannel: channel, aiProfiles: profiles,
+            agentRuntimeFactory: factory);
+        Assert.True(await source.OpenWorkspaceAsync(WorkspaceId));
+        await Assert.IsType<TerminalRuntimePanelViewModel>(source.ActivePanel).Initialization;
+        var initialCount = channel.Calls.Count;
+        Assert.True(await source.AddLocalTerminalTabAsync());
+        var workspace = source.RuntimeWorkspace!;
+        var tab = workspace.ActiveTab!;
+        var panel = Assert.IsType<TerminalRuntimePanelViewModel>(Assert.Single(tab.Panels));
+        await panel.Initialization;
+        var request = panel.SessionRequest!;
+        var token = CancellationToken.None;
+        await WaitForAsync(() => panel.HasObservedActiveSession);
+        await WaitForHostProjectionAsync(source, workspace);
+        var call = Assert.Single(channel.Calls.Skip(initialCount));
+        source.IncludeCurrentTerminal();
+        Assert.True((await call(["agents", "list"], token)).Success);
+        var registrations = channel.Calls.Count;
+
+        Assert.True(await source.MoveTabToWindowAsync(tab, destination), source.OperationError);
+        Assert.Equal(registrations, channel.Calls.Count);
+        var identity = await call(["whoami"], token);
+        Assert.True(identity.Success, identity.Json);
+        using var json = JsonDocument.Parse(identity.Json);
+        Assert.Equal(request.SessionId.Value, json.RootElement.GetProperty("id").GetString());
+        Assert.Equal(destination.RuntimeWorkspace!.Id.Value, json.RootElement.GetProperty("workspace_id").GetString());
+        Assert.False(json.RootElement.GetProperty("enabled").GetBoolean());
+        Assert.Equal(CliResponse.Error("access_disabled"), await call(["agents", "list"], token));
+
+        // The destination view observes the same live session with its new owner.
+        var snapshot = Assert.IsType<HostResult<SessionSnapshot>.Success>(
+            await host.GetSnapshotAsync(request.SessionId, OperationContext.ForHuman(destination.ClientId), token)).Value;
+        panel.ObserveSessionSnapshot(snapshot);
+        Assert.True(panel.HasObservedActiveSession);
+        destination.ShowCliAgents = true;
+        destination.RefreshCliAgents();
+        var row = Assert.Single(destination.CliAgents);
+        destination.SetCliAccess(row, true);
+        Assert.True(row.HasToolAccess);
+        var tools = await call(["tools", "list"], token);
+        Assert.True(tools.Success, tools.Json);
+        var port = Assert.Single(factory.CreatedRuntimes).LayoutPort!;
+        Assert.Equal(destination.WindowId, port.WindowId);
+        Assert.Equal(destination.RuntimeWorkspace.Id, port.WorkspaceId);
+        destination.SetCliAccess(row, false);
+        Assert.Equal(CliResponse.Error("access_disabled"), await call(["agents", "list"], token));
+    }
+
     [Fact]
     public async Task Move_to_new_window_reowns_a_live_terminal_and_keeps_its_session()
     {

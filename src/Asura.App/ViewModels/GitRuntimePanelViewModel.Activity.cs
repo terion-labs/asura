@@ -15,6 +15,8 @@ public sealed partial class GitRuntimePanelViewModel
     private DateTimeOffset _lastBackgroundFetch;
     private bool _backgroundFetchEnabled;
 
+    internal ForegroundActivity OperationActivity { get; } = new();
+
     public ObservableCollection<GitActivityEntry> Activity { get; } = [];
     public bool BackgroundFetchEnabled { get => _backgroundFetchEnabled; set { if (SetProperty(ref _backgroundFetchEnabled, value)) { SaveViewStyle(); } } }
     private CancellationToken ActionToken => _operationCancellation?.Token ?? _lifetime.Token;
@@ -51,7 +53,8 @@ public sealed partial class GitRuntimePanelViewModel
                 _lastBackgroundFetch = DateTimeOffset.UtcNow;
                 var issueTitle = IssueTitle;
                 var issueMessage = IssueMessage;
-                await NetworkAsync(new(GitNetworkAction.Fetch, Remotes[0].Name, Prune: true));
+                var fetch = new GitNetworkRequest(GitNetworkAction.Fetch, Remotes[0].Name, Prune: true);
+                await RepositoryActionAsync(repository => _client.NetworkAsync(repository, fetch, ActionToken), background: true);
                 if (issueMessage is not null && IssueMessage is null)
                 {
                     IssueTitle = issueTitle;

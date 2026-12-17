@@ -37,6 +37,8 @@ public sealed class ShortcutTips : INotifyPropertyChanged
 
     public string ToggleAgentPanel => Tip(SettingsText.TipToggleAgentPanel, BuiltInCommands.ToggleAgentPanel);
 
+    public string ToggleCliAgents => Tip(ShellText.CliAgents, BuiltInCommands.ToggleCliAgents);
+
     public string AddPanel => Tip(SettingsText.TipAddPanel, BuiltInCommands.AddPanel);
 
     public string Settings => Tip(SettingsText.SettingsWindowTitle, BuiltInCommands.ShowSettings);
@@ -78,6 +80,7 @@ public sealed class ShortcutTips : INotifyPropertyChanged
         (nameof(NewTab), NewTab),
         (nameof(CloseTab), CloseTab),
         (nameof(ToggleAgentPanel), ToggleAgentPanel),
+        (nameof(ToggleCliAgents), ToggleCliAgents),
         (nameof(AddPanel), AddPanel),
         (nameof(Settings), Settings),
     ];

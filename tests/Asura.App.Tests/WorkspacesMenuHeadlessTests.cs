@@ -3,6 +3,7 @@ using Asura.App.ViewModels;
 using Asura.App.Views;
 using Asura.Application;
 using Asura.Application.ApplicationUpdates;
+using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Automation;
 using Avalonia.Controls;
@@ -29,6 +30,235 @@ namespace Asura.App.Tests;
 [Collection(AvaloniaUiCollection.Name)]
 public sealed class WorkspacesMenuHeadlessTests
 {
+    [Theory]
+    [InlineData(true)]
+    [InlineData(false)]
+    public Task CliLauncherFiltersAndLaunchesAnInstalledAgentFromTheKeyboard(bool saveProfile) => RunAsync(async () =>
+    {
+        using var model = await MainWindowRuntimeGraphIntegrationTests.CreateCliLauncherModelAsync();
+        var (view, window, _) = Show(model);
+        try
+        {
+            await Settle(window);
+            var open = Assert.Single(view.GetVisualDescendants().OfType<Button>(),
+                item => AutomationProperties.GetName(item) == ShellText.CliNewAgent);
+            var point = Center(open, window);
+            window.MouseDown(point, MouseButton.Left);
+            window.MouseUp(point, MouseButton.Left);
+            await Settle(window);
+            var search = Assert.Single(view.GetVisualDescendants().OfType<TextBox>(), item => item.Name == "LaunchSearch");
+            var choices = Assert.Single(view.GetVisualDescendants().OfType<ItemsControl>(), item => item.Name == "AgentChoices");
+            Assert.True(search.IsFocused);
+            Assert.Equal(5, choices.ItemCount);
+            if (saveProfile)
+            {
+                var controls = view.GetVisualDescendants().OfType<Control>().ToArray();
+                var advanced = Assert.Single(controls.OfType<Button>(), button => button.Name == "AdvancedButton");
+                advanced.RaiseEvent(new Avalonia.Interactivity.RoutedEventArgs(Button.ClickEvent));
+                await Settle(window);
+                Assert.Single(controls.OfType<TextBox>(), item => item.Name == "Executable").Text = "opencode";
+                Assert.Single(controls.OfType<TextBox>(), item => item.Name == "ProfileName").Text = "Review";
+                await Settle(window);
+                var save = Assert.Single(controls.OfType<Button>(), button =>
+                    button.Content is TextBlock text && text.Text == ShellText.CliSaveProfile);
+                Assert.True(save.IsEnabled);
+                save.RaiseEvent(new Avalonia.Interactivity.RoutedEventArgs(Button.ClickEvent));
+                await Settle(window);
+                Assert.Equal("Review", Assert.IsType<CliAgentChoice>(choices.Items[0]).Agent.Name);
+                Assert.True(search.IsFocused);
+                window.KeyPress(Key.D1, RawInputModifiers.None, PhysicalKey.Digit1, "1");
+            }
+            else
+            {
+                search.Text = "open-code";
+                await Settle(window);
+                var choice = Assert.IsType<CliAgentChoice>(Assert.Single(choices.Items));
+                Assert.Equal("opencode", choice.Agent.Executable);
+                window.KeyPress(Key.Enter, RawInputModifiers.None, PhysicalKey.Enter, "\r");
+            }
+
+            await Settle(window);
+            Assert.False(search.IsEffectivelyVisible);
+            var launched = Assert.IsType<TerminalRuntimePanelViewModel>(model.ActivePanel);
+            Assert.Equal("opencode", Assert.Single(launched.StartupCommands));
+            await launched.Initialization;
+        }
+        finally { window.Close(); }
+    });
+
+    [Fact]
+    public Task Next_agent_tracks_input_requests_even_when_a_filter_hides_them() => RunAsync(async () =>
+    {
+        using var model = await MainWindowRuntimeGraphIntegrationTests.CreateViewModelWithOpenWorkspaceAsync();
+        var agent = Assert.Single(model.RuntimeWorkspace!.Tabs[0].Panels.OfType<TerminalRuntimePanelViewModel>());
+        await agent.Initialization;
+        model.ShowCliAgents = true;
+        var (view, window, _) = Show(model);
+        try
+        {
+            // The headless host does not publish the desktop's scaled icon sizes.
+            window.Resources["ShellIconSizeSm"] = 13d;
+            await Settle(window);
+            var header = Assert.Single(view.GetVisualDescendants().OfType<Grid>(), grid => grid.Name == "CliAgentsHeader");
+            var actions = header.GetVisualDescendants().OfType<Button>().ToArray();
+            var next = Assert.Single(actions, action => AutomationProperties.GetName(action) == ShellText.CliNextInput);
+            Assert.False(next.IsEnabled);
+            Assert.Equal(3, actions.Length);
+            Assert.All(actions, action =>
+            {
+                Assert.Contains("Compact", action.Classes, StringComparer.Ordinal);
+                Assert.Equal(13d, Assert.IsType<SymbolIcon>(action.Content).FontSize);
+            });
+
+            var request = new TerminalActivityRecord("", TerminalActivityState.Blocked,
+                TerminalActivitySource.Program, 1, DateTimeOffset.UtcNow, App: "codex", Kind: "question");
+            agent.TerminalActivity.Apply(new(1, [request]));
+            model.CliSearch = "hidden-by-search";
+            await Settle(window);
+            Assert.Empty(model.CliAgents);
+            Assert.True(next.IsEnabled);
+
+            agent.TerminalActivity.Apply(new(2, [request with { Revision = 2, State = TerminalActivityState.Working }]));
+            model.RefreshCliAgents();
+            await Settle(window);
+            Assert.False(next.IsEnabled);
+        }
+        finally { window.Close(); }
+    });
+
+    [Fact]
+    public Task Pinning_an_agent_moves_it_to_the_top_and_back_without_leaving_the_sidebar() => RunAsync(async () =>
+    {
+        using var model = await MainWindowRuntimeGraphIntegrationTests.CreateViewModelWithOpenWorkspaceAsync();
+        var first = Assert.Single(model.RuntimeWorkspace!.Tabs[0].Panels.OfType<TerminalRuntimePanelViewModel>());
+        await first.Initialization;
+        Assert.True(await model.OpenWorkspaceAsync(model.Workspaces.First(item => !item.IsInFront).Id));
+        var second = Assert.IsType<TerminalRuntimePanelViewModel>(model.ActivePanel);
+        await second.Initialization;
+        first.TerminalActivity.Apply(new(1, [
+            new("", TerminalActivityState.Working, TerminalActivitySource.Program, 1, DateTimeOffset.UtcNow, App: "codex"),
+        ]));
+        second.TerminalActivity.Apply(new(1, [
+            new("", TerminalActivityState.Working, TerminalActivitySource.Program, 1, DateTimeOffset.UtcNow, App: "claude"),
+        ]));
+        model.ShowCliAgents = true;
+        model.RefreshCliAgents();
+        Assert.Equal(2, model.CliAgents.Count);
+        var row = model.CliAgents[1];
+        var group = row.Group;
+        row.Expanded = true;
+
+        var (view, window, _) = Show(model);
+        try
+        {
+            await Settle(window);
+            await Toggle();
+            Assert.True(row.Pinned);
+            Assert.Same(row, model.CliAgents[0]);
+            Assert.Equal(ShellText.CliPinned, row.Group);
+            Assert.True(row.Expanded);
+            Assert.True(Pin().IsFocused);
+
+            await Toggle();
+            Assert.False(row.Pinned);
+            Assert.Same(row, model.CliAgents[1]);
+            Assert.Equal(group, row.Group);
+            Assert.True(row.Expanded);
+            Assert.True(Pin().IsFocused);
+
+            Button Pin() => Assert.Single(view.GetVisualDescendants().OfType<Button>(),
+                button => button.DataContext == row && AutomationProperties.GetName(button) == ShellText.CliPinned);
+
+            async Task Toggle()
+            {
+                var point = Center(Pin(), window);
+                window.MouseDown(point, MouseButton.Left);
+                window.MouseUp(point, MouseButton.Left);
+                await Settle(window);
+            }
+        }
+        finally { window.Close(); }
+    });
+
+    [Fact]
+    public Task Completed_agent_shows_one_result_and_edits_its_name_in_place() => RunAsync(async () =>
+    {
+        using var model = await MainWindowRuntimeGraphIntegrationTests.CreateViewModelWithOpenWorkspaceAsync();
+        var agent = Assert.Single(model.RuntimeWorkspace!.Tabs[0].Panels.OfType<TerminalRuntimePanelViewModel>());
+        await agent.Initialization;
+        agent.TerminalActivity.Apply(new(1, [
+            new("", TerminalActivityState.Done, TerminalActivitySource.Program, 1,
+                DateTimeOffset.UtcNow, App: "codex"),
+        ], IsInitial: true));
+        model.ShowCliAgents = true;
+        model.RefreshActivity();
+        model.RefreshCliAgents();
+        var row = Assert.Single(model.CliAgents);
+        row.Expanded = true;
+        Assert.Empty(row.Details);
+        Assert.False(row.HasUnseen);
+        Assert.Equal(1, row.Activity.Completed);
+        Assert.Equal(0, agent.LiveActivity.Completed);
+
+        var (view, window, _) = Show(model);
+        try
+        {
+            await Settle(window);
+            var editor = Assert.Single(view.GetVisualDescendants().OfType<TextBox>(),
+                box => box.Name == "RenameEditor" && box.DataContext == row);
+            Assert.False(editor.IsVisible);
+            var buttons = view.GetVisualDescendants().OfType<Button>().Where(button => button.DataContext == row).ToList();
+            var rename = Assert.Single(buttons, button => button.Tag == editor);
+            await Click(rename);
+            Assert.True(editor.IsFocused);
+            Assert.Equal(row.Label, editor.Text);
+            editor.Text = "Discard";
+            window.KeyPress(Key.Escape, RawInputModifiers.None, PhysicalKey.Escape, null);
+            window.KeyRelease(Key.Escape, RawInputModifiers.None, PhysicalKey.Escape, null);
+            await Settle(window);
+            Assert.False(editor.IsVisible);
+            Assert.Null(row.Name);
+            Assert.True(rename.IsFocused);
+
+            await Click(rename);
+            editor.Text = "  Review  ";
+            window.KeyPress(Key.Enter, RawInputModifiers.None, PhysicalKey.Enter, "\r");
+            window.KeyRelease(Key.Enter, RawInputModifiers.None, PhysicalKey.Enter, "\r");
+            await Settle(window);
+            Assert.False(editor.IsVisible);
+            Assert.Equal("Review", row.Label);
+            Assert.Contains(row.Provider, row.Location, StringComparison.Ordinal);
+
+            var pin = Assert.Single(buttons, button => Equals(ToolTip.GetTip(button), ShellText.CliPin));
+            await Click(pin);
+            Assert.True(row.Pinned);
+            Assert.Equal(ShellText.CliUnpin, ToolTip.GetTip(pin));
+            var mute = Assert.Single(buttons, button => Equals(ToolTip.GetTip(button), ShellText.CliMute));
+            await Click(mute);
+            Assert.True(row.Muted);
+            Assert.Equal(ShellText.CliUnmute, ToolTip.GetTip(mute));
+
+            var more = Assert.Single(buttons, button => button.Flyout is DynamicMenuFlyout);
+            await Click(more);
+            var flyout = Assert.IsType<DynamicMenuFlyout>(more.Flyout);
+            Assert.True(flyout.IsOpen);
+            var actions = flyout.ItemsSource!.OfType<MenuItem>().ToArray();
+            Assert.Contains(actions, item => Equals(item.Header, CommonText.Close) && item.Bounds.Width > 0);
+            Assert.DoesNotContain(actions, item => Equals(item.Header, ShellText.CliSeen)
+                || Equals(item.Header, ShellText.TabMenuMoveToWorkspace));
+            flyout.Hide();
+
+            async Task Click(Button button)
+            {
+                var point = Center(button, window);
+                window.MouseDown(point, MouseButton.Left);
+                window.MouseUp(point, MouseButton.Left);
+                await Settle(window);
+            }
+        }
+        finally { window.Close(); }
+    });
+
     [Fact]
     public Task Clicking_the_Workspaces_button_opens_a_menu_of_workspaces_and_a_click_opens_one() => RunAsync(async () =>
     {
@@ -148,6 +378,9 @@ public sealed class WorkspacesMenuHeadlessTests
             Assert.True(add.Focus(NavigationMethod.Tab));
             window.KeyPress(Key.Tab, RawInputModifiers.None, PhysicalKey.Tab, null);
             await Settle(window);
+            Assert.Same(view.FindControl<Button>("RailCliAgentsButton"), window.FocusManager?.GetFocusedElement());
+            window.KeyPress(Key.Tab, RawInputModifiers.None, PhysicalKey.Tab, null);
+            await Settle(window);
             Assert.Same(gear, window.FocusManager?.GetFocusedElement());
 
             var center = Center(gear, window);
@@ -166,6 +399,46 @@ public sealed class WorkspacesMenuHeadlessTests
             Assert.False(model.IsWorkspaceRailVisible);
             Assert.False(gear.IsEffectivelyVisible);
             Assert.True(titleBarGear.IsEffectivelyVisible);
+        }
+        finally { window.Close(); }
+    });
+
+    [Fact]
+    public Task Cli_agents_toggle_sits_above_Settings_and_follows_it_when_the_rail_hides() => RunAsync(async () =>
+    {
+        using var model = WorkspaceOrderHeadlessTests.CreateModel(out _);
+        var (view, window, _) = Show(model);
+        view.ToggleCliAgentsRequested += (_, _) => model.ShowCliAgents = !model.ShowCliAgents;
+        try
+        {
+            var rail = view.FindControl<Button>("RailCliAgentsButton")!;
+            var title = view.FindControl<Button>("TitleBarCliAgentsButton")!;
+            var gear = view.FindControl<Button>("RailSettingsButton")!;
+            Assert.True(rail.IsEffectivelyVisible);
+            Assert.False(title.IsEffectivelyVisible);
+            Assert.Equal(Center(gear, window).X, Center(rail, window).X, 0.5);
+            Assert.InRange(Center(gear, window).Y - Center(rail, window).Y - rail.Bounds.Height, 0, 12);
+            Assert.Equal(ShortcutTips.Current.ToggleCliAgents, ToolTip.GetTip(rail));
+            Assert.DoesNotContain("active", rail.Classes, StringComparer.Ordinal);
+
+            var center = Center(rail, window);
+            window.MouseDown(center, MouseButton.Left);
+            window.MouseUp(center, MouseButton.Left);
+            await Settle(window);
+            Assert.True(model.ShowCliAgents);
+            Assert.Contains("active", rail.Classes, StringComparer.Ordinal);
+
+            model.UpdateWindowWidth(700);
+            await Settle(window);
+            Assert.False(rail.IsEffectivelyVisible);
+            Assert.True(title.IsEffectivelyVisible);
+            Assert.Contains("active", title.Classes, StringComparer.Ordinal);
+            center = Center(title, window);
+            window.MouseDown(center, MouseButton.Left);
+            window.MouseUp(center, MouseButton.Left);
+            await Settle(window);
+            Assert.False(model.ShowCliAgents);
+            Assert.DoesNotContain("active", title.Classes, StringComparer.Ordinal);
         }
         finally { window.Close(); }
     });

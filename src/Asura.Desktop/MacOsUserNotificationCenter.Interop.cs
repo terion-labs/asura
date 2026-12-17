@@ -173,7 +173,7 @@ internal sealed partial class MacOsUserNotificationCenter
         }
     }
 
-    private static void RequireApplicationBundle()
+    private static string RequireApplicationBundle()
     {
         var bundle = SendObject(
             RequireClass("NSBundle"),
@@ -191,6 +191,8 @@ internal sealed partial class MacOsUserNotificationCenter
             throw new InvalidOperationException(
                 "macOS notifications require a bundled application identity.");
         }
+
+        return bundleIdentifier;
     }
 
     /// <summary>

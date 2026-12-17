@@ -39,6 +39,8 @@ Calls do not invoke an LLM or require provider credentials. They use the workspa
 
 Turn off **Enable MCP server** in Settings to stop accepting connections and keep it off on later launches. Select **Replace token** to disconnect existing clients and invalidate their credential immediately, then **Copy token** and update your agent. Shutdown stops the HTTP server before disposing workspace hosts.
 
+For an agent already running in a local Asura terminal, use [terminal tool access and delegation](terminal-activity-and-cli-agents.md#let-a-terminal-use-asura) to invoke the same native tools without enabling an HTTP listener. The CLI binds requests to that terminal’s workspace. The MCP server has its own token and workspace selection.
+
 ## Implementation boundaries
 
 Sequences and external calls use `GovernedAgentRuntime.ExecuteProposalAsync`. They do not call terminal, browser, file or process adapters directly. The MCP server lives in `Asura.Mcp.Server`; the existing `Asura.Mcp` project remains the client boundary for downstream MCP servers. Dependency versions are centrally pinned and transport tests exercise both protocol generations, bearer authentication, and origin/Host rejection.

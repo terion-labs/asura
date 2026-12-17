@@ -66,10 +66,10 @@ public sealed partial class WorkspaceView
                 ToggleType = MenuItemToggleType.Radio,
                 IsChecked = workspace.IsInFront,
             };
-            AutomationProperties.SetName(item, AttentionLabel.Compose(
+            AutomationProperties.SetName(item, workspace.LiveActivity.Describe(AttentionLabel.Compose(
                 workspace.Name,
                 workspace.HasAttention,
-                workspace.HasAgentActivity ? WorkspacesText.WorkspacesMenuAgentWorking : null));
+                workspace.HasAgentActivity ? WorkspacesText.WorkspacesMenuAgentWorking : null)));
             item.Click += OnWorkspacesMenuOpenClick;
             items.Add(item);
         }
@@ -150,7 +150,7 @@ public sealed partial class WorkspaceView
     /// </summary>
     private static object WorkspaceHeader(LauncherWorkspaceViewModel workspace)
     {
-        if (!workspace.HasAgentActivity)
+        if (!workspace.HasAgentActivity && workspace.LiveActivity.Mark == ActivityMark.None)
         {
             return workspace.Name;
         }
@@ -165,6 +165,16 @@ public sealed partial class WorkspaceView
             Text = workspace.Name,
             VerticalAlignment = VerticalAlignment.Center,
         });
+        if (workspace.LiveActivity.Mark != ActivityMark.None)
+        {
+            row.Children.Add(new ActivityIndicator { Activity = workspace.LiveActivity });
+        }
+
+        if (!workspace.HasAgentActivity)
+        {
+            return row;
+        }
+
         var agent = new SymbolIcon
         {
             Symbol = Symbol.Bot,

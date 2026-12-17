@@ -69,6 +69,43 @@ public sealed class GhosttyShellIntegrationLaunchAdapterTests : IDisposable
             preparation.Status);
     }
 
+    [Theory]
+    [InlineData("zsh", "zsh/.zshenv", "ZDOTDIR", "zsh")]
+    [InlineData("bash", "bash.bash", "ENV", "bash.bash")]
+    [InlineData("fish", "fish/vendor_conf.d/asura-codex.fish", "GHOSTTY_SHELL_INTEGRATION_XDG_DIR", "")]
+    public void Codex_requires_a_local_channel_and_both_resources(
+        string shell,
+        string bootstrap,
+        string variable,
+        string suffix)
+    {
+        var environment = new Dictionary<string, string>(StringComparer.Ordinal)
+        {
+            ["ASURA_CODEX_MCP"] = "config",
+            ["ASURA_PIPE"] = "pipe",
+            ["ASURA_SESSION_KEY"] = "key",
+        };
+        string Prepare() => Adapter().Prepare(Launch(
+            $"/usr/local/bin/{shell}",
+            [],
+            TerminalShellIntegrationMode.Detect,
+            environment)).Launch.Environment[variable];
+
+        var original = Prepare();
+        WriteResource(bootstrap, "asura");
+        Assert.Equal(original, Prepare());
+        WriteResource("codex.sh", "asura");
+        Assert.Equal(Path.Combine(_resourceDirectory, "asura", suffix), Prepare());
+
+        foreach (var key in environment.Keys.ToArray())
+        {
+            var value = environment[key];
+            environment.Remove(key);
+            Assert.Equal(original, Prepare());
+            environment.Add(key, value);
+        }
+    }
+
     [Fact]
     public void Detect_zsh_temporarily_redirects_zdotdir_and_preserves_user_startup()
     {
@@ -272,11 +309,11 @@ public sealed class GhosttyShellIntegrationLaunchAdapterTests : IDisposable
                 TerminalPalette.AsuraDark,
                 shellIntegration: mode));
 
-    private void WriteResource(string relativePath)
+    private void WriteResource(string relativePath, string directory = "shell-integration")
     {
         var path = Path.Combine(
             _resourceDirectory,
-            "shell-integration",
+            directory,
             relativePath.Replace('/', Path.DirectorySeparatorChar));
         Directory.CreateDirectory(Path.GetDirectoryName(path)!);
         File.WriteAllText(path, "# pinned Ghostty shell-integration fixture\n");

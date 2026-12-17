@@ -220,6 +220,7 @@ The Git hooks run the quick check on commit and on ordinary branch pushes. A pus
 
 - [Architecture overview](./docs/architecture.md)
 - [Architecture decision records (ADRs)](./docs/adr/)
+- [Terminal activity and CLI agents](./docs/terminal-activity-and-cli-agents.md)
 - [Agent tool sequences and MCP](./docs/agent-tool-sequences-and-mcp.md)
 - [macOS packaging](./docs/macos-packaging.md)
 - [macOS release rehearsal](./docs/macos-release-rehearsal.md)

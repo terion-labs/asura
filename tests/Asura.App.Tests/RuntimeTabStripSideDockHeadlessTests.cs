@@ -40,10 +40,44 @@ public sealed class RuntimeTabStripSideDockHeadlessTests
     {
         public string DisplayTitle => Title;
 
+        public ActivitySummary LiveActivity { get; init; }
+
         public string AgentActivity => string.Empty;
 
         public bool HasAgentActivity => false;
     }
+
+    [Theory]
+    [InlineData(Orientation.Horizontal)]
+    [InlineData(Orientation.Vertical)]
+    public Task Running_rings_are_transparent_and_align_before_close(Orientation orientation) =>
+        RunHeadlessAsync(() =>
+        {
+            var activity = new ActivitySummary(Running: 1, Animate: true);
+            var tabs = new[]
+            {
+                new FakeTab("sh", true, true, false) { LiveActivity = activity },
+                new FakeTab(new string('x', 70), false, true, false) { LiveActivity = activity },
+            };
+            var strip = new RuntimeTabStripView { Orientation = orientation, Tabs = tabs };
+            var window = new Window { Width = 500, Height = 180, Content = strip };
+            window.Show();
+            window.UpdateLayout();
+            foreach (var tab in tabs)
+            {
+                var indicator = strip.GetVisualDescendants().OfType<ActivityIndicator>()
+                    .Single(item => ReferenceEquals(tab, item.DataContext));
+                var close = strip.GetVisualDescendants().OfType<Button>()
+                    .Single(item => item.Classes.Contains("RuntimeTabClose") && ReferenceEquals(tab, item.DataContext));
+                var ring = Assert.IsType<ContextWindowDonut>(Assert.Single(indicator.Children));
+                Assert.NotNull(ring.IndicatorBrush);
+                var right = Assert.NotNull(indicator.TranslatePoint(new Point(indicator.Bounds.Width, 0), close));
+                Assert.InRange(right.X, -12, 0);
+            }
+
+            window.Close();
+            return Task.CompletedTask;
+        });
 
     [Fact]
     public Task Tabs_compress_to_the_minimum_before_the_strip_scrolls() =>

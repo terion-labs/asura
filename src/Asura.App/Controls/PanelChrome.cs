@@ -65,6 +65,10 @@ internal sealed partial class PanelChrome : ContentControl
     public static readonly StyledProperty<bool> IsAgentActiveProperty =
         AvaloniaProperty.Register<PanelChrome, bool>(nameof(IsAgentActive));
 
+    /// <summary>The work observed in this panel alone.</summary>
+    public static readonly StyledProperty<ActivitySummary> LiveActivityProperty =
+        AvaloniaProperty.Register<PanelChrome, ActivitySummary>(nameof(LiveActivity));
+
     /// <summary>Whether this exact panel has an unread notification.</summary>
     public static readonly StyledProperty<bool> HasAttentionProperty =
         AvaloniaProperty.Register<PanelChrome, bool>(nameof(HasAttention));
@@ -322,6 +326,12 @@ internal sealed partial class PanelChrome : ContentControl
         set => SetValue(IsAgentActiveProperty, value);
     }
 
+    public ActivitySummary LiveActivity
+    {
+        get => GetValue(LiveActivityProperty);
+        set => SetValue(LiveActivityProperty, value);
+    }
+
     public bool HasAttention
     {
         get => GetValue(HasAttentionProperty);
@@ -577,7 +587,7 @@ internal sealed partial class PanelChrome : ContentControl
         var actionBudget = IsHeaderCondensed ? 56 : standardActionsWidth;
         IsHeaderContentVisible = HeaderContent is not null && available >= 160;
         IsTitleVisible = !IsHeaderContentVisible || !IsHeaderCondensed;
-        var remaining = available - actionBudget - 48;
+        var remaining = available - actionBudget - 64;
         LeadingMaxWidth = Math.Max(74, remaining - contentWidth - 8);
         IsLeadingVisible = Leading is not null && remaining >= contentWidth + Math.Min(leadingWidth, 74) + 8;
         if (IsLeadingVisible)

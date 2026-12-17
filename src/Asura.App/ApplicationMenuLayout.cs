@@ -130,6 +130,8 @@ internal static class ApplicationMenuLayout
                 BuiltInCommands.ToggleAgentPanel,
                 CommandStates.IsAgentPanelVisible),
             MenuSeparatorNode.Instance,
+            Item(ShellText.CliAgents, BuiltInCommands.ToggleCliAgents),
+            Item(ShellText.CliNextInput, BuiltInCommands.NextCliAgent),
             Item(WorkspacesText.MenuCommandPaletteEllipsis, BuiltInCommands.ShowCommandPalette),
             Toggle(
                 WorkspacesText.MenuShowQuickTerminal,

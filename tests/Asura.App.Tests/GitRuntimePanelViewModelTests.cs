@@ -7,6 +7,29 @@ namespace Asura.App.Tests;
 public sealed class GitRuntimePanelViewModelTests
 {
     [Fact]
+    public async Task Refresh_is_idle_and_foreground_git_reports_results_without_treating_cancellation_as_failure()
+    {
+        var client = new FakeGitRepositoryClient();
+        using var panel = new GitRuntimePanelViewModel(
+            PanelInstanceId.New(), "Git", client, BuiltInConnections.Local);
+        await panel.OpenRepositoryAsync("/repo");
+        await panel.RefreshAsync();
+        var now = DateTimeOffset.UtcNow.AddSeconds(5);
+        Assert.Equal(default, panel.OperationActivity.Snapshot(now, isVisible: false));
+
+        client.NextMutationError = new GitError(GitErrorCode.Cancelled, "Cancelled", Retryable: false);
+        await panel.PushAsync();
+        Assert.Equal(default, panel.OperationActivity.Snapshot(now, isVisible: false));
+
+        client.NextMutationError = new GitError(GitErrorCode.GitUnavailable, "Offline", Retryable: true);
+        await panel.PushAsync();
+        Assert.Equal(ActivityMark.Failed, panel.OperationActivity.Snapshot(now, isVisible: false).Mark);
+        Assert.Equal(default, panel.OperationActivity.Snapshot(now, isVisible: true));
+        await panel.PushAsync();
+        Assert.Equal(ActivityMark.Completed, panel.OperationActivity.Snapshot(now, isVisible: false).Mark);
+    }
+
+    [Fact]
     public async Task OperationErrorsSurviveRefreshAndSuccessfulRetryUntilDismissed()
     {
         var client = new FakeGitRepositoryClient();
