@@ -4912,7 +4912,7 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
             new PixelSize((int)Math.Ceiling(width), (int)height),
             new Vector(96, 96));
         bitmap.Render(page);
-        bitmap.Save(path);
+        bitmap.Save(path, PngBitmapEncoderOptions.Default);
     }
 
     private static async Task CaptureDialogAsync(string name, Window dialog)
@@ -4965,7 +4965,7 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
             new PixelSize(width, height),
             new Vector(96 * scale, 96 * scale));
         bitmap.Render(captureTarget);
-        bitmap.Save(path);
+        bitmap.Save(path, PngBitmapEncoderOptions.Default);
 
         contextMenu?.Close();
         dialog.Close();
@@ -5410,7 +5410,7 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
                     new PixelSize((int)dialog.Width, (int)dialog.Height),
                     new Vector(96, 96));
                 dialogBitmap.Render(dialog);
-                dialogBitmap.Save(path);
+                dialogBitmap.Save(path, PngBitmapEncoderOptions.Default);
             }
 
             dialog.Close();
@@ -5440,7 +5440,7 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
         using (var bitmap = new RenderTargetBitmap(bitmapSize, bitmapDpi))
         {
             bitmap.Render(captureRoot);
-            bitmap.Save(path);
+            bitmap.Save(path, PngBitmapEncoderOptions.Default);
         }
 
         Console.WriteLine($"CAPTURE {route.Name} -> {path}");
@@ -5456,7 +5456,7 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
                 new PixelSize(route.Width * 2, route.Height * 2),
                 new Vector(192, 192));
             retina.Render(window);
-            retina.Save(retinaPath);
+            retina.Save(retinaPath, PngBitmapEncoderOptions.Default);
             Console.WriteLine($"CAPTURE workspace-2x -> {retinaPath}");
         }
     }

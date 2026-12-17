@@ -1,3 +1,4 @@
+using System.Runtime.CompilerServices;
 using Asura.Docking;
 using Dock.Model.Controls;
 using Dock.Model.Core;
@@ -10,12 +11,22 @@ internal sealed partial class RuntimeDockLayoutController
     // weights so restoring and durable recovery never inherit those temporary sizes.
     private readonly Dictionary<string, double> _expandedProportions = new(StringComparer.Ordinal);
 
+    // Nested splits have no durable ID. A weak key lets a removed split
+    // and its panel graph go away while another panel stays collapsed.
+    private readonly ConditionalWeakTable<IProportionalDock, SplitShare> _expandedSplits = [];
+
+    private sealed record SplitShare(double Value);
+
     internal void RememberExpandedProportions()
     {
         FinishCellMotion();
         foreach (var dockable in EnumerateDockables(Layout))
         {
-            if (dockable.Id is { Length: > 0 } id)
+            if (dockable is IProportionalDock split)
+            {
+                _expandedSplits.GetValue(split, static branch => new SplitShare(branch.Proportion));
+            }
+            else if (dockable.Id is { Length: > 0 } id)
             {
                 _expandedProportions.TryAdd(id, dockable.Proportion);
             }
@@ -33,6 +44,7 @@ internal sealed partial class RuntimeDockLayoutController
 
         ApplyExpandedProportions(Layout);
         _expandedProportions.Clear();
+        _expandedSplits.Clear();
         // A panel added while others were collapsed has no remembered share,
         // so the remembered ones no longer fill their split on their own.
         MutateTopology(static () => { });
@@ -40,9 +52,23 @@ internal sealed partial class RuntimeDockLayoutController
 
     private void ApplyExpandedProportions(IRootDock layout)
     {
+        // The serializer preserves branch order. Pair the live tree with
+        // its current copy, even if panels moved since the first collapse.
+        var branches = EnumerateDockables(Layout).OfType<IProportionalDock>();
+        foreach (var (source, target) in branches.Zip(EnumerateDockables(layout).OfType<IProportionalDock>()))
+        {
+            if (_expandedSplits.TryGetValue(source, out var share))
+            {
+                target.Proportion = share.Value;
+                target.CollapsedProportion = share.Value;
+            }
+        }
+
         foreach (var dockable in EnumerateDockables(layout))
         {
-            if (dockable.Id is { } id && _expandedProportions.TryGetValue(id, out var proportion))
+            if (dockable is not IProportionalDock
+                && dockable.Id is { } id
+                && _expandedProportions.TryGetValue(id, out var proportion))
             {
                 dockable.Proportion = proportion;
                 dockable.CollapsedProportion = proportion;

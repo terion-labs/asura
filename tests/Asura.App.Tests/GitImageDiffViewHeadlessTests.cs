@@ -75,7 +75,7 @@ public sealed class GitImageDiffViewHeadlessTests
     private static SKColor FirstPixel(Bitmap bitmap)
     {
         using var encoded = new MemoryStream();
-        bitmap.Save(encoded);
+        bitmap.Save(encoded, PngBitmapEncoderOptions.Default);
         Assert.True(encoded.Length > 0);
         using var decoded = SKBitmap.Decode(encoded.ToArray());
         Assert.NotNull(decoded);

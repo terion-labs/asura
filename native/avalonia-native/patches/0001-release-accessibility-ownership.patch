@@ -222,22 +222,24 @@
      if (focusedPeer == nullptr)
          return nil;
  
-@@ -633,9 +632,15 @@
+@@ -637,11 +636,17 @@
      auto parent = _parent.tryGet();
      if (parent && _automationPeer == nullptr)
      {
--        _automationPeer = parent->BaseEvents->GetAutomationPeer();
--        _automationNode = new AvnAutomationNode(self);
--        _automationPeer->SetNode(_automationNode);
-+        _automationPeer.setNoAddRef(parent->BaseEvents->GetAutomationPeer());
-+        ComPtr<IAvnAutomationNode> node(_automationPeer->GetNode(), true);
-+        if (node != nullptr)
-+            dynamic_cast<AvnAutomationNode*>(node.getRaw())->SetOwner(self);
-+        else
-+        {
-+            auto created = new AvnAutomationNode(self);
-+            _automationPeer->SetNode(created);
-+        }
+         auto peer = parent->BaseEvents->GetAutomationPeer();
+         if (peer != nullptr)
+         {
+-            _automationPeer = peer;
+-            _automationNode = new AvnAutomationNode(self);
+-            _automationPeer->SetNode(_automationNode);
++            _automationPeer.setNoAddRef(peer);
++            ComPtr<IAvnAutomationNode> node(_automationPeer->GetNode(), true);
++            if (node != nullptr)
++                dynamic_cast<AvnAutomationNode*>(node.getRaw())->SetOwner(self);
++            else
++            {
++                auto created = new AvnAutomationNode(self);
++                _automationPeer->SetNode(created);
++            }
+         }
      }
- 
-     return _automationPeer;

@@ -1,6 +1,6 @@
 # Patched Avalonia Native for macOS
 
-Avalonia.Native 12.0.5's native accessibility bridge leaks returned COM
+Avalonia.Native 12.1.6's native accessibility bridge leaks returned COM
 references and has a cycle through its notification node, Objective-C element,
 and managed peer. Removed visual lines retain their documents; removed chat
 controls remain alive. The leaks occur in native windows with accessibility
@@ -14,16 +14,16 @@ until the managed `AvnAutomationPeer` finalizer calls `IAvnAutomationNode.Dispos
 That method releases the initial reference. Do not replace this with a scoped
 `comnew` at the call site: the managed proxy would point at freed memory.
 
-The source revision is the one in the NuGet package's repository metadata:
-`fee9c561ce036e8a3e8cee2397c75ca599b4790d`. The build script verifies the source
-archive SHA-256 before applying the patches. These are native-only repairs; the
-managed version and native COM ABI stay at 12.0.5. The script refuses a managed
+The NuGet package identifies source revision
+`cf8e564674700348947e93ab19105f27afe859a9`. The build script verifies the source
+archive SHA-256 before applying the patches. The managed packages and
+native COM ABI both use 12.1.6. The script refuses a managed
 version change until this patch and ABI are reviewed.
 
 `avalonia-native.h` is the generated header for that revision's
-`src/Avalonia.Native/avn.idl`, generated with MicroCom.CodeGenerator **0.11.4**
-(the upstream pinned version). Upstream's `GenerateCppHeaders` target calls
-`MicroComCodeGenerator.Parse(idl).GenerateCppHeader()`. Keeping the generated ABI
+`src/Avalonia.Native/avn.idl`, generated with MicroCom.CodeGenerator.MSBuild **0.11.6**
+(the upstream pinned version). The `GenerateMicroComItems` target writes it
+using the IDL item’s `CppHeaderPath` metadata. Keeping the generated ABI
 here avoids restoring an unrelated upstream build toolchain during packaging.
 The header and patched source retain Avalonia's MIT license in `LICENSE`.
 
@@ -40,8 +40,8 @@ Objective-C elements, and recreating an element while its managed peer survives.
 It fails against the unmodified NuGet library on its first refresh. Accessibility
 is kept enabled.
 
-A real Avalonia window using two `CodePreviewView` and two `CodeEditBox` controls
-was also tested with 1,000 replacements of an 800-line synthetic resource:
+The original 12.0.5 measurements below used a real Avalonia window with two `CodePreviewView` and two `CodeEditBox` controls
+and 1,000 replacements of an 800-line synthetic resource:
 
 | Build | Retained managed growth after collection |
 | --- | ---: |
@@ -60,7 +60,7 @@ memory counters; its private heap was not dumped or uploaded.
 ## Window resizing
 
 `patches/0002-consume-metal-resize-on-render-thread.patch` fixes a stale drawable
-after an abrupt window resize. Upstream 12.0.5 applies pending Metal dimensions
+after an abrupt window resize. Upstream 12.1.6 applies pending Metal dimensions
 only in a main-thread `BeginDrawing`. If the compositor draws the next frame
 before that paint arrives, it continues using the previous dimensions and scale.
 The patch snapshots size and scale together under a mutex and applies them on

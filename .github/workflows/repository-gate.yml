@@ -52,7 +52,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-dotnet@a98b56852c35b8e3190ac28c8c2271da59106c68 # v6.0.0
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
         with:
           global-json-file: global.json
       - name: Expose the SDK at the repository-local path
@@ -110,14 +110,14 @@ jobs:
         shell: bash
         run: ./scripts/build-agent-desktop.sh --verify-staged --rid osx-arm64
       - name: Upload terminal font assets
-        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: terminal-font-test-assets
           path: native/artifacts/common
           if-no-files-found: error
           retention-days: 1
       - name: Upload terminal runtime
-        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: terminal-native-osx-arm64
           path: native/artifacts/osx-arm64
@@ -138,7 +138,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-dotnet@a98b56852c35b8e3190ac28c8c2271da59106c68 # v6.0.0
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
         with:
           global-json-file: global.json
       - name: Expose the SDK at the repository-local path
@@ -146,12 +146,12 @@ jobs:
           mkdir -p .dotnet
           ln -s "$(command -v dotnet)" .dotnet/dotnet
       - name: Download terminal font assets
-        uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: terminal-font-test-assets
           path: native/artifacts/common
       - name: Download macOS terminal runtime
-        uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: terminal-native-osx-arm64
           path: native/artifacts/osx-arm64
@@ -174,7 +174,7 @@ jobs:
         run: ./scripts/test-section.sh "${{ matrix.section }}" --no-restore
       - name: Upload test results
         if: always()
-        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: test-results-${{ runner.os }}-${{ matrix.section }}
           path: ".test-results/**/*.trx"
@@ -190,7 +190,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-dotnet@a98b56852c35b8e3190ac28c8c2271da59106c68 # v6.0.0
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
         with:
           global-json-file: global.json
       - name: Expose the SDK at the repository-local path
@@ -198,12 +198,12 @@ jobs:
           mkdir -p .dotnet
           ln -s "$(command -v dotnet)" .dotnet/dotnet
       - name: Download terminal font assets
-        uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: terminal-font-test-assets
           path: native/artifacts/common
       - name: Download macOS terminal runtime
-        uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: terminal-native-osx-arm64
           path: native/artifacts/osx-arm64
@@ -222,25 +222,25 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-dotnet@a98b56852c35b8e3190ac28c8c2271da59106c68 # v6.0.0
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
         with:
           global-json-file: global.json
       - name: Set up the pinned networking Go toolchain
-        uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16 # v6
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
-          go-version: '1.26.3'
+          go-version: '1.26.12'
           cache: false
       - name: Expose the SDK at the repository-local path
         run: |
           mkdir -p .dotnet
           ln -s "$(command -v dotnet)" .dotnet/dotnet
       - name: Download terminal font assets
-        uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: terminal-font-test-assets
           path: native/artifacts/common
       - name: Download macOS terminal runtime
-        uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: terminal-native-osx-arm64
           path: native/artifacts/osx-arm64
@@ -256,7 +256,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-dotnet@a98b56852c35b8e3190ac28c8c2271da59106c68 # v6.0.0
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
         with:
           global-json-file: global.json
       - name: Expose the SDK at the repository-local path
@@ -329,7 +329,7 @@ jobs:
           --maven artifacts/dependency-scan/maven-audit.json
           --output artifacts/dependency-security-evidence
       - name: Upload dependency evidence
-        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: dependency-security-evidence
           path: artifacts/dependency-security-evidence
@@ -355,7 +355,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-dotnet@a98b56852c35b8e3190ac28c8c2271da59106c68 # v6.0.0
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
         with:
           global-json-file: global.json
       - name: Expose the SDK at the repository-local path
@@ -510,7 +510,7 @@ jobs:
           sudo apt-get remove -y asura
           test ! -e /opt/asura
       - name: Upload the Linux release package
-        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: asura-${{ matrix.rid }}
           path: ${{ env.ASURA_LINUX_DISTRIBUTION }}
@@ -535,13 +535,13 @@ jobs:
         with:
           persist-credentials: false
           fetch-depth: 0
-      - uses: actions/setup-dotnet@a98b56852c35b8e3190ac28c8c2271da59106c68 # v6.0.0
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
         with:
           global-json-file: global.json
       - name: Set up the pinned networking Go toolchain
-        uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16 # v6
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
-          go-version: '1.26.3'
+          go-version: '1.26.12'
           cache: false
       - name: Seal exact tagged source before any release build
         shell: bash
@@ -592,7 +592,7 @@ jobs:
             echo "NUGET_PACKAGES=${nuget_packages}"
           } >> "${GITHUB_ENV}"
       - name: Set up the pinned Native Image toolchain
-        uses: graalvm/setup-graalvm@5298d94fb55a4f185c602eeac5de1b553882abe2 # v1.6.4
+        uses: graalvm/setup-graalvm@aa9f8f0403ea5923f3136e7d965d41f98c28ac37 # v1.6.11
         with:
           java-version: 25.0.4
           distribution: graalvm
@@ -600,7 +600,7 @@ jobs:
           native-image-job-reports: true
       - name: Record the Native AOT linker
         run: |
-          # ILCompiler 10.0.14 emits the relocation anchors that keep Apple's
+          # ILCompiler 10.0.16 emits the relocation anchors that keep Apple's
           # linker from its large-addend assert (dotnet/runtime#119380), and
           # LLVM lld 22 cannot parse them in __eh_frame, so the release links
           # with the Xcode toolchain's own ld. Its identity is release evidence.
@@ -693,18 +693,18 @@ jobs:
           cd "${ASURA_RELEASE_SOURCE_ROOT}"
           ./scripts/check-browser-agent-native.sh --aot
       - name: Download campaign test results
-        uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           pattern: test-results-*
           path: ${{ runner.temp }}/asura-release-artifacts/campaign-test-results
           merge-multiple: true
       - name: Download dependency security evidence
-        uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: dependency-security-evidence
           path: ${{ runner.temp }}/asura-release-artifacts/dependency-security-evidence
       - name: Download the Linux release packages
-        uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           pattern: asura-linux-*
           path: ${{ runner.temp }}/asura-release-artifacts/linux
@@ -873,7 +873,7 @@ jobs:
             --notarization-evidence "${ASURA_RELEASE_ARTIFACTS}/release-evidence/notarization.json" \
             --evidence "${ASURA_RELEASE_ARTIFACTS}/security-campaign"
       - name: Upload macOS release candidate
-        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: asura-macos-arm64
           path: |

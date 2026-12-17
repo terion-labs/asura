@@ -12,8 +12,8 @@ esac
 source "${script_dir}/configure-macos-toolchain.sh"
 
 command -v go >/dev/null || { echo "The pinned Go toolchain is required for native networking checks." >&2; exit 1; }
-export GOTOOLCHAIN=go1.26.3+auto
-[[ "$(go env GOVERSION)" == go1.26.3 ]] || { echo "Native networking checks require Go 1.26.3." >&2; exit 1; }
+export GOTOOLCHAIN=go1.26.12+auto
+[[ "$(go env GOVERSION)" == go1.26.12 ]] || { echo "Native networking checks require Go 1.26.12." >&2; exit 1; }
 go_root="$(go env GOROOT)"
 module_dir="${repository_dir}/native/workspace-network-gateway"
 unformatted="$(find "${module_dir}" -name '*.go' -type f -exec "${go_root}/bin/gofmt" -l {} +)"

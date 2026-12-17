@@ -674,6 +674,12 @@ enum AvnLiveSetting
     LiveSettingPolite,
     LiveSettingAssertive,
 };
+enum AvnShutdownReply
+{
+    ShutdownReplyCancel,
+    ShutdownReplyTerminateNow,
+    ShutdownReplyDeferToManagedLoop,
+};
 struct AvnSize
 {
     double Width;
@@ -927,6 +933,9 @@ COMINTERFACE(IAvnWindowBase, e5aca675, 02b7, 4129, aa, 79, d6, e4, 17, 21, 0b, d
 };
 COMINTERFACE(IAvnPopup, 83e588f3, 6981, 4e48, 9e, a0, e1, e5, 69, f7, 9a, 91) : virtual IAvnWindowBase
 {
+    virtual HRESULT SetHitTestVisible (
+        bool value
+    ) = 0;
 };
 COMINTERFACE(IAvnWindow, cab661de, 49d6, 4ead, b5, 9c, ea, c9, b2, b6, c2, 8d) : virtual IAvnWindowBase
 {
@@ -1581,12 +1590,15 @@ COMINTERFACE(IAvnApplicationEvents, 6575b5af, f27a, 4609, 86, 6c, f1, f0, 14, c2
     virtual void UrlsOpened (
         IAvnStringArray* urls
     ) = 0;
-    virtual bool TryShutdown () = 0;
+    virtual AvnShutdownReply TryShutdown (
+        bool isOSShutdown
+    ) = 0;
     virtual void OnReopen () = 0;
     virtual void OnHide () = 0;
     virtual void OnUnhide () = 0;
     virtual void OnActivate () = 0;
     virtual void OnDeactivate () = 0;
+    virtual void OnTerminating () = 0;
 };
 COMINTERFACE(IAvnApplicationCommands, b4284791, 055b, 4313, 8c, 2e, 50, f0, a8, c7, 2c, e9) : IUnknown
 {

@@ -4,7 +4,7 @@ set -euo pipefail
 script_dir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)"
 repository_dir="$(cd -- "${script_dir}/.." && pwd -P)"
 artifact_directory="${repository_dir}/native/artifacts/osx-arm64/connection-engines"
-expected_go_version="go1.26.3"
+expected_go_version="go1.26.12"
 tailscale_module="tailscale.com"
 tailscale_version="v1.98.2"
 tailscale_sum="h1:HP5gt0qyLKtJoDV7PMUvPpiXjMFk4nzXMbm7JdjttMY="
