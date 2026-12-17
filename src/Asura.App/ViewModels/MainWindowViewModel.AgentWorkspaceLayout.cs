@@ -1167,7 +1167,16 @@ public sealed partial class MainWindowViewModel
         public IReadOnlySet<PanelKind> SupportedPanelKinds =>
             owner.SupportedAgentWorkspacePanelKinds();
 
-        public async ValueTask<AgentPolicy?> ResolveExternalPolicyAsync(
+        public ValueTask<AgentPolicy?> ResolveExternalPolicyAsync(AgentTarget target,
+            IReadOnlyList<AgentApprovalArgument> arguments, CancellationToken cancellationToken) =>
+            ResolvePolicyAsync(false, target, arguments, cancellationToken);
+
+        public ValueTask<AgentPolicy?> ResolveCliPolicyAsync(AgentTarget target,
+            IReadOnlyList<AgentApprovalArgument> arguments, CancellationToken cancellationToken) =>
+            ResolvePolicyAsync(true, target, arguments, cancellationToken);
+
+        private async ValueTask<AgentPolicy?> ResolvePolicyAsync(
+            bool cli,
             AgentTarget target,
             IReadOnlyList<AgentApprovalArgument> arguments,
             CancellationToken cancellationToken)
@@ -1217,7 +1226,8 @@ public sealed partial class MainWindowViewModel
                 // selected tab uses its captured override; broad workspace actions
                 // use the current defaults, including mixed inherited/saved tabs.
                 policy = tab?.AgentPolicy.HasPolicyOverride == true
-                    ? tab.AgentPolicy.EffectivePolicy : owner.DefaultAgentPolicySettings.Policy;
+                    ? tab.AgentPolicy.EffectivePolicy
+                    : cli ? owner.CliPolicy(WorkspaceId) : owner.DefaultAgentPolicySettings.Policy;
             }, cancellationToken);
             return policy;
         }

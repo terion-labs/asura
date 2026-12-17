@@ -38,6 +38,10 @@ public sealed class CliAgentRow : ObservableObject
     public bool HasUnseen => _hasUnseen;
     public string Label => _label;
     public string Path => _path;
+    private bool _hasToolAccess;
+    private bool _isWorker;
+    public bool HasToolAccess => _hasToolAccess;
+    public bool IsWorker => _isWorker;
     public string Location => _location;
     public string Status => _status;
     public string Elapsed => _elapsed;
@@ -203,6 +207,15 @@ public sealed class CliAgentRow : ObservableObject
         var location = string.Equals(tab, Label, StringComparison.OrdinalIgnoreCase)
             ? workspace
             : $"{workspace} › {tab}";
+        var participant = Session.Participant;
+        var enabled = participant is { Lifetime.IsCancellationRequested: false };
+        SetProperty(ref _hasToolAccess, enabled && Panel.HasCliChannel, nameof(HasToolAccess));
+        SetProperty(ref _isWorker, enabled && participant?.Parent is not null, nameof(IsWorker));
+        if (IsWorker)
+        {
+            location = $"{participant!.Parent!.Name} › {location}";
+        }
+
         SetProperty(ref _location, string.Equals(Label, provider, StringComparison.OrdinalIgnoreCase)
             ? location
             : $"{provider} · {location}", nameof(Location));

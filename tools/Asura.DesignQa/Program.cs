@@ -1768,6 +1768,10 @@ internal sealed class QaApplication : Avalonia.Application
             new("", TerminalActivityState.Working, TerminalActivitySource.Program,
                 1, QaData.Now.AddMinutes(-2), 36, "claude-code"),
         ]);
+        var parent = new CliParticipant(workspace.Id, SessionId.New(), waiting.Title);
+        ((TerminalRuntimePanelViewModel)waiting.Panels[0]).TerminalActivity.SetParticipant(parent);
+        ((TerminalRuntimePanelViewModel)running.Panels[0]).TerminalActivity.SetParticipant(
+            new CliParticipant(workspace.Id, SessionId.New(), running.Title, parent));
         s_undoAfterRoute.Add(() =>
         {
             viewModel.ShowCliAgents = false;
@@ -1792,7 +1796,8 @@ internal sealed class QaApplication : Avalonia.Application
                 panelId, title, new UnusedConnectionRuntime(offline: true), BuiltInConnections.Local,
                 new SessionOwner(HostMode.Desktop, viewModel.WindowId, workspace.Id, tab.Id, panelId),
                 PanelStartupBehavior.None, null, viewModel.SessionClient, viewModel.ClientId,
-                new TerminalStartupCommandDispatcher(new MemoryOnlyAuditStore(), new QaTimeProvider()));
+                new TerminalStartupCommandDispatcher(new MemoryOnlyAuditStore(), new QaTimeProvider()),
+                cliEnvironment: (_, _, _) => new Dictionary<string, string>(StringComparer.Ordinal));
             terminal.TerminalActivity.Apply(new TerminalActivitySnapshot(records.Count, records, IsInitial: true));
             tab.AddPanel(terminal);
             workspace.Tabs.Add(tab);

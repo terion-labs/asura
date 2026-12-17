@@ -9714,7 +9714,8 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
         IWorkspaceNetworkRuntime? workspaceNetworkRuntime = null,
         RecentSessionHistory? recentSessionHistory = null,
         RuntimeRecoveryWriter? runtimeRecoveryWriter = null,
-        IAgentDesktopSessionHost? agentDesktopSessionHost = null) =>
+        IAgentDesktopSessionHost? agentDesktopSessionHost = null,
+        ICliAgentChannel? cliAgentChannel = null) =>
         CreateViewModel(
             sessionClient,
             CreateFixedCatalog(snapshot),
@@ -9744,7 +9745,7 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
             workspaceNetworkRuntime,
             recentSessionHistory,
             runtimeRecoveryWriter,
-            agentDesktopSessionHost);
+            agentDesktopSessionHost, cliAgentChannel);
 
     private static MainWindowViewModel CreateViewModel(
         ISessionHostClient sessionClient,
@@ -9775,7 +9776,8 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
         IWorkspaceNetworkRuntime? workspaceNetworkRuntime = null,
         RecentSessionHistory? recentSessionHistory = null,
         RuntimeRecoveryWriter? runtimeRecoveryWriter = null,
-        IAgentDesktopSessionHost? agentDesktopSessionHost = null)
+        IAgentDesktopSessionHost? agentDesktopSessionHost = null,
+        ICliAgentChannel? cliAgentChannel = null)
     {
         var files = new EmptyFileClients();
         agentPolicyCoordinator ??= CreateConfiguredPolicyCoordinator(aiProfiles);
@@ -9809,7 +9811,7 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
             workspaceNetworkRuntime: workspaceNetworkRuntime,
             recentSessionHistory: recentSessionHistory,
             runtimeRecoveryWriter: runtimeRecoveryWriter,
-            agentDesktopSessionHost: agentDesktopSessionHost);
+            agentDesktopSessionHost: agentDesktopSessionHost, cliAgentChannel: cliAgentChannel);
     }
 
     private sealed class PanelMoveRecoveryStore : IRuntimeRecoveryStore
@@ -12642,7 +12644,7 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
         }
     }
 
-    private sealed class RecordingGovernedAgentRuntime
+    private sealed partial class RecordingGovernedAgentRuntime
         : IGovernedAgentRuntime,
           IAgentWorkspaceLayoutRuntime
     {

@@ -308,7 +308,8 @@ public sealed partial class CliAgentsView
         if (choice.Installed && _choices.Contains(choice))
         {
             var profile = choice.Agent.Profile;
-            await LaunchAsync(split, choice.Agent.Executable, profile?.Arguments, profile?.Directory, profile);
+            var arguments = choice.Agent.LaunchArguments((Connection.SelectedItem as LauncherConnectionViewModel)?.Id);
+            await LaunchAsync(split, choice.Agent.Executable, arguments, profile?.Directory, profile);
         }
     }
 

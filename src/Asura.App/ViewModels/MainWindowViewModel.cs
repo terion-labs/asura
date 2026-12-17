@@ -194,8 +194,10 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         IKubernetesPanelSessionFactory? kubernetesPanelSessionFactory = null,
         IAgentDesktopSessionHost? agentDesktopSessionHost = null,
         LocaleSettings? localeSettings = null,
-        CliAgentRegistry? cliAgentRegistry = null)
+        CliAgentRegistry? cliAgentRegistry = null,
+        ICliAgentChannel? cliAgentChannel = null)
     {
+        _cliChannel = cliAgentChannel;
         CliRegistry = cliAgentRegistry ?? new CliAgentRegistry();
         SessionClient = sessionClient ?? throw new ArgumentNullException(nameof(sessionClient));
         _workspaceDefinitionOccupancy = workspaceDefinitionOccupancy
@@ -1747,13 +1749,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             return;
         }
 
-        if (DefaultAgentPolicySettings.Policy is not { } configuredPolicy)
-        {
-            AgentChat = null;
-            return;
-        }
-
-        if (workspaceId is not { } id)
+        if (workspaceId is not { } id || CliPolicy(id) is not { } configuredPolicy)
         {
             AgentChat = null;
             return;
@@ -11374,7 +11370,11 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             sessionRole: sessionRole,
             multiplexerCoordinator: _terminalMultiplexerCoordinator,
             multiplexerSession: multiplexerSession,
-            connectionDisplayName: WorkspaceConnectionDisplayName(workspaceId, connection));
+            connectionDisplayName: WorkspaceConnectionDisplayName(workspaceId, connection),
+            cliEnvironment: _cliChannel is not null && multiplexerSession is null && sessionRole == PanelSessionRole.Primary
+                && connection.ConnectionKind == ConnectionKind.Local
+                && !WorkspaceUsesIsolation(workspaceId)
+                ? RegisterCliTerminal : null);
     }
 
     private static KeymapProfile? ResolveTerminalKeymap(
@@ -13644,6 +13644,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
 
         public ForegroundActivity Activity { get; } = new();
 
+        public ICliWorkspaceTools? Tools => _runtime as ICliWorkspaceTools;
         public AgentChatViewModel ViewModel { get; }
 
         public Task QuiesceAsync() =>

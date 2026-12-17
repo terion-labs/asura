@@ -377,6 +377,7 @@ public static class DesktopComposition
         services.AddSingleton<IAgentAttachmentService>(provider => provider.GetRequiredService<DesktopAgentAttachmentService>());
         services.AddSingleton<ICliAgentProfileStore, SqliteCliAgentProfileStore>();
         services.AddSingleton<CliAgentRegistry>();
+        services.AddSingleton<ICliAgentChannel, AgentCommandChannel>();
         services.AddSingleton<IAgentModelFavoriteStore, SqliteAgentModelFavoriteStore>();
         services.AddSingleton<IAgentAutoRouteStore, SqliteAgentAutoRouteStore>();
         services.AddSingleton<IAgentPolicyPreferenceStore,

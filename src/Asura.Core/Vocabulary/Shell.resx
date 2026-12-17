@@ -3820,4 +3820,12 @@ Automatically runs:
     <value>Don’t save secrets in arguments.</value>
     <comment>Reminder beside the arguments field in a saved profile.</comment>
   </data>
+  <data name="CliToolAccess" xml:space="preserve">
+    <value>Allow Asura Tools</value>
+    <comment>Session menu toggle for access to workspace tools.</comment>
+  </data>
+  <data name="CliToolAccessDetail" xml:space="preserve">
+    <value>Programs in this terminal and their workers can use tools in this workspace. Tool permissions still apply.</value>
+    <comment>Confirmation before granting a local terminal and delegated workers access to workspace tools.</comment>
+  </data>
 </root>

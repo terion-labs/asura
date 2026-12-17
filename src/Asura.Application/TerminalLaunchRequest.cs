@@ -117,6 +117,20 @@ public sealed record TerminalLaunchRequest
 
     public KubernetesTerminalTarget? KubernetesTarget { get; }
 
+    public TerminalLaunchRequest WithProcessEnvironment(IReadOnlyDictionary<string, string> variables)
+    {
+        ArgumentNullException.ThrowIfNull(variables);
+        var environment = new Dictionary<string, string>(Environment, StringComparer.Ordinal);
+        foreach (var pair in variables)
+        {
+            environment[pair.Key] = pair.Value;
+        }
+
+        return new TerminalLaunchRequest(WorkingDirectory, Executable, Arguments, environment,
+            RenderProfile, Keymap, ConnectionId, ConnectionMetadata, InitialCommand,
+            ShellActivityFallback, MultiplexerSession, KubernetesTarget);
+    }
+
     public TerminalLaunchRequest WithPresentationProfiles(
         TerminalRenderProfileSnapshot? renderProfile,
         TerminalKeymapSnapshot? keymap) =>

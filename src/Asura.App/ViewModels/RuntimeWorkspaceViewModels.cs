@@ -2148,6 +2148,8 @@ public sealed class TerminalRuntimePanelViewModel : RuntimePanelViewModel, IPane
     private IReadOnlyList<string> _startupCommands;
     private CancellationTokenSource? _attempt;
     private EnsureTerminalSessionRequest? _sessionRequest;
+    private readonly Func<TerminalRuntimePanelViewModel, SessionId, CancellationToken, IReadOnlyDictionary<string, string>>? _cliEnvironment;
+    internal bool HasCliChannel => _cliEnvironment is not null;
     private CancellationTokenSource? _notificationWatch;
     private CancellationTokenSource? _activityWatch;
     private SessionId? _notificationWatchSessionId;
@@ -2206,13 +2208,15 @@ public sealed class TerminalRuntimePanelViewModel : RuntimePanelViewModel, IPane
         TerminalMultiplexerCoordinator? multiplexerCoordinator = null,
         TerminalMultiplexerSession? multiplexerSession = null,
         string? connectionDisplayName = null,
-        KubernetesTerminalTarget? kubernetesTarget = null)
+        KubernetesTerminalTarget? kubernetesTarget = null,
+        Func<TerminalRuntimePanelViewModel, SessionId, CancellationToken, IReadOnlyDictionary<string, string>>? cliEnvironment = null)
         : base(
             id,
             PanelKind.Terminal,
             title,
             kubernetesTarget is null ? KindBadges.Connection(connection.ConnectionKind) : "Kubernetes")
     {
+        _cliEnvironment = cliEnvironment;
         KubernetesTarget = kubernetesTarget;
         _connectionRuntime = connectionRuntime ?? throw new ArgumentNullException(nameof(connectionRuntime));
         _connectionSecurityRuntime = connectionSecurityRuntime;
@@ -2274,6 +2278,11 @@ public sealed class TerminalRuntimePanelViewModel : RuntimePanelViewModel, IPane
 
     internal override void UpdateSessionOwner(SessionOwner owner)
     {
+        if (_owner.WorkspaceId != owner.WorkspaceId)
+        {
+            TerminalActivity.SetParticipant(null);
+        }
+
         _owner = owner;
         if (_sessionRequest is { } request)
         {
@@ -2312,11 +2321,8 @@ public sealed class TerminalRuntimePanelViewModel : RuntimePanelViewModel, IPane
         {
             if (!ReferenceEquals(_sessionRequest, value))
             {
-                if (value is null)
-                {
-                    TerminalActivity.End();
-                }
-                else
+                TerminalActivity.End();
+                if (value is not null)
                 {
                     TerminalActivity = new TerminalActivityView { IncludedApp = LaunchApp };
                     LaunchApp = null;
@@ -3364,8 +3370,15 @@ public sealed class TerminalRuntimePanelViewModel : RuntimePanelViewModel, IPane
                 TerminalShellActivityFallback.PromptShape);
         }
 
+        var sessionId = SessionId.New();
+        if (_cliEnvironment is not null && _connection.ConnectionKind == ConnectionKind.Local
+            && launch is { KubernetesTarget: null, MultiplexerSession: null })
+        {
+            launch = launch.WithProcessEnvironment(_cliEnvironment(this, sessionId, attempt.Token));
+        }
+
         return ConnectionAttemptOutcome.Succeed(new EnsureTerminalSessionRequest(
-            SessionId.New(),
+            sessionId,
             _owner,
             Title,
             launch,

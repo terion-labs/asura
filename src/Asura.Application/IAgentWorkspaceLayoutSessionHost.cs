@@ -31,6 +31,11 @@ public interface IAgentWorkspaceLayoutMutationPort
         IReadOnlyList<AgentApprovalArgument> arguments,
         CancellationToken cancellationToken) => ValueTask.FromResult<AgentPolicy?>(null);
 
+    ValueTask<AgentPolicy?> ResolveCliPolicyAsync(
+        AgentTarget target,
+        IReadOnlyList<AgentApprovalArgument> arguments,
+        CancellationToken cancellationToken) => ResolveExternalPolicyAsync(target, arguments, cancellationToken);
+
     ValueTask<AgentWorkspaceLayoutMutationResult> MutateAsync(
         AgentWorkspaceLayoutRequest request,
         long expectedWorkspaceRevision,

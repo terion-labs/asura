@@ -153,6 +153,44 @@ public sealed partial class CliAgentsView : UserControl
         }
 
         var items = new List<Control>();
+        if (row.Panel.HasCliChannel && row.Panel.HasObservedActiveSession
+            && row.Panel.SessionRequest is { Launch.MultiplexerSession: null } request)
+        {
+            var granted = row.HasToolAccess;
+            var revision = row.Session.Snapshot.PromptRevision;
+            var participant = row.Session.Participant;
+            var access = new MenuItem
+            {
+                Header = ShellText.CliToolAccess,
+                ToggleType = MenuItemToggleType.CheckBox,
+                IsChecked = granted,
+            };
+            access.Click += async (_, _) =>
+            {
+                if (!granted)
+                {
+                    var confirmation = new ConfirmationDialog(new ConfirmationDialogOptions
+                    {
+                        Heading = ShellText.CliToolAccess,
+                        Detail = ShellText.CliToolAccessDetail,
+                        ConfirmLabel = CommonText.Continue,
+                        Intent = ConfirmationIntent.Confirm,
+                    });
+                    if (TopLevel.GetTopLevel(this) is not Window window || !await confirmation.ShowAsync(window))
+                    {
+                        return;
+                    }
+                }
+
+                if (ReferenceEquals(request, row.Panel.SessionRequest) && revision == row.Session.Snapshot.PromptRevision
+                    && participant == row.Session.Participant)
+                {
+                    model.SetCliAccess(row, !granted);
+                }
+            };
+            items.Add(access);
+        }
+
         if (row.HasUnseen)
         {
             var seen = new MenuItem { Header = ShellText.CliSeen };

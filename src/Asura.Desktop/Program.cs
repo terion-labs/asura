@@ -29,6 +29,11 @@ internal static class Program
         // Before anything else, every helper branch included: text and
         // formats are fixed for the life of the process.
         DesktopLocaleStartup.Apply(args);
+        if (AgentCommandChannel.IsInvocation(args))
+        {
+            Environment.ExitCode = AgentCommandChannel.RunAsync(args, CancellationToken.None).GetAwaiter().GetResult();
+            return;
+        }
 
         if (args.Length > 0 && string.Equals(args[0], ConnectionBackendCommand.Marker, StringComparison.Ordinal))
         {

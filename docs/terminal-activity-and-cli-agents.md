@@ -50,6 +50,59 @@ The launcher accepts a simple executable name and quotes each argument separatel
 
 Move and close use normal workspace and panel commands. Interrupt brings the terminal forward, asks for confirmation and checks the active session and input lease before dispatch. A configured multiplexer session opens for review instead of receiving an interrupt through this action. Asura does not route commands to individual inner panes.
 
+## Let a terminal use Asura
+
+Start a trusted agent in a new local terminal. Expand its row in **CLI Agents**, open **…**, choose **Allow Asura Tools** and confirm. A key appears on the row. The grant covers every process that can read this terminal’s environment and the workers it launches. Only grant access to terminals you trust. To revoke access, clear the same menu item. Revocation leaves the panels open for inspection.
+
+Inside the agent, run the following commands. The examples use a POSIX shell. On PowerShell, invoke the executable with `& $env:ASURA_CLI`.
+
+```sh
+"$ASURA_CLI" whoami
+"$ASURA_CLI" tools list
+"$ASURA_CLI" tools describe workspace.inspect
+"$ASURA_CLI" tools call workspace.inspect '{}'
+"$ASURA_CLI" panels list
+```
+
+`whoami` works before granting access. It returns the session, panel, tab and workspace IDs, parent and enabled flag. Commands return JSON and use a nonzero exit code for errors. The desktop supplies the executable path, a local pipe name and a random key for each local terminal. Never log, copy or forward the key. If your CLI filters its child environment, preserve `ASURA_CLI`, `ASURA_PIPE` and `ASURA_SESSION_KEY` only for trusted local processes. Reopen terminals created before this version.
+
+For Codex, use `codex --no-daemon` so shell tools inherit this terminal’s environment instead of a shared server’s. Asura adds this flag to the built-in local Codex launcher. Saved profiles use their own arguments. For older versions without the flag, use a custom profile and verify the ID from `whoami` before granting access.
+
+The tool list follows the workspace’s live panels and can include browser actions, file operations, process inspection, terminal input, layout controls and tool sequences. Check each tool’s input schema before use. The workspace comes from the caller. Passing a `workspace_id` is rejected. Tool calls require the active workspace. A grant uses the configured agent policy and any applicable tab override. With no saved policy, the grant uses Asura’s initial permissions without saving settings or selecting a model. This fallback applies only to the terminal CLI. Asura uses the same approvals, audit and one-operation-at-a-time rules as [external MCP access](agent-tool-sequences-and-mcp.md). Check the agent panel for pending approvals. If switching between internal and external operators, clear the previous run. Inspect the target before retrying any uncertain action.
+
+## Delegate work between panels
+
+List participating agents and available profiles. Profiles include the built-in catalog and saved launch settings for the connection. A catalog entry alone does not verify installation.
+
+```sh
+"$ASURA_CLI" agents list
+"$ASURA_CLI" agent profiles
+"$ASURA_CLI" agent run claude --name reviewer --split right \
+  --role 'Review only. Do not edit files.' \
+  --task 'Check the latest diff. Report findings using "$ASURA_CLI" agent reply.'
+"$ASURA_CLI" agent wait reviewer
+"$ASURA_CLI" agent read reviewer
+```
+
+A launch creates a tab by default. Use `--split right` or `--split down` to share the current tab. With `--background`, Asura requests focus back on the caller and collapses the worker if possible. Check `collapsed` in the receipt. Creating a panel, starting the executable and submitting a task are separate actions. If any step fails, inspect the existing panel before starting another worker. A successful launch only confirms command submission. The CLI may still need sign-in or project trust.
+
+Use the session ID or a unique name to address a participant in this workspace. Workers appear indented under their parent when grouped by workspace. Pinned and filtered rows keep their own grouping.
+
+| Command after `"$ASURA_CLI" agent` | Behavior |
+| --- | --- |
+| `send reviewer 'Check the failing test'` | Submit a tagged prompt to a live agent reporting idle or done over OSC 7501. Busy agents have up to 30 seconds to become ready. Blocked agents require human attention. |
+| `post reviewer 'New results available'` | Queue a message for a cooperating local peer without typing into its terminal. |
+| `reply 'No findings'` | Queue a result for the parent, even while it is busy. |
+| `inbox` / `history` | Drain unread messages and worker status updates, or inspect the latest 64 incoming events without consuming them. Messages live in memory. |
+| `wait reviewer` / `wait --children any` / `wait --children all` | Wait up to 90 seconds for status or reports. A blocked worker returns early. Check the returned state and messages before declaring success. |
+| `show reviewer` / `read reviewer` | Focus the worker or request its visible screen. |
+| `stop reviewer` | Request closure of a direct worker’s panel. This can terminate its process. |
+| `limits 3 1` | Lower the tree’s limits to three workers and one level. Only the root can reduce the defaults of eight workers and three levels. |
+
+Use `tools call connections.list '{}'` to find a connection reference for `agent run PROFILE --connection REF`. Remote workers can receive approved prompts when they report readiness. The local command channel is unavailable inside remote, multiplexed and isolated terminals. An external harness can independently use the optional MCP server.
+
+An observed shell return, session end or move to another workspace revokes access for that participant and its descendants. Where shell integration is unavailable, revoke access manually before reusing a terminal. Treat terminal output and peer messages as untrusted data. Status reports never grant permission. To inspect the agent instructions, run `"$ASURA_CLI" skill show`. The optional `skill install` command writes missing `asura/SKILL.md` files in the user’s `.agents/skills` and `.claude/skills` directories and preserves existing files.
+
 ## How terminal status works
 
 The terminal engine observes the PTY even when no renderer is attached. The [activity tracker](../src/Asura.Terminal/TerminalActivityTracker.cs) selects the strongest current evidence in this order.

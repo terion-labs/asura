@@ -17,6 +17,17 @@ internal sealed class TerminalActivityView
     private long _lastExplicitTicks;
 
     internal TerminalActivitySnapshot Snapshot { get; private set; } = new(0, []);
+    internal CliParticipant? Participant { get; private set; }
+    internal event Action? Changed;
+
+    internal void SetParticipant(CliParticipant? participant)
+    {
+        Participant?.Revoke();
+        Participant = participant;
+        Participant?.Notify(CliParticipant.Status(Snapshot));
+        Changed?.Invoke();
+    }
+
     internal bool IsPinned { get; set; }
     internal bool IsMuted { get; set; }
     internal string? Name { get; set; }
@@ -44,6 +55,12 @@ internal sealed class TerminalActivityView
         if (next.PromptRevision != previous.PromptRevision || next.IsExited)
         {
             IncludedApp = null;
+            SetParticipant(null);
+        }
+        else
+        {
+            Participant?.Notify(CliParticipant.Status(Snapshot));
+            Changed?.Invoke();
         }
 
         if (next.IsInitial || IsMuted)
@@ -78,6 +95,7 @@ internal sealed class TerminalActivityView
 
     internal void End()
     {
+        SetParticipant(null);
         IncludedApp = null;
         _pending.Clear();
         Snapshot = Snapshot with

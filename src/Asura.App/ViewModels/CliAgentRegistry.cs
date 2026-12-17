@@ -13,6 +13,11 @@ internal sealed record CliAgentDefinition(string Name, string Executable, Symbol
     public bool IsClaude => Executable is "claude";
     public bool UsesSymbol => !IsCodex && !IsClaude;
 
+    // A shared Codex daemon can inherit a different terminal's environment.
+    // Keep the built-in local launch bound to its own PTY. Saved arguments win.
+    internal string LaunchArguments(ConnectionId? connection) =>
+        Profile?.Arguments ?? (IsCodex && connection == BuiltInConnections.Local.Id ? "--no-daemon" : string.Empty);
+
     internal bool Matches(string value) =>
         string.Equals(Executable, value, StringComparison.OrdinalIgnoreCase)
         || Aliases.Contains(value, StringComparer.OrdinalIgnoreCase);

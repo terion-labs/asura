@@ -64,8 +64,22 @@ public sealed partial class GovernedAgentRuntime
     /// Executes a remote proposal through the same live-scope checks, approvals and audit as
     /// the internal agent. A workspace has one operator at a time; Clear releases its run.
     /// </summary>
-    public async ValueTask<AgentToolResult> CallExternalToolAsync(
-        string toolName, JsonElement arguments, CancellationToken cancellationToken)
+    public ValueTask<AgentToolResult> CallExternalToolAsync(
+        string toolName, JsonElement arguments, CancellationToken cancellationToken) =>
+        CallExternalToolCoreAsync(toolName, arguments, cancellationToken, false, null);
+
+    // One external turn owns the runtime until ReleaseTurnAsync.
+    private bool _cliTurn;
+    private CliTerminalDelivery? _cliDelivery;
+
+    private ValueTask<AgentPolicy?> ResolveOperatorPolicyAsync(AgentTarget target,
+        IReadOnlyList<AgentApprovalArgument> arguments, CancellationToken token) =>
+        _cliTurn ? _workspaceLayoutPort!.ResolveCliPolicyAsync(target, arguments, token)
+            : _workspaceLayoutPort!.ResolveExternalPolicyAsync(target, arguments, token);
+
+    private async ValueTask<AgentToolResult> CallExternalToolCoreAsync(
+        string toolName, JsonElement arguments, CancellationToken cancellationToken,
+        bool cli, CliTerminalDelivery? delivery)
     {
         var id = Guid.NewGuid().ToString("N", CultureInfo.InvariantCulture);
         var proposal = new AgentToolProposal(id, 1, id, toolName, arguments);
@@ -86,6 +100,8 @@ public sealed partial class GovernedAgentRuntime
 
             cancellation = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
             _turnCancellation = cancellation;
+            _cliTurn = cli;
+            _cliDelivery = delivery;
         }
 
         try
@@ -109,12 +125,12 @@ public sealed partial class GovernedAgentRuntime
                 return CreateRejectedResult(proposal, "unknown_tool");
             }
 
-            var policy = await _workspaceLayoutPort!.ResolveExternalPolicyAsync(target, [], cancellation.Token)
+            var policy = await ResolveOperatorPolicyAsync(target, [], cancellation.Token)
                 .ConfigureAwait(false);
             if (policy is null) { return CreateRejectedResult(proposal, "agent_policy_unavailable"); }
             policy = AgentPolicyResolver.Resolve(policy);
             var request = new GovernedAgentPrompt(new AiProviderProfileId(policy.Provider),
-                "External MCP operator", target, policy);
+                "External workspace operator", target, policy);
             var resize = await InspectResizeAttachmentsAsync(context, cancellation.Token).ConfigureAwait(false);
             var browser = await InspectBrowserAttachmentsAsync(context, cancellation.Token).ConfigureAwait(false);
             var files = await InspectFileSessionsAsync(context, cancellation.Token).ConfigureAwait(false);
@@ -162,6 +178,8 @@ public sealed partial class GovernedAgentRuntime
         }
         finally
         {
+            _cliTurn = false;
+            _cliDelivery = null;
             await ReleaseTurnAsync(cancellation).ConfigureAwait(false);
         }
     }
@@ -171,7 +189,7 @@ public sealed partial class GovernedAgentRuntime
     {
         if (_externalRun)
         {
-            var policy = await _workspaceLayoutPort!.ResolveExternalPolicyAsync(
+            var policy = await ResolveOperatorPolicyAsync(
                 proposal.Target, proposal.Presentation.Arguments, cancellationToken).ConfigureAwait(false);
             if (policy is null)
             {

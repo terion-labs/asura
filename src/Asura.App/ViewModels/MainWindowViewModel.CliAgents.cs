@@ -21,7 +21,8 @@ public sealed partial class MainWindowViewModel
     internal CliAgentRegistry CliRegistry { get; }
 
     private string? IdentifyAgent(TerminalRuntimePanelViewModel panel) =>
-        CliAgentRow.Identify(panel.TerminalActivity, CliRegistry, panel.ConnectionId);
+        CliAgentRow.Identify(panel.TerminalActivity, CliRegistry, panel.ConnectionId)
+        ?? (panel.TerminalActivity.Participant is { Lifetime.IsCancellationRequested: false } peer ? peer.Name : null);
 
     public ObservableCollection<CliAgentRow> CliAgents { get; } = [];
 
@@ -184,6 +185,38 @@ public sealed partial class MainWindowViewModel
             .ThenBy(pair => CliByPriority ? pair.Row.Priority : 0)
             .ThenBy(pair => CliByPriority && pair.Row.Blocked ? pair.Row.WaitingSince : default)
             .ToArray();
+
+        if (!CliByPriority && ordered.Any(pair => pair.Row.IsWorker))
+        {
+            var visible = ordered.Where(pair => pair.Row.Session.Participant is not null)
+                .ToDictionary(pair => pair.Row.Session.Participant!, pair => pair.Row);
+            var children = ordered.Where(pair => pair.Row.IsWorker
+                && visible.TryGetValue(pair.Row.Session.Participant!.Parent!, out var parent)
+                && parent.Pinned == pair.Row.Pinned).ToLookup(pair => pair.Row.Session.Participant!.Parent!);
+            var grouped = new List<(CliAgentRow Row, string Workspace)>();
+            foreach (var pair in ordered)
+            {
+                if (!pair.Row.IsWorker || !visible.TryGetValue(pair.Row.Session.Participant!.Parent!, out var parent)
+                    || parent.Pinned != pair.Row.Pinned)
+                {
+                    Append(pair);
+                }
+            }
+
+            ordered = [.. grouped];
+
+            void Append((CliAgentRow Row, string Workspace) pair)
+            {
+                grouped.Add(pair);
+                if (pair.Row.Session.Participant is { } participant)
+                {
+                    foreach (var child in children[participant])
+                    {
+                        Append(child);
+                    }
+                }
+            }
+        }
 
         // Diff by session to preserve the focused control, expanded details
         // and edit caret when progress updates arrive.

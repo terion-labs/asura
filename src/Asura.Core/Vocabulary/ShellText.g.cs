@@ -250,6 +250,12 @@ public static partial class ShellText
     /// <summary>Mark as Seen</summary>
     public static string CliSeen => Catalog.Get(nameof(CliSeen));
 
+    /// <summary>Allow Asura Tools</summary>
+    public static string CliToolAccess => Catalog.Get(nameof(CliToolAccess));
+
+    /// <summary>Programs in this terminal and their workers can use tools in this workspace. Tool permissions still apply.</summary>
+    public static string CliToolAccessDetail => Catalog.Get(nameof(CliToolAccessDetail));
+
     /// <summary>Status unavailable</summary>
     public static string CliUnavailable => Catalog.Get(nameof(CliUnavailable));
 

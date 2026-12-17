@@ -21,6 +21,9 @@
     <Style Selector="Grid.LaunchChoice Button:disabled">
       <Setter Property="Opacity" Value="0.65" />
     </Style>
+    <Style Selector="Border.AgentRow.worker">
+      <Setter Property="Margin" Value="{controls:Inset Left=Md}" />
+    </Style>
     <Style Selector="Border.AgentRow:pointerover">
       <Setter Property="Background" Value="{DynamicResource ShellSurfaceHoverBrush}" />
     </Style>
@@ -233,7 +236,7 @@
                   <TextBlock Classes="Muted" FontWeight="SemiBold" FontSize="{DynamicResource ShellFontSize12}"
                       Margin="{controls:Inset Horizontal=Sm, Vertical=Sm}" Text="{Binding Group}" TextWrapping="Wrap"
                       IsVisible="{Binding Group, Converter={x:Static StringConverters.IsNotNullOrEmpty}}" />
-                  <Border Classes="AgentRow" Classes.current="{Binding IsCurrent}" Classes.expanded="{Binding Expanded}"
+                  <Border Classes="AgentRow" Classes.worker="{Binding IsWorker}" Classes.current="{Binding IsCurrent}" Classes.expanded="{Binding Expanded}"
                       BorderThickness="1" CornerRadius="{DynamicResource ShellControlCornerRadius}">
                     <StackPanel>
                       <Grid ColumnDefinitions="*,Auto" Margin="{controls:Inset Right=Xs}">
@@ -257,10 +260,13 @@
                               </Panel>
                             </Border>
                             <Grid Grid.Column="1" RowDefinitions="Auto,Auto" RowSpacing="{DynamicResource ShellSpaceXs}">
-                              <Grid ColumnDefinitions="*,Auto,Auto" ColumnSpacing="{DynamicResource ShellSpaceXs}">
+                              <Grid ColumnDefinitions="*,Auto,Auto,Auto" ColumnSpacing="{DynamicResource ShellSpaceXs}">
                                 <TextBlock Text="{Binding Label}" FontWeight="SemiBold" TextTrimming="CharacterEllipsis" />
                                 <icons:SymbolIcon Grid.Column="1" Symbol="Pin" IsVisible="{Binding Pinned}" FontSize="{DynamicResource ShellIconSizeSm}" />
                                 <icons:SymbolIcon Grid.Column="2" Symbol="AlertOff" IsVisible="{Binding Muted}" FontSize="{DynamicResource ShellIconSizeSm}" />
+                                <icons:SymbolIcon Grid.Column="3" Symbol="Key" IsVisible="{Binding HasToolAccess}"
+                                    ToolTip.Tip="{x:Static v:ShellText.CliToolAccess}" Foreground="{DynamicResource ShellInfoBrush}"
+                                    FontSize="{DynamicResource ShellIconSizeSm}" />
                               </Grid>
                               <Grid Grid.Row="1" ColumnDefinitions="Auto,*,Auto">
                                 <controls:ActivityIndicator Activity="{Binding Activity}" IsVisible="{Binding Activity.HasMark}"
