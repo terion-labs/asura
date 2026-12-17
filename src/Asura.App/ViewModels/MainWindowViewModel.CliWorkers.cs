@@ -56,6 +56,13 @@ public sealed partial class MainWindowViewModel
         }
     }
 
+    // A newly attached PTY can be stable and still blank. Prompt metadata
+    // also supports shells configured with a deliberately empty prompt.
+    private static bool HasShellOutput(JsonNode? screen) =>
+        !string.IsNullOrWhiteSpace(screen?["text"]?.GetValue<string>())
+        || (screen?["shell_integration_events"] is JsonArray events
+            && events.Any(item => item?["kind"]?.GetValue<string>() is "prompt_started" or "command_input_started"));
+
     private async Task<CliResponse> StartWorkerAsync(RuntimeWorkspaceViewModel workspace,
         TerminalRuntimePanelViewModel caller, CliParticipant peer, ICliWorkspaceTools tools,
         string[] args, CancellationToken token)
@@ -147,19 +154,33 @@ public sealed partial class MainWindowViewModel
             // The PTY may be attached before the shell has finished startup.
             // Let its first output settle before binding a one-use approval.
             var wait = TargetPanel(worker);
-            wait["stable_for_ms"] = 600;
+            wait["stable_for_ms"] = 1500;
             wait["timeout_ms"] = 10000;
-            var ready = await InvokeCliToolAsync(tools, BuiltInAgentTools.TerminalWait, wait, token);
-            if (!ready.Success)
+            for (var attempt = 0; ; attempt++)
             {
-                return ready;
-            }
+                var ready = await InvokeCliToolAsync(tools, BuiltInAgentTools.TerminalWait, wait, token);
+                if (!ready.Success)
+                {
+                    return ready;
+                }
 
-            if (JsonNode.Parse(ready.Json)?["wait_outcome"]?.GetValue<string>() is not "stable"
-                || worker.SessionRequest != request || activity.Snapshot.PromptRevision != promptRevision
-                || activity.Participant is not null || !IsParticipant(caller, peer) || RuntimeWorkspace != workspace)
-            {
-                return CliResponse.Error("panel_not_ready");
+                var screen = JsonNode.Parse(ready.Json);
+                if (screen?["wait_outcome"]?.GetValue<string>() is not "stable"
+                    || worker.SessionRequest != request || activity.Snapshot.PromptRevision != promptRevision
+                    || activity.Participant is not null || !IsParticipant(caller, peer) || RuntimeWorkspace != workspace)
+                {
+                    return CliResponse.Error("panel_not_ready");
+                }
+
+                if (HasShellOutput(screen))
+                {
+                    break;
+                }
+
+                if (attempt >= 3)
+                {
+                    return CliResponse.Error("panel_not_ready");
+                }
             }
 
             var launched = await SubmitToTerminalAsync(tools, worker, command, shell: true, token);

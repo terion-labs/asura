@@ -69,6 +69,7 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
         Assert.Equal(AgentPolicy.Default, await port.ResolveCliPolicyAsync(scope, [], token));
         Assert.Null(defaults.Policy);
         var texts = new List<string>();
+        var waits = 0;
         runtime.Invoke = async (name, arguments, cancellationToken) =>
         {
             if (string.Equals(name, BuiltInAgentTools.TabCreate, StringComparison.Ordinal))
@@ -83,7 +84,11 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
             if (string.Equals(name, BuiltInAgentTools.TerminalWait, StringComparison.Ordinal))
             {
                 Assert.Equal(model.ActivePanel!.Id.Value, arguments.GetProperty("panel_id").GetString());
-                return new(true, """{"wait_outcome":"stable"}""");
+                waits++;
+                Assert.Empty(texts);
+                return new(true, waits == 1
+                    ? """{"wait_outcome":"stable","text":"   "}"""
+                    : """{"wait_outcome":"stable","text":"$ "}""");
             }
 
             Assert.Equal(BuiltInAgentTools.TerminalSubmitText, name);
@@ -96,6 +101,7 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
         Assert.False((await call(["agent", "limits", "2", "1"], token)).Success);
         var receipt = await call(["agent", "run", "claude", "--name", "review"], token);
         Assert.True(receipt.Success, receipt.Json);
+        Assert.Equal(2, waits);
         var child = Assert.IsType<TerminalRuntimePanelViewModel>(model.ActivePanel);
         Assert.NotSame(panel, child);
         Assert.Equal(CliResponse.Error("worker_limit"), await call(["agent", "run", "codex"], token));
