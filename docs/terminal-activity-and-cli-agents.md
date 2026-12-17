@@ -80,7 +80,13 @@ The server communicates over standard input and output and routes each request t
 
 ### Set up agents you start by hand
 
-Run these commands once in a local Asura terminal. Setup checks your executable search path and agent configuration directories. The preview lists the exact files it would change. Run setup again after installing another agent.
+In a new local Asura terminal with shell integration enabled, type `codex` as usual. Zsh, Fish and supported Bash versions automatically start interactive Codex sessions with `--no-daemon` and the current terminal’s `asura_terminal` MCP tools. Each session keeps its own panel identity, including when several tabs run Codex at once. No skill setup or hook approval is required for this connection.
+
+This applies only to the integrated shell. Existing aliases and functions take precedence. Use `command codex` to bypass the integration for one launch. Remote sessions, commands such as `codex exec`, and launches that explicitly configure `mcp_servers.asura_terminal` keep their original arguments. For shells without automatic integration, including the system `/bin/bash` on macOS, use the explicit MCP command below.
+
+### Optional skills and startup hooks
+
+To give agents instructions about using Asura, run these commands once in a local Asura terminal. Setup checks your executable search path and agent configuration directories. The preview lists the exact files it would change. Run setup again after installing another agent.
 
 ```sh
 "$ASURA_CLI" skill setup --dry-run
