@@ -1,6 +1,6 @@
 # Managed dependency adapters
 
-SharpCompress 0.50.3 and SSH.NET 2026.0.0 are restored from NuGet, with versions
+SharpCompress 0.50.12 and SSH.NET 2026.0.1 are restored from NuGet, with versions
 in `Directory.Packages.props` and package hashes in the dependency lock files.
 Their upstream source is not part of the application source tree. SqlClient
 and CEF retain their existing source-build boundaries.

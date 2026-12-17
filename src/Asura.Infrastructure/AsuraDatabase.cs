@@ -16,9 +16,9 @@ public sealed class AsuraDatabase : IAsyncDisposable
     /// <summary>
     /// The engine version this build bundles, asserted so a stray system
     /// library can never be swapped in underneath. The bundled SQLite3
-    /// Multiple Ciphers build currently tracks SQLite 3.53.4.
+    /// Multiple Ciphers build currently tracks SQLite 3.54.1.
     /// </summary>
-    private static readonly Version MinimumSqliteVersion = new(3, 53, 4);
+    private static readonly Version MinimumSqliteVersion = new(3, 54, 1);
     private readonly SemaphoreSlim _initializationGate = new(1, 1);
     private readonly IReadOnlyList<SqliteMigration> _migrations;
     private readonly SqliteStorageOptions _options;
