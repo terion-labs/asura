@@ -485,8 +485,18 @@ internal sealed partial class GhosttyVtTerminalSession : ITerminalPanelSession, 
         }
     }
 
-    public IAsyncEnumerable<TerminalActivitySnapshot> WatchActivityAsync(CancellationToken cancellationToken) =>
-        _activity.WatchAsync(cancellationToken);
+    public async IAsyncEnumerable<TerminalActivitySnapshot> WatchActivityAsync(
+        [EnumeratorCancellation] CancellationToken cancellationToken)
+    {
+        await foreach (var snapshot in _activity.WatchAsync(cancellationToken).ConfigureAwait(false))
+        {
+            // Sample outside the renderer lock, only for live program reports.
+            yield return !snapshot.IsExited && snapshot.Records.Any(static item =>
+                item.IsLive && item.Source == TerminalActivitySource.Program)
+                ? snapshot with { ForegroundProgram = _pty.ForegroundProgram() }
+                : snapshot;
+        }
+    }
 
     private void CaptureProgramStatusUnsafe(TerminalProgramReport report) => _activity.Program(report);
 

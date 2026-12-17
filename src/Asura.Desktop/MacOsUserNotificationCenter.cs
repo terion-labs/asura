@@ -29,7 +29,7 @@ internal sealed partial class MacOsUserNotificationCenter : IDisposable
         // Loading UserNotifications in an unbundled command-line host can
         // destabilize the process even if currentNotificationCenter is never
         // requested. Reject unsupported hosts before loading the framework.
-        RunWithAutoreleasePool(RequireApplicationBundle);
+        BundleIdentifier = RunWithAutoreleasePool(RequireApplicationBundle);
         EnsureFrameworkLoaded();
         RunWithAutoreleasePool(() =>
         {
@@ -48,6 +48,8 @@ internal sealed partial class MacOsUserNotificationCenter : IDisposable
             SendVoid(_center, Selector("setDelegate:"), _delegate);
         });
     }
+
+    internal string BundleIdentifier { get; }
 
     public event EventHandler<NativeNotificationActivatedEventArgs>? Activated;
 

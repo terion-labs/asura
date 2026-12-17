@@ -125,7 +125,7 @@ public sealed partial class MainWindowViewModel
     {
         if (ActivePanel is TerminalRuntimePanelViewModel { HasObservedActiveSession: true } panel)
         {
-            panel.TerminalActivity.IncludedApp = ShellText.MainTerminalTitle;
+            panel.TerminalActivity.EnableIncludedAgent(ShellText.MainTerminalTitle);
             RefreshCliAgents();
         }
     }

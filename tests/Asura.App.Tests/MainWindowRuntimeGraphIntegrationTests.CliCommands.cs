@@ -31,7 +31,7 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
     }
 
     [Fact]
-    public async Task CliCommandsRequireGrantAndRouteWorkerMessagesUntilPromptReturns()
+    public async Task CliCommandsRequireLocalAgentEvidenceAndRouteWorkerMessagesUntilPromptReturns()
     {
         var (host, recorder) = CreateSessionClient();
         recorder.AcceptTerminalSessions = true;
@@ -53,15 +53,16 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
         Assert.True((await call(["whoami"], token)).Success);
         var idle = new TerminalActivityRecord("", TerminalActivityState.Idle,
             TerminalActivitySource.Program, 1, DateTimeOffset.UtcNow, App: "codex");
-        panel.TerminalActivity.Apply(new(1, [idle]));
+        panel.TerminalActivity.Apply(new(1, [idle], ForegroundProgram: "cat"));
+        Assert.Equal(CliResponse.Error("access_disabled"), await call(["tools", "list"], token));
+        panel.TerminalActivity.Apply(new(2, [idle], ForegroundProgram: "codex"));
+        Assert.Contains("\"enabled\":true", (await call(["whoami"], token)).Json, StringComparison.Ordinal);
+        Assert.Empty(factory.CreatedRuntimes);
+        Assert.True((await call(["tools", "list"], token)).Success);
         model.ShowCliAgents = true;
         model.RefreshCliAgents();
         var row = Assert.Single(model.CliAgents);
-        Assert.Equal(CliResponse.Error("access_disabled"), await call(["tools", "list"], token));
-        Assert.Empty(factory.CreatedRuntimes);
-        model.SetCliAccess(row, true);
         Assert.True(row.HasToolAccess);
-        Assert.True((await call(["tools", "list"], token)).Success);
         var runtime = Assert.Single(factory.CreatedRuntimes);
         var port = runtime.LayoutPort!;
         var scope = new AgentTarget.Workspace(port.WindowId, port.WorkspaceId);
@@ -106,7 +107,7 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
         Assert.NotSame(panel, child);
         Assert.Equal(CliResponse.Error("worker_limit"), await call(["agent", "run", "codex"], token));
         Assert.True(model.CliAgents[1].IsWorker);
-        child.TerminalActivity.Apply(new(1, [idle with { App = "claude-code" }]));
+        child.TerminalActivity.Apply(new(1, [idle with { App = "claude-code" }], ForegroundProgram: "claude"));
         Assert.True((await call(["agent", "send", "review", "Review changes"], token)).Success);
         Assert.Contains("pending", (await call(["agents", "list"], token)).Json, StringComparison.Ordinal);
         Assert.Equal(2, texts.Count);
@@ -124,9 +125,43 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
         Assert.Equal("[]", (await call(["agent", "inbox"], token)).Json);
         Assert.Contains("Looks good", (await call(["agent", "history"], token)).Json, StringComparison.Ordinal);
         panel.TerminalActivity.Apply(new(3, [], PromptRevision: 3));
+        child.TerminalActivity.Apply(new(3, [], PromptRevision: 3));
+        child.TerminalActivity.Apply(new(4, [idle], PromptRevision: 3, ForegroundProgram: "codex"));
         Assert.Null(await port.ResolveCliPolicyAsync(scope, [], token));
         Assert.Equal(CliResponse.Error("access_disabled"), await reply(["tools", "list"], token));
         Assert.Equal(CliResponse.Error("access_disabled"), await call(["tools", "list"], token));
+    }
+
+    [Fact]
+    public async Task IncludedLocalTerminalCanOptOutUntilExplicitlyEnabledAgain()
+    {
+        var (host, recorder) = CreateSessionClient();
+        recorder.AcceptTerminalSessions = true;
+        var channel = new RecordingChannel();
+        using var model = CreateViewModel(host, CreateCatalogSnapshot(), cliAgentChannel: channel);
+        Assert.True(await model.OpenWorkspaceAsync(WorkspaceId));
+        var panel = Assert.IsType<TerminalRuntimePanelViewModel>(model.ActivePanel);
+        await panel.Initialization;
+        await WaitForAsync(() => panel.HasObservedActiveSession);
+        var call = channel.Calls[0];
+        var token = CancellationToken.None;
+        Assert.Equal(CliResponse.Error("access_disabled"), await call(["agents", "list"], token));
+        model.ShowCliAgents = true;
+        model.IncludeCurrentTerminal();
+        var row = Assert.Single(model.CliAgents);
+        Assert.True(row.HasToolAccess);
+        Assert.True((await call(["agents", "list"], token)).Success);
+        model.SetCliAccess(row, false);
+        panel.TerminalActivity.Apply(new(1, [], PromptRevision: 1));
+        var idle = new TerminalActivityRecord("", TerminalActivityState.Idle,
+            TerminalActivitySource.Program, 2, DateTimeOffset.UtcNow, App: "codex");
+        panel.TerminalActivity.Apply(new(2, [idle], PromptRevision: 1, ForegroundProgram: "codex"));
+        model.RefreshCliAgents();
+        Assert.False(row.HasToolAccess);
+        Assert.Equal(CliResponse.Error("access_disabled"), await call(["agents", "list"], token));
+        model.SetCliAccess(row, true);
+        Assert.True(row.HasToolAccess);
+        Assert.True((await call(["agents", "list"], token)).Success);
     }
 
     [Fact]

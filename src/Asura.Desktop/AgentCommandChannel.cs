@@ -214,7 +214,8 @@ public sealed class AgentCommandChannel : ICliAgentChannel, IDisposable
         description: Delegate work in Asura terminals and use the current workspace's approved tools.
         ---
         Use "$ASURA_CLI" as the executable inside an Asura terminal. Never print the session key.
-        Run whoami first. Access must be enabled by the human in the CLI Agents session menu.
+        Run whoami first. Local agents have access by default. If enabled is false, ask the human
+        to check Allow Asura Tools in the CLI Agents session menu.
         agents list | panels list | agent profiles
         agent run PROFILE [--name NAME] [--role TEXT] [--task TEXT] [--split right|down | --background] [--connection REF]
         agent send TARGET TEXT | agent reply TEXT | agent inbox | agent wait TARGET | agent wait --children any|all

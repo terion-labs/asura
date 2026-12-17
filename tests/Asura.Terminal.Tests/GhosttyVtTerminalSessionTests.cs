@@ -652,6 +652,7 @@ public sealed class GhosttyVtTerminalSessionTests
     public async Task Unsolicited_status_survives_screen_changes_and_disables_legacy_progress_until_reset()
     {
         var harness = await CreateAsync();
+        harness.Pty.Foreground = "cat";
         await using var session = harness.Session;
         using var lifetime = new CancellationTokenSource(TimeSpan.FromSeconds(10));
         await using var activity = session.WatchActivityAsync(lifetime.Token).GetAsyncEnumerator(lifetime.Token);
@@ -674,6 +675,7 @@ public sealed class GhosttyVtTerminalSessionTests
         Assert.Equal(TerminalActivityState.Blocked, blocked.State);
         Assert.Equal("task", blocked.Id);
         Assert.Equal("codex", blocked.App);
+        Assert.Equal("cat", activity.Current.ForegroundProgram);
         Assert.Equal("permission", blocked.Kind);
         Assert.Equal(message, blocked.Message);
         Assert.True(await activity.MoveNextAsync());

@@ -2280,6 +2280,7 @@ public sealed class TerminalRuntimePanelViewModel : RuntimePanelViewModel, IPane
     {
         if (_owner.WorkspaceId != owner.WorkspaceId)
         {
+            TerminalActivity.StopAutomaticAccess();
             TerminalActivity.SetParticipant(null);
         }
 
@@ -2308,7 +2309,7 @@ public sealed class TerminalRuntimePanelViewModel : RuntimePanelViewModel, IPane
         }
         else
         {
-            TerminalActivity.IncludedApp = app;
+            TerminalActivity.EnableIncludedAgent(app);
         }
     }
 
@@ -2325,6 +2326,11 @@ public sealed class TerminalRuntimePanelViewModel : RuntimePanelViewModel, IPane
                 if (value is not null)
                 {
                     TerminalActivity = new TerminalActivityView { IncludedApp = LaunchApp };
+                    if (HasCliChannel && value.Launch is { KubernetesTarget: null, MultiplexerSession: null })
+                    {
+                        TerminalActivity.RegisterLocalCli(value.Owner.WorkspaceId, value.SessionId);
+                    }
+
                     LaunchApp = null;
                     LiveActivity = default;
                 }

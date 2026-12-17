@@ -15,10 +15,33 @@ internal sealed class TerminalActivityView
     private long _seenThrough;
     private DateTimeOffset _lastSystemAlert;
     private long _lastExplicitTicks;
+    private (WorkspaceInstanceId Workspace, SessionId Session)? _automaticAccess;
 
     internal TerminalActivitySnapshot Snapshot { get; private set; } = new(0, []);
     internal CliParticipant? Participant { get; private set; }
     internal event Action? Changed;
+
+    internal void RegisterLocalCli(WorkspaceInstanceId workspace, SessionId session)
+    {
+        _automaticAccess = (workspace, session);
+        if (IncludedApp is { } app)
+        {
+            EnableIncludedAgent(app);
+        }
+    }
+
+    internal void EnableIncludedAgent(string app)
+    {
+        IncludedApp = app;
+        if (_automaticAccess is { } local && Participant is null && !Snapshot.IsExited)
+        {
+            SetParticipant(new CliParticipant(local.Workspace, local.Session, CliAgentRow.KnownProvider(app) ?? app));
+        }
+    }
+
+    // A worker must never turn into an independent root on a status update,
+    // even if its parent is revoked during launch. Opt-outs last for this PTY.
+    internal void StopAutomaticAccess() => _automaticAccess = null;
 
     internal void SetParticipant(CliParticipant? participant)
     {
@@ -56,6 +79,14 @@ internal sealed class TerminalActivityView
         {
             IncludedApp = null;
             SetParticipant(null);
+        }
+        else if (_automaticAccess is { } local && Participant is null
+            && CliAgentRegistry.FindBuiltIn(next.ForegroundProgram) is { } agent
+            && next.Records.Any(item => item is { IsLive: true, Source: TerminalActivitySource.Program, App: { } app }
+                && agent.Matches(app)))
+        {
+            // A shell-launched agent needs independent foreground evidence.
+            SetParticipant(new CliParticipant(local.Workspace, local.Session, agent.Name));
         }
         else
         {
@@ -95,6 +126,7 @@ internal sealed class TerminalActivityView
 
     internal void End()
     {
+        StopAutomaticAccess();
         SetParticipant(null);
         IncludedApp = null;
         _pending.Clear();

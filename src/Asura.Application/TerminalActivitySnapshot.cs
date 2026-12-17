@@ -45,13 +45,16 @@ public sealed record TerminalActivityRecord(
 /// Complete, session-local projection. The first snapshot and any resync
 /// replace the consumer's baseline without replaying attention notifications.
 /// PromptRevision advances when a command returns to a shell prompt.
+/// ForegroundProgram is the executable name observed by the PTY host, never
+/// an app name supplied by a terminal escape sequence.
 /// </summary>
 public sealed record TerminalActivitySnapshot(
     long Revision,
     IReadOnlyList<TerminalActivityRecord> Records,
     bool IsInitial = false,
     bool IsExited = false,
-    long PromptRevision = 0);
+    long PromptRevision = 0,
+    string? ForegroundProgram = null);
 
 public sealed record WatchTerminalActivityRequest(SessionId SessionId, SessionOwner Owner);
 

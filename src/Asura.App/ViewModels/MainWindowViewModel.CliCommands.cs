@@ -27,19 +27,19 @@ public sealed partial class MainWindowViewModel
         if (IsCurrentAgent(row) && row.Panel.HasCliChannel && row.Panel.SessionRequest is { } request
             && row.Panel.HasObservedActiveSession && !row.Session.Snapshot.IsExited)
         {
+            if (!enabled)
+            {
+                row.Session.StopAutomaticAccess();
+            }
+
             row.Session.SetParticipant(enabled
                 ? new CliParticipant(request.Owner.WorkspaceId, request.SessionId, row.Label)
                 : null);
-            if (enabled && AgentChat is null && RuntimeWorkspace?.Id == request.Owner.WorkspaceId)
-            {
-                ActivateWorkspaceAgentChat(request.Owner.WorkspaceId);
-            }
-
             RefreshCliAgents();
         }
     }
 
-    // An explicit local grant can use the initial capability defaults without
+    // A local CLI participant can use the initial capability defaults without
     // a model profile. Never persist a provider or override a configured policy.
     private AgentPolicy? CliPolicy(WorkspaceInstanceId workspaceId) =>
         DefaultAgentPolicySettings.Policy
@@ -176,6 +176,11 @@ public sealed partial class MainWindowViewModel
         if (args is ["agent", "wait", ..])
         {
             return await WaitForAgentsAsync(workspace, panel, peer, args, token);
+        }
+
+        if (workspace == RuntimeWorkspace && !HasOverlay && AgentChat is null)
+        {
+            ActivateWorkspaceAgentChat(workspace.Id);
         }
 
         if (workspace != RuntimeWorkspace || HasOverlay || !_workspaceAgentChats.TryGetValue(workspace.Id, out var chat)

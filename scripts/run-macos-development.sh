@@ -245,6 +245,15 @@ fi
 /usr/bin/plutil -replace CFBundleIdentifier -string sh.asura.development "${contents}/Info.plist"
 /usr/bin/plutil -replace CFBundleName -string "Asura Development" "${contents}/Info.plist"
 /usr/bin/plutil -replace CFBundleDisplayName -string "Asura Development" "${contents}/Info.plist"
+# UserNotifications checks the executable's signing identifier against the
+# requesting bundle. Sign only the staged apphost, outside the bundle so
+# codesign won't try to sign the framework-dependent managed assemblies.
+bundle_id="$(/usr/bin/plutil -extract CFBundleIdentifier raw "${contents}/Info.plist")"
+apphost="${candidate_parent}/Asura"
+mv "${macos_directory}/Asura" "${apphost}"
+/usr/bin/codesign --force --sign - --identifier "${bundle_id}" "${apphost}"
+/usr/bin/codesign --verify --strict -R="identifier \"${bundle_id}\"" "${apphost}"
+mv "${apphost}" "${macos_directory}/Asura"
 /usr/bin/ditto --noqtn "${app_icon}" "${resources_directory}/Asura.icns"
 
 /usr/bin/ditto --clone --noqtn \

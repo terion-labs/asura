@@ -52,7 +52,9 @@ Move and close use normal workspace and panel commands. Interrupt brings the ter
 
 ## Let a terminal use Asura
 
-Start a trusted agent in a new local terminal. Expand its row in **CLI Agents**, open **…**, choose **Allow Asura Tools** and confirm. A key appears on the row. The grant covers every process that can read this terminal’s environment and the workers it launches. Only grant access to terminals you trust. To revoke access, clear the same menu item. Revocation leaves the panels open for inspection.
+Local agents started from **New CLI agent** can use Asura tools by default. On macOS and Linux, Asura also enables access for a built-in agent started directly in a shell when its live status matches the foreground executable reported by the operating system. A status message alone cannot enable access. For wrappers and other unrecognized programs, choose **Include current terminal** for a trusted terminal, or **Allow Asura Tools** if it already appears in the list.
+
+A key on the row indicates access. Every process that can read this terminal’s environment shares that access. To turn it off for the rest of the terminal session, expand the row, open **…** and clear **Allow Asura Tools**. This also revokes access for its workers and leaves the panels open. Choose the same item and confirm to re-enable access.
 
 Inside the agent, run the following commands. The examples use a POSIX shell. On PowerShell, invoke the executable with `& $env:ASURA_CLI`.
 
@@ -64,11 +66,11 @@ Inside the agent, run the following commands. The examples use a POSIX shell. On
 "$ASURA_CLI" panels list
 ```
 
-`whoami` works before granting access. It returns the session, panel, tab and workspace IDs, parent and enabled flag. Commands return JSON and use a nonzero exit code for errors. The desktop supplies the executable path, a local pipe name and a random key for each local terminal. Never log, copy or forward the key. If your CLI filters its child environment, preserve `ASURA_CLI`, `ASURA_PIPE` and `ASURA_SESSION_KEY` only for trusted local processes. Reopen terminals created before this version.
+`whoami` works even when access is disabled. It returns the session, panel, tab and workspace IDs, parent and enabled flag. Commands return JSON and use a nonzero exit code for errors. The desktop supplies the executable path, a local pipe name and a random key for each local terminal. Never log, copy or forward the key. If your CLI filters its child environment, preserve `ASURA_CLI`, `ASURA_PIPE` and `ASURA_SESSION_KEY` only for trusted local processes. Reopen terminals created before this version.
 
-For Codex, use `codex --no-daemon` so shell tools inherit this terminal’s environment instead of a shared server’s. Asura adds this flag to the built-in local Codex launcher. Saved profiles use their own arguments. For older versions without the flag, use a custom profile and verify the ID from `whoami` before granting access.
+For Codex, use `codex --no-daemon` so shell tools inherit this terminal’s environment instead of a shared server’s. Asura adds this flag to the built-in local Codex launcher. Saved profiles use their own arguments. For older versions without the flag, use a custom profile and verify the ID from `whoami` before using tools.
 
-The tool list follows the workspace’s live panels and can include browser actions, file operations, process inspection, terminal input, layout controls and tool sequences. Check each tool’s input schema before use. The workspace comes from the caller. Passing a `workspace_id` is rejected. Tool calls require the active workspace. A grant uses the configured agent policy and any applicable tab override. With no saved policy, the grant uses Asura’s initial permissions without saving settings or selecting a model. This fallback applies only to the terminal CLI. Asura uses the same approvals, audit and one-operation-at-a-time rules as [external MCP access](agent-tool-sequences-and-mcp.md). Check the agent panel for pending approvals. If switching between internal and external operators, clear the previous run. Inspect the target before retrying any uncertain action.
+The tool list follows the workspace’s live panels and can include browser actions, file operations, process inspection, terminal input, layout controls and tool sequences. Check each tool’s input schema before use. The workspace comes from the caller. Passing a `workspace_id` is rejected. Tool calls require the active workspace. Each call uses the configured agent policy and any applicable tab override. With no saved policy, the CLI uses Asura’s initial permissions without saving settings or selecting a model. This fallback applies only to the terminal CLI. Asura uses the same approvals, audit and one-operation-at-a-time rules as [external MCP access](agent-tool-sequences-and-mcp.md). Check the agent panel for pending approvals. If switching between internal and external operators, clear the previous run. Inspect the target before retrying any uncertain action.
 
 ## Delegate work between panels
 
@@ -101,7 +103,7 @@ Use the session ID or a unique name to address a participant in this workspace. 
 
 Use `tools call connections.list '{}'` to find a connection reference for `agent run PROFILE --connection REF`. Remote workers can receive approved prompts when they report readiness. The local command channel is unavailable inside remote, multiplexed and isolated terminals. An external harness can independently use the optional MCP server.
 
-An observed shell return, session end or move to another workspace revokes access for that participant and its descendants. Where shell integration is unavailable, revoke access manually before reusing a terminal. Treat terminal output and peer messages as untrusted data. Status reports never grant permission. To inspect the agent instructions, run `"$ASURA_CLI" skill show`. The optional `skill install` command writes missing `asura/SKILL.md` files in the user’s `.agents/skills` and `.claude/skills` directories and preserves existing files.
+An observed shell return, session end or move to another workspace revokes access for that participant and its descendants. A new recognized agent started in the same shell can participate again unless you turned access off. Workers and terminals moved between workspaces require explicit re-enabling. Where shell integration is unavailable, revoke access manually before reusing a terminal. Treat terminal output and peer messages as untrusted data. Status reports never grant permission. To inspect the agent instructions, run `"$ASURA_CLI" skill show`. The optional `skill install` command writes missing `asura/SKILL.md` files in the user’s `.agents/skills` and `.claude/skills` directories and preserves existing files.
 
 ## How terminal status works
 

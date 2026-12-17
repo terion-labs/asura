@@ -7,6 +7,31 @@ namespace Asura.Terminal.Tests;
 public sealed class PortaPtyConnectionTests
 {
     [Fact]
+    public void Only_the_linked_Claude_version_is_identified_by_its_command()
+    {
+        if (OperatingSystem.IsWindows())
+        {
+            return;
+        }
+
+        var root = Directory.CreateTempSubdirectory();
+        try
+        {
+            var versions = root.CreateSubdirectory("share/claude/versions");
+            var binary = Path.Combine(versions.FullName, "2.1.337");
+            File.WriteAllText(binary, string.Empty);
+            Assert.Equal("2.1.337", TerminalForegroundProgram.ExecutableName(binary));
+            File.CreateSymbolicLink(Path.Combine(root.CreateSubdirectory("bin").FullName, "claude"), binary);
+            Assert.Equal("claude", TerminalForegroundProgram.ExecutableName(binary));
+            Assert.Equal("2.1.336", TerminalForegroundProgram.ExecutableName(Path.Combine(versions.FullName, "2.1.336")));
+        }
+        finally
+        {
+            root.Delete(recursive: true);
+        }
+    }
+
+    [Fact]
     public async Task Disposing_real_terminal_with_unread_output_reaps_child_on_first_attempt()
     {
         if (OperatingSystem.IsWindows())

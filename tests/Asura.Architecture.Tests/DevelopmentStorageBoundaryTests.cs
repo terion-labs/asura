@@ -15,6 +15,9 @@ public sealed class DevelopmentStorageBoundaryTests
         var development = Read("scripts/run-macos-development.sh");
         Assert.DoesNotContain("AsuraProductionBuild=true", development, StringComparison.Ordinal);
         Assert.Contains("CFBundleIdentifier -string sh.asura.development", development, StringComparison.Ordinal);
+        Assert.Contains("plutil -extract CFBundleIdentifier raw", development, StringComparison.Ordinal);
+        Assert.Contains("--identifier \"${bundle_id}\" \"${apphost}\"", development, StringComparison.Ordinal);
+        Assert.Contains("mv \"${apphost}\" \"${macos_directory}/Asura\"", development, StringComparison.Ordinal);
         Assert.Contains("CFBundleDisplayName -string \"Asura Development\"", development, StringComparison.Ordinal);
     }
 

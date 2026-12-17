@@ -81,9 +81,12 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
     [InlineData(false)]
     public async Task CliLaunchChecksTargetBeforeAddingADedicatedTerminal(bool split)
     {
-        var (client, _) = CreateSessionClient();
+        var (client, recorder) = CreateSessionClient();
+        recorder.AcceptTerminalSessions = true;
+        var channel = new RecordingChannel();
         var probe = new AgentLaunchRuntime();
-        using var model = CreateViewModel(client, CreateCatalogSnapshot(), workspaceRuntimeServicesFactory: probe);
+        using var model = CreateViewModel(client, CreateCatalogSnapshot(), workspaceRuntimeServicesFactory: probe,
+            cliAgentChannel: channel);
         Assert.True(await model.OpenWorkspaceAsync(WorkspaceId));
         var previous = model.ActivePanel;
         var tab = model.RuntimeWorkspace!.ActiveTab;
@@ -101,6 +104,8 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
         Assert.Equal(target.Id, probe.LastCommand.Connection.Id);
         await launched.Initialization;
         Assert.Equal("Claude Code", CliAgentRow.Identify(launched.TerminalActivity));
+        await WaitForAsync(() => launched.HasObservedActiveSession);
+        Assert.True((await channel.Calls[^1](["agents", "list"], CancellationToken.None)).Success);
     }
 
     internal static async Task<MainWindowViewModel> CreateCliLauncherModelAsync()

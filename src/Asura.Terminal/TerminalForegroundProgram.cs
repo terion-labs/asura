@@ -16,7 +16,7 @@ internal static unsafe partial class TerminalForegroundProgram
 {
     private const int MaximumPathBytes = 4_096;
 
-    /// <summary>The program's file name, or null when it cannot be read.</summary>
+    /// <summary>The foreground executable's name, or null when it cannot be read.</summary>
     public static string? Read(SafeFileHandle? master)
     {
         if (master is null || master.IsInvalid || master.IsClosed
@@ -47,24 +47,48 @@ internal static unsafe partial class TerminalForegroundProgram
 
     private static string? ProgramName(int processId)
     {
-        if (OperatingSystem.IsMacOS())
-        {
-            var buffer = stackalloc byte[MaximumPathBytes];
-            var length = ProcPidPath(processId, buffer, MaximumPathBytes);
-            return length is > 0 and < MaximumPathBytes
-                ? Path.GetFileName(Encoding.UTF8.GetString(new ReadOnlySpan<byte>(buffer, length)))
-                : null;
-        }
-
         try
         {
-            return File.ReadAllText(string.Create(CultureInfo.InvariantCulture, $"/proc/{processId}/comm"))
-                .TrimEnd('\n');
+            string? path;
+            if (OperatingSystem.IsMacOS())
+            {
+                var buffer = stackalloc byte[MaximumPathBytes];
+                var length = ProcPidPath(processId, buffer, MaximumPathBytes);
+                path = length is > 0 and < MaximumPathBytes
+                    ? Encoding.UTF8.GetString(new ReadOnlySpan<byte>(buffer, length))
+                    : null;
+            }
+            else
+            {
+                // The process can change /proc/.../comm independently of the executable.
+                path = new FileInfo(string.Create(CultureInfo.InvariantCulture, $"/proc/{processId}/exe")).LinkTarget;
+            }
+
+            return path is null ? null : ExecutableName(path);
         }
         catch (Exception exception) when (exception is IOException or UnauthorizedAccessException)
         {
             return null;
         }
+    }
+
+    // The native Claude installer uses a version as the executable's basename.
+    // Only recognize the version currently linked from the command.
+    internal static string ExecutableName(string path)
+    {
+        var name = Path.GetFileName(path);
+        if (Version.TryParse(name, out _)
+            && Path.GetDirectoryName(path) is { } directory
+            && directory.EndsWith("/share/claude/versions", StringComparison.Ordinal))
+        {
+            var link = Path.Combine(directory, "../../../bin/claude");
+            if (File.Exists(link) && string.Equals(File.ResolveLinkTarget(link, true)?.FullName, path, StringComparison.Ordinal))
+            {
+                return "claude";
+            }
+        }
+
+        return name;
     }
 
     [LibraryImport("libc", EntryPoint = "tcgetpgrp")]

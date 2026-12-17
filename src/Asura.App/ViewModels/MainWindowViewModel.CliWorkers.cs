@@ -150,6 +150,8 @@ public sealed partial class MainWindowViewModel
             }
 
             var activity = worker.TerminalActivity;
+            // Status can arrive before the command receipt binds the child.
+            activity.StopAutomaticAccess();
             var promptRevision = activity.Snapshot.PromptRevision;
             // The PTY may be attached before the shell has finished startup.
             // Let its first output settle before binding a one-use approval.
