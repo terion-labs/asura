@@ -66,7 +66,7 @@
   "downloadSection": {
     "titleStandalone": "Alle downloads",
     "titleEmbedded": "Download Asura",
-    "lede": "Gratis en open source (AGPL-3.0-only) — gebruik je eigen AI zonder toeslag op tokens. Vroege alfa voor macOS en Linux. Windows is onderweg.",
+    "lede": "Gratis en open source (AGPL-3.0-only) — gebruik je eigen AI zonder toeslag op tokens. Bèta voor macOS en Linux. Windows is onderweg.",
     "macosSubtitle": "Apple silicon · macOS 13 of nieuwer",
     "downloadZip": "Download .zip",
     "macosNote": "Ondertekend en genotariseerd. Updates in de app.",
@@ -230,13 +230,13 @@
   },
   "home": {
     "metaTitle": "Terminals, servers en dev-tools — met je eigen AI",
-    "metaDescription": "Een snelle, native desktop-werkruimte die Ghostty-terminals, een via SSH gerouteerde browser, automatische tmux/Screen-continuïteit, SQL- en Redis-clients, Docker, Kubernetes, VPN's per werkruimte en een optionele eigen-AI-agent zonder toeslag op tokens combineert. Niets te installeren op je servers.",
+    "metaDescription": "Een snelle, native desktop-werkruimte die Ghostty-terminals, een via SSH gerouteerde browser, automatische tmux/Screen-continuïteit, SQL- en Redis-clients, Docker, Kubernetes, VPN's per werkruimte, coördinatie van CLI-agents en een optionele eigen-AI-agent met automatische modelroutering en desktopbediening combineert. Niets te installeren op je servers.",
     "heroHeadline1": "Terminals, servers en data",
     "heroHeadline2": "in één venster, met je eigen AI.",
-    "heroLede": "Ghostty-terminals met automatische herverbinding, een via SSH gerouteerde browser, SQL- en Redis-clients, Docker, Kubernetes, VPN's per werkruimte en een optionele agent op basis van je eigen AI — native gebouwd, zonder toeslag op tokens en zonder iets op je servers te installeren.",
+    "heroLede": "Ghostty-terminals met automatische herverbinding, een via SSH gerouteerde browser, SQL- en Redis-clients, Docker, Kubernetes, VPN's per werkruimte, beheer van CLI-agents en een optionele agent op basis van je eigen AI — native gebouwd, zonder toeslag op tokens en zonder iets op je servers te installeren.",
     "seeAllPanels": "Bekijk alle 10 panelen",
     "availOpenSource": "Open source (AGPL-3.0)",
-    "availEarlyAlpha": "Vroege alfa",
+    "availBeta": "Bèta",
     "availMacos": "macOS",
     "availAppleSilicon": " (Apple silicon)",
     "availAndLinux": " & Linux",
@@ -312,24 +312,39 @@
     },
     "agentTitle": "Een agent in je tools.",
     "agentEmphasis": "Nooit achter je rug om.",
-    "agentLede": "Anders dan zijbalken in editors die alleen lokale bestanden zien — of tools die je vastzetten in hun eigen tokenfacturering — draait Asura's in-process agent op je eigen AI direct in de terminals, via SSH gerouteerde browsers, databases en clusters die je al open hebt, achter strikte toestemmingsdrempels.",
-    "agentShotAlt": "Kubernetespaneel in Asura naast de AI-agent die voorstelt een deployment te schalen van 2 naar 3 replica's met knoppen voor Weigeren en Eenmalig goedkeuren",
-    "agentShotCaption": "Echte goedkeuringskaart in de modus Vragen: het exacte doel en de diff wachten op jouw klik, en geheimen blijven standaard verborgen voor het model.",
+    "agentLede": "Gebruik Asura's in-process agent op je eigen AI in terminals, via SSH gerouteerde browsers, databases, clusters en zelfs andere desktopapps — of start en coördineer CLI-agents zoals Codex en Claude Code over werkruimten heen onder dezelfde toestemmingsdrempels.",
+    "agentTabsAria": "Agentweergaven",
+    "agentTabApprovals": "Ingebouwde agent",
+    "agentTabCli": "CLI-agents",
+    "agentShots": {
+      "approvals": {
+        "alt": "Kubernetespaneel in Asura naast de AI-agent die voorstelt een deployment te schalen van 2 naar 3 replica's met knoppen voor Weigeren en Eenmalig goedkeuren",
+        "caption": "Echte goedkeuringskaart in de modus Vragen: het exacte doel en de diff wachten op jouw klik, en geheimen blijven standaard verborgen voor het model."
+      },
+      "cli": {
+        "alt": "De zijbalk CLI-agenten in Asura met een Codex-sessie die op toestemming wacht en een geneste Claude Code-worker die integratietests uitvoert in de werkruimte",
+        "caption": "Volg Codex, Claude Code, OpenCode, Gemini CLI en eigen agents over werkruimten heen, spring direct naar wachtende prompts en delegeer werk tussen panelen."
+      }
+    },
     "agentRows": [
       {
-        "title": "Geen voetafdruk op externe servers",
-        "body": "De agent draait lokaal in Asura en werkt via standaard SSH. Hij verstuurt echte toetsaanslagen — dus hij kan overweg met interactieve prompts, `vim` en TUI's — en inspecteert besloten webpagina's via je via SSH gerouteerde browser."
+        "title": "Terminals, SSH-browsers en je desktop",
+        "body": "Draait lokaal via standaard SSH met echte toetsaanslagen (`vim`, TUI's, prompts), navigeert via SSH gerouteerde webpagina's semantisch en bedient — wanneer je dat inschakelt — andere native desktopapps via de toegankelijkheidsboom van het besturingssysteem (nooit de eigen vensters van Asura, nooit wachtwoordvelden)."
       },
       {
         "title": "Vragen voordat iets verandert",
-        "body": "Opdrachten, bestandsbewerkingen, SQL-schrijfacties en Kubernetes-wijzigingen wachten in de modus Vragen op jouw goedkeuring. Kubernetes- en desktopacties staan standaard uit. Druk op een willekeurige toets in een terminal om de invoer direct terug te nemen."
+        "body": "Opdrachten, bestandsbewerkingen, SQL-schrijfacties, Kubernetes-wijzigingen en elke klik of toetsaanslag in een andere desktopapp wachten op jouw goedkeuring. Kubernetes en desktopbediening staan standaard uit. Druk op een willekeurige toets in een terminal om de invoer direct terug te nemen."
       },
       {
-        "title": "Gebruik je eigen AI — koop nooit tokens bij ons",
-        "body": "Gebruik rechtstreeks je eigen API-sleutels, abonnementen of lokale Ollama-modellen — Asura verkoopt nooit tokens door en zit er niet tussen. Koppel Anthropic, OpenAI, OpenRouter, GitHub Copilot of externe agents via localhost MCP, of laat AI uit staan."
+        "title": "Gebruik je eigen AI — met automatische modelroutering",
+        "body": "Gebruik je eigen API-sleutels, GitHub Copilot of lokale Ollama-modellen zonder toeslag op tokens. Schakel **Automatisch** in zodat een beslissingsmodel per bericht het juiste kandidaatmodel en redeneerniveau kiest terwijl je promptcache behouden blijft."
+      },
+      {
+        "title": "Beheer en coördineer CLI-agents",
+        "body": "Start, volg en schakel naar Codex, Claude Code, OpenCode, Gemini CLI en eigen CLI-agents in de zijbalk **CLI-agenten** — en laat lokale agents taken delegeren, berichten uitwisselen en Asura-werkruimtetools aanroepen onder jouw goedkeuringen."
       }
     ],
-    "agentMore": "Hoe machtigingen, geheimen en MCP werken",
+    "agentMore": "Ontdek desktopbediening, automatische routering, CLI-agents en machtigingen",
     "securityTitle": "Beveiliging voorbij",
     "securityEmphasis": "de SSH-tunnel.",
     "securityLede": "SSH versleutelt het verkeer naar je server. Asura beschermt ook wat op je laptop blijft staan.",
@@ -370,7 +385,7 @@
       },
       {
         "q": "Welke platforms worden nu ondersteund?",
-        "a": "Asura bevindt zich in een vroege alfa met ondertekende, genotariseerde builds voor {shipped}, plus niet-ondertekende builds (.deb, .rpm, AppImage, .tar.gz) voor {linux}. Het Dockerpaneel op Linux is alleen-lezen, en het Gitpaneel en geïsoleerde werkruimten zijn momenteel beschikbaar op macOS. {upcoming}."
+        "a": "Asura bevindt zich in bèta met ondertekende, genotariseerde builds voor {shipped}, plus niet-ondertekende builds (.deb, .rpm, AppImage, .tar.gz) voor {linux}. Het Dockerpaneel op Linux is alleen-lezen, en het Gitpaneel en geïsoleerde werkruimten zijn momenteel beschikbaar op macOS. {upcoming}."
       }
     ]
   },
@@ -444,7 +459,7 @@
     "stackNetworkBody": "Ingebouwde userspace-engines voor {networkRoutes}.",
     "stackPlatformsTitle": "Desktopplatforms",
     "stackMacos": "**macOS:** {shipped} (ondertekend en genotariseerd, updates in de app).",
-    "stackLinux": "**Linux:** {linux} (niet-ondertekende vroege alfa; het Dockerpaneel is momenteel alleen-lezen, en het Gitpaneel en geïsoleerde werkruimten zijn momenteel alleen voor macOS).",
+    "stackLinux": "**Linux:** {linux} (niet-ondertekende bèta; het Dockerpaneel is momenteel alleen-lezen, en het Gitpaneel en geïsoleerde werkruimten zijn momenteel alleen voor macOS).",
     "stackWindows": "**Windows:** {upcoming}.",
     "stackDownloadMore": "Download voor jouw platform"
   },
@@ -513,10 +528,10 @@
     "vpnIsolatedDesc": "De VM dwingt de kill switch af aan de netwerkgrens. Gebruik dit wanneer elk proces in de gast moet stoppen met verkeer verzenden als de tunnel uitvalt.",
     "vpnLink": "Lees het isolatieontwerp",
     "agentTitle": "Wat kan een AI-agent zien en doen?",
-    "agentP1": "AI is optioneel. Schakel je het in, dan stel je machtigingen per functie in binnen de werkruimte. In de modus Vragen controleer je de voorgestelde actie en het doel voordat je deze eenmalig goedkeurt of weigert. Typen in een terminal neemt de controle direct over van de agent.",
+    "agentP1": "AI is optioneel. Schakel je het in, dan stel je machtigingen per functie in binnen de werkruimte. In de modus Vragen controleer je de voorgestelde actie en het doel voordat je deze eenmalig goedkeurt of weigert. Typen in een terminal neemt de controle direct over van de agent. Optionele desktopautomatisering staat standaard uit, observeert of bedient nooit Asura's eigen vensters en weigert beveiligde wachtwoordvelden.",
     "agentShotAlt": "AI-agent die toestemming vraagt om fleet.example.dev in de browser te openen, met knoppen voor Weigeren en Eenmalig goedkeuren",
     "agentShotCaption": "Goedkeuring van dit verzoek staat één navigatie naar het getoonde adres toe.",
-    "agentP2": "Asura geeft de agent een handle naar een sessie zonder het opgeslagen wachtwoord over te dragen. Herkende geheimen die in de chat worden geplakt worden standaard onleesbaar gemaakt. Controleer gedeelde terminaluitvoer apart, want opdrachten kunnen gevoelige waarden afdrukken.",
+    "agentP2": "Asura geeft de agent een handle naar een sessie zonder het opgeslagen wachtwoord over te dragen en maakt herkende geheimen die in de chat worden geplakt standaard onleesbaar — ook voordat automatische modelroutering een prompt inspecteert. CLI-agents die toegang krijgen tot Asura-tools volgen dezelfde werkruimtemachtigingen, goedkeuringen en directe intrekking. Controleer gedeelde terminaluitvoer apart, want opdrachten kunnen gevoelige waarden afdrukken.",
     "agentPermissionsLink": "Vergelijk machtigingsmodi",
     "agentThreatModelLink": "Lees het dreigingsmodel van de agent",
     "dataTitle": "Wat verlaat mijn machine?",
@@ -543,20 +558,22 @@
     "finishCta": "Download voor macOS of Linux"
   },
   "ai": {
-    "metaTitle": "AI-agent, machtigingen en privacy",
-    "metaDescription": "Ontdek hoe de optionele in-process AI-agent van Asura werkt in je terminals, via SSH gerouteerde browser, databases en Kubernetes-clusters met expliciete goedkeuringen, directe overname via het toetsenbord en kluizen voor inloggegevens.",
+    "metaTitle": "AI-agent, desktopbediening, automatische routering en CLI-agents",
+    "metaDescription": "Ontdek hoe de optionele in-process AI-agent van Asura werkt in terminals, via SSH gerouteerde browsers, databases, Kubernetes en andere desktopapps — plus automatische modelselectie en native beheer en onderlinge coördinatie van CLI-agents.",
     "heroHeadline": "Je eigen AI,",
     "heroEmphasis": "in je tools.",
-    "heroLede": "Gebruik je eigen API-sleutels, bestaande provider-abonnement of lokale Ollama-modellen — Asura verkoopt nooit tokens en dwingt geen gehoste proxy af. Laat een optionele agent meewerken in je terminals, browsers, databases en clusters.",
+    "heroLede": "Gebruik je eigen API-sleutels, provider-abonnementen of lokale Ollama-modellen — Asura verkoopt nooit tokens. Bedien terminals, browsers, clusters en desktopapps met expliciete goedkeuringen, routeer elk bericht automatisch met Automatisch of beheer en coördineer CLI-agents zoals Codex en Claude Code.",
     "heroCta": "Vergelijk machtigingen",
     "topicsAria": "AI-onderwerpen",
     "topics": {
-      "agent": "Agentbeheer",
+      "agent": "Agent & desktop",
+      "routing": "Automatische routering",
+      "cli": "CLI-agents",
       "permissions": "Machtigingen",
       "data": "Gegevens delen"
     },
-    "agentTitle": "Hoe werkt de agent?",
-    "agentLede": "De agent draait lokaal in Asura en werkt in de sessies die je al open hebt. Je hoeft niets op je servers te installeren.",
+    "agentTitle": "Ingebouwde agent en desktopbediening",
+    "agentLede": "De agent draait lokaal in Asura over de sessies die je al open hebt — zonder iets op externe servers te installeren, en met optionele beheerde bediening van andere apps op je computer.",
     "agentShotAlt": "Asura vraagt expliciet om goedkeuring om deployment/api te schalen van 2 naar 3 replica's, met knoppen voor Weigeren en Eenmalig goedkeuren en actieve afscherming van ruwe geheimen",
     "agentShotCaption": "Goedkeuring in de modus Vragen voor een Kubernetes-wijziging: het exacte cluster, de namespace en de diff worden vóór uitvoering getoond, met afscherming van geheimen rechtsonder actief.",
     "agentRows": [
@@ -565,8 +582,12 @@
         "body": "Verstuurt echte toetsaanslagen over je bestaande SSH-sessie — zodat hij overweg kan met interactieve prompts, `vim` en TUI's — en inspecteert via SSH getunnelde webpagina's via semantische toegankelijkheidssnapshots in plaats van gegokte coördinaten."
       },
       {
+        "title": "Bedient andere desktopapps via toegankelijkheid",
+        "body": "Wanneer je dit inschakelt en OS-toegankelijkheidstoegang verleent, kan de agent vensters inspecteren en andere native desktopapps (Xcode, vendor-GUI's, systeemdialogen) bedienen via kortlevende verwijzingen naar toegankelijkheidselementen — nooit blinde schermcoördinaten. Een harde zelfbedieningsbeveiliging blokkeert Asura's eigen vensters zodat het model nooit op zijn eigen goedkeuringskaarten kan klikken, en beveiligde wachtwoordvelden worden altijd geweigerd."
+      },
+      {
         "title": "Getypte goedkeuringen met exacte doelen",
-        "body": "In de modus Vragen toont elke actie die iets wijzigt de exacte resource, opdracht of voorbeeld-diff. Keur eenmalig goed of weiger met één klik."
+        "body": "In de modus Vragen toont elke actie die iets wijzigt de exacte resource, opdracht of voorbeeld-diff. Keur eenmalig goed of weiger met één klik. Klikken, toetsaanslagen en het starten of sluiten van apps in andere desktopapps vereisen altijd expliciete goedkeuring."
       },
       {
         "title": "Directe overname via het toetsenbord",
@@ -577,23 +598,62 @@
         "body": "De agent gebruikt sessie-handles om met opgeslagen verbindingen te werken. Asura haalt inloggegevens pas uit de kluis bij het verbinden en schermt herkende geheimen die in de chat worden geplakt standaard af."
       }
     ],
+    "routingTitle": "Automatische modelselectie (Automatisch)",
+    "routingLede": "Laat een snel beslissingsmodel voor elk bericht het juiste model en redeneerniveau kiezen — met je eigen providers en zonder toeslag op tokens.",
+    "routingRows": [
+      {
+        "title": "Definieer 2 tot 8 kandidaten in gewone taal",
+        "body": "Stel je kandidatenlijst in via **Instellingen → AI** door elke provider, elk model en elk redeneerniveau te koppelen aan een korte beschrijving van het werk waarvoor het geschikt is. Je kunt hetzelfde model zelfs twee keer opnemen met verschillende redeneerniveaus."
+      },
+      {
+        "title": "Werkt met beslissings-API's of elk chatmodel",
+        "body": "Gebruik het System One-protocol van TypeSafe (ook aangeboden via OpenRouter), de Decisions API van OpenAI (ook aangeboden via GitHub Copilot) of een gewoon chatmodel als router. Kies **Automatisch** in het modelmenu van de chat; handmatig een model kiezen schakelt Automatisch voor dat paneel uit."
+      },
+      {
+        "title": "Beschermt promptcaches, afbeeldingen en geheimen",
+        "body": "De router doorloopt dezelfde bescherming tegen verborgen geheimen als je chat, slaat kandidaten over waarvan de provider geen bijgevoegde afbeeldingen accepteert, behoudt het huidige gespreksmodel tenzij de zekerheid hoog is (zodat je promptcache intact blijft) en valt netjes terug op je vorige of standaardmodel als de router niet beschikbaar is."
+      }
+    ],
+    "cliTitle": "Verder dan Asura's eigen agent: beheer & coördineer CLI-agents",
+    "cliLede": "Gebruik je al Codex, Claude Code, OpenCode of Gemini CLI? Asura volgt terminalactiviteit over werkruimten heen, start geïnstalleerde agents en laat agents werk delegeren en met elkaar communiceren.",
+    "cliShotAlt": "De zijbalk CLI-agenten in Asura met een Codex-sessie die op toestemming wacht en een geneste Claude Code-worker die integratietests uitvoert",
+    "cliShotCaption": "Zijbalk CLI-agenten met live OSC 7501-voortgang, een wachtende toestemmingsprompt, een geneste gedelegeerde worker en sleutelbadges voor toegang tot Asura-tools.",
+    "cliRows": [
+      {
+        "title": "Eén zijbalk voor elke CLI-agent in alle werkruimten",
+        "body": "Asura herkent 19 ingebouwde CLI-agents — waaronder Codex, Claude Code, OpenCode, Gemini CLI, Cursor, Copilot CLI, Goose, Grok, Kimi, Amp en Antigravity CLI — plus je eigen opgeslagen startprofielen per verbinding. Live OSC 7501-indicators tonen lopende voortgang, toestemmingsverzoeken, fouten en afgerond werk, ook in achtergrondwerkruimten."
+      },
+      {
+        "title": "Spring direct naar de volgende agent die invoer nodig heeft",
+        "body": "Druk overal in het venster op **Volgende agent die invoer nodig heeft** (`Control+Command+I` op macOS) om direct te focussen op de langst wachtende terminal, klap rijen uit om geneste taken en berichten te bekijken, of zet sessies vast, hernoem ze, demp ze, onderbreek ze of verplaats ze tussen werkruimten."
+      },
+      {
+        "title": "Delegatie en berichtenuitwisseling tussen agents",
+        "body": "Lokale Codex- en Claude Code-sessies krijgen automatisch een stdio `asura_terminal` MCP-server (geen netwerkpoort, geen configuratiewijzigingen) plus `$ASURA_CLI` (`agent run`, `send`, `post`, `reply`, `wait`, `inbox`, `read`, `stop`). Agents kunnen worker-agents starten in tabbladen of splits, berichten uitwisselen, wachten op resultaten en Asura's browser-, bestands-, proces- en lay-outtools aanroepen onder jouw werkruimtegoedkeuringen."
+      },
+      {
+        "title": "Skills, hooks en directe intrekking",
+        "body": "Voer eenmalig `$ASURA_CLI skill setup` uit om optionele skills en opstarthooks te installeren voor handmatig gestarte sessies van Codex, Claude Code, Antigravity CLI, OpenCode of Pi. Het uitvinken van **Asura-tools toestaan** op een rij trekt de toegang voor die agent en al zijn workers direct in."
+      }
+    ],
+    "cliDocLink": "Lees de gids voor CLI-agents & activiteit",
     "permissionsTitle": "Wat mag de agent zelfstandig doen?",
     "permissionsLede": "Stel per werkruimte een machtigingsniveau in voor elke functie.",
     "permissions": [
       {
         "level": "Uit",
         "badge": "Uitgeschakeld",
-        "text": "De functie is volledig onbeschikbaar voor de agent. Automatisering voor Kubernetes en desktopapps staat standaard op Uit."
+        "text": "De functie is volledig onbeschikbaar voor de agent. Kubernetes en alle drie de niveaus van desktopautomatisering (gegevens, interactie en bediening) staan standaard op Uit; desktopbediening kan alleen handmatig worden ingeschakeld in Instellingen."
       },
       {
         "level": "Vragen",
         "badge": "Standaard voor wijzigingen",
-        "text": "Elke voorgestelde opdracht, bestandsbewerking, SQL-schrijfactie of clusterwijziging pauzeert en toont het exacte doel totdat je op Eenmalig goedkeuren of Weigeren klikt."
+        "text": "Elke voorgestelde opdracht, bestandsbewerking, SQL-schrijfactie, clusterwijziging of actie in een desktopapp pauzeert en toont het exacte doel totdat je op Eenmalig goedkeuren of Weigeren klikt."
       },
       {
         "level": "Automatisch",
         "badge": "Routine & alleen-lezen",
-        "text": "Staat geschikte inspecties en routineacties toe zonder telkens te vragen. Klikken en toetsaanslagen in andere desktopapps vereisen nog steeds goedkeuring."
+        "text": "Staat geschikte inspecties en routineacties toe zonder telkens te vragen. Klikken, toetsaanslagen, tekstinvoer en het starten of sluiten van apps in andere desktopapps vereisen nog steeds expliciete goedkeuring."
       },
       {
         "level": "Volledige toegang",
@@ -606,11 +666,11 @@
     "dataLocalTitle": "Blijft op jouw computer",
     "dataLocalBody": "De agent draait binnen de desktopapp. Asura bewaart opgeslagen inloggegevens in [je kluis voor inloggegevens](credentials). Geheimen die in de terminal worden afgedrukt kunnen wel zichtbaar zijn in uitvoer die je met een model deelt.",
     "dataModelTitle": "Rechtstreeks naar je eigen model — zonder tussenpersoon",
-    "dataModelBody": "Gebruik je eigen sleutels of lokale modellen. Berichten, geselecteerde terminaluitvoer en geïnspecteerde paginainhoud gaan rechtstreeks van jouw machine naar je ingestelde provider — nooit via een Asura-proxy of tokenfactureringslaag — of blijven 100% lokaal met Ollama.",
+    "dataModelBody": "Gebruik je eigen sleutels of lokale modellen. Berichten, geselecteerde terminaluitvoer en geïnspecteerde paginainhoud gaan rechtstreeks van jouw machine naar je ingestelde provider (en na dezelfde geheimafscherming naar je gekozen beslissingsmodel voor Automatisch) — nooit via een Asura-proxy of tokenfactureringslaag — of blijven 100% lokaal met Ollama.",
     "dataSupportedNow": "**Nu ondersteund:** {providers}.",
     "dataComingSoon": "Binnenkort: {providersComingSoon}.",
     "dataMcpTitle": "Externe agents via localhost MCP",
-    "dataMcpBody": "Gebruik je liever Claude Code, Codex of een andere MCP-client? Zet de opt-in localhost MCP-server van Asura aan (standaard uit). Externe tools gaan door exact dezelfde werkruimtemachtigingen, goedkeuringsprompts en het auditlogboek.",
+    "dataMcpBody": "Koppel je liever een extern MCP-harnas buiten Asura's terminals? Zet de opt-in localhost MCP-server van Asura aan (standaard uit). Externe tools gaan door exact dezelfde werkruimtemachtigingen, goedkeuringsprompts en het auditlogboek.",
     "dataMcpLink": "Lees de MCP-installatiehandleiding"
   },
   "start": {
@@ -618,7 +678,7 @@
     "metaDescription": "Download Asura voor macOS (Apple silicon) of Linux (.deb, .rpm, AppImage, .tar.gz), installeer in seconden en test je eerste via SSH gerouteerde werkruimte.",
     "heroHeadline": "Haal Asura voor",
     "heroEmphasis": "macOS en Linux.",
-    "heroLede": "Gratis en open source onder AGPL-3.0-only. De vroege alfa draait op Apple silicon en Linux. Windows is onderweg.",
+    "heroLede": "Gratis en open source onder AGPL-3.0-only. De bèta draait op Apple silicon en Linux. Windows is onderweg.",
     "heroCta": "Installatiehandleiding",
     "installTitle": "Binnen een minuut aan de slag.",
     "installLede": "Op macOS pak je het archief uit en sleep je Asura naar Programma's (ondertekend en genotariseerd, met updates in de app). Op Linux kopieer je het pakketcommando hieronder.",
@@ -667,7 +727,7 @@
       },
       {
         "q": "Wat zijn de huidige platformverschillen tussen macOS en Linux?",
-        "a": "Asura voor {shipped} bevat het Gitpaneel, geïsoleerde werkruimten, ondertekende builds en updates in de app. Vroege builds voor {linux} zijn niet ondertekend en bevatten een alleen-lezen Dockerpaneel. {upcoming}."
+        "a": "Asura voor {shipped} bevat het Gitpaneel, geïsoleerde werkruimten, ondertekende builds en updates in de app. Bètabuilds voor {linux} zijn niet ondertekend en bevatten een alleen-lezen Dockerpaneel. {upcoming}."
       },
       {
         "q": "Kan ik Asura puur lokaal gebruiken zonder externe servers of AI?",
@@ -832,7 +892,7 @@
         },
         {
           "q": "Wordt Docker op zowel macOS als Linux ondersteund?",
-          "a": "Ja, al is het Dockerpaneel in de huidige vroege Linux-alfa alleen-lezen (containerinspectie en logstreaming). Volledige containeracties zijn beschikbaar op macOS."
+          "a": "Ja, al is het Dockerpaneel in de huidige Linux-bèta alleen-lezen (containerinspectie en logstreaming). Volledige containeracties zijn beschikbaar op macOS."
         }
       ]
     },
@@ -989,39 +1049,39 @@
       ]
     },
     "ai-agent": {
-      "label": "Veilig werken met AI",
+      "label": "Veilige AI & CLI-agents",
       "audience": "Teams die AI gebruiken op echte systemen",
-      "summary": "Gebruik je eigen AI-agent in je terminals, via SSH gerouteerde browsers, databases en clusters — zonder toeslag op tokens, met goedkeuringen in de modus Vragen, directe overname via het toetsenbord en kluizen voor inloggegevens.",
-      "pageTitle": "Asura voor veilige AI-ondersteunde server- en dev-workflows",
-      "description": "Een optionele, eigen-AI in-process agent zonder toeslag op tokens die werkt in echte SSH-terminals, privé-browsers, databases en Kubernetes-clusters — met expliciete goedkeuringsprompts, directe toetsenbordovername, kluisbeveiligde inloggegevens en localhost MCP.",
+      "summary": "Gebruik je eigen AI in terminals, SSH-browsers, clusters en desktopapps met automatische modelroutering — of start, monitor en coördineer CLI-agents zoals Codex en Claude Code over werkruimten heen.",
+      "pageTitle": "Asura voor veilige AI-bewerkingen en coördinatie van CLI-agents",
+      "description": "Een optionele, eigen-AI in-process agent met bediening van desktopapps, automatische modelselectie, expliciete goedkeuringen en native beheer en onderlinge delegatie voor CLI-agents zoals Codex en Claude Code.",
       "hero": {
-        "headline": "Een agent die je",
-        "emphasis": "kunt onderbreken.",
-        "lede": "Onderzoek een mislukte deployment met je eigen AI — API-sleutels, Copilot of lokale Ollama, zonder toeslag op tokens van ons. Controleer voorgestelde wijzigingen in de modus Vragen en neem de terminal terug met één toetsaanslag.",
+        "headline": "Elke agent die je draait,",
+        "emphasis": "onder jouw controle.",
+        "lede": "Draai Asura's ingebouwde agent in terminals, browsers, clusters en desktopapps met automatische modelselectie — of start en coördineer Codex, Claude Code en andere CLI-agents over werkruimten heen zonder toeslag op tokens.",
         "alt": "AI-agent van Asura wachtend op goedkeuring om fleet.example.dev te openen in de ingebouwde browser naast een SSH-terminal"
       },
       "comparisons": [
         {
-          "before": "Terminaluitvoer, SQL-fouten en schermafbeeldingen kopiëren en plakken naar een los AI-chatvenster.",
-          "after": "De agent ziet de terminals, via SSH gerouteerde browserpagina's, databases en clusters van de actieve werkruimte direct — geen serveragent nodig."
+          "before": "Terminaluitvoer, SQL-fouten en schermafbeeldingen kopiëren naar een los AI-chatvenster — of stappen in native desktopdialogen handmatig afmaken.",
+          "after": "De ingebouwde agent werkt in je terminals, SSH-browsers, databases, clusters en (wanneer ingeschakeld) andere native desktopapps via toegankelijkheidsverwijzingen."
         },
         {
-          "before": "Een autonome CLI-agent ongecontroleerde shell-opdrachten laten uitvoeren of per ongeluk omgevingsgeheimen laten lekken.",
-          "after": "Wijzigende acties wachten in de modus Vragen op jouw klik, de agent gebruikt sessie-handles en typen neemt de terminal meteen terug."
+          "before": "Handmatig van model wisselen voor eenvoudige versus lastige prompts, of toeslag betalen op tokens via een gesloten proxy.",
+          "after": "Gebruik je eigen sleutels of Ollama en zet Automatisch aan, zodat een beslissingsmodel per bericht het juiste kandidaatmodel en redeneerniveau kiest terwijl je promptcache behouden blijft."
         },
         {
-          "before": "Gedwongen worden AI-tokens met toeslag of nog een afgesloten abonnement te kopen via een cloudproxy van derden.",
-          "after": "Gebruik je eigen API-sleutel of bestaande abonnement, draai 100% lokaal met Ollama of koppel Claude Code of Codex via localhost MCP — wij verkopen nooit tokens door."
+          "before": "Het overzicht verliezen over vijf Codex- en Claude Code-terminals verspreid over tabbladen en overdrachten handmatig tussen ze kopiëren en plakken.",
+          "after": "Volg elke CLI-agent in één zijbalk, spring direct naar wachtende prompts en laat agents onderling taken delegeren en resultaten uitwisselen."
         }
       ],
       "examples": {
         "approval": {
-          "label": "Goedkeuringen",
-          "title": "Keur elke wijziging goed met het exacte doel en de voorbeeld-diff in beeld",
-          "scenario": "Vraag de agent een mislukte uitrol te onderzoeken of een deployment te schalen. In de modus Vragen verzamelt hij eerst alleen-lezen bewijs en stopt vervolgens op een getypte goedkeuringskaart met het exacte cluster, de resource en de wijziging voordat er iets wordt uitgevoerd.",
+          "label": "Goedkeuringen & desktop",
+          "title": "Keur elke wijziging goed — van Kubernetes-wijzigingen tot andere desktopapps",
+          "scenario": "Vraag de agent een mislukte uitrol te inspecteren of een stap af te ronden in een andere native app op je desktop. Hij verzamelt eerst alleen-lezen context en pauzeert daarna op een getypte goedkeuringskaart met het exacte doel voordat er iets wordt gewijzigd.",
           "points": [
             "Vier functieniveaus per werkruimte: Uit, Vragen (standaard voor wijzigingen), Automatisch (routine en alleen-lezen) en tijdsgebonden Volledige toegang.",
-            "Kubernetes- en desktopapp-automatisering starten standaard op Uit totdat je ze expliciet inschakelt.",
+            "Desktopautomatisering gebruikt verwijzingen naar toegankelijkheidselementen (nooit blinde coördinaten), blokkeert Asura's eigen vensters, weigert wachtwoordvelden en vereist expliciete goedkeuring voor elke klik, toetsaanslag, start of sluiting.",
             "Ruwe geheimen die in de chat worden geplakt blijven standaard afgeschermd voordat berichten je computer verlaten."
           ],
           "alt": "Goedkeuring voor een Kubernetes-deployment met het doelcluster en een voorgestelde wijziging van twee naar drie replica's"
@@ -1033,20 +1093,31 @@
           "points": [
             "Geen voetafdruk op externe machines: de agent draait lokaal in-process en praat via je normale SSH-sessie.",
             "Druk op een willekeurige toets in een terminal die de agent gebruikt en zijn invoerlease wordt direct ingetrokken.",
-            "Wissel midden in een gesprek van model zonder zichtbare chatgeschiedenis of werkruimtecontext te verliezen."
+            "Wissel handmatig of met Automatisch midden in een gesprek van model zonder zichtbare chatgeschiedenis of werkruimtecontext te verliezen."
           ],
           "alt": "AI-agent van Asura die een opdracht uitvoert in de gemarkeerde terminal production-api met een knop Actie annuleren"
         },
         "models": {
-          "label": "Modellen & MCP",
-          "title": "Gebruik je eigen AI — zonder toeslag op tokens, of koppel Claude Code en Codex via MCP",
-          "scenario": "Asura dwingt je nooit om tokens bij ons te kopen. Sluit je bestaande providersleutels of abonnementen aan, draai lokale open-weight modellen via Ollama of schakel Asura's opt-in localhost MCP-server in zodat externe codeeragents je panelen bedienen onder exact dezelfde werkruimtegoedkeuringen.",
+          "label": "Automatisch & modellen",
+          "title": "Gebruik je eigen AI — met automatische modelselectie en nul toeslag op tokens",
+          "scenario": "Sluit je bestaande providersleutels, GitHub Copilot of lokale Ollama-modellen aan. Schakel Automatisch in bij Instellingen zodat een beslissingsmodel (System One, OpenRouter, OpenAI Decisions of een chatmodel) per bericht kiest uit 2 tot 8 kandidaatmodellen en redeneerniveaus.",
           "points": [
             "Ondersteunde providers: {providers}.",
-            "De localhost MCP-server staat standaard uit; eenmaal ingeschakeld erven externe agents de machtigingen, goedkeuringen en het auditlogboek van Asura.",
+            "Automatisch respecteert geheimafscherming, slaat modellen over die geen bijgevoegde afbeeldingen accepteren en houdt het huidige model vast tenzij de zekerheid hoog is zodat je promptcache warm blijft.",
             "Zet AI op elk moment helemaal uit — elk paneel in Asura is op zichzelf een volwaardige native tool."
           ],
           "alt": "Instellingen voor nieuwe AI-provider met het OpenAI-eindpunt, standaardmodel en authenticatie via API-sleutel"
+        },
+        "cli": {
+          "label": "CLI-agents",
+          "title": "Beheer en coördineer Codex, Claude Code en 17+ andere CLI-agents",
+          "scenario": "Start geïnstalleerde CLI-agents over werkruimten heen vanuit één zijbalk, zie live OSC 7501-voortgang en toestemmingsprompts in één oogopslag en laat agents taken delegeren naar zuster- of workerpanelen via Asura's ingebouwde terminal-MCP-server en CLI.",
+          "points": [
+            "Herkent 19 ingebouwde CLI-agents (Codex, Claude Code, OpenCode, Gemini CLI, Cursor, Copilot CLI, Goose, Grok, Kimi, Amp, Antigravity CLI en meer) plus eigen opgeslagen profielen per verbinding.",
+            "Druk overal op Volgende agent die invoer nodig heeft om direct naar de langst geblokkeerde prompt te springen, of zet agentsessies vast, hernoem, demp en verplaats ze.",
+            "Lokale Codex- en Claude Code-sessies krijgen automatisch de stdio asura_terminal MCP-server en $ASURA_CLI voor delegeren, berichten sturen, wachten en het aanroepen van Asura-werkruimtetools onder jouw machtigingen."
+          ],
+          "alt": "De zijbalk CLI-agenten in Asura met een Codex-sessie die op toestemming wacht en een geneste Claude Code-worker die integratietests uitvoert"
         }
       },
       "faqs": [

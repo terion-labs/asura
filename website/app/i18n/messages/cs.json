@@ -66,7 +66,7 @@
   "downloadSection": {
     "titleStandalone": "Vše ke stažení",
     "titleEmbedded": "Stáhnout Asuru",
-    "lede": "Zdarma a open source (AGPL-3.0-only) — připojte si vlastní AI bez přirážky k tokenům. Raná alfa verze pro macOS a Linux. Windows se připravuje.",
+    "lede": "Zdarma a open source (AGPL-3.0-only) — připojte si vlastní AI bez přirážky k tokenům. Beta verze pro macOS a Linux. Windows se připravuje.",
     "macosSubtitle": "Apple silicon · macOS 13 nebo novější",
     "downloadZip": "Stáhnout .zip",
     "macosNote": "Podepsáno a notářsky ověřeno. Aktualizuje se přímo v aplikaci.",
@@ -230,13 +230,13 @@
   },
   "home": {
     "metaTitle": "Terminály, servery a vývojářské nástroje — s vlastní AI",
-    "metaDescription": "Rychlý nativní desktopový pracovní prostor spojující terminály Ghostty, prohlížeč směrovaný přes SSH, automatickou kontinuitu tmux/GNU Screen, klienty SQL a Redis, Docker, Kubernetes, VPN pro každý pracovní prostor a volitelného AI agenta na vaší vlastní AI bez přirážky k tokenům. Na servery nic neinstalujete.",
+    "metaDescription": "Rychlý nativní desktopový pracovní prostor spojující terminály Ghostty, prohlížeč směrovaný přes SSH, automatickou kontinuitu tmux/GNU Screen, klienty SQL a Redis, Docker, Kubernetes, VPN pro každý pracovní prostor, koordinaci CLI agentů a volitelného AI agenta na vaší vlastní AI s automatickým směrováním modelů a ovládáním desktopu. Na servery nic neinstalujete.",
     "heroHeadline1": "Terminály, servery a data",
     "heroHeadline2": "v jednom okně, s vaší vlastní AI.",
-    "heroLede": "Terminály Ghostty s automatickým znovupřipojením, prohlížeč směrovaný přes SSH, klienty SQL a Redis, Docker, Kubernetes, VPN pro každý pracovní prostor a volitelný agent poháněný vaší vlastní AI — nativní aplikace bez přirážky k tokenům, která na vašich serverech nic neinstaluje.",
+    "heroLede": "Terminály Ghostty s automatickým znovupřipojením, prohlížeč směrovaný přes SSH, klienty SQL a Redis, Docker, Kubernetes, VPN pro každý pracovní prostor, správu CLI agentů a volitelný agent poháněný vaší vlastní AI — nativní aplikace bez přirážky k tokenům, která na vašich serverech nic neinstaluje.",
     "seeAllPanels": "Zobrazit všech 10 panelů",
     "availOpenSource": "Open source (AGPL-3.0)",
-    "availEarlyAlpha": "Raná alfa",
+    "availBeta": "Beta",
     "availMacos": "macOS",
     "availAppleSilicon": " (Apple silicon)",
     "availAndLinux": " a Linux",
@@ -312,24 +312,39 @@
     },
     "agentTitle": "Agent přímo ve vašich nástrojích.",
     "agentEmphasis": "Nikdy za vašimi zády.",
-    "agentLede": "Na rozdíl od postranních panelů editorů, které vidí jen místní soubory — nebo nástrojů, které vás uzamknou do vlastního účtování tokenů — běží vestavěný agent Asury na vaší vlastní AI v terminálech, prohlížečích směrovaných přes SSH, databázích a clusterech, které už máte otevřené, pod přísnými oprávněními.",
-    "agentShotAlt": "Panel Kubernetes v Asuře vedle AI agenta navrhujícího škálování deploymentu ze 2 na 3 repliky s tlačítky Zamítnout a Schválit jednou",
-    "agentShotCaption": "Skutečná schvalovací karta v režimu Zeptat se: přesný cíl i diff čekají na vaše kliknutí a tajné klíče zůstávají před modelem ve výchozím nastavení skryté.",
+    "agentLede": "Používejte vestavěného agenta Asury na vaší vlastní AI v terminálech, prohlížečích směrovaných přes SSH, databázích, clusterech i dalších desktopových aplikacích — nebo spouštějte a koordinujte CLI agenty jako Codex a Claude Code napříč pracovními prostory pod stejnými oprávněními.",
+    "agentTabsAria": "Pohledy agenta",
+    "agentTabApprovals": "Vestavěný agent",
+    "agentTabCli": "Agenti CLI",
+    "agentShots": {
+      "approvals": {
+        "alt": "Panel Kubernetes v Asuře vedle AI agenta navrhujícího škálování deploymentu ze 2 na 3 repliky s tlačítky Zamítnout a Schválit jednou",
+        "caption": "Skutečná schvalovací karta v režimu Zeptat se: přesný cíl i diff čekají na vaše kliknutí a tajné klíče zůstávají před modelem ve výchozím nastavení skryté."
+      },
+      "cli": {
+        "alt": "Postranní panel Agenti CLI v Asuře sledující relaci Codex čekající na oprávnění a vnořeného pracovníka Claude Code spouštějícího integrační testy v pracovním prostoru",
+        "caption": "Sledujte Codex, Claude Code, OpenCode, Gemini CLI i vlastní agenty napříč pracovními prostory, přeskakujte rovnou na čekající výzvy a delegujte práci mezi panely."
+      }
+    },
     "agentRows": [
       {
-        "title": "Nulová stopa na vzdálených serverech",
-        "body": "Agent běží lokálně v Asuře a pracuje přes běžné SSH. Posílá skutečné stisky kláves — zvládne tedy interaktivní dotazy, `vim` i TUI — a prohlíží interní webové stránky přes prohlížeč směrovaný přes SSH."
+        "title": "Terminály, SSH prohlížeče a váš desktop",
+        "body": "Běží lokálně přes běžné SSH se skutečnými stisky kláves (`vim`, TUI, interaktivní výzvy), sémanticky ovládá webové stránky směrované přes SSH a — pokud to povolíte — obsluhuje i další nativní desktopové aplikace přes strom přístupnosti operačního systému (nikdy vlastní okna Asury, nikdy pole pro hesla)."
       },
       {
         "title": "Ptá se před každou změnou stavu",
-        "body": "Příkazy, úpravy souborů, zápisy do SQL i změny v Kubernetes čekají na schválení v režimu Zeptat se. Akce pro Kubernetes a desktop jsou na začátku vypnuté. Stisknutím libovolné klávesy v terminálu okamžitě převezmete kontrolu zpět."
+        "body": "Příkazy, úpravy souborů, zápisy do SQL, změny v Kubernetes i každé kliknutí nebo stisk klávesy v jiné desktopové aplikaci čekají na vaše schválení. Kubernetes a ovládání desktopu jsou na začátku vypnuté. Stisknutím libovolné klávesy v terminálu okamžitě převezmete vstup zpět."
       },
       {
-        "title": "Přineste si vlastní AI — nikdy od nás nekupujte tokeny",
-        "body": "Používejte přímo vlastní API klíče, předplatná nebo lokální modely Ollama — Asura nikdy nepřeprodává tokeny ani nestojí uprostřed. Připojte Anthropic, OpenAI, OpenRouter, GitHub Copilot nebo externí agenty přes lokální MCP, nebo nechte AI vypnutou."
+        "title": "Přineste si vlastní AI — s automatickým směrováním modelů",
+        "body": "Používejte vlastní API klíče, GitHub Copilot nebo lokální modely Ollama bez jakékoli přirážky k tokenům. Zapněte **Automaticky** a nechte rozhodovací model vybrat správný kandidátský model i úroveň uvažování pro každou zprávu při zachování mezipaměti promptu."
+      },
+      {
+        "title": "Spravujte a koordinujte CLI agenty",
+        "body": "Spouštějte, sledujte a přepínejte mezi Codex, Claude Code, OpenCode, Gemini CLI a vlastními CLI agenty v postranním panelu **Agenti CLI** — a nechte lokální agenty delegovat úkoly, vyměňovat si zprávy a volat nástroje pracovního prostoru Asury pod vaším schválením."
       }
     ],
-    "agentMore": "Jak fungují oprávnění, tajné klíče a MCP",
+    "agentMore": "Prozkoumat ovládání desktopu, automatické směrování, CLI agenty a oprávnění",
     "securityTitle": "Zabezpečení nad rámec",
     "securityEmphasis": "SSH tunelu.",
     "securityLede": "SSH šifruje provoz na server. Asura chrání i to, co zůstává na vašem notebooku.",
@@ -370,7 +385,7 @@
       },
       {
         "q": "Jaké platformy jsou aktuálně podporovány?",
-        "a": "Asura je v rané alfa verzi s podepsanými a notářsky ověřenými sestaveními pro {shipped} a nepodepsanými balíčky (.deb, .rpm, AppImage, .tar.gz) pro {linux}. Linuxový panel Docker je jen pro čtení a panel Git spolu s izolovanými pracovními prostory jsou zatím dostupné na macOS. {upcoming}."
+        "a": "Asura je v beta verzi s podepsanými a notářsky ověřenými sestaveními pro {shipped} a nepodepsanými balíčky (.deb, .rpm, AppImage, .tar.gz) pro {linux}. Linuxový panel Docker je jen pro čtení a panel Git spolu s izolovanými pracovními prostory jsou zatím dostupné na macOS. {upcoming}."
       }
     ]
   },
@@ -444,7 +459,7 @@
     "stackNetworkBody": "Vestavěné enginy v uživatelském prostoru pro {networkRoutes}.",
     "stackPlatformsTitle": "Desktopové platformy",
     "stackMacos": "**macOS:** {shipped} (podepsáno a notářsky ověřeno, aktualizace v aplikaci).",
-    "stackLinux": "**Linux:** {linux} (nepodepsaná raná alfa; panel Docker je zatím jen pro čtení a panel Git s izolovanými pracovními prostory jsou zatím jen na macOS).",
+    "stackLinux": "**Linux:** {linux} (nepodepsaná beta; panel Docker je zatím jen pro čtení a panel Git s izolovanými pracovními prostory jsou zatím jen na macOS).",
     "stackWindows": "**Windows:** {upcoming}.",
     "stackDownloadMore": "Stáhnout pro vaši platformu"
   },
@@ -513,10 +528,10 @@
     "vpnIsolatedDesc": "VM vynucuje kill switch přímo na hranici sítě. Použijte tuto možnost, když při výpadku tunelu musí přestat odesílat provoz každý proces uvnitř hosta.",
     "vpnLink": "Přečíst návrh izolace",
     "agentTitle": "Co může AI agent vidět a dělat?",
-    "agentP1": "AI je volitelná. Pokud ji zapnete, nastavíte oprávnění pro každou schopnost v pracovním prostoru. V režimu Zeptat se si před kliknutím na Schválit jednou nebo Zamítnout zkontrolujete navrhovanou akci i její cíl. Jakmile začnete psát v terminálu, převezmete kontrolu zpět.",
+    "agentP1": "AI je volitelná. Pokud ji zapnete, nastavíte oprávnění pro každou schopnost v pracovním prostoru. V režimu Zeptat se si před kliknutím na Schválit jednou nebo Zamítnout zkontrolujete navrhovanou akci i její cíl. Jakmile začnete psát v terminálu, převezmete kontrolu zpět. Volitelná automatizace desktopu je na začátku vypnutá, nikdy nesleduje ani neovládá vlastní okna Asury a odmítá zabezpečená pole pro hesla.",
     "agentShotAlt": "AI agent žádající o oprávnění otevřít fleet.example.dev v prohlížeči s tlačítky Zamítnout a Schválit jednou",
     "agentShotCaption": "Schválením této žádosti povolíte jedno otevření zobrazené adresy.",
-    "agentP2": "Asura dává agentovi handle relace, aniž by mu předávala uložené heslo. Rozpoznané tajné údaje vložené do chatu se ve výchozím nastavení začerňují. Sdílený výstup terminálu kontrolujte zvlášť, protože příkazy mohou vypsat citlivé hodnoty.",
+    "agentP2": "Asura dává agentovi handle relace, aniž by mu předávala uložené heslo, a rozpoznané tajné údaje vložené do chatu ve výchozím nastavení skrývá — včetně doby předtím, než prompt vyhodnotí automatické směrování modelů. CLI agenti s povolenými nástroji Asury podléhají stejným oprávněním pracovního prostoru, schvalování i okamžitému odebrání přístupu. Sdílený výstup terminálu kontrolujte zvlášť, protože příkazy mohou vypsat citlivé hodnoty.",
     "agentPermissionsLink": "Porovnat režimy oprávnění",
     "agentThreatModelLink": "Přečíst model hrozeb agenta",
     "dataTitle": "Co odchází z mého počítače?",
@@ -543,20 +558,22 @@
     "finishCta": "Stáhnout pro macOS nebo Linux"
   },
   "ai": {
-    "metaTitle": "AI agent, oprávnění a soukromí",
-    "metaDescription": "Zjistěte, jak volitelný vestavěný AI agent Asury pracuje ve vašich terminálech, prohlížeči směrovaném přes SSH, databázích a clusterech Kubernetes s výslovným schvalováním, okamžitým převzetím klávesnice a trezorem přihlašovacích údajů.",
+    "metaTitle": "AI agent, ovládání desktopu, automatické směrování a CLI agenti",
+    "metaDescription": "Zjistěte, jak volitelný vestavěný AI agent Asury pracuje v terminálech, prohlížečích směrovaných přes SSH, databázích, Kubernetes i dalších desktopových aplikacích — spolu s automatickým výběrem modelu a nativní správou a koordinací CLI agentů.",
     "heroHeadline": "Vaše vlastní AI,",
     "heroEmphasis": "ve vašich nástrojích.",
-    "heroLede": "Použijte vlastní API klíče, stávající tarif poskytovatele nebo lokální modely Ollama — Asura nikdy neprodává tokeny ani nevnucuje hostovanou proxy. Nechte volitelného agenta pracovat v terminálech, prohlížečích, databázích a clusterech.",
+    "heroLede": "Použijte vlastní API klíče, tarify poskytovatelů nebo lokální modely Ollama — Asura nikdy neprodává tokeny. Ovládejte terminály, prohlížeče, clustery i desktopové aplikace s výslovným schvalováním, směrujte každou zprávu automaticky pomocí Automaticky nebo spravujte a koordinujte CLI agenty jako Codex a Claude Code.",
     "heroCta": "Porovnat oprávnění",
     "topicsAria": "Témata AI",
     "topics": {
-      "agent": "Ovládání agenta",
+      "agent": "Agent a desktop",
+      "routing": "Automatické směrování",
+      "cli": "Agenti CLI",
       "permissions": "Oprávnění",
       "data": "Sdílení dat"
     },
-    "agentTitle": "Jak agent funguje?",
-    "agentLede": "Agent běží lokálně uvnitř Asury a pracuje v relacích, které už máte otevřené. Na své servery nemusíte nic instalovat.",
+    "agentTitle": "Vestavěný agent a ovládání desktopu",
+    "agentLede": "Agent běží lokálně uvnitř Asury napříč relacemi, které už máte otevřené — bez instalace čehokoli na vzdálené servery a s volitelným řízeným ovládáním dalších aplikací na vašem počítači.",
     "agentShotAlt": "Asura žádající o výslovné schválení škálování deployment/api ze 2 na 3 repliky s tlačítky Zamítnout a Schválit jednou a zapnutým skrýváním tajných údajů",
     "agentShotCaption": "Schválení v režimu Zeptat se pro změnu v Kubernetes: před provedením vidíte přesný cluster, jmenný prostor i diff, přičemž vpravo dole je aktivní skrývání tajných údajů.",
     "agentRows": [
@@ -565,8 +582,12 @@
         "body": "Posílá reálné stisky kláves přes vaši stávající SSH relaci — zvládne interaktivní výzvy, `vim` i TUI — a zkoumá webové stránky tunelované přes SSH pomocí sémantických snímků přístupnosti místo odhadovaných souřadnic."
       },
       {
+        "title": "Ovládá další desktopové aplikace přes přístupnost",
+        "body": "Když tuto funkci povolíte a udělíte oprávnění Přístupnost v operačním systému, agent dokáže prohlížet okna a ovládat další nativní desktopové aplikace (Xcode, nástroje dodavatelů, systémové dialogy) přes krátkodobé odkazy na prvky přístupnosti — nikdy přes slepé souřadnice na obrazovce. Pevná pojistka proti sebeovládání blokuje vlastní okna Asury, takže model nikdy nemůže kliknout na vlastní schvalovací karty, a zabezpečená pole pro hesla jsou vždy odmítnuta."
+      },
+      {
         "title": "Typovaná schválení s přesnými cíli",
-        "body": "V režimu Zeptat se každá akce měnící stav ukáže přesný zdroj, příkaz nebo náhled diffu. Jedním kliknutím schválíte jednou nebo zamítnete."
+        "body": "V režimu Zeptat se každá akce měnící stav ukáže přesný zdroj, příkaz nebo náhled diffu. Jedním kliknutím schválíte jednou nebo zamítnete. Kliknutí, stisky kláves, spouštění a zavírání jiných desktopových aplikací vždy vyžadují výslovné schválení."
       },
       {
         "title": "Okamžité převzetí klávesnice",
@@ -577,23 +598,62 @@
         "body": "Agent používá pro práci s uloženými připojeními handle relací. Asura si přihlašovací údaje načte z trezoru při připojování a rozpoznané tajné klíče vložené do chatu ve výchozím nastavení skrývá."
       }
     ],
+    "routingTitle": "Automatický výběr modelu (Automaticky)",
+    "routingLede": "Nechte rychlý rozhodovací model vybrat správný model a úroveň uvažování pro každou zprávu — s vašimi vlastními poskytovateli a bez přirážky k tokenům.",
+    "routingRows": [
+      {
+        "title": "Definujte 2 až 8 kandidátů běžným jazykem",
+        "body": "Sestavte seznam kandidátů v **Nastavení → AI** tak, že ke každému poskytovateli, modelu a úrovni uvažování připojíte krátký popis úloh, pro které se hodí. Stejný model můžete uvést i dvakrát s různou úrovní uvažování."
+      },
+      {
+        "title": "Funguje s rozhodovacími API i jakýmkoli chatovacím modelem",
+        "body": "Jako směrovač použijte protokol System One od TypeSafe (dostupný také přes OpenRouter), OpenAI Decisions API (dostupné také přes GitHub Copilot) nebo jakýkoli běžný chatovací model. V nabídce modelů v chatu vyberte **Automaticky**; ruční výběr modelu režim Automaticky pro daný panel vypne."
+      },
+      {
+        "title": "Chrání mezipaměť promptu, obrázky i tajné údaje",
+        "body": "Směrovač prochází stejnou ochranou skrytých tajných údajů jako váš chat, přeskakuje kandidáty, jejichž poskytovatel nepřijímá přiložené obrázky, drží aktuální model konverzace, dokud není jistota vysoká (čímž šetří mezipaměť promptu), a při nedostupnosti směrovače se čistě vrátí k předchozímu nebo výchozímu modelu."
+      }
+    ],
+    "cliTitle": "Agenti mimo Asuru: správa a koordinace CLI agentů",
+    "cliLede": "Už používáte Codex, Claude Code, OpenCode nebo Gemini CLI? Asura sleduje aktivitu terminálů napříč pracovními prostory, spouští nainstalované agenty a umožňuje agentům delegovat práci a komunikovat mezi sebou.",
+    "cliShotAlt": "Postranní panel Agenti CLI v Asuře zobrazující relaci Codex čekající na oprávnění a vnořeného pracovníka Claude Code spouštějícího integrační testy",
+    "cliShotCaption": "Postranní panel Agenti CLI se živým průběhem OSC 7501, čekající výzvou k oprávnění, vnořeným delegovaným pracovníkem a odznaky klíče pro přístup k nástrojům Asury.",
+    "cliRows": [
+      {
+        "title": "Jeden postranní panel pro všechny CLI agenty napříč pracovními prostory",
+        "body": "Asura rozpoznává 19 vestavěných CLI agentů — včetně Codex, Claude Code, OpenCode, Gemini CLI, Cursor, Copilot CLI, Goose, Grok, Kimi, Amp a Antigravity CLI — plus vaše vlastní uložené spouštěcí profily pro každé připojení. Živé indikátory OSC 7501 zobrazují probíhající práci, žádosti o oprávnění, chyby i dokončené úkoly dokonce i v pracovních prostorech na pozadí."
+      },
+      {
+        "title": "Skočte rovnou na dalšího agenta čekajícího na vstup",
+        "body": "Stiskněte **Další agent čekající na vstup** (`Control+Command+I` na macOS) odkudkoli v okně pro zaměření nejdéle čekajícího terminálu, rozbalujte řádky pro kontrolu vnořených úkolů a zpráv nebo relace připínejte, přejmenovávejte, ztlumujte, přerušujte a přesouvejte mezi pracovními prostory."
+      },
+      {
+        "title": "Delegování a zasílání zpráv mezi agenty",
+        "body": "Lokální relace Codex a Claude Code automaticky dostávají stdio MCP server `asura_terminal` (bez síťového portu a bez úprav konfigurace) a `$ASURA_CLI` (`agent run`, `send`, `post`, `reply`, `wait`, `inbox`, `read`, `stop`). Agenti mohou spouštět pracovní agenty v kartách nebo rozdělených panelech, vyměňovat si zprávy, čekat na výsledky a volat nástroje Asury pro prohlížeč, soubory, procesy a rozvržení pod vaším schválením v pracovním prostoru."
+      },
+      {
+        "title": "Dovednosti, hooky a okamžité odebrání přístupu",
+        "body": "Spusťte jednou `$ASURA_CLI skill setup` a nainstalujte volitelné dovednosti a spouštěcí hooky pro ručně spouštěné relace Codex, Claude Code, Antigravity CLI, OpenCode nebo Pi. Zrušením zaškrtnutí **Povolit nástroje Asury** na libovolném řádku okamžitě odeberete přístup danému agentovi i všem jeho pracovníkům."
+      }
+    ],
+    "cliDocLink": "Přečíst průvodce CLI agenty a sledováním aktivity",
     "permissionsTitle": "Co může agent dělat sám?",
     "permissionsLede": "Nastavte úroveň oprávnění pro každou schopnost v každém pracovním prostoru.",
     "permissions": [
       {
         "level": "Vypnuto",
         "badge": "Zakázáno",
-        "text": "Schopnost je pro agenta zcela nedostupná. Kubernetes a automatizace desktopových aplikací jsou ve výchozím nastavení Vypnuto."
+        "text": "Schopnost je pro agenta zcela nedostupná. Kubernetes a všechny tři úrovně automatizace desktopu (data, interakce a ovládání) jsou ve výchozím nastavení Vypnuto; ovládání desktopu lze zapnout jen ručně v Nastavení."
       },
       {
         "level": "Zeptat se",
         "badge": "Výchozí pro změny",
-        "text": "Každý navržený příkaz, úprava souboru, zápis SQL nebo změna clusteru se pozastaví a zobrazí přesný cíl, dokud nekliknete na Schválit jednou nebo Zamítnout."
+        "text": "Každý navržený příkaz, úprava souboru, zápis SQL, změna clusteru nebo akce v desktopové aplikaci se pozastaví a zobrazí přesný cíl, dokud nekliknete na Schválit jednou nebo Zamítnout."
       },
       {
         "level": "Automaticky",
         "badge": "Rutinní a jen pro čtení",
-        "text": "Povoluje vybraná pozorování a rutinní akce bez pokaždé nového dotazu. Klikání a psaní v jiných desktopových aplikacích stále vyžaduje schválení."
+        "text": "Povoluje vybraná pozorování a rutinní akce bez pokaždé nového dotazu. Klikání, stisky kláves, zadávání textu i spouštění nebo zavírání aplikací v jiných desktopových aplikacích stále vyžadují výslovné schválení."
       },
       {
         "level": "Úplný přístup",
@@ -606,11 +666,11 @@
     "dataLocalTitle": "Zůstává na vašem počítači",
     "dataLocalBody": "Agent běží uvnitř desktopové aplikace. Asura ukládá přihlašovací údaje do [vašeho trezoru přihlašovacích údajů](credentials). Tajné údaje vypsané v terminálu se však stále mohou objevit ve výstupu, který s modelem sdílíte.",
     "dataModelTitle": "Přímo k vašemu modelu — bez prostředníků",
-    "dataModelBody": "Použijte vlastní klíče nebo lokální modely. Zprávy, vybraný výstup terminálu a obsah kontrolovaných stránek putují přímo z vašeho počítače ke zvolenému poskytovateli — nikdy přes proxy Asury ani vrstvu pro účtování tokenů — nebo zůstávají 100% lokální s Ollama.",
+    "dataModelBody": "Použijte vlastní klíče nebo lokální modely. Zprávy, vybraný výstup terminálu a obsah kontrolovaných stránek putují přímo z vašeho počítače ke zvolenému poskytovateli (a ke zvolenému rozhodovacímu modelu pro Automaticky po stejném skrytí tajných údajů) — nikdy přes proxy Asury ani vrstvu pro účtování tokenů — nebo zůstávají 100% lokální s Ollama.",
     "dataSupportedNow": "**Aktuálně podporováno:** {providers}.",
     "dataComingSoon": "Již brzy: {providersComingSoon}.",
     "dataMcpTitle": "Externí agenti přes lokální MCP",
-    "dataMcpBody": "Raději používáte Claude Code, Codex nebo jiného klienta MCP? Zapněte volitelný localhost MCP server Asury (ve výchozím nastavení vypnutý). Externí nástroje procházejí naprosto stejnými oprávněními pracovního prostoru, schvalovacími výzvami i auditním záznamem.",
+    "dataMcpBody": "Raději připojíte externí nástroj MCP mimo terminály Asury? Zapněte volitelný localhost MCP server Asury (ve výchozím nastavení vypnutý). Externí nástroje procházejí naprosto stejnými oprávněními pracovního prostoru, schvalovacími výzvami i auditním záznamem.",
     "dataMcpLink": "Přečíst průvodce nastavením MCP"
   },
   "start": {
@@ -618,7 +678,7 @@
     "metaDescription": "Stáhněte si Asuru pro macOS (Apple silicon) nebo Linux (.deb, .rpm, AppImage, .tar.gz), nainstalujte ji během sekund a vyzkoušejte svůj první pracovní prostor směrovaný přes SSH.",
     "heroHeadline": "Získejte Asuru pro",
     "heroEmphasis": "macOS a Linux.",
-    "heroLede": "Zdarma a open source pod licencí AGPL-3.0-only. Raná alfa běží na Apple silicon a Linuxu. Windows se připravuje.",
+    "heroLede": "Zdarma a open source pod licencí AGPL-3.0-only. Beta běží na Apple silicon a Linuxu. Windows se připravuje.",
     "heroCta": "Průvodce instalací",
     "installTitle": "Připraveno k práci za minutu.",
     "installLede": "Na macOS rozbalte archiv a přetáhněte Asuru do Aplikací (podepsáno a notářsky ověřeno, s aktualizacemi v aplikaci). Na Linuxu zkopírujte příkaz balíčku níže.",
@@ -667,7 +727,7 @@
       },
       {
         "q": "Jaké jsou aktuální rozdíly mezi macOS a Linuxem?",
-        "a": "Asura pro {shipped} obsahuje panel Git, izolované pracovní prostory, podepsaná sestavení a aktualizace v aplikaci. Raná sestavení pro {linux} jsou nepodepsaná a obsahují panel Docker jen pro čtení. {upcoming}."
+        "a": "Asura pro {shipped} obsahuje panel Git, izolované pracovní prostory, podepsaná sestavení a aktualizace v aplikaci. Beta sestavení pro {linux} jsou nepodepsaná a obsahují panel Docker jen pro čtení. {upcoming}."
       },
       {
         "q": "Mohu Asuru používat čistě lokálně bez vzdálených serverů a AI?",
@@ -832,7 +892,7 @@
         },
         {
           "q": "Je Docker podporován na macOS i Linuxu?",
-          "a": "Ano, v aktuální rané linuxové alfa verzi je však panel Docker jen pro čtení (inspekce kontejnerů a streamování logů). Plné akce nad kontejnery jsou dostupné na macOS."
+          "a": "Ano, v aktuální linuxové beta verzi je však panel Docker jen pro čtení (inspekce kontejnerů a streamování logů). Plné akce nad kontejnery jsou dostupné na macOS."
         }
       ]
     },
@@ -989,39 +1049,39 @@
       ]
     },
     "ai-agent": {
-      "label": "Bezpečné operace s AI",
+      "label": "Bezpečná AI a CLI agenti",
       "audience": "Týmy používající AI na ostrých systémech",
-      "summary": "Připojte si vlastního AI agenta v terminálech, prohlížečích směrovaných přes SSH, databázích a clusterech — bez přirážky k tokenům, se schvalováním v režimu Zeptat se, okamžitým převzetím klávesnice a trezory přihlašovacích údajů.",
-      "pageTitle": "Asura pro bezpečnou práci se servery a vývoj s pomocí AI",
-      "description": "Volitelný vestavěný AI agent na vaší vlastní AI bez přirážky k tokenům, pracující ve skutečných SSH terminálech, privátních prohlížečích, databázích a clusterech Kubernetes — s výslovnými výzvami ke schválení, okamžitým převzetím klávesnice, přihlašovacími údaji v trezoru a lokálním MCP.",
+      "summary": "Používejte vlastní AI v terminálech, SSH prohlížečích, clusterech i desktopových aplikacích s automatickým směrováním modelů — nebo spouštějte, sledujte a koordinujte CLI agenty jako Codex a Claude Code napříč pracovními prostory.",
+      "pageTitle": "Asura pro bezpečné operace s AI a koordinaci CLI agentů",
+      "description": "Volitelný vestavěný AI agent na vaší vlastní AI s ovládáním desktopových aplikací, automatickým výběrem modelu, výslovným schvalováním a nativní správou i vzájemným delegováním CLI agentů jako Codex a Claude Code.",
       "hero": {
-        "headline": "Agent, kterého",
-        "emphasis": "můžete přerušit.",
-        "lede": "Prověřte selhávající nasazení s vaší vlastní AI — API klíče, Copilot nebo lokální Ollama, bez naší přirážky k tokenům. Zkontrolujte navrhované změny v režimu Zeptat se a jedním stiskem klávesy převezměte terminál zpět.",
+        "headline": "Každý agent, kterého spustíte,",
+        "emphasis": "pod vaší kontrolou.",
+        "lede": "Spouštějte vestavěného agenta Asury v terminálech, prohlížečích, clusterech a desktopových aplikacích s automatickým výběrem modelu — nebo spouštějte a koordinujte Codex, Claude Code a další CLI agenty napříč pracovními prostory bez přirážky k tokenům.",
         "alt": "AI agent Asury čekající na schválení k otevření fleet.example.dev ve vestavěném prohlížeči vedle SSH terminálu"
       },
       "comparisons": [
         {
-          "before": "Kopírování výstupu terminálu, SQL chyb a snímků obrazovky do samostatného okna s AI chatem.",
-          "after": "Agent přímo vidí terminály, stránky prohlížeče směrovaného přes SSH, databáze i clustery aktivního pracovního prostoru — bez agenta na serveru."
+          "before": "Kopírování výstupu terminálu, SQL chyb a snímků obrazovky do samostatného okna s AI chatem — nebo ruční dokončování kroků v nativních desktopových dialozích.",
+          "after": "Vestavěný agent pracuje přímo ve vašich terminálech, SSH prohlížečích, databázích, clusterech a (pokud to povolíte) v dalších nativních desktopových aplikacích přes odkazy prvků přístupnosti."
         },
         {
-          "before": "Ponechání autonomního CLI agenta spouštět nezkontrolované příkazy shellu nebo omylem prozradit tajné proměnné prostředí.",
-          "after": "Akce měnící stav čekají v režimu Zeptat se na vaše kliknutí, agent používá handle relací a psaní na klávesnici vám okamžitě vrátí terminál."
+          "before": "Ruční přepínání modelů pro jednoduché a složité dotazy nebo placení tokenů s přirážkou přes uzavřenou proxy.",
+          "after": "Použijte vlastní klíče nebo Ollama a zapněte Automaticky, aby rozhodovací model vybral vhodný kandidátský model a úroveň uvažování pro každou zprávu při zachování mezipaměti promptu."
         },
         {
-          "before": "Nutnost kupovat AI tokeny s přirážkou nebo platit další uzavřené předplatné přes cloudovou proxy třetí strany.",
-          "after": "Přineste si vlastní API klíč nebo stávající tarif, běžte 100% lokálně s Ollama nebo připojte Claude Code či Codex přes lokální MCP — nikdy nepřeprodáváme tokeny."
+          "before": "Ztráta přehledu o pěti terminálech s Codex a Claude Code napříč kartami a ruční kopírování předávek mezi nimi.",
+          "after": "Sledujte všechny CLI agenty v jednom postranním panelu, přeskakujte rovnou na čekající výzvy a nechte agenty delegovat úkoly a předávat si výsledky."
         }
       ],
       "examples": {
         "approval": {
-          "label": "Schvalování",
-          "title": "Schvalujte každou změnu s přesným cílem a náhledem diffu před sebou",
-          "scenario": "Požádejte agenta o prověření selhávajícího nasazení nebo škálování deploymentu. V režimu Zeptat se nejprve shromáždí podklady jen pro čtení a pak se zastaví na typované schvalovací kartě s přesným clusterem, zdrojem a změnou dřív, než cokoli spustí.",
+          "label": "Schvalování a desktop",
+          "title": "Schvalujte každou změnu — od úprav v Kubernetes až po další desktopové aplikace",
+          "scenario": "Požádejte agenta o prověření selhávajícího nasazení nebo dokončení kroku v jiné nativní aplikaci na vašem desktopu. Nejprve shromáždí kontext jen pro čtení a pak se pozastaví na typované schvalovací kartě s přesným cílem dřív, než cokoli změní.",
           "points": [
             "Čtyři úrovně oprávnění pro každý pracovní prostor: Vypnuto, Zeptat se (výchozí pro změny), Automaticky (rutinní a jen pro čtení) a časově omezený Úplný přístup.",
-            "Kubernetes a automatizace desktopových aplikací začínají ve stavu Vypnuto, dokud je výslovně nepovolíte.",
+            "Automatizace desktopu používá odkazy na prvky přístupnosti (nikdy slepé souřadnice), blokuje vlastní okna Asury, odmítá pole pro hesla a vyžaduje výslovné schválení pro každé kliknutí, stisk klávesy, spuštění nebo zavření.",
             "Surové tajné údaje vložené do chatu se ve výchozím nastavení skrývají ještě předtím, než zprávy opustí váš počítač."
           ],
           "alt": "Schválení deploymentu Kubernetes s cílovým clusterem a navrhovanou změnou ze dvou replik na tři"
@@ -1033,20 +1093,31 @@
           "points": [
             "Nulová stopa na vzdálených strojích: agent běží lokálně v procesu a komunikuje přes běžnou SSH relaci.",
             "Stiskněte jakoukoli klávesu v terminálu, který agent používá, a jeho oprávnění ke vstupu se okamžitě zruší.",
-            "Přepínejte modely uprostřed konverzace bez ztráty viditelné historie chatu nebo kontextu pracovního prostoru."
+            "Přepínejte modely ručně nebo pomocí Automaticky uprostřed konverzace bez ztráty viditelné historie chatu nebo kontextu pracovního prostoru."
           ],
           "alt": "AI agent Asury spouštějící příkaz ve zvýrazněném terminálu production-api s tlačítkem Zrušit akci"
         },
         "models": {
-          "label": "Modely a MCP",
-          "title": "Použijte vlastní AI — bez přirážky k tokenům, nebo připojte Claude Code a Codex přes MCP",
-          "scenario": "Asura vás nikdy nenutí kupovat tokeny od nás. Zapojte stávající klíče nebo předplatná poskytovatelů, spusťte lokální open-weight modely přes Ollama nebo zapněte volitelný localhost MCP server Asury, aby externí programovací agenti mohli ovládat vaše panely pod naprosto stejným schvalováním pracovního prostoru.",
+          "label": "Automaticky a modely",
+          "title": "Použijte vlastní AI — s automatickým výběrem modelu a nulovou přirážkou k tokenům",
+          "scenario": "Zapojte stávající klíče poskytovatelů, GitHub Copilot nebo lokální modely Ollama. Zapněte Automaticky v Nastavení a nechte rozhodovací model (System One, OpenRouter, OpenAI Decisions nebo chatovací model) vybírat ze 2 až 8 kandidátských modelů a úrovní uvažování pro každou zprávu.",
           "points": [
             "Podporovaní poskytovatelé: {providers}.",
-            "Localhost MCP server je ve výchozím nastavení vypnutý; po zapnutí externí agenti dědí oprávnění, schvalování i auditní záznam Asury.",
+            "Režim Automaticky respektuje skrývání tajných údajů, přeskakuje modely, které nepřijímají přiložené obrázky, a drží aktuální model, dokud není jistota vysoká, takže mezipaměť promptu zůstává teplá.",
             "AI můžete kdykoli úplně vypnout — každý panel Asury je plnohodnotný nativní nástroj sám o sobě."
           ],
           "alt": "Nastavení Nového poskytovatele AI zobrazující koncový bod OpenAI, výchozí model a ověření pomocí klíče API"
+        },
+        "cli": {
+          "label": "Agenti CLI",
+          "title": "Spravujte a koordinujte Codex, Claude Code a více než 17 dalších CLI agentů",
+          "scenario": "Spouštějte nainstalované CLI agenty napříč pracovními prostory z jednoho postranního panelu, sledujte na první pohled živý průběh OSC 7501 i výzvy k oprávnění a nechte agenty delegovat úkoly do sousedních nebo pracovních panelů přes vestavěný terminálový MCP server a CLI Asury.",
+          "points": [
+            "Rozpoznává 19 vestavěných CLI agentů (Codex, Claude Code, OpenCode, Gemini CLI, Cursor, Copilot CLI, Goose, Grok, Kimi, Amp, Antigravity CLI a další) plus vlastní uložené profily pro každé připojení.",
+            "Stiskněte Další agent čekající na vstup odkudkoli pro okamžitý skok k nejdéle čekající výzvě, nebo relace agentů připínejte, přejmenovávejte, ztlumujte a přesouvejte.",
+            "Lokální relace Codex a Claude Code automaticky získají stdio MCP server asura_terminal a $ASURA_CLI pro delegování, zasílání zpráv, čekání a volání nástrojů pracovního prostoru Asury pod vašimi oprávněními."
+          ],
+          "alt": "Postranní panel Agenti CLI v Asuře sledující relaci Codex čekající na oprávnění a vnořeného pracovníka Claude Code spouštějícího integrační testy"
         }
       },
       "faqs": [

@@ -66,7 +66,7 @@
   "downloadSection": {
     "titleStandalone": "Alle nedlastinger",
     "titleEmbedded": "Last ned Asura",
-    "lede": "Gratis og åpen kildekode (AGPL-3.0-only) — ta med din egen AI uten tokenpåslag. Tidlig alfa for macOS og Linux. Windows er på vei.",
+    "lede": "Gratis og åpen kildekode (AGPL-3.0-only) — ta med din egen AI uten tokenpåslag. Beta for macOS og Linux. Windows er på vei.",
     "macosSubtitle": "Apple silicon · macOS 13 eller nyere",
     "downloadZip": "Last ned .zip",
     "macosNote": "Signert og notarisert. Oppdateres i appen.",
@@ -230,13 +230,13 @@
   },
   "home": {
     "metaTitle": "Terminaler, servere og utviklerverktøy — med din egen AI",
-    "metaDescription": "Et raskt, native skrivebordsarbeidsområde med Ghostty-terminaler, SSH-rutet nettleser, automatisk tmux/Screen-kontinuitet, SQL- og Redis-klienter, Docker, Kubernetes, VPN per arbeidsområde og en valgfri agent med din egen AI uten tokenpåslag. Ingenting å installere på serverne.",
+    "metaDescription": "Et raskt, native skrivebordsarbeidsområde med Ghostty-terminaler, SSH-rutet nettleser, automatisk tmux/Screen-kontinuitet, SQL- og Redis-klienter, Docker, Kubernetes, VPN per arbeidsområde, koordinering av CLI-agenter og en valgfri agent med din egen AI med Auto-modellruting og skrivebordskontroll. Ingenting å installere på serverne.",
     "heroHeadline1": "Terminaler, servere og data",
     "heroHeadline2": "i ett vindu, med din egen AI.",
-    "heroLede": "Ghostty-terminaler med automatisk gjenoppkobling, SSH-rutet nettleser, SQL- og Redis-klienter, Docker, Kubernetes, VPN per arbeidsområde og en valgfri agent drevet av din egen AI — bygget direkte for skrivebordet, uten tokenpåslag og uten noe å installere på serverne dine.",
+    "heroLede": "Ghostty-terminaler med automatisk gjenoppkobling, SSH-rutet nettleser, SQL- og Redis-klienter, Docker, Kubernetes, VPN per arbeidsområde, administrasjon av CLI-agenter og en valgfri agent drevet av din egen AI — bygget direkte for skrivebordet, uten tokenpåslag og uten noe å installere på serverne dine.",
     "seeAllPanels": "Se alle 10 paneler",
     "availOpenSource": "Åpen kildekode (AGPL-3.0)",
-    "availEarlyAlpha": "Tidlig alfa",
+    "availBeta": "Beta",
     "availMacos": "macOS",
     "availAppleSilicon": " (Apple silicon)",
     "availAndLinux": " og Linux",
@@ -312,24 +312,39 @@
     },
     "agentTitle": "En agent inne i verktøyene dine.",
     "agentEmphasis": "Aldri bak ryggen din.",
-    "agentLede": "I motsetning til redigeringssidepaneler som bare ser lokale filer — eller verktøy som låser deg til deres egen tokenfakturering — kjører Asuras innebygde agent på din egen AI i terminalene, de SSH-rutede nettleserne, databasene og klyngene du allerede har åpne, bak strenge tilgangsgrenser.",
-    "agentShotAlt": "Asuras Kubernetes-panel ved siden av AI-agenten som foreslår skalering av en deployment fra 2 til 3 replikaer med knappene Avvis og Godkjenn én gang",
-    "agentShotCaption": "Ekte godkjenningskort i Spør-modus: eksakt mål og diff venter på klikket ditt, og hemmeligheter skjules fra modellen som standard.",
+    "agentLede": "Bruk Asuras innebygde agent med din egen AI på tvers av terminaler, SSH-rutede nettlesere, databaser, klynger og til og med andre skrivebordsapper — eller start og koordiner CLI-agenter som Codex og Claude Code på tvers av arbeidsområder bak de samme tilgangsgrensene.",
+    "agentTabsAria": "Agentvisninger",
+    "agentTabApprovals": "Innebygd agent",
+    "agentTabCli": "CLI-agenter",
+    "agentShots": {
+      "approvals": {
+        "alt": "Asuras Kubernetes-panel ved siden av AI-agenten som foreslår skalering av en deployment fra 2 til 3 replikaer med knappene Avvis og Godkjenn én gang",
+        "caption": "Ekte godkjenningskort i Spør-modus: eksakt mål og diff venter på klikket ditt, og hemmeligheter skjules fra modellen som standard."
+      },
+      "cli": {
+        "alt": "Asuras CLI-agenter-sidepanel som sporer en Codex-økt som venter på tillatelse og en nøstet Claude Code-arbeider som kjører integrasjonstester i arbeidsområdet",
+        "caption": "Følg Codex, Claude Code, OpenCode, Gemini CLI og egendefinerte agenter på tvers av arbeidsområder, hopp rett til ventende ledetekster og deleger arbeid mellom paneler."
+      }
+    },
     "agentRows": [
       {
-        "title": "Null fotavtrykk på eksterne servere",
-        "body": "Agenten kjører lokalt inne i Asura og jobber over vanlig SSH. Den sender ekte tastetrykk — slik at den håndterer interaktive ledetekster, `vim` og TUI-er — og inspiserer private nettsider gjennom den SSH-rutede nettleseren din."
+        "title": "Terminaler, SSH-nettlesere og skrivebordet ditt",
+        "body": "Kjører lokalt over vanlig SSH med ekte tastetrykk (`vim`, TUI-er, ledetekster), navigerer SSH-rutede nettsider semantisk og — når du velger å slå det på — betjener andre native skrivebordsapper via operativsystemets tilgjengelighetstre (aldri Asuras egne vinduer, aldri passordfelt)."
       },
       {
         "title": "Spør før noe endres",
-        "body": "Kommandoer, filredigeringer, SQL-skriving og Kubernetes-endringer venter på godkjenning i Spør-modus. Kubernetes- og skrivebordshandlinger starter skrudd av. Trykk en hvilken som helst tast i en terminal for å ta tilbake kontrollen umiddelbart."
+        "body": "Kommandoer, filredigeringer, SQL-skriving, Kubernetes-endringer og hvert klikk eller tastetrykk i en annen skrivebordsapp venter på godkjenning. Kubernetes og skrivebordskontroll starter skrudd av. Trykk en hvilken som helst tast i en terminal for å ta tilbake inndata umiddelbart."
       },
       {
-        "title": "Ta med din egen AI — kjøp aldri tokens av oss",
-        "body": "Bruk dine egne API-nøkler, abonnementer eller lokale Ollama-modeller direkte — Asura videreselger aldri tokens og sitter ikke imellom. Koble til Anthropic, OpenAI, OpenRouter, GitHub Copilot eller eksterne agenter over lokal MCP, eller la AI være slått av."
+        "title": "Ta med din egen AI — med Auto-modellruting",
+        "body": "Bruk dine egne API-nøkler, GitHub Copilot eller lokale Ollama-modeller uten tokenpåslag. Slå på **Auto** for å la en beslutningsmodell velge riktig kandidatmodell og resonneringsinnsats for hver melding mens prompt-hurtigbufferet ditt bevares."
+      },
+      {
+        "title": "Administrer og koordiner CLI-agenter",
+        "body": "Start, overvåk og bytt til Codex, Claude Code, OpenCode, Gemini CLI og egendefinerte CLI-agenter i sidepanelet **CLI-agenter** — og la lokale agenter delegere oppgaver, utveksle meldinger og kalle Asuras arbeidsområdeverktøy under dine godkjenninger."
       }
     ],
-    "agentMore": "Slik fungerer tillatelser, hemmeligheter og MCP",
+    "agentMore": "Utforsk skrivebordskontroll, Auto-ruting, CLI-agenter og tillatelser",
     "securityTitle": "Sikkerhet utover",
     "securityEmphasis": "SSH-tunnelen.",
     "securityLede": "SSH krypterer trafikken til serveren. Asura beskytter også det som ligger på maskinen din.",
@@ -370,7 +385,7 @@
       },
       {
         "q": "Hvilke plattformer støttes akkurat nå?",
-        "a": "Asura er i tidlig alfa med signerte, notariserte bygg for {shipped}, samt usignerte bygg (.deb, .rpm, AppImage, .tar.gz) for {linux}. Docker-panelet på Linux er skrivebeskyttet, og Git-panelet samt isolerte arbeidsområder leveres foreløpig på macOS. {upcoming}."
+        "a": "Asura er i beta med signerte, notariserte bygg for {shipped}, samt usignerte bygg (.deb, .rpm, AppImage, .tar.gz) for {linux}. Docker-panelet på Linux er skrivebeskyttet, og Git-panelet samt isolerte arbeidsområder leveres foreløpig på macOS. {upcoming}."
       }
     ]
   },
@@ -444,7 +459,7 @@
     "stackNetworkBody": "Innebygde brukermodusmotorer for {networkRoutes}.",
     "stackPlatformsTitle": "Skrivebordsplattformer",
     "stackMacos": "**macOS:** {shipped} (signert og notarisert, oppdateringer i appen).",
-    "stackLinux": "**Linux:** {linux} (usignert tidlig alfa; Docker-panelet er foreløpig skrivebeskyttet, og Git-panelet og isolerte arbeidsområder finnes foreløpig kun på macOS).",
+    "stackLinux": "**Linux:** {linux} (usignert beta; Docker-panelet er foreløpig skrivebeskyttet, og Git-panelet og isolerte arbeidsområder finnes foreløpig kun på macOS).",
     "stackWindows": "**Windows:** {upcoming}.",
     "stackDownloadMore": "Last ned for din plattform"
   },
@@ -513,10 +528,10 @@
     "vpnIsolatedDesc": "VM-en håndhever kill switch ved nettverksgrensen. Bruk dette når absolutt alle prosesser i gjesten må stoppe trafikken dersom tunnelen faller ut.",
     "vpnLink": "Les designet for isolering",
     "agentTitle": "Hva kan en AI-agent se og gjøre?",
-    "agentP1": "AI er valgfritt. Hvis du slår det på, setter du tillatelser for hver egenskap i arbeidsområdet. I Spør-modus ser du foreslått handling og mål før du velger Godkjenn én gang eller Avvis. Å skrive i en terminal tar umiddelbart kontrollen tilbake fra agenten.",
+    "agentP1": "AI er valgfritt. Hvis du slår det på, setter du tillatelser for hver egenskap i arbeidsområdet. I Spør-modus ser du foreslått handling og mål før du velger Godkjenn én gang eller Avvis. Å skrive i en terminal tar umiddelbart kontrollen tilbake fra agenten. Valgfri skrivebordsautomatisering starter avslått, observerer eller styrer aldri Asuras egne vinduer og avviser sikre passordfelt.",
     "agentShotAlt": "AI-agent som ber om tillatelse til å åpne fleet.example.dev i nettleseren, med knappene Avvis og Godkjenn én gang",
     "agentShotCaption": "Godkjenning av denne forespørselen tillater én navigering til den viste adressen.",
-    "agentP2": "Asura gir agenten et økthåndtak uten å utlevere det lagrede passordet. Gjenkjente hemmeligheter som limes inn i chatten sladdes som standard. Gå separat over delte terminalutdata, siden kommandoer kan skrive ut sensitive verdier.",
+    "agentP2": "Asura gir agenten et økthåndtak uten å utlevere det lagrede passordet, og sladder gjenkjente hemmeligheter som limes inn i chatten som standard — også før Auto-modellruting inspiserer en ledetekst. CLI-agenter som gis tilgang til Asura-verktøy følger de samme arbeidsområdetillatelsene, godkjenningene og umiddelbar tilbakekalling. Gå separat over delte terminalutdata, siden kommandoer kan skrive ut sensitive verdier.",
     "agentPermissionsLink": "Sammenlign tillatelsesmoduser",
     "agentThreatModelLink": "Les trusselmodellen for agenten",
     "dataTitle": "Hva forlater maskinen min?",
@@ -543,20 +558,22 @@
     "finishCta": "Last ned for macOS eller Linux"
   },
   "ai": {
-    "metaTitle": "AI-agent, tillatelser og personvern",
-    "metaDescription": "Lær hvordan Asuras valgfrie innebygde AI-agent jobber i terminalene, den SSH-rutede nettleseren, databasene og Kubernetes-klyngene dine med eksplisitte godkjenninger, umiddelbar tastaturovertakelse og hvelv for legitimasjon.",
+    "metaTitle": "AI-agent, skrivebordskontroll, Auto-ruting og CLI-agenter",
+    "metaDescription": "Lær hvordan Asuras valgfrie innebygde AI-agent jobber på tvers av terminaler, SSH-rutede nettlesere, databaser, Kubernetes og andre skrivebordsapper — pluss Auto-modellvalg og innebygd administrasjon og koordinering av CLI-agenter.",
     "heroHeadline": "Din egen AI,",
     "heroEmphasis": "inne i verktøyene dine.",
-    "heroLede": "Ta med dine egne API-nøkler, ditt eksisterende leverandørabonnement eller lokale Ollama-modeller — Asura selger aldri tokens og tvinger ikke fram en driftet proxy. La en valgfri agent jobbe i terminalene, nettleserne, databasene og klyngene dine.",
+    "heroLede": "Ta med dine egne API-nøkler, leverandørabonnementer eller lokale Ollama-modeller — Asura selger aldri tokens. Styr terminaler, nettlesere, klynger og skrivebordsapper med eksplisitte godkjenninger, rut hver melding automatisk med Auto, eller administrer og koordiner CLI-agenter som Codex og Claude Code.",
     "heroCta": "Sammenlign tillatelser",
     "topicsAria": "AI-emner",
     "topics": {
-      "agent": "Agentkontroll",
+      "agent": "Agent og skrivebord",
+      "routing": "Auto-ruting",
+      "cli": "CLI-agenter",
       "permissions": "Tillatelser",
       "data": "Datadeling"
     },
-    "agentTitle": "Hvordan fungerer agenten?",
-    "agentLede": "Agenten kjører lokalt inne i Asura og arbeider i øktene du allerede har åpne. Du trenger ikke installere noe på serverne dine.",
+    "agentTitle": "Innebygd agent og skrivebordskontroll",
+    "agentLede": "Agenten kjører lokalt inne i Asura på tvers av øktene du allerede har åpne — uten noe å installere på eksterne servere, og med valgfri styrt kontroll over andre apper på maskinen din.",
     "agentShotAlt": "Asura ber om eksplisitt godkjenning for å skalere deployment/api fra 2 til 3 replikaer, med knappene Avvis og Godkjenn én gang og sladding av rå hemmeligheter på",
     "agentShotCaption": "Godkjenning i Spør-modus for en Kubernetes-endring: eksakt klynge, navnerom og diff vises før utførelse, med sladding av hemmeligheter aktivert nederst til høyre.",
     "agentRows": [
@@ -565,8 +582,12 @@
         "body": "Sender ekte tastetrykk over din eksisterende SSH-økt — slik at den håndterer interaktive ledetekster, `vim` og TUI-er — og inspiserer SSH-tunnelede nettsider via semantiske tilgjengelighetstrær i stedet for gjettede koordinater."
       },
       {
+        "title": "Styrer andre skrivebordsapper via tilgjengelighet",
+        "body": "Når du velger å slå det på og gir OS-tilgjengelighetstilgang, kan agenten inspisere vinduer og betjene andre native skrivebordsapper (Xcode, leverandør-GUI-er, systemdialoger) via kortlivede referanser til tilgjengelighetselementer — aldri blinde skjermkoordinater. En hard beskyttelse mot selvpåvirkning blokkerer Asuras egne vinduer slik at modellen aldri kan klikke sine egne godkjenningskort, og sikre passordfelt avvises alltid."
+      },
+      {
         "title": "Typede godkjenninger med eksakte mål",
-        "body": "I Spør-modus viser hver endrende handling eksakt ressurs, kommando eller forhåndsvisning av diff. Godkjenn én gang eller avvis med ett klikk."
+        "body": "I Spør-modus viser hver endrende handling eksakt ressurs, kommando eller forhåndsvisning av diff. Godkjenn én gang eller avvis med ett klikk. Klikk, tastetrykk, oppstart og lukking av apper i andre skrivebordsapper krever alltid eksplisitt godkjenning."
       },
       {
         "title": "Umiddelbar tastaturovertakelse",
@@ -577,23 +598,62 @@
         "body": "Agenten bruker økthåndtak mot lagrede tilkoblinger. Asura henter legitimasjon fra hvelvet ved tilkobling og sladder gjenkjente hemmeligheter som limes inn i chatten som standard."
       }
     ],
+    "routingTitle": "Automatisk modellvalg (Auto)",
+    "routingLede": "La en rask beslutningsmodell velge riktig modell og resonneringsinnsats for hver melding — med dine egne leverandører og null tokenpåslag.",
+    "routingRows": [
+      {
+        "title": "Definer 2 til 8 kandidater i klartekst",
+        "body": "Sett opp kandidatlisten i **Innstillinger → AI** ved å koble hver leverandør, modell og resonneringsinnsats med en kort beskrivelse av arbeidet den passer til. Du kan til og med føre opp samme modell to ganger med ulik resonneringsinnsats."
+      },
+      {
+        "title": "Fungerer med beslutnings-API-er eller enhver chattemodell",
+        "body": "Bruk TypeSafes System One-protokoll (også levert av OpenRouter), OpenAIs Decisions API (også levert av GitHub Copilot) eller en vanlig chattemodell som ruter. Velg **Auto** i modellmenyen i chatten; å velge en modell manuelt slår av Auto for det panelet."
+      },
+      {
+        "title": "Beskytter prompt-hurtigbuffere, bilder og hemmeligheter",
+        "body": "Ruteren går gjennom den samme beskyttelsen av skjulte hemmeligheter som chatten din, hopper over kandidater der leverandøren ikke støtter vedlagte bilder, beholder den gjeldende samtalemodellen med mindre sikkerheten er høy (slik at prompt-hurtigbufferet bevares), og faller rent tilbake til forrige eller standard modell hvis ruteren er utilgjengelig."
+      }
+    ],
+    "cliTitle": "Agenter utover Asuras egen: administrer og koordiner CLI-agenter",
+    "cliLede": "Bruker du allerede Codex, Claude Code, OpenCode eller Gemini CLI? Asura sporer terminalaktivitet på tvers av arbeidsområder, starter installerte agenter og lar agenter delegere oppgaver og snakke med hverandre.",
+    "cliShotAlt": "Asuras CLI-agenter-sidepanel som viser en Codex-økt som venter på tillatelse og en nøstet Claude Code-arbeider som kjører integrasjonstester",
+    "cliShotCaption": "CLI-agenter-sidepanel med direkte OSC 7501-fremdrift, ventende tillatelsesforespørsel, nøstet delegert arbeider og nøkkelmerker for tilgang til Asura-verktøy.",
+    "cliRows": [
+      {
+        "title": "Ett sidepanel for alle CLI-agenter på tvers av arbeidsområder",
+        "body": "Asura gjenkjenner 19 innebygde CLI-agenter — inkludert Codex, Claude Code, OpenCode, Gemini CLI, Cursor, Copilot CLI, Goose, Grok, Kimi, Amp og Antigravity CLI — pluss dine egne lagrede oppstartsprofiler per tilkobling. Direkte OSC 7501-indikatorer viser fremdrift, tillatelsesforespørsler, feil og fullført arbeid også i arbeidsområder i bakgrunnen."
+      },
+      {
+        "title": "Hopp rett til neste agent som trenger inndata",
+        "body": "Trykk **Neste agent som trenger inndata** (`Control+Command+I` på macOS) fra hvor som helst i vinduet for å fokusere den terminalen som har ventet lengst, utvid rader for å inspisere nøstede oppgaver og meldinger, eller fest, gi nytt navn til, demp, avbryt og flytt økter mellom arbeidsområder."
+      },
+      {
+        "title": "Delegering og meldinger mellom agenter",
+        "body": "Lokale Codex- og Claude Code-økter får automatisk en stdio `asura_terminal` MCP-server (ingen nettverksport, ingen konfigurasjonsendringer) pluss `$ASURA_CLI` (`agent run`, `send`, `post`, `reply`, `wait`, `inbox`, `read`, `stop`). Agenter kan starte arbeideragenter i faner eller delte paneler, utveksle meldinger, vente på resultater og kalle Asuras nettleser-, fil-, prosess- og layoutverktøy under dine arbeidsområdegodkjenninger."
+      },
+      {
+        "title": "Ferdigheter, hooks og umiddelbar tilbakekalling",
+        "body": "Kjør `$ASURA_CLI skill setup` én gang for å installere valgfrie ferdigheter og oppstarts-hooks for manuelt startede økter med Codex, Claude Code, Antigravity CLI, OpenCode eller Pi. Fjerner du avmerkingen for **Tillat Asura-verktøy** på en rad, tilbakekalles tilgangen for den agenten og alle dens arbeidere umiddelbart."
+      }
+    ],
+    "cliDocLink": "Les veiledningen for CLI-agenter og aktivitet",
     "permissionsTitle": "Hva kan agenten gjøre på egen hånd?",
     "permissionsLede": "Velg tillatelsesnivå for hver funksjon i hvert arbeidsområde.",
     "permissions": [
       {
         "level": "Av",
         "badge": "Deaktivert",
-        "text": "Funksjonen er helt utilgjengelig for agenten. Kubernetes og skrivebordsautomatisering starter som Av som standard."
+        "text": "Funksjonen er helt utilgjengelig for agenten. Kubernetes og alle tre nivåer av skrivebordsautomatisering (data, interaksjon og kontroll) starter som Av som standard; skrivebordskontroll kan kun slås på manuelt i Innstillinger."
       },
       {
         "level": "Spør",
         "badge": "Standard for endringer",
-        "text": "Hver foreslåtte kommando, filredigering, SQL-skriving eller klyngeendring stopper opp og viser eksakt mål til du klikker Godkjenn én gang eller Avvis."
+        "text": "Hver foreslåtte kommando, filredigering, SQL-skriving, klyngeendring eller handling i en skrivebordsapp stopper opp og viser eksakt mål til du klikker Godkjenn én gang eller Avvis."
       },
       {
         "level": "Auto",
         "badge": "Rutine og skrivebeskyttet",
-        "text": "Tillater kvalifiserte observasjoner og rutinehandlinger uten å spørre hver gang. Klikk og tastetrykk i andre skrivebordsapper krever fortsatt godkjenning."
+        "text": "Tillater kvalifiserte observasjoner og rutinehandlinger uten å spørre hver gang. Klikk, tastetrykk, tekstinndata samt åpning og lukking av apper i andre skrivebordsapper krever fortsatt eksplisitt godkjenning."
       },
       {
         "level": "Full tilgang",
@@ -606,11 +666,11 @@
     "dataLocalTitle": "Forblir på maskinen din",
     "dataLocalBody": "Agenten kjører inne i skrivebordsappen. Asura lagrer legitimasjon i [hvelvet ditt](credentials). Hemmeligheter som skrives ut i terminalen kan likevel vises i utdata du velger å dele med en modell.",
     "dataModelTitle": "Direkte til din egen modell — uten mellomledd",
-    "dataModelBody": "Ta med dine egne nøkler eller lokale modeller. Meldinger, valgte terminalutdata og inspisert sideinnhold går direkte fra maskinen din til din valgte leverandør — aldri gjennom en Asura-proxy eller et lag for tokenfakturering — eller holdes 100 % lokalt med Ollama.",
+    "dataModelBody": "Ta med dine egne nøkler eller lokale modeller. Meldinger, valgte terminalutdata og inspisert sideinnhold går direkte fra maskinen din til din valgte leverandør (og til din valgte Auto-beslutningsmodell, etter den samme sladdingen av hemmeligheter) — aldri gjennom en Asura-proxy eller et lag for tokenfakturering — eller holdes 100 % lokalt med Ollama.",
     "dataSupportedNow": "**Støttes nå:** {providers}.",
     "dataComingSoon": "Kommer snart: {providersComingSoon}.",
     "dataMcpTitle": "Eksterne agenter over lokal MCP",
-    "dataMcpBody": "Foretrekker du Claude Code, Codex eller en annen MCP-klient? Slå på Asuras valgfrie lokale MCP-server (av som standard). Eksterne verktøy går gjennom akkurat de samme tillatelsene, godkjenningene og revisjonsloggen i arbeidsområdet.",
+    "dataMcpBody": "Foretrekker du å koble til et eksternt MCP-rammeverk utenfor Asuras terminaler? Slå på Asuras valgfrie lokale MCP-server (av som standard). Eksterne verktøy går gjennom akkurat de samme tillatelsene, godkjenningene og revisjonsloggen i arbeidsområdet.",
     "dataMcpLink": "Les oppsettveiledningen for MCP"
   },
   "start": {
@@ -618,7 +678,7 @@
     "metaDescription": "Last ned Asura for macOS (Apple silicon) eller Linux (.deb, .rpm, AppImage, .tar.gz), installer på sekunder og test ditt første SSH-rutede arbeidsområde.",
     "heroHeadline": "Last ned Asura for",
     "heroEmphasis": "macOS og Linux.",
-    "heroLede": "Gratis og åpen kildekode under AGPL-3.0-only. Tidlig alfa kjører på Apple silicon og Linux. Windows er på vei.",
+    "heroLede": "Gratis og åpen kildekode under AGPL-3.0-only. Beta kjører på Apple silicon og Linux. Windows er på vei.",
     "heroCta": "Installasjonsveiledning",
     "installTitle": "Oppe og kjører på ett minutt.",
     "installLede": "På macOS pakker du ut og drar Asura til Programmer (signert og notarisert, med oppdateringer i appen). På Linux kopierer du pakkekommandoen nedenfor.",
@@ -667,7 +727,7 @@
       },
       {
         "q": "Hva er plattformforskjellene mellom macOS og Linux nå?",
-        "a": "Asura for {shipped} inkluderer Git-panelet, isolerte arbeidsområder, signerte bygg og oppdateringer i appen. Tidlige bygg for {linux} er usignerte og har et skrivebeskyttet Docker-panel. {upcoming}."
+        "a": "Asura for {shipped} inkluderer Git-panelet, isolerte arbeidsområder, signerte bygg og oppdateringer i appen. Betabygg for {linux} er usignerte og har et skrivebeskyttet Docker-panel. {upcoming}."
       },
       {
         "q": "Kan jeg bruke Asura helt lokalt uten eksterne servere eller AI?",
@@ -832,7 +892,7 @@
         },
         {
           "q": "Støttes Docker på både macOS og Linux?",
-          "a": "Ja, men i den nåværende tidlige Linux-alfaen er Docker-panelet skrivebeskyttet (kontainerinspeksjon og loggstrømming). Full kontainerstyring leveres på macOS."
+          "a": "Ja, men i den nåværende Linux-betaen er Docker-panelet skrivebeskyttet (kontainerinspeksjon og loggstrømming). Full kontainerstyring leveres på macOS."
         }
       ]
     },
@@ -989,39 +1049,39 @@
       ]
     },
     "ai-agent": {
-      "label": "Trygg AI-drift",
+      "label": "Trygg AI og CLI-agenter",
       "audience": "Team som bruker AI på ekte systemer",
-      "summary": "Ta med din egen AI-agent i terminalene, de SSH-rutede nettleserne, databasene og klyngene dine — uten tokenpåslag, med godkjenninger i Spør-modus, umiddelbar tastaturovertakelse og hvelv for legitimasjon.",
-      "pageTitle": "Asura for trygge AI-støttede server- og utviklingsflyter",
-      "description": "En valgfri, innebygd agent med din egen AI uten tokenpåslag som jobber i ekte SSH-terminaler, private nettlesere, databaser og Kubernetes-klynger — med eksplisitte godkjenninger, umiddelbar tastaturovertakelse, hvelvlagret legitimasjon og lokal MCP.",
+      "summary": "Bruk din egen AI på tvers av terminaler, SSH-nettlesere, klynger og skrivebordsapper med Auto-modellruting — eller start, overvåk og koordiner CLI-agenter som Codex og Claude Code på tvers av arbeidsområder.",
+      "pageTitle": "Asura for trygg AI-drift og koordinering av CLI-agenter",
+      "description": "En valgfri innebygd agent med din egen AI, skrivebordskontroll, Auto-modellvalg, eksplisitte godkjenninger samt innebygd administrasjon og delegering mellom agenter for CLI-agenter som Codex og Claude Code.",
       "hero": {
-        "headline": "En agent du",
-        "emphasis": "kan avbryte.",
-        "lede": "Feilsøk en feilende utrulling med din egen AI — API-nøkler, Copilot eller lokal Ollama, uten tokenpåslag fra oss. Gå gjennom foreslåtte endringer i Spør-modus og ta tilbake terminalen med ett tastetrykk.",
+        "headline": "Hver agent du kjører,",
+        "emphasis": "under din kontroll.",
+        "lede": "Kjør Asuras innebygde agent på tvers av terminaler, nettlesere, klynger og skrivebordsapper med Auto-modellvalg — eller start og koordiner Codex, Claude Code og andre CLI-agenter på tvers av arbeidsområder uten tokenpåslag.",
         "alt": "Asuras AI-agent som venter på godkjenning for å åpne fleet.example.dev i den innebygde nettleseren ved siden av en SSH-terminal"
       },
       "comparisons": [
         {
-          "before": "Å kopiere og lime inn terminalutdata, SQL-feil og skjermbilder inn i et separat AI-chattevindu.",
-          "after": "Agenten ser det aktive arbeidsområdets terminaler, SSH-rutede nettlesersider, databaser og klynger direkte — ingen serveragent kreves."
+          "before": "Å kopiere terminalutdata, SQL-feil og skjermbilder inn i et separat AI-chattevindu — eller fullføre trinn i native skrivebordsdialoger manuelt.",
+          "after": "Den innebygde agenten jobber i terminalene, SSH-nettleserne, databasene, klyngene og (når aktivert) andre native skrivebordsapper via tilgjengelighetsreferanser."
         },
         {
-          "before": "Å la en selvgående CLI-agent kjøre ugodkjente skallkommandoer eller lekke miljøhemmeligheter ved et uhell.",
-          "after": "Endrende handlinger venter på klikket ditt i Spør-modus, agenten bruker økthåndtak, og ett tastetrykk tar tilbake terminalen umiddelbart."
+          "before": "Å bytte modeller manuelt mellom enkle og krevende ledetekster, eller betale tokenpåslag gjennom en lukket proxy.",
+          "after": "Ta med dine egne nøkler eller Ollama, og slå på Auto slik at en beslutningsmodell velger riktig kandidatmodell og resonneringsinnsats per melding mens prompt-hurtigbufferet bevares."
         },
         {
-          "before": "Å bli tvunget til å kjøpe AI-tokens med påslag eller nok et låst abonnement gjennom en tredjeparts skyproxy.",
-          "after": "Ta med din egen API-nøkkel eller eksisterende abonnement, kjør 100 % lokalt med Ollama, eller koble til Claude Code eller Codex over lokal MCP — vi videreselger aldri tokens."
+          "before": "Å miste oversikten over fem Codex- og Claude Code-terminaler fordelt på faner og kopiere overleveringer mellom dem for hånd.",
+          "after": "Overvåk alle CLI-agenter i ett sidepanel, hopp rett til ventende ledetekster og la agenter delegere oppgaver og utveksle resultater med hverandre."
         }
       ],
       "examples": {
         "approval": {
-          "label": "Godkjenninger",
-          "title": "Godkjenn hver endring med eksakt mål og forhåndsvist diff rett foran deg",
-          "scenario": "Be agenten undersøke en feilende utrulling eller skalere en deployment. I Spør-modus samler den først skrivebeskyttet informasjon, og stopper deretter på et typet godkjenningskort som viser eksakt klynge, ressurs og endring før noe kjøres.",
+          "label": "Godkjenninger og skrivebord",
+          "title": "Godkjenn hver endring — fra Kubernetes-endringer til andre skrivebordsapper",
+          "scenario": "Be agenten undersøke en feilende utrulling eller fullføre et steg i en annen native app på skrivebordet ditt. Den samler først skrivebeskyttet kontekst og stopper deretter på et typet godkjenningskort som viser eksakt mål før noe endres.",
           "points": [
             "Fire tilgangsnivåer per arbeidsområde: Av, Spør (standard for endringer), Auto (rutine og skrivebeskyttet) og tidsbegrenset Full tilgang.",
-            "Kubernetes og automatisering av skrivebordsapper starter som Av som standard til du eksplisitt aktiverer dem.",
+            "Skrivebordsautomatisering bruker referanser til tilgjengelighetselementer (aldri blinde koordinater), blokkerer Asuras egne vinduer, avviser passordfelt og krever eksplisitt godkjenning for hvert klikk, tastetrykk, oppstart eller lukking.",
             "Rå hemmeligheter som limes inn i chatten sladdes som standard før meldinger forlater maskinen din."
           ],
           "alt": "Godkjenning av Kubernetes-deployment som viser målklynge og foreslått endring fra to til tre replikaer"
@@ -1033,20 +1093,31 @@
           "points": [
             "Null fotavtrykk på eksterne maskiner: agenten kjører lokalt i prosessen og snakker over din vanlige SSH-økt.",
             "Trykk en hvilken som helst tast i en terminal agenten bruker, så trekkes inndatatilgangen tilbake umiddelbart.",
-            "Bytt modell midt i en samtale uten å miste synlig chattehistorikk eller arbeidsområdekontekst."
+            "Bytt modell manuelt eller med Auto midt i en samtale uten å miste synlig chattehistorikk eller arbeidsområdekontekst."
           ],
           "alt": "Asuras AI-agent som kjører en kommando i den uthevede production-api-terminalen med en knapp for å avbryte handlingen"
         },
         "models": {
-          "label": "Modeller og MCP",
-          "title": "Ta med din egen AI — uten tokenpåslag, eller koble Claude Code og Codex over MCP",
-          "scenario": "Asura tvinger deg aldri til å kjøpe tokens av oss. Koble inn dine eksisterende leverandørnøkler eller abonnementer, kjør lokale åpne modeller gjennom Ollama, eller aktiver Asuras valgfrie lokale MCP-server slik at eksterne kodeagenter kan bruke panelene dine under akkurat de samme godkjenningene.",
+          "label": "Auto og modeller",
+          "title": "Ta med din egen AI — med Auto-modellvalg og null tokenpåslag",
+          "scenario": "Koble inn dine eksisterende leverandørnøkler, GitHub Copilot eller lokale Ollama-modeller. Aktiver Auto i Innstillinger for å la en beslutningsmodell (System One, OpenRouter, OpenAI Decisions eller en chattemodell) velge mellom 2 og 8 kandidatmodeller og resonneringsinnsatser per melding.",
           "points": [
             "Støttede leverandører: {providers}.",
-            "Den lokale MCP-serveren er slått av som standard; når den er på, arver eksterne agenter Asuras tillatelser, godkjenninger og revisjonslogg.",
+            "Auto respekterer sladding av hemmeligheter, hopper over modeller som ikke kan ta imot vedlagte bilder, og holder på gjeldende modell med mindre sikkerheten er høy slik at prompt-hurtigbufferet holder seg varmt.",
             "Slå AI helt av når som helst — hvert panel i Asura er et fullverdig native verktøy på egen hånd."
           ],
           "alt": "Innstillinger for ny AI-leverandør som viser OpenAI-endepunkt, standardmodell og autentisering med API-nøkkel"
+        },
+        "cli": {
+          "label": "CLI-agenter",
+          "title": "Administrer og koordiner Codex, Claude Code og over 17 andre CLI-agenter",
+          "scenario": "Start installerte CLI-agenter på tvers av arbeidsområder fra ett sidepanel, se direkte OSC 7501-fremdrift og tillatelsesforespørsler med et blikk, og la agenter delegere oppgaver til søster- eller arbeiderpaneler via Asuras innebygde terminal-MCP-server og CLI.",
+          "points": [
+            "Gjenkjenner 19 innebygde CLI-agenter (Codex, Claude Code, OpenCode, Gemini CLI, Cursor, Copilot CLI, Goose, Grok, Kimi, Amp, Antigravity CLI med flere) pluss egendefinerte lagrede profiler per tilkobling.",
+            "Trykk Neste agent som trenger inndata fra hvor som helst for å hoppe rett til den eldste blokkerte ledeteksten, eller fest, gi nytt navn til, demp og flytt agentøkter.",
+            "Lokale Codex- og Claude Code-økter får automatisk stdio asura_terminal MCP-server og $ASURA_CLI for å delegere, sende meldinger, vente og kalle Asuras arbeidsområdeverktøy under dine tillatelser."
+          ],
+          "alt": "Asuras CLI-agenter-sidepanel som sporer en Codex-økt som venter på tillatelse og en nøstet Claude Code-arbeider som kjører integrasjonstester"
         }
       },
       "faqs": [

@@ -66,7 +66,7 @@
   "downloadSection": {
     "titleStandalone": "全部下载",
     "titleEmbedded": "下载 Asura",
-    "lede": "免费开源（AGPL-3.0-only）——自带 AI，零 Token 加价。现提供 macOS 与 Linux 早期 Alpha 版本，Windows 版本正在开发中。",
+    "lede": "免费开源（AGPL-3.0-only）——自带 AI，零 Token 加价。现提供 macOS 与 Linux Beta 版本，Windows 版本正在开发中。",
     "macosSubtitle": "Apple silicon · macOS 13 或更高版本",
     "downloadZip": "下载 .zip",
     "macosNote": "已完成签名与公证，支持应用内更新。",
@@ -230,13 +230,13 @@
   },
   "home": {
     "metaTitle": "终端、服务器与开发工具——搭配你自己的 AI",
-    "metaDescription": "高速原生桌面工作区，融合 Ghostty 终端、SSH 路由浏览器、自动 tmux/Screen 会话持续性、SQL 与 Redis 客户端、Docker、Kubernetes、工作区独立 VPN，以及可选、零 Token 加价的自备 AI 智能体。服务器端零安装。",
+    "metaDescription": "高速原生桌面工作区，融合 Ghostty 终端、SSH 路由浏览器、自动 tmux/Screen 会话持续性、SQL 与 Redis 客户端、Docker、Kubernetes、工作区独立 VPN、CLI 智能体协作，以及支持自动模型路由与桌面控制的可选自备 AI 智能体。服务器端零安装。",
     "heroHeadline1": "终端、服务器与数据，",
     "heroHeadline2": "尽在一个窗口，搭配你自己的 AI。",
-    "heroLede": "支持自动重连的 Ghostty 终端、SSH 路由浏览器、SQL 与 Redis 客户端、Docker、Kubernetes、工作区独立 VPN，以及由你自己的 AI 驱动的可选智能体——原生构建，无 Token 加价，服务器端零安装。",
+    "heroLede": "支持自动重连的 Ghostty 终端、SSH 路由浏览器、SQL 与 Redis 客户端、Docker、Kubernetes、工作区独立 VPN、CLI 智能体管理，以及由你自己的 AI 驱动的可选智能体——原生构建，无 Token 加价，服务器端零安装。",
     "seeAllPanels": "查看全部 10 个面板",
     "availOpenSource": "开源（AGPL-3.0）",
-    "availEarlyAlpha": "早期 Alpha",
+    "availBeta": "Beta",
     "availMacos": "macOS",
     "availAppleSilicon": "（Apple silicon）",
     "availAndLinux": " 与 Linux",
@@ -312,24 +312,39 @@
     },
     "agentTitle": "内嵌于工具的智能体，",
     "agentEmphasis": "绝不背着你操作。",
-    "agentLede": "不同于只能看到本地文件的编辑器侧边栏，也不同于把你锁进自有 Token 计费的工具，Asura 的进程内智能体使用你自己的 AI，直接在你已打开的终端、SSH 路由浏览器、数据库和集群中协作，并受严格权限关卡约束。",
-    "agentShotAlt": "Asura Kubernetes 面板旁的 AI 智能体提议将 Deployment 从 2 个副本扩容至 3 个，并提供拒绝与单次批准按钮",
-    "agentShotCaption": "询问模式下的真实批准卡片：精确目标与差异等待你点击确认，机密默认对模型隐藏。",
+    "agentLede": "使用你自己的 AI 驱动 Asura 进程内智能体，跨越终端、SSH 路由浏览器、数据库、集群乃至其他桌面应用协同作业——或在同等权限关卡下，跨工作区启动并协调 Codex、Claude Code 等 CLI 智能体。",
+    "agentTabsAria": "智能体视图",
+    "agentTabApprovals": "内置智能体",
+    "agentTabCli": "CLI 智能体",
+    "agentShots": {
+      "approvals": {
+        "alt": "Asura Kubernetes 面板旁的 AI 智能体提议将 Deployment 从 2 个副本扩容至 3 个，并提供拒绝与单次批准按钮",
+        "caption": "询问模式下的真实批准卡片：精确目标与差异等待你点击确认，机密默认对模型隐藏。"
+      },
+      "cli": {
+        "alt": "Asura CLI 智能体侧边栏，正在跟踪等待权限批准的 Codex 会话以及跨工作区运行集成测试的嵌套 Claude Code 工作智能体",
+        "caption": "跨工作区追踪 Codex、Claude Code、OpenCode、Gemini CLI 与自定义智能体，直达等待输入的提示，并在面板之间委派任务。"
+      }
+    },
     "agentRows": [
       {
-        "title": "远程服务器零侵入",
-        "body": "智能体在 Asura 本地运行并通过纯 SSH 工作。它发送真实按键——因此能操作交互提示、`vim` 和各类 TUI——还能通过 SSH 路由浏览器检查内网网页。"
+        "title": "终端、SSH 浏览器与你的桌面",
+        "body": "在本地通过纯 SSH 发送真实按键（`vim`、TUI、交互提示），以语义方式浏览 SSH 路由网页，并在你显式开启后，通过系统无障碍树操作其他原生桌面应用（绝不触碰 Asura 自身窗口，绝不触碰密码框）。"
       },
       {
         "title": "变更状态前必须询问",
-        "body": "在询问模式下，命令执行、文件编辑、SQL 写入和 Kubernetes 变更都需等你批准。Kubernetes 与桌面操作默认关闭。在终端按任意键即可瞬间夺回输入控制权。"
+        "body": "命令执行、文件编辑、SQL 写入、Kubernetes 变更，以及在其他桌面应用中的每一次点击或按键，都需等你批准。Kubernetes 与桌面控制默认关闭。在终端按任意键即可立即夺回输入控制权。"
       },
       {
-        "title": "自带你的 AI——绝不向你卖 Token",
-        "body": "直接使用你自己的 API 密钥、现有订阅或本地 Ollama 模型——Asura 绝不转售 Token，也不在中间加层。支持接入 Anthropic、OpenAI、OpenRouter、GitHub Copilot，或通过 localhost MCP 连接外部智能体，也可随时关闭 AI。"
+        "title": "自带你的 AI——支持自动模型路由",
+        "body": "使用你自己的 API 密钥、GitHub Copilot 或本地 Ollama 模型，零 Token 加价。开启 **自动**，让决策模型为每条消息挑选合适的候选模型与推理强度，同时保留你的提示词缓存。"
+      },
+      {
+        "title": "管理与协调 CLI 智能体",
+        "body": "在 **CLI 智能体** 侧边栏中启动、监控并切换 Codex、Claude Code、OpenCode、Gemini CLI 及自定义 CLI 智能体——并让本地智能体在你的批准下委派任务、互发消息以及调用 Asura 工作区工具。"
       }
     ],
-    "agentMore": "了解权限、机密与 MCP 工作机制",
+    "agentMore": "了解桌面控制、自动路由、CLI 智能体与权限机制",
     "securityTitle": "安全防护，",
     "securityEmphasis": "不止于 SSH 隧道。",
     "securityLede": "SSH 加密发往服务器的流量，Asura 进一步守护留在你笔记本电脑上的数据。",
@@ -370,7 +385,7 @@
       },
       {
         "q": "目前支持哪些平台？",
-        "a": "Asura 目前处于早期 Alpha 阶段，提供面向 {shipped} 的已签名公证版本，以及面向 {linux} 的未签名构建（.deb、.rpm、AppImage、.tar.gz）。Linux 下的 Docker 面板为只读，Git 面板与隔离工作区目前仅支持 macOS。{upcoming}。"
+        "a": "Asura 目前处于 Beta 阶段，提供面向 {shipped} 的已签名公证版本，以及面向 {linux} 的未签名构建（.deb、.rpm、AppImage、.tar.gz）。Linux 下的 Docker 面板为只读，Git 面板与隔离工作区目前仅支持 macOS。{upcoming}。"
       }
     ]
   },
@@ -444,7 +459,7 @@
     "stackNetworkBody": "内置面向 {networkRoutes} 的用户态引擎。",
     "stackPlatformsTitle": "桌面平台",
     "stackMacos": "**macOS：** {shipped}（已签名公证，支持应用内更新）。",
-    "stackLinux": "**Linux：** {linux}（未签名早期 Alpha；Docker 面板当前为只读，Git 面板与隔离工作区目前仅限 macOS）。",
+    "stackLinux": "**Linux：** {linux}（未签名 Beta；Docker 面板当前为只读，Git 面板与隔离工作区目前仅限 macOS）。",
     "stackWindows": "**Windows：** {upcoming}。",
     "stackDownloadMore": "下载适配你平台的版本"
   },
@@ -513,10 +528,10 @@
     "vpnIsolatedDesc": "由 VM 在网络边界强制执行终止开关。当隧道失效时，若需确保客户机内所有进程都停止对外通信，请使用此模式。",
     "vpnLink": "阅读隔离设计文档",
     "agentTitle": "AI 智能体能看到什么、能做什么？",
-    "agentP1": "AI 完全可选。启用后可按工作区为每项能力分别设置权限。在询问模式下，先审查提议的操作与目标，再决定单次批准或拒绝。在终端内键入内容即可立即收回控制权。",
+    "agentP1": "AI 完全可选。启用后可按工作区为每项能力分别设置权限。在询问模式下，先审查提议的操作与目标，再决定单次批准或拒绝。在终端内键入内容即可立即收回控制权。可选的桌面自动化默认关闭，绝不观察或操作 Asura 自身窗口，并拒绝所有安全密码输入字段。",
     "agentShotAlt": "AI 智能体请求在浏览器中打开 fleet.example.dev，并提供拒绝与单次批准按钮",
     "agentShotCaption": "批准此请求仅允许单次导航至所显示的地址。",
-    "agentP2": "Asura 仅向智能体提供会话句柄，绝不交出已保存的密码，并默认对粘贴到对话中的已识别机密进行脱敏。由于终端命令本身可能打印敏感值，分享终端输出前仍需单独检查。",
+    "agentP2": "Asura 仅向智能体提供会话句柄，绝不交出已保存的密码，并默认对粘贴到对话中的已识别机密进行脱敏——包括在自动模型路由检查提示词之前。获授 Asura 工具访问权的 CLI 智能体同样遵守工作区权限、批准流与即时撤销机制。由于终端命令本身可能打印敏感值，分享终端输出前仍需单独检查。",
     "agentPermissionsLink": "对比权限模式",
     "agentThreatModelLink": "阅读智能体威胁模型",
     "dataTitle": "哪些数据会离开我的设备？",
@@ -543,20 +558,22 @@
     "finishCta": "下载 macOS 或 Linux 版"
   },
   "ai": {
-    "metaTitle": "AI 智能体、权限与隐私",
-    "metaDescription": "了解 Asura 可选的进程内 AI 智能体如何在终端、SSH 路由浏览器、数据库和 Kubernetes 集群中协同工作，并提供明确批准、瞬时键盘接管与凭据保险库。",
+    "metaTitle": "AI 智能体、桌面控制、自动路由与 CLI 智能体",
+    "metaDescription": "了解 Asura 可选的进程内 AI 智能体如何跨终端、SSH 路由浏览器、数据库、Kubernetes 与其他桌面应用协同工作，以及自动模型选择、原生 CLI 智能体管理和跨智能体协作。",
     "heroHeadline": "你自己的 AI，",
     "heroEmphasis": "就在你的工具里。",
-    "heroLede": "自带 API 密钥、现有服务商订阅方案或本地 Ollama 模型——Asura 绝不出售 Token，也不强制使用托管代理。让可选智能体直接在你的终端、浏览器、数据库与集群中协作。",
+    "heroLede": "自带 API 密钥、服务商订阅或本地 Ollama 模型——Asura 绝不出售 Token。在明确批准下驱动终端、浏览器、集群与桌面应用，用“自动”为每条消息智能选型，或管理并协调 Codex、Claude Code 等 CLI 智能体。",
     "heroCta": "对比权限级别",
     "topicsAria": "AI 主题",
     "topics": {
-      "agent": "智能体控制",
+      "agent": "智能体与桌面",
+      "routing": "自动路由",
+      "cli": "CLI 智能体",
       "permissions": "权限体系",
       "data": "数据流向"
     },
-    "agentTitle": "智能体如何运作？",
-    "agentLede": "智能体在 Asura 本地运行，直接操作你已经打开的会话，无需在服务器上安装任何东西。",
+    "agentTitle": "内置智能体与桌面控制",
+    "agentLede": "智能体在 Asura 本地运行，直接作用于你已经打开的会话——远程服务器零安装，并可选开启对你电脑上其他应用的受控操作。",
     "agentShotAlt": "Asura 请求明确批准将 deployment/api 从 2 个副本扩容至 3 个，包含拒绝和单次批准按钮，并开启了原始机密脱敏",
     "agentShotCaption": "Kubernetes 变更的询问模式批准：执行前清晰展示精确集群、Namespace 与差异，右下角可见机密脱敏已启用。",
     "agentRows": [
@@ -565,8 +582,12 @@
         "body": "通过现有 SSH 会话发送真实按键——轻松处理交互提示、`vim` 和 TUI——并基于语义无障碍快照而非猜测坐标来检查经由 SSH 隧道访问的网页。"
       },
       {
+        "title": "通过无障碍能力控制其他桌面应用",
+        "body": "当你显式启用并授予系统无障碍权限后，智能体即可通过短生命周期的无障碍元素引用（绝非盲目屏幕坐标）查看窗口并操作其他原生桌面应用（Xcode、厂商 GUI、系统对话框）。硬性自操作防护会拦截 Asura 自身窗口，确保模型永远无法点击自己的批准卡片，且安全密码字段始终会被拒绝。"
+      },
+      {
         "title": "精准标明目标的类型化批准",
-        "body": "在询问模式下，每个会改变状态的操作都会展示精确资源、命令或差异预览，一键单次批准或拒绝。"
+        "body": "在询问模式下，每个会改变状态的操作都会展示精确资源、命令或差异预览，一键单次批准或拒绝。在其他桌面应用中的点击、按键、启动和关闭应用始终需要明确批准。"
       },
       {
         "title": "瞬时键盘接管",
@@ -577,23 +598,62 @@
         "body": "智能体通过会话句柄访问已保存连接。连接时由 Asura 从保险库提取凭据，粘贴到对话中的已识别机密也会默认自动脱敏。"
       }
     ],
+    "routingTitle": "自动模型选择（自动）",
+    "routingLede": "让高速决策模型为每条消息挑选恰当的模型与推理强度——使用你自己的服务商，零 Token 加价。",
+    "routingRows": [
+      {
+        "title": "用自然语言定义 2 至 8 个候选模型",
+        "body": "在 **设置 → AI** 中配置候选列表，为每组服务商、模型与推理强度配上一句适用场景说明。你甚至可以把同一个模型以不同推理强度各列一次。"
+      },
+      {
+        "title": "兼容决策 API 或任意对话模型",
+        "body": "可使用 TypeSafe 的 System One 协议（OpenRouter 亦提供）、OpenAI Decisions API（GitHub Copilot 亦提供），或直接用任意普通对话模型担任路由器。在聊天模型菜单中选择 **自动**；手动选择某个模型则会关闭该面板的自动模式。"
+      },
+      {
+        "title": "保护提示词缓存、图片与机密",
+        "body": "路由器与对话共用同一套隐藏内容机密保护机制，会自动跳过不支持附件图片的服务商候选，在置信度不足以切换时保持当前会话模型（保护你的提示词缓存），并在路由器不可用时平滑回退至上一模型或默认模型。"
+      }
+    ],
+    "cliTitle": "不止于 Asura 内置智能体：管理并协调 CLI 智能体",
+    "cliLede": "已经在用 Codex、Claude Code、OpenCode 或 Gemini CLI？Asura 跨工作区追踪终端活动、启动已安装的智能体，并让它们彼此委派任务、互相通信。",
+    "cliShotAlt": "Asura CLI 智能体侧边栏，显示等待权限批准的 Codex 会话和运行集成测试的嵌套 Claude Code 工作智能体",
+    "cliShotCaption": "CLI 智能体侧边栏实时展示 OSC 7501 进度、等待中的权限提示、嵌套委派的工作智能体以及代表 Asura 工具访问权限的钥匙徽章。",
+    "cliRows": [
+      {
+        "title": "一个侧边栏统筹所有工作区的 CLI 智能体",
+        "body": "Asura 内置识别 19 款 CLI 智能体——包括 Codex、Claude Code、OpenCode、Gemini CLI、Cursor、Copilot CLI、Goose、Grok、Kimi、Amp 与 Antigravity CLI——并支持按连接保存你自己的启动配置。实时 OSC 7501 指示器即便在后台工作区也能呈现运行进度、权限请求、报错与已完成任务。"
+      },
+      {
+        "title": "一键直达下一个等待输入的智能体",
+        "body": "在窗口任意位置触发 **下一个等待输入的智能体**（macOS 快捷键 `Control+Command+I`）即可聚焦等待最久的终端，展开行可查看嵌套任务与消息，还可置顶、重命名、静音、中断或跨工作区移动会话。"
+      },
+      {
+        "title": "跨智能体委派与消息通信",
+        "body": "本地 Codex 与 Claude Code 会话会自动获得 stdio 模式的 `asura_terminal` MCP 服务器（无需网络端口，无需改动配置）以及 `$ASURA_CLI`（`agent run`、`send`、`post`、`reply`、`wait`、`inbox`、`read`、`stop`）。智能体可在标签页或分屏中派生工作智能体、互发消息、等待结果，并在你的工作区批准下调用 Asura 的浏览器、文件、进程与布局工具。"
+      },
+      {
+        "title": "技能、钩子与即时撤销",
+        "body": "运行一次 `$ASURA_CLI skill setup`，即可为手动启动的 Codex、Claude Code、Antigravity CLI、OpenCode 或 Pi 会话安装可选技能与启动钩子。在任意一行取消勾选 **允许使用 Asura 工具**，该智能体及其所有工作智能体的访问权限会立即撤销。"
+      }
+    ],
+    "cliDocLink": "阅读 CLI 智能体与活动跟踪指南",
     "permissionsTitle": "智能体可以自主做什么？",
     "permissionsLede": "在每个工作区中，为每项能力单独设定权限级别。",
     "permissions": [
       {
         "level": "关闭",
         "badge": "已禁用",
-        "text": "该能力对智能体完全不可用。Kubernetes 与桌面应用自动化默认处于关闭状态。"
+        "text": "该能力对智能体完全不可用。Kubernetes 与全部三档桌面自动化权限（数据、交互与控制）默认处于关闭状态；桌面控制只能在“设置”中手动开启。"
       },
       {
         "level": "询问",
         "badge": "变更操作默认",
-        "text": "所有拟执行的命令、文件编辑、SQL 写入或集群变更都会暂停并显示精确目标，直到你点击单次批准或拒绝。"
+        "text": "所有拟执行的命令、文件编辑、SQL 写入、集群变更或桌面应用操作都会暂停并显示精确目标，直到你点击单次批准或拒绝。"
       },
       {
         "level": "自动",
         "badge": "常规与只读",
-        "text": "允许符合条件的观测与常规操作免提示执行。在其他桌面应用中的点击和按键仍需获得批准。"
+        "text": "允许符合条件的观测与常规操作免提示执行。在其他桌面应用中的点击、按键、文本输入以及启动或关闭应用仍需获得明确批准。"
       },
       {
         "level": "完全访问权限",
@@ -606,11 +666,11 @@
     "dataLocalTitle": "留在你的电脑上",
     "dataLocalBody": "智能体运行在桌面应用内部，已保存凭据存放在[你的凭据保险库](credentials)中。需要注意，终端中打印出的机密仍可能出现在你分享给模型的输出中。",
     "dataModelTitle": "直连你自己的模型——零中间商",
-    "dataModelBody": "自带密钥或本地模型。消息、选中的终端输出和检查过的页面内容会从你的电脑直连你配置的服务商——绝不经过 Asura 代理或 Token 计费层——使用 Ollama 时则 100% 留在本地。",
+    "dataModelBody": "自带密钥或本地模型。消息、选中的终端输出和检查过的页面内容会从你的电脑直连你配置的服务商（以及经同等机密脱敏后发往你选择的自动决策模型）——绝不经过 Asura 代理或 Token 计费层——使用 Ollama 时则 100% 留在本地。",
     "dataSupportedNow": "**现已支持：** {providers}。",
     "dataComingSoon": "即将支持：{providersComingSoon}。",
     "dataMcpTitle": "通过 localhost MCP 接入外部智能体",
-    "dataMcpBody": "更习惯使用 Claude Code、Codex 或其他 MCP 客户端？启用 Asura 的可选 localhost MCP 服务器（默认关闭），外部工具同样严格遵守工作区权限、批准提示与审计日志。",
+    "dataMcpBody": "更希望从 Asura 终端之外接入外部 MCP 框架？启用 Asura 的可选 localhost MCP 服务器（默认关闭），外部工具同样严格遵守工作区权限、批准提示与审计日志。",
     "dataMcpLink": "阅读 MCP 配置指南"
   },
   "start": {
@@ -618,7 +678,7 @@
     "metaDescription": "下载适用于 macOS（Apple silicon）或 Linux（.deb、.rpm、AppImage、.tar.gz）的 Asura，几秒内完成安装并体验你的第一个 SSH 路由工作区。",
     "heroHeadline": "获取 Asura，",
     "heroEmphasis": "支持 macOS 与 Linux。",
-    "heroLede": "基于 AGPL-3.0-only 免费开源。早期 Alpha 支持 Apple silicon 与 Linux，Windows 版本正在开发中。",
+    "heroLede": "基于 AGPL-3.0-only 免费开源。Beta 版支持 Apple silicon 与 Linux，Windows 版本正在开发中。",
     "heroCta": "安装指南",
     "installTitle": "一分钟即可启动运行。",
     "installLede": "在 macOS 上解压并将 Asura 拖入“应用程序”即可（已签名公证，支持应用内更新）。在 Linux 上直接复制下方安装包命令。",
@@ -667,7 +727,7 @@
       },
       {
         "q": "目前 macOS 与 Linux 版本有哪些平台差异？",
-        "a": "{shipped} 版 Asura 包含 Git 面板、隔离工作区、签名构建和应用内更新。{linux} 早期构建尚未签名，且 Docker 面板目前为只读。{upcoming}。"
+        "a": "{shipped} 版 Asura 包含 Git 面板、隔离工作区、签名构建和应用内更新。{linux} Beta 构建尚未签名，且 Docker 面板目前为只读。{upcoming}。"
       },
       {
         "q": "不连远程服务器也不用 AI，可以纯本地使用 Asura 吗？",
@@ -832,7 +892,7 @@
         },
         {
           "q": "Docker 在 macOS 和 Linux 上都支持吗？",
-          "a": "都支持，但在当前的早期 Linux Alpha 中，Docker 面板为只读模式（支持容器检查和日志流）。完整容器操作功能已在 macOS 上提供。"
+          "a": "都支持，但在当前的 Linux Beta 中，Docker 面板为只读模式（支持容器检查和日志流）。完整容器操作功能已在 macOS 上提供。"
         }
       ]
     },
@@ -989,39 +1049,39 @@
       ]
     },
     "ai-agent": {
-      "label": "安全 AI 运维",
+      "label": "安全 AI 与 CLI 智能体",
       "audience": "在真实系统上使用 AI 的团队",
-      "summary": "将你自己的 AI 智能体带入终端、SSH 路由浏览器、数据库与集群——无 Token 加价，具备询问模式批准、瞬时键盘接管与凭据保险库。",
-      "pageTitle": "面向安全 AI 辅助运维与开发工作流的 Asura",
-      "description": "可选的自备 AI 进程内智能体，无 Token 加价，直接协作于真实 SSH 终端、私有浏览器、数据库与 Kubernetes 集群——具备明确批准提示、瞬时键盘接管、保险库凭据保护与 localhost MCP。",
+      "summary": "借助自动模型路由，在终端、SSH 浏览器、集群和桌面应用中使用你自己的 AI——或跨工作区启动、监控并协调 Codex、Claude Code 等 CLI 智能体。",
+      "pageTitle": "面向安全 AI 运维与 CLI 智能体协作的 Asura",
+      "description": "可选的自备 AI 进程内智能体，具备桌面应用控制、自动模型选择、明确批准，以及面向 Codex、Claude Code 等 CLI 智能体的原生管理与跨智能体委派能力。",
       "hero": {
-        "headline": "随时可控、",
-        "emphasis": "一触即停的智能体。",
-        "lede": "用你自己的 AI 排查失败的部署——支持 API 密钥、Copilot 或本地 Ollama，我们绝不加收 Token 费用。在询问模式中审查建议变更，敲一下键盘即可立刻接管终端。",
+        "headline": "你运行的每个智能体，",
+        "emphasis": "皆尽在掌控。",
+        "lede": "用 Asura 内置智能体配合自动模型选择操作终端、浏览器、集群与桌面应用——或跨工作区启动并协调 Codex、Claude Code 及其他 CLI 智能体，全程零 Token 加价。",
         "alt": "在 SSH 终端旁的内置浏览器中等待批准打开 fleet.example.dev 的 Asura AI 智能体"
       },
       "comparisons": [
         {
-          "before": "来回把终端输出、SQL 报错和截图复制粘贴进独立的 AI 聊天窗口。",
-          "after": "智能体直接感知当前工作区的终端、SSH 路由浏览器页面、数据库和集群，且无需服务器端代理。"
+          "before": "把终端输出、SQL 报错和截图复制粘贴进独立 AI 聊天窗口——或不得不手动点完原生桌面弹窗里的步骤。",
+          "after": "内置智能体直接在你的终端、SSH 浏览器、数据库、集群中工作，并在启用后通过无障碍引用操作其他原生桌面应用。"
         },
         {
-          "before": "担心自主 CLI 智能体未经审查运行危险 Shell 命令或意外泄露环境变量机密。",
-          "after": "变更操作在询问模式下必须点击批准，智能体仅持有会话句柄，按键即可瞬间夺回终端。"
+          "before": "简单问题和复杂任务来回手动切换模型，或通过封闭代理支付加价 Token 费用。",
+          "after": "自带密钥或 Ollama，开启“自动”让决策模型按每条消息挑选合适的候选模型与推理强度，同时保住你的提示词缓存。"
         },
         {
-          "before": "被迫经由第三方云代理购买加价 AI Token，或为另一个绑定生态的订阅买单。",
-          "after": "自带 API 密钥或现有方案、用 Ollama 100% 本地运行，或通过 localhost MCP 连接 Claude Code 或 Codex——我们绝不转售 Token。"
+          "before": "五个 Codex 和 Claude Code 终端散落在各个标签页里顾此失彼，只能手动复制粘贴交接进度。",
+          "after": "在一个侧边栏里统一监控所有 CLI 智能体，一键直达等待提示，并让智能体之间直接委派任务、互通结果。"
         }
       ],
       "examples": {
         "approval": {
-          "label": "操作批准",
-          "title": "看清精确目标与差异预览，再批准每一次变更",
-          "scenario": "让智能体排查失败的发布或扩容 Deployment。询问模式下它会先收集只读证据，执行任何操作前停在类型化批准卡片，明确标出目标集群、资源与改动。",
+          "label": "批准与桌面",
+          "title": "审批每一次变更——从 Kubernetes 改动到其他桌面应用",
+          "scenario": "让智能体排查失败的发布，或帮你完成桌面上另一个原生应用中的某一步操作。它会先收集只读上下文，执行任何更改前停在类型化批准卡片上，清楚展示确切目标。",
           "points": [
             "每个工作区支持四档能力权限：关闭、询问（变更默认）、自动（常规与只读）以及限时的完全访问权限。",
-            "Kubernetes 与桌面应用自动化默认保持关闭，需你显式开启。",
+            "桌面自动化使用无障碍元素引用（绝不盲点坐标），屏蔽 Asura 自身窗口，拒绝密码字段，且每一次点击、按键、启动或关闭都必须明确批准。",
             "粘贴到对话中的原始机密会在消息离开本机前默认自动脱敏。"
           ],
           "alt": "展示目标集群及拟将副本数从 2 调整为 3 的 Kubernetes Deployment 批准卡片"
@@ -1033,20 +1093,31 @@
           "points": [
             "远程机器零侵入：智能体在本地进程内运行，通过普通 SSH 会话交互。",
             "在智能体占用的终端按下任意键，输入租约即刻撤销。",
-            "对话中途可随时切换模型，不丢失可见聊天记录或工作区上下文。"
+            "对话中途可手动或通过“自动”随时切换模型，不丢失可见聊天记录或工作区上下文。"
           ],
           "alt": "高亮显示 production-api 终端并附带取消操作按钮、正在执行命令的 Asura AI 智能体"
         },
         "models": {
-          "label": "模型与 MCP",
-          "title": "自带你的 AI——无 Token 加价，或通过 MCP 连接 Claude Code 与 Codex",
-          "scenario": "Asura 绝不强迫你向我们购买 Token。接入你现有的服务商密钥或订阅、通过 Ollama 运行本地开源权重模型，或开启 Asura 的可选 localhost MCP 服务器，让外部编码智能体在同等工作区批准约束下操作面板。",
+          "label": "自动与模型",
+          "title": "自带你的 AI——支持自动模型选择，零 Token 加价",
+          "scenario": "接入你现有的服务商密钥、GitHub Copilot 或本地 Ollama 模型。在“设置”中开启“自动”，让决策模型（System One、OpenRouter、OpenAI Decisions 或对话模型）按每条消息从 2 至 8 个候选模型与推理强度中择优。",
           "points": [
             "支持的服务商：{providers}。",
-            "localhost MCP 服务器默认关闭；开启后外部智能体自动继承 Asura 的权限、批准流与审计记录。",
+            "“自动”遵守机密脱敏规则，自动跳过不支持附件图片的模型，且除非置信度足够高否则保持当前模型，让提示词缓存始终保持温热。",
             "随时可彻底关闭 AI——Asura 中的每个面板本身都是完整的原生工具。"
           ],
           "alt": "展示 OpenAI 端点、默认模型和 API 密钥认证的新建 AI 服务商设置"
+        },
+        "cli": {
+          "label": "CLI 智能体",
+          "title": "管理与协调 Codex、Claude Code 及其他 17+ 款 CLI 智能体",
+          "scenario": "在一个侧边栏中跨工作区启动已安装的 CLI 智能体，一目了然地查看实时 OSC 7501 进度与权限提示，并让智能体通过 Asura 内置的终端 MCP 服务器与 CLI 将任务委派给同级或工作面板。",
+          "points": [
+            "内置识别 19 款 CLI 智能体（Codex、Claude Code、OpenCode、Gemini CLI、Cursor、Copilot CLI、Goose、Grok、Kimi、Amp、Antigravity CLI 等）并支持按连接保存自定义配置。",
+            "在任意位置按下“下一个等待输入的智能体”即可直达等待最久的阻塞提示，或对智能体会话进行置顶、重命名、静音与移动。",
+            "本地 Codex 与 Claude Code 会话自动挂载 stdio asura_terminal MCP 服务器和 $ASURA_CLI，在你的权限约束下完成委派、通信、等待及调用 Asura 工作区工具。"
+          ],
+          "alt": "Asura CLI 智能体侧边栏，正在跟踪等待权限批准的 Codex 会话和运行集成测试的嵌套 Claude Code 工作智能体"
         }
       },
       "faqs": [

@@ -1,13 +1,15 @@
 <script setup lang="ts">
 import {
   ArrowRight,
+  Bot,
   Globe,
   HardDrive,
-  KeyRound,
   Layers,
   Network,
   RefreshCw,
+  Route,
   ShieldCheck,
+  SquareTerminal,
   Terminal,
 } from '@lucide/vue'
 
@@ -41,7 +43,21 @@ const isolationShots = computed(() => ({
   },
 }))
 
-const agentRowIcons = [Terminal, ShieldCheck, KeyRound] as const
+const agentTab = ref<'approvals' | 'cli'>('approvals')
+const agentShots = computed(() => ({
+  approvals: {
+    shot: 'workspace-kubernetes-agent.webp',
+    alt: m.value.home.agentShots.approvals.alt,
+    caption: m.value.home.agentShots.approvals.caption,
+  },
+  cli: {
+    shot: 'workspace-cli-list.webp',
+    alt: m.value.home.agentShots.cli.alt,
+    caption: m.value.home.agentShots.cli.caption,
+  },
+}))
+
+const agentRowIcons = [Terminal, ShieldCheck, Route, Bot] as const
 const agentRows = computed(() =>
   m.value.home.agentRows.map((row, i) => ({
     icon: agentRowIcons[i]!,
@@ -75,7 +91,7 @@ const faqs = computed(() => {
           <div class="availability">
             <span>{{ m.home.availOpenSource }}</span>
             <i aria-hidden="true" />
-            <span>{{ m.home.availEarlyAlpha }}</span>
+            <span>{{ m.home.availBeta }}</span>
             <i aria-hidden="true" />
             <span>{{ m.home.availMacos }}<span class="chip">{{ m.home.availAppleSilicon }}</span>{{ m.home.availAndLinux }}</span>
             <i class="chip" aria-hidden="true" />
@@ -212,12 +228,32 @@ const faqs = computed(() => {
 
         <div class="authority__grid">
           <figure class="authority__figure">
+            <div class="seg authority__seg" role="tablist" :aria-label="m.home.agentTabsAria">
+              <button
+                type="button"
+                role="tab"
+                :aria-selected="agentTab === 'approvals'"
+                :class="{ on: agentTab === 'approvals' }"
+                @click="agentTab = 'approvals'"
+              >
+                <ShieldCheck :size="15" aria-hidden="true" /> {{ m.home.agentTabApprovals }}
+              </button>
+              <button
+                type="button"
+                role="tab"
+                :aria-selected="agentTab === 'cli'"
+                :class="{ on: agentTab === 'cli' }"
+                @click="agentTab = 'cli'"
+              >
+                <SquareTerminal :size="15" aria-hidden="true" /> {{ m.home.agentTabCli }}
+              </button>
+            </div>
             <Screenshot
               class="authority__shot"
-              file="workspace-kubernetes-agent.webp"
-              :alt="m.home.agentShotAlt"
+              :file="agentShots[agentTab].shot"
+              :alt="agentShots[agentTab].alt"
             />
-            <figcaption>{{ m.home.agentShotCaption }}</figcaption>
+            <figcaption>{{ agentShots[agentTab].caption }}</figcaption>
           </figure>
 
           <div class="rows authority__rows">
@@ -533,6 +569,25 @@ html:not([data-theme="dark"]) .authority {
 
 .authority__figure {
   margin: 0;
+}
+
+.authority__seg {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+.authority__seg button {
+  color: var(--muted);
+}
+
+.authority__seg button:hover {
+  color: var(--text);
+}
+
+.authority__seg button.on {
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  box-shadow: none;
 }
 
 .authority__shot {

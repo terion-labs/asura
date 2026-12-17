@@ -66,7 +66,7 @@
   "downloadSection": {
     "titleStandalone": "All downloads",
     "titleEmbedded": "Download Asura",
-    "lede": "Free and open source (AGPL-3.0-only) — bring your own AI with no token markup. Early alpha for macOS and Linux. Windows is on the way.",
+    "lede": "Free and open source (AGPL-3.0-only) — bring your own AI with no token markup. Beta for macOS and Linux. Windows is on the way.",
     "macosSubtitle": "Apple silicon · macOS 13 or later",
     "downloadZip": "Download .zip",
     "macosNote": "Signed and notarized. Updates in the app.",
@@ -230,13 +230,13 @@
   },
   "home": {
     "metaTitle": "Terminals, servers, and dev tools — with your own AI",
-    "metaDescription": "A fast, native desktop workspace combining Ghostty terminals, an SSH-routed browser, automatic tmux/Screen continuity, SQL and Redis clients, Docker, Kubernetes, per-workspace VPNs, and an optional bring-your-own-AI agent with no token markup. Nothing to install on your servers.",
+    "metaDescription": "A fast, native desktop workspace combining Ghostty terminals, an SSH-routed browser, automatic tmux/Screen continuity, SQL and Redis clients, Docker, Kubernetes, per-workspace VPNs, CLI agent coordination, and an optional bring-your-own-AI agent with Auto model routing and desktop control. Nothing to install on your servers.",
     "heroHeadline1": "Terminals, servers, and data",
     "heroHeadline2": "in one window, with your own AI.",
-    "heroLede": "Ghostty terminals with automatic reconnects, an SSH-routed browser, SQL and Redis clients, Docker, Kubernetes, per-workspace VPNs, and an optional agent powered by your own AI — built natively, with no token markup and nothing to install on your servers.",
+    "heroLede": "Ghostty terminals with automatic reconnects, an SSH-routed browser, SQL and Redis clients, Docker, Kubernetes, per-workspace VPNs, CLI agent management, and an optional agent powered by your own AI — built natively, with no token markup and nothing to install on your servers.",
     "seeAllPanels": "See all 10 panels",
     "availOpenSource": "Open source (AGPL-3.0)",
-    "availEarlyAlpha": "Early alpha",
+    "availBeta": "Beta",
     "availMacos": "macOS",
     "availAppleSilicon": " (Apple silicon)",
     "availAndLinux": " & Linux",
@@ -312,24 +312,39 @@
     },
     "agentTitle": "An agent inside your tools.",
     "agentEmphasis": "Never behind your back.",
-    "agentLede": "Unlike editor sidebars that only see local files — or tools that lock you into their own token billing — Asura’s in-process agent runs on your own AI inside the terminals, SSH-routed browsers, databases, and clusters you already have open, under strict permission gates.",
-    "agentShotAlt": "Asura Kubernetes panel next to the AI Agent proposing a deployment scale from 2 to 3 replicas with Deny and Approve Once buttons",
-    "agentShotCaption": "Real approval card in Ask mode: the exact target and diff wait for your click, and secrets stay hidden from the model by default.",
+    "agentLede": "Use Asura’s in-process agent on your own AI across terminals, SSH-routed browsers, databases, clusters, and even other desktop apps — or launch and coordinate CLI agents like Codex and Claude Code across workspaces under the same permission gates.",
+    "agentTabsAria": "Agent views",
+    "agentTabApprovals": "Built-in agent",
+    "agentTabCli": "CLI agents",
+    "agentShots": {
+      "approvals": {
+        "alt": "Asura Kubernetes panel next to the AI Agent proposing a deployment scale from 2 to 3 replicas with Deny and Approve Once buttons",
+        "caption": "Real approval card in Ask mode: the exact target and diff wait for your click, and secrets stay hidden from the model by default."
+      },
+      "cli": {
+        "alt": "Asura CLI Agents sidebar tracking a Codex session waiting for permission and a nested Claude Code worker running integration tests across the workspace",
+        "caption": "Track Codex, Claude Code, OpenCode, Gemini CLI, and custom agents across workspaces, jump straight to waiting prompts, and delegate work between panels."
+      }
+    },
     "agentRows": [
       {
-        "title": "Zero footprint on remote servers",
-        "body": "The agent runs locally inside Asura and works over plain SSH. It sends real keystrokes — so it can handle interactive prompts, `vim`, and TUIs — and inspects private web pages through your SSH-routed browser."
+        "title": "Terminals, SSH browsers, and your desktop",
+        "body": "Runs locally over plain SSH with real keystrokes (`vim`, TUIs, prompts), navigates SSH-routed web pages semantically, and — when you opt in — operates other native desktop apps through the OS accessibility tree (never Asura’s own windows, never password fields)."
       },
       {
         "title": "Ask before changing state",
-        "body": "Commands, file edits, SQL writes, and Kubernetes changes wait for your approval in Ask mode. Kubernetes and desktop actions start turned off. Press any key in a terminal to take back input control instantly."
+        "body": "Commands, file edits, SQL writes, Kubernetes changes, and every click or keystroke in another desktop app wait for your approval. Kubernetes and desktop control start turned off. Press any key in a terminal to take back input immediately."
       },
       {
-        "title": "Bring your own AI — never buy tokens from us",
-        "body": "Use your own API keys, subscriptions, or local Ollama models directly — Asura never resells tokens or sits in the middle. Connect Anthropic, OpenAI, OpenRouter, GitHub Copilot, or external agents over localhost MCP, or leave AI turned off."
+        "title": "Bring your own AI — with Auto model routing",
+        "body": "Use your own API keys, GitHub Copilot, or local Ollama models with zero token markup. Enable **Auto** to let a decision model pick the right candidate model and reasoning effort per message while preserving your prompt cache."
+      },
+      {
+        "title": "Manage and coordinate CLI agents",
+        "body": "Launch, monitor, and switch to Codex, Claude Code, OpenCode, Gemini CLI, and custom CLI agents in the **CLI Agents** sidebar — and let local agents delegate tasks, exchange messages, and call Asura workspace tools under your approvals."
       }
     ],
-    "agentMore": "How permissions, secrets, and MCP work",
+    "agentMore": "Explore desktop control, Auto routing, CLI agents, and permissions",
     "securityTitle": "Security beyond",
     "securityEmphasis": "the SSH tunnel.",
     "securityLede": "SSH encrypts traffic to your server. Asura also protects what stays on your laptop.",
@@ -370,7 +385,7 @@
       },
       {
         "q": "Which platforms are supported right now?",
-        "a": "Asura is in early alpha with signed, notarized builds for {shipped}, plus unsigned builds (.deb, .rpm, AppImage, .tar.gz) for {linux}. The Linux Docker panel is read-only, and the Git panel and isolated workspaces currently ship on macOS. {upcoming}."
+        "a": "Asura is in beta with signed, notarized builds for {shipped}, plus unsigned builds (.deb, .rpm, AppImage, .tar.gz) for {linux}. The Linux Docker panel is read-only, and the Git panel and isolated workspaces currently ship on macOS. {upcoming}."
       }
     ]
   },
@@ -444,7 +459,7 @@
     "stackNetworkBody": "Built-in userspace engines for {networkRoutes}.",
     "stackPlatformsTitle": "Desktop platforms",
     "stackMacos": "**macOS:** {shipped} (signed and notarized, in-app updates).",
-    "stackLinux": "**Linux:** {linux} (unsigned early alpha; the Docker panel is currently read-only, and the Git panel and isolated workspaces are currently macOS-only).",
+    "stackLinux": "**Linux:** {linux} (unsigned beta; the Docker panel is currently read-only, and the Git panel and isolated workspaces are currently macOS-only).",
     "stackWindows": "**Windows:** {upcoming}.",
     "stackDownloadMore": "Download for your platform"
   },
@@ -513,10 +528,10 @@
     "vpnIsolatedDesc": "The VM enforces the kill switch at the network boundary. Use this when every process in the guest must stop sending traffic if the tunnel fails.",
     "vpnLink": "Read the isolation design",
     "agentTitle": "What can an AI agent see and do?",
-    "agentP1": "AI is optional. If you enable it, set permissions for each capability in the workspace. In Ask mode, review the proposed action and its target before you approve it once or deny it. Typing in a terminal takes back control from the agent.",
+    "agentP1": "AI is optional. If you enable it, set permissions for each capability in the workspace. In Ask mode, review the proposed action and its target before you approve it once or deny it. Typing in a terminal takes back control from the agent. Optional desktop automation starts off, never observes or operates Asura’s own windows, and refuses secure password fields.",
     "agentShotAlt": "AI Agent asking permission to open fleet.example.dev in the browser, with Deny and Approve Once buttons",
     "agentShotCaption": "Approving this request allows one navigation to the displayed address.",
-    "agentP2": "Asura gives the agent a handle to a session without handing over the saved password. It redacts recognized secrets pasted into chat by default. Review shared terminal output separately, since commands can print sensitive values.",
+    "agentP2": "Asura gives the agent a handle to a session without handing over the saved password, and redacts recognized secrets pasted into chat by default — including before Auto model routing inspects a prompt. CLI agents granted Asura tools obey the same workspace permissions, approvals, and instant revocation. Review shared terminal output separately, since commands can print sensitive values.",
     "agentPermissionsLink": "Compare permission modes",
     "agentThreatModelLink": "Read the agent threat model",
     "dataTitle": "What leaves my machine?",
@@ -543,20 +558,22 @@
     "finishCta": "Download for macOS or Linux"
   },
   "ai": {
-    "metaTitle": "AI agent, permissions, and privacy",
-    "metaDescription": "Learn how Asura’s optional in-process AI agent works inside your terminals, SSH-routed browser, databases, and Kubernetes clusters with explicit approvals, instant keyboard takeover, and credential vaults.",
+    "metaTitle": "AI agent, desktop control, Auto routing, and CLI agents",
+    "metaDescription": "Learn how Asura’s optional in-process AI agent works across terminals, SSH-routed browsers, databases, Kubernetes, and other desktop apps — plus Auto model selection and native CLI agent management and cross-agent coordination.",
     "heroHeadline": "Your own AI,",
     "heroEmphasis": "inside your tools.",
-    "heroLede": "Bring your own API keys, existing provider plan, or local Ollama models — Asura never sells tokens or forces a hosted proxy. Let an optional agent work in your terminals, browsers, databases, and clusters.",
+    "heroLede": "Bring your own API keys, provider plans, or local Ollama models — Asura never sells tokens. Drive terminals, browsers, clusters, and desktop apps with explicit approvals, route each message automatically with Auto, or manage and coordinate CLI agents like Codex and Claude Code.",
     "heroCta": "Compare permissions",
     "topicsAria": "AI topics",
     "topics": {
-      "agent": "Agent controls",
+      "agent": "Agent & desktop",
+      "routing": "Auto routing",
+      "cli": "CLI agents",
       "permissions": "Permissions",
       "data": "Data sharing"
     },
-    "agentTitle": "How does the agent work?",
-    "agentLede": "The agent runs locally inside Asura and works in the sessions you already have open. You don’t need to install anything on your servers.",
+    "agentTitle": "Built-in agent and desktop control",
+    "agentLede": "The agent runs locally inside Asura across the sessions you already have open — with nothing to install on remote servers, and optional governed control of other apps on your computer.",
     "agentShotAlt": "Asura asking for explicit approval to scale deployment/api from 2 to 3 replicas, with Deny and Approve Once buttons and raw secret redaction enabled",
     "agentShotCaption": "Ask-mode approval for a Kubernetes mutation: exact cluster, namespace, and diff are shown before execution, with secret redaction active at the bottom right.",
     "agentRows": [
@@ -565,8 +582,12 @@
         "body": "Sends real keystrokes over your existing SSH session — so it can handle interactive prompts, `vim`, and TUIs — and inspects SSH-tunneled web pages through semantic accessibility snapshots instead of guessed coordinates."
       },
       {
+        "title": "Controls other desktop apps through accessibility",
+        "body": "When you opt in and grant OS Accessibility access, the agent can inspect windows and operate other native desktop apps (Xcode, vendor GUIs, system dialogs) via short-lived accessibility element refs — never blind screen coordinates. A hard self-operation guard blocks Asura’s own windows so the model can never click its own approval cards, and secure password fields are always refused."
+      },
+      {
         "title": "Typed approvals with exact targets",
-        "body": "In Ask mode, every state-changing action displays the exact resource, command, or preview diff. Approve once or deny in one click."
+        "body": "In Ask mode, every state-changing action displays the exact resource, command, or preview diff. Approve once or deny in one click. Clicks, keystrokes, app launches, and closes in other desktop apps always require explicit approval."
       },
       {
         "title": "Instant keyboard takeover",
@@ -577,23 +598,62 @@
         "body": "The agent uses session handles to work with saved connections. Asura retrieves credentials from the vault when it connects and redacts recognized secrets pasted into chat by default."
       }
     ],
+    "routingTitle": "Automatic model selection (Auto)",
+    "routingLede": "Let a fast decision model pick the right model and reasoning effort for each message — using your own providers, with zero token markup.",
+    "routingRows": [
+      {
+        "title": "Define 2 to 8 candidates in plain language",
+        "body": "Configure your candidate list in **Settings → AI** by pairing each provider, model, and reasoning effort with a short description of the work it suits. You can even list the same model twice at different reasoning efforts."
+      },
+      {
+        "title": "Works with decision APIs or any chat model",
+        "body": "Use TypeSafe’s System One protocol (also served by OpenRouter), OpenAI’s Decisions API (also served by GitHub Copilot), or any ordinary chat model as the router. Select **Auto** in the chat model menu; picking a model by hand turns Auto off for that panel."
+      },
+      {
+        "title": "Protects prompt caches, images, and secrets",
+        "body": "The router runs through the same hidden-content secret protection as your chat, skips candidates whose provider does not accept attached images, keeps the current conversation’s model unless confidence is high (preserving your prompt cache), and falls back cleanly to your previous or default model if the router is unavailable."
+      }
+    ],
+    "cliTitle": "Agents beyond Asura’s: manage & coordinate CLI agents",
+    "cliLede": "Already using Codex, Claude Code, OpenCode, or Gemini CLI? Asura tracks terminal activity across workspaces, launches installed agents, and lets agents delegate work and talk to each other.",
+    "cliShotAlt": "Asura CLI Agents sidebar showing a Codex session waiting for permission and a nested Claude Code worker running integration tests",
+    "cliShotCaption": "CLI Agents sidebar showing live OSC 7501 progress, a waiting permission prompt, a nested delegated worker, and key badges for Asura Tools access.",
+    "cliRows": [
+      {
+        "title": "One sidebar for every CLI agent across workspaces",
+        "body": "Asura recognizes 19 built-in CLI agents — including Codex, Claude Code, OpenCode, Gemini CLI, Cursor, Copilot CLI, Goose, Grok, Kimi, Amp, and Antigravity CLI — plus your own saved launch profiles per connection. Live OSC 7501 indicators surface running progress, permission requests, failures, and completed work even in background workspaces."
+      },
+      {
+        "title": "Jump straight to the next agent needing input",
+        "body": "Press **Next Agent Needing Input** (`Control+Command+I` on macOS) from anywhere in the window to focus the oldest waiting terminal, expand rows to inspect nested tasks and messages, or pin, rename, mute, interrupt, and move sessions between workspaces."
+      },
+      {
+        "title": "Cross-agent delegation and messaging",
+        "body": "Local Codex and Claude Code sessions get an automatic stdio `asura_terminal` MCP server (no network port, no config edits) plus `$ASURA_CLI` (`agent run`, `send`, `post`, `reply`, `wait`, `inbox`, `read`, `stop`). Agents can spawn worker agents in tabs or splits, exchange messages, wait on results, and call Asura’s browser, file, process, and layout tools under your workspace approvals."
+      },
+      {
+        "title": "Skills, hooks, and instant revocation",
+        "body": "Run `$ASURA_CLI skill setup` once to install optional skills and startup hooks for manually launched Codex, Claude Code, Antigravity CLI, OpenCode, or Pi sessions. Clearing **Allow Asura Tools** on any row revokes access for that agent and all its workers immediately."
+      }
+    ],
+    "cliDocLink": "Read the CLI agents & activity guide",
     "permissionsTitle": "What can the agent do on its own?",
     "permissionsLede": "Set a permission level for each capability in each workspace.",
     "permissions": [
       {
         "level": "Off",
         "badge": "Disabled",
-        "text": "The capability is completely unavailable to the agent. Kubernetes and desktop app automation start Off by default."
+        "text": "The capability is completely unavailable to the agent. Kubernetes and all three desktop automation levels (data, interaction, and control) start Off by default; desktop control can only be turned on manually in Settings."
       },
       {
         "level": "Ask",
         "badge": "Default for changes",
-        "text": "Every proposed command, file edit, SQL write, or cluster mutation pauses and shows its exact target until you click Approve Once or Deny."
+        "text": "Every proposed command, file edit, SQL write, cluster mutation, or desktop app action pauses and shows its exact target until you click Approve Once or Deny."
       },
       {
         "level": "Auto",
         "badge": "Routine & read-only",
-        "text": "Allows eligible observations and routine actions without prompting each time. Clicks and keystrokes in other desktop apps still require approval."
+        "text": "Allows eligible observations and routine actions without prompting each time. Clicks, keystrokes, text entry, and app launches or closes in other desktop apps still require explicit approval."
       },
       {
         "level": "Full access",
@@ -606,11 +666,11 @@
     "dataLocalTitle": "Stays on your computer",
     "dataLocalBody": "The agent runs inside the desktop app. Asura stores saved credentials in [your credential vault](credentials). Secrets printed in the terminal can still appear in output you share with a model.",
     "dataModelTitle": "Direct to your own model — zero middleman",
-    "dataModelBody": "Bring your own keys or local models. Messages, selected terminal output, and inspected page content go directly from your machine to your configured provider — never through an Asura proxy or token billing layer — or stay 100% local with Ollama.",
+    "dataModelBody": "Bring your own keys or local models. Messages, selected terminal output, and inspected page content go directly from your machine to your configured provider (and to your chosen Auto decision model, after the same secret redaction) — never through an Asura proxy or token billing layer — or stay 100% local with Ollama.",
     "dataSupportedNow": "**Supported now:** {providers}.",
     "dataComingSoon": "Coming soon: {providersComingSoon}.",
     "dataMcpTitle": "External agents over localhost MCP",
-    "dataMcpBody": "Prefer using Claude Code, Codex, or another MCP client? Turn on Asura’s opt-in localhost MCP server (off by default). External tools go through the exact same workspace permissions, approval prompts, and audit trail.",
+    "dataMcpBody": "Prefer connecting an external MCP harness outside Asura’s terminals? Turn on Asura’s opt-in localhost MCP server (off by default). External tools go through the exact same workspace permissions, approval prompts, and audit trail.",
     "dataMcpLink": "Read the MCP setup guide"
   },
   "start": {
@@ -618,7 +678,7 @@
     "metaDescription": "Download Asura for macOS (Apple silicon) or Linux (.deb, .rpm, AppImage, .tar.gz), install in seconds, and test your first SSH-routed workspace.",
     "heroHeadline": "Get Asura for",
     "heroEmphasis": "macOS and Linux.",
-    "heroLede": "Free and open source under AGPL-3.0-only. The early alpha runs on Apple silicon and Linux. Windows is on the way.",
+    "heroLede": "Free and open source under AGPL-3.0-only. The beta runs on Apple silicon and Linux. Windows is on the way.",
     "heroCta": "Installation guide",
     "installTitle": "Up and running in a minute.",
     "installLede": "On macOS, unzip and drag Asura to Applications (signed and notarized, with in-app updates). On Linux, copy the package command below.",
@@ -667,7 +727,7 @@
       },
       {
         "q": "What are the current platform differences between macOS and Linux?",
-        "a": "Asura for {shipped} includes the Git panel, isolated workspaces, signed builds, and in-app updates. Early builds for {linux} are unsigned and include a read-only Docker panel. {upcoming}."
+        "a": "Asura for {shipped} includes the Git panel, isolated workspaces, signed builds, and in-app updates. Beta builds for {linux} are unsigned and include a read-only Docker panel. {upcoming}."
       },
       {
         "q": "Can I use Asura purely locally without any remote servers or AI?",
@@ -832,7 +892,7 @@
         },
         {
           "q": "Is Docker supported on both macOS and Linux?",
-          "a": "Yes, though in the current early Linux alpha, the Docker panel is read-only (container inspection and log streaming). Full container actions ship on macOS."
+          "a": "Yes, though in the current Linux beta, the Docker panel is read-only (container inspection and log streaming). Full container actions ship on macOS."
         }
       ]
     },
@@ -989,39 +1049,39 @@
       ]
     },
     "ai-agent": {
-      "label": "Safe AI Operations",
+      "label": "Safe AI & CLI Agents",
       "audience": "Teams Using AI on Real Systems",
-      "summary": "Bring your own AI agent inside your terminals, SSH-routed browsers, databases, and clusters — no token markup, with Ask-mode approvals, instant keyboard takeover, and credential vaults.",
-      "pageTitle": "Asura for safe AI-assisted server and dev workflows",
-      "description": "An optional, bring-your-own-AI in-process agent with no token markup that operates inside real SSH terminals, private browsers, databases, and Kubernetes clusters — with explicit approval prompts, instant keyboard takeover, vault-backed credentials, and localhost MCP.",
+      "summary": "Use your own AI across terminals, SSH browsers, clusters, and desktop apps with Auto model routing — or launch, monitor, and coordinate CLI agents like Codex and Claude Code across workspaces.",
+      "pageTitle": "Asura for safe AI operations and CLI agent coordination",
+      "description": "An optional, bring-your-own-AI in-process agent with desktop app control, Auto model selection, explicit approvals, and native management and cross-agent delegation for CLI agents like Codex and Claude Code.",
       "hero": {
-        "headline": "An agent you",
-        "emphasis": "can interrupt.",
-        "lede": "Inspect a failing deployment with your own AI — API keys, Copilot, or local Ollama, with no token markup from us. Review proposed changes in Ask mode and take back the terminal with a keystroke.",
+        "headline": "Every agent you run,",
+        "emphasis": "under your control.",
+        "lede": "Run Asura’s built-in agent across terminals, browsers, clusters, and desktop apps with Auto model selection — or launch and coordinate Codex, Claude Code, and other CLI agents across workspaces with zero token markup.",
         "alt": "Asura AI Agent waiting for approval to open fleet.example.dev in the embedded browser beside an SSH terminal"
       },
       "comparisons": [
         {
-          "before": "Copying and pasting terminal output, SQL errors, and screenshots into a separate AI chat window.",
-          "after": "The agent sees the active workspace’s terminals, SSH-routed browser pages, databases, and clusters directly — no server agent required."
+          "before": "Copying terminal output, SQL errors, and screenshots into a separate AI chat window — or finishing native desktop dialog steps by hand.",
+          "after": "The built-in agent works inside your terminals, SSH browsers, databases, clusters, and (when enabled) other native desktop apps via accessibility refs."
         },
         {
-          "before": "Letting an autonomous CLI agent run unreviewed shell commands or accidentally leak environment secrets.",
-          "after": "Mutating actions wait for your click in Ask mode, the agent uses session handles, and typing takes back the terminal instantly."
+          "before": "Switching models by hand for simple vs. hard prompts, or paying marked-up token fees through a closed proxy.",
+          "after": "Bring your own keys or Ollama, and turn on Auto so a decision model picks the right candidate model and reasoning effort per message while keeping your prompt cache."
         },
         {
-          "before": "Being forced to buy marked-up AI tokens or another locked-in subscription through a third-party cloud proxy.",
-          "after": "Bring your own API key or existing plan, run 100% locally with Ollama, or connect Claude Code or Codex over localhost MCP — we never resell tokens."
+          "before": "Losing track of five Codex and Claude Code terminals across tabs and manually copy-pasting handoffs between them.",
+          "after": "Monitor every CLI agent in one sidebar, jump straight to waiting prompts, and let agents delegate tasks and exchange results with each other."
         }
       ],
       "examples": {
         "approval": {
-          "label": "Approvals",
-          "title": "Approve every mutation with the exact target and preview diff in view",
-          "scenario": "Ask the agent to investigate a failing rollout or scale a deployment. In Ask mode, it gathers read-only evidence first, then stops on a typed approval card showing the exact cluster, resource, and change before running anything.",
+          "label": "Approvals & desktop",
+          "title": "Approve every mutation — from Kubernetes changes to other desktop apps",
+          "scenario": "Ask the agent to inspect a failing rollout or complete a step in another native app on your desktop. It gathers read-only context first, then pauses on a typed approval card showing the exact target before changing anything.",
           "points": [
             "Four capability levels per workspace: Off, Ask (default for changes), Auto (routine and read-only), and time-bounded Full access.",
-            "Kubernetes and desktop app automation start Off by default until you explicitly enable them.",
+            "Desktop automation uses accessibility element refs (never blind coordinates), blocks Asura’s own windows, refuses password fields, and requires explicit approval for every click, keystroke, launch, or close.",
             "Raw secrets pasted into chat stay redacted by default before messages leave your computer."
           ],
           "alt": "Kubernetes deployment approval showing the target cluster and a proposed change from two replicas to three"
@@ -1033,20 +1093,31 @@
           "points": [
             "Zero footprint on remote machines: the agent runs locally in-process and talks over your normal SSH session.",
             "Press any key in a terminal the agent is using and its input lease is revoked immediately.",
-            "Switch models mid-conversation without losing visible chat history or workspace context."
+            "Switch models manually or with Auto mid-conversation without losing visible chat history or workspace context."
           ],
           "alt": "Asura AI Agent running a command in the highlighted production-api terminal with a Cancel Action button"
         },
         "models": {
-          "label": "Models & MCP",
-          "title": "Bring your own AI — no token markup, or connect Claude Code and Codex over MCP",
-          "scenario": "Asura never forces you to buy tokens from us. Plug in your existing provider keys or subscriptions, run local open-weight models through Ollama, or turn on Asura’s opt-in localhost MCP server so external coding agents operate your panels under the exact same workspace approvals.",
+          "label": "Auto & models",
+          "title": "Bring your own AI — with Auto model selection and zero token markup",
+          "scenario": "Plug in your existing provider keys, GitHub Copilot, or local Ollama models. Enable Auto in Settings to let a decision model (System One, OpenRouter, OpenAI Decisions, or a chat model) pick from 2 to 8 candidate models and reasoning efforts per message.",
           "points": [
             "Supported providers: {providers}.",
-            "Localhost MCP server is off by default; when enabled, external agents inherit Asura’s permissions, approvals, and audit trail.",
+            "Auto respects secret redaction, skips models that cannot accept attached images, and holds the current model unless confidence is high so your prompt cache stays warm.",
             "Turn AI off completely anytime — every panel in Asura is a full-featured native tool on its own."
           ],
           "alt": "New AI Provider settings showing the OpenAI endpoint, default model, and API key authentication"
+        },
+        "cli": {
+          "label": "CLI agents",
+          "title": "Manage and coordinate Codex, Claude Code, and 17+ other CLI agents",
+          "scenario": "Launch installed CLI agents across workspaces from one sidebar, see live OSC 7501 progress and permission prompts at a glance, and let agents delegate tasks to sibling or worker panels over Asura’s built-in terminal MCP server and CLI.",
+          "points": [
+            "Recognizes 19 built-in CLI agents (Codex, Claude Code, OpenCode, Gemini CLI, Cursor, Copilot CLI, Goose, Grok, Kimi, Amp, Antigravity CLI, and more) plus custom saved profiles per connection.",
+            "Press Next Agent Needing Input from anywhere to jump straight to the oldest blocked prompt, or pin, rename, mute, and move agent sessions.",
+            "Local Codex and Claude Code sessions automatically get the stdio asura_terminal MCP server and $ASURA_CLI for delegating, messaging, waiting, and calling Asura workspace tools under your permissions."
+          ],
+          "alt": "Asura CLI Agents sidebar tracking a Codex session waiting for permission and a nested Claude Code worker running integration tests"
         }
       },
       "faqs": [
