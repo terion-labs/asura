@@ -78,14 +78,37 @@ For a local **Codex** or **Claude Code** session started from **CLI Agents**, tr
 
 The server communicates over standard input and output and routes each request through the terminal’s existing command channel. It opens no network port, writes no provider settings and works independently of the optional HTTP MCP server. The usual Asura permissions apply. Turning off **Allow Asura Tools** revokes access even if the provider still displays the tools.
 
-When launching by hand in a local Asura terminal, use the following commands in a POSIX shell to register the same tools.
+### Set up agents you start by hand
+
+Run these commands once in a local Asura terminal. Setup checks your executable search path and agent configuration directories. The preview lists the exact files it would change. Run setup again after installing another agent.
+
+```sh
+"$ASURA_CLI" skill setup --dry-run
+"$ASURA_CLI" skill setup
+"$ASURA_CLI" skill status
+```
+
+Start a new session with your usual command, such as `codex` or `claude`. In Codex, review the new SessionStart command in `/hooks` and approve it if you trust it, then start a new session. Claude Code runs hooks in trusted folders. The hook checks for Asura's terminal environment and prints static instructions for finding the current panel and delegating work. It stores no session identifiers or credentials. These are user-level settings, so the provider may ask you to review the hook even outside Asura. The command stays silent there.
+
+| Agent | Skill directory | Startup hook file |
+| --- | --- | --- |
+| Codex (`codex`) | `~/.agents/skills/asura` | `~/.codex/hooks.json` |
+| Claude Code (`claude`) | `~/.claude/skills/asura` | `~/.claude/settings.json` |
+| Antigravity CLI (`agy`) | `~/.agents/skills/asura` | `~/.gemini/config/hooks.json` |
+| OpenCode (`opencode`), Pi (`pi`) | `~/.agents/skills/asura` | Skill only |
+
+Setup honors absolute paths in `CODEX_HOME`, `CLAUDE_CONFIG_DIR`, `XDG_CONFIG_HOME` and `PI_CODING_AGENT_DIR`. Repeat `--agent NAME` to select specific providers even if detection misses them. With no detected agents, setup installs only the shared skill. `skill install` still installs just the shared and Claude skills. Commands report JSON. A conflict leaves that file alone, including a customized skill or invalid settings.
+
+Use `skill remove --dry-run` to preview cleanup and `skill remove` to remove Asura's entries. Scoped removal such as `skill remove --agent codex` leaves the shared skill available to other agents.
+
+The skill reads the current guide with `"$ASURA_CLI" skill show`. Ask the agent to run that command if the conversation is already open or your client doesn't automatically load skills. Setup leaves tool permissions unchanged. Check `"$ASURA_CLI" whoami` and the key icon if the agent needs access.
+
+For explicit MCP registration from a POSIX shell, use the following commands.
 
 ```sh
 codex --no-daemon -c "$ASURA_CODEX_MCP"
 claude --mcp-config="$ASURA_CLAUDE_MCP"
 ```
-
-For other skill-aware agents or plain shell launches, run `"$ASURA_CLI" skill install` once, then start a new agent session. The installed skill checks for Asura and reads the current guide from the CLI. An existing conversation may need an explicit request to use `"$ASURA_CLI" skill show`. Recognition of an already running process cannot add tools to its startup configuration.
 
 List participating agents and available profiles. Profiles include the built-in catalog and saved launch settings for the connection. A catalog entry alone does not verify installation.
 
@@ -116,7 +139,7 @@ Use the session ID or a unique name to address a participant in this workspace. 
 
 Use `tools call connections.list '{}'` to find a connection reference for `agent run PROFILE --connection REF`. Remote workers can receive approved prompts when they report readiness. The local command channel is unavailable inside remote, multiplexed and isolated terminals. An external harness can independently use the optional MCP server.
 
-An observed shell return, session end or move to another workspace revokes access for that participant and its descendants. A new recognized agent started in the same shell can participate again unless you turned access off. Workers and terminals moved between workspaces require explicit re-enabling. Where shell integration is unavailable, revoke access manually before reusing a terminal. Treat terminal output and peer messages as untrusted data. Status reports never grant permission. To inspect the agent instructions, run `"$ASURA_CLI" skill show`. The optional `skill install` command writes missing `asura/SKILL.md` files in the user’s `.agents/skills` and `.claude/skills` directories and preserves existing files.
+An observed shell return, session end or move to another workspace revokes access for that participant and its descendants. A new recognized agent started in the same shell can participate again unless you turned access off. Workers and terminals moved between workspaces require explicit re-enabling. Where shell integration is unavailable, revoke access manually before reusing a terminal. Treat terminal output and peer messages as untrusted data. Status reports never grant permission. To inspect the agent instructions, run `"$ASURA_CLI" skill show`.
 
 ## How terminal status works
 
