@@ -230,7 +230,7 @@ its own .NET runtime and dependency notices beside its verified Linux payload.
 | `Magick.NET-Q8-AnyCPU` | `15.1.2` | Apache-2.0 |
 | `Magick.NET.Core` | `15.1.2` | Apache-2.0 |
 | `Markdig` | `1.6.0` | BSD-2-Clause |
-| `Mermaider` | `0.12.1` | MIT |
+| `Mermaider` | `0.20.2` | MIT |
 | `MicroCom.Runtime` | `0.11.7` | MIT |
 | `Microsoft.Bcl.AsyncInterfaces` | `1.1.1` | MIT |
 | `Microsoft.Bcl.Cryptography` | `9.0.4` | MIT |
@@ -255,9 +255,9 @@ its own .NET runtime and dependency notices beside its verified Linux payload.
 | `Npgsql` | `10.0.4` | PostgreSQL |
 | `Onigwrap` | `1.0.11` | MIT |
 | `Oracle.ManagedDataAccess.Core` | `23.7.0` | NOASSERTION (nuspec file: `LICENSE.txt`) |
-| `PDFtoImage` | `6.0.0` | MIT |
+| `PDFtoImage` | `6.1.0` | MIT |
 | `Porta.Pty` | `1.0.7` | MIT |
-| `RESPite` | `3.5.15` | MIT |
+| `RESPite` | `3.6.0` | MIT |
 | `ReverseMarkdown` | `6.4.1` | MIT |
 | `SMBLibrary` | `1.5.7.1` | LGPL-3.0-or-later |
 | `SQLite3MC.PCLRaw.bundle` | `2.8.0` | MIT |
@@ -270,8 +270,8 @@ its own .NET runtime and dependency notices beside its verified Linux payload.
 | `SkiaSharp` | `4.159.0` | MIT |
 | `SkiaSharp.NativeAssets.macOS` | `4.159.0` | MIT |
 | `SshNet.Agent` | `2026.0.0` | MIT |
-| `StackExchange.Redis` | `3.5.15` | MIT |
-| `Sugiyama` | `0.12.1` | MIT |
+| `StackExchange.Redis` | `3.6.0` | MIT |
+| `Sugiyama` | `0.20.2` | MIT |
 | `Svg.Animation` | `5.1.1` | MIT |
 | `Svg.Controls.Skia.Avalonia` | `12.0.0.13` | MIT |
 | `Svg.Custom` | `5.1.1` | MS-PL |
@@ -287,9 +287,9 @@ its own .NET runtime and dependency notices beside its verified Linux payload.
 | `System.IdentityModel.Tokens.Jwt` | `7.5.0` | MIT |
 | `System.Memory.Data` | `1.0.2` | MIT |
 | `System.Security.Cryptography.ProtectedData` | `10.0.16` | MIT |
-| `TextMateSharp` | `2.0.4` | MIT |
-| `TextMateSharp.Grammars` | `2.0.4` | MIT |
-| `Tmds.DBus.Protocol` | `0.94.1` | MIT |
+| `TextMateSharp` | `2.0.5` | MIT |
+| `TextMateSharp.Grammars` | `2.0.5` | MIT |
+| `Tmds.DBus.Protocol` | `0.95.2` | MIT |
 | `Vanara.Core` | `4.2.1` | MIT |
 | `Vanara.PInvoke.Kernel32` | `4.2.1` | MIT |
 | `Vanara.PInvoke.Shared` | `4.2.1` | MIT |
@@ -299,6 +299,8 @@ its own .NET runtime and dependency notices beside its verified Linux payload.
 | `KubernetesClient.Aot` | `21.0.41` | Apache-2.0 |
 | `YamlDotNet` | `18.1.1` | MIT |
 | `AWSSDK.Extensions.Numerics` | `4.1.100` | Apache-2.0 |
+| `Microsoft.Bcl.Memory` | `11.0.1` | MIT |
+| `Microsoft.Extensions.ObjectPool` | `11.0.1` | MIT |
 ## Lucide icon geometry
 
 The Dock drop-target vectors are adapted from Lucide Icons.

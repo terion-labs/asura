@@ -125,9 +125,9 @@ public sealed class SingleInstanceProcessBoundaryTests
                 await Task.Delay(TimeSpan.FromMilliseconds(10), lifetime.Token);
             }
         }
-        catch (OperationCanceledException) when (lifetime.IsCancellationRequested)
+        catch (OperationCanceledException exception) when (lifetime.IsCancellationRequested)
         {
-            throw new TimeoutException($"Timed out waiting for '{Path.GetFileName(path)}'.");
+            throw new TimeoutException($"Timed out waiting for '{Path.GetFileName(path)}'.", exception);
         }
     }
 

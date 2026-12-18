@@ -36,7 +36,7 @@ internal sealed class LinuxPortalNotificationClient : ILinuxPortalNotificationCl
             {
                 if (notification.IsCompletion)
                 {
-                    handler(notification.Exception, default);
+                    handler(notification.CompletionReason, default);
                     return;
                 }
 
