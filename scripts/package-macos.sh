@@ -401,7 +401,7 @@ if [[ -n "${sign_identity}" && ! -x "${sign_notarize_macos}" ]]; then
     exit 1
 fi
 if [[ ! -x "${prepare_avalonia_native}" ]]; then
-    echo "The patched Avalonia Native build helper is unavailable." >&2
+    echo "The Avalonia Native build helper is unavailable." >&2
     exit 1
 fi
 if [[ ! -x "${compile_macos_app_icon}" ]]; then

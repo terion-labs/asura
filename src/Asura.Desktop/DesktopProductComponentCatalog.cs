@@ -7,7 +7,7 @@ internal sealed class DesktopProductComponentCatalog : IProductComponentCatalog
 {
     public IReadOnlyList<ProductComponentViewModel> Components { get; } =
     [
-        new("Avalonia Desktop", "12.1.6", ShellText.AboutComponentDesktopUi, "MIT"),
+        new("Avalonia Desktop", "12.2.2", ShellText.AboutComponentDesktopUi, "MIT"),
         new(
             "Chromium Embedded Framework",
             "150.0.9",
