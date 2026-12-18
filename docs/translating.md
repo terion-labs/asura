@@ -85,8 +85,8 @@ languages, so it is run on demand: after changing a view, or after changing
 translations, for the languages touched.
 
 ```sh
-./scripts/check-design-qa-locales.sh            # every language
-./scripts/check-design-qa-locales.sh de ru ja   # these three
+./scripts/check-design-qa-locales.sh                     # every language
+./scripts/check-design-qa-locales.sh de uk fi ja th vi   # recommended layout checks
 ```
 
 It reports a place when a label ends in an ellipsis, runs past its box, is
