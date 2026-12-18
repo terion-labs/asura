@@ -873,13 +873,13 @@
       "nuspecLicense": "MIT"
     },
     {
-      "identity": "Microsoft.Extensions.AI.Abstractions/10.11.0",
+      "identity": "Microsoft.Extensions.AI.Abstractions/11.1.0",
       "kind": "nuget",
       "depsType": "package",
       "licenseDeclared": "MIT",
       "nuGetId": "Microsoft.Extensions.AI.Abstractions",
-      "contentHash": "h4DX/TdJU4fk1GGaf19n6Kujkj6VXbGeL4UEOsQ8+ZJC5fVApPauokCtvBP684BYbczUYZQNfo1mbmyHG4WVSg==",
-      "nupkgSha512": "uCGFTvae/ZLMVdARRH0qVxCRKqfn8ynh4wyOEwlNTKcHTq9pqowdELTWOqL+iCdxgqgapCPumCq1E+EvLrcFlQ==",
+      "contentHash": "LM+MEQoOk7r+QPXSWPePg6WY9qYKLa2kDyzsV6lkpoMCSifrrO5+XlqFmOPKRnqRQKjssVznBtRc2KkAC9U23A==",
+      "nupkgSha512": "lLH98ziYJJPYjcG+bHta8hdrV1ALp7xo1ZuWSTLkaj8Kjg63M47Ht7n41jiEoihT15Mk9yS8bd7qFKizDz4RlQ==",
       "nuspecLicenseType": "expression",
       "nuspecLicense": "MIT"
     },
@@ -998,9 +998,9 @@
       "depsType": "package",
       "licenseDeclared": "Apache-2.0",
       "nuGetId": "ModelContextProtocol",
-      "identity": "ModelContextProtocol/2.4.1",
-      "contentHash": "12asNu6jYqePI7hYq6JaH4NkUhaX4PCYRPEzCTI7wb70NR85wTSlsVqyJVZ1meXgRyrliricRro9p4+QN9srMQ==",
-      "nupkgSha512": "88otAiOPmiWcqvWlS8+7JVw6avc1/XuvxRiQbsdUnaOZU9w+/2sMD9338D0gh9ZvAJaiFvMXLdXatFdVLns/kA==",
+      "identity": "ModelContextProtocol/2.5.0",
+      "contentHash": "hydlspxh+1M1DcSS0Ayag6XP2/91zi9dHvhlahilul0U1tRIsDGVHQeTappiY8+c+ICPBWha8k85nwCbKwGH7Q==",
+      "nupkgSha512": "tiC+3lxHmH08PSMiJwP2m6iTCoQsWRruM0qAQKZGSSgL9HqTG0g/8/3jgcI96PTDJS6MznarYw0BqbYrke2iDA==",
       "nuspecLicenseType": "expression",
       "nuspecLicense": "Apache-2.0"
     },
@@ -1009,20 +1009,20 @@
       "depsType": "package",
       "licenseDeclared": "Apache-2.0",
       "nuGetId": "ModelContextProtocol.AspNetCore",
-      "identity": "ModelContextProtocol.AspNetCore/2.4.1",
-      "contentHash": "SS20clzKgS4bmKQi7J7dsYdZiVRjTSDafTR1Y8Fdlg4AQjcr5chCC6fNNMVsk/hdvoBsgTfZTvepMB1MjrydTA==",
-      "nupkgSha512": "26dmc2fddJcgxUY9emgdH5bmVIit8NG2Mdgj5tZpABzfevwX+RGL2tTu5yq4DNGoR0MUFvd9kjYbWURdIy18ow==",
+      "identity": "ModelContextProtocol.AspNetCore/2.5.0",
+      "contentHash": "lRyNbh5CJ4Emyr8ddaAQQKIxnclpg+troV4+HRfwTpxhbBPwKJl8jLgT3RYX4tbFkJayQyz8+Pn/ComoBwtKuA==",
+      "nupkgSha512": "aCPXS1HaC9nDxO4Q8i5mPaJXYqeGDvNqEy1TDG6kjiKQBlnmi4o2mic/ZnfZpIbGfkqnKQyOrLzAB2Ao9sNZjw==",
       "nuspecLicenseType": "expression",
       "nuspecLicense": "Apache-2.0"
     },
     {
-      "identity": "ModelContextProtocol.Core/2.4.1",
+      "identity": "ModelContextProtocol.Core/2.5.0",
       "kind": "nuget",
       "depsType": "package",
       "licenseDeclared": "Apache-2.0",
       "nuGetId": "ModelContextProtocol.Core",
-      "contentHash": "wo7SzY5Ro6+YEPFpONnODZVz5rQQ/mKw0NziJr0iM6fvMpmbUAvlVBdK8DlXDeQS93YS3EmYCt4UueCxPSYzBg==",
-      "nupkgSha512": "FSJuHZYGU+DumuNEOY8ITHsIapCiTNxbleEoK7AzRBRApyMjG5cAs3JwQ1hQM+yr8HxcHmu3XoOhb4Z30b+0Tg==",
+      "contentHash": "GoiMvkmhSmjaE8ZpxbVjCXvtbPV7iR8bqmNZ+GwtGA9t17MXzXv2lEsy6BW1JhivkXFAJYhJ5Ph8cd+rc11FTw==",
+      "nupkgSha512": "xXfLuKmzharJx7g2Fm2DjqYHgW/F/ZgXslTi+G/iZ00e2KKQ19Vruyb/ohSVgyN1pMbhqt0YTc+9o5lpebndnA==",
       "nuspecLicenseType": "expression",
       "nuspecLicense": "Apache-2.0"
     },
@@ -1713,6 +1713,196 @@
           "outputPath": "Microsoft.Extensions.ObjectPool-11.0.1/THIRD-PARTY-NOTICES.TXT",
           "sha256": "c7448ed684305802981ef06c3eb142eeac58a48ffc98e8789a010b75fa07f123",
           "minimumBytes": 58140
+        }
+      ]
+    },
+    {
+      "identity": "Microsoft.Extensions.Caching.Abstractions/11.0.1",
+      "kind": "nuget",
+      "depsType": "package",
+      "licenseDeclared": "MIT",
+      "nuGetId": "Microsoft.Extensions.Caching.Abstractions",
+      "contentHash": "irqICUrhTeHEyP6X9+TkNUO5ycKbgOIkZRRSAHdQzmSMVkfCRLCW1d1eGH1Vqc884xBFqjZRtazu6q+mW8K+kw==",
+      "nupkgSha512": "WN8OedVf23WQX29v2VW2DaBvlFlxEbcjK+6pSgIhC3XGd06BYqn0jhHtTmBfzGl4oNmpJiQKV9Kh11QnUIPo2w==",
+      "nuspecLicenseType": "expression",
+      "nuspecLicense": "MIT",
+      "notices": [
+        {
+          "archivePath": "THIRD-PARTY-NOTICES.TXT",
+          "outputPath": "Microsoft.Extensions.Caching.Abstractions-11.0.1/THIRD-PARTY-NOTICES.TXT",
+          "sha256": "51fe2cc0347f36b3a22952fc7490e7ced90a557d5ce71344c1692f027285e66d",
+          "minimumBytes": 98785
+        }
+      ]
+    },
+    {
+      "identity": "Microsoft.Extensions.Configuration.Abstractions/11.0.1",
+      "kind": "nuget",
+      "depsType": "package",
+      "licenseDeclared": "MIT",
+      "nuGetId": "Microsoft.Extensions.Configuration.Abstractions",
+      "contentHash": "CI0iTr43i1xSmieuS8CqlQ/8zDM8vqMaa2j7kIM7yAodxqVuC+t8J1B9WCqbJ7EGOMwSWg0lQVAP6xAANuVuVg==",
+      "nupkgSha512": "CYqW5IE8jxaRc8dR6zxd91AhRzw3tPuUTPEA7YnZb0nWXVOMCDCaX0BfyAhXBPCBg+P2q9IhW+hDBQgjPZy9fw==",
+      "nuspecLicenseType": "expression",
+      "nuspecLicense": "MIT",
+      "notices": [
+        {
+          "archivePath": "THIRD-PARTY-NOTICES.TXT",
+          "outputPath": "Microsoft.Extensions.Configuration.Abstractions-11.0.1/THIRD-PARTY-NOTICES.TXT",
+          "sha256": "51fe2cc0347f36b3a22952fc7490e7ced90a557d5ce71344c1692f027285e66d",
+          "minimumBytes": 98785
+        }
+      ]
+    },
+    {
+      "identity": "Microsoft.Extensions.DependencyInjection.Abstractions/11.0.1",
+      "kind": "nuget",
+      "depsType": "package",
+      "licenseDeclared": "MIT",
+      "nuGetId": "Microsoft.Extensions.DependencyInjection.Abstractions",
+      "contentHash": "mvuQFlzKlwR+g6igrL1So6G1IpOCDwbAHe46fMoynN1nE9G9QS8v6AZYiefkUYS0wq91kr69AgMufn0MuvvDig==",
+      "nupkgSha512": "OSPL5udcm2yluWYMtXCDr+cq0IbWa1o359JPfJbtAUoKurizOyZ9A9y9WTDruBvFsx52A0jdyeEYrgma47BHAQ==",
+      "nuspecLicenseType": "expression",
+      "nuspecLicense": "MIT",
+      "notices": [
+        {
+          "archivePath": "THIRD-PARTY-NOTICES.TXT",
+          "outputPath": "Microsoft.Extensions.DependencyInjection.Abstractions-11.0.1/THIRD-PARTY-NOTICES.TXT",
+          "sha256": "51fe2cc0347f36b3a22952fc7490e7ced90a557d5ce71344c1692f027285e66d",
+          "minimumBytes": 98785
+        }
+      ]
+    },
+    {
+      "identity": "Microsoft.Extensions.Diagnostics.Abstractions/11.0.1",
+      "kind": "nuget",
+      "depsType": "package",
+      "licenseDeclared": "MIT",
+      "nuGetId": "Microsoft.Extensions.Diagnostics.Abstractions",
+      "contentHash": "H3uU/Gro38Mipeq9/fXmOdaN9dECn36OM+KI1EbGspdAGsA532yXmjbJjbi15SMBxQKWUsFT8lfVbZq8UArJGg==",
+      "nupkgSha512": "4g5125ojQwsM1dhCnjGf7GkqVfOrw3D/oJX3wgNNUA1xbMSoxtQblRtNFy4GybquYwN8eWQCbiExbMi1PEoyZA==",
+      "nuspecLicenseType": "expression",
+      "nuspecLicense": "MIT",
+      "notices": [
+        {
+          "archivePath": "THIRD-PARTY-NOTICES.TXT",
+          "outputPath": "Microsoft.Extensions.Diagnostics.Abstractions-11.0.1/THIRD-PARTY-NOTICES.TXT",
+          "sha256": "51fe2cc0347f36b3a22952fc7490e7ced90a557d5ce71344c1692f027285e66d",
+          "minimumBytes": 98785
+        }
+      ]
+    },
+    {
+      "identity": "Microsoft.Extensions.FileProviders.Abstractions/11.0.1",
+      "kind": "nuget",
+      "depsType": "package",
+      "licenseDeclared": "MIT",
+      "nuGetId": "Microsoft.Extensions.FileProviders.Abstractions",
+      "contentHash": "VDaQcup3yB36H7Yn9hfc6zwY1fWNNk/3rwNUpe/AzrvBUDTlIGVhsepzJkQe9iuHMwAZKjMkLrE3T+H34qr6eQ==",
+      "nupkgSha512": "e5Ppyy+pZcEGCKBLVtfBrU/Rn5xP5ZPplEfsInrGU9g1GWKV5Yrnz8Oz6GERFGj/A5BSMFTk/Vy6EoqMpLsANw==",
+      "nuspecLicenseType": "expression",
+      "nuspecLicense": "MIT",
+      "notices": [
+        {
+          "archivePath": "THIRD-PARTY-NOTICES.TXT",
+          "outputPath": "Microsoft.Extensions.FileProviders.Abstractions-11.0.1/THIRD-PARTY-NOTICES.TXT",
+          "sha256": "51fe2cc0347f36b3a22952fc7490e7ced90a557d5ce71344c1692f027285e66d",
+          "minimumBytes": 98785
+        }
+      ]
+    },
+    {
+      "identity": "Microsoft.Extensions.Hosting.Abstractions/11.0.1",
+      "kind": "nuget",
+      "depsType": "package",
+      "licenseDeclared": "MIT",
+      "nuGetId": "Microsoft.Extensions.Hosting.Abstractions",
+      "contentHash": "VTtIzYt2ktNtdznfFQdEMMzGYZ9F0h+MPy5scfTjWKj3dIYb6EX5GNcbpK7XHoFl/SxQ+0RpLHo8T4h9Ar5org==",
+      "nupkgSha512": "kBuZveS0/U0fTHy8St2CBTg/yxEs88Tg+g+MEmpkKRxkoXl6VnrTg3LE3U6zEQARvccuqRnO0vXqavkrM2OIRg==",
+      "nuspecLicenseType": "expression",
+      "nuspecLicense": "MIT",
+      "notices": [
+        {
+          "archivePath": "THIRD-PARTY-NOTICES.TXT",
+          "outputPath": "Microsoft.Extensions.Hosting.Abstractions-11.0.1/THIRD-PARTY-NOTICES.TXT",
+          "sha256": "51fe2cc0347f36b3a22952fc7490e7ced90a557d5ce71344c1692f027285e66d",
+          "minimumBytes": 98785
+        }
+      ]
+    },
+    {
+      "identity": "Microsoft.Extensions.Logging.Abstractions/11.0.1",
+      "kind": "nuget",
+      "depsType": "package",
+      "licenseDeclared": "MIT",
+      "nuGetId": "Microsoft.Extensions.Logging.Abstractions",
+      "contentHash": "j+PCC0f+zoadnp5WKUi3nEXgKRzT9YngpHyxxcYeWyf9HnJIbnOYRKXfLnrUwtDhwuBvIiBcNMTNxs7tdeWo/A==",
+      "nupkgSha512": "XcVcDANgflc5j731Rot1qxoKKNltKeLVLPGoUlUTBhVjz+ZsY5IoHt9/1lpdw/HOraafO3tzNqphxyi1E1P2LQ==",
+      "nuspecLicenseType": "expression",
+      "nuspecLicense": "MIT",
+      "notices": [
+        {
+          "archivePath": "THIRD-PARTY-NOTICES.TXT",
+          "outputPath": "Microsoft.Extensions.Logging.Abstractions-11.0.1/THIRD-PARTY-NOTICES.TXT",
+          "sha256": "51fe2cc0347f36b3a22952fc7490e7ced90a557d5ce71344c1692f027285e66d",
+          "minimumBytes": 98785
+        }
+      ]
+    },
+    {
+      "identity": "Microsoft.Extensions.Options/11.0.1",
+      "kind": "nuget",
+      "depsType": "package",
+      "licenseDeclared": "MIT",
+      "nuGetId": "Microsoft.Extensions.Options",
+      "contentHash": "MQAQINdGDKuq+vblUVlk+og3IvZJcrMW7ZsFwEIJpjH3sDnexYcDSN5Uwan1buKbqe/YENtZOqqVQDZhrNk+4Q==",
+      "nupkgSha512": "paJYnARXJkqG+dvXEY5ZF9h2uw9A9OREE4B8n1O5EYlfrzfRGW4wcRRFv69YOJgJ1mG4WmtQ6/HxMIn/RQ/Ycw==",
+      "nuspecLicenseType": "expression",
+      "nuspecLicense": "MIT",
+      "notices": [
+        {
+          "archivePath": "THIRD-PARTY-NOTICES.TXT",
+          "outputPath": "Microsoft.Extensions.Options-11.0.1/THIRD-PARTY-NOTICES.TXT",
+          "sha256": "51fe2cc0347f36b3a22952fc7490e7ced90a557d5ce71344c1692f027285e66d",
+          "minimumBytes": 98785
+        }
+      ]
+    },
+    {
+      "identity": "Microsoft.Extensions.Primitives/11.0.1",
+      "kind": "nuget",
+      "depsType": "package",
+      "licenseDeclared": "MIT",
+      "nuGetId": "Microsoft.Extensions.Primitives",
+      "contentHash": "zaBYNedf9nbR/cezCxCbkvAanHcvonSnqZLnp0NbcxrRF4QrweXNVcJdzYgDdy17GjB8hu3D4sMWb0IOw+lh4Q==",
+      "nupkgSha512": "fr7LzDdbGB+FwSEUGThWgSPRLj1GjwaiCbrE9kxvb8DW3NmxmJqz3io3YdvY1vdPj+CTG5f/8bCsA8XIdOLumw==",
+      "nuspecLicenseType": "expression",
+      "nuspecLicense": "MIT",
+      "notices": [
+        {
+          "archivePath": "THIRD-PARTY-NOTICES.TXT",
+          "outputPath": "Microsoft.Extensions.Primitives-11.0.1/THIRD-PARTY-NOTICES.TXT",
+          "sha256": "51fe2cc0347f36b3a22952fc7490e7ced90a557d5ce71344c1692f027285e66d",
+          "minimumBytes": 98785
+        }
+      ]
+    },
+    {
+      "identity": "System.Diagnostics.DiagnosticSource/11.0.1",
+      "kind": "nuget",
+      "depsType": "package",
+      "licenseDeclared": "MIT",
+      "nuGetId": "System.Diagnostics.DiagnosticSource",
+      "contentHash": "ZoXxzRlqESIeIQTa849ROokip2026g20rvyfA5ogrOmhrxXqn7Sqs8Y2iI2vlVVBxACbKlGmIdxGGeRYlauikA==",
+      "nupkgSha512": "wP03pKKXr5G6DSyehywi9i/9P5vQgr0dwbVUxkyLzgKenrvVerK8t5W/mdqE/P3Jq7NfubXpA0IWs3EZK7CQFA==",
+      "nuspecLicenseType": "expression",
+      "nuspecLicense": "MIT",
+      "notices": [
+        {
+          "archivePath": "THIRD-PARTY-NOTICES.TXT",
+          "outputPath": "System.Diagnostics.DiagnosticSource-11.0.1/THIRD-PARTY-NOTICES.TXT",
+          "sha256": "51fe2cc0347f36b3a22952fc7490e7ced90a557d5ce71344c1692f027285e66d",
+          "minimumBytes": 98785
         }
       ]
     }
