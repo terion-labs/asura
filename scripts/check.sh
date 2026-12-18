@@ -63,6 +63,13 @@ python3 "${script_dir}/test-avalonia-source-archive.py"
 "${script_dir}/check-network-native.sh" "${mode}"
 if [[ "${mode}" == --full && "$(uname -s)" == Darwin ]]; then
     "${script_dir}/prepare-avalonia-native-macos.sh"
+    if [[ "$(uname -m)" == arm64 ]]; then
+        # The browser probe is outside Asura.slnx. Only the Native AOT
+        # configuration includes the compiler in its osx-arm64 lock.
+        "${dotnet}" build scripts/acceptance/browser-agent -c Release -r osx-arm64 \
+            -p:AsuraBrowserAcceptanceNativeAot=true -p:RestoreLockedMode=true \
+            --artifacts-path "${repository_dir}/.test-results/browser-agent-aot"
+    fi
 fi
 "${dotnet}" tool restore
 "${dotnet}" restore Asura.slnx --locked-mode
