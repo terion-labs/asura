@@ -1,5 +1,18 @@
 <script setup lang="ts">
-import { ArrowRight, ArrowUpRight, Bot, Hand, KeyRound, LockKeyhole, Network, SlidersHorizontal, Terminal } from '@lucide/vue'
+import {
+  AppWindow,
+  ArrowRight,
+  ArrowUpRight,
+  Bot,
+  Hand,
+  KeyRound,
+  LockKeyhole,
+  Network,
+  Route,
+  SlidersHorizontal,
+  SquareTerminal,
+  Terminal,
+} from '@lucide/vue'
 import { repoUrl } from '~/content/facts'
 
 const { m, fmt, localePath, localizedFacts } = useI18n()
@@ -9,7 +22,7 @@ useSitePage(
   () => m.value.ai.metaDescription,
 )
 
-const agentIcons = [Terminal, LockKeyhole, Hand, KeyRound] as const
+const agentIcons = [Terminal, AppWindow, LockKeyhole, Hand, KeyRound] as const
 const agentRows = computed(() =>
   m.value.ai.agentRows.map((row, i) => ({
     icon: agentIcons[i]!,
@@ -20,6 +33,8 @@ const agentRows = computed(() =>
 
 const topics = computed(() => [
   { id: 'agent', label: m.value.ai.topics.agent, icon: Bot },
+  { id: 'routing', label: m.value.ai.topics.routing, icon: Route },
+  { id: 'cli', label: m.value.ai.topics.cli, icon: SquareTerminal },
   { id: 'permissions', label: m.value.ai.topics.permissions, icon: SlidersHorizontal },
   { id: 'data', label: m.value.ai.topics.data, icon: Network },
 ])
@@ -54,6 +69,38 @@ const topics = computed(() => [
             <p><RichText :text="row.body" /></p>
           </div>
         </div>
+      </section>
+
+      <section id="routing">
+        <h2>{{ m.ai.routingTitle }}</h2>
+        <p>{{ m.ai.routingLede }}</p>
+        <div class="rows">
+          <div v-for="(row, index) in m.ai.routingRows" :key="index">
+            <h3>{{ row.title }}</h3>
+            <p><RichText :text="row.body" /></p>
+          </div>
+        </div>
+      </section>
+
+      <section id="cli">
+        <h2>{{ m.ai.cliTitle }}</h2>
+        <p>{{ m.ai.cliLede }}</p>
+        <figure>
+          <Screenshot
+            file="workspace-cli-list.webp"
+            :alt="m.ai.cliShotAlt"
+          />
+          <figcaption>{{ m.ai.cliShotCaption }}</figcaption>
+        </figure>
+        <div class="rows">
+          <div v-for="(row, index) in m.ai.cliRows" :key="index">
+            <h3>{{ row.title }}</h3>
+            <p><RichText :text="row.body" /></p>
+          </div>
+        </div>
+        <a class="more cli-link" :href="`${repoUrl}/blob/main/docs/terminal-activity-and-cli-agents.md`">
+          {{ m.ai.cliDocLink }} <ArrowUpRight :size="17" aria-hidden="true" />
+        </a>
       </section>
 
       <section id="permissions">
@@ -113,6 +160,7 @@ figure { margin: 28px 0 0; }
 figcaption { font-size: 14px; color: var(--faint); margin-top: 12px; }
 article h3 { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
 article span { font: 13px var(--mono); color: var(--faint); }
+.cli-link { margin-top: 24px; }
 
 .provider-list {
   margin-top: 12px;

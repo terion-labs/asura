@@ -66,7 +66,7 @@
   "downloadSection": {
     "titleStandalone": "Semua unduhan",
     "titleEmbedded": "Unduh Asura",
-    "lede": "Gratis dan sumber terbuka (AGPL-3.0-only) — bawa AI Anda sendiri tanpa markup token. Alfa awal untuk macOS dan Linux. Windows segera hadir.",
+    "lede": "Gratis dan sumber terbuka (AGPL-3.0-only) — bawa AI Anda sendiri tanpa markup token. Beta untuk macOS dan Linux. Windows segera hadir.",
     "macosSubtitle": "Apple silicon · macOS 13 atau lebih baru",
     "downloadZip": "Unduh .zip",
     "macosNote": "Ditandatangani dan dinotariskan. Pembaruan langsung di aplikasi.",
@@ -230,13 +230,13 @@
   },
   "home": {
     "metaTitle": "Terminal, server, dan alat dev — dengan AI Anda sendiri",
-    "metaDescription": "Ruang kerja desktop native yang cepat menggabungkan terminal Ghostty, browser yang dirutekan lewat SSH, kelangsungan tmux/Screen otomatis, klien SQL dan Redis, Docker, Kubernetes, VPN per ruang kerja, serta agen bawa-AI-sendiri opsional tanpa markup token. Tanpa perlu memasang apa pun di server Anda.",
+    "metaDescription": "Ruang kerja desktop native yang cepat menggabungkan terminal Ghostty, browser yang dirutekan lewat SSH, kelangsungan tmux/Screen otomatis, klien SQL dan Redis, Docker, Kubernetes, VPN per ruang kerja, koordinasi agen CLI, serta agen bawa-AI-sendiri opsional dengan perutean model Otomatis dan kendali desktop. Tanpa perlu memasang apa pun di server Anda.",
     "heroHeadline1": "Terminal, server, dan data",
     "heroHeadline2": "dalam satu jendela, dengan AI Anda sendiri.",
-    "heroLede": "Terminal Ghostty dengan sambung ulang otomatis, browser yang dirutekan lewat SSH, klien SQL dan Redis, Docker, Kubernetes, VPN per ruang kerja, dan agen opsional yang ditenagai AI Anda sendiri — dibangun secara native, tanpa markup token dan tanpa perlu memasang apa pun di server Anda.",
+    "heroLede": "Terminal Ghostty dengan sambung ulang otomatis, browser yang dirutekan lewat SSH, klien SQL dan Redis, Docker, Kubernetes, VPN per ruang kerja, pengelolaan agen CLI, dan agen opsional yang ditenagai AI Anda sendiri — dibangun secara native, tanpa markup token dan tanpa perlu memasang apa pun di server Anda.",
     "seeAllPanels": "Lihat semua 10 panel",
     "availOpenSource": "Sumber terbuka (AGPL-3.0)",
-    "availEarlyAlpha": "Alfa awal",
+    "availBeta": "Beta",
     "availMacos": "macOS",
     "availAppleSilicon": " (Apple silicon)",
     "availAndLinux": " & Linux",
@@ -312,24 +312,39 @@
     },
     "agentTitle": "Agen di dalam alat Anda.",
     "agentEmphasis": "Tak pernah bertindak di belakang Anda.",
-    "agentLede": "Berbeda dengan sidebar editor yang hanya melihat file lokal — atau alat yang mengunci Anda pada penagihan token mereka sendiri — agen dalam proses milik Asura berjalan dengan AI Anda sendiri di dalam terminal, browser yang dirutekan SSH, database, dan klaster yang sudah Anda buka, di bawah gerbang izin yang ketat.",
-    "agentShotAlt": "Panel Kubernetes Asura di samping Agen AI yang mengusulkan penskalaan deployment dari 2 ke 3 replika dengan tombol Tolak dan Setujui Sekali",
-    "agentShotCaption": "Kartu persetujuan nyata di mode Tanya: target dan diff yang tepat menunggu klik Anda, sementara rahasia tetap tersembunyi dari model secara default.",
+    "agentLede": "Gunakan agen dalam proses milik Asura dengan AI Anda sendiri di terminal, browser yang dirutekan SSH, database, klaster, bahkan aplikasi desktop lainnya — atau jalankan dan koordinasikan agen CLI seperti Codex dan Claude Code di berbagai ruang kerja di bawah gerbang izin yang sama.",
+    "agentTabsAria": "Tampilan agen",
+    "agentTabApprovals": "Agen bawaan",
+    "agentTabCli": "Agen CLI",
+    "agentShots": {
+      "approvals": {
+        "alt": "Panel Kubernetes Asura di samping Agen AI yang mengusulkan penskalaan deployment dari 2 ke 3 replika dengan tombol Tolak dan Setujui Sekali",
+        "caption": "Kartu persetujuan nyata di mode Tanya: target dan diff yang tepat menunggu klik Anda, sementara rahasia tetap tersembunyi dari model secara default."
+      },
+      "cli": {
+        "alt": "Sidebar Agen CLI Asura yang melacak sesi Codex yang menunggu izin dan worker Claude Code bersarang yang menjalankan uji integrasi di seluruh ruang kerja",
+        "caption": "Lacak Codex, Claude Code, OpenCode, Gemini CLI, dan agen kustom di berbagai ruang kerja, langsung lompat ke prompt yang menunggu, dan delegasikan pekerjaan antarpanel."
+      }
+    },
     "agentRows": [
       {
-        "title": "Tanpa jejak di server jarak jauh",
-        "body": "Agen berjalan secara lokal di dalam Asura dan bekerja lewat SSH biasa. Ia mengirim penekanan tombol nyata — sehingga mampu menangani prompt interaktif, `vim`, dan TUI — serta memeriksa halaman web privat melalui browser yang dirutekan SSH."
+        "title": "Terminal, browser SSH, dan desktop Anda",
+        "body": "Berjalan lokal lewat SSH biasa dengan penekanan tombol nyata (`vim`, TUI, prompt), menavigasi halaman web yang dirutekan SSH secara semantik, dan — saat Anda mengaktifkannya — mengoperasikan aplikasi desktop native lain melalui pohon aksesibilitas OS (tidak pernah jendela Asura sendiri, tidak pernah kolom kata sandi)."
       },
       {
         "title": "Selalu bertanya sebelum mengubah status",
-        "body": "Perintah, pengeditan file, penulisan SQL, dan perubahan Kubernetes menunggu persetujuan Anda di mode Tanya. Tindakan Kubernetes dan desktop dimulai dalam keadaan Nonaktif. Tekan tombol apa pun di terminal untuk langsung mengambil alih kendali input."
+        "body": "Di mode Tanya, perintah, pengeditan file, penulisan SQL, dan perubahan Kubernetes menunggu persetujuan Anda; klik dan penekanan tombol di aplikasi desktop lain tetap memerlukan persetujuan bahkan di mode Otomatis. Kubernetes dan kendali desktop dimulai dalam keadaan nonaktif. Tekan tombol apa pun di terminal untuk langsung mengambil kembali kendali input."
       },
       {
-        "title": "Bawa AI Anda sendiri — jangan pernah beli token dari kami",
-        "body": "Gunakan kunci API, langganan, atau model Ollama lokal Anda secara langsung — Asura tidak pernah menjual kembali token atau berada di tengah. Hubungkan Anthropic, OpenAI, OpenRouter, GitHub Copilot, atau agen eksternal lewat MCP localhost, atau biarkan AI tetap nonaktif."
+        "title": "Bawa AI Anda sendiri — dengan perutean model Otomatis",
+        "body": "Gunakan kunci API Anda sendiri, GitHub Copilot, atau model Ollama lokal tanpa markup token. Aktifkan **Otomatis** agar model keputusan memilih model kandidat dan tingkat penalaran yang tepat per pesan sambil tetap menjaga cache prompt Anda."
+      },
+      {
+        "title": "Kelola dan koordinasikan agen CLI",
+        "body": "Jalankan, pantau, dan beralih ke Codex, Claude Code, OpenCode, Gemini CLI, serta agen CLI kustom di sidebar **Agen CLI** — dan biarkan agen lokal mendelegasikan tugas, bertukar pesan, dan memanggil alat ruang kerja Asura di bawah persetujuan Anda."
       }
     ],
-    "agentMore": "Cara kerja izin, rahasia, dan MCP",
+    "agentMore": "Jelajahi kendali desktop, perutean Otomatis, agen CLI, dan izin",
     "securityTitle": "Keamanan melampaui",
     "securityEmphasis": "terowongan SSH.",
     "securityLede": "SSH mengenkripsi lalu lintas ke server Anda. Asura juga melindungi apa yang tersimpan di laptop Anda.",
@@ -370,7 +385,7 @@
       },
       {
         "q": "Platform apa saja yang didukung saat ini?",
-        "a": "Asura berada di tahap alfa awal dengan build yang ditandatangani dan dinotariskan untuk {shipped}, ditambah build tanpa tanda tangan (.deb, .rpm, AppImage, .tar.gz) untuk {linux}. Panel Docker di Linux saat ini baca-saja, sedangkan panel Git dan ruang kerja terisolasi saat ini tersedia di macOS. {upcoming}."
+        "a": "Asura berada di tahap beta dengan build yang ditandatangani dan dinotariskan untuk {shipped}, ditambah build tanpa tanda tangan (.deb, .rpm, AppImage, .tar.gz) untuk {linux}. Panel Docker di Linux saat ini baca-saja, sedangkan panel Git dan ruang kerja terisolasi saat ini tersedia di macOS. {upcoming}."
       }
     ]
   },
@@ -444,7 +459,7 @@
     "stackNetworkBody": "Engine userspace bawaan untuk {networkRoutes}.",
     "stackPlatformsTitle": "Platform desktop",
     "stackMacos": "**macOS:** {shipped} (ditandatangani dan dinotariskan, pembaruan dalam aplikasi).",
-    "stackLinux": "**Linux:** {linux} (alfa awal tanpa tanda tangan; panel Docker saat ini baca-saja, sedangkan panel Git dan ruang kerja terisolasi saat ini khusus macOS).",
+    "stackLinux": "**Linux:** {linux} (beta tanpa tanda tangan; panel Docker saat ini baca-saja, sedangkan panel Git dan ruang kerja terisolasi saat ini khusus macOS).",
     "stackWindows": "**Windows:** {upcoming}.",
     "stackDownloadMore": "Unduh untuk platform Anda"
   },
@@ -513,10 +528,10 @@
     "vpnIsolatedDesc": "VM menegakkan kill switch tepat di batas jaringan. Gunakan ini saat setiap proses di dalam guest harus berhenti mengirim lalu lintas jika terowongan gagal.",
     "vpnLink": "Baca desain isolasi",
     "agentTitle": "Apa yang dapat dilihat dan dilakukan Agen AI?",
-    "agentP1": "AI bersifat opsional. Jika diaktifkan, atur izin untuk setiap kapabilitas di ruang kerja. Di mode Tanya, tinjau tindakan yang diusulkan beserta targetnya sebelum Anda klik Setujui Sekali atau Tolak. Mengetik di terminal langsung mengambil kembali kendali dari agen.",
+    "agentP1": "AI bersifat opsional. Jika diaktifkan, atur izin untuk setiap kapabilitas di ruang kerja. Di mode Tanya, tinjau tindakan yang diusulkan beserta targetnya sebelum Anda klik Setujui Sekali atau Tolak. Mengetik di terminal langsung mengambil kembali kendali dari agen. Otomasi desktop opsional dimulai dalam keadaan nonaktif, tidak pernah mengamati atau mengoperasikan jendela Asura sendiri, dan selalu menolak kolom kata sandi aman.",
     "agentShotAlt": "Agen AI meminta izin membuka fleet.example.dev di browser, dengan tombol Tolak dan Setujui Sekali",
     "agentShotCaption": "Menyetujui permintaan ini mengizinkan satu navigasi ke alamat yang ditampilkan.",
-    "agentP2": "Asura memberi agen handle sesi tanpa menyerahkan kata sandi tersimpan. Secara default Asura menyensor rahasia yang dikenali saat ditempel ke obrolan. Tinjau output terminal yang dibagikan secara terpisah, karena perintah bisa saja mencetak nilai sensitif.",
+    "agentP2": "Asura memberi agen handle sesi tanpa menyerahkan kata sandi tersimpan, dan secara default menyensor rahasia yang dikenali saat ditempel ke obrolan — termasuk sebelum perutean model Otomatis memeriksa prompt. Agen CLI yang diberi izin alat Asura mematuhi izin ruang kerja, persetujuan, dan pencabutan instan yang sama. Tinjau output terminal yang dibagikan secara terpisah, karena perintah bisa saja mencetak nilai sensitif.",
     "agentPermissionsLink": "Bandingkan mode izin",
     "agentThreatModelLink": "Baca model ancaman agen",
     "dataTitle": "Apa yang keluar dari mesin saya?",
@@ -543,20 +558,22 @@
     "finishCta": "Unduh untuk macOS atau Linux"
   },
   "ai": {
-    "metaTitle": "Agen AI, izin, dan privasi",
-    "metaDescription": "Pelajari cara Agen AI dalam proses opsional milik Asura bekerja di terminal, browser yang dirutekan SSH, database, dan klaster Kubernetes Anda dengan persetujuan eksplisit, ambil alih papan ketik instan, dan brankas kredensial.",
+    "metaTitle": "Agen AI, kendali desktop, perutean Otomatis, dan agen CLI",
+    "metaDescription": "Pelajari cara Agen AI dalam proses opsional milik Asura bekerja di terminal, browser yang dirutekan SSH, database, Kubernetes, dan aplikasi desktop lain — plus pemilihan model Otomatis serta pengelolaan agen CLI native dan koordinasi antaragen.",
     "heroHeadline": "AI Anda sendiri,",
     "heroEmphasis": "di dalam alat Anda.",
-    "heroLede": "Bawa kunci API Anda sendiri, paket penyedia yang sudah ada, atau model Ollama lokal — Asura tidak pernah menjual token atau memaksakan proksi terkelola. Izinkan agen opsional bekerja di terminal, browser, database, dan klaster Anda.",
+    "heroLede": "Bawa kunci API Anda sendiri, paket penyedia, atau model Ollama lokal — Asura tidak pernah menjual token. Kendalikan terminal, browser, klaster, dan aplikasi desktop dengan persetujuan eksplisit, rutekan tiap pesan secara otomatis dengan Otomatis, atau kelola dan koordinasikan agen CLI seperti Codex dan Claude Code.",
     "heroCta": "Bandingkan izin",
     "topicsAria": "Topik AI",
     "topics": {
-      "agent": "Kontrol agen",
+      "agent": "Agen & desktop",
+      "routing": "Perutean Otomatis",
+      "cli": "Agen CLI",
       "permissions": "Izin",
       "data": "Berbagi data"
     },
-    "agentTitle": "Bagaimana cara kerja agen?",
-    "agentLede": "Agen berjalan secara lokal di dalam Asura dan bekerja di sesi yang sudah Anda buka. Anda tidak perlu memasang apa pun di server.",
+    "agentTitle": "Agen bawaan dan kendali desktop",
+    "agentLede": "Agen berjalan secara lokal di dalam Asura di sesi yang sudah Anda buka — tanpa perlu memasang apa pun di server jarak jauh, dan dengan kendali terkelola opsional atas aplikasi lain di komputer Anda.",
     "agentShotAlt": "Asura meminta persetujuan eksplisit untuk menskalakan deployment/api dari 2 menjadi 3 replika, dengan tombol Tolak dan Setujui Sekali serta penyensoran rahasia mentah aktif",
     "agentShotCaption": "Persetujuan mode Tanya untuk perubahan Kubernetes: klaster, namespace, dan diff yang tepat ditampilkan sebelum eksekusi, dengan penyensoran rahasia aktif di kanan bawah.",
     "agentRows": [
@@ -565,8 +582,12 @@
         "body": "Mengirim penekanan tombol nyata melalui sesi SSH Anda yang ada — sehingga dapat menangani prompt interaktif, `vim`, dan TUI — serta memeriksa halaman web lewat terowongan SSH melalui snapshot aksesibilitas semantik, bukan menebak koordinat."
       },
       {
+        "title": "Mengendalikan aplikasi desktop lain melalui aksesibilitas",
+        "body": "Saat Anda mengaktifkannya dan memberikan akses Aksesibilitas OS, agen dapat memeriksa jendela dan mengoperasikan aplikasi desktop native lain (Xcode, GUI vendor, dialog sistem) melalui referensi elemen aksesibilitas berumur pendek — tidak pernah koordinat layar buta. Pengaman keras mencegah operasi diri sendiri sehingga memblokir jendela Asura agar model tidak pernah bisa mengklik kartu persetujuannya sendiri, dan kolom kata sandi aman selalu ditolak."
+      },
+      {
         "title": "Persetujuan bertipe dengan target tepat",
-        "body": "Di mode Tanya, setiap tindakan pengubah status menampilkan sumber daya, perintah, atau pratinjau diff yang tepat. Setujui sekali atau tolak dalam satu klik."
+        "body": "Di mode Tanya, setiap tindakan pengubah status menampilkan sumber daya, perintah, atau pratinjau diff yang tepat. Setujui sekali atau tolak dalam satu klik. Klik, penekanan tombol, pembukaan, dan penutupan aplikasi di aplikasi desktop lain tetap memerlukan persetujuan eksplisit bahkan di mode Otomatis."
       },
       {
         "title": "Ambil alih papan ketik seketika",
@@ -577,23 +598,62 @@
         "body": "Agen menggunakan handle sesi untuk bekerja dengan koneksi tersimpan. Asura mengambil kredensial dari brankas saat terhubung dan menyensor rahasia yang dikenali saat ditempel ke obrolan secara default."
       }
     ],
+    "routingTitle": "Pemilihan model otomatis (Otomatis)",
+    "routingLede": "Biarkan model keputusan yang cepat memilih model dan tingkat penalaran yang tepat untuk setiap pesan — menggunakan penyedia Anda sendiri, tanpa markup token.",
+    "routingRows": [
+      {
+        "title": "Tentukan 2 hingga 8 kandidat dengan bahasa sehari-hari",
+        "body": "Konfigurasikan daftar kandidat Anda di **Pengaturan → AI** dengan memasangkan tiap penyedia, model, dan tingkat penalaran bersama deskripsi singkat pekerjaan yang cocok. Anda bahkan dapat mencantumkan model yang sama dua kali dengan tingkat penalaran berbeda."
+      },
+      {
+        "title": "Bekerja dengan API keputusan atau model obrolan apa pun",
+        "body": "Gunakan protokol System One milik TypeSafe (juga disediakan oleh OpenRouter), Decisions API milik OpenAI (juga disediakan oleh GitHub Copilot), atau model obrolan biasa sebagai router. Pilih **Otomatis** di menu model obrolan; memilih model secara manual akan mematikan Otomatis untuk panel tersebut."
+      },
+      {
+        "title": "Melindungi cache prompt, gambar, dan rahasia",
+        "body": "Router melewati perlindungan rahasia konten tersembunyi yang sama seperti obrolan Anda, melewati kandidat yang penyedianya tidak menerima lampiran gambar, mempertahankan model percakapan saat ini kecuali tingkat keyakinannya tinggi (menjaga cache prompt Anda), dan kembali dengan mulus ke model sebelumnya atau default jika router tidak tersedia."
+      }
+    ],
+    "cliTitle": "Agen melampaui bawaan Asura: kelola & koordinasikan agen CLI",
+    "cliLede": "Sudah memakai Codex, Claude Code, OpenCode, atau Gemini CLI? Asura melacak aktivitas terminal di berbagai ruang kerja, meluncurkan agen terpasang, serta memungkinkan agen mendelegasikan pekerjaan dan saling berkomunikasi.",
+    "cliShotAlt": "Sidebar Agen CLI Asura yang menampilkan sesi Codex menunggu izin dan worker Claude Code bersarang yang menjalankan uji integrasi",
+    "cliShotCaption": "Sidebar Agen CLI menampilkan progres OSC 7501 langsung, prompt izin yang menunggu, worker delegasi bersarang, dan lencana kunci untuk akses Alat Asura.",
+    "cliRows": [
+      {
+        "title": "Satu sidebar untuk setiap agen CLI di seluruh ruang kerja",
+        "body": "Asura mengenali 19 agen CLI bawaan — termasuk Codex, Claude Code, OpenCode, Gemini CLI, Cursor, Copilot CLI, Goose, Grok, Kimi, Amp, dan Antigravity CLI — plus profil peluncuran tersimpan Anda sendiri per koneksi. Indikator OSC 7501 langsung menampilkan progres berjalan, permintaan izin, kegagalan, dan pekerjaan selesai bahkan di ruang kerja latar belakang."
+      },
+      {
+        "title": "Lompat langsung ke agen berikutnya yang perlu masukan",
+        "body": "Tekan **Agen berikutnya yang perlu masukan** (`Control+Command+I` di macOS) dari mana saja di jendela untuk memfokuskan terminal yang paling lama menunggu, perluas baris untuk memeriksa tugas dan pesan bersarang, atau sematkan, ganti nama, bisukan, hentikan sementara, dan pindahkan sesi antarruang kerja."
+      },
+      {
+        "title": "Delegasi dan pertukaran pesan antaragen",
+        "body": "Sesi Codex dan Claude Code lokal otomatis mendapatkan server MCP stdio `asura_terminal` (tanpa port jaringan, tanpa edit konfigurasi) ditambah `$ASURA_CLI` (`agent run`, `send`, `post`, `reply`, `wait`, `inbox`, `read`, `stop`). Agen dapat memunculkan agen worker di tab atau split, bertukar pesan, menunggu hasil, serta memanggil alat browser, file, proses, dan tata letak Asura di bawah persetujuan ruang kerja Anda."
+      },
+      {
+        "title": "Skill, hook, dan pencabutan instan",
+        "body": "Jalankan `$ASURA_CLI skill setup` sekali untuk memasang skill opsional dan hook startup bagi sesi Codex, Claude Code, Antigravity CLI, OpenCode, atau Pi yang diluncurkan secara manual. Menghapus centang **Izinkan alat Asura** pada baris mana pun langsung mencabut akses agen tersebut beserta seluruh workernya."
+      }
+    ],
+    "cliDocLink": "Baca panduan agen CLI & aktivitas",
     "permissionsTitle": "Apa yang boleh dilakukan agen secara mandiri?",
     "permissionsLede": "Atur tingkat izin untuk setiap kapabilitas di setiap ruang kerja.",
     "permissions": [
       {
         "level": "Nonaktif",
         "badge": "Dinonaktifkan",
-        "text": "Kapabilitas sepenuhnya tidak tersedia bagi agen. Kubernetes dan otomasi aplikasi desktop dimulai dalam status Nonaktif secara default."
+        "text": "Kapabilitas sepenuhnya tidak tersedia bagi agen. Kubernetes dan ketiga tingkat otomasi desktop (data, interaksi, dan kendali) dimulai dalam status Nonaktif secara default; kendali desktop hanya dapat diaktifkan secara manual di Pengaturan."
       },
       {
         "level": "Tanya",
         "badge": "Default untuk perubahan",
-        "text": "Setiap perintah, edit file, penulisan SQL, atau perubahan klaster yang diusulkan akan berhenti dan menampilkan target tepatnya sampai Anda mengklik Setujui Sekali atau Tolak."
+        "text": "Setiap perintah, edit file, penulisan SQL, perubahan klaster, atau tindakan aplikasi desktop yang diusulkan akan berhenti dan menampilkan target tepatnya sampai Anda mengklik Setujui Sekali atau Tolak."
       },
       {
         "level": "Otomatis",
         "badge": "Rutin & baca-saja",
-        "text": "Mengizinkan pengamatan yang memenuhi syarat dan tindakan rutin tanpa meminta persetujuan tiap kali. Klik dan penekanan tombol di aplikasi desktop lain tetap memerlukan persetujuan."
+        "text": "Mengizinkan pengamatan yang memenuhi syarat dan tindakan rutin tanpa meminta persetujuan tiap kali. Klik, penekanan tombol, input teks, serta pembukaan atau penutupan aplikasi di aplikasi desktop lain tetap memerlukan persetujuan eksplisit."
       },
       {
         "level": "Akses penuh",
@@ -606,11 +666,11 @@
     "dataLocalTitle": "Tetap di komputer Anda",
     "dataLocalBody": "Agen berjalan di dalam aplikasi desktop. Asura menyimpan kredensial tersimpan di [brankas kredensial Anda](credentials). Rahasia yang tercetak di terminal tetap dapat muncul pada output yang Anda bagikan ke model.",
     "dataModelTitle": "Langsung ke model Anda sendiri — tanpa perantara",
-    "dataModelBody": "Bawa kunci atau model lokal Anda sendiri. Pesan, output terminal terpilih, dan konten halaman yang diperiksa dikirim langsung dari mesin Anda ke penyedia yang dikonfigurasi — tidak pernah melewati proksi atau lapisan penagihan token Asura — atau tetap 100% lokal dengan Ollama.",
+    "dataModelBody": "Bawa kunci atau model lokal Anda sendiri. Pesan, output terminal terpilih, dan konten halaman yang diperiksa dikirim langsung dari mesin Anda ke penyedia yang dikonfigurasi (serta ke model keputusan Otomatis pilihan Anda, setelah penyensoran rahasia yang sama) — tidak pernah melewati proksi atau lapisan penagihan token Asura — atau tetap 100% lokal dengan Ollama.",
     "dataSupportedNow": "**Didukung sekarang:** {providers}.",
     "dataComingSoon": "Segera hadir: {providersComingSoon}.",
     "dataMcpTitle": "Agen eksternal lewat MCP localhost",
-    "dataMcpBody": "Lebih suka memakai Claude Code, Codex, atau klien MCP lainnya? Aktifkan server MCP localhost opsional milik Asura (nonaktif secara default). Alat eksternal melewati izin ruang kerja, prompt persetujuan, dan jejak audit yang sama persis.",
+    "dataMcpBody": "Lebih suka menghubungkan harness MCP eksternal di luar terminal Asura? Aktifkan server MCP localhost opsional milik Asura (nonaktif secara default). Alat eksternal melewati izin ruang kerja, prompt persetujuan, dan jejak audit yang sama persis.",
     "dataMcpLink": "Baca panduan pengaturan MCP"
   },
   "start": {
@@ -618,7 +678,7 @@
     "metaDescription": "Unduh Asura untuk macOS (Apple silicon) atau Linux (.deb, .rpm, AppImage, .tar.gz), pasang dalam hitungan detik, dan coba ruang kerja pertama Anda yang dirutekan lewat SSH.",
     "heroHeadline": "Dapatkan Asura untuk",
     "heroEmphasis": "macOS dan Linux.",
-    "heroLede": "Gratis dan sumber terbuka di bawah AGPL-3.0-only. Alfa awal berjalan di Apple silicon dan Linux. Windows segera hadir.",
+    "heroLede": "Gratis dan sumber terbuka di bawah AGPL-3.0-only. Versi beta berjalan di Apple silicon dan Linux. Windows segera hadir.",
     "heroCta": "Panduan instalasi",
     "installTitle": "Siap jalan dalam semenit.",
     "installLede": "Di macOS, ekstrak dan seret Asura ke Applications (ditandatangani dan dinotariskan, dengan pembaruan dalam aplikasi). Di Linux, salin perintah paket di bawah.",
@@ -667,7 +727,7 @@
       },
       {
         "q": "Apa perbedaan platform saat ini antara macOS dan Linux?",
-        "a": "Asura untuk {shipped} mencakup panel Git, ruang kerja terisolasi, build bertanda tangan, dan pembaruan dalam aplikasi. Build awal untuk {linux} belum ditandatangani dan memiliki panel Docker baca-saja. {upcoming}."
+        "a": "Asura untuk {shipped} mencakup panel Git, ruang kerja terisolasi, build bertanda tangan, dan pembaruan dalam aplikasi. Build beta untuk {linux} belum ditandatangani dan memiliki panel Docker baca-saja. {upcoming}."
       },
       {
         "q": "Bisakah saya menggunakan Asura sepenuhnya lokal tanpa server jarak jauh atau AI?",
@@ -832,7 +892,7 @@
         },
         {
           "q": "Apakah Docker didukung di macOS maupun Linux?",
-          "a": "Ya, namun pada alfa awal Linux saat ini, panel Docker bersifat baca-saja (inspeksi kontainer dan streaming log). Tindakan kontainer penuh tersedia di macOS."
+          "a": "Ya, namun pada beta Linux saat ini, panel Docker bersifat baca-saja (inspeksi kontainer dan streaming log). Tindakan kontainer penuh tersedia di macOS."
         }
       ]
     },
@@ -989,39 +1049,39 @@
       ]
     },
     "ai-agent": {
-      "label": "Operasi AI yang Aman",
+      "label": "AI Aman & Agen CLI",
       "audience": "Tim yang Memakai AI di Sistem Nyata",
-      "summary": "Bawa Agen AI Anda sendiri di dalam terminal, browser yang dirutekan SSH, database, dan klaster Anda — tanpa markup token, dengan persetujuan mode Tanya, ambil alih papan ketik instan, dan brankas kredensial.",
-      "pageTitle": "Asura untuk alur kerja server dan dev berbantuan AI yang aman",
-      "description": "Agen dalam proses bawa-AI-sendiri opsional tanpa markup token yang beroperasi di terminal SSH nyata, browser privat, database, dan klaster Kubernetes — dengan prompt persetujuan eksplisit, ambil alih papan ketik instan, kredensial di brankas, dan MCP localhost.",
+      "summary": "Gunakan AI Anda sendiri di terminal, browser SSH, klaster, dan aplikasi desktop dengan perutean model Otomatis — atau luncurkan, pantau, dan koordinasikan agen CLI seperti Codex dan Claude Code di seluruh ruang kerja.",
+      "pageTitle": "Asura untuk operasi AI yang aman dan koordinasi agen CLI",
+      "description": "Agen dalam proses bawa-AI-sendiri opsional dengan kendali aplikasi desktop, pemilihan model Otomatis, persetujuan eksplisit, serta pengelolaan native dan delegasi antaragen untuk agen CLI seperti Codex dan Claude Code.",
       "hero": {
-        "headline": "Agen yang selalu",
-        "emphasis": "bisa Anda hentikan.",
-        "lede": "Selidiki deployment yang gagal dengan AI Anda sendiri — kunci API, Copilot, atau Ollama lokal, tanpa markup token dari kami. Tinjau perubahan yang diusulkan di mode Tanya dan ambil alih terminal cukup dengan satu tombol.",
+        "headline": "Setiap agen yang Anda jalankan,",
+        "emphasis": "dalam kendali Anda.",
+        "lede": "Jalankan agen bawaan Asura di terminal, browser, klaster, dan aplikasi desktop dengan pemilihan model Otomatis — atau luncurkan dan koordinasikan Codex, Claude Code, serta agen CLI lain di seluruh ruang kerja tanpa markup token.",
         "alt": "Agen AI Asura menunggu persetujuan untuk membuka fleet.example.dev di browser tertanam di samping terminal SSH"
       },
       "comparisons": [
         {
-          "before": "Menyalin dan menempel output terminal, error SQL, dan tangkapan layar ke jendela obrolan AI terpisah.",
-          "after": "Agen melihat langsung terminal, halaman browser yang dirutekan SSH, database, dan klaster di ruang kerja aktif — tanpa perlu agen server."
+          "before": "Menyalin output terminal, error SQL, dan tangkapan layar ke jendela obrolan AI terpisah — atau menyelesaikan langkah dialog desktop native secara manual.",
+          "after": "Agen bawaan bekerja di dalam terminal, browser SSH, database, klaster, dan (saat diaktifkan) aplikasi desktop native lain melalui referensi aksesibilitas."
         },
         {
-          "before": "Membiarkan agen CLI otonom menjalankan perintah shell tanpa ditinjau atau tak sengaja membocorkan rahasia lingkungan.",
-          "after": "Tindakan yang mengubah status menunggu klik Anda di mode Tanya, agen memakai handle sesi, dan mengetik langsung mengambil alih terminal seketika."
+          "before": "Mengganti model secara manual untuk prompt sederhana vs. sulit, atau membayar biaya token bermarkup lewat proksi tertutup.",
+          "after": "Bawa kunci Anda sendiri atau Ollama, lalu aktifkan Otomatis agar model keputusan memilih model kandidat dan tingkat penalaran yang tepat per pesan sambil menjaga cache prompt Anda."
         },
         {
-          "before": "Dipaksa membeli token AI bermarkup atau langganan terkunci lainnya lewat proksi cloud pihak ketiga.",
-          "after": "Bawa kunci API atau paket Anda yang sudah ada, jalankan 100% lokal dengan Ollama, atau hubungkan Claude Code maupun Codex lewat MCP localhost — kami tidak pernah menjual kembali token."
+          "before": "Kehilangan jejak lima terminal Codex dan Claude Code di berbagai tab dan menyalin-tempel serah terima secara manual di antara semuanya.",
+          "after": "Pantau setiap agen CLI di satu sidebar, langsung lompat ke prompt yang menunggu, dan biarkan agen mendelegasikan tugas serta bertukar hasil satu sama lain."
         }
       ],
       "examples": {
         "approval": {
-          "label": "Persetujuan",
-          "title": "Setujui setiap perubahan dengan target tepat dan pratinjau diff di depan mata",
-          "scenario": "Minta agen menyelidiki rollout yang gagal atau menskalakan deployment. Di mode Tanya, agen mengumpulkan bukti baca-saja terlebih dahulu, lalu berhenti pada kartu persetujuan bertipe yang menampilkan klaster, sumber daya, dan perubahan tepatnya sebelum menjalankan apa pun.",
+          "label": "Persetujuan & desktop",
+          "title": "Setujui setiap perubahan — dari perubahan Kubernetes hingga aplikasi desktop lain",
+          "scenario": "Minta agen memeriksa rollout yang gagal atau menyelesaikan langkah di aplikasi native lain pada desktop Anda. Agen mengumpulkan konteks baca-saja terlebih dahulu, lalu berhenti pada kartu persetujuan bertipe yang menampilkan target tepatnya sebelum mengubah apa pun.",
           "points": [
             "Empat tingkat kapabilitas per ruang kerja: Nonaktif, Tanya (default untuk perubahan), Otomatis (rutin dan baca-saja), serta Akses penuh berbatas waktu.",
-            "Kubernetes dan otomasi aplikasi desktop dimulai Nonaktif secara default sampai Anda mengaktifkannya secara eksplisit.",
+            "Otomasi desktop memakai referensi elemen aksesibilitas (tidak pernah koordinat buta), memblokir jendela Asura sendiri, menolak kolom kata sandi, dan memerlukan persetujuan eksplisit untuk klik, penekanan tombol, pembukaan, dan penutupan baik di mode Tanya maupun Otomatis.",
             "Rahasia mentah yang ditempel ke obrolan tetap disensor secara default sebelum pesan meninggalkan komputer Anda."
           ],
           "alt": "Persetujuan deployment Kubernetes menampilkan klaster target dan usulan perubahan dari dua replika menjadi tiga"
@@ -1033,20 +1093,31 @@
           "points": [
             "Tanpa jejak di mesin jarak jauh: agen berjalan lokal dalam proses dan berbicara lewat sesi SSH normal Anda.",
             "Tekan tombol apa pun di terminal yang sedang dipakai agen dan hak inputnya langsung dicabut.",
-            "Ganti model di tengah percakapan tanpa kehilangan riwayat obrolan yang terlihat atau konteks ruang kerja."
+            "Ganti model secara manual atau dengan Otomatis di tengah percakapan tanpa kehilangan riwayat obrolan yang terlihat atau konteks ruang kerja."
           ],
           "alt": "Agen AI Asura menjalankan perintah di terminal production-api yang disorot dengan tombol Batalkan Tindakan"
         },
         "models": {
-          "label": "Model & MCP",
-          "title": "Bawa AI Anda sendiri — tanpa markup token, atau hubungkan Claude Code dan Codex lewat MCP",
-          "scenario": "Asura tidak pernah memaksa Anda membeli token dari kami. Sambungkan kunci atau langganan penyedia Anda yang sudah ada, jalankan model open-weight lokal lewat Ollama, atau aktifkan server MCP localhost opsional Asura agar agen coding eksternal dapat mengoperasikan panel Anda di bawah persetujuan ruang kerja yang sama persis.",
+          "label": "Otomatis & model",
+          "title": "Bawa AI Anda sendiri — dengan pemilihan model Otomatis dan tanpa markup token",
+          "scenario": "Sambungkan kunci penyedia Anda yang sudah ada, GitHub Copilot, atau model Ollama lokal. Aktifkan Otomatis di Pengaturan agar model keputusan (System One, OpenRouter, OpenAI Decisions, atau model obrolan) memilih dari 2 hingga 8 model kandidat dan tingkat penalaran per pesan.",
           "points": [
             "Penyedia yang didukung: {providers}.",
-            "Server MCP localhost nonaktif secara default; saat aktif, agen eksternal mewarisi izin, persetujuan, dan jejak audit Asura.",
+            "Otomatis mematuhi penyensoran rahasia, melewati model yang tidak menerima lampiran gambar, dan mempertahankan model saat ini kecuali tingkat keyakinannya tinggi agar cache prompt Anda tetap hangat.",
             "Nonaktifkan AI sepenuhnya kapan saja — setiap panel di Asura merupakan alat native berfitur lengkap secara mandiri."
           ],
           "alt": "Pengaturan Penyedia AI Baru menampilkan endpoint OpenAI, model default, dan autentikasi kunci API"
+        },
+        "cli": {
+          "label": "Agen CLI",
+          "title": "Kelola dan koordinasikan Codex, Claude Code, dan 17+ agen CLI lainnya",
+          "scenario": "Luncurkan agen CLI terpasang di seluruh ruang kerja dari satu sidebar, lihat progres OSC 7501 langsung dan prompt izin secara sekilas, dan biarkan agen mendelegasikan tugas ke panel saudara atau worker melalui server MCP terminal bawaan dan CLI Asura.",
+          "points": [
+            "Mengenali 19 agen CLI bawaan (Codex, Claude Code, OpenCode, Gemini CLI, Cursor, Copilot CLI, Goose, Grok, Kimi, Amp, Antigravity CLI, dan lainnya) plus profil tersimpan kustom per koneksi.",
+            "Tekan Agen berikutnya yang perlu masukan dari mana saja untuk langsung melompat ke prompt terblokir paling lama, atau sematkan, ganti nama, bisukan, dan pindahkan sesi agen.",
+            "Sesi Codex dan Claude Code lokal otomatis mendapatkan server MCP stdio asura_terminal dan $ASURA_CLI untuk mendelegasikan, mengirim pesan, menunggu, dan memanggil alat ruang kerja Asura di bawah izin Anda."
+          ],
+          "alt": "Sidebar Agen CLI Asura yang melacak sesi Codex yang menunggu izin dan worker Claude Code bersarang yang menjalankan uji integrasi"
         }
       },
       "faqs": [

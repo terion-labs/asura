@@ -66,7 +66,7 @@
   "downloadSection": {
     "titleStandalone": "Tất cả bản tải xuống",
     "titleEmbedded": "Tải xuống Asura",
-    "lede": "Miễn phí và mã nguồn mở (AGPL-3.0-only) — tự mang AI của riêng bạn, không đội giá token. Bản alpha sớm cho macOS và Linux. Windows đang được phát triển.",
+    "lede": "Miễn phí và mã nguồn mở (AGPL-3.0-only) — tự mang AI của riêng bạn, không đội giá token. Bản beta cho macOS và Linux. Windows đang được phát triển.",
     "macosSubtitle": "Apple silicon · macOS 13 trở lên",
     "downloadZip": "Tải .zip",
     "macosNote": "Đã ký và công chứng. Cập nhật ngay trong ứng dụng.",
@@ -230,13 +230,13 @@
   },
   "home": {
     "metaTitle": "Terminal, máy chủ và công cụ lập trình — với AI của riêng bạn",
-    "metaDescription": "Không gian làm việc desktop gốc tốc độ cao kết hợp terminal Ghostty, trình duyệt định tuyến qua SSH, tự động duy trì phiên tmux/Screen, trình khách SQL và Redis, Docker, Kubernetes, VPN theo từng không gian làm việc và AI Agent tự mang tùy chọn, không đội giá token. Không cần cài gì lên máy chủ.",
+    "metaDescription": "Không gian làm việc desktop gốc tốc độ cao kết hợp terminal Ghostty, trình duyệt định tuyến qua SSH, tự động duy trì phiên tmux/Screen, trình khách SQL và Redis, Docker, Kubernetes, VPN theo từng không gian làm việc, điều phối CLI agent và AI Agent tự mang tùy chọn với định tuyến mô hình Tự động cùng điều khiển desktop. Không cần cài gì lên máy chủ.",
     "heroHeadline1": "Terminal, máy chủ và dữ liệu",
     "heroHeadline2": "trong một cửa sổ, với AI của riêng bạn.",
-    "heroLede": "Terminal Ghostty tự động kết nối lại, trình duyệt định tuyến qua SSH, trình khách SQL và Redis, Docker, Kubernetes, VPN theo từng không gian làm việc và một agent tùy chọn chạy bằng AI của riêng bạn — xây dựng gốc, không đội giá token và không cần cài gì lên máy chủ.",
+    "heroLede": "Terminal Ghostty tự động kết nối lại, trình duyệt định tuyến qua SSH, trình khách SQL và Redis, Docker, Kubernetes, VPN theo từng không gian làm việc, quản lý CLI agent và một agent tùy chọn chạy bằng AI của riêng bạn — xây dựng gốc, không đội giá token và không cần cài gì lên máy chủ.",
     "seeAllPanels": "Xem tất cả 10 bảng",
     "availOpenSource": "Mã nguồn mở (AGPL-3.0)",
-    "availEarlyAlpha": "Alpha sớm",
+    "availBeta": "Beta",
     "availMacos": "macOS",
     "availAppleSilicon": " (Apple silicon)",
     "availAndLinux": " & Linux",
@@ -312,24 +312,39 @@
     },
     "agentTitle": "Một agent ngay trong công cụ của bạn.",
     "agentEmphasis": "Không bao giờ tự ý hành động.",
-    "agentLede": "Khác với thanh bên trình soạn thảo chỉ nhìn thấy tệp cục bộ — hay những công cụ khóa chặt bạn vào gói tính phí token riêng của họ — agent chạy cùng tiến trình của Asura vận hành bằng AI của chính bạn ngay trong các terminal, trình duyệt định tuyến SSH, cơ sở dữ liệu và cluster bạn đang mở, dưới các chốt phê duyệt nghiêm ngặt.",
-    "agentShotAlt": "Bảng Kubernetes của Asura cạnh AI Agent đang đề xuất thay đổi số replica của deployment từ 2 lên 3 kèm nút Từ chối và Phê duyệt một lần",
-    "agentShotCaption": "Thẻ phê duyệt thực tế ở chế độ Hỏi: mục tiêu chính xác và diff chờ bạn nhấp chuột, còn dữ liệu bí mật mặc định được ẩn khỏi mô hình.",
+    "agentLede": "Dùng agent chạy cùng tiến trình của Asura với AI của chính bạn trên terminal, trình duyệt định tuyến SSH, cơ sở dữ liệu, cluster và thậm chí các ứng dụng desktop khác — hoặc khởi chạy và điều phối các CLI agent như Codex và Claude Code xuyên suốt nhiều không gian làm việc dưới cùng các chốt phê duyệt.",
+    "agentTabsAria": "Chế độ xem agent",
+    "agentTabApprovals": "Agent tích hợp",
+    "agentTabCli": "Agent CLI",
+    "agentShots": {
+      "approvals": {
+        "alt": "Bảng Kubernetes của Asura cạnh AI Agent đang đề xuất thay đổi số replica của deployment từ 2 lên 3 kèm nút Từ chối và Phê duyệt một lần",
+        "caption": "Thẻ phê duyệt thực tế ở chế độ Hỏi: mục tiêu chính xác và diff chờ bạn nhấp chuột, còn dữ liệu bí mật mặc định được ẩn khỏi mô hình."
+      },
+      "cli": {
+        "alt": "Thanh bên Agent CLI của Asura theo dõi một phiên Codex đang chờ cấp quyền và một worker Claude Code lồng nhau đang chạy kiểm thử tích hợp trên toàn không gian làm việc",
+        "caption": "Theo dõi Codex, Claude Code, OpenCode, Gemini CLI và các agent tùy chỉnh trên mọi không gian làm việc, nhảy thẳng tới prompt đang chờ và ủy thác công việc giữa các bảng."
+      }
+    },
     "agentRows": [
       {
-        "title": "Không để lại dấu vết trên máy chủ từ xa",
-        "body": "Agent chạy cục bộ bên trong Asura và giao tiếp qua SSH thuần túy. Nó gửi phím bấm thật — nên xử lý được prompt tương tác, `vim` và các giao diện TUI — đồng thời kiểm tra trang web nội bộ qua trình duyệt định tuyến SSH của bạn."
+        "title": "Terminal, trình duyệt SSH và desktop của bạn",
+        "body": "Chạy cục bộ qua SSH thuần túy với phím bấm thật (`vim`, giao diện TUI, prompt), điều hướng trang web định tuyến SSH theo ngữ nghĩa và — khi bạn chủ động bật — vận hành các ứng dụng desktop gốc khác qua cây trợ năng của hệ điều hành (không bao giờ đụng tới cửa sổ của chính Asura, không bao giờ đụng tới ô mật khẩu)."
       },
       {
         "title": "Hỏi trước khi thay đổi trạng thái",
-        "body": "Lệnh chạy, chỉnh sửa tệp, câu lệnh ghi SQL và thay đổi Kubernetes đều chờ bạn phê duyệt ở chế độ Hỏi. Các thao tác Kubernetes và desktop mặc định ở trạng thái Tắt. Nhấn bất kỳ phím nào trong terminal để giành lại quyền nhập ngay lập tức."
+        "body": "Ở chế độ Hỏi, lệnh chạy, chỉnh sửa tệp, câu lệnh ghi SQL và thay đổi Kubernetes đều chờ bạn phê duyệt; thao tác nhấp chuột và gõ phím trong các ứng dụng desktop khác vẫn cần phê duyệt ngay cả ở chế độ Tự động. Kubernetes và điều khiển desktop mặc định ở trạng thái Tắt. Nhấn bất kỳ phím nào trong terminal để giành lại quyền nhập ngay lập tức."
       },
       {
-        "title": "Tự mang AI của bạn — không bao giờ phải mua token từ chúng tôi",
-        "body": "Dùng trực tiếp khóa API, gói đăng ký sẵn có hoặc mô hình Ollama cục bộ của riêng bạn — Asura không bao giờ bán lại token hay đứng giữa làm trung gian. Kết nối Anthropic, OpenAI, OpenRouter, GitHub Copilot, hoặc các agent bên ngoài qua MCP localhost, hoặc cứ để AI tắt."
+        "title": "Tự mang AI của bạn — với định tuyến mô hình Tự động",
+        "body": "Dùng khóa API của riêng bạn, GitHub Copilot hoặc mô hình Ollama cục bộ mà không đội giá token. Bật **Tự động** để một mô hình quyết định chọn đúng mô hình ứng viên và mức độ suy luận cho từng tin nhắn trong khi vẫn giữ nguyên bộ nhớ đệm prompt của bạn."
+      },
+      {
+        "title": "Quản lý và điều phối CLI agent",
+        "body": "Khởi chạy, theo dõi và chuyển nhanh tới Codex, Claude Code, OpenCode, Gemini CLI cùng các CLI agent tùy chỉnh trong thanh bên **Agent CLI** — đồng thời cho phép các agent cục bộ ủy thác tác vụ, trao đổi tin nhắn và gọi công cụ không gian làm việc của Asura dưới quyền phê duyệt của bạn."
       }
     ],
-    "agentMore": "Cách hoạt động của quyền, bí mật và MCP",
+    "agentMore": "Khám phá điều khiển desktop, định tuyến Tự động, CLI agent và quyền hạn",
     "securityTitle": "Bảo mật vượt xa",
     "securityEmphasis": "đường hầm SSH.",
     "securityLede": "SSH mã hóa lưu lượng tới máy chủ của bạn. Asura bảo vệ luôn cả những gì lưu lại trên laptop.",
@@ -370,7 +385,7 @@
       },
       {
         "q": "Hiện tại những nền tảng nào được hỗ trợ?",
-        "a": "Asura đang ở giai đoạn alpha sớm với bản dựng đã ký và công chứng cho {shipped}, cùng các bản dựng chưa ký (.deb, .rpm, AppImage, .tar.gz) cho {linux}. Bảng Docker trên Linux hiện chỉ đọc, còn bảng Git và không gian làm việc cô lập hiện mới có trên macOS. {upcoming}."
+        "a": "Asura đang ở giai đoạn beta với bản dựng đã ký và công chứng cho {shipped}, cùng các bản dựng chưa ký (.deb, .rpm, AppImage, .tar.gz) cho {linux}. Bảng Docker trên Linux hiện chỉ đọc, còn bảng Git và không gian làm việc cô lập hiện mới có trên macOS. {upcoming}."
       }
     ]
   },
@@ -444,7 +459,7 @@
     "stackNetworkBody": "Engine tầng người dùng tích hợp sẵn cho {networkRoutes}.",
     "stackPlatformsTitle": "Nền tảng desktop",
     "stackMacos": "**macOS:** {shipped} (đã ký và công chứng, cập nhật trong ứng dụng).",
-    "stackLinux": "**Linux:** {linux} (alpha sớm chưa ký; bảng Docker hiện chỉ đọc, còn bảng Git và không gian làm việc cô lập hiện chỉ có trên macOS).",
+    "stackLinux": "**Linux:** {linux} (beta chưa ký; bảng Docker hiện chỉ đọc, còn bảng Git và không gian làm việc cô lập hiện chỉ có trên macOS).",
     "stackWindows": "**Windows:** {upcoming}.",
     "stackDownloadMore": "Tải xuống cho nền tảng của bạn"
   },
@@ -513,10 +528,10 @@
     "vpnIsolatedDesc": "VM thực thi công tắc ngắt mạng ngay tại ranh giới mạng. Dùng chế độ này khi mọi tiến trình trong máy khách phải ngừng gửi lưu lượng nếu đường hầm gặp sự cố.",
     "vpnLink": "Đọc thiết kế cô lập",
     "agentTitle": "AI Agent có thể thấy và làm gì?",
-    "agentP1": "AI hoàn toàn tùy chọn. Nếu bật, bạn thiết lập quyền cho từng chức năng trong không gian làm việc. Ở chế độ Hỏi, bạn xem trước thao tác đề xuất cùng mục tiêu rồi chọn Phê duyệt một lần hoặc Từ chối. Gõ phím trong terminal sẽ lập tức giành lại quyền điều khiển từ agent.",
+    "agentP1": "AI hoàn toàn tùy chọn. Nếu bật, bạn thiết lập quyền cho từng chức năng trong không gian làm việc. Ở chế độ Hỏi, bạn xem trước thao tác đề xuất cùng mục tiêu rồi chọn Phê duyệt một lần hoặc Từ chối. Gõ phím trong terminal sẽ lập tức giành lại quyền điều khiển từ agent. Tính năng tự động hóa desktop tùy chọn mặc định tắt, không bao giờ quan sát hay thao tác trên cửa sổ của chính Asura và luôn từ chối các trường mật khẩu bảo mật.",
     "agentShotAlt": "AI Agent xin phép mở fleet.example.dev trong trình duyệt, kèm nút Từ chối và Phê duyệt một lần",
     "agentShotCaption": "Phê duyệt yêu cầu này chỉ cho phép điều hướng một lần tới địa chỉ đang hiển thị.",
-    "agentP2": "Asura cấp cho agent một handle phiên mà không bao giờ giao mật khẩu đã lưu. Mặc định ứng dụng sẽ che các bí mật nhận diện được khi dán vào ô trò chuyện. Hãy tự kiểm tra đầu ra terminal khi chia sẻ vì câu lệnh có thể in ra giá trị nhạy cảm.",
+    "agentP2": "Asura cấp cho agent một handle phiên mà không bao giờ giao mật khẩu đã lưu, đồng thời mặc định che các bí mật nhận diện được khi dán vào ô trò chuyện — kể cả trước khi định tuyến mô hình Tự động xem xét prompt. Các CLI agent được cấp công cụ Asura tuân thủ đúng các quyền không gian làm việc, quy trình phê duyệt và thu hồi tức thì đó. Hãy tự kiểm tra đầu ra terminal khi chia sẻ vì câu lệnh có thể in ra giá trị nhạy cảm.",
     "agentPermissionsLink": "So sánh các chế độ quyền",
     "agentThreatModelLink": "Đọc mô hình mối đe dọa của agent",
     "dataTitle": "Dữ liệu nào rời khỏi máy tôi?",
@@ -543,20 +558,22 @@
     "finishCta": "Tải xuống cho macOS hoặc Linux"
   },
   "ai": {
-    "metaTitle": "AI Agent, quyền hạn và quyền riêng tư",
-    "metaDescription": "Tìm hiểu cách AI Agent chạy cùng tiến trình tùy chọn của Asura làm việc trong terminal, trình duyệt định tuyến SSH, cơ sở dữ liệu và cluster Kubernetes với phê duyệt tường minh, giành lại bàn phím tức thì và kho thông tin xác thực.",
+    "metaTitle": "AI Agent, điều khiển desktop, định tuyến Tự động và CLI agent",
+    "metaDescription": "Tìm hiểu cách AI Agent chạy cùng tiến trình tùy chọn của Asura hoạt động trên terminal, trình duyệt định tuyến SSH, cơ sở dữ liệu, Kubernetes và các ứng dụng desktop khác — cùng tính năng chọn mô hình Tự động, quản lý CLI agent gốc và điều phối liên agent.",
     "heroHeadline": "AI của riêng bạn,",
     "heroEmphasis": "ngay trong công cụ của bạn.",
-    "heroLede": "Tự mang khóa API, gói nhà cung cấp sẵn có hoặc mô hình Ollama cục bộ — Asura không bao giờ bán token hay ép qua proxy lưu trữ trung gian. Để một agent tùy chọn làm việc trong terminal, trình duyệt, cơ sở dữ liệu và cluster của bạn.",
+    "heroLede": "Tự mang khóa API, gói nhà cung cấp hoặc mô hình Ollama cục bộ — Asura không bao giờ bán token. Điều khiển terminal, trình duyệt, cluster và ứng dụng desktop với phê duyệt tường minh, tự động định tuyến từng tin nhắn bằng chế độ Tự động, hoặc quản lý và điều phối các CLI agent như Codex và Claude Code.",
     "heroCta": "So sánh quyền hạn",
     "topicsAria": "Chủ đề AI",
     "topics": {
-      "agent": "Điều khiển agent",
+      "agent": "Agent & desktop",
+      "routing": "Định tuyến Tự động",
+      "cli": "Agent CLI",
       "permissions": "Quyền hạn",
       "data": "Chia sẻ dữ liệu"
     },
-    "agentTitle": "Agent hoạt động như thế nào?",
-    "agentLede": "Agent chạy cục bộ bên trong Asura và làm việc ngay trên các phiên bạn đang mở. Bạn không cần cài đặt gì lên máy chủ.",
+    "agentTitle": "Agent tích hợp và điều khiển desktop",
+    "agentLede": "Agent chạy cục bộ bên trong Asura trên chính các phiên bạn đang mở — không cần cài đặt gì lên máy chủ từ xa, kèm tùy chọn điều khiển có kiểm soát đối với các ứng dụng khác trên máy tính của bạn.",
     "agentShotAlt": "Asura yêu cầu phê duyệt tường minh để thay đổi quy mô deployment/api từ 2 lên 3 replica, kèm nút Từ chối, Phê duyệt một lần và bật chế độ che bí mật thô",
     "agentShotCaption": "Phê duyệt chế độ Hỏi cho thao tác thay đổi Kubernetes: hiển thị rõ cluster, namespace và diff trước khi chạy, kèm tính năng che bí mật đang bật ở góc dưới bên phải.",
     "agentRows": [
@@ -565,8 +582,12 @@
         "body": "Gửi phím bấm thật qua phiên SSH sẵn có — xử lý tốt prompt tương tác, `vim` và giao diện TUI — đồng thời kiểm tra trang web qua đường hầm SSH bằng ảnh chụp ngữ nghĩa trợ năng thay vì đoán tọa độ pixel."
       },
       {
+        "title": "Điều khiển ứng dụng desktop khác qua trợ năng",
+        "body": "Khi bạn chủ động bật và cấp quyền Trợ năng của hệ điều hành, agent có thể kiểm tra cửa sổ và vận hành các ứng dụng desktop gốc khác (Xcode, giao diện GUI của nhà cung cấp, hộp thoại hệ thống) qua các tham chiếu phần tử trợ năng ngắn hạn — không bao giờ đoán tọa độ màn hình mù quáng. Lớp chặn tự thao tác cứng luôn khóa cửa sổ của chính Asura để mô hình không bao giờ tự nhấp vào thẻ phê duyệt của mình, và mọi trường mật khẩu bảo mật luôn bị từ chối."
+      },
+      {
         "title": "Phê duyệt có kiểu dữ liệu cùng mục tiêu chính xác",
-        "body": "Ở chế độ Hỏi, mọi thao tác thay đổi trạng thái đều hiển thị chính xác tài nguyên, câu lệnh hoặc diff xem trước. Phê duyệt một lần hoặc từ chối chỉ bằng một cú nhấp."
+        "body": "Ở chế độ Hỏi, mọi thao tác thay đổi trạng thái đều hiển thị chính xác tài nguyên, câu lệnh hoặc diff xem trước. Phê duyệt một lần hoặc từ chối chỉ bằng một cú nhấp. Thao tác nhấp chuột, gõ phím, mở và đóng ứng dụng ở các ứng dụng desktop khác vẫn cần phê duyệt tường minh ngay cả ở chế độ Tự động."
       },
       {
         "title": "Giành lại bàn phím tức thì",
@@ -577,23 +598,62 @@
         "body": "Agent dùng handle phiên để làm việc với các kết nối đã lưu. Asura tự truy xuất thông tin xác thực từ kho khi kết nối và mặc định che các bí mật nhận diện được khi dán vào trò chuyện."
       }
     ],
+    "routingTitle": "Tự động chọn mô hình (Tự động)",
+    "routingLede": "Để một mô hình quyết định tốc độ cao chọn đúng mô hình và mức độ suy luận cho từng tin nhắn — dùng chính nhà cung cấp của bạn, không đội giá token.",
+    "routingRows": [
+      {
+        "title": "Định nghĩa 2 đến 8 ứng viên bằng ngôn ngữ tự nhiên",
+        "body": "Cấu hình danh sách ứng viên trong **Cài đặt → AI** bằng cách ghép mỗi nhà cung cấp, mô hình và mức độ suy luận với một mô tả ngắn về loại công việc phù hợp. Bạn thậm chí có thể thêm cùng một mô hình hai lần với các mức độ suy luận khác nhau."
+      },
+      {
+        "title": "Hoạt động với API quyết định hoặc bất kỳ mô hình trò chuyện nào",
+        "body": "Dùng giao thức System One của TypeSafe (cũng có qua OpenRouter), Decisions API của OpenAI (cũng có qua GitHub Copilot) hoặc bất kỳ mô hình trò chuyện thông thường nào làm bộ định tuyến. Chọn **Tự động** trong menu mô hình trò chuyện; chọn thủ công một mô hình sẽ tắt Tự động cho bảng đó."
+      },
+      {
+        "title": "Bảo vệ bộ nhớ đệm prompt, hình ảnh và bí mật",
+        "body": "Bộ định tuyến đi qua cùng lớp bảo vệ bí mật ẩn nội dung như khung trò chuyện của bạn, bỏ qua những ứng viên mà nhà cung cấp không hỗ trợ ảnh đính kèm, giữ nguyên mô hình hiện tại của cuộc hội thoại trừ khi độ tin cậy cao (bảo toàn bộ nhớ đệm prompt) và quay về mượt mà mô hình trước đó hoặc mặc định nếu bộ định tuyến không khả dụng."
+      }
+    ],
+    "cliTitle": "Vượt ra ngoài agent của Asura: quản lý & điều phối CLI agent",
+    "cliLede": "Đã và đang dùng Codex, Claude Code, OpenCode hay Gemini CLI? Asura theo dõi hoạt động terminal xuyên suốt các không gian làm việc, khởi chạy các agent đã cài và giúp các agent ủy thác việc cũng như trao đổi với nhau.",
+    "cliShotAlt": "Thanh bên Agent CLI của Asura hiển thị phiên Codex đang chờ cấp quyền và một worker Claude Code lồng nhau đang chạy kiểm thử tích hợp",
+    "cliShotCaption": "Thanh bên Agent CLI hiển thị tiến độ OSC 7501 trực tiếp, lời nhắc cấp quyền đang chờ, worker ủy thác lồng nhau và huy hiệu khóa cho quyền truy cập công cụ Asura.",
+    "cliRows": [
+      {
+        "title": "Một thanh bên cho mọi CLI agent trên các không gian làm việc",
+        "body": "Asura nhận diện 19 CLI agent tích hợp sẵn — gồm Codex, Claude Code, OpenCode, Gemini CLI, Cursor, Copilot CLI, Goose, Grok, Kimi, Amp và Antigravity CLI — cùng các hồ sơ khởi chạy bạn tự lưu theo từng kết nối. Chỉ báo OSC 7501 trực tiếp làm nổi bật tiến độ đang chạy, yêu cầu cấp quyền, lỗi và tác vụ hoàn tất ngay cả ở các không gian làm việc chạy nền."
+      },
+      {
+        "title": "Nhảy thẳng tới agent tiếp theo cần nhập liệu",
+        "body": "Nhấn **Agent tiếp theo cần nhập liệu** (`Control+Command+I` trên macOS) từ bất kỳ đâu trong cửa sổ để chuyển tiêu điểm vào terminal đang chờ lâu nhất, mở rộng dòng để xem tác vụ và tin nhắn lồng nhau, hoặc ghim, đổi tên, tắt tiếng, ngắt và di chuyển phiên giữa các không gian làm việc."
+      },
+      {
+        "title": "Ủy thác và nhắn tin liên agent",
+        "body": "Các phiên Codex và Claude Code cục bộ tự động được cấp máy chủ MCP stdio `asura_terminal` (không cần mở cổng mạng, không cần sửa tệp cấu hình) kèm `$ASURA_CLI` (`agent run`, `send`, `post`, `reply`, `wait`, `inbox`, `read`, `stop`). Agent có thể tạo worker agent trong tab hoặc khung chia, trao đổi tin nhắn, chờ kết quả và gọi các công cụ trình duyệt, tệp, tiến trình và bố cục của Asura dưới phê duyệt không gian làm việc của bạn."
+      },
+      {
+        "title": "Kỹ năng, hook và thu hồi tức thì",
+        "body": "Chạy `$ASURA_CLI skill setup` một lần để cài các kỹ năng tùy chọn và hook khởi động cho các phiên Codex, Claude Code, Antigravity CLI, OpenCode hoặc Pi khởi chạy thủ công. Bỏ chọn **Cho phép dùng công cụ Asura** trên bất kỳ dòng nào sẽ thu hồi ngay lập tức quyền truy cập của agent đó và toàn bộ worker của nó."
+      }
+    ],
+    "cliDocLink": "Đọc hướng dẫn CLI agent & theo dõi hoạt động",
     "permissionsTitle": "Agent có thể tự làm những gì?",
     "permissionsLede": "Thiết lập mức quyền cho từng chức năng trong mỗi không gian làm việc.",
     "permissions": [
       {
         "level": "Tắt",
         "badge": "Đã tắt",
-        "text": "Chức năng hoàn toàn không khả dụng với agent. Kubernetes và tự động hóa ứng dụng desktop mặc định ở mức Tắt."
+        "text": "Chức năng hoàn toàn không khả dụng với agent. Kubernetes và cả ba mức tự động hóa desktop (dữ liệu, tương tác và điều khiển) đều mặc định ở mức Tắt; quyền điều khiển desktop chỉ có thể bật thủ công trong Cài đặt."
       },
       {
         "level": "Hỏi",
         "badge": "Mặc định cho thay đổi",
-        "text": "Mọi câu lệnh, chỉnh sửa tệp, ghi SQL hay thay đổi cluster được đề xuất đều tạm dừng và hiển thị mục tiêu chính xác cho tới khi bạn nhấn Phê duyệt một lần hoặc Từ chối."
+        "text": "Mọi câu lệnh, chỉnh sửa tệp, ghi SQL, thay đổi cluster hay thao tác ứng dụng desktop được đề xuất đều tạm dừng và hiển thị mục tiêu chính xác cho tới khi bạn nhấn Phê duyệt một lần hoặc Từ chối."
       },
       {
         "level": "Tự động",
         "badge": "Thường lệ & chỉ đọc",
-        "text": "Cho phép các thao tác quan sát đủ điều kiện và tác vụ thường lệ mà không hỏi lại mỗi lần. Thao tác nhấp chuột và gõ phím ở các ứng dụng desktop khác vẫn cần phê duyệt."
+        "text": "Cho phép các thao tác quan sát đủ điều kiện và tác vụ thường lệ mà không hỏi lại mỗi lần. Thao tác nhấp chuột, gõ phím, nhập văn bản và mở hoặc đóng ứng dụng ở các ứng dụng desktop khác vẫn cần phê duyệt tường minh."
       },
       {
         "level": "Toàn quyền truy cập",
@@ -606,11 +666,11 @@
     "dataLocalTitle": "Ở lại trên máy tính của bạn",
     "dataLocalBody": "Agent chạy ngay trong ứng dụng desktop. Asura lưu thông tin xác thực đã lưu trong [kho thông tin xác thực của bạn](credentials). Bí mật in ra trên terminal vẫn có thể xuất hiện trong đầu ra bạn chia sẻ với mô hình.",
     "dataModelTitle": "Đi thẳng tới mô hình của bạn — không qua trung gian",
-    "dataModelBody": "Tự mang khóa hoặc mô hình cục bộ của riêng bạn. Tin nhắn, đầu ra terminal được chọn và nội dung trang đã kiểm tra đi thẳng từ máy bạn tới nhà cung cấp đã cấu hình — không bao giờ qua proxy hay lớp tính phí token của Asura — hoặc giữ 100% cục bộ với Ollama.",
+    "dataModelBody": "Tự mang khóa hoặc mô hình cục bộ của riêng bạn. Tin nhắn, đầu ra terminal được chọn và nội dung trang đã kiểm tra đi thẳng từ máy bạn tới nhà cung cấp đã cấu hình (và tới mô hình quyết định Tự động bạn chọn, sau cùng lớp che bí mật đó) — không bao giờ qua proxy hay lớp tính phí token của Asura — hoặc giữ 100% cục bộ với Ollama.",
     "dataSupportedNow": "**Hỗ trợ hiện tại:** {providers}.",
     "dataComingSoon": "Sắp hỗ trợ: {providersComingSoon}.",
     "dataMcpTitle": "Agent bên ngoài qua MCP cục bộ",
-    "dataMcpBody": "Thích dùng Claude Code, Codex hay trình khách MCP khác? Bật máy chủ MCP localhost tùy chọn của Asura (mặc định tắt). Các công cụ bên ngoài đi qua đúng bộ quyền không gian làm việc, lời nhắc phê duyệt và nhật ký kiểm toán đó.",
+    "dataMcpBody": "Muốn kết nối một trình điều phối MCP bên ngoài các terminal của Asura? Bật máy chủ MCP localhost tùy chọn của Asura (mặc định tắt). Các công cụ bên ngoài đi qua đúng bộ quyền không gian làm việc, lời nhắc phê duyệt và nhật ký kiểm toán đó.",
     "dataMcpLink": "Đọc hướng dẫn thiết lập MCP"
   },
   "start": {
@@ -618,7 +678,7 @@
     "metaDescription": "Tải Asura cho macOS (Apple silicon) hoặc Linux (.deb, .rpm, AppImage, .tar.gz), cài đặt trong vài giây và thử ngay không gian làm việc định tuyến SSH đầu tiên của bạn.",
     "heroHeadline": "Tải Asura cho",
     "heroEmphasis": "macOS và Linux.",
-    "heroLede": "Miễn phí và mã nguồn mở theo giấy phép AGPL-3.0-only. Bản alpha sớm chạy trên Apple silicon và Linux. Windows đang được phát triển.",
+    "heroLede": "Miễn phí và mã nguồn mở theo giấy phép AGPL-3.0-only. Bản beta chạy trên Apple silicon và Linux. Windows đang được phát triển.",
     "heroCta": "Hướng dẫn cài đặt",
     "installTitle": "Sẵn sàng chạy chỉ trong một phút.",
     "installLede": "Trên macOS, giải nén và kéo Asura vào Applications (đã ký, công chứng và cập nhật trong ứng dụng). Trên Linux, sao chép lệnh cài gói bên dưới.",
@@ -667,7 +727,7 @@
       },
       {
         "q": "Hiện tại macOS và Linux khác nhau ở điểm nào?",
-        "a": "Asura cho {shipped} bao gồm bảng Git, không gian làm việc cô lập, bản dựng đã ký và cập nhật trong ứng dụng. Các bản dựng sớm cho {linux} chưa ký và có bảng Docker chỉ đọc. {upcoming}."
+        "a": "Asura cho {shipped} bao gồm bảng Git, không gian làm việc cô lập, bản dựng đã ký và cập nhật trong ứng dụng. Các bản dựng beta cho {linux} chưa ký và có bảng Docker chỉ đọc. {upcoming}."
       },
       {
         "q": "Tôi có thể dùng Asura hoàn toàn cục bộ mà không cần máy chủ từ xa hay AI không?",
@@ -832,7 +892,7 @@
         },
         {
           "q": "Docker có được hỗ trợ trên cả macOS và Linux không?",
-          "a": "Có, nhưng trong bản alpha sớm trên Linux hiện tại, bảng Docker chỉ hỗ trợ chế độ đọc (kiểm tra container và xem trực tiếp nhật ký). Các thao tác điều khiển container đầy đủ có trên macOS."
+          "a": "Có, nhưng trong bản beta trên Linux hiện tại, bảng Docker chỉ hỗ trợ chế độ đọc (kiểm tra container và xem trực tiếp nhật ký). Các thao tác điều khiển container đầy đủ có trên macOS."
         }
       ]
     },
@@ -989,39 +1049,39 @@
       ]
     },
     "ai-agent": {
-      "label": "Vận hành AI An toàn",
+      "label": "AI An toàn & CLI Agent",
       "audience": "Đội ngũ dùng AI trên hệ thống thực",
-      "summary": "Đưa AI Agent của riêng bạn vào ngay trong terminal, trình duyệt định tuyến SSH, cơ sở dữ liệu và cluster — không đội giá token, kèm phê duyệt chế độ Hỏi, giành lại bàn phím tức thì và kho thông tin xác thực.",
-      "pageTitle": "Asura cho quy trình máy chủ và lập trình có AI hỗ trợ an toàn",
-      "description": "Một agent chạy cùng tiến trình tùy chọn, tự mang AI của riêng bạn và không đội giá token, hoạt động trực tiếp trong terminal SSH thật, trình duyệt riêng, cơ sở dữ liệu và cluster Kubernetes — kèm lời nhắc phê duyệt tường minh, giành lại bàn phím tức thì, thông tin xác thực lưu trong kho và MCP localhost.",
+      "summary": "Dùng AI của riêng bạn trên terminal, trình duyệt SSH, cluster và ứng dụng desktop với định tuyến mô hình Tự động — hoặc khởi chạy, theo dõi và điều phối các CLI agent như Codex và Claude Code xuyên suốt các không gian làm việc.",
+      "pageTitle": "Asura cho vận hành AI an toàn và điều phối CLI agent",
+      "description": "Một agent chạy cùng tiến trình tùy chọn, tự mang AI của riêng bạn với điều khiển ứng dụng desktop, chọn mô hình Tự động, phê duyệt tường minh cùng khả năng quản lý gốc và ủy thác liên agent cho các CLI agent như Codex và Claude Code.",
       "hero": {
-        "headline": "Một agent bạn",
-        "emphasis": "luôn ngắt được ngay.",
-        "lede": "Điều tra bản triển khai lỗi bằng AI của riêng bạn — khóa API, Copilot hoặc Ollama cục bộ, không bị chúng tôi đội giá token. Rà soát thay đổi đề xuất ở chế độ Hỏi và giành lại terminal chỉ bằng một phím bấm.",
+        "headline": "Mọi agent bạn chạy,",
+        "emphasis": "đều trong tầm kiểm soát.",
+        "lede": "Chạy agent tích hợp của Asura trên terminal, trình duyệt, cluster và ứng dụng desktop với tính năng chọn mô hình Tự động — hoặc khởi chạy và điều phối Codex, Claude Code cùng các CLI agent khác xuyên suốt không gian làm việc mà không đội giá token.",
         "alt": "AI Agent của Asura đang chờ phê duyệt mở fleet.example.dev trong trình duyệt nhúng bên cạnh một terminal SSH"
       },
       "comparisons": [
         {
-          "before": "Sao chép và dán đầu ra terminal, lỗi SQL cùng ảnh chụp màn hình vào một cửa sổ trò chuyện AI riêng biệt.",
-          "after": "Agent nhìn thấy trực tiếp các terminal, trang trình duyệt định tuyến SSH, cơ sở dữ liệu và cluster trong không gian làm việc hiện tại — không cần cài agent máy chủ."
+          "before": "Sao chép đầu ra terminal, lỗi SQL và ảnh chụp màn hình vào một cửa sổ trò chuyện AI riêng biệt — hoặc tự tay bấm nốt các bước trong hộp thoại ứng dụng desktop gốc.",
+          "after": "Agent tích hợp làm việc ngay trong terminal, trình duyệt SSH, cơ sở dữ liệu, cluster và (khi được bật) các ứng dụng desktop gốc khác qua tham chiếu trợ năng."
         },
         {
-          "before": "Để một CLI agent tự trị chạy các lệnh shell chưa qua rà soát hoặc vô tình làm lộ bí mật biến môi trường.",
-          "after": "Mọi thao tác thay đổi đều chờ bạn nhấp chuột ở chế độ Hỏi, agent chỉ dùng handle phiên và gõ phím sẽ giành lại terminal tức thì."
+          "before": "Tự chuyển mô hình thủ công giữa câu hỏi đơn giản và tác vụ khó, hoặc trả phí token bị đội giá qua một proxy đóng kín.",
+          "after": "Tự mang khóa của bạn hoặc Ollama, rồi bật Tự động để mô hình quyết định chọn đúng mô hình ứng viên và mức độ suy luận cho từng tin nhắn mà vẫn giữ bộ nhớ đệm prompt."
         },
         {
-          "before": "Bị ép mua token AI bị đội giá hoặc thêm một gói đăng ký đóng kín khác đi qua proxy đám mây bên thứ ba.",
-          "after": "Tự mang khóa API hoặc gói sẵn có của bạn, chạy 100% cục bộ với Ollama, hoặc kết nối Claude Code hay Codex qua MCP localhost — chúng tôi không bao giờ bán lại token."
+          "before": "Mất dấu năm terminal Codex và Claude Code nằm rải rác qua nhiều tab rồi phải tự sao chép dán bàn giao công việc giữa chúng.",
+          "after": "Theo dõi mọi CLI agent trong một thanh bên duy nhất, nhảy thẳng tới prompt đang chờ và để các agent tự ủy thác công việc cũng như trao đổi kết quả với nhau."
         }
       ],
       "examples": {
         "approval": {
-          "label": "Phê duyệt",
-          "title": "Phê duyệt từng thay đổi với mục tiêu chính xác và diff xem trước ngay trước mắt",
-          "scenario": "Nhờ agent điều tra đợt triển khai lỗi hoặc thay đổi quy mô một deployment. Ở chế độ Hỏi, nó thu thập bằng chứng chỉ đọc trước, rồi dừng lại trên thẻ phê duyệt có kiểu dữ liệu hiển thị chính xác cluster, tài nguyên và thay đổi trước khi chạy bất cứ lệnh nào.",
+          "label": "Phê duyệt & desktop",
+          "title": "Phê duyệt mọi thay đổi — từ cập nhật Kubernetes đến các ứng dụng desktop khác",
+          "scenario": "Nhờ agent kiểm tra đợt triển khai lỗi hoặc hoàn tất một bước trong ứng dụng gốc khác trên desktop của bạn. Nó thu thập ngữ cảnh chỉ đọc trước, rồi dừng lại trên thẻ phê duyệt có kiểu dữ liệu hiển thị chính xác mục tiêu trước khi thay đổi bất cứ thứ gì.",
           "points": [
             "Bốn mức quyền theo từng không gian làm việc: Tắt, Hỏi (mặc định cho thay đổi), Tự động (thường lệ và chỉ đọc) và Toàn quyền truy cập có giới hạn thời gian.",
-            "Kubernetes và tự động hóa ứng dụng desktop mặc định Tắt cho đến khi bạn chủ động bật lên.",
+            "Tự động hóa desktop dùng tham chiếu phần tử trợ năng (không bao giờ đoán tọa độ mù quáng), chặn cửa sổ của chính Asura, từ chối ô mật khẩu và yêu cầu phê duyệt tường minh cho thao tác nhấp chuột, gõ phím, mở và đóng ứng dụng ở cả hai chế độ Hỏi và Tự động.",
             "Bí mật thô dán vào trò chuyện mặc định được che đi trước khi tin nhắn rời khỏi máy tính của bạn."
           ],
           "alt": "Thẻ phê duyệt deployment Kubernetes hiển thị cluster mục tiêu và đề xuất tăng từ hai lên ba replica"
@@ -1033,20 +1093,31 @@
           "points": [
             "Không để lại dấu vết trên máy từ xa: agent chạy cục bộ cùng tiến trình và giao tiếp qua phiên SSH bình thường của bạn.",
             "Nhấn bất kỳ phím nào trong terminal agent đang dùng và quyền nhập của nó bị thu hồi ngay lập tức.",
-            "Đổi mô hình ngay giữa cuộc trò chuyện mà không mất lịch sử trò chuyện đang hiển thị hay ngữ cảnh không gian làm việc."
+            "Đổi mô hình thủ công hoặc bằng chế độ Tự động ngay giữa cuộc trò chuyện mà không mất lịch sử trò chuyện đang hiển thị hay ngữ cảnh không gian làm việc."
           ],
           "alt": "AI Agent của Asura đang chạy lệnh trong terminal production-api được tô sáng kèm nút Hủy thao tác"
         },
         "models": {
-          "label": "Mô hình & MCP",
-          "title": "Tự mang AI của bạn — không đội giá token, hoặc kết nối Claude Code và Codex qua MCP",
-          "scenario": "Asura không bao giờ ép bạn mua token từ chúng tôi. Gắn khóa hoặc gói đăng ký nhà cung cấp sẵn có, chạy mô hình mở cục bộ qua Ollama, hoặc bật máy chủ MCP localhost tùy chọn của Asura để các agent lập trình bên ngoài vận hành các bảng của bạn dưới đúng quy trình phê duyệt không gian làm việc.",
+          "label": "Tự động & mô hình",
+          "title": "Tự mang AI của bạn — với chọn mô hình Tự động và không đội giá token",
+          "scenario": "Gắn khóa nhà cung cấp sẵn có, GitHub Copilot hoặc mô hình Ollama cục bộ. Bật Tự động trong Cài đặt để một mô hình quyết định (System One, OpenRouter, OpenAI Decisions hoặc một mô hình trò chuyện) chọn từ 2 đến 8 mô hình ứng viên và mức độ suy luận cho mỗi tin nhắn.",
           "points": [
             "Nhà cung cấp được hỗ trợ: {providers}.",
-            "Máy chủ MCP localhost mặc định tắt; khi bật, agent bên ngoài kế thừa toàn bộ quyền, phê duyệt và nhật ký kiểm toán của Asura.",
+            "Chế độ Tự động tuân thủ tính năng che bí mật, bỏ qua các mô hình không hỗ trợ ảnh đính kèm và giữ nguyên mô hình hiện tại trừ khi độ tin cậy cao để bộ nhớ đệm prompt của bạn luôn ấm.",
             "Tắt hoàn toàn AI bất cứ lúc nào — mỗi bảng trong Asura tự nó đã là một công cụ gốc đầy đủ tính năng."
           ],
           "alt": "Cài đặt Nhà cung cấp AI mới hiển thị endpoint OpenAI, mô hình mặc định và xác thực bằng khóa API"
+        },
+        "cli": {
+          "label": "Agent CLI",
+          "title": "Quản lý và điều phối Codex, Claude Code cùng hơn 17 CLI agent khác",
+          "scenario": "Khởi chạy các CLI agent đã cài trên khắp không gian làm việc từ một thanh bên duy nhất, nắm bắt nhanh tiến độ OSC 7501 trực tiếp và lời nhắc cấp quyền, đồng thời cho phép agent ủy thác tác vụ sang bảng anh em hoặc worker qua máy chủ MCP terminal và CLI tích hợp sẵn của Asura.",
+          "points": [
+            "Nhận diện 19 CLI agent tích hợp sẵn (Codex, Claude Code, OpenCode, Gemini CLI, Cursor, Copilot CLI, Goose, Grok, Kimi, Amp, Antigravity CLI và nhiều agent khác) cùng các hồ sơ lưu tùy chỉnh theo từng kết nối.",
+            "Nhấn Agent tiếp theo cần nhập liệu từ bất kỳ đâu để nhảy thẳng tới prompt bị chặn lâu nhất, hoặc ghim, đổi tên, tắt tiếng và di chuyển phiên agent.",
+            "Các phiên Codex và Claude Code cục bộ tự động nhận máy chủ MCP stdio asura_terminal và $ASURA_CLI để ủy thác, nhắn tin, chờ kết quả và gọi công cụ không gian làm việc Asura dưới quyền hạn của bạn."
+          ],
+          "alt": "Thanh bên Agent CLI của Asura theo dõi một phiên Codex đang chờ cấp quyền và một worker Claude Code lồng nhau đang chạy kiểm thử tích hợp"
         }
       },
       "faqs": [

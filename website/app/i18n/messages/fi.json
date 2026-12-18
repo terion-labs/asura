@@ -66,7 +66,7 @@
   "downloadSection": {
     "titleStandalone": "Kaikki lataukset",
     "titleEmbedded": "Lataa Asura",
-    "lede": "Ilmainen ja avoimen lähdekoodin sovellus (AGPL-3.0-only) — tuo oma tekoälysi ilman token-lisämaksua. Varhainen alfa macOS:lle ja Linuxille. Windows on tulossa.",
+    "lede": "Ilmainen ja avoimen lähdekoodin sovellus (AGPL-3.0-only) — tuo oma tekoälysi ilman token-lisämaksua. Beta macOS:lle ja Linuxille. Windows on tulossa.",
     "macosSubtitle": "Apple silicon · macOS 13 tai uudempi",
     "downloadZip": "Lataa .zip",
     "macosNote": "Allekirjoitettu ja notaroitu. Päivittyy sovelluksessa.",
@@ -230,13 +230,13 @@
   },
   "home": {
     "metaTitle": "Päätteet, palvelimet ja kehittäjätyökalut — omalla tekoälylläsi",
-    "metaDescription": "Nopea, natiivi työpöytätyötila, jossa yhdistyvät Ghostty-päätteet, SSH-reititetty selain, automaattinen tmux/Screen-jatkuvuus, SQL- ja Redis-asiakkaat, Docker, Kubernetes, työtilakohtaiset VPN:t ja valinnainen oman tekoälyn agentti ilman token-lisämaksua. Palvelimille ei asenneta mitään.",
+    "metaDescription": "Nopea, natiivi työpöytätyötila, jossa yhdistyvät Ghostty-päätteet, SSH-reititetty selain, automaattinen tmux/Screen-jatkuvuus, SQL- ja Redis-asiakkaat, Docker, Kubernetes, työtilakohtaiset VPN:t, CLI-agenttien koordinointi ja valinnainen oman tekoälyn agentti automaattisella mallireitityksellä ja työpöytäohjauksella. Palvelimille ei asenneta mitään.",
     "heroHeadline1": "Päätteet, palvelimet ja data",
     "heroHeadline2": "yhdessä ikkunassa, omalla tekoälylläsi.",
-    "heroLede": "Ghostty-päätteet automaattisella uudelleenyhdistämisellä, SSH-reititetty selain, SQL- ja Redis-asiakkaat, Docker, Kubernetes, työtilakohtaiset VPN:t ja valinnainen omalla tekoälylläsi toimiva agentti — natiivisti rakennettuna, ilman token-lisämaksua ja ilman palvelinpuolen asennuksia.",
+    "heroLede": "Ghostty-päätteet automaattisella uudelleenyhdistämisellä, SSH-reititetty selain, SQL- ja Redis-asiakkaat, Docker, Kubernetes, työtilakohtaiset VPN:t, CLI-agenttien hallinta ja valinnainen omalla tekoälylläsi toimiva agentti — natiivisti rakennettuna, ilman token-lisämaksua ja ilman palvelinpuolen asennuksia.",
     "seeAllPanels": "Katso kaikki 10 paneelia",
     "availOpenSource": "Avoin lähdekoodi (AGPL-3.0)",
-    "availEarlyAlpha": "Varhainen alfa",
+    "availBeta": "Beta",
     "availMacos": "macOS",
     "availAppleSilicon": " (Apple silicon)",
     "availAndLinux": " ja Linux",
@@ -312,24 +312,39 @@
     },
     "agentTitle": "Agentti työkalujesi sisällä.",
     "agentEmphasis": "Ei koskaan selkäsi takana.",
-    "agentLede": "Toisin kuin vain paikallisia tiedostoja näkevät editorien sivupalkit — tai työkalut, jotka lukitsevat sinut omaan token-laskutukseensa — Asuran sisäänrakennettu agentti toimii omalla tekoälylläsi suoraan jo avaamissasi päätteissä, SSH-reititetyissä selaimissa, tietokannoissa ja klustereissa tiukkojen käyttöoikeusporttien takana.",
-    "agentShotAlt": "Asuran Kubernetes-paneeli ja tekoälyagentti, joka ehdottaa deploymentin skaalausta 2:sta 3 replikaan Hylkää- ja Hyväksy kerran -painikkeineen",
-    "agentShotCaption": "Oikea hyväksyntäkortti Kysy-tilassa: tarkka kohde ja diff odottavat klikkaustasi, ja salaisuudet pysyvät oletuksena piilossa mallilta.",
+    "agentLede": "Käytä Asuran sisäänrakennettua agenttia omalla tekoälylläsi päätteissä, SSH-reititetyissä selaimissa, tietokannoissa, klustereissa ja jopa muissa työpöytäsovelluksissa — tai käynnistä ja koordinoi CLI-agentteja kuten Codex ja Claude Code työtilojen välillä samojen käyttöoikeusporttien alla.",
+    "agentTabsAria": "Agenttinäkymät",
+    "agentTabApprovals": "Sisäänrakennettu agentti",
+    "agentTabCli": "CLI-agentit",
+    "agentShots": {
+      "approvals": {
+        "alt": "Asuran Kubernetes-paneeli ja tekoälyagentti, joka ehdottaa deploymentin skaalausta 2:sta 3 replikaan Hylkää- ja Hyväksy kerran -painikkeineen",
+        "caption": "Oikea hyväksyntäkortti Kysy-tilassa: tarkka kohde ja diff odottavat klikkaustasi, ja salaisuudet pysyvät oletuksena piilossa mallilta."
+      },
+      "cli": {
+        "alt": "Asuran CLI-agentit-sivupalkki seuraamassa lupaa odottavaa Codex-istuntoa ja sisäkkäistä Claude Code -työntekijää, joka ajaa integraatiotestejä työtilassa",
+        "caption": "Seuraa Codex-, Claude Code-, OpenCode-, Gemini CLI- ja omia agentteja työtilojen välillä, hyppää suoraan odottaviin kehotteisiin ja delegoi työtä paneelien kesken."
+      }
+    },
     "agentRows": [
       {
-        "title": "Nolla jalanjälkeä etäpalvelimilla",
-        "body": "Agentti pyörii paikallisesti Asuran sisällä ja toimii tavallisen SSH:n yli. Se lähettää oikeita näppäinpainalluksia — joten se hallitsee interaktiiviset kehotteet, `vim`-editorin ja TUI-ohjelmat — ja tutkii yksityisiä verkkosivuja SSH-reititetyn selaimesi kautta."
+        "title": "Päätteet, SSH-selaimet ja työpöytäsi",
+        "body": "Toimii paikallisesti tavallisen SSH:n yli oikeilla näppäinpainalluksilla (`vim`, TUI-ohjelmat, kehotteet), navigoi SSH-reititetyillä verkkosivuilla semanttisesti ja — kun otat sen käyttöön — ohjaa muita natiiveja työpöytäsovelluksia käyttöjärjestelmän saavutettavuuspuun kautta (ei koskaan Asuran omia ikkunoita eikä salasanakenttiä)."
       },
       {
         "title": "Kysyy ennen tilan muuttamista",
-        "body": "Komennot, tiedostomuokkaukset, SQL-kirjoitukset ja Kubernetes-muutokset odottavat hyväksyntääsi Kysy-tilassa. Kubernetes- ja työpöytätoiminnot ovat oletuksena pois päältä. Paina mitä tahansa näppäintä päätteessä ottaaksesi syötteen hallinnan heti takaisin."
+        "body": "Kysy-tilassa komennot, tiedostomuokkaukset, SQL-kirjoitukset ja Kubernetes-muutokset odottavat hyväksyntääsi; klikkaukset ja näppäinpainallukset muissa työpöytäsovelluksissa vaativat silti hyväksynnän myös Automaattinen-tilassa. Kubernetes ja työpöytäohjaus ovat oletuksena pois päältä. Paina mitä tahansa näppäintä päätteessä ottaaksesi syötteen heti takaisin."
       },
       {
-        "title": "Tuo oma tekoälysi — älä koskaan osta tokeneita meiltä",
-        "body": "Käytä suoraan omia API-avaimiasi, tilauksiasi tai paikallisia Ollama-malleja — Asura ei koskaan jälleenmyy tokeneita eikä asetu väliin. Yhdistä Anthropic, OpenAI, OpenRouter, GitHub Copilot tai ulkoiset agentit paikallisen MCP:n kautta, tai jätä tekoäly pois päältä."
+        "title": "Tuo oma tekoälysi — automaattisella mallireitityksellä",
+        "body": "Käytä omia API-avaimiasi, GitHub Copilotia tai paikallisia Ollama-malleja ilman token-lisämaksua. Ota **Automaattinen** käyttöön, jotta päätösmalli valitsee kullekin viestille sopivan ehdokasmallin ja päättelytason säilyttäen prompt-välimuistisi."
+      },
+      {
+        "title": "Hallitse ja koordinoi CLI-agentteja",
+        "body": "Käynnistä, seuraa ja vaihda Codex-, Claude Code-, OpenCode-, Gemini CLI- ja omiin CLI-agentteihin **CLI-agentit**-sivupalkista — ja anna paikallisten agenttien delegoida tehtäviä, vaihtaa viestejä ja käyttää Asuran työtilatyökaluja hyväksyntöjesi alaisena."
       }
     ],
-    "agentMore": "Näin käyttöoikeudet, salaisuudet ja MCP toimivat",
+    "agentMore": "Tutustu työpöytäohjaukseen, automaattiseen reititykseen, CLI-agentteihin ja käyttöoikeuksiin",
     "securityTitle": "Turvallisuutta pidemmälle",
     "securityEmphasis": "kuin SSH-tunneli.",
     "securityLede": "SSH salaa liikenteen palvelimellesi. Asura suojaa myös sen, mikä jää kannettavallesi.",
@@ -370,7 +385,7 @@
       },
       {
         "q": "Mitkä alustat ovat tuettuina tällä hetkellä?",
-        "a": "Asura on varhaisessa alfassa, ja saatavilla on allekirjoitetut ja notaroidut koontiversiot alustalle {shipped} sekä allekirjoittamattomat koontiversiot (.deb, .rpm, AppImage, .tar.gz) alustalle {linux}. Linuxin Docker-paneeli on vain luku -tilassa, ja Git-paneeli sekä eristetyt työtilat ovat toistaiseksi macOS:llä. {upcoming}."
+        "a": "Asura on betassa, ja saatavilla on allekirjoitetut ja notaroidut koontiversiot alustalle {shipped} sekä allekirjoittamattomat koontiversiot (.deb, .rpm, AppImage, .tar.gz) alustalle {linux}. Linuxin Docker-paneeli on vain luku -tilassa, ja Git-paneeli sekä eristetyt työtilat ovat toistaiseksi macOS:llä. {upcoming}."
       }
     ]
   },
@@ -444,7 +459,7 @@
     "stackNetworkBody": "Sisäänrakennetut käyttäjätilan moottorit: {networkRoutes}.",
     "stackPlatformsTitle": "Työpöytäalustat",
     "stackMacos": "**macOS:** {shipped} (allekirjoitettu ja notaroitu, päivitykset sovelluksessa).",
-    "stackLinux": "**Linux:** {linux} (allekirjoittamaton varhainen alfa; Docker-paneeli on toistaiseksi vain luku -tilassa, ja Git-paneeli sekä eristetyt työtilat ovat toistaiseksi vain macOS:llä).",
+    "stackLinux": "**Linux:** {linux} (allekirjoittamaton beta; Docker-paneeli on toistaiseksi vain luku -tilassa, ja Git-paneeli sekä eristetyt työtilat ovat toistaiseksi vain macOS:llä).",
     "stackWindows": "**Windows:** {upcoming}.",
     "stackDownloadMore": "Lataa omalle alustallesi"
   },
@@ -513,10 +528,10 @@
     "vpnIsolatedDesc": "Virtuaalikone pakottaa katkaisukytkimen verkkorajalla. Käytä tätä, kun jokaisen vierasprosessin liikenteen on pysähdyttävä tunnelin katketessa.",
     "vpnLink": "Lue eristyksen suunnitteludokumentti",
     "agentTitle": "Mitä tekoälyagentti voi nähdä ja tehdä?",
-    "agentP1": "Tekoäly on valinnainen. Jos otat sen käyttöön, määritä käyttöoikeudet kullekin toiminnolle työtilassa. Kysy-tilassa tarkistat ehdotetun toiminnon ja sen kohteen ennen kuin valitset Hyväksy kerran tai Hylkää. Päätteeseen kirjoittaminen ottaa hallinnan heti takaisin agentilta.",
+    "agentP1": "Tekoäly on valinnainen. Jos otat sen käyttöön, määritä käyttöoikeudet kullekin toiminnolle työtilassa. Kysy-tilassa tarkistat ehdotetun toiminnon ja sen kohteen ennen kuin valitset Hyväksy kerran tai Hylkää. Päätteeseen kirjoittaminen ottaa hallinnan heti takaisin agentilta. Valinnainen työpöytäautomatisointi on oletuksena pois päältä, ei koskaan tarkkaile tai ohjaa Asuran omia ikkunoita ja torjuu suojatut salasanakentät.",
     "agentShotAlt": "Tekoälyagentti pyytää lupaa avata osoitteen fleet.example.dev selaimessa Hylkää- ja Hyväksy kerran -painikkeineen",
     "agentShotCaption": "Pyynnön hyväksyminen sallii yhden siirtymisen näytettyyn osoitteeseen.",
-    "agentP2": "Asura antaa agentille istuntokahvan luovuttamatta tallennettua salasanaa. Chattiin liitetyt tunnistetut salaisuudet peitetään oletuksena. Tarkista jaetut päätetulosteet erikseen, sillä komennot voivat tulostaa arkaluontoisia arvoja.",
+    "agentP2": "Asura antaa agentille istuntokahvan luovuttamatta tallennettua salasanaa ja peittää chattiin liitetyt tunnistetut salaisuudet oletuksena — myös ennen kuin automaattinen mallireititys tarkastelee kehotetta. Asuran työkaluja käyttävät CLI-agentit noudattavat samoja työtilan käyttöoikeuksia, hyväksyntöjä ja välitöntä peruutusta. Tarkista jaetut päätetulosteet erikseen, sillä komennot voivat tulostaa arkaluontoisia arvoja.",
     "agentPermissionsLink": "Vertaa käyttöoikeustiloja",
     "agentThreatModelLink": "Lue agentin uhkamalli",
     "dataTitle": "Mikä lähtee koneeltani?",
@@ -543,20 +558,22 @@
     "finishCta": "Lataa macOS:lle tai Linuxille"
   },
   "ai": {
-    "metaTitle": "Tekoälyagentti, käyttöoikeudet ja tietosuoja",
-    "metaDescription": "Lue, miten Asuran valinnainen sisäänrakennettu tekoälyagentti toimii päätteissäsi, SSH-reititetyssä selaimessa, tietokannoissa ja Kubernetes-klustereissa selkein hyväksynnöin, välittömällä näppäimistöhaltuunotolla ja tunnistetietoholvilla.",
+    "metaTitle": "Tekoälyagentti, työpöytäohjaus, automaattinen reititys ja CLI-agentit",
+    "metaDescription": "Lue, miten Asuran valinnainen sisäänrakennettu tekoälyagentti toimii päätteissä, SSH-reititetyissä selaimissa, tietokannoissa, Kubernetesissa ja muissa työpöytäsovelluksissa — mukana automaattinen mallivalinta sekä natiivi CLI-agenttien hallinta ja keskinäinen koordinointi.",
     "heroHeadline": "Oma tekoälysi,",
     "heroEmphasis": "työkaluissasi.",
-    "heroLede": "Tuo omat API-avaimesi, olemassa oleva palveluntarjoajatilauksesi tai paikalliset Ollama-mallit — Asura ei koskaan myy tokeneita eikä pakota ylläpidettyyn välityspalvelimeen. Anna valinnaisen agentin työskennellä päätteissäsi, selaimissasi, tietokannoissasi ja klustereissasi.",
+    "heroLede": "Tuo omat API-avaimesi, palveluntarjoajatilauksesi tai paikalliset Ollama-mallit — Asura ei koskaan myy tokeneita. Ohjaa päätteitä, selaimia, klustereita ja työpöytäsovelluksia eksplisiittisin hyväksynnöin, reititä jokainen viesti automaattisesti Automaattinen-tilalla tai hallitse ja koordinoi CLI-agentteja kuten Codex ja Claude Code.",
     "heroCta": "Vertaa käyttöoikeuksia",
     "topicsAria": "Tekoälyn aiheet",
     "topics": {
-      "agent": "Agentin hallinta",
+      "agent": "Agentti ja työpöytä",
+      "routing": "Automaattinen reititys",
+      "cli": "CLI-agentit",
       "permissions": "Käyttöoikeudet",
       "data": "Tiedonjako"
     },
-    "agentTitle": "Miten agentti toimii?",
-    "agentLede": "Agentti pyörii paikallisesti Asuran sisällä ja toimii jo avaamissasi istunnoissa. Palvelimillesi ei tarvitse asentaa mitään.",
+    "agentTitle": "Sisäänrakennettu agentti ja työpöytäohjaus",
+    "agentLede": "Agentti pyörii paikallisesti Asuran sisällä jo avaamissasi istunnoissa — ilman palvelinpuolen asennuksia ja valinnaisella hallitulla ohjauksella muihin tietokoneesi sovelluksiin.",
     "agentShotAlt": "Asura pyytää nimenomaista hyväksyntää deployment/api-kohteen skaalaamiseen 2:sta 3 replikaan, mukana Hylkää- ja Hyväksy kerran -painikkeet sekä salaisuuksien peitto päällä",
     "agentShotCaption": "Kysy-tilan hyväksyntä Kubernetes-muutokselle: tarkka klusteri, nimiavaruus ja diff näytetään ennen ajoa, ja salaisuuksien peitto on aktiivinen oikeassa alakulmassa.",
     "agentRows": [
@@ -565,8 +582,12 @@
         "body": "Lähettää oikeita näppäinpainalluksia olemassa olevaan SSH-istuntoosi — halliten interaktiiviset kehotteet, `vim`-editorin ja TUI-ohjelmat — ja tutkii SSH-tunneloituja verkkosivuja semanttisten saavutettavuustilannekuvien avulla arvattujen koordinaattien sijaan."
       },
       {
+        "title": "Ohjaa muita työpöytäsovelluksia saavutettavuuden kautta",
+        "body": "Kun otat toiminnon käyttöön ja myönnät käyttöjärjestelmän saavutettavuusoikeuden, agentti voi tarkastella ikkunoita ja käyttää muita natiiveja työpöytäsovelluksia (Xcode, laitetoimittajien käyttöliittymät, järjestelmävalintaikkunat) lyhytikäisten saavutettavuuselementtiviitteiden avulla — ei koskaan sokeilla näyttökoordinaateilla. Kova itseohjauksen esto sulkee Asuran omat ikkunat ulkopuolelle, jotta malli ei voi koskaan klikata omia hyväksyntäkorttejaan, ja suojatut salasanakentät torjutaan aina."
+      },
+      {
         "title": "Tyypitetyt hyväksynnät tarkoilla kohteilla",
-        "body": "Kysy-tilassa jokainen tilaa muuttava toiminto näyttää tarkan resurssin, komennon tai muutosten esikatselun. Hyväksy kerran tai hylkää yhdellä klikkauksella."
+        "body": "Kysy-tilassa jokainen tilaa muuttava toiminto näyttää tarkan resurssin, komennon tai muutosten esikatselun. Hyväksy kerran tai hylkää yhdellä klikkauksella. Klikkaukset, näppäinpainallukset sekä muiden työpöytäsovellusten käynnistykset ja sulkemiset vaativat silti nimenomaisen hyväksynnän myös Automaattinen-tilassa."
       },
       {
         "title": "Välitön haltuunotto näppäimistöllä",
@@ -577,23 +598,62 @@
         "body": "Agentti käyttää istuntokahvoja tallennettuihin yhteyksiin. Asura noutaa tunnistetiedot holvista yhdistettäessä ja peittää oletuksena chattiin liitetyt tunnistetut salaisuudet."
       }
     ],
+    "routingTitle": "Automaattinen mallinvalinta (Automaattinen)",
+    "routingLede": "Anna nopean päätösmallin valita oikea malli ja päättelytaso jokaiselle viestille — omilla palveluntarjoajillasi ja ilman token-lisämaksua.",
+    "routingRows": [
+      {
+        "title": "Määritä 2–8 ehdokasta selkokielellä",
+        "body": "Määritä ehdokaslistasi kohdassa **Asetukset → Tekoäly** yhdistämällä kukin palveluntarjoaja, malli ja päättelytaso lyhyeen kuvaukseen tehtävistä, joihin se sopii. Voit jopa lisätä saman mallin kahdesti eri päättelytasoilla."
+      },
+      {
+        "title": "Toimii päätös-API:lla tai millä tahansa chat-mallilla",
+        "body": "Käytä reitittimenä TypeSafen System One -protokollaa (saatavilla myös OpenRouterin kautta), OpenAI:n Decisions API:a (saatavilla myös GitHub Copilotin kautta) tai mitä tahansa tavallista chat-mallia. Valitse **Automaattinen** chatin mallivalikosta; mallin valitseminen käsin kytkee Automaattinen-tilan pois kyseisestä paneelista."
+      },
+      {
+        "title": "Suojaa prompt-välimuistit, kuvat ja salaisuudet",
+        "body": "Reititin kulkee saman piilotetun sisällön salaisuussuojan läpi kuin chattisi, ohittaa ehdokkaat, joiden palveluntarjoaja ei tue liitettyjä kuvia, pitää nykyisen keskustelun mallin ellei varmuus ole korkea (säilyttäen prompt-välimuistisi) ja palaa siististi edelliseen tai oletusmalliin, jos reititin ei ole tavoitettavissa."
+      }
+    ],
+    "cliTitle": "Agentit Asuran ulkopuolelta: hallitse ja koordinoi CLI-agentteja",
+    "cliLede": "Käytätkö jo Codexia, Claude Codea, OpenCodea tai Gemini CLI:tä? Asura seuraa päätetoimintaa työtilojen välillä, käynnistää asennettuja agentteja ja antaa agenttien delegoida työtä ja viestiä keskenään.",
+    "cliShotAlt": "Asuran CLI-agentit-sivupalkki näyttämässä lupaa odottavaa Codex-istuntoa ja sisäkkäistä Claude Code -työntekijää ajamassa integraatiotestejä",
+    "cliShotCaption": "CLI-agentit-sivupalkki näyttää reaaliaikaisen OSC 7501 -edistymisen, odottavan lupakehotteen, sisäkkäisen delegoidun työntekijän ja avaintunnukset Asuran työkalujen käyttöoikeudelle.",
+    "cliRows": [
+      {
+        "title": "Yksi sivupalkki jokaiselle CLI-agentille kaikissa työtiloissa",
+        "body": "Asura tunnistaa 19 sisäänrakennettua CLI-agenttia — mukaan lukien Codex, Claude Code, OpenCode, Gemini CLI, Cursor, Copilot CLI, Goose, Grok, Kimi, Amp ja Antigravity CLI — sekä omat yhteyskohtaiset käynnistysprofiilisi. Reaaliaikaiset OSC 7501 -ilmaisimet nostavat esiin etenemisen, lupapyynnöt, virheet ja valmistuneet työt myös taustalla olevista työtiloista."
+      },
+      {
+        "title": "Hyppää suoraan seuraavaan syötettä odottavaan agenttiin",
+        "body": "Paina **Seuraava syötettä odottava agentti** (`Control+Command+I` macOS:llä) mistä tahansa ikkunassa kohdistaaksesi vanhimpaan odottavaan päätteeseen, laajenna rivejä tarkastellaksesi sisäkkäisiä tehtäviä ja viestejä, tai kiinnitä, nimeä uudelleen, mykistä, keskeytä ja siirrä istuntoja työtilojen välillä."
+      },
+      {
+        "title": "Agenttien välinen delegointi ja viestintä",
+        "body": "Paikalliset Codex- ja Claude Code -istunnot saavat automaattisesti stdio-pohjaisen `asura_terminal` MCP -palvelimen (ei verkkoporttia, ei asetustiedostojen muokkausta) sekä `$ASURA_CLI`-työkalun (`agent run`, `send`, `post`, `reply`, `wait`, `inbox`, `read`, `stop`). Agentit voivat käynnistää työntekijäagentteja välilehtiin tai jakoihin, vaihtaa viestejä, odottaa tuloksia ja kutsua Asuran selain-, tiedosto-, prosessi- ja asettelutyökaluja työtilasi hyväksyntöjen mukaisesti."
+      },
+      {
+        "title": "Taidot, hookit ja välitön peruutus",
+        "body": "Aja `$ASURA_CLI skill setup` kerran asentaaksesi valinnaiset taidot ja käynnistyshookit käsin käynnistetyille Codex-, Claude Code-, Antigravity CLI-, OpenCode- tai Pi-istunnoille. Valinnan **Salli Asuran työkalut** poistaminen miltä tahansa riviltä peruuttaa pääsyn välittömästi kyseiseltä agentilta ja kaikilta sen työntekijöiltä."
+      }
+    ],
+    "cliDocLink": "Lue CLI-agenttien ja aktiivisuuden opas",
     "permissionsTitle": "Mitä agentti saa tehdä itsenäisesti?",
     "permissionsLede": "Aseta käyttöoikeustaso kullekin toiminnolle jokaisessa työtilassa.",
     "permissions": [
       {
         "level": "Pois",
         "badge": "Pois käytöstä",
-        "text": "Toiminto on täysin agentin ulottumattomissa. Kubernetes ja työpöytäsovellusten automatisointi ovat oletuksena Pois."
+        "text": "Toiminto on täysin agentin ulottumattomissa. Kubernetes ja kaikki kolme työpöytäautomatisoinnin tasoa (data, vuorovaikutus ja ohjaus) ovat oletuksena Pois; työpöytäohjauksen voi kytkeä päälle vain käsin Asetuksissa."
       },
       {
         "level": "Kysy",
         "badge": "Oletus muutoksille",
-        "text": "Jokainen ehdotettu komento, tiedostomuokkaus, SQL-kirjoitus tai klusterimuutos pysähtyy ja näyttää tarkan kohteensa, kunnes klikkaat Hyväksy kerran tai Hylkää."
+        "text": "Jokainen ehdotettu komento, tiedostomuokkaus, SQL-kirjoitus, klusterimuutos tai työpöytäsovellustoiminto pysähtyy ja näyttää tarkan kohteensa, kunnes klikkaat Hyväksy kerran tai Hylkää."
       },
       {
         "level": "Automaattinen",
         "badge": "Rutiini ja vain luku",
-        "text": "Sallii kelpoiset havainnot ja rutiinitoiminnot kysymättä joka kerta. Klikkaukset ja näppäinpainallukset muissa työpöytäsovelluksissa vaativat silti hyväksynnän."
+        "text": "Sallii kelpoiset havainnot ja rutiinitoiminnot kysymättä joka kerta. Klikkaukset, näppäinpainallukset, tekstin syöttö sekä sovellusten käynnistykset ja sulkemiset muissa työpöytäsovelluksissa vaativat silti nimenomaisen hyväksynnän."
       },
       {
         "level": "Täysi käyttöoikeus",
@@ -606,11 +666,11 @@
     "dataLocalTitle": "Pysyy tietokoneellasi",
     "dataLocalBody": "Agentti pyörii työpöytäsovelluksen sisällä. Asura tallentaa tunnistetiedot [tunnistetietoholviisi](credentials). Päätteeseen tulostuneet salaisuudet voivat silti näkyä tulosteessa, jonka jaat mallille.",
     "dataModelTitle": "Suoraan omalle mallillesi — ilman välikäsiä",
-    "dataModelBody": "Tuo omat avaimesi tai paikalliset mallisi. Viestit, valitut päätetulosteet ja tutkitun sivun sisältö kulkevat suoraan koneeltasi määrittämällesi palveluntarjoajalle — eivät koskaan Asuran välityspalvelimen tai token-laskutuskerroksen kautta — tai pysyvät 100 % paikallisina Ollaman avulla.",
+    "dataModelBody": "Tuo omat avaimesi tai paikalliset mallisi. Viestit, valitut päätetulosteet ja tutkitun sivun sisältö kulkevat suoraan koneeltasi määrittämällesi palveluntarjoajalle (ja valitsemallesi Automaattinen-päätösmallille saman salaisuuksien peiton jälkeen) — eivät koskaan Asuran välityspalvelimen tai token-laskutuskerroksen kautta — tai pysyvät 100 % paikallisina Ollaman avulla.",
     "dataSupportedNow": "**Tuettu nyt:** {providers}.",
     "dataComingSoon": "Tulossa pian: {providersComingSoon}.",
     "dataMcpTitle": "Ulkoiset agentit paikallisen MCP:n kautta",
-    "dataMcpBody": "Käytätkö mieluummin Claude Codea, Codexia tai muuta MCP-asiakasta? Ota käyttöön Asuran valinnainen paikallinen MCP-palvelin (oletuksena pois päältä). Ulkoiset työkalut kulkevat täsmälleen samojen työtilan käyttöoikeuksien, hyväksyntäkyselyjen ja tarkastuslokin läpi.",
+    "dataMcpBody": "Haluatko mieluummin yhdistää ulkoisen MCP-asiakkaan Asuran päätteiden ulkopuolelta? Ota käyttöön Asuran valinnainen paikallinen MCP-palvelin (oletuksena pois päältä). Ulkoiset työkalut kulkevat täsmälleen samojen työtilan käyttöoikeuksien, hyväksyntäkyselyjen ja tarkastuslokin läpi.",
     "dataMcpLink": "Lue MCP-käyttöönotto-opas"
   },
   "start": {
@@ -618,7 +678,7 @@
     "metaDescription": "Lataa Asura macOS:lle (Apple silicon) tai Linuxille (.deb, .rpm, AppImage, .tar.gz), asenna sekunneissa ja kokeile ensimmäistä SSH-reititettyä työtilaasi.",
     "heroHeadline": "Hanki Asura alustoille",
     "heroEmphasis": "macOS ja Linux.",
-    "heroLede": "Ilmainen ja avoimen lähdekoodin sovellus AGPL-3.0-only-lisenssillä. Varhainen alfa toimii Apple siliconilla ja Linuxilla. Windows on tulossa.",
+    "heroLede": "Ilmainen ja avoimen lähdekoodin sovellus AGPL-3.0-only-lisenssillä. Beta toimii Apple siliconilla ja Linuxilla. Windows on tulossa.",
     "heroCta": "Asennusopas",
     "installTitle": "Käyttövalmis minuutissa.",
     "installLede": "macOS:llä pura paketti ja vedä Asura Ohjelmat-kansioon (allekirjoitettu ja notaroitu, päivitykset sovelluksessa). Linuxilla kopioi pakettikomento alta.",
@@ -667,7 +727,7 @@
       },
       {
         "q": "Mitkä ovat macOS:n ja Linuxin nykyiset alustaerot?",
-        "a": "Asura alustalle {shipped} sisältää Git-paneelin, eristetyt työtilat, allekirjoitetut koontiversiot ja päivitykset sovelluksessa. Varhaiset koontiversiot alustalle {linux} ovat allekirjoittamattomia ja sisältävät vain luku -tilassa olevan Docker-paneelin. {upcoming}."
+        "a": "Asura alustalle {shipped} sisältää Git-paneelin, eristetyt työtilat, allekirjoitetut koontiversiot ja päivitykset sovelluksessa. Betakoontiversiot alustalle {linux} ovat allekirjoittamattomia ja sisältävät vain luku -tilassa olevan Docker-paneelin. {upcoming}."
       },
       {
         "q": "Voinko käyttää Asuraa täysin paikallisesti ilman etäpalvelimia tai tekoälyä?",
@@ -832,7 +892,7 @@
         },
         {
           "q": "Onko Docker tuettu sekä macOS:llä että Linuxilla?",
-          "a": "Kyllä, mutta nykyisessä varhaisessa Linux-alfassa Docker-paneeli on vain luku -tilassa (säiliöiden tarkastelu ja lokien suoratoisto). Täydet säiliötoiminnot ovat macOS:llä."
+          "a": "Kyllä, mutta nykyisessä Linux-betassa Docker-paneeli on vain luku -tilassa (säiliöiden tarkastelu ja lokien suoratoisto). Täydet säiliötoiminnot ovat macOS:llä."
         }
       ]
     },
@@ -989,39 +1049,39 @@
       ]
     },
     "ai-agent": {
-      "label": "Turvallinen tekoälykäyttö",
+      "label": "Turvallinen tekoäly ja CLI-agentit",
       "audience": "Tiimit, jotka käyttävät tekoälyä oikeissa järjestelmissä",
-      "summary": "Tuo oma tekoälyagenttisi päätteisiisi, SSH-reititettyihin selaimiisi, tietokantoihisi ja klustereihisi — ilman token-lisämaksua, Kysy-tilan hyväksynnöillä, välittömällä näppäimistöhaltuunotolla ja tunnistetietoholveilla.",
-      "pageTitle": "Asura turvallisiin tekoälyavusteisiin palvelin- ja kehitystyönkulkuihin",
-      "description": "Valinnainen, oman tekoälyn sisäänrakennettu agentti ilman token-lisämaksua, joka toimii oikeissa SSH-päätteissä, yksityisissä selaimissa, tietokannoissa ja Kubernetes-klustereissa — eksplisiittisillä hyväksyntäkyselyillä, välittömällä näppäimistöhaltuunotolla, holvitunnistetiedoilla ja paikallisella MCP:llä.",
+      "summary": "Käytä omaa tekoälyäsi päätteissä, SSH-selaimissa, klustereissa ja työpöytäsovelluksissa automaattisella mallireitityksellä — tai käynnistä, seuraa ja koordinoi CLI-agentteja kuten Codex ja Claude Code työtilojen välillä.",
+      "pageTitle": "Asura turvalliseen tekoälykäyttöön ja CLI-agenttien koordinointiin",
+      "description": "Valinnainen, oman tekoälyn sisäänrakennettu agentti työpöytäsovellusten ohjauksella, automaattisella mallivalinnalla, eksplisiittisillä hyväksynnöillä sekä natiivilla hallinnalla ja delegoinnilla CLI-agenteille kuten Codex ja Claude Code.",
       "hero": {
-        "headline": "Agentti, jonka",
-        "emphasis": "voit keskeyttää.",
-        "lede": "Tutki epäonnistunutta julkaisua omalla tekoälylläsi — API-avaimilla, Copilotilla tai paikallisella Ollamalla ilman meidän token-lisämaksuamme. Tarkista ehdotetut muutokset Kysy-tilassa ja ota pääte takaisin yhdellä näppäinpainalluksella.",
+        "headline": "Jokainen ajamasi agentti",
+        "emphasis": "sinun hallinnassasi.",
+        "lede": "Aja Asuran sisäänrakennettua agenttia päätteissä, selaimissa, klustereissa ja työpöytäsovelluksissa automaattisella mallivalinnalla — tai käynnistä ja koordinoi Codex-, Claude Code- ja muita CLI-agentteja työtilojen välillä ilman token-lisämaksua.",
         "alt": "Asuran tekoälyagentti odottamassa hyväksyntää osoitteen fleet.example.dev avaamiseen upotetussa selaimessa SSH-päätteen vieressä"
       },
       "comparisons": [
         {
-          "before": "Päätetulosteiden, SQL-virheiden ja kuvakaappausten kopioiminen ja liittäminen erilliseen tekoälychat-ikkunaan.",
-          "after": "Agentti näkee aktiivisen työtilan päätteet, SSH-reititetyt selainsivut, tietokannat ja klusterit suoraan — palvelinagenttia ei tarvita."
+          "before": "Päätetulosteiden, SQL-virheiden ja kuvakaappausten kopioiminen erilliseen tekoälychat-ikkunaan — tai natiivien työpöytävalintaikkunoiden vaiheiden tekeminen käsin.",
+          "after": "Sisäänrakennettu agentti toimii suoraan päätteissäsi, SSH-selaimissasi, tietokannoissasi, klustereissasi ja (käyttöönotettuna) muissa natiiveissa työpöytäsovelluksissa saavutettavuusviitteiden kautta."
         },
         {
-          "before": "Itsenäisen CLI-agentin päästäminen ajamaan tarkistamattomia komentorivikomentoja tai vuotamaan vahingossa ympäristösalaisuuksia.",
-          "after": "Muuttavat toiminnot odottavat klikkaustasi Kysy-tilassa, agentti käyttää istuntokahvoja ja kirjoittaminen ottaa päätteen heti takaisin."
+          "before": "Mallien vaihtaminen käsin helppojen ja vaikeiden kehotteiden välillä, tai lisämaksullisten tokenien maksaminen suljetun välityspalvelimen kautta.",
+          "after": "Tuo omat avaimesi tai Ollama ja ota Automaattinen käyttöön, jotta päätösmalli valitsee sopivan ehdokasmallin ja päättelytason viestikohtaisesti säilyttäen prompt-välimuistisi."
         },
         {
-          "before": "Pakko ostaa lisämaksullisia tekoälytokeneita tai jälleen yksi lukittu tilaus kolmannen osapuolen pilvivälityspalvelimen kautta.",
-          "after": "Tuo oma API-avaimesi tai olemassa oleva tilauksesi, aja 100 % paikallisesti Ollamalla tai yhdistä Claude Code tai Codex paikallisen MCP:n kautta — emme koskaan jälleenmyy tokeneita."
+          "before": "Viiden eri välilehdissä pyörivän Codex- ja Claude Code -päätteen hukkuminen ja tulosten käsin kopiointi niiden välillä.",
+          "after": "Seuraa jokaista CLI-agenttia yhdessä sivupalkissa, hyppää suoraan odottaviin kehotteisiin ja anna agenttien delegoida tehtäviä ja vaihtaa tuloksia keskenään."
         }
       ],
       "examples": {
         "approval": {
-          "label": "Hyväksynnät",
-          "title": "Hyväksy jokainen muutos nähden tarkan kohteen ja muutosten esikatselun",
-          "scenario": "Pyydä agenttia tutkimaan epäonnistunutta julkaisua tai skaalaamaan deploymenttiä. Kysy-tilassa se kerää ensin vain luku -havainnot ja pysähtyy sitten tyypitettyyn hyväksyntäkorttiin, jossa näkyvät tarkka klusteri, resurssi ja muutos ennen mitään ajoa.",
+          "label": "Hyväksynnät ja työpöytä",
+          "title": "Hyväksy jokainen muutos — Kubernetes-muutoksista muihin työpöytäsovelluksiin",
+          "scenario": "Pyydä agenttia tutkimaan epäonnistunutta julkaisua tai suorittamaan vaihe toisessa natiivissa sovelluksessa työpöydälläsi. Se kerää ensin vain luku -kontekstin ja pysähtyy sitten tyypitettyyn hyväksyntäkorttiin, jossa näkyy tarkka kohde ennen mitään muutosta.",
           "points": [
             "Neljä käyttöoikeustasoa työtilaa kohden: Pois, Kysy (oletus muutoksille), Automaattinen (rutiini ja vain luku) sekä aikarajattu Täysi käyttöoikeus.",
-            "Kubernetes ja työpöytäsovellusten automatisointi alkavat oletuksena tilassa Pois, kunnes otat ne nimenomaisesti käyttöön.",
+            "Työpöytäautomatisointi käyttää saavutettavuuselementtiviitteitä (ei koskaan sokeita koordinaatteja), estää Asuran omat ikkunat, torjuu salasanakentät ja vaatii nimenomaisen hyväksynnän klikkauksille, näppäinpainalluksille, käynnistyksille ja sulkemisille sekä Kysy- että Automaattinen-tilassa.",
             "Chattiin liitetyt raa'at salaisuudet peitetään oletuksena ennen kuin viestit lähtevät tietokoneeltasi."
           ],
           "alt": "Kubernetes-deploymentin hyväksyntä, jossa näkyy kohdeklusteri ja ehdotettu muutos kahdesta replikasta kolmeen"
@@ -1033,20 +1093,31 @@
           "points": [
             "Nolla jalanjälkeä etäkoneilla: agentti toimii paikallisesti samassa prosessissa ja kommunikoi tavallisen SSH-istuntosi yli.",
             "Paina mitä tahansa näppäintä agentin käyttämässä päätteessä, niin sen syöttöoikeus peruutetaan välittömästi.",
-            "Vaihda mallia kesken keskustelun menettämättä näkyvää chattihistoriaa tai työtilan kontekstia."
+            "Vaihda mallia käsin tai Automaattinen-tilalla kesken keskustelun menettämättä näkyvää chattihistoriaa tai työtilan kontekstia."
           ],
           "alt": "Asuran tekoälyagentti ajamassa komentoa korostetussa production-api-päätteessä Peruuta toiminto -painikkeella"
         },
         "models": {
-          "label": "Mallit ja MCP",
-          "title": "Tuo oma tekoälysi — ei token-lisämaksua, tai yhdistä Claude Code ja Codex MCP:n kautta",
-          "scenario": "Asura ei koskaan pakota sinua ostamaan tokeneita meiltä. Liitä olemassa olevat palveluntarjoaja-avaimesi tai tilauksesi, aja paikallisia avoimen painon malleja Ollaman kautta tai ota käyttöön Asuran valinnainen paikallinen MCP-palvelin, jotta ulkoiset koodausagentit voivat käyttää paneelejasi täsmälleen samojen työtilahyväksyntöjen alaisena.",
+          "label": "Automaattinen ja mallit",
+          "title": "Tuo oma tekoälysi — automaattisella mallivalinnalla ja ilman token-lisämaksua",
+          "scenario": "Liitä olemassa olevat palveluntarjoaja-avaimesi, GitHub Copilot tai paikalliset Ollama-mallit. Ota Automaattinen käyttöön Asetuksissa, jotta päätösmalli (System One, OpenRouter, OpenAI Decisions tai chat-malli) valitsee 2–8 ehdokasmallin ja päättelytason joukosta jokaiselle viestille.",
           "points": [
             "Tuetut palveluntarjoajat: {providers}.",
-            "Paikallinen MCP-palvelin on oletuksena pois päältä; käyttöönotettuna ulkoiset agentit perivät Asuran käyttöoikeudet, hyväksynnät ja tarkastuslokin.",
+            "Automaattinen kunnioittaa salaisuuksien peittoa, ohittaa mallit, jotka eivät hyväksy liitettyjä kuvia, ja pitää nykyisen mallin ellei varmuus ole korkea, jotta prompt-välimuistisi pysyy lämpimänä.",
             "Kytke tekoäly täysin pois milloin tahansa — jokainen Asuran paneeli on täysiverinen natiivi työkalu sellaisenaan."
           ],
           "alt": "Uuden tekoälypalveluntarjoajan asetukset, joissa näkyy OpenAI-päätepiste, oletusmalli ja API-avaintodennus"
+        },
+        "cli": {
+          "label": "CLI-agentit",
+          "title": "Hallitse ja koordinoi Codex-, Claude Code- ja yli 17 muuta CLI-agenttia",
+          "scenario": "Käynnistä asennettuja CLI-agentteja työtilojen välillä yhdestä sivupalkista, näe reaaliaikainen OSC 7501 -edistyminen ja lupakehotteet yhdellä silmäyksellä, ja anna agenttien delegoida tehtäviä rinnakkais- tai työntekijäpaneeleihin Asuran sisäänrakennetun pääte-MCP-palvelimen ja CLI:n kautta.",
+          "points": [
+            "Tunnistaa 19 sisäänrakennettua CLI-agenttia (Codex, Claude Code, OpenCode, Gemini CLI, Cursor, Copilot CLI, Goose, Grok, Kimi, Amp, Antigravity CLI ym.) sekä yhteyskohtaiset tallennetut profiilit.",
+            "Paina Seuraava syötettä odottava agentti mistä tahansa hypätäksesi suoraan vanhimpaan odottavaan kehotteeseen, tai kiinnitä, nimeä uudelleen, mykistä ja siirrä agentti-istuntoja.",
+            "Paikalliset Codex- ja Claude Code -istunnot saavat automaattisesti stdio-pohjaisen asura_terminal MCP -palvelimen ja $ASURA_CLI-työkalun delegointiin, viestintään, odottamiseen ja Asuran työtilatyökalujen kutsumiseen käyttöoikeuksiesi mukaisesti."
+          ],
+          "alt": "Asuran CLI-agentit-sivupalkki seuraamassa lupaa odottavaa Codex-istuntoa ja sisäkkäistä Claude Code -työntekijää ajamassa integraatiotestejä"
         }
       },
       "faqs": [

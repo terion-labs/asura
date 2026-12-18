@@ -66,7 +66,7 @@
   "downloadSection": {
     "titleStandalone": "Összes letöltés",
     "titleEmbedded": "Az Asura letöltése",
-    "lede": "Ingyenes és nyílt forráskódú (AGPL-3.0-only) — hozd a saját AI-dat tokenfelár nélkül. Korai alfa macOS-re és Linuxra. A Windows-verzió már készül.",
+    "lede": "Ingyenes és nyílt forráskódú (AGPL-3.0-only) — hozd a saját AI-dat tokenfelár nélkül. Béta macOS-re és Linuxra. A Windows-verzió már készül.",
     "macosSubtitle": "Apple silicon · macOS 13 vagy újabb",
     "downloadZip": ".zip letöltése",
     "macosNote": "Aláírt és hitelesített. Az alkalmazáson belül frissül.",
@@ -230,13 +230,13 @@
   },
   "home": {
     "metaTitle": "Terminálok, kiszolgálók és fejlesztői eszközök — a saját AI-ddal",
-    "metaDescription": "Gyors, natív asztali munkaterület Ghostty-terminálokkal, SSH-n irányított böngészővel, automatikus tmux/Screen-folytonossággal, SQL- és Redis-kliensekkel, Dockerrel, Kubernetesszel, munkaterületenkénti VPN-ekkel és opcionális, saját AI-t használó ügynökkel, tokenfelár nélkül. Semmit sem kell telepíteni a kiszolgálóidra.",
+    "metaDescription": "Gyors, natív asztali munkaterület Ghostty-terminálokkal, SSH-n irányított böngészővel, automatikus tmux/Screen-folytonossággal, SQL- és Redis-kliensekkel, Dockerrel, Kubernetesszel, munkaterületenkénti VPN-ekkel, CLI-ügynökök koordinálásával és opcionális, saját AI-t használó ügynökkel, automatikus modellválasztással és asztali vezérléssel. Semmit sem kell telepíteni a kiszolgálóidra.",
     "heroHeadline1": "Terminálok, szerverek és adatok",
     "heroHeadline2": "egyetlen ablakban, a saját AI-ddal.",
-    "heroLede": "Ghostty-terminálok automatikus újracsatlakozással, SSH-n irányított böngésző, SQL- és Redis-kliensek, Docker, Kubernetes, munkaterületenkénti VPN-ek és opcionális, saját AI-ddal működő ügynök — natívan megépítve, tokenfelár és kiszolgálóoldali telepítés nélkül.",
+    "heroLede": "Ghostty-terminálok automatikus újracsatlakozással, SSH-n irányított böngésző, SQL- és Redis-kliensek, Docker, Kubernetes, munkaterületenkénti VPN-ek, CLI-ügynökök kezelése és opcionális, saját AI-ddal működő ügynök — natívan megépítve, tokenfelár és kiszolgálóoldali telepítés nélkül.",
     "seeAllPanels": "Mind a 10 panel megtekintése",
     "availOpenSource": "Nyílt forráskódú (AGPL-3.0)",
-    "availEarlyAlpha": "Korai alfa",
+    "availBeta": "Béta",
     "availMacos": "macOS",
     "availAppleSilicon": " (Apple silicon)",
     "availAndLinux": " és Linux",
@@ -312,24 +312,39 @@
     },
     "agentTitle": "Ügynök az eszközeidben.",
     "agentEmphasis": "Soha nem a hátad mögött.",
-    "agentLede": "A csak helyi fájlokat látó szerkesztői oldalsávokkal — vagy a saját tokenszámlázásukhoz láncoló eszközökkel — szemben az Asura beépített ügynöke a saját AI-ddal dolgozik a már megnyitott terminálokban, SSH-n irányított böngészőkben, adatbázisokban és klaszterekben, szigorú jogosultsági korlátok között.",
-    "agentShotAlt": "Az Asura Kubernetes panelje az AI-ügynök mellett, amely egy deployment 2-ről 3 replikára skálázását javasolja Elutasítás és Jóváhagyás egyszer gombokkal",
-    "agentShotCaption": "Valódi jóváhagyási kártya Kérdezés módban: a pontos cél és a diff megvárja a kattintásodat, a titkok pedig alapértelmezés szerint rejtve maradnak a modell elől.",
+    "agentLede": "Használd az Asura beépített ügynökét a saját AI-ddal a terminálokban, SSH-n irányított böngészőkben, adatbázisokban, klaszterekben és akár más asztali alkalmazásokban is — vagy indíts és koordinálj CLI-ügynököket, például Codexet és Claude Code-ot munkaterületeken át, ugyanazokkal a jogosultsági korlátokkal.",
+    "agentTabsAria": "Ügynöknézetek",
+    "agentTabApprovals": "Beépített ügynök",
+    "agentTabCli": "CLI-ügynökök",
+    "agentShots": {
+      "approvals": {
+        "alt": "Az Asura Kubernetes panelje az AI-ügynök mellett, amely egy deployment 2-ről 3 replikára skálázását javasolja Elutasítás és Jóváhagyás egyszer gombokkal",
+        "caption": "Valódi jóváhagyási kártya Kérdezés módban: a pontos cél és a diff megvárja a kattintásodat, a titkok pedig alapértelmezés szerint rejtve maradnak a modell elől."
+      },
+      "cli": {
+        "alt": "Az Asura CLI-ügynökök oldalsávja egy engedélyre váró Codex-munkamenettel és egy beágyazott Claude Code-munkással, amely integrációs teszteket futtat a munkaterületen",
+        "caption": "Kövesd nyomon a Codex, Claude Code, OpenCode, Gemini CLI és egyéni ügynököket a munkaterületeken át, ugorj közvetlenül a várakozó promptokra, és delegálj feladatokat a panelek között."
+      }
+    },
     "agentRows": [
       {
-        "title": "Nulla lábnyom a távoli szervereken",
-        "body": "Az ügynök helyben fut az Asurán belül, és sima SSH-n dolgozik. Valódi billentyűleütéseket küld — így kezeli az interaktív kérdéseket, a `vim`-et és a TUI-kat —, és az SSH-n irányított böngésződön át vizsgálja a belső weboldalakat."
+        "title": "Terminálok, SSH-böngészők és az asztalod",
+        "body": "Helyben fut sima SSH-n valódi billentyűleütésekkel (`vim`, TUI-k, interaktív promptok), szemantikusan navigál az SSH-n irányított weboldalakon, és — ha bekapcsolod — az operációs rendszer akadálymentességi fáján keresztül más natív asztali alkalmazásokat is kezel (soha nem az Asura saját ablakait, és soha nem jelszómezőket)."
       },
       {
         "title": "Módosítás előtt kérdez",
-        "body": "A parancsok, fájlmódosítások, SQL-írások és Kubernetes-változtatások Kérdezés módban jóváhagyásra várnak. A Kubernetes és asztali műveletek alapértelmezés szerint ki vannak kapcsolva. Bármely billentyű lenyomásával azonnal visszaveheted a terminál irányítását."
+        "body": "Kérdezés módban a parancsok, fájlmódosítások, SQL-írások és Kubernetes-változtatások a jóváhagyásodra várnak; a más asztali alkalmazásokban végzett kattintások és billentyűleütések még Automatikus módban is jóváhagyást igényelnek. A Kubernetes és az asztali vezérlés alapértelmezés szerint ki van kapcsolva. Bármely billentyű lenyomásával azonnal visszaveheted a terminál irányítását."
       },
       {
-        "title": "Hozd a saját AI-dat — soha ne vegyél tőlünk tokeneket",
-        "body": "Használd közvetlenül a saját API-kulcsaidat, előfizetéseidet vagy helyi Ollama-modelljeidet — az Asura soha nem értékesít tovább tokeneket, és nem áll közétek. Csatlakoztass Anthropic, OpenAI, OpenRouter, GitHub Copilot vagy külső ügynököket helyi MCP-n keresztül, vagy hagyd az AI-t kikapcsolva."
+        "title": "Hozd a saját AI-dat — automatikus modellválasztással",
+        "body": "Használd a saját API-kulcsaidat, a GitHub Copilotot vagy helyi Ollama-modelleket tokenfelár nélkül. Kapcsold be az **Automatikus** módot, hogy egy döntési modell válassza ki az üzenethez leginkább illő jelölt modellt és gondolkodási szintet a prompt-gyorsítótárad megőrzése mellett."
+      },
+      {
+        "title": "CLI-ügynökök kezelése és koordinálása",
+        "body": "Indíts, kövess nyomon és válts Codex, Claude Code, OpenCode, Gemini CLI és egyéni CLI-ügynökök között a **CLI-ügynökök** oldalsávban — a helyi ügynökök pedig a jóváhagyásaid mellett delegálhatnak feladatokat, üzenhetnek egymásnak, és meghívhatják az Asura munkaterület-eszközeit."
       }
     ],
-    "agentMore": "Így működnek a jogosultságok, titkok és az MCP",
+    "agentMore": "Asztali vezérlés, automatikus útválasztás, CLI-ügynökök és jogosultságok",
     "securityTitle": "Biztonság az",
     "securityEmphasis": "SSH-alagúton túl is.",
     "securityLede": "Az SSH titkosítja a szerver felé menő forgalmat. Az Asura azt is megvédi, ami a laptopodon marad.",
@@ -370,7 +385,7 @@
       },
       {
         "q": "Mely platformok támogatottak jelenleg?",
-        "a": "Az Asura korai alfa állapotban van, aláírt és hitelesített buildekkel {shipped}, valamint aláíratlan buildekkel (.deb, .rpm, AppImage, .tar.gz) {linux}. A Linux Docker panel csak olvasható, a Git panel és az elszigetelt munkaterületek pedig jelenleg macOS-en érhetők el. {upcoming}."
+        "a": "Az Asura béta állapotban van, aláírt és hitelesített buildekkel {shipped}, valamint aláíratlan buildekkel (.deb, .rpm, AppImage, .tar.gz) {linux}. A Linux Docker panel csak olvasható, a Git panel és az elszigetelt munkaterületek pedig jelenleg macOS-en érhetők el. {upcoming}."
       }
     ]
   },
@@ -444,7 +459,7 @@
     "stackNetworkBody": "Beépített felhasználói téri motorok: {networkRoutes}.",
     "stackPlatformsTitle": "Asztali platformok",
     "stackMacos": "**macOS:** {shipped} (aláírt és hitelesített, alkalmazáson belüli frissítések).",
-    "stackLinux": "**Linux:** {linux} (aláíratlan korai alfa; a Docker panel jelenleg csak olvasható, a Git panel és az elszigetelt munkaterületek jelenleg csak macOS-en érhetők el).",
+    "stackLinux": "**Linux:** {linux} (aláíratlan béta; a Docker panel jelenleg csak olvasható, a Git panel és az elszigetelt munkaterületek jelenleg csak macOS-en érhetők el).",
     "stackWindows": "**Windows:** {upcoming}.",
     "stackDownloadMore": "Letöltés a platformodra"
   },
@@ -513,10 +528,10 @@
     "vpnIsolatedDesc": "A VM a hálózati határon kényszeríti ki a vészleállítót. Akkor használd, ha alagútszakadás esetén a vendégrendszer minden folyamatának le kell állítania a forgalmat.",
     "vpnLink": "Elkülönítési architektúra megtekintése",
     "agentTitle": "Mit láthat és tehet egy AI-ügynök?",
-    "agentP1": "Az AI opcionális. Ha bekapcsolod, munkaterületenként állíthatod be a jogosultságokat minden képességhez. Kérdezés módban ellenőrizheted a javasolt műveletet és célpontját, mielőtt a Jóváhagyás egyszer vagy Elutasítás gombra kattintasz. A terminálba gépelve azonnal visszaveszed az irányítást.",
+    "agentP1": "Az AI opcionális. Ha bekapcsolod, munkaterületenként állíthatod be a jogosultságokat minden képességhez. Kérdezés módban ellenőrizheted a javasolt műveletet és célpontját, mielőtt a Jóváhagyás egyszer vagy Elutasítás gombra kattintasz. A terminálba gépelve azonnal visszaveszed az irányítást. Az opcionális asztali automatizálás kikapcsolva indul, soha nem figyeli és nem kezeli az Asura saját ablakait, a védett jelszómezőket pedig visszautasítja.",
     "agentShotAlt": "AI-ügynök engedélyt kér a fleet.example.dev megnyitására a böngészőben, Elutasítás és Jóváhagyás egyszer gombokkal",
     "agentShotCaption": "A kérés jóváhagyása egyetlen navigálást engedélyez a megjelenített címre.",
-    "agentP2": "Az Asura munkamenet-azonosítót ad az ügynöknek anélkül, hogy átadná a mentett jelszót. A chatbe beillesztett felismert titkokat alapértelmezés szerint kitakarja. A megosztott terminálkimenetet külön ellenőrizd, mert a parancsok kiírhatnak érzékeny értékeket.",
+    "agentP2": "Az Asura munkamenet-azonosítót ad az ügynöknek anélkül, hogy átadná a mentett jelszót, és alapértelmezés szerint kitakarja a chatbe beillesztett felismert titkokat — még azelőtt is, hogy az automatikus modellválasztás megvizsgálná a promptot. Az Asura-eszközökhöz hozzáférő CLI-ügynökökre ugyanazok a munkaterületi jogosultságok, jóváhagyások és az azonnali visszavonás vonatkoznak. A megosztott terminálkimenetet külön ellenőrizd, mert a parancsok kiírhatnak érzékeny értékeket.",
     "agentPermissionsLink": "Jogosultsági módok összehasonlítása",
     "agentThreatModelLink": "Az ügynök fenyegetési modellje",
     "dataTitle": "Mi hagyja el a gépemet?",
@@ -543,20 +558,22 @@
     "finishCta": "Letöltés macOS-re vagy Linuxra"
   },
   "ai": {
-    "metaTitle": "AI-ügynök, jogosultságok és adatvédelem",
-    "metaDescription": "Ismerd meg, hogyan dolgozik az Asura opcionális, folyamaton belüli AI-ügynöke a termináljaidban, az SSH-n irányított böngészőben, adatbázisokban és Kubernetes-klaszterekben kifejezett jóváhagyásokkal, azonnali billentyűzet-átvétellel és trezorral.",
+    "metaTitle": "AI-ügynök, asztali vezérlés, automatikus útválasztás és CLI-ügynökök",
+    "metaDescription": "Ismerd meg, hogyan működik az Asura opcionális, folyamaton belüli AI-ügynöke a terminálokban, SSH-n irányított böngészőkben, adatbázisokban, Kubernetesben és más asztali alkalmazásokban — plusz az automatikus modellválasztás és a natív CLI-ügynökkezelés és ügynökök közötti koordináció.",
     "heroHeadline": "A saját AI-d,",
     "heroEmphasis": "az eszközeidben.",
-    "heroLede": "Hozd a saját API-kulcsaidat, meglévő szolgáltatói csomagodat vagy helyi Ollama-modelljeidet — az Asura soha nem árul tokeneket, és nem kényszerít üzemeltetett proxy használatára. Engedd, hogy egy opcionális ügynök a termináljaidban, böngészőidben, adatbázisaidban és klasztereidben dolgozzon.",
+    "heroLede": "Hozd a saját API-kulcsaidat, szolgáltatói csomagjaidat vagy helyi Ollama-modelljeidet — az Asura soha nem árul tokeneket. Vezérelj terminálokat, böngészőket, klasztereket és asztali alkalmazásokat kifejezett jóváhagyásokkal, irányítsd automatikusan az üzeneteket az Automatikus móddal, vagy kezelj és koordinálj CLI-ügynököket, például Codexet és Claude Code-ot.",
     "heroCta": "Jogosultságok összehasonlítása",
     "topicsAria": "AI témakörök",
     "topics": {
-      "agent": "Ügynök vezérlése",
+      "agent": "Ügynök és asztal",
+      "routing": "Automatikus útválasztás",
+      "cli": "CLI-ügynökök",
       "permissions": "Jogosultságok",
       "data": "Adatmegosztás"
     },
-    "agentTitle": "Hogyan működik az ügynök?",
-    "agentLede": "Az ügynök helyben fut az Asurán belül, és a már megnyitott munkameneteidben dolgozik. Semmit sem kell telepítened a szervereidre.",
+    "agentTitle": "Beépített ügynök és asztali vezérlés",
+    "agentLede": "Az ügynök helyben fut az Asurán belül a már megnyitott munkameneteidben — távoli szerverekre semmit sem kell telepíteni, és opcionálisan, szigorúan felügyelve más gépeden futó alkalmazásokat is vezérelhet.",
     "agentShotAlt": "Az Asura kifejezett jóváhagyást kér a deployment/api 2-ről 3 replikára skálázásához, Elutasítás és Jóváhagyás egyszer gombokkal és bekapcsolt nyers titokkitakarással",
     "agentShotCaption": "Kérdezés módú jóváhagyás Kubernetes-módosításhoz: a pontos klaszter, névtér és diff végrehajtás előtt megjelenik, a jobb alsó sarokban aktív titokkitakarással.",
     "agentRows": [
@@ -565,8 +582,12 @@
         "body": "Valódi billentyűleütéseket küld a meglévő SSH-munkameneteden — így kezeli az interaktív kérdéseket, a `vim`-et és a TUI-kat —, és találgatott koordináták helyett szemantikus akadálymentességi pillanatképeken át vizsgálja az SSH-alagúton elért weboldalakat."
       },
       {
+        "title": "Más asztali alkalmazásokat vezérel akadálymentességen keresztül",
+        "body": "Ha bekapcsolod és megadod az operációs rendszer akadálymentességi engedélyét, az ügynök rövid élettartamú akadálymentességi elemhivatkozásokkal — soha nem vak képernyőkoordinátákkal — vizsgálhat ablakokat és kezelhet más natív asztali alkalmazásokat (Xcode, gyártói GUI-k, rendszerpárbeszédek). Egy szigorú önvezérlési védelem blokkolja az Asura saját ablakait, így a modell soha nem kattinthat a saját jóváhagyási kártyáira, a védett jelszómezőket pedig mindig visszautasítja."
+      },
+      {
         "title": "Típusos jóváhagyások pontos célponttal",
-        "body": "Kérdezés módban minden állapotot módosító művelet megmutatja a pontos erőforrást, parancsot vagy diff-előnézetet. Egy kattintással jóváhagyhatod egyszer vagy elutasíthatod."
+        "body": "Kérdezés módban minden állapotot módosító művelet megmutatja a pontos erőforrást, parancsot vagy diff-előnézetet. Egy kattintással jóváhagyhatod egyszer vagy elutasíthatod. A más asztali alkalmazásokban végzett kattintások, billentyűleütések, alkalmazásindítások és bezárások még Automatikus módban is kifejezett jóváhagyást igényelnek."
       },
       {
         "title": "Azonnali átvétel billentyűzettel",
@@ -577,23 +598,62 @@
         "body": "Az ügynök munkamenet-azonosítókkal kezeli a mentett kapcsolatokat. Az Asura csatlakozáskor lekéri a hitelesítő adatokat a trezorból, és alapértelmezés szerint kitakarja a chatbe beillesztett felismert titkokat."
       }
     ],
+    "routingTitle": "Automatikus modellválasztás (Auto)",
+    "routingLede": "Bízd egy gyors döntési modellre a megfelelő modell és gondolkodási szint kiválasztását minden üzenethez — a saját szolgáltatóiddal, tokenfelár nélkül.",
+    "routingRows": [
+      {
+        "title": "Adj meg 2–8 jelöltet hétköznapi nyelven",
+        "body": "Állítsd be a jelöltlistát a **Beállítások → AI** menüben úgy, hogy minden szolgáltatóhoz, modellhez és gondolkodási szinthez rövid leírást társítasz arról, milyen feladathoz illik. Ugyanazt a modellt akár kétszer is felveheted eltérő gondolkodási szinttel."
+      },
+      {
+        "title": "Működik döntési API-kkal vagy bármely chatmodellel",
+        "body": "Használd útválasztóként a TypeSafe System One protokollját (amelyet az OpenRouter is kiszolgál), az OpenAI Decisions API-ját (amelyet a GitHub Copilot is kiszolgál), vagy bármely hagyományos chatmodellt. Válaszd az **Automatikus** opciót a chat modellmenüjében; ha kézzel választasz modellt, az kikapcsolja az Automatikus módot az adott panelen."
+      },
+      {
+        "title": "Megóvja a prompt-gyorsítótárakat, a képeket és a titkokat",
+        "body": "Az útválasztó ugyanazon a rejtett tartalmú titokvédelmen halad át, mint a chated, kihagyja azokat a jelölteket, amelyek szolgáltatója nem fogad csatolt képeket, megtartja az aktuális beszélgetés modelljét, amíg nem nagy a bizonyosság (megőrizve a prompt-gyorsítótárat), és az útválasztó elérhetetlensége esetén tisztán visszaáll az előző vagy az alapértelmezett modellre."
+      }
+    ],
+    "cliTitle": "Ügynökök az Asurán túl: CLI-ügynökök kezelése és koordinálása",
+    "cliLede": "Már használsz Codexet, Claude Code-ot, OpenCode-ot vagy Gemini CLI-t? Az Asura munkaterületeken át követi a termináltevékenységet, elindítja a telepített ügynököket, és lehetővé teszi, hogy feladatokat delegáljanak és beszélgessenek egymással.",
+    "cliShotAlt": "Az Asura CLI-ügynökök oldalsávja egy engedélyre váró Codex-munkamenettel és egy beágyazott Claude Code-munkással, amely integrációs teszteket futtat",
+    "cliShotCaption": "CLI-ügynökök oldalsáv élő OSC 7501 folyamattal, várakozó engedélykéréssel, beágyazott delegált munkással és az Asura-eszközök hozzáférését jelző kulcsjelvényekkel.",
+    "cliRows": [
+      {
+        "title": "Egyetlen oldalsáv minden CLI-ügynökhöz, minden munkaterületen",
+        "body": "Az Asura 19 beépített CLI-ügynököt ismer fel — köztük a Codexet, a Claude Code-ot, az OpenCode-ot, a Gemini CLI-t, a Cursort, a Copilot CLI-t, a Goose-t, a Grokot, a Kimit, az Ampet és az Antigravity CLI-t — plusz a kapcsolatonként mentett saját indítási profiljaidat. Az élő OSC 7501 jelzők még a háttérben lévő munkaterületeken is megmutatják a folyamatot, az engedélykéréseket, a hibákat és a befejezett munkát."
+      },
+      {
+        "title": "Ugorj egyenesen a következő bevitelre váró ügynökhöz",
+        "body": "Nyomd meg a **Következő bevitelre váró ügynök** parancsot (`Control+Command+I` macOS-en) az ablak bárhonnan történő eléréséhez a legrégebben várakozó terminál fókuszálásához, nyisd le a sorokat a beágyazott feladatok és üzenetek megtekintéséhez, vagy rögzíts, nevezz át, némíts, szakíts meg és helyezz át munkameneteket a munkaterületek között."
+      },
+      {
+        "title": "Ügynökök közötti delegálás és üzenetküldés",
+        "body": "A helyi Codex- és Claude Code-munkamenetek automatikusan kapnak egy stdio `asura_terminal` MCP-szervert (hálózati port és konfigurációmódosítás nélkül), valamint `$ASURA_CLI` eszközt (`agent run`, `send`, `post`, `reply`, `wait`, `inbox`, `read`, `stop`). Az ügynökök lapokon vagy felosztásokban indíthatnak munkásügynököket, üzeneteket válthatnak, megvárhatják az eredményeket, és a munkaterületi jóváhagyásaid alatt hívhatják az Asura böngésző-, fájl-, folyamat- és elrendezéseszközeit."
+      },
+      {
+        "title": "Skillek, hookok és azonnali visszavonás",
+        "body": "Futtasd egyszer a `$ASURA_CLI skill setup` parancsot opcionális skillek és indítási hookok telepítéséhez kézzel indított Codex, Claude Code, Antigravity CLI, OpenCode vagy Pi munkamenetekhez. Az **Asura-eszközök engedélyezése** jelölőnégyzet törlése bármely sorban azonnal visszavonja az adott ügynök és összes munkása hozzáférését."
+      }
+    ],
+    "cliDocLink": "Olvasd el a CLI-ügynökök és tevékenység útmutatóját",
     "permissionsTitle": "Mit tehet az ügynök önállóan?",
     "permissionsLede": "Állíts be jogosultsági szintet minden képességhez, munkaterületenként.",
     "permissions": [
       {
         "level": "Ki",
         "badge": "Letiltva",
-        "text": "A képesség egyáltalán nem érhető el az ügynök számára. A Kubernetes és az asztali alkalmazás-automatizálás alapértelmezés szerint Ki állapotban indul."
+        "text": "A képesség egyáltalán nem érhető el az ügynök számára. A Kubernetes és mindhárom asztali automatizálási szint (adat, interakció és vezérlés) alapértelmezés szerint Ki állapotban indul; az asztali vezérlés csak kézzel kapcsolható be a Beállításokban."
       },
       {
         "level": "Kérdezés",
         "badge": "Alapértelmezett módosításoknál",
-        "text": "Minden javasolt parancs, fájlmódosítás, SQL-írás vagy klaszterváltoztatás megáll, és megmutatja a pontos célpontot, amíg a Jóváhagyás egyszer vagy az Elutasítás gombra nem kattintasz."
+        "text": "Minden javasolt parancs, fájlmódosítás, SQL-írás, klaszterváltoztatás vagy asztali alkalmazásművelet megáll, és megmutatja a pontos célpontot, amíg a Jóváhagyás egyszer vagy az Elutasítás gombra nem kattintasz."
       },
       {
         "level": "Automatikus",
         "badge": "Rutin és csak olvasható",
-        "text": "Engedélyezi a jogosult megfigyeléseket és rutinműveleteket minden alkalommal történő rákérdezés nélkül. A más asztali alkalmazásokban végzett kattintások és leütések továbbra is jóváhagyást igényelnek."
+        "text": "Engedélyezi a jogosult megfigyeléseket és rutinműveleteket minden alkalommal történő rákérdezés nélkül. A más asztali alkalmazásokban végzett kattintások, billentyűleütések, szövegbevitel, valamint alkalmazásindítások és bezárások továbbra is kifejezett jóváhagyást igényelnek."
       },
       {
         "level": "Teljes hozzáférés",
@@ -606,11 +666,11 @@
     "dataLocalTitle": "A gépeden marad",
     "dataLocalBody": "Az ügynök az asztali alkalmazáson belül fut. Az Asura a mentett hitelesítő adatokat a [trezorodban](credentials) tárolja. A terminálba kiírt titkok ettől függetlenül megjelenhetnek a modellel megosztott kimenetben.",
     "dataModelTitle": "Közvetlenül a saját modelledhez — közvetítő nélkül",
-    "dataModelBody": "Hozd a saját kulcsaidat vagy helyi modelljeidet. Az üzenetek, a kijelölt terminálkimenet és a megvizsgált oldaltartalom közvetlenül a gépedről megy a beállított szolgáltatóhoz — soha nem Asura-proxyn vagy tokenszámlázási rétegen át —, vagy Ollama használatával 100%-ban helyben marad.",
+    "dataModelBody": "Hozd a saját kulcsaidat vagy helyi modelljeidet. Az üzenetek, a kijelölt terminálkimenet és a megvizsgált oldaltartalom közvetlenül a gépedről megy a beállított szolgáltatóhoz (és ugyanazon titokkitakarás után a választott Automatikus döntési modellhez) — soha nem Asura-proxyn vagy tokenszámlázási rétegen át —, vagy Ollama használatával 100%-ban helyben marad.",
     "dataSupportedNow": "**Jelenleg támogatott:** {providers}.",
     "dataComingSoon": "Hamarosan: {providersComingSoon}.",
     "dataMcpTitle": "Külső ügynökök helyi MCP-n keresztül",
-    "dataMcpBody": "Inkább Claude Code-ot, Codexet vagy más MCP-klienst használnál? Kapcsold be az Asura opcionális helyi MCP-szerverét (alapértelmezés szerint ki van kapcsolva). A külső eszközök pontosan ugyanazokon a munkaterületi jogosultságokon, jóváhagyásokon és naplózáson mennek keresztül.",
+    "dataMcpBody": "Inkább az Asura termináljain kívüli, külső MCP-rendszert csatlakoztatnál? Kapcsold be az Asura opcionális helyi MCP-szerverét (alapértelmezés szerint ki van kapcsolva). A külső eszközök pontosan ugyanazokon a munkaterületi jogosultságokon, jóváhagyásokon és naplózáson mennek keresztül.",
     "dataMcpLink": "MCP-beállítási útmutató"
   },
   "start": {
@@ -618,7 +678,7 @@
     "metaDescription": "Töltsd le az Asurát macOS-re (Apple silicon) vagy Linuxra (.deb, .rpm, AppImage, .tar.gz), telepítsd másodpercek alatt, és próbáld ki az első SSH-n irányított munkaterületedet.",
     "heroHeadline": "Szerezd be az Asurát",
     "heroEmphasis": "macOS-re és Linuxra.",
-    "heroLede": "Ingyenes és nyílt forráskódú AGPL-3.0-only licenc alatt. A korai alfa Apple siliconon és Linuxon fut. A Windows-verzió már készül.",
+    "heroLede": "Ingyenes és nyílt forráskódú AGPL-3.0-only licenc alatt. A béta Apple siliconon és Linuxon fut. A Windows-verzió már készül.",
     "heroCta": "Telepítési útmutató",
     "installTitle": "Egy perc alatt munkára kész.",
     "installLede": "macOS-en csomagold ki, és húzd az Asurát az Alkalmazások mappába (aláírt és hitelesített, alkalmazáson belüli frissítésekkel). Linuxon másold ki az alábbi csomagparancsot.",
@@ -667,7 +727,7 @@
       },
       {
         "q": "Mik a jelenlegi platformbeli különbségek macOS és Linux között?",
-        "a": "A {shipped} rendszerre készült Asura tartalmazza a Git panelt, az elszigetelt munkaterületeket, az aláírt buildeket és az alkalmazáson belüli frissítéseket. A {linux} korai buildjei aláíratlanok és csak olvasható Docker panelt tartalmaznak. {upcoming}."
+        "a": "A {shipped} rendszerre készült Asura tartalmazza a Git panelt, az elszigetelt munkaterületeket, az aláírt buildeket és az alkalmazáson belüli frissítéseket. A {linux} béta buildjei aláíratlanok és csak olvasható Docker panelt tartalmaznak. {upcoming}."
       },
       {
         "q": "Használhatom az Asurát teljesen helyben, távoli szerverek és AI nélkül?",
@@ -832,7 +892,7 @@
         },
         {
           "q": "A Docker macOS-en és Linuxon is támogatott?",
-          "a": "Igen, azonban a jelenlegi korai Linux alfában a Docker panel csak olvasható (konténerek vizsgálata és naplófolyam). A teljes konténerkezelés macOS-en érhető el."
+          "a": "Igen, azonban a jelenlegi Linux-bétában a Docker panel csak olvasható (konténerek vizsgálata és naplófolyam). A teljes konténerkezelés macOS-en érhető el."
         }
       ]
     },
@@ -989,39 +1049,39 @@
       ]
     },
     "ai-agent": {
-      "label": "Biztonságos AI-műveletek",
+      "label": "Biztonságos AI és CLI-ügynökök",
       "audience": "Valós rendszereken AI-t használó csapatok",
-      "summary": "Hozd a saját AI-ügynöködet a termináljaidba, SSH-n irányított böngészőidbe, adatbázisaidba és klasztereidbe — tokenfelár nélkül, Kérdezés módú jóváhagyásokkal, azonnali billentyűzet-átvétellel és hitelesítőadat-trezorokkal.",
-      "pageTitle": "Asura biztonságos, AI-támogatott szerver- és fejlesztői munkafolyamatokhoz",
-      "description": "Opcionális, saját AI-t használó, folyamaton belüli ügynök tokenfelár nélkül, amely valódi SSH-terminálokban, privát böngészőkben, adatbázisokban és Kubernetes-klaszterekben dolgozik — kifejezett jóváhagyási kérdésekkel, azonnali billentyűzet-átvétellel, trezoros hitelesítő adatokkal és helyi MCP-vel.",
+      "summary": "Használd a saját AI-dat terminálokban, SSH-böngészőkben, klaszterekben és asztali alkalmazásokban automatikus modellválasztással — vagy indíts, figyelj és koordinálj CLI-ügynököket, például Codexet és Claude Code-ot munkaterületeken át.",
+      "pageTitle": "Asura biztonságos AI-műveletekhez és CLI-ügynökök koordinálásához",
+      "description": "Opcionális, saját AI-t használó, folyamaton belüli ügynök asztali alkalmazásvezérléssel, automatikus modellválasztással, kifejezett jóváhagyásokkal, valamint natív kezeléssel és ügynökök közötti delegálással CLI-ügynökökhöz, például Codexhez és Claude Code-hoz.",
       "hero": {
-        "headline": "Egy ügynök, amelyet",
-        "emphasis": "bármikor megszakíthatsz.",
-        "lede": "Vizsgálj meg egy hibás telepítést a saját AI-ddal — API-kulcsokkal, Copilot használatával vagy helyi Ollama-modellekkel, tokenfelár nélkül tőlünk. Ellenőrizd a javasolt változtatásokat Kérdezés módban, és egyetlen billentyűleütéssel vedd vissza a terminált.",
+        "headline": "Minden ügynököd,",
+        "emphasis": "a te irányításod alatt.",
+        "lede": "Futtasd az Asura beépített ügynökét terminálokban, böngészőkben, klaszterekben és asztali alkalmazásokban automatikus modellválasztással — vagy indíts és koordinálj Codex, Claude Code és más CLI-ügynököket munkaterületeken át, tokenfelár nélkül.",
         "alt": "Az Asura AI-ügynök jóváhagyásra vár a fleet.example.dev megnyitásához a beágyazott böngészőben egy SSH-terminál mellett"
       },
       "comparisons": [
         {
-          "before": "Terminálkimenetek, SQL-hibák és képernyőképek másolgatása egy különálló AI-chatablakba.",
-          "after": "Az ügynök közvetlenül látja az aktív munkaterület termináljait, SSH-n irányított böngészőoldalait, adatbázisait és klasztereit — szerverügynök nélkül."
+          "before": "Terminálkimenetek, SQL-hibák és képernyőképek másolgatása egy különálló AI-chatablakba — vagy natív asztali párbeszédablakok lépéseinek kézi befejezése.",
+          "after": "A beépített ügynök közvetlenül a termináljaidban, SSH-böngészőidben, adatbázisaidban, klasztereidben és (ha engedélyezed) más natív asztali alkalmazásokban is dolgozik akadálymentességi hivatkozásokkal."
         },
         {
-          "before": "Egy önálló CLI-ügynök hagyása, hogy ellenőrizetlen shell-parancsokat futtasson vagy véletlenül kiszivárogtasson környezeti titkokat.",
-          "after": "A módosító műveletek megvárják a kattintásodat Kérdezés módban, az ügynök munkamenet-azonosítókat használ, gépeléssel pedig azonnal visszaveszed a terminált."
+          "before": "Kézzel váltogatni a modellek között egyszerű és nehéz promptokhoz, vagy feláras tokendíjakat fizetni egy zárt proxyn keresztül.",
+          "after": "Hozd a saját kulcsaidat vagy az Ollamát, és kapcsold be az Automatikus módot, hogy egy döntési modell válassza ki az üzenethez megfelelő jelölt modellt és gondolkodási szintet a prompt-gyorsítótárad megőrzése mellett."
         },
         {
-          "before": "Kénytelen vagy feláras AI-tokeneket vagy még egy zárt előfizetést vásárolni egy harmadik fél felhős proxyján keresztül.",
-          "after": "Hozd a saját API-kulcsodat vagy meglévő csomagodat, futtass 100%-ban helyben Ollama segítségével, vagy csatlakoztasd a Claude Code-ot vagy Codexet helyi MCP-n keresztül — mi soha nem értékesítünk tovább tokeneket."
+          "before": "Elveszíteni a fonalat öt Codex- és Claude Code-terminál között a lapokon, és kézzel másolgatni közöttük a feladatátadásokat.",
+          "after": "Kövess minden CLI-ügynököt egyetlen oldalsávban, ugorj közvetlenül a várakozó promptokra, és engedd, hogy az ügynökök feladatokat delegáljanak és eredményeket cseréljenek egymással."
         }
       ],
       "examples": {
         "approval": {
-          "label": "Jóváhagyások",
-          "title": "Hagyj jóvá minden módosítást a pontos célponttal és diff-előnézettel szemed előtt",
-          "scenario": "Kérd meg az ügynököt, hogy vizsgáljon meg egy hibás telepítést vagy skálázzon egy deploymentet. Kérdezés módban először csak olvasható bizonyítékokat gyűjt, majd megáll egy típusos jóváhagyási kártyánál a pontos klaszterrel, erőforrással és változtatással, mielőtt bármit lefuttatna.",
+          "label": "Jóváhagyások és asztal",
+          "title": "Hagyj jóvá minden módosítást — a Kubernetes-változtatásoktól a más asztali alkalmazásokig",
+          "scenario": "Kérd meg az ügynököt, hogy vizsgáljon meg egy hibás telepítést vagy hajtson végre egy lépést egy másik natív alkalmazásban az asztalodon. Először csak olvasható kontextust gyűjt, majd megáll egy típusos jóváhagyási kártyánál a pontos célponttal, mielőtt bármit megváltoztatna.",
           "points": [
             "Négy képességszint munkaterületenként: Ki, Kérdezés (alapértelmezett módosításoknál), Automatikus (rutin és csak olvasható), valamint időkorlátos Teljes hozzáférés.",
-            "A Kubernetes és az asztali alkalmazás-automatizálás alapértelmezés szerint Ki állapotban indul, amíg kifejezetten be nem kapcsolod.",
+            "Az asztali automatizálás akadálymentességi elemhivatkozásokat használ (soha nem vak koordinátákat), blokkolja az Asura saját ablakait, visszautasítja a jelszómezőket, és a kattintásokhoz, billentyűleütésekhez, indításokhoz és bezárásokhoz Kérdezés és Automatikus módban is kifejezett jóváhagyást kér.",
             "A chatbe beillesztett nyers titkok alapértelmezés szerint kitakarásra kerülnek, mielőtt az üzenetek elhagynák a gépedet."
           ],
           "alt": "Kubernetes deployment jóváhagyás a célklaszterrel és a kettőről három replikára javasolt változtatással"
@@ -1033,20 +1093,31 @@
           "points": [
             "Nulla lábnyom távoli gépeken: az ügynök helyben, folyamaton belül fut, és a normál SSH-munkameneteden kommunikál.",
             "Nyomj meg bármilyen billentyűt az ügynök által használt terminálban, és a beviteli jogosultsága azonnal visszavonódik.",
-            "Válts modellt beszélgetés közben a látható chatelőzmények vagy a munkaterület-kontextus elvesztése nélkül."
+            "Válts modellt kézzel vagy Automatikus móddal beszélgetés közben a látható chatelőzmények vagy a munkaterület-kontextus elvesztése nélkül."
           ],
           "alt": "Az Asura AI-ügynök parancsot futtat a kiemelt production-api terminálban, Művelet megszakítása gombbal"
         },
         "models": {
-          "label": "Modellek és MCP",
-          "title": "Hozd a saját AI-dat — tokenfelár nélkül, vagy csatlakoztasd a Claude Code-ot és Codexet MCP-n",
-          "scenario": "Az Asura soha nem kényszerít rá, hogy tokeneket vegyél tőlünk. Csatlakoztasd a meglévő szolgáltatói kulcsaidat vagy előfizetéseidet, futtass helyi nyílt súlyú modelleket Ollama révén, vagy kapcsold be az Asura opcionális helyi MCP-kiszolgálóját, hogy külső kódoló ügynökök pontosan ugyanazokkal a munkaterületi jóváhagyásokkal kezelhessék a paneljeidet.",
+          "label": "Automatikus és modellek",
+          "title": "Hozd a saját AI-dat — automatikus modellválasztással és tokenfelár nélkül",
+          "scenario": "Csatlakoztasd a meglévő szolgáltatói kulcsaidat, a GitHub Copilotot vagy a helyi Ollama-modelleket. Kapcsold be az Automatikus módot a Beállításokban, hogy egy döntési modell (System One, OpenRouter, OpenAI Decisions vagy egy chatmodell) üzenetenként válasszon 2–8 jelölt modell és gondolkodási szint közül.",
           "points": [
             "Támogatott szolgáltatók: {providers}.",
-            "A helyi MCP-szerver alapértelmezés szerint ki van kapcsolva; engedélyezésekor a külső ügynökök öröklik az Asura jogosultságait, jóváhagyásait és naplózását.",
+            "Az Automatikus mód tiszteletben tartja a titokkitakarást, kihagyja a csatolt képeket nem fogadó modelleket, és megtartja az aktuális modellt, amíg a bizonyosság nem magas, hogy a prompt-gyorsítótárad meleg maradjon.",
             "Kapcsold ki az AI-t teljesen bármikor — az Asura minden panelje önmagában is teljes értékű natív eszköz."
           ],
           "alt": "Új AI-szolgáltató beállításai OpenAI-végponttal, alapértelmezett modellel és API-kulcsos hitelesítéssel"
+        },
+        "cli": {
+          "label": "CLI-ügynökök",
+          "title": "Kezelj és koordinálj Codexet, Claude Code-ot és több mint 17 további CLI-ügynököt",
+          "scenario": "Indíts telepített CLI-ügynököket munkaterületeken át egyetlen oldalsávból, lásd egy pillantással az élő OSC 7501 állapotot és engedélykéréseket, és engedd, hogy az ügynökök az Asura beépített terminálos MCP-szerverén és CLI-jén át feladatokat delegáljanak testvér- vagy munkáspaneleknek.",
+          "points": [
+            "19 beépített CLI-ügynököt ismer fel (Codex, Claude Code, OpenCode, Gemini CLI, Cursor, Copilot CLI, Goose, Grok, Kimi, Amp, Antigravity CLI és mások), plusz kapcsolatonként mentett egyéni profilokat.",
+            "Nyomd meg bárhonnan a Következő bevitelre váró ügynök parancsot, hogy egyből a legrégebben blokkolt promptra ugorj, vagy rögzíts, nevezz át, némíts és helyezz át ügynök-munkameneteket.",
+            "A helyi Codex- és Claude Code-munkamenetek automatikusan megkapják a stdio asura_terminal MCP-szervert és a $ASURA_CLI-t delegáláshoz, üzenetküldéshez, várakozáshoz és az Asura munkaterület-eszközeinek a jogosultságaid alatti meghívásához."
+          ],
+          "alt": "Az Asura CLI-ügynökök oldalsávja egy engedélyre váró Codex-munkamenettel és egy beágyazott Claude Code-munkással, amely integrációs teszteket futtat"
         }
       },
       "faqs": [
