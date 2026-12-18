@@ -19,7 +19,7 @@ public sealed class FormatHelperTests
     {
         { "en-US", "512 B", "1.5 MB", "1.2 GB" },
         { "de-DE", "512 B", "1,5 MB", "1,2 GB" },
-        { "ru-RU", "512 B", "1,5 MB", "1,2 GB" },
+        { "uk-UA", "512 B", "1,5 MB", "1,2 GB" },
         { "ja-JP", "512 B", "1.5 MB", "1.2 GB" },
         { "fr-FR", "512 B", "1,5 MB", "1,2 GB" },
     };
@@ -49,7 +49,7 @@ public sealed class FormatHelperTests
 
     [Theory]
     [InlineData("de-DE")]
-    [InlineData("ru-RU")]
+    [InlineData("uk-UA")]
     [InlineData("fr-FR")]
     public void The_invariant_size_ignores_the_region(string region)
     {
@@ -65,7 +65,7 @@ public sealed class FormatHelperTests
     [Theory]
     [InlineData("en-US", "1,000 B", "1.5 KiB", "2.0 MiB")]
     [InlineData("de-DE", "1.000 B", "1,5 KiB", "2,0 MiB")]
-    [InlineData("ru-RU", "1" + NoBreakSpace + "000 B", "1,5 KiB", "2,0 MiB")]
+    [InlineData("uk-UA", "1" + NoBreakSpace + "000 B", "1,5 KiB", "2,0 MiB")]
     [InlineData("ja-JP", "1,000 B", "1.5 KiB", "2.0 MiB")]
     [InlineData("fr-FR", "1" + NarrowNoBreakSpace + "000 B", "1,5 KiB", "2,0 MiB")]
     public void A_binary_size_writes_its_number_for_the_region(string region, string bytes, string kibibytes, string mebibytes)
@@ -79,7 +79,7 @@ public sealed class FormatHelperTests
     [Theory]
     [InlineData("en-US", "1.5 MB/s")]
     [InlineData("de-DE", "1,5 MB/s")]
-    [InlineData("ru-RU", "1,5 MB/s")]
+    [InlineData("uk-UA", "1,5 MB/s")]
     [InlineData("ja-JP", "1.5 MB/s")]
     [InlineData("fr-FR", "1,5 MB/s")]
     public void A_rate_is_a_size_per_second(string region, string expected)
@@ -92,7 +92,7 @@ public sealed class FormatHelperTests
     [Theory]
     [InlineData("en-US", "12.5%", "12.5 percent")]
     [InlineData("de-DE", "12,5%", "12,5 percent")]
-    [InlineData("ru-RU", "12,5%", "12,5 percent")]
+    [InlineData("uk-UA", "12,5%", "12,5 percent")]
     [InlineData("ja-JP", "12.5%", "12.5 percent")]
     [InlineData("fr-FR", "12,5%", "12,5 percent")]
     public void A_percentage_writes_its_number_for_the_region(string region, string written, string spoken)
@@ -106,7 +106,7 @@ public sealed class FormatHelperTests
     [Theory]
     [InlineData("en-US", "1.5 s")]
     [InlineData("de-DE", "1,5 s")]
-    [InlineData("ru-RU", "1,5 s")]
+    [InlineData("uk-UA", "1,5 s")]
     [InlineData("ja-JP", "1.5 s")]
     [InlineData("fr-FR", "1,5 s")]
     public void An_elapsed_time_switches_to_seconds_at_one_second(string region, string seconds)
@@ -139,7 +139,7 @@ public sealed class FormatHelperTests
     [InlineData(90_060, "1d 1h 1m")]
     public void A_compact_duration_reads_like_an_uptime(int seconds, string expected)
     {
-        using var scope = new CultureScope("ru-RU", "en-US");
+        using var scope = new CultureScope("uk-UA", "en-US");
         Assert.Equal(expected, DurationText.Compact(TimeSpan.FromSeconds(seconds)));
     }
 
@@ -159,7 +159,7 @@ public sealed class FormatHelperTests
     {
         { "en-US", "10/7/2026", "4:04" + NarrowNoBreakSpace + "PM", "10/7/2026 4:04" + NarrowNoBreakSpace + "PM", "4:04:09.250" + NarrowNoBreakSpace + "PM" },
         { "de-DE", "07.10.2026", "16:04", "07.10.2026 16:04", "16:04:09,250" },
-        { "ru-RU", "07.10.2026", "16:04", "07.10.2026 16:04", "16:04:09,250" },
+        { "uk-UA", "07.10.2026", "16:04", "07.10.2026 16:04", "16:04:09,250" },
         { "ja-JP", "2026/10/07", "16:04", "2026/10/07 16:04", "16:04:09.250" },
         { "fr-FR", "07/10/2026", "16:04", "07/10/2026 16:04", "16:04:09,250" },
     };
@@ -240,7 +240,7 @@ public sealed class FormatHelperTests
     [Theory]
     [InlineData("en-US")]
     [InlineData("de-DE")]
-    [InlineData("ru-RU")]
+    [InlineData("uk-UA")]
     [InlineData("ja-JP")]
     [InlineData("fr-FR")]
     public void Lists_join_with_the_language_s_separators(string region)

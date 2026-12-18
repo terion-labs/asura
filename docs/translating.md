@@ -49,7 +49,7 @@ language file, regenerate, and accept.
 - Keep every placeholder the English has, with the same name: `{name}`,
   `{count, number}`. Their order is free.
 - A `{count, plural, …}` message needs every plural form the language has:
-  `one`, `few`, `many` and `other` in Russian, only `other` in Japanese. The
+  `one`, `few`, `many` and `other` in Ukrainian, only `other` in Japanese. The
   rules per language are in `PluralRules.cs`. `=0` and `=1` are for sentences
   that read differently at exactly that number.
 - A `{kind, select, …}` message keeps the English branch keys. Only the text
