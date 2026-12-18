@@ -51,9 +51,15 @@ public sealed class MacOsObjectiveCNamespaceTests
         Assert.Contains("ASURA_AVALONIA_FRESH_BUILD:-0", prepare, StringComparison.Ordinal);
         Assert.Contains("ASURA_AVALONIA_FRESH_BUILD=1 \"${prepare_avalonia_native}\"",
             File.ReadAllText(Path.Combine(scripts, "package-macos.sh")), StringComparison.Ordinal);
-        Assert.Contains("git -C \"${stage}/source\" apply --check", prepare, StringComparison.Ordinal);
+        // Avalonia 12.2 owns both fixes. Build the verified upstream sources with
+        // the matching MicroCom header and keep both native regressions mandatory.
+        Assert.Empty(Directory.EnumerateFiles(
+            Path.Combine(RepositoryRoot, "native", "avalonia-native"), "*.patch", SearchOption.AllDirectories));
+        Assert.DoesNotContain("git -C \"${stage}/source\" apply", prepare, StringComparison.Ordinal);
+        Assert.Contains("cp \"${component}/avalonia-native.h\" \"${native_source}/inc/avalonia-native.h\"", prepare, StringComparison.Ordinal);
         Assert.Contains("namespace-avalonia-native-macos.sh", prepare, StringComparison.Ordinal);
         Assert.Contains("\"${cache}/lifetime-test\"", prepare, StringComparison.Ordinal);
+        Assert.Contains("\"${cache}/metal-resize-test\"", prepare, StringComparison.Ordinal);
         Assert.Contains("'ARCHS=arm64 x86_64'", prepare, StringComparison.Ordinal);
     }
 

@@ -11,19 +11,19 @@
 #include <cstdlib>
 #include <thread>
 
-extern IAvnMetalDisplay* GetMetalDisplay();
+extern ComPtr<IAvnMetalDisplay> GetMetalDisplay();
 
 static void require(bool condition, const char* message)
 {
     if (!condition) { std::fprintf(stderr, "%s\n", message); std::exit(1); }
 }
 
-static void draw(IAvnMetalRenderTarget* target, AvnPixelSize expected, double scaling)
+static void draw(const ComPtr<IAvnMetalRenderTarget>& target, AvnPixelSize expected, double scaling)
 {
     @autoreleasepool
     {
         ComPtr<IAvnMetalRenderingSession> session;
-        require(target->BeginDrawing(&session) == S_OK && session,
+        require(target->BeginDrawing(expected, scaling, session) == S_OK && session,
             "Metal did not provide a rendering session");
         AvnPixelSize size;
         require(session->GetPixelSize(&size) == S_OK, "Cannot read Metal session dimensions");
@@ -56,13 +56,12 @@ int main()
             return 0;
         }
         ComPtr<IAvnMetalDevice> device;
-        require(GetMetalDisplay()->CreateDevice(&device) == S_OK && device,
+        require(GetMetalDisplay()->CreateDevice(device) == S_OK && device,
             "A Metal device is required for the native resize regression");
         MetalRenderTarget* target = [[MetalRenderTarget alloc] initWithDevice:device];
         CAMetalLayer* layer = (CAMetalLayer*)target.layer;
         layer.frame = CGRectMake(0, 0, 800, 600);
-        ComPtr<IAvnMetalRenderTarget> rendering;
-        [target getRenderTarget:&rendering];
+        auto rendering = [target createRenderTarget];
 
         [target resize:{800, 600} withScale:1];
         draw(rendering, {800, 600}, 1);

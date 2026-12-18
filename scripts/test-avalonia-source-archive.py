@@ -15,7 +15,7 @@ class AvaloniaSourceArchiveTests(unittest.TestCase):
     def run_fixture(self, corrupt_before_verification=False):
         script = Path(__file__).with_name("prepare-avalonia-native-macos.sh").read_text()
         # Run production shell statements with real checksum and extraction tools.
-        block = script[script.index('    archive="'):script.index('    for patch_file in')]
+        block = script[script.index('    archive="'):script.index('    native_source=')]
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             cache = root / ".deps"

@@ -7,22 +7,22 @@
 
   <ItemGroup>
     <PackageVersion Include="AWSSDK.S3" Version="4.1.100.1" />
-    <PackageVersion Include="Avalonia" Version="12.1.6" />
+    <PackageVersion Include="Avalonia" Version="12.2.2" />
     <PackageVersion Include="Avalonia.AvaloniaEdit" Version="12.0.0" />
-    <PackageVersion Include="Avalonia.Controls.ColorPicker" Version="12.1.6" />
+    <PackageVersion Include="Avalonia.Controls.ColorPicker" Version="12.2.2" />
     <PackageVersion Include="Avalonia.Controls.DataGrid" Version="12.1.2" />
-    <PackageVersion Include="Avalonia.Desktop" Version="12.1.6" />
-    <PackageVersion Include="Avalonia.Fonts.Inter" Version="12.1.6" />
-    <PackageVersion Include="Avalonia.Headless" Version="12.1.6" />
-    <PackageVersion Include="Avalonia.Skia" Version="12.1.6" />
-    <PackageVersion Include="Avalonia.Themes.Fluent" Version="12.1.6" />
+    <PackageVersion Include="Avalonia.Desktop" Version="12.2.2" />
+    <PackageVersion Include="Avalonia.Fonts.Inter" Version="12.2.2" />
+    <PackageVersion Include="Avalonia.Headless" Version="12.2.2" />
+    <PackageVersion Include="Avalonia.Skia" Version="12.2.2" />
+    <PackageVersion Include="Avalonia.Themes.Fluent" Version="12.2.2" />
     <PackageVersion Include="AvaloniaEdit.TextMate" Version="12.0.0" />
     <PackageVersion Include="Azure.Identity" Version="1.11.4" />
     <PackageVersion Include="ClickHouse.Client" Version="7.14.0" />
     <PackageVersion Include="coverlet.collector" Version="10.1.1" />
-    <PackageVersion Include="Dock.Avalonia" Version="12.1.5" />
-    <PackageVersion Include="Dock.Avalonia.Themes.Fluent" Version="12.1.5" />
-    <PackageVersion Include="Dock.Model.Inpc" Version="12.1.5" />
+    <PackageVersion Include="Dock.Avalonia" Version="12.2.0" />
+    <PackageVersion Include="Dock.Avalonia.Themes.Fluent" Version="12.2.0" />
+    <PackageVersion Include="Dock.Model.Inpc" Version="12.2.0" />
     <PackageVersion Include="DuckDB.NET.Data.Full" Version="2.0.1" />
     <PackageVersion Include="FirebirdSql.Data.FirebirdClient" Version="10.3.1" />
     <PackageVersion Include="FluentFTP" Version="55.1.0" />
@@ -58,7 +58,7 @@
     <PackageVersion Include="ReverseMarkdown" Version="6.4.1" />
     <PackageVersion Include="SMBLibrary" Version="1.5.7.1" />
     <PackageVersion Include="SharpCompress" Version="0.50.12" />
-    <!-- Avalonia.Skia 12.1.6 brings SkiaSharp.NativeAssets.Linux 3.119.4 while
+    <!-- Avalonia.Skia 12.2.2 brings SkiaSharp.NativeAssets.Linux 3.119.4 while
          PDFtoImage brings SkiaSharp 4.159.0 with its .NoDependencies Linux
          package. NuGet unifies the managed SkiaSharp to 4.159.0 but the two
          Linux native package ids both ship libSkiaSharp.so, and the publish

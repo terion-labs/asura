@@ -75,8 +75,8 @@ The application bundle also includes:
 
 - `ASURA-LICENSE.txt`, the GNU Affero General Public License version 3;
 - `AVALONIA-NATIVE-LICENSE.txt` beside the macOS native bridge, rebuilt from
-  Avalonia 12.1.6 commit `cf8e564674700348947e93ab19105f27afe859a9` with
-  accessibility lifetime, Metal resize and file-dialog class namespace fixes;
+  Avalonia 12.2.2 commit `544998eebf83ef4682b3201b40118a5554f9a69d` with
+  the file-dialog class namespace fix;
   `avalonia-native-build-receipt.json` records its source and payload hashes;
 - `SMBLIBRARY-LGPL-3.0.txt`, `GPL-3.0.txt`, exact source provenance, and
   Native AOT replacement instructions for SMBLibrary 1.5.7.1;
@@ -120,7 +120,7 @@ for macOS distribution. No independent legal review was obtained.
 SMBLibrary 1.5.7.1 is recorded at exact upstream commit
 `255339717ccc9a278579d563f42939d9f2668506`, with a checked archive hash,
 LGPLv3/GPLv3 texts, and instructions for rebuilding the Native AOT executable
-with a modified library. Avalonia.Fonts.Inter 12.1.6 declares MIT for the
+with a modified library. Avalonia.Fonts.Inter 12.2.2 declares MIT for the
 package but embeds Inter font binaries without an OFL file or
 reserved-font-name notice in the NuGet archive. Upstream Inter is OFL-1.1 and
 identifies `Inter` as a reserved font name. The project owner accepts the
@@ -184,36 +184,36 @@ its own .NET runtime and dependency notices beside its verified Linux payload.
 | `AngleSharp` | `1.5.2` | MIT |
 | `Apache.Arrow` | `23.0.0` | Apache-2.0 |
 | `Apache.Arrow.Scalars` | `23.0.0` | Apache-2.0 |
-| `Avalonia` | `12.1.6` | MIT |
+| `Avalonia` | `12.2.2` | MIT |
 | `Avalonia.AvaloniaEdit` | `12.0.0` | MIT |
-| `Avalonia.Controls.ColorPicker` | `12.1.6` | MIT |
+| `Avalonia.Controls.ColorPicker` | `12.2.2` | MIT |
 | `Avalonia.Controls.DataGrid` | `12.1.2` | MIT |
-| `Avalonia.Desktop` | `12.1.6` | MIT |
-| `Avalonia.Fonts.Inter` | `12.1.6` | MIT |
-| `Avalonia.FreeDesktop` | `12.1.6` | MIT |
-| `Avalonia.FreeDesktop.AtSpi` | `12.1.6` | MIT |
-| `Avalonia.HarfBuzz` | `12.1.6` | MIT |
-| `Avalonia.Native` | `12.1.6` | MIT |
-| `Avalonia.Remote.Protocol` | `12.1.6` | MIT |
-| `Avalonia.Skia` | `12.1.6` | MIT |
-| `Avalonia.Themes.Fluent` | `12.1.6` | MIT |
-| `Avalonia.Win32` | `12.1.6` | MIT |
-| `Avalonia.X11` | `12.1.6` | MIT |
+| `Avalonia.Desktop` | `12.2.2` | MIT |
+| `Avalonia.Fonts.Inter` | `12.2.2` | MIT |
+| `Avalonia.FreeDesktop` | `12.2.2` | MIT |
+| `Avalonia.FreeDesktop.AtSpi` | `12.2.2` | MIT |
+| `Avalonia.HarfBuzz` | `12.2.2` | MIT |
+| `Avalonia.Native` | `12.2.2` | MIT |
+| `Avalonia.Remote.Protocol` | `12.2.2` | MIT |
+| `Avalonia.Skia` | `12.2.2` | MIT |
+| `Avalonia.Themes.Fluent` | `12.2.2` | MIT |
+| `Avalonia.Win32` | `12.2.2` | MIT |
+| `Avalonia.X11` | `12.2.2` | MIT |
 | `AvaloniaEdit.TextMate` | `12.0.0` | MIT |
 | `Azure.Core` | `1.38.0` | MIT |
 | `Azure.Identity` | `1.11.4` | MIT |
 | `BouncyCastle.Cryptography` | `2.7.0` | MIT |
 | `ClickHouse.Client` | `7.14.0` | MIT |
-| `Dock.Avalonia` | `12.1.5` | MIT |
-| `Dock.Avalonia.Themes.Fluent` | `12.1.5` | MIT |
-| `Dock.Controls.DeferredContentControl` | `12.1.5` | MIT |
-| `Dock.Controls.ProportionalStackPanel` | `12.1.5` | MIT |
-| `Dock.Controls.Recycling` | `12.1.5` | MIT |
-| `Dock.Controls.Recycling.Model` | `12.1.5` | MIT |
-| `Dock.MarkupExtension` | `12.1.5` | MIT |
-| `Dock.Model` | `12.1.5` | MIT |
-| `Dock.Model.Inpc` | `12.1.5` | MIT |
-| `Dock.Settings` | `12.1.5` | MIT |
+| `Dock.Avalonia` | `12.2.0` | MIT |
+| `Dock.Avalonia.Themes.Fluent` | `12.2.0` | MIT |
+| `Dock.Controls.DeferredContentControl` | `12.2.0` | MIT |
+| `Dock.Controls.ProportionalStackPanel` | `12.2.0` | MIT |
+| `Dock.Controls.Recycling` | `12.2.0` | MIT |
+| `Dock.Controls.Recycling.Model` | `12.2.0` | MIT |
+| `Dock.MarkupExtension` | `12.2.0` | MIT |
+| `Dock.Model` | `12.2.0` | MIT |
+| `Dock.Model.Inpc` | `12.2.0` | MIT |
+| `Dock.Settings` | `12.2.0` | MIT |
 | `DuckDB.NET.Bindings.Full` | `2.0.1` | MIT |
 | `DuckDB.NET.Data.Full` | `2.0.1` | MIT |
 | `ExCSS` | `4.3.1` | MIT |
@@ -231,7 +231,7 @@ its own .NET runtime and dependency notices beside its verified Linux payload.
 | `Magick.NET.Core` | `15.1.2` | Apache-2.0 |
 | `Markdig` | `1.6.0` | BSD-2-Clause |
 | `Mermaider` | `0.12.1` | MIT |
-| `MicroCom.Runtime` | `0.11.6` | MIT |
+| `MicroCom.Runtime` | `0.11.7` | MIT |
 | `Microsoft.Bcl.AsyncInterfaces` | `1.1.1` | MIT |
 | `Microsoft.Bcl.Cryptography` | `9.0.4` | MIT |
 | `Microsoft.Data.SqlClient` | `6.0.2` | MIT |
