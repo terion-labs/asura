@@ -28,34 +28,17 @@
       },
       "Porta.Pty": {
         "type": "Direct",
-        "requested": "[1.0.7, )",
-        "resolved": "1.0.7",
-        "contentHash": "ARvF8LQTu9qPK7O+i9Mb0bZPuYTt7tdBhhFdCq3FmghIEasJYN3hHToKX6uWaSI6SEOpe2kmhinV74RzdN6gJg==",
+        "requested": "[2.2.5, )",
+        "resolved": "2.2.5",
+        "contentHash": "BswXkFV/OI3p0NTSE2FuoBALmRCPZShTkfc1FVmNSuKo5CY9HKDVaGgIE23KIh2RozkG9zPLhcHjAAz+gIeCJg==",
         "dependencies": {
-          "Vanara.PInvoke.Kernel32": "4.2.1"
+          "Microsoft.Windows.Console.ConPTY": "1.24.260710001"
         }
       },
-      "Vanara.Core": {
+      "Microsoft.Windows.Console.ConPTY": {
         "type": "Transitive",
-        "resolved": "4.2.1",
-        "contentHash": "S6Hk/up/27HfKK2PaXx0oWE8szV0dktT0u2n5xL7iNFbS/zC7K7ZA7i1h6I8LpHwQNbvPddWewb/mSEmZl00/Q=="
-      },
-      "Vanara.PInvoke.Kernel32": {
-        "type": "Transitive",
-        "resolved": "4.2.1",
-        "contentHash": "RDHekPrUI+u8+3Iy6/X7wV+TDTSf+OwWLhmWhQBUgk2QfK6a0jjWzJvxowC6NQXCHk18s7z3cFaoQXlnbMymqg==",
-        "dependencies": {
-          "Vanara.Core": "4.2.1",
-          "Vanara.PInvoke.Shared": "4.2.1"
-        }
-      },
-      "Vanara.PInvoke.Shared": {
-        "type": "Transitive",
-        "resolved": "4.2.1",
-        "contentHash": "EVLvS02V6mL3xWo4cMv0OCo5H3uVR0eWxb0TtfcoI/SVaCKYWi1F000nax+uuEBJGmS90cfpYDvsgPn408b2ag==",
-        "dependencies": {
-          "Vanara.Core": "4.2.1"
-        }
+        "resolved": "1.24.260710001",
+        "contentHash": "JR1xAkZbNnAALBjzFpqSwEx7YZfD1LI228jF9j9cgKknBPCiFy9mpphlgH+TpTN8vajTUpcgg9Miy5Y8eUAH9g=="
       },
       "asura.application": {
         "type": "Project",
