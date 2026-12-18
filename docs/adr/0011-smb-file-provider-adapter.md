@@ -11,7 +11,7 @@ ADR 0008 requires an SMB adapter behind the same bounded `IFileProvider` contrac
 
 ### Library and platform policy
 
-The production transport uses `SMBLibrary` `1.5.7.1`, published 2026-07-13, through its .NET Standard 2.0 asset. The project is active, cross-platform, and implements SMB 1.0, 2.0, 2.1, and 3.0 clients and servers. Asura instantiates only `SMB2Client`, enables its SMB 3.1.1 negotiation path, and uses direct TCP hosting on port 445. It never offers SMB 1.0/CIFS and does not use NetBIOS port 139. The package remains a separate, unmodified managed assembly behind `SmbLibrarySessionFactory`; no SMBLibrary type appears in a public provider constructor or result.
+The production transport uses `SMBLibrary` `1.5.8.1`, published 2026-09-20, through its .NET Standard 2.0 asset. The project is active, cross-platform, and implements SMB 1.0, 2.0, 2.1, and 3.0 clients and servers. Asura instantiates only `SMB2Client`, enables its SMB 3.1.1 negotiation path, and uses direct TCP hosting on port 445. It never offers SMB 1.0/CIFS and does not use NetBIOS port 139. The package remains a separate, unmodified managed assembly behind `SmbLibrarySessionFactory`; no SMBLibrary type appears in a public provider constructor or result.
 
 As of ADR 0056, workspace-routed SMB runs in the owned connection backend and
 uses the guest default gateway. The old per-session loopback relay and private
@@ -55,7 +55,7 @@ The SMB provider runs the shared deterministic file-provider conformance suite o
 
 ## Primary sources
 
-- SMBLibrary package `1.5.7.1`, framework assets, publication date, repository, and `LGPL-3.0-or-later` license: <https://www.nuget.org/packages/SMBLibrary/1.5.7.1>
+- SMBLibrary package `1.5.8.1`, framework assets, publication date, repository, and `LGPL-3.0-or-later` license: <https://www.nuget.org/packages/SMBLibrary/1.5.8.1>
 - SMBLibrary source, supported protocols/transports, cross-platform package, commercial-license note, and current activity: <https://github.com/TalAloni/SMBLibrary>
 - SMBLibrary client examples for SMB2 tree connect, listing, chunked reads/writes, delete, and cross-platform Kerberos extension: <https://github.com/TalAloni/SMBLibrary/blob/master/ClientExamples.md>
 - Microsoft SMB 2/3 protocol specification: <https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-smb2/5606ad47-5ee0-437a-bb4d-3c7fbe91892a>

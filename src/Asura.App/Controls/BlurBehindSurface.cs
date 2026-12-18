@@ -349,6 +349,7 @@ public sealed class BlurBehindSurface : Control
             canvas.DrawImage(
                 blurredImage,
                 SKRect.Create((float)_bounds.Width, (float)_bounds.Height),
+                new SKSamplingOptions(SKFilterMode.Nearest),
                 paint);
             canvas.Restore();
         }
