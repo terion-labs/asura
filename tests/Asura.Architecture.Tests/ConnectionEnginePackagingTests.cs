@@ -188,7 +188,7 @@ public sealed class ConnectionEnginePackagingTests
     {
         var script = Read("scripts", "build-macos-connection-engines.sh");
 
-        Assert.Contains("expected_go_version=\"go1.26.3\"", script, StringComparison.Ordinal);
+        Assert.Contains("expected_go_version=\"go1.26.12\"", script, StringComparison.Ordinal);
         Assert.DoesNotContain("wireproxy", script, StringComparison.Ordinal);
         Assert.DoesNotContain("ocproxy", script, StringComparison.Ordinal);
         Assert.Contains("tailscale_version=\"v1.98.2\"", script, StringComparison.Ordinal);
@@ -328,7 +328,7 @@ public sealed class ConnectionEnginePackagingTests
         var setup = job.IndexOf("uses: actions/setup-go@", StringComparison.Ordinal);
         var invocation = job.IndexOf(command, StringComparison.Ordinal);
         Assert.True(setup >= 0 && invocation > setup);
-        Assert.Contains("go-version: '1.26.3'", job[setup..invocation], StringComparison.Ordinal);
+        Assert.Contains("go-version: '1.26.12'", job[setup..invocation], StringComparison.Ordinal);
     }
 
     [Fact]

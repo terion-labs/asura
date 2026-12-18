@@ -7,6 +7,7 @@ using Avalonia.Controls.Templates;
 using Avalonia.Headless;
 using Avalonia.Layout;
 using Avalonia.Media;
+using Avalonia.Media.Imaging;
 using Avalonia.Threading;
 using ImageMagick;
 using ImageMagick.Drawing;
@@ -258,7 +259,7 @@ internal static class WebsiteScreenshotExport
             ?? throw new InvalidOperationException(
                 $"The headless compositor rendered no frame for {target.GetType().Name}.");
         var bytes = new MemoryStream();
-        frame.Save(bytes);
+        frame.Save(bytes, PngBitmapEncoderOptions.Default);
         bytes.Position = 0;
         return bytes;
     }
@@ -292,11 +293,11 @@ internal static class WebsiteScreenshotExport
         behind.Crop(new MagickGeometry(x, y, window.Width, window.Height));
         behind.ResetPage();
         behind.Blur(0, BackdropBlurSigma);
-        behind.Alpha(AlphaOption.Set);
+        behind.Alpha(AlphaAction.Set);
         behind.Composite(silhouette, CompositeOperator.DstIn);
         frame.Composite(behind, x, y, CompositeOperator.Over);
 
-        window.Alpha(AlphaOption.Set);
+        window.Alpha(AlphaAction.Set);
         window.Composite(silhouette, CompositeOperator.DstIn);
         frame.Composite(window, x, y, CompositeOperator.Over);
     }
@@ -326,7 +327,7 @@ internal static class WebsiteScreenshotExport
         }
 
         using var mask = CreateWindowMask();
-        image.Alpha(AlphaOption.Set);
+        image.Alpha(AlphaAction.Set);
         image.Composite(mask, CompositeOperator.DstIn);
     }
 

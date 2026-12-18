@@ -150,7 +150,7 @@ public sealed class MagickImagePreviewDecoder : IImagePreviewDecoder
 
         // Layered formats present as one flattened page, which is what a
         // preview of a document image means.
-        image.Alpha(AlphaOption.Set);
+        image.Alpha(AlphaAction.Set);
         image.Format = MagickFormat.Png;
         cancellationToken.ThrowIfCancellationRequested();
         return new DecodedImage(image.ToByteArray(), width, height, format);

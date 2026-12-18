@@ -1,5 +1,4 @@
 using Tmds.DBus.Protocol;
-using Tmds.DBus.SourceGenerator;
 
 namespace Asura.Desktop;
 
@@ -23,27 +22,31 @@ internal sealed class LinuxPortalSettingsClient : ILinuxPortalSettingsClient
     private const string ServiceName = "org.freedesktop.portal.Desktop";
     private const string ObjectPath = "/org/freedesktop/portal/desktop";
 
-#pragma warning disable CS0618 // Tmds source generator 0.0.22 still emits the legacy Connection API.
-    private readonly OrgFreedesktopPortalSettingsProxy _proxy = new(
-        Connection.Session,
+    private readonly Portals.Settings _proxy = new(
+        DBusConnection.Session,
         ServiceName,
         ObjectPath);
-#pragma warning restore CS0618
 
     public async Task<IDisposable> WatchSettingChangedAsync(
         Action<Exception?, LinuxPortalSettingChanged> handler)
     {
         ArgumentNullException.ThrowIfNull(handler);
-        return await _proxy.WatchSettingChangedAsync((exception, setting) =>
-            handler(
-                exception,
-                new LinuxPortalSettingChanged(
-                    setting.Namespace,
-                    setting.Key,
-                    setting.Value)));
+        return await _proxy.WatchSettingChangedAsync(
+            notification =>
+            {
+                if (notification.IsCompletion)
+                {
+                    handler(notification.Exception, default);
+                    return;
+                }
+
+                var setting = notification.Value;
+                handler(null, new LinuxPortalSettingChanged(setting.Namespace, setting.Key, setting.Value));
+            },
+            ObserverFlags.EmitOnConnectionClosed | ObserverFlags.EmitOnConnectionFailed | ObserverFlags.EmitOnReaderFailed);
     }
 
-    public Task<uint> GetVersionAsync() => _proxy.GetVersionPropertyAsync();
+    public Task<uint> GetVersionAsync() => _proxy.GetVersionAsync();
 
     public async Task<VariantValue> ReadAsync(
         string settingNamespace,
@@ -65,6 +68,6 @@ internal sealed class LinuxPortalSettingsClient : ILinuxPortalSettingsClient
 
     public void Dispose()
     {
-        // Connection.Session is shared. The source owns only the match subscription.
+        // DBusConnection.Session is shared. The source owns only the match subscription.
     }
 }

@@ -9,6 +9,21 @@ updates:
       timezone: Europe/Kyiv
     open-pull-requests-limit: 10
     rebase-strategy: auto
+    groups:
+      # Keep framework, control and Linux portal API changes together.
+      desktop-ui:
+        patterns:
+          - "Avalonia*"
+          - "Dock.*"
+          - "FluentIcons.Avalonia"
+          - "Svg.Controls.Skia.Avalonia"
+          - "Tmds.DBus.*"
+      mcp:
+        patterns:
+          - "ModelContextProtocol.*"
+      managed-maintenance:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
 
   - package-ecosystem: nuget
     directory: /vendor/exclr8cef
@@ -19,6 +34,10 @@ updates:
       timezone: Europe/Kyiv
     open-pull-requests-limit: 5
     rebase-strategy: auto
+    groups:
+      # Every binding change requires a new source snapshot and patch manifest.
+      cef-binding:
+        patterns: ["*"]
 
   - package-ecosystem: github-actions
     directory: /
@@ -29,3 +48,28 @@ updates:
       timezone: Europe/Kyiv
     open-pull-requests-limit: 10
     rebase-strategy: auto
+    groups:
+      workflows:
+        patterns: ["*"]
+
+  - package-ecosystem: npm
+    directory: /website
+    schedule:
+      interval: weekly
+      day: monday
+      time: "04:45"
+      timezone: Europe/Kyiv
+    groups:
+      website:
+        patterns: ["*"]
+
+  - package-ecosystem: gomod
+    directory: /native/workspace-network-gateway
+    schedule:
+      interval: weekly
+      day: monday
+      time: "05:00"
+      timezone: Europe/Kyiv
+    groups:
+      gateway:
+        patterns: ["*"]

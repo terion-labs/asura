@@ -106,7 +106,7 @@ public sealed class RedisWorkspaceSessionTests
     {
         var session = new RecordingSession
         {
-            MutationFailure = transportFailure ? new IOException("private transport detail") : new RedisServerException("private server detail"),
+            MutationFailure = transportFailure ? new IOException("private transport detail") : new RedisServerException(RedisErrorKind.Unknown, CommandFlags.None, "private server detail"),
         };
         using var input = new MemoryStream();
         using var output = new MemoryStream();

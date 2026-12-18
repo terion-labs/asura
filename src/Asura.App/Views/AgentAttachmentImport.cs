@@ -161,7 +161,7 @@ internal static class AgentAttachmentImport
         }
 
         using var output = new PastedImageBuffer();
-        bitmap.Save(output);
+        bitmap.Save(output, PngBitmapEncoderOptions.Default);
         if (output.ExceededLimit)
         {
             throw Refusal(AgentText.PastedImageTooBig);

@@ -54,6 +54,7 @@ public sealed class PanelCollapseHeadlessTests
                 Assert.True(Bounds(canvas, first).Width > before[first.Id].Width * 1.8);
                 Assert.True(Bounds(canvas, lower).Width > before[lower.Id].Width * 1.8);
                 Assert.Single(tab.CollapsedPanels);
+                Assert.Equal(serialized, tab.SerializeDockLayout());
 
                 Assert.True(tab.TogglePanelExpansion(first.Id));
                 window.UpdateLayout();

@@ -1,6 +1,7 @@
 using Asura.Application;
 using Asura.Application.Previews;
 using Asura.Git;
+using Avalonia.Media.Imaging;
 using SkiaSharp;
 
 namespace Asura.App.ViewModels;
@@ -80,7 +81,7 @@ public sealed partial class GitRuntimePanelViewModel
                 return version with { IsPreviewUnavailable = true };
             }
             using var png = new MemoryStream();
-            bitmap.Save(png);
+            bitmap.Save(png, PngBitmapEncoderOptions.Default);
             var dimensions = OrdinaryImagePreviewDecoder.DisplayedSize(codec.Info.Width, codec.Info.Height, codec.EncodedOrigin);
             return version with
             {

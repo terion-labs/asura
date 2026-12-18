@@ -6,8 +6,8 @@ set -euo pipefail
 script_dir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)"
 repository_dir="$(cd -- "${script_dir}/.." && pwd -P)"
 component="${repository_dir}/native/avalonia-native"
-revision="fee9c561ce036e8a3e8cee2397c75ca599b4790d"
-archive_sha="604dff46924f4811ea11f60c07b2bae947c4c68c10fac80f7dde81f1be894155"
+revision="cf8e564674700348947e93ab19105f27afe859a9"
+archive_sha="7df88dd44b1abdcb825e1b044ed28ca021f0379ad468dda07b6cba7b259ebdfc"
 
 if [[ $# -gt 1 || "$(uname -s)" != Darwin ]]; then
     echo "Usage (macOS): $0 [copied-libAvaloniaNative.dylib]" >&2
@@ -31,7 +31,7 @@ root = Path(sys.argv[1])
 packages = ET.parse(root / 'Directory.Packages.props')
 for name in ('Avalonia', 'Avalonia.Desktop'):
     package = packages.find(f'.//PackageVersion[@Include="{name}"]')
-    if package is None or package.get('Version') != '12.0.5':
+    if package is None or package.get('Version') != '12.1.6':
         raise SystemExit('Review the native Avalonia patch when upgrading its managed ABI.')
 digest = hashlib.sha256('\n'.join(sys.argv[2:]).encode())
 paths = sorted((root / 'native/avalonia-native').rglob('*')) + [
@@ -119,7 +119,7 @@ root = Path(sys.argv[1])
 files = {name: hashlib.sha256((root / name).read_bytes()).hexdigest() for name in (
     'libAvaloniaNative.dylib', 'lifetime-test', 'metal-resize-test', 'AVALONIA-NATIVE-LICENSE.txt')}
 (root / 'avalonia-native-build-receipt.json').write_text(json.dumps({
-    'version': '12.0.5', 'sourceRevision': sys.argv[3], 'sourceArchiveSha256': sys.argv[4],
+    'version': '12.1.6', 'sourceRevision': sys.argv[3], 'sourceArchiveSha256': sys.argv[4],
     'buildInputsSha256': sys.argv[2], 'files': files,
 }, indent=2) + '\n')
 PY

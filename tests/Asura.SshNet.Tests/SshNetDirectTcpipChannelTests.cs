@@ -13,7 +13,9 @@ public sealed class SshNetDirectTcpipChannelTests
 {
     [Theory]
     [InlineData(2026, 0, 0, 0)]
-    [InlineData(2026, 0, 1, 1)]
+    [InlineData(2026, 0, 0, 1)]
+    [InlineData(2026, 0, 1, 0)]
+    [InlineData(2026, 0, 2, 1)]
     [InlineData(2027, 0, 0, 1)]
     public void Different_assembly_version_is_rejected_before_channel_access(int major, int minor, int build, int revision) =>
         Assert.Throws<NotSupportedException>(() => SshNetDirectTcpipChannel.ValidateVersion(new Version(major, minor, build, revision)));

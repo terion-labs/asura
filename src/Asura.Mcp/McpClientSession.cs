@@ -434,7 +434,8 @@ internal sealed class McpClientSession : IAsyncDisposable
     {
         var info = client.ServerInfo;
         var instructions = client.ServerInstructions;
-        if (!McpText.IsBounded(info.Name, 128)
+        if (info is null
+            || !McpText.IsBounded(info.Name, 128)
             || !McpText.IsBounded(info.Version, 128)
             || string.IsNullOrWhiteSpace(info.Name)
             || string.IsNullOrWhiteSpace(info.Version)
