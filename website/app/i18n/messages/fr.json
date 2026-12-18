@@ -333,7 +333,7 @@
       },
       {
         "title": "Demander avant toute modification d’état",
-        "body": "Commandes, modifications de fichiers, écritures SQL, changements Kubernetes ainsi que chaque clic ou frappe dans une autre application de bureau attendent votre approbation. Kubernetes et le contrôle du bureau démarrent désactivés. Appuyez sur n’importe quelle touche dans un terminal pour reprendre immédiatement la main."
+        "body": "En mode Demander, les commandes, modifications de fichiers, écritures SQL et changements Kubernetes attendent votre approbation ; les clics et frappes dans d’autres applications de bureau exigent toujours une approbation, même en mode Auto. Kubernetes et le contrôle du bureau démarrent désactivés. Appuyez sur n’importe quelle touche dans un terminal pour reprendre immédiatement la main."
       },
       {
         "title": "Apportez votre propre IA — avec routage de modèles Auto",
@@ -587,7 +587,7 @@
       },
       {
         "title": "Approbations typées avec cible exacte",
-        "body": "En mode Demander, chaque action modifiant l’état affiche la ressource exacte, la commande ou l’aperçu du diff. Approuvez une fois ou refusez en un clic. Les clics, frappes clavier, lancements et fermetures dans d’autres applications de bureau exigent toujours une approbation explicite."
+        "body": "En mode Demander, chaque action modifiant l’état affiche la ressource exacte, la commande ou l’aperçu du diff. Approuvez une fois ou refusez en un clic. Les clics, frappes clavier, lancements et fermetures dans d’autres applications de bureau exigent toujours une approbation explicite, même en mode Auto."
       },
       {
         "title": "Reprise clavier instantanée",
@@ -1081,7 +1081,7 @@
           "scenario": "Demandez à l’agent d’inspecter un déploiement en échec ou d’effectuer une étape dans une autre application native de votre bureau. Il recueille d’abord le contexte en lecture seule, puis s’arrête sur une carte d’approbation typée affichant la cible exacte avant de modifier quoi que ce soit.",
           "points": [
             "Quatre niveaux de capacité par espace de travail : Désactivé, Demander (par défaut pour les changements), Auto (routine et lecture seule) et Accès complet limité dans le temps.",
-            "L’automatisation du bureau utilise des références d’éléments d’accessibilité (jamais de coordonnées à l’aveugle), bloque les propres fenêtres d’Asura, refuse les champs de mot de passe et exige une approbation explicite pour chaque clic, frappe, lancement ou fermeture.",
+            "L’automatisation du bureau utilise des références d’éléments d’accessibilité (jamais de coordonnées à l’aveugle), bloque les propres fenêtres d’Asura, refuse les champs de mot de passe et exige une approbation explicite pour les clics, frappes, lancements et fermetures en mode Demander comme en mode Auto.",
             "Les secrets bruts collés dans le chat restent masqués par défaut avant qu’un message ne quitte votre ordinateur."
           ],
           "alt": "Approbation de déploiement Kubernetes affichant le cluster cible et une proposition de passage de deux à trois réplicas"

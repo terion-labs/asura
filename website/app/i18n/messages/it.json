@@ -333,7 +333,7 @@
       },
       {
         "title": "Chiedi prima di modificare lo stato",
-        "body": "Comandi, modifiche ai file, scritture SQL, interventi su Kubernetes e ogni clic o digitazione in un’altra app desktop attendono la tua approvazione. Kubernetes e il controllo desktop partono disattivati. Premi qualsiasi tasto in un terminale per riprendere subito l’input."
+        "body": "In modalità Chiedi, comandi, modifiche ai file, scritture SQL e interventi su Kubernetes attendono la tua approvazione; clic e digitazioni in altre app desktop richiedono comunque approvazione anche in modalità Automatico. Kubernetes e il controllo desktop partono disattivati. Premi qualsiasi tasto in un terminale per riprendere subito l’input."
       },
       {
         "title": "Porta la tua IA — con instradamento Automatico dei modelli",
@@ -587,7 +587,7 @@
       },
       {
         "title": "Approvazioni tipizzate con obiettivi esatti",
-        "body": "In modalità Chiedi, ogni azione che modifica lo stato mostra la risorsa esatta, il comando o l’anteprima del diff. Approva una volta o nega con un clic. Clic, digitazioni, avvii e chiusure di app in altre applicazioni desktop richiedono sempre un’approvazione esplicita."
+        "body": "In modalità Chiedi, ogni azione che modifica lo stato mostra la risorsa esatta, il comando o l’anteprima del diff. Approva una volta o nega con un clic. Clic, digitazioni, avvii e chiusure di app in altre applicazioni desktop richiedono comunque un’approvazione esplicita anche in modalità Automatico."
       },
       {
         "title": "Ripresa immediata da tastiera",
@@ -1081,7 +1081,7 @@
           "scenario": "Chiedi all’agente di ispezionare un rollout fallito o completare un passaggio in un’altra app nativa sul tuo desktop. Raccoglie prima il contesto in sola lettura, poi si ferma su una scheda di approvazione tipizzata che mostra l’obiettivo esatto prima di cambiare alcunché.",
           "points": [
             "Quattro livelli di capacità per area di lavoro: Disattivato, Chiedi (predefinito per modifiche), Automatico (routine e sola lettura) e Accesso completo a tempo limitato.",
-            "L’automazione desktop usa riferimenti a elementi di accessibilità (mai coordinate alla cieca), blocca le finestre di Asura, rifiuta i campi password e richiede approvazione esplicita per ogni clic, digitazione, avvio o chiusura.",
+            "L’automazione desktop usa riferimenti a elementi di accessibilità (mai coordinate alla cieca), blocca le finestre di Asura, rifiuta i campi password e richiede approvazione esplicita per clic, digitazioni, avvii e chiusure sia in modalità Chiedi sia in modalità Automatico.",
             "I segreti grezzi incollati in chat restano oscurati di default prima che i messaggi lascino il tuo computer."
           ],
           "alt": "Approvazione di deployment Kubernetes con cluster di destinazione e proposta di modifica da due a tre repliche"

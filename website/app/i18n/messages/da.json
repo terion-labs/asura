@@ -333,7 +333,7 @@
       },
       {
         "title": "Spørger før noget ændres",
-        "body": "Kommandoer, filredigeringer, SQL-skrivninger, Kubernetes-ændringer og hvert eneste klik eller tastetryk i en anden desktop-app venter på din godkendelse. Kubernetes og desktop-styring starter slået fra. Tryk på en vilkårlig tast i en terminal for straks at tage tastaturkontrollen tilbage."
+        "body": "I tilstanden Spørg venter kommandoer, filredigeringer, SQL-skrivninger og Kubernetes-ændringer på din godkendelse; klik og tastetryk i andre desktop-apps kræver stadig godkendelse, selv i tilstanden Auto. Kubernetes og desktop-styring starter slået fra. Tryk på en vilkårlig tast i en terminal for straks at tage tastaturkontrollen tilbage."
       },
       {
         "title": "Medbring din egen AI — med Auto-modelrouting",
@@ -587,7 +587,7 @@
       },
       {
         "title": "Typede godkendelser med præcise mål",
-        "body": "I tilstanden Spørg viser enhver tilstandsændrende handling den nøjagtige ressource, kommando eller forhåndsvisnings-diff. Godkend én gang eller afvis med ét klik. Klik, tastetryk, app-starter og lukninger i andre desktop-apps kræver altid eksplicit godkendelse."
+        "body": "I tilstanden Spørg viser enhver tilstandsændrende handling den nøjagtige ressource, kommando eller forhåndsvisnings-diff. Godkend én gang eller afvis med ét klik. Klik, tastetryk, app-starter og lukninger i andre desktop-apps kræver stadig eksplicit godkendelse, selv i tilstanden Auto."
       },
       {
         "title": "Øjeblikkelig tastaturovertagelse",
@@ -1081,7 +1081,7 @@
           "scenario": "Bed agenten om at undersøge en fejlslagen udrulning eller gennemføre et trin i en anden nativ app på dit skrivebord. Den indsamler først skrivebeskyttet kontekst og sætter derefter på pause med et typet godkendelseskort, der viser det nøjagtige mål, før noget ændres.",
           "points": [
             "Fire funktionsniveauer pr. arbejdsområde: Fra, Spørg (standard for ændringer), Auto (rutine og skrivebeskyttet) og tidsbegrænset Fuld adgang.",
-            "Desktop-automatisering bruger tilgængelighedsreferencer (aldrig blinde koordinater), blokerer Asuras egne vinduer, afviser adgangskodefelter og kræver eksplicit godkendelse for hvert klik, tastetryk, app-start eller lukning.",
+            "Desktop-automatisering bruger tilgængelighedsreferencer (aldrig blinde koordinater), blokerer Asuras egne vinduer, afviser adgangskodefelter og kræver eksplicit godkendelse for klik, tastetryk, app-starter og lukninger i både tilstanden Spørg og Auto.",
             "Rå hemmeligheder, der indsættes i chatten, forbliver sløret som standard, før beskeder forlader din computer."
           ],
           "alt": "Godkendelse af Kubernetes-deployment med målklyngen og en foreslået ændring fra to replikaer til tre"

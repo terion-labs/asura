@@ -333,7 +333,7 @@
       },
       {
         "title": "Întreabă înainte de a schimba starea",
-        "body": "Comenzile, editările de fișiere, scrierile SQL, modificările Kubernetes și fiecare clic sau apăsare de tastă în altă aplicație desktop așteaptă aprobarea ta. Kubernetes și controlul desktop pornesc pe Oprit. Apasă orice tastă într-un terminal pentru a prelua controlul imediat."
+        "body": "În modul Întreabă, comenzile, editările de fișiere, scrierile SQL și modificările Kubernetes așteaptă aprobarea ta; clicurile și apăsările de taste în alte aplicații desktop necesită în continuare aprobare chiar și în modul Automat. Kubernetes și controlul desktop pornesc pe Oprit. Apasă orice tastă într-un terminal pentru a prelua controlul imediat."
       },
       {
         "title": "Folosește propriul tău AI — cu rutare de modele Automat",
@@ -587,7 +587,7 @@
       },
       {
         "title": "Aprobări tipizate cu ținte exacte",
-        "body": "În modul Întreabă, fiecare acțiune care modifică starea afișează resursa exactă, comanda sau previzualizarea diff-ului. Aprobă o dată sau refuză cu un singur clic. Clicurile, apăsările de taste, lansările și închiderile altor aplicații desktop necesită întotdeauna aprobare explicită."
+        "body": "În modul Întreabă, fiecare acțiune care modifică starea afișează resursa exactă, comanda sau previzualizarea diff-ului. Aprobă o dată sau refuză cu un singur clic. Clicurile, apăsările de taste, lansările și închiderile altor aplicații desktop necesită în continuare aprobare explicită chiar și în modul Automat."
       },
       {
         "title": "Preluare instantanee din tastatură",
@@ -1081,7 +1081,7 @@
           "scenario": "Cere agentului să inspecteze un rollout eșuat sau să finalizeze un pas în altă aplicație nativă de pe desktop. Strânge mai întâi context doar pentru citire, apoi se oprește pe un card tipizat de aprobare care arată ținta exactă înainte de a modifica ceva.",
           "points": [
             "Patru niveluri de capacități per spațiu de lucru: Oprit, Întreabă (implicit pentru modificări), Automat (rutină și doar citire) și Acces complet limitat în timp.",
-            "Automatizarea desktop folosește referințe ale elementelor de accesibilitate (niciodată coordonate oarbe), blochează ferestrele proprii ale Asura, refuză câmpurile de parolă și necesită aprobare explicită pentru fiecare clic, tastă, lansare sau închidere.",
+            "Automatizarea desktop folosește referințe ale elementelor de accesibilitate (niciodată coordonate oarbe), blochează ferestrele proprii ale Asura, refuză câmpurile de parolă și necesită aprobare explicită pentru clicuri, apăsări de taste, lansări și închideri atât în modul Întreabă, cât și în modul Automat.",
             "Secretele brute lipite în chat rămân ascunse implicit înainte ca mesajele să părăsească mașina ta."
           ],
           "alt": "Aprobare de deployment Kubernetes arătând clusterul țintă și o modificare propusă de la două la trei replici"

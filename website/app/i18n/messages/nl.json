@@ -333,7 +333,7 @@
       },
       {
         "title": "Vragen voordat iets verandert",
-        "body": "Opdrachten, bestandsbewerkingen, SQL-schrijfacties, Kubernetes-wijzigingen en elke klik of toetsaanslag in een andere desktopapp wachten op jouw goedkeuring. Kubernetes en desktopbediening staan standaard uit. Druk op een willekeurige toets in een terminal om de invoer direct terug te nemen."
+        "body": "In de modus Vragen wachten opdrachten, bestandsbewerkingen, SQL-schrijfacties en Kubernetes-wijzigingen op jouw goedkeuring; klikken en toetsaanslagen in andere desktopapps vereisen zelfs in de modus Automatisch nog steeds goedkeuring. Kubernetes en desktopbediening staan standaard uit. Druk op een willekeurige toets in een terminal om de invoer direct terug te nemen."
       },
       {
         "title": "Gebruik je eigen AI — met automatische modelroutering",
@@ -587,7 +587,7 @@
       },
       {
         "title": "Getypte goedkeuringen met exacte doelen",
-        "body": "In de modus Vragen toont elke actie die iets wijzigt de exacte resource, opdracht of voorbeeld-diff. Keur eenmalig goed of weiger met één klik. Klikken, toetsaanslagen en het starten of sluiten van apps in andere desktopapps vereisen altijd expliciete goedkeuring."
+        "body": "In de modus Vragen toont elke actie die iets wijzigt de exacte resource, opdracht of voorbeeld-diff. Keur eenmalig goed of weiger met één klik. Klikken, toetsaanslagen en het starten of sluiten van apps in andere desktopapps vereisen zelfs in de modus Automatisch nog steeds expliciete goedkeuring."
       },
       {
         "title": "Directe overname via het toetsenbord",
@@ -1081,7 +1081,7 @@
           "scenario": "Vraag de agent een mislukte uitrol te inspecteren of een stap af te ronden in een andere native app op je desktop. Hij verzamelt eerst alleen-lezen context en pauzeert daarna op een getypte goedkeuringskaart met het exacte doel voordat er iets wordt gewijzigd.",
           "points": [
             "Vier functieniveaus per werkruimte: Uit, Vragen (standaard voor wijzigingen), Automatisch (routine en alleen-lezen) en tijdsgebonden Volledige toegang.",
-            "Desktopautomatisering gebruikt verwijzingen naar toegankelijkheidselementen (nooit blinde coördinaten), blokkeert Asura's eigen vensters, weigert wachtwoordvelden en vereist expliciete goedkeuring voor elke klik, toetsaanslag, start of sluiting.",
+            "Desktopautomatisering gebruikt verwijzingen naar toegankelijkheidselementen (nooit blinde coördinaten), blokkeert Asura's eigen vensters, weigert wachtwoordvelden en vereist in zowel de modus Vragen als de modus Automatisch expliciete goedkeuring voor klikken, toetsaanslagen en het starten en sluiten van apps.",
             "Ruwe geheimen die in de chat worden geplakt blijven standaard afgeschermd voordat berichten je computer verlaten."
           ],
           "alt": "Goedkeuring voor een Kubernetes-deployment met het doelcluster en een voorgestelde wijziging van twee naar drie replica's"

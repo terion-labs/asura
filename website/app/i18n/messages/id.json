@@ -333,7 +333,7 @@
       },
       {
         "title": "Selalu bertanya sebelum mengubah status",
-        "body": "Perintah, pengeditan file, penulisan SQL, perubahan Kubernetes, serta setiap klik atau penekanan tombol di aplikasi desktop lain menunggu persetujuan Anda. Kubernetes dan kendali desktop dimulai dalam keadaan nonaktif. Tekan tombol apa pun di terminal untuk langsung mengambil kembali kendali input."
+        "body": "Di mode Tanya, perintah, pengeditan file, penulisan SQL, dan perubahan Kubernetes menunggu persetujuan Anda; klik dan penekanan tombol di aplikasi desktop lain tetap memerlukan persetujuan bahkan di mode Otomatis. Kubernetes dan kendali desktop dimulai dalam keadaan nonaktif. Tekan tombol apa pun di terminal untuk langsung mengambil kembali kendali input."
       },
       {
         "title": "Bawa AI Anda sendiri — dengan perutean model Otomatis",
@@ -587,7 +587,7 @@
       },
       {
         "title": "Persetujuan bertipe dengan target tepat",
-        "body": "Di mode Tanya, setiap tindakan pengubah status menampilkan sumber daya, perintah, atau pratinjau diff yang tepat. Setujui sekali atau tolak dalam satu klik. Klik, penekanan tombol, pembukaan, dan penutupan aplikasi di aplikasi desktop lain selalu memerlukan persetujuan eksplisit."
+        "body": "Di mode Tanya, setiap tindakan pengubah status menampilkan sumber daya, perintah, atau pratinjau diff yang tepat. Setujui sekali atau tolak dalam satu klik. Klik, penekanan tombol, pembukaan, dan penutupan aplikasi di aplikasi desktop lain tetap memerlukan persetujuan eksplisit bahkan di mode Otomatis."
       },
       {
         "title": "Ambil alih papan ketik seketika",
@@ -1081,7 +1081,7 @@
           "scenario": "Minta agen memeriksa rollout yang gagal atau menyelesaikan langkah di aplikasi native lain pada desktop Anda. Agen mengumpulkan konteks baca-saja terlebih dahulu, lalu berhenti pada kartu persetujuan bertipe yang menampilkan target tepatnya sebelum mengubah apa pun.",
           "points": [
             "Empat tingkat kapabilitas per ruang kerja: Nonaktif, Tanya (default untuk perubahan), Otomatis (rutin dan baca-saja), serta Akses penuh berbatas waktu.",
-            "Otomasi desktop memakai referensi elemen aksesibilitas (tidak pernah koordinat buta), memblokir jendela Asura sendiri, menolak kolom kata sandi, dan memerlukan persetujuan eksplisit untuk setiap klik, penekanan tombol, pembukaan, atau penutupan.",
+            "Otomasi desktop memakai referensi elemen aksesibilitas (tidak pernah koordinat buta), memblokir jendela Asura sendiri, menolak kolom kata sandi, dan memerlukan persetujuan eksplisit untuk klik, penekanan tombol, pembukaan, dan penutupan baik di mode Tanya maupun Otomatis.",
             "Rahasia mentah yang ditempel ke obrolan tetap disensor secara default sebelum pesan meninggalkan komputer Anda."
           ],
           "alt": "Persetujuan deployment Kubernetes menampilkan klaster target dan usulan perubahan dari dua replika menjadi tiga"

@@ -333,7 +333,7 @@
       },
       {
         "title": "Módosítás előtt kérdez",
-        "body": "A parancsok, fájlmódosítások, SQL-írások, Kubernetes-változtatások és minden más asztali alkalmazásban végzett kattintás vagy billentyűleütés a jóváhagyásodra vár. A Kubernetes és az asztali vezérlés alapértelmezés szerint ki van kapcsolva. Bármely billentyű lenyomásával azonnal visszaveheted a terminál irányítását."
+        "body": "Kérdezés módban a parancsok, fájlmódosítások, SQL-írások és Kubernetes-változtatások a jóváhagyásodra várnak; a más asztali alkalmazásokban végzett kattintások és billentyűleütések még Automatikus módban is jóváhagyást igényelnek. A Kubernetes és az asztali vezérlés alapértelmezés szerint ki van kapcsolva. Bármely billentyű lenyomásával azonnal visszaveheted a terminál irányítását."
       },
       {
         "title": "Hozd a saját AI-dat — automatikus modellválasztással",
@@ -587,7 +587,7 @@
       },
       {
         "title": "Típusos jóváhagyások pontos célponttal",
-        "body": "Kérdezés módban minden állapotot módosító művelet megmutatja a pontos erőforrást, parancsot vagy diff-előnézetet. Egy kattintással jóváhagyhatod egyszer vagy elutasíthatod. A más asztali alkalmazásokban végzett kattintások, billentyűleütések, alkalmazásindítások és bezárások mindig kifejezett jóváhagyást igényelnek."
+        "body": "Kérdezés módban minden állapotot módosító művelet megmutatja a pontos erőforrást, parancsot vagy diff-előnézetet. Egy kattintással jóváhagyhatod egyszer vagy elutasíthatod. A más asztali alkalmazásokban végzett kattintások, billentyűleütések, alkalmazásindítások és bezárások még Automatikus módban is kifejezett jóváhagyást igényelnek."
       },
       {
         "title": "Azonnali átvétel billentyűzettel",
@@ -1081,7 +1081,7 @@
           "scenario": "Kérd meg az ügynököt, hogy vizsgáljon meg egy hibás telepítést vagy hajtson végre egy lépést egy másik natív alkalmazásban az asztalodon. Először csak olvasható kontextust gyűjt, majd megáll egy típusos jóváhagyási kártyánál a pontos célponttal, mielőtt bármit megváltoztatna.",
           "points": [
             "Négy képességszint munkaterületenként: Ki, Kérdezés (alapértelmezett módosításoknál), Automatikus (rutin és csak olvasható), valamint időkorlátos Teljes hozzáférés.",
-            "Az asztali automatizálás akadálymentességi elemhivatkozásokat használ (soha nem vak koordinátákat), blokkolja az Asura saját ablakait, visszautasítja a jelszómezőket, és minden kattintáshoz, billentyűleütéshez, indításhoz vagy bezáráshoz kifejezett jóváhagyást kér.",
+            "Az asztali automatizálás akadálymentességi elemhivatkozásokat használ (soha nem vak koordinátákat), blokkolja az Asura saját ablakait, visszautasítja a jelszómezőket, és a kattintásokhoz, billentyűleütésekhez, indításokhoz és bezárásokhoz Kérdezés és Automatikus módban is kifejezett jóváhagyást kér.",
             "A chatbe beillesztett nyers titkok alapértelmezés szerint kitakarásra kerülnek, mielőtt az üzenetek elhagynák a gépedet."
           ],
           "alt": "Kubernetes deployment jóváhagyás a célklaszterrel és a kettőről három replikára javasolt változtatással"

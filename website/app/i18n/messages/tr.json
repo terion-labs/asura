@@ -333,7 +333,7 @@
       },
       {
         "title": "Durumu değiştirmeden önce sorar",
-        "body": "Komutlar, dosya düzenlemeleri, SQL yazma işlemleri, Kubernetes değişiklikleri ve başka bir masaüstü uygulamasındaki her tıklama veya tuş vuruşu onayınızı bekler. Kubernetes ve masaüstü denetimi varsayılan olarak Kapalı başlar. Giriş kontrolünü anında geri almak için terminalde herhangi bir tuşa basın."
+        "body": "Sor modunda komutlar, dosya düzenlemeleri, SQL yazma işlemleri ve Kubernetes değişiklikleri onayınızı bekler; diğer masaüstü uygulamalarındaki tıklamalar ve tuş vuruşları Otomatik modda bile hâlâ onay gerektirir. Kubernetes ve masaüstü denetimi varsayılan olarak Kapalı başlar. Giriş kontrolünü anında geri almak için terminalde herhangi bir tuşa basın."
       },
       {
         "title": "Kendi yapay zekanızı getirin — Otomatik model yönlendirmesiyle",
@@ -587,7 +587,7 @@
       },
       {
         "title": "Tam hedefli türlendirilmiş onaylar",
-        "body": "Sor modunda durumu değiştiren her eylem tam kaynağı, komutu veya fark önizlemesini gösterir. Tek tıkla bir kez onaylayın veya reddedin. Diğer masaüstü uygulamalarındaki tıklamalar, tuş vuruşları, uygulama başlatma ve kapatma işlemleri her zaman açık onay gerektirir."
+        "body": "Sor modunda durumu değiştiren her eylem tam kaynağı, komutu veya fark önizlemesini gösterir. Tek tıkla bir kez onaylayın veya reddedin. Diğer masaüstü uygulamalarındaki tıklamalar, tuş vuruşları, uygulama başlatma ve kapatma işlemleri Otomatik modda bile hâlâ açık onay gerektirir."
       },
       {
         "title": "Anında klavye devralma",
@@ -1081,7 +1081,7 @@
           "scenario": "Ajandan başarısız bir yayını incelemesini veya masaüstünüzdeki başka bir yerel uygulamada bir adımı tamamlamasını isteyin. Önce salt okunur bağlamı toplar, ardından bir şeyi değiştirmeden önce tam hedefi gösteren türlendirilmiş bir onay kartında durur.",
           "points": [
             "Çalışma alanı başına dört yetenek düzeyi: Kapalı, Sor (değişiklikler için varsayılan), Otomatik (rutin ve salt okunur) ve süre sınırlı Tam erişim.",
-            "Masaüstü otomasyonu erişilebilirlik öğesi referanslarını kullanır (asla kör koordinatlar değil), Asura'nın kendi pencerelerini engeller, parola alanlarını reddeder ve her tıklama, tuş vuruşu, başlatma veya kapatma için açık onay gerektirir.",
+            "Masaüstü otomasyonu erişilebilirlik öğesi referanslarını kullanır (asla kör koordinatlar değil), Asura'nın kendi pencerelerini engeller, parola alanlarını reddeder ve hem Sor hem de Otomatik modlarında tıklamalar, tuş vuruşları, başlatma ve kapatma işlemleri için açık onay gerektirir.",
             "Sohbete yapıştırılan ham gizli bilgiler, mesajlar bilgisayarınızdan ayrılmadan önce varsayılan olarak sansürlenir."
           ],
           "alt": "Hedef kümeyi ve iki replikadan üç replikaya önerilen değişikliği gösteren Kubernetes dağıtım onayı"

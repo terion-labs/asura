@@ -333,7 +333,7 @@
       },
       {
         "title": "Pyta przed zmianą stanu",
-        "body": "Polecenia, edycje plików, zapisy SQL, zmiany w Kubernetes oraz każde kliknięcie i naciśnięcie klawisza w innej aplikacji desktopowej czekają na Twoje zatwierdzenie. Kubernetes i sterowanie pulpitem są domyślnie wyłączone. Naciśnij dowolny klawisz w terminalu, aby natychmiast odzyskać kontrolę."
+        "body": "W trybie Pytaj polecenia, edycje plików, zapisy SQL i zmiany w Kubernetes czekają na Twoje zatwierdzenie; kliknięcia i naciśnięcia klawiszy w innych aplikacjach desktopowych nadal wymagają zatwierdzenia nawet w trybie Automatycznie. Kubernetes i sterowanie pulpitem są domyślnie wyłączone. Naciśnij dowolny klawisz w terminalu, aby natychmiast odzyskać kontrolę."
       },
       {
         "title": "Używaj własnego AI — z routingiem modeli Auto",
@@ -587,7 +587,7 @@
       },
       {
         "title": "Typowane zatwierdzenia z dokładnymi celami",
-        "body": "W trybie Pytaj każda akcja zmieniająca stan pokazuje dokładny zasób, polecenie lub podgląd diffa. Zatwierdź raz lub odrzuć jednym kliknięciem. Kliknięcia, naciśnięcia klawiszy, uruchamianie i zamykanie innych aplikacji desktopowych zawsze wymagają jawnego zatwierdzenia."
+        "body": "W trybie Pytaj każda akcja zmieniająca stan pokazuje dokładny zasób, polecenie lub podgląd diffa. Zatwierdź raz lub odrzuć jednym kliknięciem. Kliknięcia, naciśnięcia klawiszy, uruchamianie i zamykanie innych aplikacji desktopowych nadal wymagają jawnego zatwierdzenia nawet w trybie Automatycznie."
       },
       {
         "title": "Natychmiastowe przejęcie klawiatury",
@@ -1081,7 +1081,7 @@
           "scenario": "Poproś agenta o zbadanie błędnego wdrożenia albo dokończenie kroku w innej natywnej aplikacji na pulpicie. Najpierw zbiera kontekst w trybie tylko do odczytu, a potem zatrzymuje się na typowanej karcie zatwierdzenia z dokładnym celem, zanim cokolwiek zmieni.",
           "points": [
             "Cztery poziomy uprawnień dla przestrzeni roboczej: Wyłączone, Pytaj (domyślne dla zmian), Automatycznie (rutynowe i tylko do odczytu) oraz ograniczone czasowo Pełny dostęp.",
-            "Automatyzacja pulpitu korzysta z referencji elementów dostępności (nigdy ślepych współrzędnych), blokuje własne okna Asury, odrzuca pola haseł i wymaga jawnego zatwierdzenia każdego kliknięcia, naciśnięcia klawisza, uruchomienia lub zamknięcia.",
+            "Automatyzacja pulpitu korzysta z referencji elementów dostępności (nigdy ślepych współrzędnych), blokuje własne okna Asury, odrzuca pola haseł i wymaga jawnego zatwierdzenia kliknięć, naciśnięć klawiszy, uruchomień i zamknięć zarówno w trybie Pytaj, jak i Automatycznie.",
             "Surowe sekrety wklejone na czacie są domyślnie redagowane, zanim wiadomości opuszczą Twój komputer."
           ],
           "alt": "Zatwierdzenie deploymentu Kubernetes pokazujące docelowy klaster i proponowaną zmianę z dwóch replik na trzy"

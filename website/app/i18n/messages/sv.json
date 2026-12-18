@@ -333,7 +333,7 @@
       },
       {
         "title": "Frågar innan något ändras",
-        "body": "Kommandon, filredigeringar, SQL-skrivningar, Kubernetes-ändringar och varje klick eller tangenttryckning i en annan skrivbordsapp väntar på ditt godkännande. Kubernetes och skrivbordsstyrning är avstängda från start. Tryck på valfri tangent i en terminal för att omedelbart ta tillbaka kontrollen."
+        "body": "I läget Fråga väntar kommandon, filredigeringar, SQL-skrivningar och Kubernetes-ändringar på ditt godkännande; klick och tangenttryckningar i andra skrivbordsappar kräver fortfarande godkännande även i läget Automatisk. Kubernetes och skrivbordsstyrning är avstängda från start. Tryck på valfri tangent i en terminal för att omedelbart ta tillbaka kontrollen."
       },
       {
         "title": "Ta med din egen AI — med Auto-modellroutning",
@@ -587,7 +587,7 @@
       },
       {
         "title": "Typade godkännanden med exakta mål",
-        "body": "I läget Fråga visar varje tillståndsändrande åtgärd exakt resurs, kommando eller förhandsvisningsdiff. Godkänn en gång eller neka med ett klick. Klick, tangenttryckningar, appstarter och stängningar i andra skrivbordsappar kräver alltid uttryckligt godkännande."
+        "body": "I läget Fråga visar varje tillståndsändrande åtgärd exakt resurs, kommando eller förhandsvisningsdiff. Godkänn en gång eller neka med ett klick. Klick, tangenttryckningar, appstarter och stängningar i andra skrivbordsappar kräver fortfarande uttryckligt godkännande även i läget Automatisk."
       },
       {
         "title": "Omedelbart övertagande med tangentbordet",
@@ -1081,7 +1081,7 @@
           "scenario": "Be agenten inspektera en misslyckad utrullning eller slutföra ett steg i en annan inbyggd app på ditt skrivbord. Den samlar först in skrivskyddat underlag och pausar sedan på ett typat godkännandekort med det exakta målet innan något ändras.",
           "points": [
             "Fyra förmågenivåer per arbetsyta: Av, Fråga (standard för ändringar), Automatisk (rutin och skrivskyddat) och tidsbegränsad Full åtkomst.",
-            "Skrivbordsautomatisering använder referenser till tillgänglighetselement (aldrig blinda koordinater), blockerar Asuras egna fönster, vägrar lösenordsfält och kräver uttryckligt godkännande för varje klick, tangenttryckning, start eller stängning.",
+            "Skrivbordsautomatisering använder referenser till tillgänglighetselement (aldrig blinda koordinater), blockerar Asuras egna fönster, vägrar lösenordsfält och kräver uttryckligt godkännande för klick, tangenttryckningar, starter och stängningar i både läget Fråga och läget Automatisk.",
             "Råa hemligheter som klistras in i chatten förblir maskerade som standard innan meddelanden lämnar din dator."
           ],
           "alt": "Godkännande för Kubernetes-deployment som visar målklustret och en föreslagen ändring från två repliker till tre"

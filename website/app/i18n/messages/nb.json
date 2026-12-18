@@ -333,7 +333,7 @@
       },
       {
         "title": "Spør før noe endres",
-        "body": "Kommandoer, filredigeringer, SQL-skriving, Kubernetes-endringer og hvert klikk eller tastetrykk i en annen skrivebordsapp venter på godkjenning. Kubernetes og skrivebordskontroll starter skrudd av. Trykk en hvilken som helst tast i en terminal for å ta tilbake inndata umiddelbart."
+        "body": "I Spør-modus venter kommandoer, filredigeringer, SQL-skriving og Kubernetes-endringer på godkjenning; klikk og tastetrykk i andre skrivebordsapper krever fortsatt godkjenning selv i Auto-modus. Kubernetes og skrivebordskontroll starter skrudd av. Trykk en hvilken som helst tast i en terminal for å ta tilbake inndata umiddelbart."
       },
       {
         "title": "Ta med din egen AI — med Auto-modellruting",
@@ -587,7 +587,7 @@
       },
       {
         "title": "Typede godkjenninger med eksakte mål",
-        "body": "I Spør-modus viser hver endrende handling eksakt ressurs, kommando eller forhåndsvisning av diff. Godkjenn én gang eller avvis med ett klikk. Klikk, tastetrykk, oppstart og lukking av apper i andre skrivebordsapper krever alltid eksplisitt godkjenning."
+        "body": "I Spør-modus viser hver endrende handling eksakt ressurs, kommando eller forhåndsvisning av diff. Godkjenn én gang eller avvis med ett klikk. Klikk, tastetrykk, oppstart og lukking av apper i andre skrivebordsapper krever fortsatt eksplisitt godkjenning selv i Auto-modus."
       },
       {
         "title": "Umiddelbar tastaturovertakelse",
@@ -1081,7 +1081,7 @@
           "scenario": "Be agenten undersøke en feilende utrulling eller fullføre et steg i en annen native app på skrivebordet ditt. Den samler først skrivebeskyttet kontekst og stopper deretter på et typet godkjenningskort som viser eksakt mål før noe endres.",
           "points": [
             "Fire tilgangsnivåer per arbeidsområde: Av, Spør (standard for endringer), Auto (rutine og skrivebeskyttet) og tidsbegrenset Full tilgang.",
-            "Skrivebordsautomatisering bruker referanser til tilgjengelighetselementer (aldri blinde koordinater), blokkerer Asuras egne vinduer, avviser passordfelt og krever eksplisitt godkjenning for hvert klikk, tastetrykk, oppstart eller lukking.",
+            "Skrivebordsautomatisering bruker referanser til tilgjengelighetselementer (aldri blinde koordinater), blokkerer Asuras egne vinduer, avviser passordfelt og krever eksplisitt godkjenning for klikk, tastetrykk, oppstart og lukking i både Spør- og Auto-modus.",
             "Rå hemmeligheter som limes inn i chatten sladdes som standard før meldinger forlater maskinen din."
           ],
           "alt": "Godkjenning av Kubernetes-deployment som viser målklynge og foreslått endring fra to til tre replikaer"

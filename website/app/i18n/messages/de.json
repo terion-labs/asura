@@ -333,7 +333,7 @@
       },
       {
         "title": "Fragen vor jeder Zustandsänderung",
-        "body": "Befehle, Dateibearbeitungen, SQL-Schreibvorgänge, Kubernetes-Änderungen sowie jeder Klick und Tastendruck in einer anderen Desktop-App warten auf deine Genehmigung. Kubernetes und Desktop-Steuerung sind standardmäßig deaktiviert. Drücke eine beliebige Taste im Terminal, um die Eingabe sofort zurückzunehmen."
+        "body": "Im Modus Fragen warten Befehle, Dateibearbeitungen, SQL-Schreibvorgänge und Kubernetes-Änderungen auf deine Genehmigung; Klicks und Tastendrücke in anderen Desktop-Apps erfordern selbst im Modus Automatisch weiterhin eine Genehmigung. Kubernetes und Desktop-Steuerung sind standardmäßig deaktiviert. Drücke eine beliebige Taste im Terminal, um die Eingabe sofort zurückzunehmen."
       },
       {
         "title": "Bring deine eigene KI mit — mit automatischem Modell-Routing",
@@ -587,7 +587,7 @@
       },
       {
         "title": "Typisierte Genehmigungen mit exaktem Ziel",
-        "body": "Im Modus Fragen zeigt jede zustandsändernde Aktion die exakte Ressource, den Befehl oder das Vorschau-Diff. Mit einem Klick einmalig genehmigen oder ablehnen. Klicks, Tastendrücke sowie das Starten und Schließen anderer Desktop-Apps erfordern immer eine ausdrückliche Genehmigung."
+        "body": "Im Modus Fragen zeigt jede zustandsändernde Aktion die exakte Ressource, den Befehl oder das Vorschau-Diff. Mit einem Klick einmalig genehmigen oder ablehnen. Klicks, Tastendrücke sowie das Starten und Schließen anderer Desktop-Apps erfordern selbst im Modus Automatisch weiterhin eine ausdrückliche Genehmigung."
       },
       {
         "title": "Sofortige Tastaturübernahme",
@@ -1081,7 +1081,7 @@
           "scenario": "Bitte den Agenten, ein fehlgeschlagenes Rollout zu prüfen oder einen Schritt in einer anderen nativen App auf deinem Desktop abzuschließen. Er sammelt zuerst rein lesenden Kontext und pausiert dann an einer typisierten Genehmigungskarte mit dem exakten Ziel, bevor er etwas ändert.",
           "points": [
             "Vier Fähigkeitsstufen pro Arbeitsbereich: Aus, Fragen (Standard für Änderungen), Automatisch (Routine und nur lesend) und zeitlich begrenzter Vollzugriff.",
-            "Die Desktop-Automatisierung nutzt Barrierefreiheits-Referenzen (niemals blinde Koordinaten), blockiert Asuras eigene Fenster, verweigert Passwortfelder und verlangt für jeden Klick, Tastendruck, App-Start oder jedes Schließen eine ausdrückliche Genehmigung.",
+            "Die Desktop-Automatisierung nutzt Barrierefreiheits-Referenzen (niemals blinde Koordinaten), blockiert Asuras eigene Fenster, verweigert Passwortfelder und verlangt sowohl im Modus Fragen als auch im Modus Automatisch eine ausdrückliche Genehmigung für Klicks, Tastendrücke sowie das Starten und Schließen von Apps.",
             "Rohe Geheimnisse, die in den Chat eingefügt werden, bleiben standardmäßig geschwärzt, bevor Nachrichten deinen Rechner verlassen."
           ],
           "alt": "Genehmigung eines Kubernetes-Deployments mit Ziel-Cluster und vorgeschlagener Änderung von zwei auf drei Replikas"

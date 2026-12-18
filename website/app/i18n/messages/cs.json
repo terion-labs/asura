@@ -333,7 +333,7 @@
       },
       {
         "title": "Ptá se před každou změnou stavu",
-        "body": "Příkazy, úpravy souborů, zápisy do SQL, změny v Kubernetes i každé kliknutí nebo stisk klávesy v jiné desktopové aplikaci čekají na vaše schválení. Kubernetes a ovládání desktopu jsou na začátku vypnuté. Stisknutím libovolné klávesy v terminálu okamžitě převezmete vstup zpět."
+        "body": "V režimu Zeptat se čekají příkazy, úpravy souborů, zápisy do SQL a změny v Kubernetes na vaše schválení; kliknutí a stisky kláves v jiných desktopových aplikacích stále vyžadují schválení i v režimu Automaticky. Kubernetes a ovládání desktopu jsou na začátku vypnuté. Stisknutím libovolné klávesy v terminálu okamžitě převezmete vstup zpět."
       },
       {
         "title": "Přineste si vlastní AI — s automatickým směrováním modelů",
@@ -587,7 +587,7 @@
       },
       {
         "title": "Typovaná schválení s přesnými cíli",
-        "body": "V režimu Zeptat se každá akce měnící stav ukáže přesný zdroj, příkaz nebo náhled diffu. Jedním kliknutím schválíte jednou nebo zamítnete. Kliknutí, stisky kláves, spouštění a zavírání jiných desktopových aplikací vždy vyžadují výslovné schválení."
+        "body": "V režimu Zeptat se každá akce měnící stav ukáže přesný zdroj, příkaz nebo náhled diffu. Jedním kliknutím schválíte jednou nebo zamítnete. Kliknutí, stisky kláves, spouštění a zavírání jiných desktopových aplikací stále vyžadují výslovné schválení i v režimu Automaticky."
       },
       {
         "title": "Okamžité převzetí klávesnice",
@@ -1081,7 +1081,7 @@
           "scenario": "Požádejte agenta o prověření selhávajícího nasazení nebo dokončení kroku v jiné nativní aplikaci na vašem desktopu. Nejprve shromáždí kontext jen pro čtení a pak se pozastaví na typované schvalovací kartě s přesným cílem dřív, než cokoli změní.",
           "points": [
             "Čtyři úrovně oprávnění pro každý pracovní prostor: Vypnuto, Zeptat se (výchozí pro změny), Automaticky (rutinní a jen pro čtení) a časově omezený Úplný přístup.",
-            "Automatizace desktopu používá odkazy na prvky přístupnosti (nikdy slepé souřadnice), blokuje vlastní okna Asury, odmítá pole pro hesla a vyžaduje výslovné schválení pro každé kliknutí, stisk klávesy, spuštění nebo zavření.",
+            "Automatizace desktopu používá odkazy na prvky přístupnosti (nikdy slepé souřadnice), blokuje vlastní okna Asury, odmítá pole pro hesla a vyžaduje výslovné schválení pro kliknutí, stisky kláves, spouštění a zavírání v režimech Zeptat se i Automaticky.",
             "Surové tajné údaje vložené do chatu se ve výchozím nastavení skrývají ještě předtím, než zprávy opustí váš počítač."
           ],
           "alt": "Schválení deploymentu Kubernetes s cílovým clusterem a navrhovanou změnou ze dvou replik na tři"

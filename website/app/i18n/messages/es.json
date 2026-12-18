@@ -333,7 +333,7 @@
       },
       {
         "title": "Preguntar antes de cambiar estado",
-        "body": "Comandos, ediciones de archivos, escrituras SQL, cambios en Kubernetes y cada clic o pulsación de tecla en otra aplicación de escritorio esperan tu aprobación. Kubernetes y el control de escritorio empiezan desactivados. Pulsa cualquier tecla en una terminal para recuperar el control al instante."
+        "body": "En modo Preguntar, los comandos, ediciones de archivos, escrituras SQL y cambios en Kubernetes esperan tu aprobación; los clics y pulsaciones de tecla en otras aplicaciones de escritorio siguen requiriendo aprobación incluso en modo Automático. Kubernetes y el control de escritorio empiezan desactivados. Pulsa cualquier tecla en una terminal para recuperar el control al instante."
       },
       {
         "title": "Trae tu propia IA — con enrutamiento automático de modelos",
@@ -587,7 +587,7 @@
       },
       {
         "title": "Aprobaciones tipadas con objetivos exactos",
-        "body": "En modo Preguntar, cada acción que modifica estado muestra el recurso exacto, comando o vista previa del diff. Aprueba una vez o deniega en un clic. Los clics, pulsaciones de teclado, aperturas y cierres de otras aplicaciones de escritorio siempre requieren aprobación explícita."
+        "body": "En modo Preguntar, cada acción que modifica estado muestra el recurso exacto, comando o vista previa del diff. Aprueba una vez o deniega en un clic. Los clics, pulsaciones de teclado, aperturas y cierres de otras aplicaciones de escritorio siguen requiriendo aprobación explícita incluso en modo Automático."
       },
       {
         "title": "Toma de control instantánea con el teclado",
@@ -1081,7 +1081,7 @@
           "scenario": "Pide al agente que inspeccione un despliegue fallido o complete un paso en otra aplicación nativa de tu escritorio. Reúne primero contexto de solo lectura y luego se detiene en una tarjeta tipada de aprobación mostrando el objetivo exacto antes de cambiar nada.",
           "points": [
             "Cuatro niveles de capacidad por espacio de trabajo: Desactivado, Preguntar (por defecto para cambios), Automático (rutina y solo lectura) y Acceso total limitado en el tiempo.",
-            "La automatización de escritorio usa referencias a elementos de accesibilidad (nunca coordenadas ciegas), bloquea las propias ventanas de Asura, rechaza campos de contraseña y exige aprobación explícita para cada clic, pulsación, apertura o cierre.",
+            "La automatización de escritorio usa referencias a elementos de accesibilidad (nunca coordenadas ciegas), bloquea las propias ventanas de Asura, rechaza campos de contraseña y exige aprobación explícita para clics, pulsaciones, aperturas y cierres tanto en modo Preguntar como en modo Automático.",
             "Los secretos sin procesar pegados en el chat permanecen ocultos por defecto antes de que los mensajes salgan de tu equipo."
           ],
           "alt": "Aprobación de despliegue en Kubernetes mostrando el clúster objetivo y un cambio propuesto de dos a tres réplicas"

@@ -333,7 +333,7 @@
       },
       {
         "title": "Kysyy ennen tilan muuttamista",
-        "body": "Komennot, tiedostomuokkaukset, SQL-kirjoitukset, Kubernetes-muutokset sekä jokainen klikkaus ja näppäinpainallus muussa työpöytäsovelluksessa odottavat hyväksyntääsi. Kubernetes ja työpöytäohjaus ovat oletuksena pois päältä. Paina mitä tahansa näppäintä päätteessä ottaaksesi syötteen heti takaisin."
+        "body": "Kysy-tilassa komennot, tiedostomuokkaukset, SQL-kirjoitukset ja Kubernetes-muutokset odottavat hyväksyntääsi; klikkaukset ja näppäinpainallukset muissa työpöytäsovelluksissa vaativat silti hyväksynnän myös Automaattinen-tilassa. Kubernetes ja työpöytäohjaus ovat oletuksena pois päältä. Paina mitä tahansa näppäintä päätteessä ottaaksesi syötteen heti takaisin."
       },
       {
         "title": "Tuo oma tekoälysi — automaattisella mallireitityksellä",
@@ -587,7 +587,7 @@
       },
       {
         "title": "Tyypitetyt hyväksynnät tarkoilla kohteilla",
-        "body": "Kysy-tilassa jokainen tilaa muuttava toiminto näyttää tarkan resurssin, komennon tai muutosten esikatselun. Hyväksy kerran tai hylkää yhdellä klikkauksella. Klikkaukset, näppäinpainallukset sekä muiden työpöytäsovellusten käynnistykset ja sulkemiset vaativat aina nimenomaisen hyväksynnän."
+        "body": "Kysy-tilassa jokainen tilaa muuttava toiminto näyttää tarkan resurssin, komennon tai muutosten esikatselun. Hyväksy kerran tai hylkää yhdellä klikkauksella. Klikkaukset, näppäinpainallukset sekä muiden työpöytäsovellusten käynnistykset ja sulkemiset vaativat silti nimenomaisen hyväksynnän myös Automaattinen-tilassa."
       },
       {
         "title": "Välitön haltuunotto näppäimistöllä",
@@ -1081,7 +1081,7 @@
           "scenario": "Pyydä agenttia tutkimaan epäonnistunutta julkaisua tai suorittamaan vaihe toisessa natiivissa sovelluksessa työpöydälläsi. Se kerää ensin vain luku -kontekstin ja pysähtyy sitten tyypitettyyn hyväksyntäkorttiin, jossa näkyy tarkka kohde ennen mitään muutosta.",
           "points": [
             "Neljä käyttöoikeustasoa työtilaa kohden: Pois, Kysy (oletus muutoksille), Automaattinen (rutiini ja vain luku) sekä aikarajattu Täysi käyttöoikeus.",
-            "Työpöytäautomatisointi käyttää saavutettavuuselementtiviitteitä (ei koskaan sokeita koordinaatteja), estää Asuran omat ikkunat, torjuu salasanakentät ja vaatii nimenomaisen hyväksynnän jokaiselle klikkaukselle, näppäinpainallukselle, käynnistykselle ja sulkemiselle.",
+            "Työpöytäautomatisointi käyttää saavutettavuuselementtiviitteitä (ei koskaan sokeita koordinaatteja), estää Asuran omat ikkunat, torjuu salasanakentät ja vaatii nimenomaisen hyväksynnän klikkauksille, näppäinpainalluksille, käynnistyksille ja sulkemisille sekä Kysy- että Automaattinen-tilassa.",
             "Chattiin liitetyt raa'at salaisuudet peitetään oletuksena ennen kuin viestit lähtevät tietokoneeltasi."
           ],
           "alt": "Kubernetes-deploymentin hyväksyntä, jossa näkyy kohdeklusteri ja ehdotettu muutos kahdesta replikasta kolmeen"

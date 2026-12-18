@@ -333,7 +333,7 @@
       },
       {
         "title": "Pergunta antes de alterar estado",
-        "body": "Comandos, edições de ficheiros, escritas SQL, alterações em Kubernetes e cada clique ou tecla noutra aplicação de computador aguardam a sua aprovação. Kubernetes e controlo do ambiente de trabalho começam desligados. Prima qualquer tecla num terminal para retomar de imediato o controlo."
+        "body": "No modo Perguntar, comandos, edições de ficheiros, escritas SQL e alterações em Kubernetes aguardam a sua aprovação; cliques e teclas noutras aplicações de computador continuam a exigir aprovação mesmo no modo Automático. Kubernetes e controlo do ambiente de trabalho começam desligados. Prima qualquer tecla num terminal para retomar de imediato o controlo."
       },
       {
         "title": "Traga a sua própria IA — com encaminhamento de modelos Automático",
@@ -587,7 +587,7 @@
       },
       {
         "title": "Aprovações tipadas com destinos exatos",
-        "body": "No modo Perguntar, cada ação que altera estado apresenta o recurso exato, o comando ou a pré-visualização das diferenças. Aprove uma vez ou recuse num clique. Cliques, teclas, aberturas e fechos noutras aplicações de computador exigem sempre aprovação explícita."
+        "body": "No modo Perguntar, cada ação que altera estado apresenta o recurso exato, o comando ou a pré-visualização das diferenças. Aprove uma vez ou recuse num clique. Cliques, teclas, aberturas e fechos noutras aplicações de computador continuam a exigir aprovação explícita mesmo no modo Automático."
       },
       {
         "title": "Retoma imediata pelo teclado",
@@ -1081,7 +1081,7 @@
           "scenario": "Peça ao agente para inspecionar uma atualização com falha ou concluir um passo noutra aplicação nativa no seu computador. Recolhe primeiro contexto apenas de leitura e pausa num cartão de aprovação tipado com o destino exato antes de alterar seja o que for.",
           "points": [
             "Quatro níveis de capacidade por espaço de trabalho: Desligado, Perguntar (predefinição para alterações), Automático (rotina e apenas leitura) e Acesso total limitado no tempo.",
-            "A automatização do ambiente de trabalho utiliza referências de elementos de acessibilidade (nunca coordenadas cegas), bloqueia as janelas do próprio Asura, recusa campos de palavra-passe e exige aprovação explícita para cada clique, tecla, abertura ou fecho.",
+            "A automatização do ambiente de trabalho utiliza referências de elementos de acessibilidade (nunca coordenadas cegas), bloqueia as janelas do próprio Asura, recusa campos de palavra-passe e exige aprovação explícita para cliques, teclas, aberturas e fechos nos modos Perguntar e Automático.",
             "Segredos em bruto colados na conversa são ocultados por predefinição antes de as mensagens saírem do computador."
           ],
           "alt": "Aprovação de deployment Kubernetes com o cluster de destino e a alteração proposta de duas para três réplicas"

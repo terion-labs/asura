@@ -333,7 +333,7 @@
       },
       {
         "title": "Ask before changing state",
-        "body": "Commands, file edits, SQL writes, Kubernetes changes, and every click or keystroke in another desktop app wait for your approval. Kubernetes and desktop control start turned off. Press any key in a terminal to take back input immediately."
+        "body": "In Ask mode, commands, file edits, SQL writes, and Kubernetes changes wait for your approval; clicks and keystrokes in other desktop apps still require approval even in Auto mode. Kubernetes and desktop control start turned off. Press any key in a terminal to take back input immediately."
       },
       {
         "title": "Bring your own AI — with Auto model routing",
@@ -587,7 +587,7 @@
       },
       {
         "title": "Typed approvals with exact targets",
-        "body": "In Ask mode, every state-changing action displays the exact resource, command, or preview diff. Approve once or deny in one click. Clicks, keystrokes, app launches, and closes in other desktop apps always require explicit approval."
+        "body": "In Ask mode, every state-changing action displays the exact resource, command, or preview diff. Approve once or deny in one click. Clicks, keystrokes, app launches, and closes in other desktop apps still require explicit approval even in Auto mode."
       },
       {
         "title": "Instant keyboard takeover",
@@ -1081,7 +1081,7 @@
           "scenario": "Ask the agent to inspect a failing rollout or complete a step in another native app on your desktop. It gathers read-only context first, then pauses on a typed approval card showing the exact target before changing anything.",
           "points": [
             "Four capability levels per workspace: Off, Ask (default for changes), Auto (routine and read-only), and time-bounded Full access.",
-            "Desktop automation uses accessibility element refs (never blind coordinates), blocks Asura’s own windows, refuses password fields, and requires explicit approval for every click, keystroke, launch, or close.",
+            "Desktop automation uses accessibility element refs (never blind coordinates), blocks Asura’s own windows, refuses password fields, and requires explicit approval for clicks, keystrokes, launches, and closes in both Ask and Auto modes.",
             "Raw secrets pasted into chat stay redacted by default before messages leave your computer."
           ],
           "alt": "Kubernetes deployment approval showing the target cluster and a proposed change from two replicas to three"

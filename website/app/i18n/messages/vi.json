@@ -333,7 +333,7 @@
       },
       {
         "title": "Hỏi trước khi thay đổi trạng thái",
-        "body": "Lệnh chạy, chỉnh sửa tệp, câu lệnh ghi SQL, thay đổi Kubernetes và từng thao tác nhấp chuột hay gõ phím trong ứng dụng desktop khác đều chờ bạn phê duyệt. Kubernetes và điều khiển desktop mặc định ở trạng thái Tắt. Nhấn bất kỳ phím nào trong terminal để giành lại quyền nhập ngay lập tức."
+        "body": "Ở chế độ Hỏi, lệnh chạy, chỉnh sửa tệp, câu lệnh ghi SQL và thay đổi Kubernetes đều chờ bạn phê duyệt; thao tác nhấp chuột và gõ phím trong các ứng dụng desktop khác vẫn cần phê duyệt ngay cả ở chế độ Tự động. Kubernetes và điều khiển desktop mặc định ở trạng thái Tắt. Nhấn bất kỳ phím nào trong terminal để giành lại quyền nhập ngay lập tức."
       },
       {
         "title": "Tự mang AI của bạn — với định tuyến mô hình Tự động",
@@ -587,7 +587,7 @@
       },
       {
         "title": "Phê duyệt có kiểu dữ liệu cùng mục tiêu chính xác",
-        "body": "Ở chế độ Hỏi, mọi thao tác thay đổi trạng thái đều hiển thị chính xác tài nguyên, câu lệnh hoặc diff xem trước. Phê duyệt một lần hoặc từ chối chỉ bằng một cú nhấp. Thao tác nhấp chuột, gõ phím, mở và đóng ứng dụng ở các ứng dụng desktop khác luôn cần phê duyệt tường minh."
+        "body": "Ở chế độ Hỏi, mọi thao tác thay đổi trạng thái đều hiển thị chính xác tài nguyên, câu lệnh hoặc diff xem trước. Phê duyệt một lần hoặc từ chối chỉ bằng một cú nhấp. Thao tác nhấp chuột, gõ phím, mở và đóng ứng dụng ở các ứng dụng desktop khác vẫn cần phê duyệt tường minh ngay cả ở chế độ Tự động."
       },
       {
         "title": "Giành lại bàn phím tức thì",
@@ -1081,7 +1081,7 @@
           "scenario": "Nhờ agent kiểm tra đợt triển khai lỗi hoặc hoàn tất một bước trong ứng dụng gốc khác trên desktop của bạn. Nó thu thập ngữ cảnh chỉ đọc trước, rồi dừng lại trên thẻ phê duyệt có kiểu dữ liệu hiển thị chính xác mục tiêu trước khi thay đổi bất cứ thứ gì.",
           "points": [
             "Bốn mức quyền theo từng không gian làm việc: Tắt, Hỏi (mặc định cho thay đổi), Tự động (thường lệ và chỉ đọc) và Toàn quyền truy cập có giới hạn thời gian.",
-            "Tự động hóa desktop dùng tham chiếu phần tử trợ năng (không bao giờ đoán tọa độ mù quáng), chặn cửa sổ của chính Asura, từ chối ô mật khẩu và yêu cầu phê duyệt tường minh cho từng thao tác nhấp chuột, gõ phím, mở hoặc đóng ứng dụng.",
+            "Tự động hóa desktop dùng tham chiếu phần tử trợ năng (không bao giờ đoán tọa độ mù quáng), chặn cửa sổ của chính Asura, từ chối ô mật khẩu và yêu cầu phê duyệt tường minh cho thao tác nhấp chuột, gõ phím, mở và đóng ứng dụng ở cả hai chế độ Hỏi và Tự động.",
             "Bí mật thô dán vào trò chuyện mặc định được che đi trước khi tin nhắn rời khỏi máy tính của bạn."
           ],
           "alt": "Thẻ phê duyệt deployment Kubernetes hiển thị cluster mục tiêu và đề xuất tăng từ hai lên ba replica"
