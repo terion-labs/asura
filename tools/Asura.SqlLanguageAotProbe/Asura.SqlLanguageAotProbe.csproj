@@ -5,6 +5,8 @@
     <TargetFramework>net10.0</TargetFramework>
     <AssemblyName>Asura.SqlLanguageAotProbe</AssemblyName>
     <IsAotCompatible>true</IsAotCompatible>
+    <!-- Keep the Linux compiler in the probe's RID lock, out of shared library locks. -->
+    <PublishAot Condition="'$(RuntimeIdentifier)' == 'linux-x64'">true</PublishAot>
   </PropertyGroup>
 
   <ItemGroup>

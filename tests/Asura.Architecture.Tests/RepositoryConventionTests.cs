@@ -56,11 +56,13 @@ public sealed partial class RepositoryConventionTests
         var workflowDirectory = Path.Combine(RepositoryRoot, ".github", "workflows");
         var expectedRunners = new Dictionary<string, string[]>(StringComparer.Ordinal)
         {
-            ["database-viewer-integration.yml"] = ["runs-on: macos-15"],
+            ["database-viewer-integration.yml"] = ["runs-on: ubuntu-24.04"],
             // The Linux lane picks its runner per architecture from a matrix;
             // the matrix entries are held to the same reviewed list below.
             ["linux-lane.yml"] = ["runs-on: ubuntu-24.04", "runs-on: ${{ matrix.runner }}"],
             ["macos-product-identity.yml"] = ["runs-on: macos-26"],
+            ["macos-validation.yml"] = ["runs-on: macos-26"],
+            ["weekly-maintenance.yml"] = ["runs-on: macos-26", "runs-on: ubuntu-24.04"],
             ["repository-gate.yml"] = ["runs-on: macos-15", "runs-on: macos-26", "runs-on: ${{ matrix.runner }}"],
             ["website.yml"] = ["runs-on: ubuntu-latest"],
         };

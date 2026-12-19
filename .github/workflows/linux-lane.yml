@@ -181,7 +181,7 @@ jobs:
           include-hidden-files: true
 
   fast-gate:
-    name: Repository gate (Linux)
+    name: Format, architecture and networking (Linux)
     needs: native-assets
     runs-on: ubuntu-24.04
     timeout-minutes: 45
@@ -365,7 +365,7 @@ jobs:
           app="${RUNNER_TEMP}/asura-appimage-unpack/squashfs-root/usr/bin"
           # Keep libcef ahead of libc for Chromium’s interposed close(), as in asura-cef-helper.
           cc native/browser-profile-tests/linux_renderer.c -Ivendor/exclr8cef/native/shim \
-            -L"${app}" -Wl,-rpath,'$ORIGIN' -Wl,-rpath-link,"${app}" -Wl,--no-as-needed -lcef -lexclr8cef -o "${app}/renderer-check"
+            -L"${app}" -Wl,-rpath,\$ORIGIN -Wl,-rpath-link,"${app}" -Wl,--no-as-needed -lcef -lexclr8cef -o "${app}/renderer-check"
           mkdir -m 0700 "${RUNNER_TEMP}/renderer-home"
           HOME="${RUNNER_TEMP}/renderer-home" timeout 60s dbus-run-session -- xvfb-run -a \
             "${app}/renderer-check" "${app}/asura-cef-helper"
@@ -419,3 +419,100 @@ jobs:
           if-no-files-found: error
           retention-days: 14
           include-hidden-files: true
+
+  scope:
+    name: Select additional checks
+    runs-on: ubuntu-24.04
+    outputs:
+      macos: ${{ steps.scope.outputs.macos }}
+      browser: ${{ steps.scope.outputs.browser }}
+      database: ${{ steps.scope.outputs.database }}
+      website: ${{ steps.scope.outputs.website }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - id: scope
+        if: github.event_name == 'pull_request'
+        run: python3 scripts/maintenance/ci_scope.py >> "$GITHUB_OUTPUT"
+
+  macos:
+    needs: scope
+    if: needs.scope.outputs.macos == 'true'
+    uses: ./.github/workflows/macos-validation.yml
+    with:
+      browser: ${{ needs.scope.outputs.browser == 'true' }}
+
+  database:
+    needs: [scope, native-assets]
+    if: needs.scope.outputs.database == 'true'
+    uses: ./.github/workflows/database-viewer-integration.yml
+    with:
+      use-lane-payloads: true
+
+  website:
+    name: Verify website without deploying
+    needs: scope
+    if: needs.scope.outputs.website == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: website
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+        with:
+          package_json_file: website/package.json
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+          cache: pnpm
+          cache-dependency-path: website/pnpm-lock.yaml
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+      - name: Validate i18n catalogs
+        run: pnpm check:i18n
+      - name: Generate static site
+        run: pnpm generate
+        env:
+          # The site lives at the root of the custom domain
+          # (asura.sh); the repo-path URL redirects there.
+          NUXT_APP_BASE_URL: "/"
+      - name: Verify localized static pages
+        run: pnpm check:prerender
+
+  # Keep the protected context stable. A skipped prerequisite must not count
+  # as a successful check when a dependency or a platform job failed.
+  required:
+    name: Repository gate (Linux)
+    if: always()
+    needs: [scope, fast-gate, tests, package, macos, database, website]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Require every selected check
+        env:
+          RESULTS: ${{ toJSON(needs) }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          python3 - <<'PY'
+          import json, os
+          jobs = json.loads(os.environ['RESULTS'])
+          scope = jobs['scope']['outputs']
+          for name in ('scope', 'fast-gate', 'tests', 'package', 'macos', 'database', 'website'):
+              expected = 'success'
+              if name in ('macos', 'database', 'website'):
+                  flag = scope.get(name)
+                  if os.environ['EVENT'] == 'pull_request' and flag not in ('true', 'false'):
+                      raise SystemExit(f'Missing decision for {name}')
+                  if flag != 'true':
+                      expected = 'skipped'
+              actual = jobs[name]['result']
+              if actual != expected:
+                  raise SystemExit(f'{name} ended with {actual}, expected {expected}')
+              print(name, actual)
+          PY
