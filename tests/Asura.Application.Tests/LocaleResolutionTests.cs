@@ -22,7 +22,7 @@ public sealed class LocaleResolutionTests
     [Fact]
     public void TheFirstPreferredLanguageThatShipsWins()
     {
-        var resolved = LocaleResolution.Resolve(LocalePreferences.Default, System("uk-UA", "sw-KE", "uk-UA", "ru-RU", "en-US"), Production);
+        var resolved = LocaleResolution.Resolve(LocalePreferences.Default, System("uk-UA", "sw-KE", "uk-UA", "fi-FI", "en-US"), Production);
 
         Assert.Equal("uk", resolved.Language);
         Assert.Equal("uk-UA", resolved.Region);

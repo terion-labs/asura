@@ -333,7 +333,7 @@ def read_vocabulary(root: Path) -> tuple[Vocabulary, list[UiString]]:
         return messages, strings
     for file in sorted(directory.glob("*.resx")):
         if "." in file.stem:
-            continue  # A translation, such as Git.ru.resx.
+            continue  # A translation, such as Git.uk.resx.
         relative = file.relative_to(root).as_posix()
         source = file.read_text(encoding="utf-8-sig")
         lines = {match.group(1): source.count("\n", 0, match.start()) + 1 for match in RESX_ENTRY.finditer(source)}
