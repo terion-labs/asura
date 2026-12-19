@@ -457,6 +457,26 @@ public sealed partial class RepositoryConventionTests
         }
     }
 
+    [Theory]
+    [InlineData("Asura.Desktop")]
+    [InlineData("Asura.Backend")]
+    public void SqlClient_ships_the_reviewed_MIT_broker_runtime(string project)
+    {
+        // The broker's minimum NativeInterop version (0.20.6) prohibits redistribution.
+        const string package = "Microsoft.Identity.Client.NativeInterop";
+        var directory = Path.Combine(RepositoryRoot, "src", project);
+        foreach (var path in Directory.EnumerateFiles(directory, "packages*.lock.json"))
+        {
+            using var graph = JsonDocument.Parse(File.ReadAllBytes(path));
+            var versions = graph.RootElement.GetProperty("dependencies").EnumerateObject()
+                .Where(target => target.Value.TryGetProperty(package, out _))
+                .Select(target => target.Value.GetProperty(package).GetProperty("resolved").GetString())
+                .ToArray();
+            Assert.NotEmpty(versions);
+            Assert.All(versions, version => Assert.Equal("0.20.8", version));
+        }
+    }
+
     [Fact]
     public void Managed_third_party_notice_table_matches_the_macos_catalog()
     {
@@ -502,8 +522,8 @@ public sealed partial class RepositoryConventionTests
             expectedRows,
             noticeLines[(tableStart + 2)..tableEnd],
             StringComparer.Ordinal);
-        Assert.Equal(122, expectedRows.Length);
-        Assert.Equal(120, catalog.RootElement.GetProperty("dependencies").EnumerateArray()
+        Assert.Equal(133, expectedRows.Length);
+        Assert.Equal(131, catalog.RootElement.GetProperty("dependencies").EnumerateArray()
             .Count(component => string.Equals(component.GetProperty("kind").GetString(), "nuget", StringComparison.Ordinal)));
         Assert.Contains("| `AWSSDK.Extensions.Numerics` | `4.1.100` | Apache-2.0 |", expectedRows, StringComparer.Ordinal);
         Assert.Contains("| `Fractions` | `8.3.2` | MIT |", expectedRows, StringComparer.Ordinal);
