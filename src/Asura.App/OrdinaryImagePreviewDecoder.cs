@@ -201,7 +201,7 @@ internal static class OrdinaryImagePreviewDecoder
             _ => SKMatrix.CreateIdentity(),
         };
         canvas.SetMatrix(matrix);
-        canvas.DrawBitmap(source, 0, 0);
+        canvas.DrawBitmap(source, 0, 0, new SKSamplingOptions(SKFilterMode.Nearest));
         canvas.Flush();
         return destination;
 
