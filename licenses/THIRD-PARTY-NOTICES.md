@@ -236,7 +236,7 @@ its own .NET runtime and dependency notices beside its verified Linux payload.
 | `Microsoft.Bcl.Cryptography` | `9.0.4` | MIT |
 | `Microsoft.Data.SqlClient` | `6.0.2` | MIT |
 | `Microsoft.Data.Sqlite.Core` | `10.0.16` | MIT |
-| `Microsoft.Extensions.AI.Abstractions` | `10.11.0` | MIT |
+| `Microsoft.Extensions.AI.Abstractions` | `11.1.0` | MIT |
 | `Microsoft.IO.RecyclableMemoryStream` | `3.0.1` | MIT |
 | `Microsoft.Identity.Client` | `4.61.3` | MIT |
 | `Microsoft.Identity.Client.Extensions.Msal` | `4.61.3` | MIT |
@@ -247,9 +247,9 @@ its own .NET runtime and dependency notices beside its verified Linux payload.
 | `Microsoft.IdentityModel.Protocols.OpenIdConnect` | `7.5.0` | MIT |
 | `Microsoft.IdentityModel.Tokens` | `7.5.0` | MIT |
 | `Microsoft.SqlServer.Server` | `1.0.0` | MIT |
-| `ModelContextProtocol` | `2.4.1` | Apache-2.0 |
-| `ModelContextProtocol.AspNetCore` | `2.4.1` | Apache-2.0 |
-| `ModelContextProtocol.Core` | `2.4.1` | Apache-2.0 |
+| `ModelContextProtocol` | `2.5.0` | Apache-2.0 |
+| `ModelContextProtocol.AspNetCore` | `2.5.0` | Apache-2.0 |
+| `ModelContextProtocol.Core` | `2.5.0` | Apache-2.0 |
 | `MySqlConnector` | `3.0.0` | MIT |
 | `NodaTime` | `3.2.2` | Apache-2.0 |
 | `Npgsql` | `10.0.4` | PostgreSQL |
@@ -301,6 +301,16 @@ its own .NET runtime and dependency notices beside its verified Linux payload.
 | `AWSSDK.Extensions.Numerics` | `4.1.100` | Apache-2.0 |
 | `Microsoft.Bcl.Memory` | `11.0.1` | MIT |
 | `Microsoft.Extensions.ObjectPool` | `11.0.1` | MIT |
+| `Microsoft.Extensions.Caching.Abstractions` | `11.0.1` | MIT |
+| `Microsoft.Extensions.Configuration.Abstractions` | `11.0.1` | MIT |
+| `Microsoft.Extensions.DependencyInjection.Abstractions` | `11.0.1` | MIT |
+| `Microsoft.Extensions.Diagnostics.Abstractions` | `11.0.1` | MIT |
+| `Microsoft.Extensions.FileProviders.Abstractions` | `11.0.1` | MIT |
+| `Microsoft.Extensions.Hosting.Abstractions` | `11.0.1` | MIT |
+| `Microsoft.Extensions.Logging.Abstractions` | `11.0.1` | MIT |
+| `Microsoft.Extensions.Options` | `11.0.1` | MIT |
+| `Microsoft.Extensions.Primitives` | `11.0.1` | MIT |
+| `System.Diagnostics.DiagnosticSource` | `11.0.1` | MIT |
 ## Lucide icon geometry
 
 The Dock drop-target vectors are adapted from Lucide Icons.
