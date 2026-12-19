@@ -2,8 +2,12 @@
 
 Builds use the pinned gVisor module with a local IPv4 forwarding lifetime fix:
 the TTL is read before copying packet storage can release its header view.
+For ARM64 race builds only, a second fix keeps the expected and replacement
+values in separate registers in the worker sleep compare-and-swap. Otherwise
+the worker can spin instead of waiting for packets. The race assembly is
+excluded from release builds.
 `scripts/prepare-gvisor-forwarding.py` verifies the upstream Go checksum and
-the patched source checksum, then prepares the immutable `.deps` copy selected
+both patched source checksums, then prepares the immutable `.deps` copy selected
 by `go.mod`. The native check and build scripts run this preparation automatically.
 Before running Go commands directly, run that Python script from the repository
 root. The shared Go module cache is never modified.

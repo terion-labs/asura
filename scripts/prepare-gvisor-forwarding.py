@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Prepare the pinned gVisor IPv4 forwarding fix without changing Go's cache."""
+"""Prepare the pinned gVisor fixes without changing Go's cache."""
 import base64
 import hashlib
 import json
@@ -16,7 +16,10 @@ SUM = "h1:LZXOf4NwvAwUy/eI8P+Y3DUdYLyaCEDNPEjsL2OP2ro="
 SOURCE_SHA = "998e0ccecd9d2274f83dcc4bad5048a448e8ace3061499f2849433184f4937d1"
 PATCHED_SHA = "d3e0582dbd70f231c87010cf46e1bf068d39cb509bfac9164e1349c2a6c4c173"
 IPV4 = "pkg/tcpip/network/ipv4/ipv4.go"
-CACHE = "gvisor-69c2d17aea96-asura1"
+RACE_ARM64 = "pkg/sync/race_arm64.s"
+RACE_SOURCE_SHA = "57f050dbe524b2c9bb4f4de2d2d34299dccee5af6655c94afc8e1d821671c396"
+RACE_PATCHED_SHA = "d3b899919ffd7acfc66aece62b3ea17815b8d77b97e4ca53cfa3fa5ce3ae1ce6"
+CACHE = "gvisor-69c2d17aea96-asura2"
 
 
 def digest(data):
@@ -40,6 +43,20 @@ def patch_forwarding(source):
     return patched
 
 
+def patch_arm64_race(source):
+    # In race builds, gVisor parks a worker using an assembly compare-and-swap.
+    # Loading both arguments into R1 clobbers the expected value and leaves the
+    # store register R2 unset. The worker spins instead of sleeping.
+    if digest(source) != RACE_SOURCE_SHA:
+        raise ValueError("The gVisor ARM64 race source differs from the reviewed pin")
+    patched = source.replace(
+        b"MOVD new+16(FP), R1",
+        b"MOVD new+16(FP), R2 // Asura: preserve old in R1 for CMP and store new from R2.")
+    if digest(patched) != RACE_PATCHED_SHA:
+        raise ValueError("The gVisor ARM64 race patch differs from the reviewed result")
+    return patched
+
+
 def verified_sources(archive_path):
     # Go's h1 sum hashes sorted names and per-file SHA-256 values, independently
     # of ZIP compression and timestamps (golang.org/x/mod/sumdb/dirhash.Hash1).
@@ -60,6 +77,7 @@ def verified_sources(archive_path):
     if "h1:" + base64.b64encode(checksum.digest()).decode() != SUM:
         raise ValueError("The gVisor archive does not match go.sum")
     files[IPV4] = patch_forwarding(files[IPV4])
+    files[RACE_ARM64] = patch_arm64_race(files[RACE_ARM64])
     return files
 
 
@@ -101,7 +119,7 @@ def main():
             if candidate.exists():
                 shutil.rmtree(candidate)
     verify_cache(cache, files)
-    print("Verified pinned gVisor sources and IPv4 forwarding patch.")
+    print("Verified pinned gVisor sources and IPv4 forwarding and ARM64 race patches.")
 
 
 if __name__ == "__main__":
