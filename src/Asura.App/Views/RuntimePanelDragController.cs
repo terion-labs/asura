@@ -30,7 +30,7 @@ internal sealed class RuntimePanelDragController
         _lifetime = lifetime;
         window.AddHandler(InputElement.PointerPressedEvent, OnPressed, RoutingStrategies.Tunnel, handledEventsToo: true);
         window.AddHandler(InputElement.PointerMovedEvent, OnMoved, RoutingStrategies.Tunnel, handledEventsToo: true);
-        window.AddHandler(InputElement.PointerReleasedEvent, OnReleased, RoutingStrategies.Tunnel, handledEventsToo: true);
+        window.AddHandler(InputElement.PointerReleasedEvent, (_, e) => RoutedEventTask.Run(OnReleasedAsync(e)), RoutingStrategies.Tunnel, handledEventsToo: true);
         window.AddHandler(InputElement.PointerCaptureLostEvent, OnCaptureLost, RoutingStrategies.Bubble, handledEventsToo: true);
         window.AddHandler(InputElement.KeyDownEvent, OnKeyDown, RoutingStrategies.Tunnel);
         window.Closed += (_, _) => Cancel();
@@ -81,9 +81,8 @@ internal sealed class RuntimePanelDragController
         _target?.Classes.Set("panelDropTarget", true);
     }
 
-    private async void OnReleased(object? sender, PointerReleasedEventArgs e)
+    private async Task OnReleasedAsync(PointerReleasedEventArgs e)
     {
-        _ = sender;
         if (e.InitialPressMouseButton != MouseButton.Left
             || _drag is not { } drag
             || !ReferenceEquals(e.Pointer, drag.Pointer))

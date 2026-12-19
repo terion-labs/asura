@@ -563,19 +563,11 @@ public abstract record AgentDesktopWaitCondition
 public sealed record AgentDesktopInputText
 {
     public const int MaximumBytes = 2_048;
-    private static readonly UTF8Encoding StrictUtf8 = new(
-        encoderShouldEmitUTF8Identifier: false,
-        throwOnInvalidBytes: true);
 
     public AgentDesktopInputText(string value)
     {
         ArgumentNullException.ThrowIfNull(value);
-        int byteCount;
-        try
-        {
-            byteCount = StrictUtf8.GetByteCount(value);
-        }
-        catch (EncoderFallbackException)
+        if (!AgentDesktopText.TryGetByteCount(value, out var byteCount))
         {
             throw new ArgumentException("Input text must be well-formed Unicode.", nameof(value));
         }
@@ -952,23 +944,29 @@ internal static class AgentDesktopText
         encoderShouldEmitUTF8Identifier: false,
         throwOnInvalidBytes: true);
 
-    public static bool IsBoundedSingleLine(string value, int maximumBytes)
+    public static bool TryGetByteCount(string value, out int byteCount)
     {
         try
         {
-            return StrictUtf8.GetByteCount(value) <= maximumBytes
-                && value.EnumerateRunes().All(rune =>
-                    Rune.GetUnicodeCategory(rune) is not (
-                        UnicodeCategory.Control
-                        or UnicodeCategory.Format
-                        or UnicodeCategory.LineSeparator
-                        or UnicodeCategory.ParagraphSeparator));
+            byteCount = StrictUtf8.GetByteCount(value);
+            return true;
         }
         catch (EncoderFallbackException)
         {
+            byteCount = 0;
             return false;
         }
     }
+
+    public static bool IsBoundedSingleLine(string value, int maximumBytes) =>
+        TryGetByteCount(value, out var byteCount)
+        && byteCount <= maximumBytes
+        && value.EnumerateRunes().All(rune =>
+            Rune.GetUnicodeCategory(rune) is not (
+                UnicodeCategory.Control
+                or UnicodeCategory.Format
+                or UnicodeCategory.LineSeparator
+                or UnicodeCategory.ParagraphSeparator));
 
     public static string Invariant(int value) => value.ToString(CultureInfo.InvariantCulture);
 

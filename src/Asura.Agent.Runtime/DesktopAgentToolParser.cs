@@ -385,10 +385,10 @@ internal static class DesktopAgentToolParser
             {
                 return element.GetString();
             }
-            catch (InvalidOperationException)
+            catch (InvalidOperationException exception)
             {
                 // An escaped lone surrogate is valid JSON but not text.
-                throw new ArgumentException("The property is not well-formed text.");
+                throw new ArgumentException("The property is not well-formed text.", exception);
             }
         }
 

@@ -21,9 +21,9 @@
       },
       "Meziantou.Analyzer": {
         "type": "Direct",
-        "requested": "[3.0.163, )",
-        "resolved": "3.0.163",
-        "contentHash": "l9iZ+OXBGlAFEKH1y4BSKPXHcmpJmikysSm0brjTau8fR7Qm7IVGLVig+dh0RH9mq4s3neZayuPQrHRweOpxxw=="
+        "requested": "[3.0.358, )",
+        "resolved": "3.0.358",
+        "contentHash": "pq9MYKWHnFsV3qX7/jBMbKVqyoPrJA7OcFcWoo6WSKj5cO04F9tB0KV0iemm65PsIcuH9Ljilwi9l7yFkEFhFw=="
       },
       "Microsoft.CodeAnalysis.BannedApiAnalyzers": {
         "type": "Direct",
@@ -60,9 +60,9 @@
       },
       "xunit.analyzers": {
         "type": "Direct",
-        "requested": "[2.0.0, )",
-        "resolved": "2.0.0",
-        "contentHash": "2UtauxWDa9C6bT7MvFfZkNoFulfflb00jnDU2xeVO9Y58l4Ah2Mv/HiMs4b0zdpK/SfAxpajkgKNMN8zBKa+7Q=="
+        "requested": "[2.4.0, )",
+        "resolved": "2.4.0",
+        "contentHash": "fJIX+GT2UvWVSQZao3edfm39+zRfOHbXVJoU/c0OON2C3fuyO2UWXqvwd/GfDeKbsmNAkHyS34VWtQv0wnydJw=="
       },
       "xunit.runner.visualstudio": {
         "type": "Direct",
@@ -211,8 +211,8 @@
       },
       "Microsoft.Extensions.ObjectPool": {
         "type": "Transitive",
-        "resolved": "10.0.3",
-        "contentHash": "dQKlVXzqflsv5X8iDlAN5YmTL1GcLCrOLKo1s9PNdfjqxeu0S/jmWTfiLGno+8+o1qFL3+VFAH5/ftmypN+sPw=="
+        "resolved": "11.0.1",
+        "contentHash": "6ruj+aEpMjIABqhZ4gBZswbEDIVy7pFzFiVekEt0X1nhujD1AL8BGjm9I2XIO+BDn5ZX8/OzSAZu8Dh7s5JuCg=="
       },
       "Microsoft.TestPlatform.ObjectModel": {
         "type": "Transitive",
@@ -263,8 +263,8 @@
       },
       "Sugiyama": {
         "type": "Transitive",
-        "resolved": "0.12.1",
-        "contentHash": "Coed3BSgRgSPrwv/FYtnnWCma3UCGpsBssSqKtS1EJ8YrYzZJWY/Kjs0iY047uxF3ZWKvxZtzRASow6k5LqkvA=="
+        "resolved": "0.20.2",
+        "contentHash": "yK57Xu344P5RemFUbWturCghCOLW9tZneJ/IFa1Jee480DH59QVn+DmJH3ZhOqywwLq28Ej3iBUK0OCNNmYDbA=="
       },
       "Svg.Animation": {
         "type": "Transitive",
@@ -322,8 +322,8 @@
       },
       "TextMateSharp": {
         "type": "Transitive",
-        "resolved": "2.0.4",
-        "contentHash": "5Pvn+A4zb1IF+ACAVhgw1aGf9kTyx6j7v5hdup7nCS89Nzby8KQAlCfQ54VC/GAsEoQwh4zKa5MKlAaql8nkPg==",
+        "resolved": "2.0.5",
+        "contentHash": "nzoxbQsoB1jNtZVTF+bwc4/hbC3L8RDvWkjvV00p5o0MzViyHYPFxWo3wUXIrpH00it6cEFw7h6hbT9jJX0aeg==",
         "dependencies": {
           "Onigwrap": "1.0.11"
         }
@@ -382,10 +382,10 @@
           "Dock.Model.Inpc": "[12.2.0, )",
           "FluentIcons.Avalonia": "[2.1.345, )",
           "Markdig": "[1.6.0, )",
-          "Mermaider": "[0.12.1, )",
+          "Mermaider": "[0.20.2, )",
           "Svg.Controls.Skia.Avalonia": "[12.0.0.13, )",
           "Sylinko.CSharpMath.Avalonia": "[12.0.0, )",
-          "TextMateSharp.Grammars": "[2.0.4, )"
+          "TextMateSharp.Grammars": "[2.0.5, )"
         }
       },
       "asura.application": {
@@ -569,12 +569,12 @@
       },
       "Mermaider": {
         "type": "CentralTransitive",
-        "requested": "[0.12.1, )",
-        "resolved": "0.12.1",
-        "contentHash": "n/xnYTU+Kg8kJMzNaNwB+3UL1QMbrLIq4hPnjy7f7BiCcLhCuSSj2uokBaOp+M7KgFZzie3SqfW5zV1cWRZOvQ==",
+        "requested": "[0.20.2, )",
+        "resolved": "0.20.2",
+        "contentHash": "weJZMRK0bM7ZhSmi4HjtN68eVBJ681NLwQnWNg25H+vaHGH0LcalXb0YA7sWa0TWvXmGy/yywTHJBMxLWS8w4w==",
         "dependencies": {
-          "Microsoft.Extensions.ObjectPool": "10.0.3",
-          "Sugiyama": "0.12.1"
+          "Microsoft.Extensions.ObjectPool": "11.0.1",
+          "Sugiyama": "0.20.2"
         }
       },
       "ReverseMarkdown": {
@@ -613,11 +613,11 @@
       },
       "TextMateSharp.Grammars": {
         "type": "CentralTransitive",
-        "requested": "[2.0.4, )",
-        "resolved": "2.0.4",
-        "contentHash": "jzOY00q5u5Vs4L9n2m2PnRZDGwWt2uwkOLh7qlVdCx1kkGSn5eaW5XgnYCyTzEbsCwLV2xlEolnNkr/wuIMAbA==",
+        "requested": "[2.0.5, )",
+        "resolved": "2.0.5",
+        "contentHash": "s7YZZokJxVtKeWyU3xc11lDJwZpKZfRZt82+5YVALZr+R4bhhxd9o2yDqyywyAMQvYBMIug7IDcmGa/T/MUXbA==",
         "dependencies": {
-          "TextMateSharp": "2.0.4"
+          "TextMateSharp": "2.0.5"
         }
       }
     }

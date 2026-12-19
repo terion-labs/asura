@@ -20,9 +20,9 @@ internal sealed class WorkspaceRailDragController
         _root = root;
         root.AddHandler(InputElement.PointerPressedEvent, OnWorkspaceSortPressed, RoutingStrategies.Tunnel);
         root.AddHandler(InputElement.PointerMovedEvent, OnWorkspaceSortMoved, RoutingStrategies.Tunnel, handledEventsToo: true);
-        root.AddHandler(InputElement.PointerReleasedEvent, OnWorkspaceSortReleased, RoutingStrategies.Tunnel, handledEventsToo: true);
+        root.AddHandler(InputElement.PointerReleasedEvent, (_, e) => RoutedEventTask.Run(OnWorkspaceSortReleasedAsync(e)), RoutingStrategies.Tunnel, handledEventsToo: true);
         root.AddHandler(InputElement.PointerCaptureLostEvent, OnWorkspaceSortCaptureLost, RoutingStrategies.Bubble, handledEventsToo: true);
-        root.AddHandler(InputElement.KeyDownEvent, OnWorkspaceSortKeyDown, RoutingStrategies.Tunnel);
+        root.AddHandler(InputElement.KeyDownEvent, (_, e) => RoutedEventTask.Run(OnWorkspaceSortKeyDownAsync(e)), RoutingStrategies.Tunnel);
         root.DetachedFromVisualTree += (_, _) => CancelWorkspaceSort();
     }
 
@@ -103,9 +103,8 @@ internal sealed class WorkspaceRailDragController
         }
     }
 
-    private async void OnWorkspaceSortReleased(object? sender, PointerReleasedEventArgs e)
+    private async Task OnWorkspaceSortReleasedAsync(PointerReleasedEventArgs e)
     {
-        _ = sender;
         if (!ReferenceEquals(e.Pointer, _sortPointer))
         {
             return;
@@ -136,9 +135,8 @@ internal sealed class WorkspaceRailDragController
         }
     }
 
-    private async void OnWorkspaceSortKeyDown(object? sender, KeyEventArgs e)
+    private async Task OnWorkspaceSortKeyDownAsync(KeyEventArgs e)
     {
-        _ = sender;
         if (e.Key == Key.Escape && _sortSource is not null)
         {
             CancelWorkspaceSort();

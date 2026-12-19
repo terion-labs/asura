@@ -236,25 +236,33 @@ public sealed partial class DatabaseWorkspaceView : IPanelCommandTarget
             return panel.ApplyQuickFilterAsync(target.Ordinal, filterOperator);
         }
 
+        return command switch
+        {
+            _ when command == BuiltInCommands.DatabaseCopyRow => CopyRowAsync(),
+            _ when command == BuiltInCommands.DatabaseCopyCell => CopyCellAsync(),
+            _ when command == BuiltInCommands.DatabaseCopyColumn => CopyColumnAsync(),
+            _ when command == BuiltInCommands.DatabaseExportPage => ExportPageAsync(),
+            _ when command == BuiltInCommands.DatabaseRefresh => RefreshTableAsync(),
+            _ when command == BuiltInCommands.DatabasePaste => PasteCellAsync(),
+            _ when command == BuiltInCommands.DatabaseSetFromFile => SetFileAsync(),
+            _ when command == BuiltInCommands.DatabaseImportCsv => ImportCsvAsync(),
+            _ when command == BuiltInCommands.DatabaseCopyRowAsJson => CopySelectedRowAsync(static (panel, row) => panel.BuildRowJsonAsync(row), null),
+            _ when command == BuiltInCommands.DatabaseCopyRowAsCsv => CopySelectedRowAsync(static (panel, row) => panel.BuildRowCsvAsync(row), null),
+            _ when command == BuiltInCommands.DatabaseCopyRowAsInsert => CopySelectedRowAsync(static (panel, row) => panel.BuildRowSqlInsertAsync(row), null),
+            _ => RunSynchronousCommand(command),
+        };
+    }
+
+    private Task RunSynchronousCommand(CommandId command)
+    {
         var click = new RoutedEventArgs(MenuItem.ClickEvent);
         Action<object?, RoutedEventArgs>? handler =
             command == BuiltInCommands.DatabaseOpenCellEditor ? OnCellEditorClick
-            : command == BuiltInCommands.DatabaseCopyRow ? OnCopyRowClick
-            : command == BuiltInCommands.DatabaseCopyCell ? OnCopyCellClick
-            : command == BuiltInCommands.DatabaseCopyColumn ? OnCopyColumnClick
-            : command == BuiltInCommands.DatabaseCopyRowAsJson ? OnCopyRowJsonClick
-            : command == BuiltInCommands.DatabaseCopyRowAsCsv ? OnCopyRowCsvClick
-            : command == BuiltInCommands.DatabaseCopyRowAsInsert ? OnCopyRowInsertClick
-            : command == BuiltInCommands.DatabaseExportPage ? OnExportPageClick
-            : command == BuiltInCommands.DatabaseRefresh ? OnRefreshTableClick
-            : command == BuiltInCommands.DatabasePaste ? OnPasteCellClick
             : command == BuiltInCommands.DatabaseSetEmpty ? OnSetEmptyClick
             : command == BuiltInCommands.DatabaseSetNull ? OnSetNullContextClick
             : command == BuiltInCommands.DatabaseSetDefault ? OnSetDefaultContextClick
-            : command == BuiltInCommands.DatabaseSetFromFile ? OnSetFileClick
             : command == BuiltInCommands.DatabaseAddRow ? OnContextAddRowClick
             : command == BuiltInCommands.DatabaseDuplicateRow ? OnDuplicateRowClick
-            : command == BuiltInCommands.DatabaseImportCsv ? OnImportCsvClick
             : command == BuiltInCommands.DatabaseDeleteRow ? OnContextDeleteRowClick
             : null;
         handler?.Invoke(null, click);
