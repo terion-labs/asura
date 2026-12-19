@@ -65,6 +65,43 @@ class DevelopmentEngineTests(unittest.TestCase):
             env=self.environment, capture_output=True, text=True, timeout=20, check=False,
         )
 
+    def test_openconnect_mirrors_only_recover_download_failures(self):
+        # Exercise the production download sequence with small, offline archives.
+        self.write_executable(self.root / "commands/curl", r"""
+            while [ "$1" != "--output" ]; do shift || exit 1; done
+            echo "$3" >> "$REQUESTS"
+            case "$3" in
+                https://github.com/openssl/*) printf reviewed > "$2" ;;
+                https://"$HOST"/*) printf '%s' "$ARCHIVE" > "$2" ;;
+                *) printf partial > "$2"; exit 28 ;;
+            esac
+        """)
+        script = self.script.read_text()
+        downloads = script[script.index("download_archive()"):script.index('tailscale_directory="$(download_module')]
+        digest = hashlib.sha256(b"reviewed").hexdigest()
+        self.script.write_text("set -euo pipefail\n" + downloads)
+        self.environment.update(staging_directory=str(self.root), openconnect_version="9.21", openssl_version="3.6.4",
+                                openconnect_sha256=digest, openssl_sha256=digest)
+        requests = self.root / "requests"
+        hosts = ["www.infradead.org", "distfiles.macports.org", "sources.buildroot.net"]
+        for host, archive, expected_hosts, error in (
+            (hosts[0], "reviewed", hosts[:1] + ["github.com"], None),
+            (hosts[1], "reviewed", hosts[:2] + ["github.com"], None),
+            (hosts[2], "reviewed", hosts + ["github.com"], None),
+            (hosts[1], "corrupt", hosts[:2], "checksum is not reviewed"),
+            ("unavailable", "reviewed", hosts, "No source available"),
+        ):
+            with self.subTest(host=host, archive=archive):
+                requests.write_text("")
+                self.environment.update(REQUESTS=str(requests), HOST=host, ARCHIVE=archive)
+                result = self.run_script()
+                if error:
+                    self.assertNotEqual(0, result.returncode)
+                    self.assertIn(error, result.stderr)
+                else:
+                    self.assertEqual(0, result.returncode, result.stderr)
+                self.assertEqual(expected_hosts, [url.split("/")[2] for url in requests.read_text().splitlines()])
+
     def test_stages_complete_payload_into_empty_managed_output_without_sources(self):
         result = self.run_script("--stage", self.destination, "--rid", "osx-arm64")
         self.assertEqual(0, result.returncode, result.stderr)
