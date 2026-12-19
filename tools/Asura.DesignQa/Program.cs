@@ -290,17 +290,16 @@ internal static class Program
             });
         if (IsWebsiteExport || UsesProductFont)
         {
-            // Website artwork must show the face the real app gets from macOS.
-            // The headless platform cannot ask the host for it, so the export
-            // reads SF Pro Text from disk and makes it the default family that
-            // the app's "$Default" font resolves to.
+            // Headless Skia defaults to Helvetica on macOS. Layout checks
+            // can use the OS font directly. Artwork keeps its explicit OTFs.
+            var systemFont = !IsWebsiteExport && OperatingSystem.IsMacOS();
             builder = builder
                 .With(new FontManagerOptions
                 {
-                    DefaultFamilyName = WebsiteUiFontCollection.FamilyReference,
+                    DefaultFamilyName = WebsiteUiFontCollection.FamilyReference(systemFont),
                 })
                 .ConfigureFonts(fontManager =>
-                    fontManager.AddFontCollection(new WebsiteUiFontCollection()));
+                    fontManager.AddFontCollection(new WebsiteUiFontCollection(systemFont)));
         }
         else
         {
