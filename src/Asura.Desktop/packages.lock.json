@@ -39,11 +39,11 @@
       },
       "Microsoft.Extensions.DependencyInjection": {
         "type": "Direct",
-        "requested": "[10.0.16, )",
-        "resolved": "10.0.16",
-        "contentHash": "lsWeN69Zagl5ohY+2dPJ+QgdAuDGwqPpYQmGgVKZ+o+FHrIB7YaUc9TpmnH+2HFJwtt0sZBTxPRRVr+z4HTbhQ==",
+        "requested": "[11.0.1, )",
+        "resolved": "11.0.1",
+        "contentHash": "jP60yZEsYAVbGHSGHF8oi/QBdDo+X1D0iH21/19Wv5BcUxhCILwjNS3qMAn+IDLiAceN9wXCvBx1VWUaT6Z4YQ==",
         "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.16"
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "11.0.1"
         }
       },
       "Microsoft.Extensions.Logging.Abstractions": {
@@ -855,6 +855,7 @@
           "FirebirdSql.Data.FirebirdClient": "[10.3.4, )",
           "Microsoft.Data.SqlClient": "[6.1.8, )",
           "Microsoft.Data.Sqlite.Core": "[10.0.16, )",
+          "Microsoft.Extensions.DependencyInjection": "[11.0.1, )",
           "Microsoft.Identity.Client.NativeInterop": "[0.20.8, )",
           "MySqlConnector": "[3.0.0, )",
           "Npgsql": "[10.0.4, )",
