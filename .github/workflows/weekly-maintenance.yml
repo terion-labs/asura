@@ -52,12 +52,11 @@ jobs:
           package_json_file: website/package.json
       - name: Refresh website lock without lifecycle scripts
         if: steps.plan.outputs.site == 'true'
-        working-directory: website
         shell: bash
         run: |
-          if ! pnpm install --lockfile-only --ignore-scripts --no-frozen-lockfile --config.minimum-release-age=10080 2>&1 | tee "$RUNNER_TEMP/pnpm.log"; then
+          if ! python3 -B scripts/maintenance/refresh_website.py 2>&1 | tee "$RUNNER_TEMP/pnpm.log"; then
             grep -q ERR_PNPM_NO_MATURE_MATCHING_VERSION "$RUNNER_TEMP/pnpm.log" || exit 1
-            git restore -- package.json pnpm-lock.yaml
+            git restore -- website/package.json website/pnpm-lock.yaml
             echo "Deferred the website batch because pnpm found a dependency under seven days old." >> "$GITHUB_STEP_SUMMARY"
           fi
       - name: Export candidate patch

@@ -2,10 +2,12 @@ from datetime import datetime, timezone
 import json
 from pathlib import Path
 import unittest
+from unittest.mock import patch
 
 from ci_scope import scope
 from plan import choose, TOOLS
 from publish import check_change
+from refresh_website import refresh
 
 
 class MaintenanceTests(unittest.TestCase):
@@ -25,6 +27,35 @@ class MaintenanceTests(unittest.TestCase):
         self.assertIsNone(upgrade("1.2.0", "1.3.0", now.replace(day=8)))
         self.assertIsNone(upgrade("0.2.0", "0.3.0", now))
         self.assertIsNone(upgrade("1.2.0", "2.0.0", now))
+
+    def test_website_refresh_keeps_selected_patches_and_other_direct_resolutions(self):
+        previous = {"dependencies": {"foo": "^1.2.3", "bar": "^2.0.0"},
+                    "devDependencies": {"@scope/dev": "^3.1.0"}}
+        planned = {"dependencies": {"foo": "^1.2.4", "bar": "^2.0.0"},
+                   "devDependencies": {"@scope/dev": "^3.1.1"}}
+
+        def listing(foo, bar, dev):
+            return json.dumps([{
+                "dependencies": {"foo": {"version": foo}, "bar": {"version": bar}},
+                "devDependencies": {"@scope/dev": {"version": dev}},
+            }])
+
+        before = listing("1.2.3", "2.0.2", "3.1.0")
+        with patch("refresh_website.subprocess.run") as run, \
+                patch("refresh_website.subprocess.check_output") as read, \
+                patch.object(Path, "read_text", return_value=json.dumps(planned)):
+            read.side_effect = [before, listing("1.2.4", "2.0.2", "3.1.1")]
+            refresh(previous, planned)
+            run.assert_called_once_with(
+                ["pnpm", "add", "--lockfile-only", "--ignore-scripts",
+                 "--config.minimum-release-age=10080", "foo@1.2.4", "@scope/dev@3.1.1"],
+                cwd=Path("website"), check=True)
+            for drift in (listing("1.3.0", "2.0.2", "3.1.1"),
+                          listing("1.2.4", "2.1.0", "3.1.1"),
+                          listing("1.2.4", "2.0.2", "3.2.0")):
+                read.side_effect = [before, drift]
+                with self.assertRaisesRegex(ValueError, "lock differs"):
+                    refresh(previous, planned)
 
     def test_tools_are_outside_release_catalogs(self):
         for path in Path("licenses").glob("*managed-components.json"):
@@ -58,6 +89,7 @@ class MaintenanceTests(unittest.TestCase):
         workflow = Path(".github/workflows/weekly-maintenance.yml").read_text()
         untrusted, publisher = workflow.split("\n  publish:\n")
         self.assertIn("cron: '17 5 * * 1'", untrusted)
+        self.assertIn("python3 -B scripts/maintenance/refresh_website.py", untrusted)
         self.assertNotIn(": write", untrusted)
         self.assertIn("git apply --cached", publisher)
         self.assertIn("gh pr create --draft --base main", publisher)

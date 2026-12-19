@@ -12,8 +12,10 @@ For a local, read-only scan run `python3 scripts/maintenance/plan.py`.
   [plan.py](../scripts/maintenance/plan.py) and the website. Stable patches must be
   at least seven days old. The first Monday of the month also admits minor updates
   for major versions above zero. Manual runs use the same first-week rule.
-  pnpm also checks the age of dependencies it resolves. If that prevents resolution,
-  the website waits until the next run.
+  The refresh sends exact targets to pnpm while retaining caret ranges in the
+  manifest. Before exporting a patch it checks that each selected direct version
+  matches the plan and all other direct versions stayed put. If pnpm's seven-day
+  age check prevents resolution, the website waits until the next run.
 - Other central NuGet updates stay in the report. Review framework families,
   native assets, database drivers, shipped components and version-specific
   exceptions separately. Update notices, provenance, hashes and release records
