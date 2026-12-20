@@ -216,6 +216,9 @@
   <data name="CopyValueFailed" xml:space="preserve">
     <value>Asura không thể sao chép giá trị đã chọn. {reason}</value>
   </data>
+  <data name="CountQueryRows" xml:space="preserve">
+    <value>Chạy lại truy vấn để đếm tất cả các hàng khớp</value>
+  </data>
   <data name="CsvColumnNameTooLong" xml:space="preserve">
     <value>Tên cột ở hàng đầu tiên của tệp CSV dài hơn {limit} ký tự. Hãy rút ngắn tên cột rồi nhập lại.</value>
   </data>
@@ -1061,6 +1064,9 @@
   </data>
   <data name="RowsPerPageTooltip" xml:space="preserve">
     <value>Số hàng mỗi trang, từ 1 đến 5000</value>
+  </data>
+  <data name="RowsShown" xml:space="preserve">
+    <value>Số hàng hiển thị · {count, number}</value>
   </data>
   <data name="RunSqlName" xml:space="preserve">
     <value>Chạy câu lệnh SQL</value>

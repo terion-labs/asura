@@ -241,7 +241,6 @@ class AcceptanceRun:
         environment = os.environ.copy()
         environment.update(
             {
-                "DISPLAY": ":99",
                 "XDG_SESSION_TYPE": "x11",
                 "SHELL": "/bin/bash",
                 "HOME": str(self.home),
@@ -643,8 +642,6 @@ class AcceptanceRun:
         )
 
     def observe_quick_terminal_hotkey(self) -> None:
-        other_environment = os.environ.copy()
-        other_environment["DISPLAY"] = ":99"
         other_log = (self.output / "x11-other-client.log").open("wb")
         other = subprocess.Popen(
             [
@@ -653,7 +650,6 @@ class AcceptanceRun:
                 "Asura Acceptance Other Client",
                 "Other X11 client used to place keyboard focus outside Asura.",
             ],
-            env=other_environment,
             stdout=other_log,
             stderr=subprocess.STDOUT,
         )
@@ -1032,7 +1028,7 @@ class AcceptanceRun:
             "osArchitecture": platform.machine(),
             "kernel": platform.release(),
             "xdgSessionType": "x11",
-            "display": ":99",
+            "display": os.environ["DISPLAY"],
             "packageExecutable": str(self.executable),
             "packageSha256": package_hash,
             "sourceSnapshotSha256": self.source_digest,

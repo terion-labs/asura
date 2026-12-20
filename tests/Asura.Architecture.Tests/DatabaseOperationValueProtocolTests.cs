@@ -12,6 +12,65 @@ namespace Asura.Architecture.Tests;
 public sealed class DatabaseOperationValueProtocolTests
 {
     [Fact]
+    public async Task Result_batch_preserves_frame_bytes_with_synchronous_chunks_and_never_delays_control_messages()
+    {
+        using var expected = new MemoryStream();
+        using var actual = new CountingStream();
+        using var document = JsonDocument.Parse("[" + string.Join(",", Enumerable.Repeat("123456", 20000)) + "]");
+        DatabaseValue[] values =
+        [
+            DatabaseValue.FromDisplay(null),
+            DatabaseValue.FromDisplay(string.Empty),
+            DatabaseValue.FromDisplay("日本語"),
+            new(42L, DatabaseValueKind.SignedInteger, "42"),
+            new(new string('a', 65535) + "🌐", DatabaseValueKind.Text, "preview", true),
+            new(new byte[65537], DatabaseValueKind.Binary, "bytes", true),
+            new(new int?[] { 1, null, 3 }, DatabaseValueKind.Collection, "array"),
+            new(document.RootElement, DatabaseValueKind.Json, "json", true),
+        ];
+        using (var batch = new DatabaseOperationProtocol.ResultBatch(actual))
+        {
+            foreach (var value in values)
+            {
+                await DatabaseOperationValueProtocol.WriteAsync(expected, value, CancellationToken.None);
+                await DatabaseOperationValueProtocol.WriteAsync(batch, value, CancellationToken.None);
+            }
+            Assert.Equal(0, actual.FlushCount);
+            await batch.FlushAsync(CancellationToken.None);
+        }
+        Assert.Equal(expected.ToArray(), actual.ToArray());
+        Assert.Equal(1, actual.FlushCount);
+        await DatabaseOperationProtocol.WriteFrameAsync(actual, "complete"u8.ToArray(), CancellationToken.None);
+        Assert.Equal(2, actual.FlushCount);
+    }
+
+    [Fact]
+    public async Task Canceled_partial_result_is_never_flushed_on_disposal()
+    {
+        using var wire = new CountingStream();
+        using var stopped = new CancellationTokenSource();
+        using (var batch = new DatabaseOperationProtocol.ResultBatch(wire))
+        {
+            await DatabaseOperationValueProtocol.WriteAsync(batch, DatabaseValue.FromDisplay("pending"), stopped.Token);
+            await stopped.CancelAsync();
+            await Assert.ThrowsAnyAsync<OperationCanceledException>(() => batch.FlushAsync(stopped.Token));
+        }
+        Assert.Equal(0, wire.Length);
+        Assert.Equal(0, wire.FlushCount);
+    }
+
+    private sealed class CountingStream : MemoryStream
+    {
+        public int FlushCount { get; private set; }
+
+        public override Task FlushAsync(CancellationToken cancellationToken)
+        {
+            FlushCount++;
+            return base.FlushAsync(cancellationToken);
+        }
+    }
+
+    [Fact]
     public async Task LargeResultValuesSpillWithoutClippingAndKeepFollowingCellsAligned()
     {
         var text = new string('a', 65_535) + "🌐" + new string('z', 120_000);

@@ -48,7 +48,7 @@
     <Style Selector="Grid.filterValueLine">
       <Setter Property="Grid.Column" Value="3" />
     </Style>
-    <Style Selector="StackPanel.resultPager">
+    <Style Selector="WrapPanel.resultPager">
       <Setter Property="Grid.Column" Value="1" />
     </Style>
 
@@ -69,7 +69,7 @@
       <Setter Property="Margin" Value="{controls:Inset Top=Xs}" />
     </Style>
     <!-- The pager takes a line of its own under the row actions. -->
-    <Style Selector="Grid.databaseData.at-most-640 StackPanel.resultPager">
+    <Style Selector="Grid.databaseData.at-most-640 WrapPanel.resultPager">
       <Setter Property="Grid.Row" Value="1" />
       <Setter Property="Grid.Column" Value="0" />
       <Setter Property="Grid.ColumnSpan" Value="2" />
@@ -463,8 +463,17 @@
                a narrow panel. -->
           <Grid
               Margin="{controls:Inset Horizontal=Sm, Vertical=Sm}"
+              RowDefinitions="Auto,Auto"
               ColumnDefinitions="*,Auto">
+            <TextBlock
+                Grid.ColumnSpan="2"
+                Classes="MiddleTruncated"
+                FontSize="{DynamicResource ShellSecondaryFontSize}"
+                IsVisible="{Binding IsConnected}"
+                Text="{Binding QueryDestination}"
+                ToolTip.Tip="{Binding QueryDestination}" />
             <local:CodeEditBox
+                Grid.Row="1"
                 x:Name="QueryEditorBox"
                 MinHeight="58"
                 MaxHeight="132"
@@ -478,12 +487,14 @@
                 EditorKeyDown="OnQueryEditorKeyDown"
                 AutomationProperties.Name="{x:Static v:DatabaseText.SqlEditorName}" />
             <Button
+                Grid.Row="1"
                 Grid.Column="1"
                 HorizontalAlignment="Right"
                 VerticalAlignment="Top"
                 Margin="{controls:Inset Xs}"
                 Padding="{controls:Inset Xs}"
                 Classes="IconButton"
+                IsVisible="{Binding !IsStatementRunning}"
                 Command="{Binding RunQueryCommand}"
                 ToolTip.Tip="{x:Static vm:ShortcutTips.RunStatement}"
                 AutomationProperties.Name="{x:Static v:DatabaseText.RunSqlName}">
@@ -491,6 +502,20 @@
                   Symbol="Play"
                   FontSize="{DynamicResource ShellIconSizeSm}"
                   Foreground="{DynamicResource ShellTextBrush}" />
+            </Button>
+            <Button
+                Grid.Row="1"
+                Grid.Column="1"
+                HorizontalAlignment="Right"
+                VerticalAlignment="Top"
+                Margin="{controls:Inset Xs}"
+                Padding="{controls:Inset Xs}"
+                Classes="IconButton"
+                IsVisible="{Binding IsStatementRunning}"
+                Command="{Binding StopQueryCommand}"
+                ToolTip.Tip="{x:Static v:CommonText.Stop}"
+                AutomationProperties.Name="{x:Static v:CommonText.Stop}">
+              <icons:SymbolIcon Symbol="Stop" FontSize="{DynamicResource ShellIconSizeSm}" />
             </Button>
           </Grid>
         </Border>
@@ -736,68 +761,72 @@
                   <!-- Paging belongs at the edge: it is about the result set,
                        not about editing rows. The arrows sit together after
                        the position they move, as in a Mac pager. -->
-                  <StackPanel
+                  <WrapPanel
                       Classes="resultPager"
-                      Orientation="Horizontal"
-                      Spacing="{DynamicResource ShellSpaceXs}">
-                    <!-- "Rows per page: 200 · 6 rows". A bare "200 / 6" read
-                         as page 200 of 6. -->
-                    <TextBlock
-                        VerticalAlignment="Center"
-                        Classes="Muted pagerCaption"
-                        FontSize="{DynamicResource ShellSecondaryFontSize}"
-                        Text="{x:Static v:DatabaseText.RowsPerPageLabel}" />
-                    <TextBox
-                        Width="{controls:TextScaled 52}"
-                        Classes="Dense"
-                        HorizontalContentAlignment="Center"
-                        Text="{Binding PageLimitText, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
-                        IsEnabled="{Binding CanChangePageLimit}"
-                        KeyDown="OnPageLimitKeyDown"
-                        ToolTip.Tip="{x:Static v:DatabaseText.RowsPerPageTooltip}"
-                        AutomationProperties.Name="{x:Static v:DatabaseText.RowsPerPageName}"
-                        AutomationProperties.HelpText="{x:Static v:DatabaseText.RowsPerPageHelp}" />
-                    <TextBlock
-                        VerticalAlignment="Center"
-                        Classes="Muted"
-                        FontSize="{DynamicResource ShellSecondaryFontSize}"
-                        Text="·" />
-                    <TextBlock
-                        VerticalAlignment="Center"
-                        Classes="Muted"
-                        FontSize="{DynamicResource ShellSecondaryFontSize}"
-                        Text="{Binding TotalRowsText}"
-                        AutomationProperties.Name="{x:Static v:DatabaseText.TotalRowsName}" />
-                    <TextBlock
-                        VerticalAlignment="Center"
-                        Classes="Muted"
-                        FontSize="{DynamicResource ShellSecondaryFontSize}"
-                        Text="·" />
-                    <TextBlock
-                        VerticalAlignment="Center"
-                        Classes="Muted"
-                        FontSize="{DynamicResource ShellSecondaryFontSize}"
-                        Text="{Binding PagePositionText}"
-                        AutomationProperties.Name="{x:Static v:DatabaseText.PagePositionName}" />
-                    <StackPanel Orientation="Horizontal">
+                      ItemSpacing="{DynamicResource ShellSpaceSm}"
+                      LineSpacing="{DynamicResource ShellSpaceXs}">
+                    <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
+                      <!-- "Rows per page: 200 · 6 rows". A bare "200 / 6" read
+                           as page 200 of 6. -->
+                      <TextBlock
+                          VerticalAlignment="Center"
+                          Classes="Muted pagerCaption"
+                          FontSize="{DynamicResource ShellSecondaryFontSize}"
+                          Text="{x:Static v:DatabaseText.RowsPerPageLabel}" />
+                      <TextBox
+                          Width="{controls:TextScaled 52}"
+                          Classes="Dense"
+                          HorizontalContentAlignment="Center"
+                          Text="{Binding PageLimitText, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                          IsEnabled="{Binding CanChangePageLimit}"
+                          KeyDown="OnPageLimitKeyDown"
+                          ToolTip.Tip="{x:Static v:DatabaseText.RowsPerPageTooltip}"
+                          AutomationProperties.Name="{x:Static v:DatabaseText.RowsPerPageName}"
+                          AutomationProperties.HelpText="{x:Static v:DatabaseText.RowsPerPageHelp}" />
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
+                      <TextBlock
+                          VerticalAlignment="Center"
+                          Classes="Muted"
+                          FontSize="{DynamicResource ShellSecondaryFontSize}"
+                          Text="{Binding TotalRowsText}"
+                          AutomationProperties.Name="{x:Static v:DatabaseText.TotalRowsName}" />
                       <Button
                           Classes="IconButton"
-                          Click="OnPreviousPageClick"
-                          IsEnabled="{Binding CanGoToPreviousPage}"
-                          ToolTip.Tip="{x:Static v:DatabaseText.PreviousPageTooltip}"
-                          AutomationProperties.Name="{x:Static v:DatabaseText.PreviousPageName}">
-                        <icons:SymbolIcon Symbol="ChevronLeft" FontSize="{DynamicResource ShellIconSizeXs}" />
-                      </Button>
-                      <Button
-                          Classes="IconButton"
-                          Click="OnNextPageClick"
-                          IsEnabled="{Binding CanGoToNextPage}"
-                          ToolTip.Tip="{x:Static v:DatabaseText.NextPageTooltip}"
-                          AutomationProperties.Name="{x:Static v:DatabaseText.NextPageName}">
-                        <icons:SymbolIcon Symbol="ChevronRight" FontSize="{DynamicResource ShellIconSizeXs}" />
+                          IsVisible="{Binding ShowQueryCount}"
+                          Command="{Binding CountQueryCommand}"
+                          ToolTip.Tip="{x:Static v:DatabaseText.CountQueryRows}"
+                          AutomationProperties.Name="{x:Static v:DatabaseText.CountQueryRows}">
+                        <icons:SymbolIcon Symbol="NumberSymbol" FontSize="{DynamicResource ShellIconSizeXs}" />
                       </Button>
                     </StackPanel>
-                  </StackPanel>
+                    <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
+                      <TextBlock
+                          VerticalAlignment="Center"
+                          Classes="Muted"
+                          FontSize="{DynamicResource ShellSecondaryFontSize}"
+                          Text="{Binding PagePositionText}"
+                          AutomationProperties.Name="{x:Static v:DatabaseText.PagePositionName}" />
+                      <StackPanel Orientation="Horizontal">
+                        <Button
+                            Classes="IconButton"
+                            Click="OnPreviousPageClick"
+                            IsEnabled="{Binding CanGoToPreviousPage}"
+                            ToolTip.Tip="{x:Static v:DatabaseText.PreviousPageTooltip}"
+                            AutomationProperties.Name="{x:Static v:DatabaseText.PreviousPageName}">
+                          <icons:SymbolIcon Symbol="ChevronLeft" FontSize="{DynamicResource ShellIconSizeXs}" />
+                        </Button>
+                        <Button
+                            Classes="IconButton"
+                            Click="OnNextPageClick"
+                            IsEnabled="{Binding CanGoToNextPage}"
+                            ToolTip.Tip="{x:Static v:DatabaseText.NextPageTooltip}"
+                            AutomationProperties.Name="{x:Static v:DatabaseText.NextPageName}">
+                          <icons:SymbolIcon Symbol="ChevronRight" FontSize="{DynamicResource ShellIconSizeXs}" />
+                        </Button>
+                      </StackPanel>
+                    </StackPanel>
+                  </WrapPanel>
 
                   <!-- Why the rows cannot be changed, on a line of its own
                        where it can be read whole rather than clipped at the
