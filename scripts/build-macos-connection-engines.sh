@@ -165,15 +165,21 @@ download_module() {
     local version="$2"
     local expected_sum="$3"
     local metadata
-    metadata="$(go mod download -json "${module}@${version}")"
-    local actual_sum
-    actual_sum="$(python3 -c 'import json,sys; print(json.load(sys.stdin)["Sum"])' <<< "${metadata}")"
-    if [[ "${actual_sum}" != "${expected_sum}" ]]; then
-        echo "The downloaded ${module} ${version} source checksum is not reviewed." >&2
-        exit 1
+    if ! metadata="$(go mod download -json "${module}@${version}")"; then
+        echo "Could not download ${module}@${version}." >&2
+        return 1
     fi
-
-    python3 -c 'import json,sys; print(json.load(sys.stdin)["Dir"])' <<< "${metadata}"
+    python3 -c '
+import json, os, sys
+name, expected = sys.argv[1:]
+module = json.load(sys.stdin)
+if module.get("Sum") != expected:
+    sys.exit(f"The downloaded {name} source checksum is not reviewed.")
+directory = module.get("Dir")
+if not directory or not os.path.isdir(directory):
+    sys.exit(f"Missing source directory for {name}.")
+print(directory)
+' "${module}@${version}" "${expected_sum}" <<< "${metadata}"
 }
 
 source_directory="${staging_directory}/sources"
@@ -350,6 +356,17 @@ linked_modules="${staging_directory}/linked-modules.tsv"
     done
 } | LC_ALL=C sort -u > "${linked_modules}"
 
+# Collect notices from the same source directories that built the binaries.
+# Re-downloading every linked module outside the build graph can require a
+# second proxy lookup even after both executables compiled successfully.
+module_sources="${staging_directory}/module-sources.tsv"
+(
+    cd "${tailscale_directory}"
+    GOPROXY=off go list -mod=readonly -deps \
+        -f '{{with .Module}}{{.Path}}{{"\t"}}{{.Version}}{{"\t"}}{{.Dir}}{{end}}' \
+        ./cmd/tailscale ./cmd/tailscaled
+) | LC_ALL=C sort -u > "${module_sources}"
+
 notices="${staging_directory}/THIRD-PARTY-NOTICES.md"
 {
     printf '# Bundled connection engine notices\n\n'
@@ -359,8 +376,12 @@ notices="${staging_directory}/THIRD-PARTY-NOTICES.md"
         if [[ "${module}:${version}" == "${tailscale_module}:${tailscale_version}" ]]; then
             module_directory="${tailscale_directory}"
         else
-            module_directory="$(go mod download -json "${module}@${version}" \
-                | python3 -c 'import json,sys; print(json.load(sys.stdin)["Dir"])')"
+            module_directory="$(awk -F '\t' -v path="${module}" -v version="${version}" \
+                '$1 == path && $2 == version { print $3 }' "${module_sources}")"
+            if [[ ! -d "${module_directory}" ]]; then
+                echo "Expected one source directory for linked module ${module}@${version}." >&2
+                exit 1
+            fi
         fi
         license_source="$(find "${module_directory}" -maxdepth 1 -type f \
             \( -iname 'LICENSE*' -o -iname 'COPYING*' -o -iname 'NOTICE*' \) \
@@ -386,7 +407,7 @@ notices="${staging_directory}/THIRD-PARTY-NOTICES.md"
         printf '\n```\n'
     done
 } > "${notices}"
-rm "${linked_modules}"
+rm "${linked_modules}" "${module_sources}"
 
 manifest="${staging_directory}/MANIFEST.sha256"
 (

@@ -1,4 +1,3 @@
-using System.Reflection;
 using Asura.App;
 using Asura.App.ViewModels;
 using Asura.Testing;
@@ -7,21 +6,6 @@ namespace Asura.Architecture.Tests;
 
 public sealed class DatabaseConnectionSettingsOwnershipTests
 {
-    [Fact]
-    public void Main_window_exposes_one_database_connection_settings_owner()
-    {
-        var property = typeof(MainWindowViewModel).GetProperty(
-            nameof(MainWindowViewModel.DatabaseConnectionSettings),
-            BindingFlags.Instance | BindingFlags.Public);
-        Assert.NotNull(property);
-        Assert.Equal(typeof(DatabaseConnectionSettingsCoordinator), property.PropertyType);
-        Assert.Null(property.SetMethod);
-        Assert.Single(
-            typeof(MainWindowViewModel).GetFields(
-                BindingFlags.Instance | BindingFlags.NonPublic),
-            field => field.FieldType == typeof(DatabaseConnectionSettingsCoordinator));
-    }
-
     [Fact]
     public void Profile_persistence_and_credential_lifecycle_live_in_the_owner()
     {

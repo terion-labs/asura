@@ -3,7 +3,7 @@
 Every string a person reads in Asura comes from the `.resx` files in this
 folder, one per area: `Common.resx`, `Git.resx`, `Settings.resx`, and so on.
 English is the neutral file and the fallback. A translation is a file with a
-culture suffix beside it, such as `Git.ru.resx`. See `docs/i18n-plan.md` for
+culture suffix beside it, such as `Git.uk.resx`. See `docs/i18n-plan.md` for
 the design.
 
 ## Adding a message
