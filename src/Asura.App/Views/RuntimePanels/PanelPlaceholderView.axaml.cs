@@ -56,6 +56,10 @@ public sealed partial class PanelPlaceholderView : UserControl
 
     public event EventHandler<RoutedEventArgs>? OpenScreenRequested;
 
+    public event EventHandler<RoutedEventArgs>? OpenWorkspaceRequested;
+
+    public event EventHandler<RoutedEventArgs>? OpenRecentSessionRequested;
+
     public event EventHandler<RoutedEventArgs>? ShowCommandPaletteRequested;
 
     public event EventHandler<RoutedEventArgs>? ShowLayoutDesignerRequested;
@@ -127,6 +131,12 @@ public sealed partial class PanelPlaceholderView : UserControl
 
     private void OnOpenScreenClick(object? sender, RoutedEventArgs e) =>
         OpenScreenRequested?.Invoke(sender, e);
+
+    private void OnOpenWorkspaceClick(object? sender, RoutedEventArgs e) =>
+        OpenWorkspaceRequested?.Invoke(sender, e);
+
+    private void OnOpenRecentSessionClick(object? sender, RoutedEventArgs e) =>
+        OpenRecentSessionRequested?.Invoke(sender, e);
 
     private void OnShowCommandPaletteClick(object? sender, RoutedEventArgs e) =>
         ShowCommandPaletteRequested?.Invoke(sender, e);

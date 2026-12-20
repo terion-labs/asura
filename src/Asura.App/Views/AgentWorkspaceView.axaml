@@ -86,6 +86,22 @@
       <Setter Property="Padding" Value="{controls:Inset Horizontal=Xs}" />
       <Setter Property="VerticalContentAlignment" Value="Center" />
     </Style>
+    <!-- On a narrow toolbar the approval mode gets the line beside
+         Attach. Keep the model, context and submission controls together. -->
+    <Style Selector="Button#AgentModelPickerButton">
+      <Setter Property="Grid.Column" Value="2" />
+    </Style>
+    <Style Selector="Grid#AgentComposerToolbar.at-most-500 Button#AgentAccessModeButton">
+      <Setter Property="Grid.ColumnSpan" Value="5" />
+    </Style>
+    <Style Selector="Grid#AgentComposerToolbar.at-most-500 Button#AgentModelPickerButton">
+      <Setter Property="Grid.Row" Value="1" />
+      <Setter Property="Grid.Column" Value="0" />
+      <Setter Property="Grid.ColumnSpan" Value="3" />
+    </Style>
+    <Style Selector="Grid#AgentComposerToolbar.at-most-500 Button#AgentContextWindowButton, Grid#AgentComposerToolbar.at-most-500 Button.ComposerAction">
+      <Setter Property="Grid.Row" Value="1" />
+    </Style>
     <Style Selector="Button.ComposerAction">
       <Setter Property="MinWidth" Value="{controls:TextScaled 34}" />
       <Setter Property="Margin" Value="{controls:Inset Left=Xs}" />
@@ -973,8 +989,8 @@
           VerticalAlignment="Center"
           IsVisible="{Binding AgentChat.HasNoProvider, FallbackValue=False}"
           Kind="Offline"
-          Heading="{x:Static v:AgentText.ConnectProviderHeading}"
-          Body="{x:Static v:AgentText.ConnectProviderBody}">
+          Heading="{Binding AgentChat.ProviderSetupHeading}"
+          Body="{Binding AgentChat.ProviderSetupBody}">
         <StackPanel HorizontalAlignment="Center" Spacing="{DynamicResource ShellSpaceSm}">
           <Button Classes="PrimaryButton" Click="OnShowAgentSettingsClick" Content="{x:Static v:AgentText.AiSettingsButton}" AutomationProperties.Name="{x:Static v:AgentText.AiSettingsButton}" AutomationProperties.HelpText="{x:Static ac:AgentTextConverters.SetupCredentialsHelp}" />
           <Button Classes="DestructiveButton" Click="OnClearAgentChatClick" Content="{x:Static v:AgentText.ClearAgentSessionButton}" IsVisible="{Binding AgentChat.CanClear}" AutomationProperties.Name="{x:Static v:AgentText.ClearAgentSessionName}" />
@@ -1272,6 +1288,8 @@
           <Grid
               x:Name="AgentComposerToolbar"
               Grid.Row="2"
+              controls:WidthClasses.AtMost="500"
+              RowDefinitions="Auto,Auto"
               ColumnDefinitions="Auto,*,*,Auto,Auto,Auto"
               ColumnSpacing="0"
               IsVisible="{Binding !AgentChat.HasFailedTurn}">
@@ -1292,13 +1310,14 @@
                 HorizontalContentAlignment="Stretch"
                 Classes="TextButton ComposerControl ComposerSelector"
                 IsEnabled="{Binding AgentChat.CanUseComposerOptions, FallbackValue=False}"
-                ToolTip.Tip="{Binding AgentChat.AccessModeLabel}"
+                ToolTip.Tip="{Binding AgentChat.AccessModeHelp}"
+                AutomationProperties.HelpText="{Binding AgentChat.AccessModeHelp}"
                 AutomationProperties.Name="{x:Static v:AgentText.ApprovalModeButtonName}">
               <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceXs}">
                 <TextBlock
                     VerticalAlignment="Center"
                     Text="{Binding AgentChat.AccessModeLabel}"
-                    TextTrimming="CharacterEllipsis" />
+                    TextWrapping="Wrap" />
                 <icons:SymbolIcon Grid.Column="1" Symbol="ChevronDown" FontSize="{DynamicResource ShellIconSizeXs}" VerticalAlignment="Center" />
               </Grid>
               <!-- A pop-up menu of the two modes, the current one checked: the
@@ -1326,7 +1345,6 @@
             </Button>
             <Button
                 x:Name="AgentModelPickerButton"
-                Grid.Column="2"
                 Margin="0"
                 MinWidth="0"
                 HorizontalAlignment="Stretch"
@@ -1334,6 +1352,7 @@
                 Classes="TextButton ComposerControl ComposerSelector"
                 IsEnabled="{Binding AgentChat.CanUseModelPicker}"
                 ToolTip.Tip="{Binding AgentChat.SelectedModelName}"
+                AutomationProperties.HelpText="{Binding AgentChat.SelectedModelName}"
                 AutomationProperties.Name="{x:Static v:AgentText.ModelPickerButtonName}">
               <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceXs}">
                 <TextBlock

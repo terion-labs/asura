@@ -245,11 +245,14 @@ public sealed class AgentWorkspaceViewContractTests
 , StringComparison.Ordinal) && string.Equals(AttributeValue(element, "AutomationProperties.Name")
 , "Choose how AI actions are approved", StringComparison.Ordinal));
         Assert.Equal("0", AttributeValue(accessMode, "MinWidth"));
-        Assert.Contains(
-            accessMode.Descendants(),
-            element => string.Equals(element.Name.LocalName, "TextBlock"
-, StringComparison.Ordinal) && string.Equals(AttributeValue(element, "TextTrimming")
-, "CharacterEllipsis", StringComparison.Ordinal));
+        Assert.Equal(
+            "{Binding AgentChat.AccessModeHelp}",
+            AttributeValue(accessMode, "AutomationProperties.HelpText"));
+        var modeLabel = Assert.Single(accessMode.Descendants(),
+            element => string.Equals(AttributeValue(element, "Text"),
+                "{Binding AgentChat.AccessModeLabel}", StringComparison.Ordinal));
+        Assert.Equal("Wrap", AttributeValue(modeLabel, "TextWrapping"));
+        Assert.Null(AttributeValue(modeLabel, "TextTrimming"));
         var modelPicker = FindNamedElement(root, "AgentModelPickerButton");
         Assert.Equal("0", AttributeValue(modelPicker, "MinWidth"));
         Assert.Contains(

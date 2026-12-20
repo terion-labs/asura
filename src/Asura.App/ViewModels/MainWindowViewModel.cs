@@ -4023,6 +4023,50 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             cancellationToken);
     }
 
+    internal async Task<bool> ActivateLauncherPanelAsync(
+        LauncherSearchTarget.OpenPanel target,
+        CancellationToken cancellationToken)
+    {
+        var workspace = OpenWorkspaces.FirstOrDefault(item => item.Id == target.WorkspaceId);
+        var tab = workspace?.Tabs.FirstOrDefault(item => item.Id == target.TabId);
+        var panel = tab?.Panels.FirstOrDefault(item => item.Id == target.PanelId);
+        if (_disposed || _shutdownStarted || cancellationToken.IsCancellationRequested)
+        {
+            return false;
+        }
+
+        if (workspace is null || tab is null || panel is null || panel.Kind == PanelKind.Placeholder)
+        {
+            SetError(WorkspacesText.PanelGoneFromTab);
+            return false;
+        }
+
+        if (!ReferenceEquals(RuntimeWorkspace, workspace))
+        {
+            await WorkspaceAutoSave.FlushAsync();
+            if (_disposed || _shutdownStarted || cancellationToken.IsCancellationRequested)
+            {
+                return false;
+            }
+
+            if (!OpenWorkspaces.Contains(workspace) || !workspace.Tabs.Contains(tab) || !tab.Panels.Contains(panel))
+            {
+                SetError(WorkspacesText.PanelGoneFromTab);
+                return false;
+            }
+
+            ReactivateRuntimeWorkspace(workspace);
+        }
+
+        Route = ShellRoute.Workspace;
+        if (panel.IsCollapsed)
+        {
+            tab.RestorePanel(panel.Id);
+        }
+
+        return await ActivatePanelAsync(panel.Id, cancellationToken) && ReferenceEquals(ActivePanel, panel);
+    }
+
     public async Task<bool> ActivatePanelAsync(
         PanelInstanceId panelId,
         CancellationToken cancellationToken = default)
@@ -10072,6 +10116,13 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                     : null,
                 PanelSearchTerms(() => ShellText.PanelTypeGitKeywords)),
         ]);
+
+        candidates.AddRange(
+            from workspace in OpenWorkspaces
+            from tab in workspace.Tabs
+            from panel in tab.Panels
+            where panel.Kind != PanelKind.Placeholder
+            select LauncherSearchResultViewModel.ForOpenPanel(workspace, tab, panel));
 
         // Captured once: the window reads the focused element's facts, which
         // takes a walk of the visual tree.

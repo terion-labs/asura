@@ -11,6 +11,21 @@ namespace Asura.App.Tests;
 public sealed partial class AgentChatViewModelTests
 {
     [Fact]
+    public void Disabled_provider_is_identified_instead_of_asking_to_add_it_again()
+    {
+        using var runtime = new StubGovernedRuntime();
+        using var profiles = new StubProfileRuntime
+        {
+            Profiles = [Provider("disabled", "Existing profile", 0, isEnabled: false)],
+        };
+        using var chat = new AgentChatViewModel(runtime, profiles, ImmediateUiThreadDispatcher.Instance);
+
+        Assert.True(chat.HasNoProvider);
+        Assert.Equal("Provider unavailable", chat.ProviderSetupHeading);
+        Assert.Equal("Disabled · Existing profile", chat.ProviderSetupBody);
+    }
+
+    [Fact]
     public void No_provider_leaves_only_the_empty_state()
     {
         using var runtime = new StubGovernedRuntime();

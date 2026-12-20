@@ -619,7 +619,10 @@ public sealed partial class MainWindow : Window
     {
         _ = sender;
         _ = e;
-        if (ViewModel.RuntimeWorkspace is { } runtime
+        // Providers and credentials are shared. The workspace override
+        // editor cannot resolve a missing or disabled provider.
+        if (ViewModel.AgentChat is { HasProvider: true, SelectedProvider: not null }
+            && ViewModel.RuntimeWorkspace is { } runtime
             && ViewModel.TryGetWorkspaceDefinitionId(runtime.Id, out var workspaceId))
         {
             await EditWorkspaceAsync(workspaceId, WorkspaceSettingsSection.Ai);
@@ -1907,6 +1910,9 @@ public sealed partial class MainWindow : Window
     {
         switch (target)
         {
+            case LauncherSearchTarget.OpenPanel panel:
+                await OpenRuntimeWorkspaceAsync(token => ViewModel.ActivateLauncherPanelAsync(panel, token));
+                break;
             case LauncherSearchTarget.CreatePanel createPanel:
                 await ExecuteCreatePanelTargetAsync(createPanel.Kind);
                 break;
@@ -1951,41 +1957,10 @@ public sealed partial class MainWindow : Window
         }
     }
 
-    private async Task ExecuteCreatePanelTargetAsync(PanelKind kind)
-    {
-        switch (kind)
-        {
-            case PanelKind.Terminal:
-                await RequestNewTerminalAsync();
-                break;
-            case PanelKind.FileViewer:
-                await RequestNewFileViewerAsync();
-                break;
-            case PanelKind.Browser:
-                await RequestNewBrowserAsync();
-                break;
-            case PanelKind.Statistics:
-                await RequestNewStatisticsAsync();
-                break;
-            case PanelKind.ProcessMonitor:
-                await RequestNewProcessMonitorAsync();
-                break;
-            case PanelKind.DatabaseViewer:
-                await RequestNewDatabaseAsync();
-                break;
-            case PanelKind.Kubernetes:
-                await RequestNewKubernetesAsync();
-                break;
-            case PanelKind.Docker:
-                await RequestNewDockerAsync();
-                break;
-            case PanelKind.Git:
-                await RequestNewGitAsync();
-                break;
-            default:
-                throw new ArgumentOutOfRangeException(nameof(kind), kind, null);
-        }
-    }
+    private Task ExecuteCreatePanelTargetAsync(PanelKind kind) =>
+        kind == PanelKind.Terminal
+            ? RequestNewTerminalAsync()
+            : RequestNewAdapterTabAsync(kind);
 
     private async Task ExecuteCommandPaletteCommandAsync(
         LauncherSearchTarget.Command command)

@@ -1764,25 +1764,77 @@
                   Heading="{x:Static v:SettingsText.NavAILabel}"
                   Description="{x:Static v:SettingsText.AiChooseAgentDefaultsConnectDescription}" />
 
+              <!-- The Mac list pattern: select a provider, then – below the
+                   list, its context menu, or Delete removes it. -->
               <controls:SettingsGroup
-                  Heading="{x:Static v:SettingsText.AiSystemPromptHeading}"
-                  Description="{x:Static v:SettingsText.AiBaseInstructionsAddedEveryDescription}">
-                <StackPanel Margin="{DynamicResource ShellSettingsGroupContentPadding}" Spacing="{DynamicResource ShellSpaceSm}">
-                  <TextBox
-                      MinHeight="160"
-                      MaxLength="8000"
-                      AcceptsReturn="True"
-                      TextWrapping="Wrap"
-                      VerticalContentAlignment="Top"
-                      Text="{Binding DefaultAgentPolicy.SystemPrompt, Mode=TwoWay}"
-                      PlaceholderText="{x:Static v:SettingsText.AiAddInstructionsHowAgentWatermark}"
-                      AutomationProperties.Name="{x:Static v:SettingsText.AiDefaultAgentSystemPromptAccessibleName}" />
-                  <TextBlock
-                      HorizontalAlignment="Right"
-                      Classes="Muted"
-                      FontSize="{DynamicResource ShellSecondaryFontSize}"
-                      Text="{Binding DefaultAgentPolicy.SystemPromptUsage}" />
-                </StackPanel>
+                  Heading="{x:Static v:SettingsText.AiProvidersHeading}"
+                  Description="{x:Static v:SettingsText.AiModelProvidersSharedAllWorkspacesDescription}">
+                <Panel>
+                  <StackPanel IsVisible="{Binding HasAiProviders}">
+                    <ListBox
+                        x:Name="AiProviderList"
+                        Classes="Rows Separated"
+                        ItemsSource="{Binding AiProviderDefinitions}"
+                        AutomationProperties.Name="{x:Static v:SettingsText.AiAIProvidersAccessibleName}">
+                      <ListBox.ItemTemplate>
+                        <DataTemplate x:DataType="vm:AiProviderProfileItemViewModel">
+                          <Grid Margin="{DynamicResource ShellListRowPadding}" Background="Transparent" ColumnDefinitions="Auto,2*,2*,Auto" ColumnSpacing="{DynamicResource ShellSpaceMd}">
+                            <Grid.ContextMenu>
+                              <ContextMenu>
+                                <MenuItem Header="{x:Static v:CommonText.EditEllipsis}" Click="OnEditAiProviderClick" />
+                                <Separator />
+                                <MenuItem Header="{x:Static v:SettingsText.BrowserDeleteMenuItem}" Click="OnDeleteAiProviderClick" />
+                              </ContextMenu>
+                            </Grid.ContextMenu>
+                            <controls:IdentityTile VerticalAlignment="Center" Tint="{DynamicResource ShellSurfaceHoverBrush}" Foreground="{DynamicResource ShellTextBrush}" Symbol="Bot" />
+                            <StackPanel Grid.Column="1" Spacing="{DynamicResource ShellSettingsLabelSpacing}">
+                              <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
+                                <TextBlock Text="{Binding Name}" />
+                                <TextBlock VerticalAlignment="Center" Classes="Eyebrow" Text="{Binding Kind}" />
+                              </StackPanel>
+                              <TextBlock Classes="Muted MiddleTruncated" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding Endpoint}" />
+                              <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding DefaultModel, Converter={x:Static converters:SettingsTextConverters.ProviderDefaultModel}}" />
+                            </StackPanel>
+                            <StackPanel Grid.Column="2" Spacing="{DynamicResource ShellSettingsLabelSpacing}">
+                              <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
+                                <TextBlock Text="{Binding Status}" />
+                                <TextBlock VerticalAlignment="Center" Classes="Eyebrow" Text="{Binding Order, Converter={x:Static converters:SettingsTextConverters.ProviderOrder}}" />
+                              </StackPanel>
+                              <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding StatusDetail}" TextWrapping="Wrap" />
+                            </StackPanel>
+                            <Button Grid.Column="3" VerticalAlignment="Center" Classes="SecondaryButton" Click="OnEditAiProviderClick" Content="{x:Static v:CommonText.EditEllipsis}" AutomationProperties.Name="{Binding Name, Converter={x:Static converters:SettingsTextConverters.EditAiProvider}}" />
+                          </Grid>
+                        </DataTemplate>
+                      </ListBox.ItemTemplate>
+                    </ListBox>
+                    <Border Classes="ListActionBar">
+                      <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
+                        <Button
+                            Classes="IconButton"
+                            Click="OnAddAiProviderClick"
+                            ToolTip.Tip="{x:Static v:SettingsText.AiAddProviderTooltip}"
+                            AutomationProperties.Name="{x:Static v:SettingsText.AiAddAIProviderAccessibleName}">
+                          <icons:SymbolIcon Symbol="Add" FontSize="{DynamicResource ShellIconSizeSm}" />
+                        </Button>
+                        <Button
+                            x:Name="DeleteAiProviderButton"
+                            Classes="IconButton"
+                            Click="OnDeleteAiProviderClick"
+                            IsEnabled="False"
+                            ToolTip.Tip="{x:Static v:SettingsText.AiDeleteProviderTooltip}"
+                            AutomationProperties.Name="{x:Static v:SettingsText.AiDeleteSelectedAIProviderAccessibleName}">
+                          <icons:SymbolIcon Symbol="Subtract" FontSize="{DynamicResource ShellIconSizeSm}" />
+                        </Button>
+                      </StackPanel>
+                    </Border>
+                  </StackPanel>
+                  <controls:SettingRow
+                      IsVisible="{Binding HasNoAiProviders}"
+                      Label="{x:Static v:SettingsText.AiNoProviderConfiguredHeading}"
+                      Description="{x:Static v:SettingsText.AiAddProviderStartUsingDescription}">
+                    <Button Classes="SecondaryButton" Click="OnAddAiProviderClick" Content="{x:Static v:SettingsText.AiAddProviderButton}" AutomationProperties.Name="{x:Static v:SettingsText.AiAddFirstAIProviderAccessibleName}" />
+                  </controls:SettingRow>
+                </Panel>
               </controls:SettingsGroup>
 
               <!-- One row per choice, as a grouped form: the provider, the
@@ -1792,10 +1844,6 @@
               <controls:SettingsGroup
                   Heading="{x:Static v:SettingsText.AiDefaultAgentConfigurationHeading}"
                   Description="{x:Static v:SettingsText.AiDefaultEveryWorkspaceAgentDescription}">
-                <controls:Callout
-                    Glyph="Bot"
-                    Text="{x:Static v:SettingsText.AiAddProviderBelowThenText}"
-                    IsVisible="{Binding HasNoAiProviders}" />
                 <controls:SettingRow Label="{x:Static v:SettingsText.AiProviderProfileLabel}" IsVisible="{Binding HasAiProviders}">
                   <Panel HorizontalAlignment="Right">
                     <ComboBox
@@ -2126,80 +2174,6 @@
                 </controls:SettingsGroup.Footer>
               </controls:SettingsGroup>
 
-              <!-- The Mac list pattern: select a provider, then – below the
-                   list, its context menu, or Delete removes it. -->
-              <controls:SettingsGroup
-                  Heading="{x:Static v:SettingsText.AiProvidersHeading}"
-                  Description="{x:Static v:SettingsText.AiModelProvidersSharedAllWorkspacesDescription}">
-                <Panel>
-                  <StackPanel IsVisible="{Binding HasAiProviders}">
-                    <ListBox
-                        x:Name="AiProviderList"
-                        Classes="Rows Separated"
-                        ItemsSource="{Binding AiProviderDefinitions}"
-                        AutomationProperties.Name="{x:Static v:SettingsText.AiAIProvidersAccessibleName}">
-                      <ListBox.ItemTemplate>
-                        <DataTemplate x:DataType="vm:AiProviderProfileItemViewModel">
-                          <Grid Margin="{DynamicResource ShellListRowPadding}" Background="Transparent" ColumnDefinitions="Auto,2*,2*,Auto" ColumnSpacing="{DynamicResource ShellSpaceMd}">
-                            <Grid.ContextMenu>
-                              <ContextMenu>
-                                <MenuItem Header="{x:Static v:CommonText.EditEllipsis}" Click="OnEditAiProviderClick" />
-                                <Separator />
-                                <MenuItem Header="{x:Static v:SettingsText.BrowserDeleteMenuItem}" Click="OnDeleteAiProviderClick" />
-                              </ContextMenu>
-                            </Grid.ContextMenu>
-                            <controls:IdentityTile VerticalAlignment="Center" Tint="{DynamicResource ShellSurfaceHoverBrush}" Foreground="{DynamicResource ShellTextBrush}" Symbol="Bot" />
-                            <StackPanel Grid.Column="1" Spacing="{DynamicResource ShellSettingsLabelSpacing}">
-                              <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
-                                <TextBlock Text="{Binding Name}" />
-                                <TextBlock VerticalAlignment="Center" Classes="Eyebrow" Text="{Binding Kind}" />
-                              </StackPanel>
-                              <TextBlock Classes="Muted MiddleTruncated" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding Endpoint}" />
-                              <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding DefaultModel, Converter={x:Static converters:SettingsTextConverters.ProviderDefaultModel}}" />
-                            </StackPanel>
-                            <StackPanel Grid.Column="2" Spacing="{DynamicResource ShellSettingsLabelSpacing}">
-                              <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
-                                <TextBlock Text="{Binding Status}" />
-                                <TextBlock VerticalAlignment="Center" Classes="Eyebrow" Text="{Binding Order, Converter={x:Static converters:SettingsTextConverters.ProviderOrder}}" />
-                              </StackPanel>
-                              <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{Binding StatusDetail}" TextWrapping="Wrap" />
-                            </StackPanel>
-                            <Button Grid.Column="3" VerticalAlignment="Center" Classes="SecondaryButton" Click="OnEditAiProviderClick" Content="{x:Static v:CommonText.EditEllipsis}" AutomationProperties.Name="{Binding Name, Converter={x:Static converters:SettingsTextConverters.EditAiProvider}}" />
-                          </Grid>
-                        </DataTemplate>
-                      </ListBox.ItemTemplate>
-                    </ListBox>
-                    <Border Classes="ListActionBar">
-                      <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceXs}">
-                        <Button
-                            Classes="IconButton"
-                            Click="OnAddAiProviderClick"
-                            ToolTip.Tip="{x:Static v:SettingsText.AiAddProviderTooltip}"
-                            AutomationProperties.Name="{x:Static v:SettingsText.AiAddAIProviderAccessibleName}">
-                          <icons:SymbolIcon Symbol="Add" FontSize="{DynamicResource ShellIconSizeSm}" />
-                        </Button>
-                        <Button
-                            x:Name="DeleteAiProviderButton"
-                            Classes="IconButton"
-                            Click="OnDeleteAiProviderClick"
-                            IsEnabled="False"
-                            ToolTip.Tip="{x:Static v:SettingsText.AiDeleteProviderTooltip}"
-                            AutomationProperties.Name="{x:Static v:SettingsText.AiDeleteSelectedAIProviderAccessibleName}">
-                          <icons:SymbolIcon Symbol="Subtract" FontSize="{DynamicResource ShellIconSizeSm}" />
-                        </Button>
-                      </StackPanel>
-                    </Border>
-                  </StackPanel>
-                  <controls:StateOverlay Margin="{controls:Inset Xl}"
-                      IsVisible="{Binding HasNoAiProviders}"
-                      Kind="Empty"
-                      Heading="{x:Static v:SettingsText.AiNoProviderConfiguredHeading}"
-                      Body="{x:Static v:SettingsText.AiAddProviderStartUsingDescription}">
-                    <Button HorizontalAlignment="Center" Classes="SecondaryButton" Click="OnAddAiProviderClick" Content="{x:Static v:SettingsText.AiAddProviderButton}" AutomationProperties.Name="{x:Static v:SettingsText.AiAddFirstAIProviderAccessibleName}" />
-                  </controls:StateOverlay>
-                </Panel>
-              </controls:SettingsGroup>
-
               <!-- The credential slot belongs to a saved profile, so with no
                    profile there is nothing to fill: the plate stays visible to
                    explain the order, and its controls stay inert rather than
@@ -2409,6 +2383,27 @@
               </controls:SettingsGroup>
 
               </StackPanel>
+
+              <controls:SettingsGroup
+                  Heading="{x:Static v:SettingsText.AiSystemPromptHeading}"
+                  Description="{x:Static v:SettingsText.AiBaseInstructionsAddedEveryDescription}">
+                <StackPanel Margin="{DynamicResource ShellSettingsGroupContentPadding}" Spacing="{DynamicResource ShellSpaceSm}">
+                  <TextBox
+                      MinHeight="160"
+                      MaxLength="8000"
+                      AcceptsReturn="True"
+                      TextWrapping="Wrap"
+                      VerticalContentAlignment="Top"
+                      Text="{Binding DefaultAgentPolicy.SystemPrompt, Mode=TwoWay}"
+                      PlaceholderText="{x:Static v:SettingsText.AiAddInstructionsHowAgentWatermark}"
+                      AutomationProperties.Name="{x:Static v:SettingsText.AiDefaultAgentSystemPromptAccessibleName}" />
+                  <TextBlock
+                      HorizontalAlignment="Right"
+                      Classes="Muted"
+                      FontSize="{DynamicResource ShellSecondaryFontSize}"
+                      Text="{Binding DefaultAgentPolicy.SystemPromptUsage}" />
+                </StackPanel>
+              </controls:SettingsGroup>
             </StackPanel>
             <StackPanel x:Name="DiagnosticsSettingsPage" Classes="SettingsPage" IsVisible="{Binding IsDiagnosticsSettingsVisible}">
               <components:SettingsPageHeader

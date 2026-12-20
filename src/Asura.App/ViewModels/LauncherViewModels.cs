@@ -1,6 +1,7 @@
 using System.Collections.Immutable;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using FluentIcons.Common;
 
 namespace Asura.App.ViewModels;
@@ -280,6 +281,7 @@ public enum LauncherSearchResultKind
     Screen,
     Workspace,
     RecentSession,
+    OpenPanel,
 }
 
 public abstract record LauncherSearchTarget
@@ -329,6 +331,11 @@ public abstract record LauncherSearchTarget
         _ => Equals(this, other),
     };
 
+    public sealed record OpenPanel(
+        WorkspaceInstanceId WorkspaceId,
+        TabInstanceId TabId,
+        PanelInstanceId PanelId) : LauncherSearchTarget;
+
     public sealed record CreatePanel(PanelKind Kind) : LauncherSearchTarget;
 
     public sealed record Connection(ConnectionId Id) : LauncherSearchTarget;
@@ -356,6 +363,39 @@ public sealed record LauncherSearchResultViewModel(
     string? UnavailableReason,
     IReadOnlyList<string> SearchTerms)
 {
+    internal static LauncherSearchResultViewModel ForOpenPanel(
+        RuntimeWorkspaceViewModel workspace,
+        RuntimeTabViewModel tab,
+        RuntimePanelViewModel panel)
+    {
+        // Use presentation labels only, never credentials, connection strings,
+        // page contents or a terminal transcript.
+        var connection = panel switch
+        {
+            TerminalRuntimePanelViewModel terminal => terminal.ConnectionDisplayName,
+            BrowserRuntimePanelViewModel browser => browser.ConnectionDisplayName,
+            FileRuntimePanelViewModel files => files.ConnectionDisplayName,
+            DatabaseRuntimePanelViewModel database => database.ConnectionDisplayName,
+            RedisRuntimePanelViewModel redis => redis.ConnectionDisplayName,
+            KubernetesRuntimePanelViewModel kubernetes => kubernetes.ConnectionDisplayName,
+            DockerRuntimePanelViewModel docker => docker.ConnectionDisplayName,
+            GitRuntimePanelViewModel git => git.ConnectionDisplayName,
+            _ => string.Empty,
+        };
+        var detail = $"{workspace.Name} · {tab.DisplayTitle}";
+        return new(
+            new LauncherSearchTarget.OpenPanel(workspace.Id, tab.Id, panel.Id),
+            PanelTypes.Icon(panel.Kind),
+            WorkspacesText.CommandFocusPanel,
+            panel.Title,
+            string.IsNullOrEmpty(connection) ? detail : $"{detail} · {connection}",
+            panel.KindLabel,
+            true,
+            null,
+            [workspace.Name, tab.DisplayTitle, panel.KindLabel, panel.Kind.ToString(), connection,
+                panel is DatabaseRuntimePanelViewModel db ? db.SelectedDriver.DisplayName : string.Empty]);
+    }
+
     /// <summary>
     /// Whether two results would present identically.
     ///
@@ -378,6 +418,7 @@ public sealed record LauncherSearchResultViewModel(
 
     public LauncherSearchResultKind Kind => Target switch
     {
+        LauncherSearchTarget.OpenPanel => LauncherSearchResultKind.OpenPanel,
         LauncherSearchTarget.CreatePanel => LauncherSearchResultKind.CreatePanel,
         LauncherSearchTarget.Command => LauncherSearchResultKind.Command,
         LauncherSearchTarget.Connection => LauncherSearchResultKind.Connection,
