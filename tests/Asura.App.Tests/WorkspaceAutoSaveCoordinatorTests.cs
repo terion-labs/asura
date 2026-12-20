@@ -255,6 +255,30 @@ public sealed class WorkspaceAutoSaveCoordinatorTests
     }
 
     [Fact]
+    public async Task Close_joins_a_running_write_and_drains_a_new_edit_for_the_original_workspace()
+    {
+        var (catalog, recorder, stored) = CreateCatalog();
+        var runtime = CreateLauncherWorkspace();
+        var source = new RuntimeHistorySource(stored.Value.Key, stored.Value.Name);
+        using var coordinator = new WorkspaceAutoSaveCoordinator(catalog, () => runtime, () => source, () => false);
+        var write = new TaskCompletionSource<DefinitionStoreError?>(TaskCreationOptions.RunContinuationsAsynchronously);
+        recorder.SaveResult = write.Task;
+        coordinator.Queue();
+        var first = coordinator.FlushAsync();
+        Assert.Equal(1, recorder.Writes);
+        coordinator.Queue();
+        source = null;
+        var close = coordinator.FlushForCloseAsync();
+        Assert.False(close.IsCompleted);
+        Assert.Equal(1, recorder.Writes);
+        write.SetResult(null);
+        await first.WaitAsync(TimeSpan.FromSeconds(5));
+        Assert.True(await close.WaitAsync(TimeSpan.FromSeconds(5)));
+        Assert.Equal(2, recorder.Writes);
+        Assert.Equal(WorkspaceId, recorder.SavedWorkspace?.Id);
+    }
+
+    [Fact]
     public async Task Seal_rejects_new_queue_and_flush_requests()
     {
         var (catalog, recorder, stored) = CreateCatalog();
@@ -331,6 +355,9 @@ public sealed class WorkspaceAutoSaveCoordinatorTests
 
         public long? ExpectedRevision { get; private set; }
 
+        public Task<DefinitionStoreError?>? SaveResult { get; set; }
+        public int Writes { get; private set; }
+
         protected override object? Invoke(MethodInfo? targetMethod, object?[]? args) =>
             targetMethod?.Name switch
             {
@@ -344,7 +371,10 @@ public sealed class WorkspaceAutoSaveCoordinatorTests
         {
             SavedWorkspace = (WorkspaceDefinition)args[0]!;
             ExpectedRevision = (long?)args[1];
-            return ValueTask.FromResult<DefinitionStoreError?>(null);
+            Writes++;
+            return SaveResult is { } pending
+                ? new ValueTask<DefinitionStoreError?>(pending)
+                : ValueTask.FromResult<DefinitionStoreError?>(null);
         }
     }
 }

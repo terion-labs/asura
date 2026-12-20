@@ -17,6 +17,24 @@ internal static class DesktopStartupFailurePresenter
 {
     internal const string RecoveryUiSwitch = "--startup-recovery";
 
+    internal static void ChooseLinuxProfile(LinuxProfileSelection selection, string[] arguments)
+    {
+        try
+        {
+            AppBuilder.Configure(() => new StartupFailureApplication(
+                    ShellText.StartupLinuxProfileTitle, ShellText.StartupLinuxProfileDetail, arguments, selection))
+                .UsePlatformDetect()
+                .WithInterFont()
+                .StartWithClassicDesktopLifetime(arguments, ShutdownMode.OnMainWindowClose);
+        }
+        catch (Exception exception) when (exception is not OutOfMemoryException)
+        {
+            Asura.Application.SecretSafeDiagnosticProjection.WriteStandardError(
+                "desktop.linux-profile-choice.failed", exception);
+            Environment.ExitCode = 1;
+        }
+    }
+
     public static void TryShow(
         string title,
         string message,
@@ -48,7 +66,8 @@ internal static class DesktopStartupFailurePresenter
     private sealed class StartupFailureApplication(
         string title,
         string message,
-        string[] arguments) : Avalonia.Application
+        string[] arguments,
+        LinuxProfileSelection? selection = null) : Avalonia.Application
     {
         public override void Initialize()
         {
@@ -61,7 +80,13 @@ internal static class DesktopStartupFailurePresenter
             if (ApplicationLifetime is IClassicDesktopStyleApplicationLifetime desktop)
             {
                 desktop.ShutdownMode = ShutdownMode.OnMainWindowClose;
-                desktop.MainWindow = CreateWindow(title, message, arguments);
+                desktop.MainWindow = selection is null
+                    ? CreateWindow(title, message, arguments)
+                    : new Asura.App.Views.LinuxProfileChoiceWindow(legacy =>
+                    {
+                        selection.Choose(legacy);
+                        Launch(arguments);
+                    });
             }
 
             base.OnFrameworkInitializationCompleted();

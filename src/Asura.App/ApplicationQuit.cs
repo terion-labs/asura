@@ -11,6 +11,11 @@ internal interface IQuitParticipant
     /// <summary>What is still running, without closing anything; null if it cannot tell.</summary>
     Task<IReadOnlyList<ActiveSessionSummary>?> InspectRunningSessionsAsync();
 
+    /// <summary>Drains durable layout writes before any host is closed.</summary>
+    Task<bool> FlushWorkspaceAsync();
+
+    bool HasPendingWorkspaceWrites { get; }
+
     /// <summary>Closes for a quit that is already confirmed; false if it could not.</summary>
     Task<bool> CloseForQuitAsync();
 }
@@ -48,22 +53,7 @@ internal static class ApplicationQuit
         ArgumentNullException.ThrowIfNull(approve);
         ArgumentNullException.ThrowIfNull(withdraw);
 
-        foreach (var window in windows)
-        {
-            if (!await window.ConfirmDiscardPendingEditsAsync())
-            {
-                return QuitOutcome.Cancelled;
-            }
-        }
-
-        var census = RunningSessionCensus.Empty;
-        foreach (var window in windows)
-        {
-            census = census.WithWindow(await window.InspectRunningSessionsAsync());
-        }
-
-        census = census.WithQuickTerminal(await inspectQuickTerminal());
-        if (census.RequiresConfirmation && !await confirm(census))
+        if (!await ConfirmAsync(windows, inspectQuickTerminal, confirm))
         {
             return QuitOutcome.Cancelled;
         }
@@ -94,6 +84,65 @@ internal static class ApplicationQuit
         }
 
         return QuitOutcome.ReadyToExit;
+    }
+
+    // A restart needs the same permission and durable layout as Quit, but
+    // closes sessions before tearing down presentation in a different order.
+    internal static async Task<bool> ConfirmAsync(
+        IReadOnlyList<IQuitParticipant> windows,
+        Func<Task<IReadOnlyList<ActiveSessionSummary>?>> inspectQuickTerminal,
+        Func<RunningSessionCensus, Task<bool>> confirm,
+        bool verifyBeforeRestart = false)
+    {
+        foreach (var window in windows)
+        {
+            if (!await window.ConfirmDiscardPendingEditsAsync())
+            {
+                return false;
+            }
+        }
+
+        var census = await InspectAsync();
+        if (census.RequiresConfirmation && !await confirm(census))
+        {
+            return false;
+        }
+
+        foreach (var window in windows)
+        {
+            if (!await window.FlushWorkspaceAsync())
+            {
+                return false;
+            }
+        }
+
+        if (verifyBeforeRestart)
+        {
+            // A session may have finished starting while permission or a
+            // write was pending. Output revisions can change continuously.
+            // Only a new session or a newly failed inspection invalidates consent.
+            var current = await InspectAsync();
+            if ((census.IsComplete && !current.IsComplete)
+                || current.Sessions.Select(item => item.SessionId)
+                    .Except(census.Sessions.Select(item => item.SessionId)).Any()
+                || windows.Any(window => window.HasPendingWorkspaceWrites))
+            {
+                return false;
+            }
+        }
+
+        return true;
+
+        async Task<RunningSessionCensus> InspectAsync()
+        {
+            var result = RunningSessionCensus.Empty;
+            foreach (var window in windows)
+            {
+                result = result.WithWindow(await window.InspectRunningSessionsAsync());
+            }
+
+            return result.WithQuickTerminal(await inspectQuickTerminal());
+        }
     }
 }
 

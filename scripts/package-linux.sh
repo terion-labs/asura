@@ -45,7 +45,7 @@ repository SDK (./.dotnet/dotnet, or ASURA_DOTNET); Velopack needs a version
 of 0.0.1 or higher and mksquashfs on the PATH. Docker builds the bundled
 Secret Service client for the target architecture.
 
-The publish must have been made with -p:DebugType=None -p:DebugSymbols=false
+The publish must use -p:AsuraProductionBuild=true -p:DebugType=None -p:DebugSymbols=false
 and a stripped CEF payload (scripts/build-cef-runtime.sh does that), which
 this script verifies, so the packages carry no debug symbols.
 
@@ -160,6 +160,10 @@ for required in \
         exit 1
     fi
 done
+# Validate the compiled constants. A Release configuration alone still uses
+# the development profile, and grepping strings would match the legacy picker.
+"${dotnet}" run --project "${repository_dir}/tools/Asura.Packaging" --configuration Release \
+    -p:RestoreLockedMode=true -- linux-storage-validate "${publish_dir}/Asura.Infrastructure.dll"
 # Each language is a folder of translated resources beside the launcher. A
 # publish without one starts in English for that language and says nothing.
 python3 "${script_dir}/check-translations.py" --shipped-in "${publish_dir}"

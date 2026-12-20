@@ -321,7 +321,7 @@ public sealed partial class App : Avalonia.Application
 
     internal void OpenNewWindow()
     {
-        if (!_desktopExitStarted && !_quitApproved)
+        if (!IsQuitting)
         {
             _ = OpenWindow(restored: null);
         }
@@ -333,8 +333,7 @@ public sealed partial class App : Avalonia.Application
     /// running. None while Asura is quitting.
     /// </summary>
     private MainWindow? WindowForRequest() =>
-        ActiveMainWindow()
-        ?? (_desktopExitStarted || _quitApproved ? null : OpenWindow(restored: null));
+        IsQuitting ? null : ActiveMainWindow() ?? OpenWindow(restored: null);
 
     /// <summary>
     /// Opens another main window: where a restored one was, or cascaded one
@@ -1437,6 +1436,10 @@ public sealed partial class App : Avalonia.Application
         }
     }
 
+    // Once the first presentation begins teardown, a failed updater must
+    // relaunch this version instead of leaving disabled windows behind.
+    public bool RestartCommitted { get; private set; }
+
     /// <summary>Requests the host shutdown after the user has approved quitting.</summary>
     public Action? RequestDesktopShutdown { get; set; }
 
@@ -1447,6 +1450,19 @@ public sealed partial class App : Avalonia.Application
     /// </summary>
     public async Task PrepareForUpdateRestartAsync(CancellationToken cancellationToken)
     {
+        using var guard = !_quitApproved && ApplicationLifetime is IClassicDesktopStyleApplicationLifetime desktop
+            ? new RestartInputGuard(desktop.Windows)
+            : null;
+        try
+        {
+            await ConfirmRestartAsync();
+            cancellationToken.ThrowIfCancellationRequested();
+        }
+        catch
+        {
+            ResumeFolderRequests();
+            throw;
+        }
         // The restarted app puts the same windows back where they are now.
         if (!_quitApproved) { SaveWindowPlacements(); }
         _desktopExitStarted = true;
@@ -1460,6 +1476,7 @@ public sealed partial class App : Avalonia.Application
             await Task.WhenAll(allViewModels.Select(viewModel =>
                 CloseWindowForUpdateRestartAsync(viewModel, cancellationToken)));
 
+            RestartCommitted = true;
             step = UpdateRestartStep.ClosePresentation;
             _mainWindowViewModel?.TeardownPresentationForShutdown();
             foreach (var viewModel in additionalViewModels)
@@ -1480,6 +1497,7 @@ public sealed partial class App : Avalonia.Application
                 // window's activation barrier, including windows whose close
                 // succeeded before another window failed.
                 _desktopExitStarted = false;
+                ResumeFolderRequests();
                 foreach (var viewModel in allViewModels)
                 {
                     viewModel.ResumeAfterWindowCloseAttempt();

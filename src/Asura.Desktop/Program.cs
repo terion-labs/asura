@@ -123,6 +123,7 @@ internal static class Program
 
         // asura open PATH [--as VIEW]: handed to the running instance, or
         // opened by this one once it is up.
+        var launchArguments = args;
         OpenFolderCommand.Invocation? openFolder = null;
         if (OpenFolderCommand.IsInvocation(args))
         {
@@ -147,9 +148,15 @@ internal static class Program
         DesktopProfileConfiguration profile;
         try
         {
+            if (LinuxProfileSelection.ForArguments(args) is { RequiresChoice: true } selection)
+            {
+                DesktopStartupFailurePresenter.ChooseLinuxProfile(selection, launchArguments);
+                return;
+            }
+
             profile = DesktopProfileConfiguration.FromCommandLine(args);
         }
-        catch (Exception error) when (error is ArgumentException or IOException or UnauthorizedAccessException)
+        catch (Exception error) when (error is ArgumentException or IOException or UnauthorizedAccessException or InvalidDataException)
         {
             SecretSafeDiagnosticProjection.WriteStandardError("desktop.profile-selection.rejected", error);
             DesktopStartupFailurePresenter.TryShow(ShellText.StartupChooseRecoveryTitle,
@@ -259,20 +266,24 @@ internal static class Program
                             browserSealed = await BrowserEngineRuntime.SealStateAfterShutdownAsync(profiles, copy, CancellationToken.None);
                             if (!browserSealed) { throw new IOException("Saved browser data could not be secured."); }
                         }
+                    },
+                    recoverCommittedRestart: () =>
+                    {
+                        if (!services.GetRequiredService<AsuraApplication>().RestartCommitted)
+                        {
+                            return false;
+                        }
+
+                        restartArguments = originalArguments;
+                        return true;
                     });
-                browserStartup.ConfigureRestart(() =>
-                {
-                    restartArguments = originalArguments;
-                    updateShutdown.Request();
-                });
+                void Restart(string[] arguments) =>
+                    updateShutdown.RequestRestart(() => restartArguments = arguments);
+                browserStartup.ConfigureRestart(() => Restart(originalArguments));
                 // Language & Region apply at the next start: the same normal
                 // shutdown, then this run's own arguments once the profile
                 // and the single-instance claim are released.
-                services.GetRequiredService<LocaleSettings>().Restart = () =>
-                {
-                    restartArguments = originalArguments;
-                    updateShutdown.Request();
-                };
+                services.GetRequiredService<LocaleSettings>().Restart = () => Restart(originalArguments);
                 var encryption = services.GetRequiredService<ApplicationEncryptionRuntime>();
                 // Restored views can request CEF during framework setup or as
                 // soon as PIN unlock completes. Options need no unlocked keys;
@@ -301,11 +312,7 @@ internal static class Program
                     var profileArguments = DesktopProfileConfiguration.ProfileArguments(originalArguments);
                     application.RecoveryWorkspace = new RecoveryWorkspaceNotice(
                         profileFailure,
-                        () =>
-                        {
-                            restartArguments = profileArguments;
-                            updateShutdown.Request();
-                        });
+                        () => Restart(profileArguments));
                 }
                 lifetime.Exit += (_, _) =>
                     TeardownPresentationOrReport(mainWindowViewModel);
@@ -320,11 +327,7 @@ internal static class Program
                         services.GetRequiredService<IStartupProtection>(),
                         () => InitializeProfileCoreAsync(services),
                         InitializeBrowserRuntime,
-                        _ =>
-                        {
-                            restartArguments = DesktopProfileConfiguration.NextRecoveryArguments(args);
-                            updateShutdown.Request();
-                        });
+                        _ => Restart(DesktopProfileConfiguration.NextRecoveryArguments(args)));
                 }
 
                 // Attached here, not in App: headless tests run App too, and

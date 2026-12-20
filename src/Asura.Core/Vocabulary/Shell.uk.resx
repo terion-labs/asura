@@ -2937,6 +2937,18 @@
   <data name="StartupChooseRecoveryTitle" xml:space="preserve">
     <value>Виберіть робочий простір для відновлення</value>
   </data>
+  <data name="StartupLinuxProfileDetail" xml:space="preserve">
+    <value>У попередніх випусках Asura для Linux і збірках для розробки використовувався той самий профіль. Виберіть профіль для подальшої роботи. Дані кожного профілю залишаться на місці.</value>
+  </data>
+  <data name="StartupLinuxProfileLegacy" xml:space="preserve">
+    <value>Використовувати попередній профіль (asura-development)</value>
+  </data>
+  <data name="StartupLinuxProfileStandard" xml:space="preserve">
+    <value>Використовувати стандартний профіль (asura)</value>
+  </data>
+  <data name="StartupLinuxProfileTitle" xml:space="preserve">
+    <value>Виберіть профіль</value>
+  </data>
   <data name="StartupLocalDataUnavailable" xml:space="preserve">
     <value>{code, select, StorageUnavailable {Локальні дані програми недоступні. Дані використовуються або заблоковані. Якщо запущено іншу копію Asura, закрийте її та спробуйте ще раз.} StorageFailure {Локальні дані програми недоступні. Asura не вдалося прочитати або записати дані.} other {Локальні дані програми недоступні.}}</value>
   </data>

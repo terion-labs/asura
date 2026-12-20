@@ -11,6 +11,7 @@ internal static class Program
         {
             return args.FirstOrDefault()?.ToLowerInvariant() switch
             {
+                "linux-storage-validate" => LinuxStorageIdentity.Verify(args[1..]),
                 "macos" => BuildMacOs(MacOsPackagingCommand.Parse(args[1..])),
                 "workspace-backend-evidence" => WriteBackendEvidence(args[1..]),
                 "native-signature-removed-sha256" => PrintNativeContentDigest(args[1..]),
@@ -216,6 +217,8 @@ internal static class Program
                     --cef-runtime-root <verified-runtime-directory>
                     --cef-runtime-catalog <cef-runtime-components.json>
                     --runtime-identifier <osx-arm64>
+
+              linux-storage-validate <published/Asura.Infrastructure.dll>
 
               macos-release-legal --record <macos-release-legal.json>
                     --source-root <repository-directory> --require-clearance

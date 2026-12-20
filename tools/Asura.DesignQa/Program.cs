@@ -471,6 +471,8 @@ internal sealed class QaApplication : Avalonia.Application
             vm => vm.ShowSettings(SettingsPage.Appearance),
             Theme: AppearanceScale(2.5)),
         new("settings-about", vm => vm.ShowSettings(SettingsPage.About)),
+        new("linux-profile-choice", vm => vm.ShowWorkspace(),
+            Dialog: static _ => new LinuxProfileChoiceWindow(_ => { })),
         new("settings-notifications", vm => vm.ShowSettings(SettingsPage.Notifications)),
         new("settings-git", vm => vm.ShowSettings(SettingsPage.Git)),
         // About Asura is a small window of its own, opened from the
