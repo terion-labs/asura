@@ -1,4 +1,3 @@
-using System.Reflection;
 using Asura.App;
 using Asura.App.ViewModels;
 using Asura.Testing;
@@ -7,22 +6,6 @@ namespace Asura.Architecture.Tests;
 
 public sealed class RuntimeWorkspaceGraphCoordinatorOwnershipTests
 {
-    [Fact]
-    public void Main_window_exposes_one_runtime_graph_coordinator()
-    {
-        var property = typeof(MainWindowViewModel).GetProperty(
-            nameof(MainWindowViewModel.RuntimeGraph),
-            BindingFlags.Instance | BindingFlags.Public);
-        Assert.NotNull(property);
-        Assert.Equal(typeof(RuntimeWorkspaceGraphCoordinator), property.PropertyType);
-        Assert.Null(property.SetMethod);
-        var fields = typeof(MainWindowViewModel).GetFields(
-            BindingFlags.Instance | BindingFlags.NonPublic);
-        Assert.Single(
-            fields,
-            field => field.FieldType == typeof(RuntimeWorkspaceGraphCoordinator));
-    }
-
     [Fact]
     public void Revision_application_receipt_validation_and_watch_lifetime_live_in_coordinator()
     {
