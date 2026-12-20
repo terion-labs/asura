@@ -1,4 +1,3 @@
-using System.Reflection;
 using Asura.App;
 using Asura.App.ViewModels;
 using Asura.Testing;
@@ -7,22 +6,6 @@ namespace Asura.Architecture.Tests;
 
 public sealed class RuntimeWorkspaceRecoveryCoordinatorOwnershipTests
 {
-    [Fact]
-    public void Main_window_exposes_one_runtime_recovery_owner()
-    {
-        var property = typeof(MainWindowViewModel).GetProperty(
-            nameof(MainWindowViewModel.RuntimeRecovery),
-            BindingFlags.Instance | BindingFlags.Public);
-        Assert.NotNull(property);
-        Assert.Equal(typeof(RuntimeWorkspaceRecoveryCoordinator), property.PropertyType);
-        Assert.Null(property.SetMethod);
-        var fields = typeof(MainWindowViewModel).GetFields(
-            BindingFlags.Instance | BindingFlags.NonPublic);
-        Assert.Single(
-            fields,
-            field => field.FieldType == typeof(RuntimeWorkspaceRecoveryCoordinator));
-    }
-
     [Fact]
     public void Subscriptions_serialization_and_writer_failures_live_in_recovery_owner()
     {

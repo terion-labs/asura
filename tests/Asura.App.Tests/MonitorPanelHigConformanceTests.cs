@@ -41,12 +41,16 @@ public sealed class MonitorPanelHigConformanceTests
     }
 
     [Theory]
+    [InlineData("uk-UA", 1d, "1 ядро")]
+    [InlineData("uk-UA", 2d, "2 ядра")]
+    [InlineData("uk-UA", 5d, "5 ядер")]
+    [InlineData("uk-UA", 21d, "21 ядро")]
+    [InlineData("uk-UA", 0.25d, "0,25 ядра")]
     [InlineData("ru-RU", 1d, "1 ядро")]
     [InlineData("ru-RU", 2d, "2 ядра")]
     [InlineData("ru-RU", 5d, "5 ядер")]
     [InlineData("ru-RU", 21d, "21 ядро")]
     [InlineData("ru-RU", 0.25d, "0,25 ядра")]
-    [InlineData("uk-UA", 5d, "5 ядер")]
     [InlineData("cs-CZ", 5d, "5 jader")]
     [InlineData("pl-PL", 5d, "5 rdzeni")]
     [InlineData("da-DK", 0.5d, "0,5 kerne")]

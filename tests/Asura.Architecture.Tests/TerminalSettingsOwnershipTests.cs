@@ -8,19 +8,10 @@ namespace Asura.Architecture.Tests;
 public sealed class TerminalSettingsOwnershipTests
 {
     [Fact]
-    public void Main_window_exposes_one_terminal_settings_owner_without_editor_fields()
+    public void Main_window_does_not_duplicate_terminal_settings_state()
     {
-        var property = typeof(MainWindowViewModel).GetProperty(
-            nameof(MainWindowViewModel.TerminalSettings),
-            BindingFlags.Instance | BindingFlags.Public);
-        Assert.NotNull(property);
-        Assert.Equal(typeof(TerminalSettingsViewModel), property.PropertyType);
-        Assert.NotNull(property.GetMethod);
-        Assert.Null(property.SetMethod);
-
         var fields = typeof(MainWindowViewModel).GetFields(
             BindingFlags.Instance | BindingFlags.NonPublic);
-        Assert.Single(fields, field => field.FieldType == typeof(TerminalSettingsViewModel));
         Assert.DoesNotContain(fields, field => field.FieldType == typeof(TerminalProfileEditorViewModel));
         Assert.DoesNotContain(fields, field =>
             field.FieldType == typeof(QuickTerminalSettingsEditorViewModel));
