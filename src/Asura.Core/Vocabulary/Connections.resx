@@ -2302,6 +2302,26 @@
     <value>Share</value>
     <comment>The name of an SMB share (noun)</comment>
   </data>
+  <data name="SshConfigAlias" xml:space="preserve">
+    <value>SSH alias</value>
+    <comment>Label for the SSH Host alias to review before applying its endpoint.</comment>
+  </data>
+  <data name="SshConfigChoose" xml:space="preserve">
+    <value>Choose SSH Config…</value>
+    <comment>Button and file picker for a local OpenSSH configuration file.</comment>
+  </data>
+  <data name="SshConfigEmpty" xml:space="preserve">
+    <value>No direct SSH hosts found.</value>
+    <comment>SSH import status when no literal, directly reachable alias can be resolved.</comment>
+  </data>
+  <data name="SshConfigSkipped" xml:space="preserve">
+    <value>Only direct hosts are shown. Some settings were skipped.</value>
+    <comment>SSH import warning. A list of skipped directive names may follow. No values are shown.</comment>
+  </data>
+  <data name="SshConfigUnreadable" xml:space="preserve">
+    <value>Choose a valid UTF-8 SSH config file up to 1 MB.</value>
+    <comment>A selected SSH file is unreadable, malformed or too large for import.</comment>
+  </data>
   <data name="SshConnectionLabel" xml:space="preserve">
     <value>SSH connection</value>
   </data>

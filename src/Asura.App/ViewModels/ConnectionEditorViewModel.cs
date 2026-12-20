@@ -194,6 +194,29 @@ public sealed class ConnectionEditorViewModel : ObservableObject
         }
     }
 
+    public SshConfigPickerViewModel SshConfig { get; } = new();
+
+    internal void ApplySshEndpoint(ConnectionEndpoint.Ssh endpoint)
+    {
+        // A credential chosen for another destination must be selected again.
+        // Removing the references from the draft leaves the vault untouched.
+        if (!string.Equals(Host.Trim(), endpoint.Host, StringComparison.OrdinalIgnoreCase)
+            || !string.Equals(Username.Trim(), endpoint.Username, StringComparison.Ordinal)
+            || !PortNumber.TryParse(PortText, out var port) || port != endpoint.Port)
+        {
+            SecretReference = string.Empty;
+            PassphraseSecretReference = string.Empty;
+        }
+
+        Host = endpoint.Host;
+        PortText = PortNumber.Format(endpoint.Port);
+        Username = endpoint.Username ?? string.Empty;
+        HostKeyReview = null;
+        Diagnostics.Clear();
+        TestStatus = CommonText.NotTested;
+        TestDetail = ConnectionsText.ConnectionTestNotTestedDetail;
+    }
+
     /// <summary>
     /// The selector belongs to the Git · SSH type only, and only when there is
     /// at least one saved SSH connection to reference.
