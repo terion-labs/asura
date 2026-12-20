@@ -3,7 +3,7 @@ module github.com/terion-labs/asura/native/workspace-network-gateway
 go 1.26.12
 
 // Prepared and verified by scripts/prepare-gvisor-forwarding.py.
-replace gvisor.dev/gvisor => ../../.deps/gvisor-69c2d17aea96-asura1
+replace gvisor.dev/gvisor => ../../.deps/gvisor-69c2d17aea96-asura2
 
 require (
 	github.com/xjasonlyu/tun2socks/v2 v2.7.0

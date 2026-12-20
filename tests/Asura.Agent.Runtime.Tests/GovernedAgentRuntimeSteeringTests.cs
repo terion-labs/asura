@@ -164,6 +164,9 @@ public sealed partial class GovernedAgentRuntimeTests
             fixture.Prompt("Inspect."),
             CancellationToken.None).AsTask();
         await WaitForSteeringAsync(fixture.Runtime);
+        // Steering is available before the scheduled provider task necessarily
+        // starts. This fixture identifies the replacement by invocation order.
+        await WaitUntilAsync(() => provider.Requests.Count == 1);
         fixture.Context.BlockInspectionNumber =
             fixture.Context.InspectionCount + 1;
         var runId = fixture.Runtime.Snapshot.RunId!.Value;
@@ -192,6 +195,13 @@ public sealed partial class GovernedAgentRuntimeTests
             (await first.WaitAsync(TimeSpan.FromSeconds(5))).IsAccepted);
         await provider.ReplacementEntered.Task.WaitAsync(
             TimeSpan.FromSeconds(5));
+        var requests = provider.Requests.ToArray();
+        Assert.Equal(2, requests.Length);
+        Assert.Equal(
+            "Inspect.\n\nSteering update:\nUse staging.",
+            Assert.Single(
+                requests[1].Messages,
+                message => message.Role == AgentMessageRole.User).Content);
         provider.CompleteReplacement.TrySetResult();
         Assert.True((await sending.WaitAsync(TimeSpan.FromSeconds(5))).IsSuccess);
     }

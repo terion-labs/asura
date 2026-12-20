@@ -1,27 +1,20 @@
+using Avalonia.Media;
 using Avalonia.Media.Fonts;
 
 namespace Asura.DesignQa;
 
 /// <summary>
-/// The interface typeface of website artwork: SF Pro Text, read from font
-/// files on disk.
+/// SF Pro faces for headless layout checks and website artwork.
 /// </summary>
 /// <remarks>
-/// The shipped app asks macOS for its system UI font, and macOS answers with
-/// SF Pro. The headless platform has no such host to ask: Skia's own default
-/// on macOS is Helvetica, which made every capture look like a different
-/// product. Apple's license allows SF Pro on Apple platforms but not in a
-/// repository, so the files are found rather than bundled: a directory named
-/// by <c>ASURA_WEBSITE_FONT_DIR</c>, the repository root (where
-/// <c>SF-Pro-Text-*.otf</c> is ignored by Git), then the user and system font
-/// folders Font Book installs into. Whatever weights are present are loaded;
-/// the collection's nearest-weight matching covers the rest.
+/// Headless Skia defaults to Helvetica on macOS. Layout checks load the
+/// system UI font directly from macOS. Website exports use the separate
+/// SF Pro Text files installed for artwork. Neither source is bundled.
 /// </remarks>
 internal sealed class WebsiteUiFontCollection : FontCollectionBase
 {
-    public const string FamilyName = "SF Pro Text";
-
-    public const string FamilyReference = "fonts:AsuraWebsiteUi#SF Pro Text";
+    private const string FamilyName = "SF Pro Text";
+    private const string SystemFamily = "System Font";
 
     public static readonly Uri CollectionKey =
         new("fonts:AsuraWebsiteUi", UriKind.Absolute);
@@ -32,24 +25,36 @@ internal sealed class WebsiteUiFontCollection : FontCollectionBase
     /// Loads the faces at once. The font manager is already up when
     /// <c>ConfigureFonts</c> runs, which is the only place this is created.
     /// </summary>
-    public WebsiteUiFontCollection()
+    public WebsiteUiFontCollection(bool systemFont)
     {
-        var files = FindFontFiles();
+        var family = systemFont ? SystemFamily : FamilyName;
+        string[] files = systemFont
+            ? ["/System/Library/Fonts/SFNS.ttf", "/System/Library/Fonts/SFNSItalic.ttf"]
+            : FindFontFiles();
         foreach (var file in files)
         {
             using var stream = File.OpenRead(file);
             if (!TryAddGlyphTypeface(stream, out _))
             {
                 throw new InvalidOperationException(
-                    $"Website export could not load the interface font file {file}.");
+                    $"Design QA could not load the interface font file {file}.");
             }
         }
 
+        if (!((IFontCollection)this).TryGetGlyphTypeface(
+                family, FontStyle.Normal, FontWeight.Normal, FontStretch.Normal, out var regular))
+        {
+            throw new InvalidOperationException($"The loaded fonts do not contain {family}.");
+        }
+
         Console.WriteLine(
-            $"FONT {FamilyName}: {files.Length} faces from {Path.GetDirectoryName(files[0])}");
+            $"FONT {regular.FamilyName}: {files.Length} faces from {Path.GetDirectoryName(files[0])}");
     }
 
     public override Uri Key => CollectionKey;
+
+    public static string FamilyReference(bool systemFont) =>
+        $"fonts:AsuraWebsiteUi#{(systemFont ? SystemFamily : FamilyName)}";
 
     private static string[] FindFontFiles()
     {

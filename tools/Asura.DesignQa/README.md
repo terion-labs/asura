@@ -79,10 +79,10 @@ clipped bracket is a layout that does not grow with its text:
 ```
 
 `--culture de` draws a shipped language the same way. `--product-font`, also
-before the output directory, draws text in SF Pro, the face the app gets from
-macOS, where the headless platform would use Skia's Helvetica; the files are
-found as the website export finds them. Text is measured in the face it is
-drawn in, so use it whenever the question is what fits.
+before the output directory, draws text in SF Pro. On macOS the layout check
+loads the system faces from `/System/Library/Fonts/SFNS.ttf` and
+`SFNSItalic.ttf` so a clean runner measures the same typeface as a developer
+machine. Website artwork still requires the SF Pro Text files described below.
 
 Every run also writes `layout.json` beside its captures: the text blocks shown
 with an ellipsis, wider than their box, broken in the middle of a word, or with
