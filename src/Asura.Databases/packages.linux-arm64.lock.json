@@ -63,11 +63,30 @@
       },
       "Microsoft.Data.Sqlite.Core": {
         "type": "Direct",
-        "requested": "[10.0.16, )",
-        "resolved": "10.0.16",
-        "contentHash": "urQtOA8DwfmcgTXWWyXznvk1UkVkYDz8it3AT/6G6EZ5CREjBnPUFnX0OTB43qVeLRYau5ns1CZy5xsi9VA5zw==",
+        "requested": "[11.0.1, )",
+        "resolved": "11.0.1",
+        "contentHash": "TqjPTtEYDg8y1MtKDZvCaKQCG5cj1t8QwHNPPqNxyQw/tS6waHPZ+an3nGAauQyMEWSmrn99+Q5ueUdVTKorwQ==",
         "dependencies": {
-          "SQLitePCLRaw.core": "2.1.14"
+          "SQLitePCLRaw.core": "3.0.5"
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection": {
+        "type": "Direct",
+        "requested": "[11.0.1, )",
+        "resolved": "11.0.1",
+        "contentHash": "jP60yZEsYAVbGHSGHF8oi/QBdDo+X1D0iH21/19Wv5BcUxhCILwjNS3qMAn+IDLiAceN9wXCvBx1VWUaT6Z4YQ==",
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "11.0.1"
+        }
+      },
+      "Microsoft.Extensions.Logging.Abstractions": {
+        "type": "Direct",
+        "requested": "[11.0.1, )",
+        "resolved": "11.0.1",
+        "contentHash": "j+PCC0f+zoadnp5WKUi3nEXgKRzT9YngpHyxxcYeWyf9HnJIbnOYRKXfLnrUwtDhwuBvIiBcNMTNxs7tdeWo/A==",
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "11.0.1",
+          "System.Diagnostics.DiagnosticSource": "11.0.1"
         }
       },
       "Microsoft.Identity.Client.NativeInterop": {
@@ -100,11 +119,12 @@
       },
       "Npgsql": {
         "type": "Direct",
-        "requested": "[10.0.4, )",
-        "resolved": "10.0.4",
-        "contentHash": "m2VCpcU9MKD8lLxTn+YaNIRWd+Gz3y/9wIaM+2ifDF24xZ2Kvvjx4CDB2BIgobr1Gj6a/gsdmfz1sQ+kmd7liw==",
+        "requested": "[11.0.0, )",
+        "resolved": "11.0.0",
+        "contentHash": "ozQ8GJcEAiW6XSKz2RUpdJDvM4l380BdHx/MRB7QJHL2cTH/0js7f/cisCaYMrZvVUj4/HIW80UjXxI+ikQQzQ==",
         "dependencies": {
-          "Microsoft.Extensions.Logging.Abstractions": "10.0.0"
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "11.0.0",
+          "Microsoft.Extensions.Logging.Abstractions": "11.0.0"
         }
       },
       "Oracle.ManagedDataAccess.Core": {
@@ -202,8 +222,8 @@
       },
       "Microsoft.Extensions.DependencyInjection.Abstractions": {
         "type": "Transitive",
-        "resolved": "10.0.15",
-        "contentHash": "KczR2nV7ooeimtZxAawPht/FJUHnX+uoWy7y4pba+iaRQBwUM2NwtiqZg+/FpZDHUf2RkkzveGkhMTWDNzmDUA=="
+        "resolved": "11.0.1",
+        "contentHash": "mvuQFlzKlwR+g6igrL1So6G1IpOCDwbAHe46fMoynN1nE9G9QS8v6AZYiefkUYS0wq91kr69AgMufn0MuvvDig=="
       },
       "Microsoft.Extensions.Diagnostics": {
         "type": "Transitive",
@@ -353,8 +373,8 @@
       },
       "SQLitePCLRaw.core": {
         "type": "Transitive",
-        "resolved": "3.0.2",
-        "contentHash": "tnbRf0muOOSJK1RLCfyYK13jynFScgL4xMj7yC3oy8lrrGKXTKmOoWjfdV+cFfBRdppm4qST31hvp8ihgIgvMQ=="
+        "resolved": "3.0.5",
+        "contentHash": "k81AYXXRCw3Zj8rOhyBoCsx/U97KYDFI2CSKr/ijl5BwpsW/hX/4kBiDmerFaoust8nxBwa0IHQFw8MmSHRtnQ=="
       },
       "System.ClientModel": {
         "type": "Transitive",
@@ -364,6 +384,11 @@
           "Microsoft.Extensions.Logging.Abstractions": "8.0.3",
           "System.Memory.Data": "8.0.1"
         }
+      },
+      "System.Diagnostics.DiagnosticSource": {
+        "type": "Transitive",
+        "resolved": "11.0.1",
+        "contentHash": "ZoXxzRlqESIeIQTa849ROokip2026g20rvyfA5ogrOmhrxXqn7Sqs8Y2iI2vlVVBxACbKlGmIdxGGeRYlauikA=="
       },
       "System.Diagnostics.EventLog": {
         "type": "Transitive",
@@ -434,24 +459,6 @@
           "Microsoft.Extensions.Logging.Abstractions": "9.0.21",
           "Microsoft.Extensions.Options": "9.0.21",
           "Microsoft.Extensions.Primitives": "9.0.21"
-        }
-      },
-      "Microsoft.Extensions.DependencyInjection": {
-        "type": "CentralTransitive",
-        "requested": "[10.0.16, )",
-        "resolved": "8.0.1",
-        "contentHash": "BmANAnR5Xd4Oqw7yQ75xOAYODybZQRzdeNucg7kS5wWKd2PNnMdYtJ2Vciy0QLylRmv42DGl5+AFL9izA6F1Rw==",
-        "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.2"
-        }
-      },
-      "Microsoft.Extensions.Logging.Abstractions": {
-        "type": "CentralTransitive",
-        "requested": "[11.0.1, )",
-        "resolved": "10.0.15",
-        "contentHash": "s5xzXGWqqlmmThMnQ1rnmL7QLwbluB2JqX9NaK8C9HPuHzN7kfmiddTRbwts5rQssATkh2B18RrofjeUD8g14A==",
-        "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.15"
         }
       },
       "Microsoft.IdentityModel.JsonWebTokens": {

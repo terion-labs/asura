@@ -56,11 +56,13 @@ public sealed partial class RepositoryConventionTests
         var workflowDirectory = Path.Combine(RepositoryRoot, ".github", "workflows");
         var expectedRunners = new Dictionary<string, string[]>(StringComparer.Ordinal)
         {
-            ["database-viewer-integration.yml"] = ["runs-on: macos-15"],
+            ["database-viewer-integration.yml"] = ["runs-on: ubuntu-24.04"],
             // The Linux lane picks its runner per architecture from a matrix;
             // the matrix entries are held to the same reviewed list below.
             ["linux-lane.yml"] = ["runs-on: ubuntu-24.04", "runs-on: ${{ matrix.runner }}"],
             ["macos-product-identity.yml"] = ["runs-on: macos-26"],
+            ["macos-validation.yml"] = ["runs-on: macos-26"],
+            ["weekly-maintenance.yml"] = ["runs-on: macos-26", "runs-on: ubuntu-24.04"],
             ["repository-gate.yml"] = ["runs-on: macos-15", "runs-on: macos-26", "runs-on: ${{ matrix.runner }}"],
             ["website.yml"] = ["runs-on: ubuntu-latest"],
         };
@@ -522,9 +524,10 @@ public sealed partial class RepositoryConventionTests
             expectedRows,
             noticeLines[(tableStart + 2)..tableEnd],
             StringComparer.Ordinal);
-        Assert.Equal(133, expectedRows.Length);
-        Assert.Equal(131, catalog.RootElement.GetProperty("dependencies").EnumerateArray()
+        Assert.Equal(134, expectedRows.Length);
+        Assert.Equal(132, catalog.RootElement.GetProperty("dependencies").EnumerateArray()
             .Count(component => string.Equals(component.GetProperty("kind").GetString(), "nuget", StringComparison.Ordinal)));
+        Assert.Contains("| `Microsoft.Extensions.DependencyInjection` | `11.0.1` | MIT |", expectedRows, StringComparer.Ordinal);
         Assert.Contains("| `AWSSDK.Extensions.Numerics` | `4.1.100` | Apache-2.0 |", expectedRows, StringComparer.Ordinal);
         Assert.Contains("| `Fractions` | `8.3.2` | MIT |", expectedRows, StringComparer.Ordinal);
         Assert.Contains("| `KubernetesClient.Aot` | `21.0.41` | Apache-2.0 |", expectedRows, StringComparer.Ordinal);

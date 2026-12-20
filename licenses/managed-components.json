@@ -873,13 +873,13 @@
       "nuspecLicense": "MIT"
     },
     {
-      "identity": "Microsoft.Data.Sqlite.Core/10.0.16",
+      "identity": "Microsoft.Data.Sqlite.Core/11.0.1",
       "kind": "nuget",
       "depsType": "package",
       "licenseDeclared": "MIT",
       "nuGetId": "Microsoft.Data.Sqlite.Core",
-      "contentHash": "urQtOA8DwfmcgTXWWyXznvk1UkVkYDz8it3AT/6G6EZ5CREjBnPUFnX0OTB43qVeLRYau5ns1CZy5xsi9VA5zw==",
-      "nupkgSha512": "w0qH5+JgxjOA8zi3NzJLT5FQZ0LG9+SNeX/yS9lori8gNHy8BrmlKrsrn5sJHGtOnsgTwNksAw1f2knu4uMnxg==",
+      "contentHash": "TqjPTtEYDg8y1MtKDZvCaKQCG5cj1t8QwHNPPqNxyQw/tS6waHPZ+an3nGAauQyMEWSmrn99+Q5ueUdVTKorwQ==",
+      "nupkgSha512": "dz2/xlq/jeJ10Td+7nZ5G3Y4lS2LXMEmlZ9D0jIzXXUg5Dm2Mwr92kUixyYA23h3Cac/SD6HuyeyM6LIqT0I0Q==",
       "nuspecLicenseType": "expression",
       "nuspecLicense": "MIT"
     },
@@ -1060,13 +1060,13 @@
       "nuspecLicense": "Apache-2.0"
     },
     {
-      "identity": "Npgsql/10.0.4",
+      "identity": "Npgsql/11.0.0",
       "kind": "nuget",
       "depsType": "package",
       "licenseDeclared": "PostgreSQL",
       "nuGetId": "Npgsql",
-      "contentHash": "m2VCpcU9MKD8lLxTn+YaNIRWd+Gz3y/9wIaM+2ifDF24xZ2Kvvjx4CDB2BIgobr1Gj6a/gsdmfz1sQ+kmd7liw==",
-      "nupkgSha512": "XnFM94iudYzR9C+qhk2Eb+fb7ShzZ5mCVfZmDcfoWexge0CdNOX/KAE7KZwJfvRhbCN66FMeHBJbSgrzB31oFw==",
+      "contentHash": "ozQ8GJcEAiW6XSKz2RUpdJDvM4l380BdHx/MRB7QJHL2cTH/0js7f/cisCaYMrZvVUj4/HIW80UjXxI+ikQQzQ==",
+      "nupkgSha512": "9hyBl0Jbogx9F9nkqyhJRtlZBWMJo/NGNdyFNCECyNDR/hpKCNyHisMIpfhoVxlUE+YowJGT7Ma+n7ISYy3DvQ==",
       "nuspecLicenseType": "expression",
       "nuspecLicense": "PostgreSQL"
     },
@@ -1197,13 +1197,13 @@
       "nuspecLicense": "MIT"
     },
     {
-      "identity": "SQLitePCLRaw.core/3.0.2",
+      "identity": "SQLitePCLRaw.core/3.0.5",
       "kind": "nuget",
       "depsType": "package",
       "licenseDeclared": "Apache-2.0",
       "nuGetId": "SQLitePCLRaw.core",
-      "contentHash": "tnbRf0muOOSJK1RLCfyYK13jynFScgL4xMj7yC3oy8lrrGKXTKmOoWjfdV+cFfBRdppm4qST31hvp8ihgIgvMQ==",
-      "nupkgSha512": "4ceF9dgtFwZQ3ESyDcvFWVxUihvQbL5v+6+dhpJ1KA+NeONqwYKmS+Vq+arEsYjERSJ1c0BPtHkvLD2zEt8NbA==",
+      "contentHash": "k81AYXXRCw3Zj8rOhyBoCsx/U97KYDFI2CSKr/ijl5BwpsW/hX/4kBiDmerFaoust8nxBwa0IHQFw8MmSHRtnQ==",
+      "nupkgSha512": "JCCdZVJ+D4K7ThUbYQGV05y0cyiRzh8OK6CWU3HaOB8eY2zZJWrn3Ft2xgTjbTO3ymOv3gnmqKQKmy/LXwGqAw==",
       "nuspecLicenseType": "expression",
       "nuspecLicense": "Apache-2.0"
     },
@@ -1802,6 +1802,25 @@
         {
           "archivePath": "THIRD-PARTY-NOTICES.TXT",
           "outputPath": "Microsoft.Extensions.Configuration.Abstractions-11.0.1/THIRD-PARTY-NOTICES.TXT",
+          "sha256": "51fe2cc0347f36b3a22952fc7490e7ced90a557d5ce71344c1692f027285e66d",
+          "minimumBytes": 98785
+        }
+      ]
+    },
+    {
+      "identity": "Microsoft.Extensions.DependencyInjection/11.0.1",
+      "kind": "nuget",
+      "depsType": "package",
+      "licenseDeclared": "MIT",
+      "nuGetId": "Microsoft.Extensions.DependencyInjection",
+      "contentHash": "jP60yZEsYAVbGHSGHF8oi/QBdDo+X1D0iH21/19Wv5BcUxhCILwjNS3qMAn+IDLiAceN9wXCvBx1VWUaT6Z4YQ==",
+      "nupkgSha512": "AlE6EoeDTTHTfEcc4JzU8bZwtgucJc/I8HsBK+TUeKMCql9wHYpYHaSRCQq/tt2TWH5SqhhhQVoYA52yknoIcw==",
+      "nuspecLicenseType": "expression",
+      "nuspecLicense": "MIT",
+      "notices": [
+        {
+          "archivePath": "THIRD-PARTY-NOTICES.TXT",
+          "outputPath": "Microsoft.Extensions.DependencyInjection-11.0.1/THIRD-PARTY-NOTICES.TXT",
           "sha256": "51fe2cc0347f36b3a22952fc7490e7ced90a557d5ce71344c1692f027285e66d",
           "minimumBytes": 98785
         }

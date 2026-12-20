@@ -18,6 +18,8 @@ class ForwardingIntegrityTests(unittest.TestCase):
     def test_changed_upstream_source_cannot_be_patched(self):
         with self.assertRaisesRegex(ValueError, "reviewed pin"):
             forwarding.patch_forwarding(b"unreviewed source")
+        with self.assertRaisesRegex(ValueError, "reviewed pin"):
+            forwarding.patch_arm64_race(b"unreviewed source")
 
     def test_modified_archive_is_rejected_before_patching(self):
         with tempfile.TemporaryDirectory() as root:

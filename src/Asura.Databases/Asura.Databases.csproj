@@ -12,6 +12,8 @@
     <PackageReference Include="FirebirdSql.Data.FirebirdClient" />
     <PackageReference Include="Microsoft.Data.Sqlite.Core" />
     <PackageReference Include="Microsoft.Data.SqlClient" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
     <!-- SqlClient 6.1.8 pulls the MSAL broker. NativeInterop 0.20.6 forbids
          redistribution. Reference the MIT release directly on every platform. -->
     <PackageReference Include="Microsoft.Identity.Client.NativeInterop" />

@@ -136,16 +136,28 @@ cleanup() {
 trap cleanup EXIT
 
 download_archive() {
-    local url="$1"
-    local expected_sha256="$2"
-    local output="$3"
-    curl --fail --location --silent --show-error "${url}" --output "${output}"
-    local actual_sha256
-    actual_sha256="$(shasum -a 256 "${output}" | awk '{print $1}')"
-    if [[ "${actual_sha256}" != "${expected_sha256}" ]]; then
-        echo "The downloaded source archive checksum is not reviewed: ${url}" >&2
-        exit 1
-    fi
+    local expected_sha256="$1"
+    local output="$2"
+    shift 2
+    local url actual_sha256
+    for url in "$@"; do
+        if ! curl --fail --location --silent --show-error --proto '=https' \
+            --connect-timeout 10 --max-time 300 --retry 1 --output "${output}" "${url}"; then
+            echo "Could not download ${url}" >&2
+            rm -f -- "${output}"
+            continue
+        fi
+
+        # Only download failures permit a fallback. Never mask an unexpected archive.
+        actual_sha256="$(shasum -a 256 "${output}" | awk '{print $1}')"
+        if [[ "${actual_sha256}" != "${expected_sha256}" ]]; then
+            echo "The downloaded source archive checksum is not reviewed: ${url}" >&2
+            return 1
+        fi
+        return 0
+    done
+    echo "No source available for ${output##*/}" >&2
+    return 1
 }
 
 download_module() {
@@ -163,6 +175,17 @@ download_module() {
 
     python3 -c 'import json,sys; print(json.load(sys.stdin)["Dir"])' <<< "${metadata}"
 }
+
+source_directory="${staging_directory}/sources"
+mkdir -p "${source_directory}"
+openconnect_archive="${source_directory}/openconnect-${openconnect_version}.tar.gz"
+openssl_archive="${staging_directory}/openssl-${openssl_version}.tar.gz"
+download_archive "${openconnect_sha256}" "${openconnect_archive}" \
+    "https://www.infradead.org/openconnect/download/openconnect-${openconnect_version}.tar.gz" \
+    "https://distfiles.macports.org/openconnect/openconnect-${openconnect_version}.tar.gz" \
+    "https://sources.buildroot.net/openconnect/openconnect-${openconnect_version}.tar.gz"
+download_archive "${openssl_sha256}" "${openssl_archive}" \
+    "https://github.com/openssl/openssl/releases/download/openssl-${openssl_version}/openssl-${openssl_version}.tar.gz"
 
 tailscale_directory="$(download_module \
     "${tailscale_module}" \
@@ -194,19 +217,6 @@ build_go_executable() {
 tailscale_linker_flags="-buildid= -X tailscale.com/version.longStamp=${tailscale_version#v} -X tailscale.com/version.shortStamp=${tailscale_version#v}"
 build_go_executable "${tailscale_directory}" ./cmd/tailscale tailscale "${tailscale_linker_flags}"
 build_go_executable "${tailscale_directory}" ./cmd/tailscaled tailscaled "${tailscale_linker_flags}"
-
-source_directory="${staging_directory}/sources"
-mkdir -p "${source_directory}"
-openconnect_archive="${source_directory}/openconnect-${openconnect_version}.tar.gz"
-openssl_archive="${staging_directory}/openssl-${openssl_version}.tar.gz"
-download_archive \
-    "https://www.infradead.org/openconnect/download/openconnect-${openconnect_version}.tar.gz" \
-    "${openconnect_sha256}" \
-    "${openconnect_archive}"
-download_archive \
-    "https://github.com/openssl/openssl/releases/download/openssl-${openssl_version}/openssl-${openssl_version}.tar.gz" \
-    "${openssl_sha256}" \
-    "${openssl_archive}"
 
 tar -xzf "${openssl_archive}" -C "${staging_directory}"
 tar -xzf "${openconnect_archive}" -C "${staging_directory}"

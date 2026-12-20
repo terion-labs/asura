@@ -231,7 +231,7 @@ public sealed class SqlLanguageWorkerPackagingTests
     }
 
     [Fact]
-    public void Dormant_database_conformance_preserves_the_native_worker_contract()
+    public void Database_conformance_runs_the_native_worker_contract_on_Linux()
     {
         var workflow = File.ReadAllText(Path.Combine(
             RepositoryRoot,
@@ -243,9 +243,13 @@ public sealed class SqlLanguageWorkerPackagingTests
             "scripts",
             "test-database-viewer-integration.sh"));
 
-        Assert.Equal(
-            2,
-            workflow.Split("if: ${{ false }}", StringSplitOptions.None).Length - 1);
+        Assert.DoesNotContain("if: ${{ false }}", workflow, StringComparison.Ordinal);
+        Assert.Equal(2, workflow.Split("runs-on: ubuntu-24.04", StringSplitOptions.None).Length - 1);
+        Assert.Contains("workflow_call:", workflow, StringComparison.Ordinal);
+        Assert.Contains("-p:RuntimeIdentifier=linux-x64", workflow, StringComparison.Ordinal);
+        var probeLock = File.ReadAllText(Path.Combine(
+            RepositoryRoot, "tools", "Asura.SqlLanguageAotProbe", "packages.linux-x64.lock.json"));
+        Assert.Contains("runtime.linux-x64.Microsoft.DotNet.ILCompiler", probeLock, StringComparison.Ordinal);
         Assert.Contains("needs: sql-language-worker", workflow, StringComparison.Ordinal);
         Assert.Contains(
             "ASURA_RUN_SQL_LANGUAGE_NATIVE: \"1\"",

@@ -1,0 +1,86 @@
+name: macOS validation
+
+on:
+  workflow_call:
+    inputs:
+      browser:
+        type: boolean
+        required: true
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  macos:
+    name: Build, test and check layouts
+    runs-on: macos-26
+    timeout-minutes: 180
+    env:
+      ASURA_DOTNET: ${{ github.workspace }}/.dotnet/dotnet
+      NUGET_PACKAGES: ${{ github.workspace }}/.nuget/packages
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+        with:
+          global-json-file: global.json
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: '1.26.12'
+          cache: false
+      - name: Prepare the pinned SDK and native test payloads
+        run: |
+          test "$(uname -m)" = arm64
+          mkdir -p .dotnet
+          ln -s "$(command -v dotnet)" "$ASURA_DOTNET"
+          ./scripts/build-libghostty-vt.sh --rid osx-arm64
+          for flavor in release stub panic; do
+            ./scripts/build-agent-desktop.sh --rid osx-arm64 --flavor "$flavor"
+          done
+          ./scripts/build-agent-desktop.sh --verify-staged --rid osx-arm64
+      - name: Run the full repository gate
+        run: ./scripts/check.sh --full
+      - name: Verify release inputs and both backend package graphs
+        run: |
+          "$ASURA_DOTNET" run --project tools/Asura.Packaging -c Release --no-build -- \
+            macos-release-legal --record licenses/macos-release-legal.json --source-root . --require-clearance
+          for arch in arm64 x64; do
+            ASURA_BACKEND_ARCH="$arch" python3 scripts/package-workspace-backend.py verify-release-clearance .
+            ASURA_BACKEND_ARCH="$arch" ./scripts/build-workspace-backend.sh
+          done
+      - name: Compare localized captures to English
+        env:
+          ASURA_DESIGN_QA_CAPTURE_DIR: ${{ runner.temp }}/layouts
+          ASURA_DESIGN_QA_ROUTES: >-
+            workspace workspace-git workspace-agent workspace-file-viewer
+            workspace-database settings-appearance image-preview-photo
+            image-preview-zoomed image-preview-fit image-preview-tiff
+            database-preview database-preview-narrow code-preview code-preview-wrap
+        run: ./scripts/check-design-qa-locales.sh de uk "fi" ja th vi
+      - name: Upload test results and screenshots
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: macos-validation
+          path: |
+            .test-results/**/*.trx
+            ${{ runner.temp }}/layouts
+          include-hidden-files: true
+          retention-days: 7
+      - name: Exercise the Native AOT browser and storage probes
+        if: inputs.browser || github.event_name == 'workflow_dispatch'
+        run: |
+          keychain="$RUNNER_TEMP/asura-acceptance.keychain-db"
+          password="$(uuidgen)"
+          security create-keychain -p "$password" "$keychain"
+          security set-keychain-settings -lut 21600 "$keychain"
+          security unlock-keychain -p "$password" "$keychain"
+          security list-keychains -d user -s "$keychain"
+          security default-keychain -d user -s "$keychain"
+          ./scripts/check-browser-storage-aot.sh
+          ./scripts/build-workspace-runtime.sh
+          ./scripts/build-macos-connection-engines.sh
+          ./scripts/build-cef-runtime.sh --rid osx-arm64 --dotnet "$ASURA_DOTNET"
+          ./scripts/check-browser-agent-native.sh --aot
