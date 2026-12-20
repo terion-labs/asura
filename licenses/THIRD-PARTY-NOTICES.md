@@ -241,7 +241,7 @@ its own .NET runtime and dependency notices beside its verified Linux payload.
 | `MicroCom.Runtime` | `0.11.7` | MIT |
 | `Microsoft.Bcl.AsyncInterfaces` | `8.0.0` | MIT |
 | `Microsoft.Data.SqlClient` | `6.1.8` | MIT |
-| `Microsoft.Data.Sqlite.Core` | `10.0.16` | MIT |
+| `Microsoft.Data.Sqlite.Core` | `11.0.1` | MIT |
 | `Microsoft.Extensions.AI.Abstractions` | `11.1.0` | MIT |
 | `Microsoft.IO.RecyclableMemoryStream` | `3.0.1` | MIT |
 | `Microsoft.Identity.Client` | `4.84.2` | MIT |
@@ -258,7 +258,7 @@ its own .NET runtime and dependency notices beside its verified Linux payload.
 | `ModelContextProtocol.Core` | `2.5.0` | Apache-2.0 |
 | `MySqlConnector` | `3.0.0` | MIT |
 | `NodaTime` | `3.2.2` | Apache-2.0 |
-| `Npgsql` | `10.0.4` | PostgreSQL |
+| `Npgsql` | `11.0.0` | PostgreSQL |
 | `Onigwrap` | `1.0.11` | MIT |
 | `Oracle.ManagedDataAccess.Core` | `23.26.401` | NOASSERTION (nuspec file: `LICENSE.txt`) |
 | `PDFtoImage` | `6.1.0` | MIT |
@@ -269,7 +269,7 @@ its own .NET runtime and dependency notices beside its verified Linux payload.
 | `SQLite3MC.PCLRaw.bundle` | `2.8.0` | MIT |
 | `SQLite3MC.PCLRaw.lib` | `2.8.0` | MIT |
 | `SQLite3MC.PCLRaw.provider` | `2.8.0` | MIT |
-| `SQLitePCLRaw.core` | `3.0.2` | Apache-2.0 |
+| `SQLitePCLRaw.core` | `3.0.5` | Apache-2.0 |
 | `SSH.NET` | `2026.0.1` | MIT |
 | `SharpCompress` | `0.50.12` | MIT |
 | `ShimSkiaSharp` | `5.2.5` | MIT |
@@ -309,6 +309,7 @@ its own .NET runtime and dependency notices beside its verified Linux payload.
 | `Microsoft.Extensions.ObjectPool` | `11.0.1` | MIT |
 | `Microsoft.Extensions.Caching.Abstractions` | `11.0.1` | MIT |
 | `Microsoft.Extensions.Configuration.Abstractions` | `11.0.1` | MIT |
+| `Microsoft.Extensions.DependencyInjection` | `11.0.1` | MIT |
 | `Microsoft.Extensions.DependencyInjection.Abstractions` | `11.0.1` | MIT |
 | `Microsoft.Extensions.Diagnostics.Abstractions` | `11.0.1` | MIT |
 | `Microsoft.Extensions.FileProviders.Abstractions` | `11.0.1` | MIT |
