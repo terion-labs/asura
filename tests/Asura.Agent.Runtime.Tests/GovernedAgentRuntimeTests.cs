@@ -3738,6 +3738,7 @@ public sealed partial class GovernedAgentRuntimeTests
                 new AgentTerminalActionComposer(),
                 Context);
             ProviderResolver = new FixedProviderResolver(provider);
+            ChatSecrets = secretVault is null ? null : new WorkspaceChatSecrets(secretVault, conversationScopeId ?? new("test-files"));
             Runtime = new GovernedAgentRuntime(
                 Context,
                 Broker,
@@ -3754,8 +3755,10 @@ public sealed partial class GovernedAgentRuntimeTests
                 workspaceId: workspaceId,
                 conversationScopeId: conversationScopeId ?? (attachments is null ? null : new AgentConversationScopeId("test-files")),
                 attachments: attachments,
-                chatSecrets: secretVault is null ? null : new WorkspaceChatSecrets(secretVault, conversationScopeId ?? new("test-files")));
+                chatSecrets: ChatSecrets);
         }
+
+        public WorkspaceChatSecrets? ChatSecrets { get; }
 
         public ProviderRound Provider { get; }
 

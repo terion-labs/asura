@@ -595,12 +595,19 @@ public sealed partial class GovernedAgentRuntime :
             lock (_gate)
             {
                 var snapshot = _snapshot with { CanCompact = CanCompactConversationUnsafe() };
-                return _chatSecrets is null || _disposed ? snapshot : snapshot with
+                // No presentation data may outlive the protection context,
+                // even if an operation was still unwinding at disposal.
+                if (_disposed)
                 {
-                    Messages = CopyMessages(_snapshot.Messages),
-                    ProvisionalAssistantText = ProtectStreamingText(_snapshot.ProvisionalAssistantText),
-                    ProvisionalReasoningSummary = ProtectStreamingText(_snapshot.ProvisionalReasoningSummary),
-                };
+                    return snapshot with
+                    {
+                        Messages = [],
+                        ProvisionalAssistantText = string.Empty,
+                        ProvisionalReasoningSummary = string.Empty,
+                    };
+                }
+
+                return _chatSecrets is null ? snapshot : ProtectSnapshotUnsafe(snapshot, _chatSecrets);
             }
         }
     }
@@ -1575,6 +1582,7 @@ public sealed partial class GovernedAgentRuntime :
                 _policyGeneration = InitialPolicyGeneration;
                 _pendingPolicyUpdate = null;
                 DisposeYoloExpiryTimerUnsafe();
+                _protectedHistory = null;
                 _snapshot = EmptySnapshot(_configuredPolicy) with
                 {
                     Conversations = _snapshot.Conversations.IsDefault
@@ -1627,6 +1635,7 @@ public sealed partial class GovernedAgentRuntime :
             }
 
             _disposed = true;
+            _protectedHistory = null;
             cancellation = _turnCancellation;
             session = _session;
             approval = _approvalAwaiter;
@@ -1644,6 +1653,7 @@ public sealed partial class GovernedAgentRuntime :
             DisposeYoloExpiryTimerUnsafe();
             _snapshot = _snapshot with
             {
+                Messages = [],
                 State = _session is null
                     ? GovernedAgentState.Ready
                     : GovernedAgentState.Cancelled,
@@ -2296,14 +2306,7 @@ public sealed partial class GovernedAgentRuntime :
                         AgentText.RuntimeCompactionBeforeRequestRetry));
             }
 
-            lock (_gate)
-            {
-                _snapshot = _snapshot with
-                {
-                    Messages = CopyMessages(ProjectMessages(session)),
-                    ContextTokensUsed = session.EstimateContextUsage().EstimatedTokens,
-                };
-            }
+            UpdateCompactedConversation(session);
 
             NotifyChanged();
             return ConversationCompactionOutcome.Success();
@@ -2610,14 +2613,7 @@ public sealed partial class GovernedAgentRuntime :
                     AgentText.RuntimeCompactionToFitStartNew));
         }
 
-        lock (_gate)
-        {
-            _snapshot = _snapshot with
-            {
-                Messages = CopyMessages(ProjectMessages(session)),
-                ContextTokensUsed = session.EstimateContextUsage().EstimatedTokens,
-            };
-        }
+        UpdateCompactedConversation(session);
 
         NotifyChanged();
         return ConversationCompactionOutcome.Success();
@@ -5735,9 +5731,9 @@ public sealed partial class GovernedAgentRuntime :
         }
     }
 
-    private IReadOnlyList<AgentChatMessage> CopyMessages(
+    private ImmutableArray<AgentChatMessage> CopyMessages(
         IEnumerable<AgentChatMessage> messages) =>
-        Array.AsReadOnly(messages.Select(ProtectPresentationMessage).ToArray());
+        [.. messages.Select(ProtectPresentationMessage)];
 
     private long GetPolicyGeneration()
     {

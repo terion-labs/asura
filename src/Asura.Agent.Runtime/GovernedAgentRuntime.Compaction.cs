@@ -12,6 +12,25 @@ public sealed partial class GovernedAgentRuntime
         && _turnCancellation is null && (_snapshot.CanSend || _snapshot.State == GovernedAgentState.Cancelled)
         && (_session ?? _restoredSession)?.CanCompactManually() == true;
 
+    private void UpdateCompactedConversation(NativeAgentSession session)
+    {
+        lock (_gate)
+        {
+            // The kernel can commit just before disposal wins the lock.
+            // Keep checkpoint persistence separate from UI publication.
+            if (_disposed)
+            {
+                return;
+            }
+
+            _snapshot = _snapshot with
+            {
+                Messages = CopyMessages(ProjectMessages(session)),
+                ContextTokensUsed = session.EstimateContextUsage().EstimatedTokens,
+            };
+        }
+    }
+
     public async ValueTask<GovernedAgentCompactionResult> CompactAsync(CancellationToken cancellationToken)
     {
         cancellationToken.ThrowIfCancellationRequested();
@@ -71,14 +90,7 @@ public sealed partial class GovernedAgentRuntime
                 return outcome;
             }
 
-            lock (_gate)
-            {
-                _snapshot = _snapshot with
-                {
-                    Messages = CopyMessages(ProjectMessages(session)),
-                    ContextTokensUsed = session.EstimateContextUsage().EstimatedTokens,
-                };
-            }
+            UpdateCompactedConversation(session);
 
             // Once compaction commits, persist it even if the caller cancels
             // immediately afterward, just as after a completed provider turn.
