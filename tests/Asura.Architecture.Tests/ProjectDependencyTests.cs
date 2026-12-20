@@ -431,7 +431,7 @@ public sealed class ProjectDependencyTests
         && !NonFrameworkAvaloniaPackages.Contains(include, StringComparer.Ordinal);
 
     [Fact]
-    public void DesktopUsesAvaloniasDbusProtocolVersionForItsPortalClient()
+    public void DesktopUsesTheVerifiedDbusProtocolAndGeneratorForItsPortalClient()
     {
         var project = LoadProject("src/Asura.Desktop/Asura.Desktop.csproj");
         var reference = Assert.Single(project.Descendants("PackageReference"), element =>
@@ -441,8 +441,10 @@ public sealed class ProjectDependencyTests
                 StringComparison.Ordinal));
 
         Assert.Null(reference.Attribute("Version"));
-        Assert.Equal("0.94.1", CentralPackageVersion("Tmds.DBus.Protocol"));
-        Assert.Equal(CentralPackageVersion("Tmds.DBus.Protocol"), CentralPackageVersion("Tmds.DBus.Generator"));
+        // The generator ships a separate patch. Pin both sides of the
+        // portal binding so a change to either requires revalidation.
+        Assert.Equal("0.95.2", CentralPackageVersion("Tmds.DBus.Protocol"));
+        Assert.Equal("0.95.3", CentralPackageVersion("Tmds.DBus.Generator"));
     }
 
     [Fact]

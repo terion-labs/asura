@@ -45,6 +45,7 @@ export NUGET_PACKAGES="${repository_dir}/.nuget/packages"
 
 cd "${repository_dir}"
 
+python3 -B -m unittest discover -s scripts/maintenance -p 'test_*.py'
 python3 "${script_dir}/check-product-name.py"
 python3 "${script_dir}/check-ui-copy.py"
 python3 "${script_dir}/test-check-ui-copy.py"
@@ -63,6 +64,13 @@ python3 "${script_dir}/test-avalonia-source-archive.py"
 "${script_dir}/check-network-native.sh" "${mode}"
 if [[ "${mode}" == --full && "$(uname -s)" == Darwin ]]; then
     "${script_dir}/prepare-avalonia-native-macos.sh"
+    if [[ "$(uname -m)" == arm64 ]]; then
+        # The browser probe is outside Asura.slnx. Only the Native AOT
+        # configuration includes the compiler in its osx-arm64 lock.
+        "${dotnet}" build scripts/acceptance/browser-agent -c Release -r osx-arm64 \
+            -p:AsuraBrowserAcceptanceNativeAot=true -p:RestoreLockedMode=true \
+            --artifacts-path "${repository_dir}/.test-results/browser-agent-aot"
+    fi
 fi
 "${dotnet}" tool restore
 "${dotnet}" restore Asura.slnx --locked-mode

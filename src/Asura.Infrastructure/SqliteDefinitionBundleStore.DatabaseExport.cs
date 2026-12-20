@@ -58,12 +58,17 @@ public sealed partial class SqliteDefinitionBundleStore
             {
                 throw new NotSupportedException("The legacy database target cannot be validated for export.");
             }
-            DatabaseConnectionDetails details;
+            DatabaseConnectionDetails? details;
             try
             {
                 details = _databaseConnections.ParseConnectionDetails(target.DriverId, target.ConnectionString);
             }
             catch (Exception exception) when (exception is ArgumentException or FormatException or InvalidOperationException)
+            {
+                // A provider exception can contain the connection string or credentials.
+                details = null;
+            }
+            if (details is null)
             {
                 throw new NotSupportedException("The legacy database target cannot be parsed for export.");
             }
@@ -118,12 +123,17 @@ public sealed partial class SqliteDefinitionBundleStore
         }
         if (details.Options is { Length: > 0 } options)
         {
-            DbConnectionStringBuilder parsed;
+            DbConnectionStringBuilder? parsed;
             try
             {
                 parsed = new() { ConnectionString = options };
             }
             catch (ArgumentException)
+            {
+                // A provider exception can contain the connection string or credentials.
+                parsed = null;
+            }
+            if (parsed is null)
             {
                 throw new NotSupportedException("Unrecognized database options cannot be exported.");
             }

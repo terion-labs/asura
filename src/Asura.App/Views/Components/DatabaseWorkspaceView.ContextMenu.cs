@@ -718,10 +718,10 @@ public sealed partial class DatabaseWorkspaceView
         return double.IsPositiveInfinity(result) ? 1 : result;
     }
 
-    private async void OnRefreshTableClick(object? sender, RoutedEventArgs e)
+    private async void OnRefreshTableClick(object? sender, RoutedEventArgs e) => await RefreshTableAsync();
+
+    private async Task RefreshTableAsync()
     {
-        _ = sender;
-        _ = e;
         if (Panel is { } panel)
         {
             CommitGridEdit();
@@ -729,10 +729,10 @@ public sealed partial class DatabaseWorkspaceView
         }
     }
 
-    private async void OnPasteCellClick(object? sender, RoutedEventArgs e)
+    private async void OnPasteCellClick(object? sender, RoutedEventArgs e) => await PasteCellAsync();
+
+    private async Task PasteCellAsync()
     {
-        _ = sender;
-        _ = e;
         var target = _contextCellTarget ?? ResolveCurrentCellTarget();
         await PasteCellFromClipboardAsync(target);
     }
@@ -851,10 +851,10 @@ public sealed partial class DatabaseWorkspaceView
         }
     }
 
-    private async void OnSetFileClick(object? sender, RoutedEventArgs e)
+    private async void OnSetFileClick(object? sender, RoutedEventArgs e) => await SetFileAsync();
+
+    private async Task SetFileAsync()
     {
-        _ = sender;
-        _ = e;
         var target = _contextCellTarget ?? ResolveCurrentCellTarget();
         var panel = Panel;
         var storage = TopLevel.GetTopLevel(this)?.StorageProvider;
@@ -898,10 +898,10 @@ public sealed partial class DatabaseWorkspaceView
         }
     }
 
-    private async void OnCopyRowClick(object? sender, RoutedEventArgs e)
+    private async void OnCopyRowClick(object? sender, RoutedEventArgs e) => await CopyRowAsync();
+
+    private async Task CopyRowAsync()
     {
-        _ = sender;
-        _ = e;
         var target = _contextCellTarget ?? ResolveCurrentCellTarget();
         await CopyTargetTextAsync(target, BuildSelectedRowsTsvAsync);
     }
@@ -917,10 +917,10 @@ public sealed partial class DatabaseWorkspaceView
             ? panel.BuildRowsTsvAsync(panel.SelectedRows)
             : panel.BuildRowTsvAsync(target.Row);
 
-    private async void OnCopyCellClick(object? sender, RoutedEventArgs e)
+    private async void OnCopyCellClick(object? sender, RoutedEventArgs e) => await CopyCellAsync();
+
+    private async Task CopyCellAsync()
     {
-        _ = sender;
-        _ = e;
         var target = _contextCellTarget ?? ResolveCurrentCellTarget();
         await CopyCellAsync(target);
     }
@@ -932,10 +932,10 @@ public sealed partial class DatabaseWorkspaceView
                 cellTarget.Row,
                 cellTarget.Ordinal));
 
-    private async void OnCopyColumnClick(object? sender, RoutedEventArgs e)
+    private async void OnCopyColumnClick(object? sender, RoutedEventArgs e) => await CopyColumnAsync();
+
+    private async Task CopyColumnAsync()
     {
-        _ = sender;
-        _ = e;
         var target = _contextCellTarget ?? ResolveCurrentCellTarget();
         await CopyTargetTextAsync(
             target,
@@ -1004,10 +1004,10 @@ public sealed partial class DatabaseWorkspaceView
         }
     }
 
-    private async void OnImportCsvClick(object? sender, RoutedEventArgs e)
+    private async void OnImportCsvClick(object? sender, RoutedEventArgs e) => await ImportCsvAsync();
+
+    private async Task ImportCsvAsync()
     {
-        _ = sender;
-        _ = e;
         var panel = Panel;
         var storage = TopLevel.GetTopLevel(this)?.StorageProvider;
         if (panel is null || storage?.CanOpen != true)
@@ -1058,10 +1058,10 @@ public sealed partial class DatabaseWorkspaceView
         }
     }
 
-    private async void OnExportPageClick(object? sender, RoutedEventArgs e)
+    private async void OnExportPageClick(object? sender, RoutedEventArgs e) => await ExportPageAsync();
+
+    private async Task ExportPageAsync()
     {
-        _ = sender;
-        _ = e;
         var panel = Panel;
         var storage = TopLevel.GetTopLevel(this)?.StorageProvider;
         if (panel is null || storage?.CanSave != true)

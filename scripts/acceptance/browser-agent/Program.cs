@@ -78,7 +78,11 @@ internal sealed class ProbeApp : Avalonia.Application
     public override void OnFrameworkInitializationCompleted()
     {
         base.OnFrameworkInitializationCompleted();
-        var lifetime = (IClassicDesktopStyleApplicationLifetime)ApplicationLifetime!;
+        if (ApplicationLifetime is not IClassicDesktopStyleApplicationLifetime lifetime)
+        {
+            throw new InvalidOperationException("The browser acceptance probe requires a desktop lifetime.");
+        }
+
         BrowserEngineRuntime.Initialize(new BrowserEngineRuntimeOptions(
             Program.Profile, Path.Combine(Program.Profile, "cef.log"), "0.1.0"));
         var surface = CreateSurface();

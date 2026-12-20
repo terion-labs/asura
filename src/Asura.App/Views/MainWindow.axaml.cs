@@ -82,7 +82,7 @@ public sealed partial class MainWindow : Window
         InitializeComponent();
         _ = new WorkspaceRailDragController(this);
         _ = new RuntimePanelDragController(this, _lifetime.Token);
-        AddHandler(KeyDownEvent, OnWindowKeyDown, RoutingStrategies.Tunnel);
+        AddHandler(KeyDownEvent, (_, e) => RoutedEventTask.Run(OnWindowKeyDownAsync(e)), RoutingStrategies.Tunnel);
         // Tunneled so any input anywhere counts as activity for the idle
         // lock, before a control can mark it handled.
         AddHandler(KeyDownEvent, OnAnyActivity, RoutingStrategies.Tunnel);
@@ -2053,9 +2053,8 @@ public sealed partial class MainWindow : Window
         }
     }
 
-    private async void OnWindowKeyDown(object? sender, KeyEventArgs e)
+    private async Task OnWindowKeyDownAsync(KeyEventArgs e)
     {
-        _ = sender;
         // Modifiers describe the next shortcut; they must not resolve or
         // replay a buffered prefix before the terminal can handle Cmd+C.
         if (ApplicationKeyStrokeMapper.IsModifierOnly(e.Key, e.PhysicalKey))

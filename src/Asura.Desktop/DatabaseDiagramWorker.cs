@@ -294,7 +294,7 @@ internal sealed class DatabaseDiagramWorker(SelfReentryLaunch? selfReentry = nul
                 KillOwnedWorker();
                 throw new IOException(_watchdog.Exceeded
                     ? "The complete diagram exceeded its 2 GiB rendering budget. Export the full schema source without rendering, or retry after reducing other memory use."
-                    : "The database schema worker stopped. Reopen the diagram to retry.");
+                    : "The database schema worker stopped. Reopen the diagram to retry.", exception);
             }
             catch
             {

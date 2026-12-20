@@ -60,6 +60,7 @@ draw() {
     if ! "${dotnet}" "${repository_dir}/tools/Asura.DesignQa/bin/Release/net10.0/Asura.DesignQa.dll" \
         --culture "${language}" "$@" "${capture_dir}/${language}" ${routes} \
         >"${capture_dir}/${language}.log" 2>&1; then
+        tail -n 20 "${capture_dir}/${language}.log" >&2
         echo "Design QA failed for ${language}; see ${capture_dir}/${language}.log" >&2
         return 1
     fi
