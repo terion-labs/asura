@@ -25,7 +25,7 @@ internal sealed record DatabaseOperationRequest(DatabaseWorkerOperation Operatio
     int SourceColumns = 0, long? SqliteSnapshotBytes = null,
     DatabaseConnectionMaterial[]? ConnectionMaterials = null);
 internal sealed record DatabaseQueryShape(int Filters, IReadOnlyList<DatabaseSort> Sorts, int Offset, int Limit,
-    IReadOnlyList<string>? Columns, IReadOnlyList<string>? ExcludeColumns);
+    IReadOnlyList<string>? Columns, IReadOnlyList<string>? ExcludeColumns, bool SkipQueryCounts);
 internal sealed record DatabaseFilterShape(string ColumnName, DatabaseFilterOperator Operator);
 internal sealed record DatabaseEditShape(string ColumnName, DatabaseEditValueState State);
 internal sealed record DatabaseChangesShape(int Inserts, int Updates, int Deletes);
@@ -97,7 +97,7 @@ internal static class DatabaseOperationProtocol
     internal static async Task WriteQueryAsync(Stream stream, DatabaseTableQuery query, CancellationToken token)
     {
         await WriteMetadataAsync(stream, new DatabaseQueryShape(query.Filters.Count, query.Sorts, query.Offset,
-            query.Limit, query.Columns, query.ExcludeColumns), DatabaseOperationJsonContext.Default.DatabaseQueryShape, token).ConfigureAwait(false);
+            query.Limit, query.Columns, query.ExcludeColumns, query.SkipQueryCounts), DatabaseOperationJsonContext.Default.DatabaseQueryShape, token).ConfigureAwait(false);
         foreach (var filter in query.Filters)
         {
             await WriteMetadataAsync(stream, new DatabaseFilterShape(filter.ColumnName, filter.Operator),
@@ -125,7 +125,10 @@ internal static class DatabaseOperationProtocol
             filters.Add(new(filter.ColumnName, filter.Operator,
                 await DatabaseOperationValueProtocol.ReadParameterAsync(stream, token).ConfigureAwait(false)));
         }
-        return new(filters, shape.Sorts, shape.Offset, shape.Limit, shape.Columns, shape.ExcludeColumns);
+        return new(filters, shape.Sorts, shape.Offset, shape.Limit, shape.Columns, shape.ExcludeColumns)
+        {
+            SkipQueryCounts = shape.SkipQueryCounts,
+        };
     }
 
     internal static async Task WriteChangesAsync(Stream stream, DatabaseTableChanges changes, CancellationToken token)
@@ -203,6 +206,8 @@ internal static class DatabaseOperationProtocol
 
     internal static async Task WriteResultAsync(Stream stream, DatabaseQueryPage result, DatabaseTablePage? page, CancellationToken token)
     {
+        using var batch = new ResultBatch(stream);
+        stream = batch;
         var rows = result.ValueRows;
         var shape = new DatabaseResultShape(result.Columns.Count, rows.Count, result.Truncated, result.RowsAffected,
             result.Elapsed.Ticks, page?.Offset ?? 0, page?.Limit ?? 0, page?.HasMore ?? false, page?.TotalRows ?? 0, page?.TableRows);
@@ -218,6 +223,91 @@ internal static class DatabaseOperationProtocol
             {
                 await DatabaseOperationValueProtocol.WriteAsync(stream, value, token).ConfigureAwait(false);
             }
+        }
+        await batch.FlushAsync(token).ConfigureAwait(false);
+    }
+
+    // Only the result body is a one-way stream. The surrounding protocol
+    // exchanges control frames that must reach the other end immediately.
+    // Never flush on disposal: a failed result must stay incomplete.
+    internal sealed class ResultBatch(Stream destination) : Stream
+    {
+        private readonly byte[] _buffer = new byte[DatabaseOperationValueProtocol.MaximumChunkBytes];
+        private byte[]? _scratch;
+
+        // A result has a single sequential writer, including array and JSON chunks.
+        internal byte[] Scratch => _scratch ??= new byte[DatabaseOperationValueProtocol.MaximumChunkBytes];
+
+        private int _count;
+        public override bool CanRead => false;
+        public override bool CanWrite => true;
+        public override bool CanSeek => false;
+        public override long Length => throw new NotSupportedException();
+        public override long Position { get => throw new NotSupportedException(); set => throw new NotSupportedException(); }
+
+        public override async ValueTask WriteAsync(ReadOnlyMemory<byte> buffer, CancellationToken cancellationToken = default)
+        {
+            cancellationToken.ThrowIfCancellationRequested();
+            if (buffer.Length > _buffer.Length - _count)
+            {
+                await DrainAsync(cancellationToken).ConfigureAwait(false);
+            }
+            if (buffer.Length >= _buffer.Length)
+            {
+                await destination.WriteAsync(buffer, cancellationToken).ConfigureAwait(false);
+                return;
+            }
+            buffer.CopyTo(_buffer.AsMemory(_count));
+            _count += buffer.Length;
+        }
+        private async ValueTask DrainAsync(CancellationToken token)
+        {
+            if (_count != 0)
+            {
+                await destination.WriteAsync(_buffer.AsMemory(0, _count), token).ConfigureAwait(false);
+                _count = 0;
+            }
+        }
+
+        public override async Task FlushAsync(CancellationToken cancellationToken)
+        {
+            await DrainAsync(cancellationToken).ConfigureAwait(false);
+            await destination.FlushAsync(cancellationToken).ConfigureAwait(false);
+        }
+
+        public override void Flush() => throw new NotSupportedException();
+        public override int Read(byte[] buffer, int offset, int count) => throw new NotSupportedException();
+        public override long Seek(long offset, SeekOrigin origin) => throw new NotSupportedException();
+        public override void SetLength(long value) => throw new NotSupportedException();
+        public override void Write(byte[] buffer, int offset, int count) => Write(buffer.AsSpan(offset, count));
+
+        // Array and JSON serializers write synchronous chunks on their worker.
+        public override void Write(ReadOnlySpan<byte> buffer)
+        {
+            if (buffer.Length > _buffer.Length - _count && _count != 0)
+            {
+                destination.Write(_buffer.AsSpan(0, _count));
+                _count = 0;
+            }
+
+            if (buffer.Length >= _buffer.Length)
+            {
+                destination.Write(buffer);
+                return;
+            }
+
+            buffer.CopyTo(_buffer.AsSpan(_count));
+            _count += buffer.Length;
+        }
+
+        protected override void Dispose(bool disposing)
+        {
+            Array.Clear(_buffer);
+            if (_scratch is not null)
+            {
+                Array.Clear(_scratch);
+            }
+            base.Dispose(disposing);
         }
     }
 
@@ -320,7 +410,10 @@ internal static class DatabaseOperationProtocol
         BinaryPrimitives.WriteInt32LittleEndian(header, bytes.Length);
         await stream.WriteAsync(header, token).ConfigureAwait(false);
         await stream.WriteAsync(bytes, token).ConfigureAwait(false);
-        await stream.FlushAsync(token).ConfigureAwait(false);
+        if (stream is not ResultBatch)
+        {
+            await stream.FlushAsync(token).ConfigureAwait(false);
+        }
     }
 
     public static async Task<byte[]> ReadFrameAsync(Stream stream, int maximum, CancellationToken token)

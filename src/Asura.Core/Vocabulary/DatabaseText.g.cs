@@ -214,6 +214,9 @@ public static partial class DatabaseText
     /// <summary>Asura couldn’t copy the selected value. {reason}</summary>
     public static string CopyValueFailed(string reason) => Catalog.Format(nameof(CopyValueFailed), MessageArgument.Of(reason));
 
+    /// <summary>Run the query again to count all matching rows</summary>
+    public static string CountQueryRows => Catalog.Get(nameof(CountQueryRows));
+
     /// <summary>A column name in the first row of the CSV file is longer than {limit} characters. Shorten it, then import again.</summary>
     public static string CsvColumnNameTooLong(string limit) => Catalog.Format(nameof(CsvColumnNameTooLong), MessageArgument.Of(limit));
 
@@ -1059,6 +1062,9 @@ public static partial class DatabaseText
 
     /// <summary>Rows per page, from 1 to 5000</summary>
     public static string RowsPerPageTooltip => Catalog.Get(nameof(RowsPerPageTooltip));
+
+    /// <summary>Rows shown · {count, number}</summary>
+    public static string RowsShown(long count) => Catalog.Format(nameof(RowsShown), MessageArgument.Of(count));
 
     /// <summary>Run the SQL statement</summary>
     public static string RunSqlName => Catalog.Get(nameof(RunSqlName));

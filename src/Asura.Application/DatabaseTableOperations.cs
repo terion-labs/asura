@@ -33,6 +33,10 @@ public sealed record DatabaseTableQuery(
     IReadOnlyList<string>? Columns = null,
     IReadOnlyList<string>? ExcludeColumns = null)
 {
+    // Raw SQL can be expensive or volatile. The editor uses lookahead instead
+    // of wrapping the source in additional statements for every result page.
+    public bool SkipQueryCounts { get; init; }
+
     public static DatabaseTableQuery FirstPage(int limit) => new([], [], 0, limit);
 }
 

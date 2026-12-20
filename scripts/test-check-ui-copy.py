@@ -444,7 +444,7 @@ class VocabularyTests(unittest.TestCase):
         folder = root / lint.VOCABULARY_DIRECTORY
         folder.mkdir(parents=True)
         (folder / "Git.resx").write_text(RESX, encoding="utf-8")
-        (folder / "Git.ru.resx").write_text(RESX.replace("Stash changes", "A colour..."), encoding="utf-8")
+        (folder / "Git.uk.resx").write_text(RESX.replace("Stash changes", "A colour..."), encoding="utf-8")
         return lint.read_vocabulary(root)
 
     def test_every_branch_of_a_message_is_read(self):

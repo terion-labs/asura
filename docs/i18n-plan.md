@@ -79,7 +79,7 @@ found. See [ADR 0062](adr/0062-internationalization-vocabulary-and-formats.md).
 
 | Construct | Where | Why it breaks |
 |---|---|---|
-| `CountText.Of(count, "row", "rows")` | 25 calls | Two forms; Russian needs three, Arabic six, Japanese one |
+| `CountText.Of(count, "row", "rows")` | 25 calls | For whole numbers, Ukrainian needs three forms, Arabic six and Japanese one |
 | `count == 1 ? "…" : "…"` | 19 places | Same |
 | `EnumDisplayConverter` | pop-up menus | Builds labels by splitting an enum identifier and applying English title case |
 | Enum values interpolated into prose | about 33 in `Asura.App` | "`{ConnectionKind}` connections cannot route a browser." |
@@ -87,7 +87,7 @@ found. See [ADR 0062](adr/0062-internationalization-vocabulary-and-formats.md).
 | `string.Join(", ", …)` in prose | 28 in `Asura.App` | Separator and the final "and" are per language |
 | "5 min ago", "2 hr ago", "3 d ago" | `RecentSessionHistoryItemViewModel` | Hand-built relative time |
 | `ByteSize.Format` | every size in the app | Invariant decimal point, fixed unit symbols ("1.5 MB" is "1,5 Mo" in French) |
-| Title-case rules | `check-ui-copy.py` | English convention; German, French and Russian menus use sentence case |
+| Title-case rules | `check-ui-copy.py` | English convention; German, French and Ukrainian menus use sentence case |
 | Lists sorted with `StringComparer.Ordinal*` | about 50 `OrderBy` calls in `Asura.App` | Puts "Ärger" after "Zebra" and "item10" before "item2" |
 
 ## 2. Design
@@ -220,7 +220,7 @@ no General page today):
 
 | Setting | Choices | Default |
 |---|---|---|
-| Language | System Default, then each shipped language in its own name ("Deutsch", "Русский") | System Default |
+| Language | System Default, then each shipped language in its own name ("Deutsch", "Українська") | System Default |
 | Region | System Default, then a list of regions | System Default |
 | Time Format | System Default, 12-Hour, 24-Hour | System Default |
 
@@ -345,7 +345,7 @@ Other items the survey turned up:
   ("[Šţåšĥ Çĥåñĝéš ~~~]"). A Design QA run in it shows any plain text
   (not extracted) and any clipped bracket (truncated) at a glance. It is
   available in debug builds only.
-- **Format tests** for the helpers under en-US, de-DE, ru-RU, ja-JP and
+- **Format tests** for the helpers under en-US, de-DE, uk-UA, ja-JP and
   fr-FR.
 - **Design QA** keeps its English baseline. The first real language adds a
   capture set for the main screens.

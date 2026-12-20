@@ -11,6 +11,7 @@ using Avalonia.Headless;
 using Avalonia.Input;
 using Avalonia.Layout;
 using Avalonia.Media;
+using Avalonia.Threading;
 using Avalonia.VisualTree;
 
 namespace Asura.App.Tests;
@@ -589,7 +590,8 @@ public sealed class DatabaseWorkspaceHigHeadlessTests
             window.UpdateLayout();
             grid.BeginEdit();
             window.UpdateLayout();
-            await Task.Delay(20);
+            // Drain the queued input and popup placement before measuring.
+            await Dispatcher.UIThread.InvokeAsync(() => { }, DispatcherPriority.Background);
             window.UpdateLayout();
 
             var popup = view.FindControl<Avalonia.Controls.Primitives.Popup>("CellExpandPopup")!;

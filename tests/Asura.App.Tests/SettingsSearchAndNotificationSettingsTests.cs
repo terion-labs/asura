@@ -58,10 +58,10 @@ public sealed class SettingsSearchAndNotificationSettingsTests
     [InlineData("de", "dunkelmodus", SettingsPage.Appearance)]
     [InlineData("de", "dark mode", SettingsPage.Appearance)]
     [InlineData("de", "appearance", SettingsPage.Appearance)]
-    [InlineData("ru", "горячие клавиши", SettingsPage.Keybindings)]
-    [InlineData("ru", "tmux", SettingsPage.Keybindings)]
-    [InlineData("ru", "связка ключей", SettingsPage.Secrets)]
-    [InlineData("ru", "keychain", SettingsPage.Secrets)]
+    [InlineData("uk", "гарячі клавіші", SettingsPage.Keybindings)]
+    [InlineData("uk", "tmux", SettingsPage.Keybindings)]
+    [InlineData("uk", "облікові дані", SettingsPage.Secrets)]
+    [InlineData("uk", "keychain", SettingsPage.Secrets)]
     [InlineData("ja", "ダーク", SettingsPage.Appearance)]
     public void Localized_and_English_words_find_their_pane(string language, string query, SettingsPage expected)
     {

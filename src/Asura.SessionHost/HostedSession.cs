@@ -7,6 +7,7 @@ namespace Asura.SessionHost;
 internal sealed class HostedSession
 {
     private readonly object _gate = new();
+    private volatile IPanelSession _engine;
     private readonly Dictionary<AttachmentId, AttachmentPresence> _attachments = [];
     private readonly Dictionary<AttachmentId, CancellationTokenSource>
         _attachmentAuthorities = [];
@@ -89,7 +90,7 @@ internal sealed class HostedSession
                 nameof(engine));
         }
 
-        Engine = engine;
+        _engine = engine;
         Owner = owner;
         Role = role;
         Title = title;
@@ -114,7 +115,9 @@ internal sealed class HostedSession
         AppendEvent(SessionEventKind.Created, "Session created.");
     }
 
-    public IPanelSession Engine { get; }
+    public IPanelSession Engine => _engine;
+
+    public bool IsRetired => _engine is ClosedPanelSession;
 
     public SessionOwner Owner { get; private set; }
 
@@ -166,6 +169,12 @@ internal sealed class HostedSession
         ArgumentNullException.ThrowIfNull(snapshot);
         lock (_gate)
         {
+            // A read started before a close must not resurrect the closed session.
+            if (IsRetired)
+            {
+                return false;
+            }
+
             if (_descriptor.Lifecycle == snapshot.Lifecycle
                 && _descriptor.Health == snapshot.Health
                 && _descriptor.HasActiveWork == snapshot.HasActiveWork
@@ -1212,6 +1221,9 @@ internal sealed class HostedSession
                         HasActiveWork = false,
                         StatusDetail = detail,
                     };
+                    _engine = new ClosedPanelSession(_descriptor);
+                    _attachments.Clear();
+                    _attachmentAuthorities.Clear();
                     AppendEventUnsafe(SessionEventKind.Closed, detail);
                     break;
                 case PanelCloseOutcome.EngineFailed:
@@ -1245,6 +1257,11 @@ internal sealed class HostedSession
             Task waitTask;
             lock (_gate)
             {
+                if (IsRetired && afterSequence >= _sequence)
+                {
+                    yield break;
+                }
+
                 var oldestSequence = _events.Count == 0 ? _sequence + 1 : _events[0].Sequence;
                 if (afterSequence < oldestSequence - 1)
                 {

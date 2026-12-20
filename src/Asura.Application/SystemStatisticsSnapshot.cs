@@ -9,7 +9,7 @@ namespace Asura.Application;
 public sealed record SystemStatisticsSnapshot(
     DateTimeOffset CapturedAtUtc,
     TimeSpan HostUptime,
-    int LogicalProcessorCount,
+    int? LogicalProcessorCount,
     int EnumeratedProcessCount,
     int ObservedProcessCount,
     double? ObservedCpuPercent,
