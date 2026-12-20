@@ -72,6 +72,44 @@ For Codex, use `codex --no-daemon` so shell tools inherit this terminal’s envi
 
 The tool list follows the workspace’s live panels and can include browser actions, file operations, process inspection, terminal input, layout controls and tool sequences. Check each tool’s input schema before use. The workspace comes from the caller. Passing a `workspace_id` is rejected. Tool calls require the active workspace. Each call uses the configured agent policy and any applicable tab override. With no saved policy, the CLI uses Asura’s initial permissions without saving settings or selecting a model. This fallback applies only to the terminal CLI. Asura uses the same approvals, audit and one-operation-at-a-time rules as [external MCP access](agent-tool-sequences-and-mcp.md). Check the agent panel for pending approvals. If switching between internal and external operators, clear the previous run. Inspect the target before retrying any uncertain action.
 
+## Repeat a local investigation
+
+You can check a set of open panels before and after a change without a model account.
+Use an authorized local terminal in the active workspace. Run `"$ASURA_CLI" panels list`
+and check the workspace, tab and panel IDs. Choose exact IDs from that list.
+For example, set `PAGE`, `DB` and `ENGINE` to three IDs for one deployment.
+
+```sh
+set -- "browser:$PAGE" "database:$DB" "docker:$ENGINE"
+"$ASURA_CLI" panels check preview "$@"
+"$ASURA_CLI" panels check before "$@"
+# Review the actual page and logs. Make any needed change separately.
+"$ASURA_CLI" panels check after "$@"
+```
+
+Preview echoes the requested IDs and planned tools without reading the panels.
+Before and after each perform the same observations, with one ordinary policy
+decision per tool. Reuse the same argument list and order for both phases.
+Each request accepts one to six checks. A refusal, missing target or workspace
+change stops the sequence. Previous reads remain in the ordinary audit trail.
+
+| Selector | Facts returned |
+| --- | --- |
+| `browser:ID` | Page load state. A loaded error page can still say ready. |
+| `database:ID` | Whether the database panel reports ready. No SQL runs. |
+| `docker:ID` | Number of containers in the observation and whether it was truncated. |
+| `git:ID` | Dirty state, conflicts and truncation. |
+| `statistics:ID` | Observed processes and their working set in bytes. |
+| `panel:ID` | Session health and active work for panels supporting `panel.inspect`. |
+
+The JSON result includes a `markdown` preview of timestamped facts. The
+number on each line is its position in the requested list. Titles, target
+identifiers, addresses, file contents, page bodies and logs are excluded.
+Inspect the preview and keep a local note of the target and any intervention
+separately. The command never saves a file or sends the result elsewhere.
+A panel can reconnect to another destination between checks. Verify the route
+and actual service response before drawing a conclusion about recovery.
+
 ## Delegate work between panels
 
 For a local **Codex** or **Claude Code** session started from **CLI Agents**, try “Task Claude to write a story.” Asura registers a terminal-specific MCP server named `asura_terminal` for the new process. It offers `delegate_to_agent`, `wait_for_agent`, `reply_to_parent` and `asura_cli`. Workers launched from these agents get the same tools. A provider may require approval before using a tool.

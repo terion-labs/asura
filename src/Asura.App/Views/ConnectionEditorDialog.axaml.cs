@@ -24,6 +24,7 @@ public sealed partial class ConnectionEditorDialog : DialogWindow
 {
     private readonly CancellationTokenSource _lifetime = new();
     private readonly ConnectionEditorDialogPurpose _purpose;
+    private IStorageFile? _sshConfig;
     private ConnectionCredentialDraftView? _openDraft;
     private Action<SecretMetadata>? _applyDraft;
 
@@ -73,6 +74,7 @@ public sealed partial class ConnectionEditorDialog : DialogWindow
     protected override void OnClosed(EventArgs e)
     {
         _lifetime.Cancel();
+        _sshConfig?.Dispose();
         _lifetime.Dispose();
         base.OnClosed(e);
     }
@@ -117,6 +119,67 @@ public sealed partial class ConnectionEditorDialog : DialogWindow
         {
             // Closing the dialog owns cancellation of its in-flight test.
         }
+    }
+
+    private async void OnChooseSshConfigClick(object? sender, RoutedEventArgs e)
+    {
+        _ = sender;
+        _ = e;
+        try
+        {
+            using var start = PathField.StartFolder("~/.ssh/config", PathFieldKind.File) is { } folder
+                ? await StorageProvider.TryGetFolderFromPathAsync(folder)
+                : null;
+            var picked = await StorageProvider.OpenFilePickerAsync(new FilePickerOpenOptions
+            {
+                Title = ConnectionsText.SshConfigChoose,
+                SuggestedStartLocation = start,
+                AllowMultiple = false,
+                FileTypeFilter = [FilePickerFileTypes.All],
+            });
+            if (picked.Count == 0)
+            {
+                return;
+            }
+
+            if (_lifetime.IsCancellationRequested)
+            {
+                picked[0].Dispose();
+                return;
+            }
+
+            _sshConfig?.Dispose();
+            _sshConfig = picked[0];
+            await RefreshSshConfigAsync();
+        }
+        catch (OperationCanceledException)
+        {
+            // The system picker or the dialog was dismissed.
+        }
+        catch (Exception exception) when (exception is IOException or InvalidOperationException
+            or UnauthorizedAccessException or NotSupportedException)
+        {
+            ViewModel.ErrorNotices.Report(ConnectionsText.SshConfigUnreadable);
+        }
+    }
+
+    private async void OnRefreshSshConfigClick(object? sender, RoutedEventArgs e)
+    {
+        _ = sender;
+        _ = e;
+        await RefreshSshConfigAsync();
+    }
+
+    private Task RefreshSshConfigAsync() => _sshConfig is { } file
+        ? ViewModel.Terminal.SshConfig.ReadAsync(
+            file.TryGetLocalPath() ?? file.Name, file.OpenReadAsync, _lifetime.Token)
+        : Task.CompletedTask;
+
+    private void OnApplySshConfigClick(object? sender, RoutedEventArgs e)
+    {
+        _ = sender;
+        _ = e;
+        ViewModel.ApplySshConfigAlias();
     }
 
     private async void OnBrowseRepositoryClick(object? sender, RoutedEventArgs e)

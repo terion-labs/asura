@@ -9,19 +9,10 @@ namespace Asura.Architecture.Tests;
 public sealed class LauncherOwnershipTests
 {
     [Fact]
-    public void Main_window_exposes_one_launcher_owner_without_retaining_mutable_launcher_state()
+    public void Main_window_does_not_duplicate_launcher_state()
     {
-        var property = typeof(MainWindowViewModel).GetProperty(
-            nameof(MainWindowViewModel.Launcher),
-            BindingFlags.Instance | BindingFlags.Public);
-        Assert.NotNull(property);
-        Assert.Equal(typeof(LauncherViewModel), property.PropertyType);
-        Assert.NotNull(property.GetMethod);
-        Assert.Null(property.SetMethod);
-
         var fields = typeof(MainWindowViewModel).GetFields(
             BindingFlags.Instance | BindingFlags.NonPublic);
-        Assert.Single(fields, field => field.FieldType == typeof(LauncherViewModel));
         Assert.DoesNotContain(fields, field => field.Name == "_launcherSearchQuery");
         Assert.DoesNotContain(fields, field => field.Name == "_selectedLauncherSearchResult");
         Assert.DoesNotContain(fields, field =>

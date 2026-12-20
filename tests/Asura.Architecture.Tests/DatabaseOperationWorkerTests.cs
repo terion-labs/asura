@@ -300,6 +300,16 @@ public sealed class DatabaseOperationWorkerTests(ITestOutputHelper output)
             Assert.Equal("second", Assert.Single(page.Result.Rows)[1]);
         }
         using var provenance = await worker.QueryAsync(fixture.Connection, "SELECT * FROM sample", 10, true, CancellationToken.None);
+        var lookAhead = await worker.ReadQueryAsync(fixture.Connection, "SELECT * FROM sample", provenance.Columns,
+            DatabaseTableQuery.FirstPage(1) with { SkipQueryCounts = true }, CancellationToken.None);
+        using (lookAhead.Result)
+        {
+            Assert.Equal(0, lookAhead.TotalRows);
+            Assert.Null(lookAhead.TableRows);
+            Assert.True(lookAhead.HasMore);
+            Assert.Single(lookAhead.Result.Rows);
+        }
+
         var queryPage = await worker.ReadQueryAsync(fixture.Connection, "SELECT * FROM sample", provenance.Columns,
             DatabaseTableQuery.FirstPage(1), CancellationToken.None);
         using (queryPage.Result)
