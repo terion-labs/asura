@@ -1824,12 +1824,21 @@ public sealed class FileRuntimePanelViewModelTests
         }
     }
 
-    private static async Task WaitUntilAsync(Func<bool> condition)
+    private static async Task WaitUntilAsync(
+        Func<bool> condition,
+        [System.Runtime.CompilerServices.CallerArgumentExpression(nameof(condition))] string? expression = null)
     {
-        for (var attempt = 0; attempt < 100 && !condition(); attempt++)
+        for (var attempt = 0; attempt < 100; attempt++)
         {
+            if (condition())
+            {
+                return;
+            }
+
             await Task.Delay(20);
         }
+
+        Assert.True(condition(), $"Timed out waiting for {expression}");
     }
 
     /// <summary>A 1x1 PNG, small enough to embed and real enough to decode.</summary>
