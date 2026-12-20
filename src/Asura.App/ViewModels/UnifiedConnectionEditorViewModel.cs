@@ -74,6 +74,7 @@ public sealed class UnifiedConnectionEditorViewModel : ObservableObject
 {
     private UnifiedConnectionTypeOption _selectedType;
     private bool _hasTestFeedback;
+    private string? _lastAppliedAlias;
     private readonly ISecretVault? _secretVault;
 
     public UnifiedConnectionEditorViewModel(
@@ -271,6 +272,26 @@ public sealed class UnifiedConnectionEditorViewModel : ObservableObject
 
             OnPropertyChanged();
         }
+    }
+
+    internal void ApplySshConfigAlias()
+    {
+        var picker = Terminal.SshConfig;
+        if (!IsTerminal || !Terminal.IsSsh || !Terminal.ShowsSshEndpointFields || IsTesting
+            || !picker.CanApply || picker.Selected is not { } alias)
+        {
+            return;
+        }
+
+        if (string.IsNullOrWhiteSpace(Name) || string.Equals(Name, _lastAppliedAlias, StringComparison.Ordinal))
+        {
+            _lastAppliedAlias = alias.Name;
+            Name = alias.Name;
+        }
+
+        Terminal.ApplySshEndpoint(alias.Endpoint);
+        _hasTestFeedback = false;
+        OnTestStateChanged();
     }
 
     public UnifiedConnectionEditorResult CreateSaveResult(bool saveConnection = true) =>

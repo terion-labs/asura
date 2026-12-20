@@ -62,7 +62,7 @@ internal sealed class ProcessMonitorPanelSession : IProcessMonitorPanelSession
         }
 
         var sample = captured.Value!;
-        var matching = sample.Processes
+        var matching = ProcessMonitorQuery.Search(sample.Processes, query.SearchText)
             .Where(process => query.ProcessId is null
                 || process.ProcessId == query.ProcessId.Value)
             .Where(process => query.NameContains is null
@@ -82,7 +82,8 @@ internal sealed class ProcessMonitorPanelSession : IProcessMonitorPanelSession
                 sample.ObservedProcessCount,
                 sample.SourceWasTruncated
                     || matching.Length != ordered.Length,
-                matching.Length));
+                matching.Length,
+                sample.SourceWasTruncated));
     }
 
     public ValueTask<PanelSessionSnapshot> SnapshotAsync(CancellationToken cancellationToken) =>

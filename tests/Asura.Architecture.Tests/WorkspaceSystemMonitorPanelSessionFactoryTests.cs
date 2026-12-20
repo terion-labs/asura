@@ -100,9 +100,21 @@ public sealed class WorkspaceSystemMonitorPanelSessionFactoryTests
                 BuiltInConnections.Local,
                 CancellationToken.None);
 
-            _ = await monitor.ReadStatisticsAsync(CancellationToken.None);
-
-            Assert.True(commandRuntime.CommandPlanCount > 0);
+            var first = await monitor.ReadStatisticsAsync(CancellationToken.None);
+            if (OperatingSystem.IsWindows())
+            {
+                Assert.Equal(["ps"], commandRuntime.Commands);
+                Assert.False(first.IsSuccess);
+            }
+            else
+            {
+                var second = await monitor.ReadStatisticsAsync(CancellationToken.None);
+                Assert.True(first.IsSuccess);
+                Assert.True(second.IsSuccess);
+                Assert.Equal(2, second.Value!.LogicalProcessorCount);
+                Assert.True(second.Value.NetworkReceivedBytesPerSecond > 0);
+                Assert.Equal(["ps", "getconf", "cat", "ps", "cat"], commandRuntime.Commands);
+            }
         }
 
         using var replacement = routes.Register(
@@ -159,7 +171,7 @@ public sealed class WorkspaceSystemMonitorPanelSessionFactoryTests
         IConnectionRuntime,
         IConnectionCommandRuntime
     {
-        public int CommandPlanCount { get; private set; }
+        public List<string> Commands { get; } = [];
 
         public ValueTask<ConnectionRuntimeResult<ConnectionOpenPlan>> PlanOpenAsync(
             ConnectionProfile profile,
@@ -180,7 +192,20 @@ public sealed class WorkspaceSystemMonitorPanelSessionFactoryTests
             CancellationToken cancellationToken)
         {
             cancellationToken.ThrowIfCancellationRequested();
-            CommandPlanCount++;
+            Commands.Add(executable);
+            if (!OperatingSystem.IsWindows())
+            {
+                var output = executable switch
+                {
+                    "ps" => "1 10 00:01 00:10 guest",
+                    "getconf" => "2",
+                    "cat" => FormattableString.Invariant($"eth0: {Commands.Count} 0 0 0 0 0 0 0 42 0 0 0 0 0 0 0"),
+                    _ => throw new InvalidOperationException(),
+                };
+                return ValueTask.FromResult(ConnectionRuntimeResult<TerminalLaunchRequest>.Succeed(
+                    new TerminalLaunchRequest(null, "/usr/bin/printf", ["%s", output])));
+            }
+
             return ValueTask.FromResult(ConnectionRuntimeResult<TerminalLaunchRequest>.Fail(
                 new ConnectionRuntimeError(
                     ConnectionRuntimeErrorCode.ProcessFailed,

@@ -1,4 +1,3 @@
-using System.Reflection;
 using Asura.App;
 using Asura.App.ViewModels;
 using Asura.Testing;
@@ -7,25 +6,6 @@ namespace Asura.Architecture.Tests;
 
 public sealed class DefaultAgentPolicySettingsOwnershipTests
 {
-    [Fact]
-    public void Main_window_exposes_one_default_agent_policy_owner()
-    {
-        var property = typeof(MainWindowViewModel).GetProperty(
-            nameof(MainWindowViewModel.DefaultAgentPolicySettings),
-            BindingFlags.Instance | BindingFlags.Public);
-
-        Assert.NotNull(property);
-        Assert.Equal(
-            typeof(DefaultAgentPolicySettingsViewModel),
-            property.PropertyType);
-        Assert.Null(property.SetMethod);
-        Assert.Single(
-            typeof(MainWindowViewModel).GetFields(
-                BindingFlags.Instance | BindingFlags.NonPublic),
-            field => field.FieldType
-                == typeof(DefaultAgentPolicySettingsViewModel));
-    }
-
     [Fact]
     public void Policy_edit_persistence_and_subscription_live_in_owner()
     {

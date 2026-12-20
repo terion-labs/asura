@@ -83,6 +83,12 @@ public sealed partial class InMemorySessionHostClient
             if (TryGetSession(request.SessionId, out var existing))
             {
                 var existingSnapshot = existing.Snapshot();
+                if (existing.IsRetired && existingSnapshot.Descriptor.Owner == request.Owner
+                    && existingSnapshot.Descriptor.Kind == PanelKind.DatabaseViewer)
+                {
+                    return ClosedSession<SessionSnapshot>(existingSnapshot.Descriptor.Revision);
+                }
+
                 if (existingSnapshot.Descriptor.Owner != request.Owner
                     || existing.Engine is not IDatabasePanelSession database
                     || existing.Engine.Kind != PanelKind.DatabaseViewer

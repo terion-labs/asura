@@ -35,6 +35,9 @@ public sealed partial class InMemorySessionHostClient :
     private readonly SemaphoreSlim _idempotentFileOperationGate = new(1, 1);
     private readonly SemaphoreSlim _idempotentBrowserOperationGate = new(1, 1);
     private readonly Dictionary<SessionId, HostedSession> _sessions = [];
+    private const int ClosedSessionLimit = 128;
+    private readonly Dictionary<SessionId, HostedSession> _recentlyClosed = [];
+    private readonly Queue<SessionId> _closedOrder = [];
     private readonly Dictionary<(ActorId ActorId, string Key), IdempotencyRecord> _idempotency = [];
     private readonly WorkspaceGraphRegistry _workspaceGraphs;
     private readonly ITerminalSessionFactory _terminalFactory;
@@ -1985,6 +1988,14 @@ public sealed partial class InMemorySessionHostClient :
             var closeResults = new List<SessionCloseResult>(targets.Count);
             foreach (var target in targets)
             {
+                if (target.IsRetired)
+                {
+                    closeResults.Add(new SessionCloseResult(
+                        target.Id, SessionCloseOutcome.AlreadyClosed, DetailFor(PanelCloseOutcome.AlreadyClosed)));
+                    continue;
+                }
+
+                var engine = target.Engine;
                 var targetSnapshot = target.Snapshot();
                 var mode = request.Decision == CloseDecision.Confirm
                     && targetSnapshot.Descriptor.HasActiveWork
@@ -1999,7 +2010,7 @@ public sealed partial class InMemorySessionHostClient :
                 string detail;
                 try
                 {
-                    outcome = await target.Engine
+                    outcome = await engine
                         .CloseAsync(mode, CancellationToken.None)
                         .ConfigureAwait(false);
                     detail = DetailFor(outcome);
@@ -2037,9 +2048,10 @@ public sealed partial class InMemorySessionHostClient :
                 {
                     _workspaceGraphs.UnlinkSession(
                         target.Owner,
-                        target.Engine.Kind,
+                        engine.Kind,
                         target.Id,
                         target.Role);
+                    await RetireAsync(target, engine).ConfigureAwait(false);
                 }
             }
 
@@ -2220,6 +2232,31 @@ public sealed partial class InMemorySessionHostClient :
             _ => ValueTask.CompletedTask,
         };
 
+    private async ValueTask RetireAsync(HostedSession session, IPanelSession engine)
+    {
+        lock (_gate)
+        {
+            _sessions.Remove(session.Id);
+            _recentlyClosed.Add(session.Id, session);
+            _closedOrder.Enqueue(session.Id);
+            if (_closedOrder.Count > ClosedSessionLimit)
+            {
+                _recentlyClosed.Remove(_closedOrder.Dequeue());
+            }
+        }
+
+        try
+        {
+            await engine.DisposeAsync().ConfigureAwait(false);
+        }
+        catch (Exception exception)
+        {
+            // The close already completed. Never replay it or prevent the rest
+            // of this scope from closing because cleanup failed.
+            SecretSafeDiagnosticProjection.WriteTrace("session-host.retire.failed", exception);
+        }
+    }
+
     public async ValueTask DisposeAsync()
     {
         await _sessionGraphGate.WaitAsync().ConfigureAwait(false);
@@ -2236,14 +2273,36 @@ public sealed partial class InMemorySessionHostClient :
                 _disposed = true;
                 sessions = [.. _sessions.Values];
                 _sessions.Clear();
+                _recentlyClosed.Clear();
+                _closedOrder.Clear();
             }
 
-            _workspaceGraphs.Dispose();
+            List<Exception>? failures = null;
+            try
+            {
+                _workspaceGraphs.Dispose();
+            }
+            catch (Exception exception)
+            {
+                (failures ??= []).Add(exception);
+            }
 
             foreach (var session in sessions)
             {
                 session.RevokeRuntimeAuthority();
-                await session.Engine.DisposeAsync().ConfigureAwait(false);
+                try
+                {
+                    await session.Engine.DisposeAsync().ConfigureAwait(false);
+                }
+                catch (Exception exception)
+                {
+                    (failures ??= []).Add(exception);
+                }
+            }
+
+            if (failures is not null)
+            {
+                throw new AggregateException(failures);
             }
         }
         finally
@@ -2295,6 +2354,13 @@ public sealed partial class InMemorySessionHostClient :
         {
             port = null!;
             failure = NotFound<TResult>("session", 0);
+            return false;
+        }
+
+        if (session.IsRetired)
+        {
+            port = null!;
+            failure = ClosedSession<TResult>(session.Snapshot().Descriptor.Revision);
             return false;
         }
 
@@ -2362,7 +2428,8 @@ public sealed partial class InMemorySessionHostClient :
     {
         lock (_gate)
         {
-            return _sessions.TryGetValue(sessionId, out session!);
+            return _sessions.TryGetValue(sessionId, out session!)
+                || _recentlyClosed.TryGetValue(sessionId, out session!);
         }
     }
 
@@ -2370,6 +2437,15 @@ public sealed partial class InMemorySessionHostClient :
     {
         lock (_gate)
         {
+            // Broad scopes must not grow with prior closes. A direct retry can
+            // still distinguish an already closed ID from an unknown one.
+            if (request.Scope == CloseScopeKind.Session
+                && !string.IsNullOrWhiteSpace(request.TargetId)
+                && _recentlyClosed.TryGetValue(new SessionId(request.TargetId), out var closed))
+            {
+                return [closed];
+            }
+
             return [.. _sessions.Values
                 .Where(session => request.Scope switch
                 {

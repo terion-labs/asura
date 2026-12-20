@@ -6,6 +6,21 @@ namespace Asura.Monitoring.Tests;
 public sealed class MonitorPanelSessionTests
 {
     [Fact]
+    public async Task CombinedNameAndPidSearchIncludesMatchesBeyondTheFirstPage()
+    {
+        var source = new SequenceProcessSnapshotSource();
+        source.Enqueue(Capture([.. Enumerable.Range(1, 300).Select(i => Process(i, "worker", 100))]));
+        await using var session = ProcessSession(source);
+        var result = await session.ListProcessesAsync(
+            new ProcessMonitorQuery(Sort: ProcessMonitorSort.ProcessIdAscending, SearchText: "WoRK 251"),
+            CancellationToken.None);
+
+        Assert.Equal(251, Assert.Single(result.Value!.Processes).ProcessId);
+        Assert.Equal(1, result.Value.MatchingProcessCount);
+        Assert.False(result.Value.IsTruncated);
+    }
+
+    [Fact]
     public async Task ProcessQuerySortsAndReportsResultLimitTruncation()
     {
         var source = new SequenceProcessSnapshotSource();
@@ -22,6 +37,7 @@ public sealed class MonitorPanelSessionTests
         Assert.True(result.IsSuccess, result.Error?.Message);
         Assert.Equal([2, 5], result.Value!.Processes.Select(process => process.ProcessId));
         Assert.True(result.Value.IsTruncated);
+        Assert.False(result.Value.SourceWasTruncated);
         Assert.Equal(3, result.Value.EnumeratedProcessCount);
         Assert.Equal(3, result.Value.ObservedProcessCount);
         Assert.Equal(3, result.Value.MatchingProcessCount);
@@ -146,6 +162,7 @@ public sealed class MonitorPanelSessionTests
             CancellationToken.None);
 
         Assert.True(result.Value!.IsTruncated);
+        Assert.True(result.Value.SourceWasTruncated);
         Assert.Equal(7_000, result.Value.EnumeratedProcessCount);
     }
 
@@ -309,7 +326,8 @@ public sealed class MonitorPanelSessionTests
             TimeSpan.FromMinutes(2),
             processes.Length,
             Array.AsReadOnly(processes),
-            false);
+            false,
+            Environment.ProcessorCount);
 
     private static RawProcessObservation Process(
         int processId,

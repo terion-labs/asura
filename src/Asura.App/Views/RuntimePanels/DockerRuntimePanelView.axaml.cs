@@ -297,6 +297,8 @@ public sealed partial class DockerRuntimePanelView : UserControl, IPanelCommandT
 
         _isLoadingOlderLogs = true;
         var previousExtent = scrollViewer.Extent.Height;
+        var previousCount = panel.LogRows.Count;
+        var previousFirst = panel.LogRows.FirstOrDefault();
         var previousOffset = scrollViewer.Offset.Y;
         var restoreScheduled = false;
         try
@@ -304,6 +306,20 @@ public sealed partial class DockerRuntimePanelView : UserControl, IPanelCommandT
             if (!await panel.LoadOlderLogsAsync())
             {
                 return;
+            }
+
+            // The history window can discard rows from the far end while
+            // prepending. In that case the extent delta alone undercounts the
+            // shift. Rebase it on the retained fraction of the original rows.
+            if (previousFirst is not null)
+            {
+                var firstIndex = 0;
+                while (firstIndex < panel.LogRows.Count && !ReferenceEquals(panel.LogRows[firstIndex], previousFirst))
+                {
+                    firstIndex++;
+                }
+
+                previousExtent *= Math.Max(0, panel.LogRows.Count - firstIndex) / (double)previousCount;
             }
 
             restoreScheduled = true;

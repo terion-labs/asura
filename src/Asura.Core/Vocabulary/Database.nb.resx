@@ -216,6 +216,9 @@
   <data name="CopyValueFailed" xml:space="preserve">
     <value>Asura kunne ikke kopiere den valgte verdien. {reason}</value>
   </data>
+  <data name="CountQueryRows" xml:space="preserve">
+    <value>Kjør spørringen på nytt for å telle alle samsvarende rader</value>
+  </data>
   <data name="CsvColumnNameTooLong" xml:space="preserve">
     <value>Et kolonnenavn i den første raden i CSV-filen er lengre enn {limit} tegn. Forkort det, og importer på nytt.</value>
   </data>
@@ -1061,6 +1064,9 @@
   </data>
   <data name="RowsPerPageTooltip" xml:space="preserve">
     <value>Rader per side, fra 1 til 5000</value>
+  </data>
+  <data name="RowsShown" xml:space="preserve">
+    <value>Viste rader · {count, number}</value>
   </data>
   <data name="RunSqlName" xml:space="preserve">
     <value>Kjør SQL-setningen</value>

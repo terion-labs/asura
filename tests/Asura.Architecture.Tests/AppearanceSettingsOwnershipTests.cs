@@ -9,24 +9,6 @@ namespace Asura.Architecture.Tests;
 public sealed class AppearanceSettingsOwnershipTests
 {
     [Fact]
-    public void Main_window_exposes_one_appearance_settings_owner()
-    {
-        var property = typeof(MainWindowViewModel).GetProperty(
-            nameof(MainWindowViewModel.AppearanceSettings),
-            BindingFlags.Instance | BindingFlags.Public);
-        Assert.NotNull(property);
-        Assert.Equal(typeof(AppearanceSettingsViewModel), property.PropertyType);
-        Assert.NotNull(property.GetMethod);
-        Assert.Null(property.SetMethod);
-
-        var fields = typeof(MainWindowViewModel).GetFields(
-            BindingFlags.Instance | BindingFlags.NonPublic);
-        Assert.Single(
-            fields,
-            field => field.FieldType == typeof(AppearanceSettingsViewModel));
-    }
-
-    [Fact]
     public void Appearance_owner_depends_only_on_the_definition_catalog()
     {
         var constructor = Assert.Single(

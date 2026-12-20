@@ -14,7 +14,7 @@ public sealed class DisplayOrderTests
     [Theory]
     [InlineData("en-US")]
     [InlineData("de-DE")]
-    [InlineData("ru-RU")]
+    [InlineData("uk-UA")]
     [InlineData("ja-JP")]
     [InlineData("fr-FR")]
     public void Digits_compare_as_numbers(string region) =>
@@ -32,8 +32,8 @@ public sealed class DisplayOrderTests
         Assert.Equal(["Apfel", "Ärger", "Birne", "Zebra"], Sorted(region, "Zebra", "Ärger", "Birne", "Apfel"));
 
     [Fact]
-    public void Cyrillic_follows_the_russian_alphabet() =>
-        Assert.Equal(["ёж", "жук", "Яблоко"], Sorted("ru-RU", "Яблоко", "жук", "ёж"));
+    public void Cyrillic_follows_the_ukrainian_alphabet() =>
+        Assert.Equal(["гора", "ґанок", "дерево", "їжак", "Яблуко"], Sorted("uk-UA", "Яблуко", "дерево", "ґанок", "їжак", "гора"));
 
     [Fact]
     public void Names_that_compare_equal_still_sort_the_same_way_every_time()

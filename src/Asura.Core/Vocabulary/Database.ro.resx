@@ -216,6 +216,9 @@
   <data name="CopyValueFailed" xml:space="preserve">
     <value>Asura nu a putut copia valoarea selectată. {reason}</value>
   </data>
+  <data name="CountQueryRows" xml:space="preserve">
+    <value>Rulează din nou interogarea pentru a număra toate rândurile care corespund</value>
+  </data>
   <data name="CsvColumnNameTooLong" xml:space="preserve">
     <value>Numele unei coloane din primul rând al fișierului CSV depășește {limit} de caractere. Scurtează-l, apoi importă din nou.</value>
   </data>
@@ -1061,6 +1064,9 @@
   </data>
   <data name="RowsPerPageTooltip" xml:space="preserve">
     <value>Rânduri pe pagină, de la 1 la 5000</value>
+  </data>
+  <data name="RowsShown" xml:space="preserve">
+    <value>Rânduri afișate · {count, number}</value>
   </data>
   <data name="RunSqlName" xml:space="preserve">
     <value>Rulează instrucțiunea SQL</value>

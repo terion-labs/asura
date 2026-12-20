@@ -1155,6 +1155,27 @@ public sealed class GhosttyVtTerminalSessionTests
         Assert.True(frame.ViewportRows[0].ContainsKittyVirtualPlaceholder);
     }
 
+    [Fact]
+    public async Task FrameTracksInputModesAndTitleWithoutAScreenRead()
+    {
+        var harness = await CreateAsync();
+        await using var session = harness.Session;
+        await harness.Pty.WriteOutputAsync("\u001b[?1049h\u001b[?1000h\u001b[?2004h\u001b]2;Editor\u0007");
+        var active = await WaitForFrameAsync(session, frame => frame.ViewportState is { WindowTitle: "Editor" });
+        Assert.True(active.ViewportState!.IsAlternateScreen);
+        Assert.True(active.ViewportState.IsMouseTrackingEnabled);
+        Assert.True(active.ViewportState.IsBracketedPasteEnabled);
+        var idle = await session.ReadRenderFrameAsync(default);
+        Assert.Same(active.ViewportState, idle.ViewportState);
+        Assert.Same(idle, await session.ReadRenderFrameAsync(default));
+
+        await harness.Pty.WriteOutputAsync("\u001b[?1000l\u001b[?2004l\u001b[?1049l");
+        var primary = await WaitForFrameAsync(session, frame => frame.ViewportState is { IsAlternateScreen: false });
+        Assert.False(primary.ViewportState!.IsMouseTrackingEnabled);
+        Assert.False(primary.ViewportState.IsBracketedPasteEnabled);
+        Assert.True(primary.Revision > active.Revision);
+    }
+
     // Managed SSH sessions run tmux with its mouse mode off, so tmux sits on
     // the alternate screen without mouse reporting and the wheel did nothing.
     // Once Asura's startup script announces its scroll keys, a scroll there

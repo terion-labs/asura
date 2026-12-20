@@ -32,7 +32,8 @@ internal static class StatisticsAgentToolResultJson
         writer.WriteNumber(
             "host_uptime_seconds",
             result.HostUptime.TotalSeconds);
-        writer.WriteNumber(
+        WriteNullableNumber(
+            writer,
             "logical_processor_count",
             result.LogicalProcessorCount);
         writer.WriteNumber(
@@ -117,7 +118,8 @@ internal static class StatisticsAgentToolResultJson
         result.CapturedAtUtc.Offset == TimeSpan.Zero
         && result.HostUptime >= TimeSpan.Zero
         && double.IsFinite(result.HostUptime.TotalSeconds)
-        && result.LogicalProcessorCount >= 1
+        && (result.LogicalProcessorCount >= 1
+            || result.LogicalProcessorCount is null && result.ObservedCpuPercent is null)
         && result.EnumeratedProcessCount >= 0
         && result.ObservedProcessCount >= 0
         && result.ObservedProcessCount <= result.EnumeratedProcessCount

@@ -454,22 +454,38 @@ public sealed class AgentDesktopExecutionBoundaryTests
     /// "Asura".
     /// </summary>
     private static IEnumerable<(string Name, string Path)> ProductionAssemblies() =>
-        Directory.EnumerateFiles(Path.Combine(RepositoryRoot, "src"), "*.csproj", SearchOption.AllDirectories)
-            .Where(path => !HasPathSegment(path, "bin") && !HasPathSegment(path, "obj"))
+        SourceFiles(Path.Combine(RepositoryRoot, "src"), "*.csproj")
             .Select(path => (string?)XDocument.Load(path).Descendants("AssemblyName").FirstOrDefault()
                 ?? Path.GetFileNameWithoutExtension(path))
             .Select(name => (name, Path.Combine(AppContext.BaseDirectory, name + ".dll")))
             .Where(assembly => File.Exists(assembly.Item2));
 
     private static IEnumerable<string> ProductionSources(string root = "src") =>
-        Directory.EnumerateFiles(Path.Combine(RepositoryRoot, root), "*.cs", SearchOption.AllDirectories)
-            .Where(path => !HasPathSegment(path, "bin") && !HasPathSegment(path, "obj"));
+        SourceFiles(Path.Combine(RepositoryRoot, root), "*.cs");
 
     private static string RepositoryPath(string path) =>
         Path.GetRelativePath(RepositoryRoot, path).Replace('\\', '/');
 
-    private static bool HasPathSegment(string path, string segment) =>
-        path.Split(Path.DirectorySeparatorChar).Contains(segment, StringComparer.Ordinal);
+    private static IEnumerable<string> SourceFiles(string directory, string pattern)
+    {
+        foreach (var file in Directory.EnumerateFiles(directory, pattern))
+        {
+            yield return file;
+        }
+
+        foreach (var child in Directory.EnumerateDirectories(directory))
+        {
+            if (Path.GetFileName(child) is "bin" or "obj")
+            {
+                continue;
+            }
+
+            foreach (var file in SourceFiles(child, pattern))
+            {
+                yield return file;
+            }
+        }
+    }
 
     private static string FindRepositoryRoot()
     {

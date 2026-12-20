@@ -158,7 +158,7 @@ internal sealed class ProcessResourceSampler : IDisposable
         var elapsed = _previousTimestamp is { } previousTimestamp
             ? _timeProvider.GetElapsedTime(previousTimestamp, timestamp)
             : TimeSpan.Zero;
-        var processorCount = Math.Max(1, Environment.ProcessorCount);
+        var processorCount = raw.LogicalProcessorCount;
         var currentProcessorTimes = new Dictionary<ProcessIdentity, TimeSpan>();
         var entries = new List<ProcessMonitorEntry>(raw.Processes.Count);
         double observedCpu = 0;
@@ -174,14 +174,14 @@ internal sealed class ProcessResourceSampler : IDisposable
             {
                 var identity = new ProcessIdentity(process.ProcessId, process.Name);
                 currentProcessorTimes[identity] = currentProcessorTime;
-                if (elapsed > TimeSpan.Zero
+                if (processorCount is > 0 && elapsed > TimeSpan.Zero
                     && _previousProcessorTimes.TryGetValue(identity, out var previousProcessorTime)
                     && currentProcessorTime >= previousProcessorTime)
                 {
                     cpu = CpuPercent(
                         currentProcessorTime - previousProcessorTime,
                         elapsed,
-                        processorCount);
+                        processorCount.Value);
                     observedCpu += cpu.Value;
                     hasObservedCpu = true;
                 }
