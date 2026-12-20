@@ -2017,6 +2017,21 @@ public static partial class ConnectionsText
     /// <summary>Share</summary>
     public static string SmbShareLabel => Catalog.Get(nameof(SmbShareLabel));
 
+    /// <summary>SSH alias</summary>
+    public static string SshConfigAlias => Catalog.Get(nameof(SshConfigAlias));
+
+    /// <summary>Choose SSH Config…</summary>
+    public static string SshConfigChoose => Catalog.Get(nameof(SshConfigChoose));
+
+    /// <summary>No direct SSH hosts found.</summary>
+    public static string SshConfigEmpty => Catalog.Get(nameof(SshConfigEmpty));
+
+    /// <summary>Only direct hosts are shown. Some settings were skipped.</summary>
+    public static string SshConfigSkipped => Catalog.Get(nameof(SshConfigSkipped));
+
+    /// <summary>Choose a valid UTF-8 SSH config file up to 1 MB.</summary>
+    public static string SshConfigUnreadable => Catalog.Get(nameof(SshConfigUnreadable));
+
     /// <summary>SSH connection</summary>
     public static string SshConnectionLabel => Catalog.Get(nameof(SshConnectionLabel));
 
