@@ -203,7 +203,7 @@ public sealed class SmbFileProviderTests
 
     [Theory]
     [InlineData(0xC0000022u, "de", "Der SMB-Server hat die Berechtigung verweigert, das Objekt zu löschen.")]
-    [InlineData(0xC0000101u, "ru", "SMB-серверу не удалось удалить элемент, так как папка не пуста.")]
+    [InlineData(0xC0000101u, "uk", "Серверу SMB не вдалося видалити елемент, оскільки папка не порожня.")]
     [InlineData(0xC0000043u, "ja", "項目が使用中のため、SMB サーバーは項目を削除することができませんでした。")]
     public void ADeleteFailureReadsInTheLanguageAsuraRunsIn(uint status, string language, string expected)
     {
