@@ -2215,7 +2215,7 @@
     <value>Endpoint base da API</value>
   </data>
   <data name="ProviderEndpointPolicy" xml:space="preserve">
-    <value>HTTPS é obrigatório, exceto para um endpoint de loopback exato. Redirecionamentos, credenciais incorporadas, queries e fragmentos são rejeitados.</value>
+    <value>HTTPS é obrigatório, exceto para um endpoint de loopback exato. Redirecionamentos, credenciais incorporadas, parâmetros de consulta e fragmentos são rejeitados.</value>
   </data>
   <data name="ProviderEndpointPolicyOAuth" xml:space="preserve">
     <value>Os destinos das solicitações OAuth são fixados no endpoint oficial do provedor.</value>
