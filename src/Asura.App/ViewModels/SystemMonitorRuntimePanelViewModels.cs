@@ -299,8 +299,8 @@ public sealed class StatisticsRuntimePanelViewModel : RuntimePanelViewModel
         ? DurationText.Compact(snapshot.HostUptime)
         : CommonText.Unavailable;
 
-    public string ProcessorCountText => Snapshot is { } snapshot
-        ? snapshot.LogicalProcessorCount.ToString(CultureInfo.CurrentCulture)
+    public string ProcessorCountText => Snapshot?.LogicalProcessorCount is { } count
+        ? count.ToString(CultureInfo.CurrentCulture)
         : CommonText.Unavailable;
 
     public string CapturedAtText => Snapshot is { } snapshot
@@ -676,7 +676,10 @@ public sealed class ProcessMonitorRuntimePanelViewModel : RuntimePanelViewModel
     /// rows are reused slots that show a different process after a re-sort,
     /// so a selection held by row would wander to whatever took its place.
     /// </summary>
-    private HashSet<(int ProcessId, DateTimeOffset? StartedAtUtc)> _selectedIdentities = [];
+    private readonly Dictionary<int, ProcessMonitorEntry> _selectedIdentities = [];
+    private int _queryRevision;
+    private CancellationTokenSource? _activeRead;
+    private string? _sampleSearch;
     private bool _isApplyingRows;
     private ProcessMonitorSort _sort = ProcessMonitorSort.CpuDescending;
     private SystemMonitorPanelState _state = SystemMonitorPanelState.Waiting;
@@ -794,7 +797,9 @@ public sealed class ProcessMonitorRuntimePanelViewModel : RuntimePanelViewModel
     public IReadOnlyList<ProcessMonitorEntryViewModel> SelectedProcesses =>
         _selectedIdentities.Count == 0
             ? []
-            : [.. Processes.Where(process => _selectedIdentities.Contains(Identity(process)))];
+            : [.. Processes.Where(process =>
+                _selectedIdentities.TryGetValue(process.ProcessId, out var selected)
+                && SameProcess(selected, process.Entry))];
 
     /// <summary>
     /// Records what the table has selected. Ignored while the panel itself is
@@ -808,11 +813,22 @@ public sealed class ProcessMonitorRuntimePanelViewModel : RuntimePanelViewModel
             return;
         }
 
-        _selectedIdentities = [.. processes.Select(Identity)];
+        _selectedIdentities.Clear();
+        foreach (var process in processes)
+        {
+            _selectedIdentities[process.ProcessId] = process.Entry;
+        }
     }
 
-    private static (int ProcessId, DateTimeOffset? StartedAtUtc) Identity(ProcessMonitorEntryViewModel process) =>
-        (process.Entry.ProcessId, process.Entry.StartedAtUtc);
+    // ps reports elapsed time in whole seconds. Allow rounding jitter, but do
+    // not follow a recycled PID or a counter which restarted.
+    private static bool SameProcess(ProcessMonitorEntry previous, ProcessMonitorEntry current) =>
+        previous.ProcessId == current.ProcessId
+        && string.Equals(previous.Name, current.Name, StringComparison.Ordinal)
+        && !(current.TotalProcessorTime < previous.TotalProcessorTime)
+        && (previous.StartedAtUtc == current.StartedAtUtc
+            || previous.StartedAtUtc is { } before && current.StartedAtUtc is { } after
+                && (after - before).Duration() < TimeSpan.FromSeconds(1));
 
     public ProcessMonitorSort Sort
     {
@@ -829,6 +845,7 @@ public sealed class ProcessMonitorRuntimePanelViewModel : RuntimePanelViewModel
                 return;
             }
 
+            InvalidateQuery();
             NotifySortChanged();
             if (_started)
             {
@@ -873,7 +890,33 @@ public sealed class ProcessMonitorRuntimePanelViewModel : RuntimePanelViewModel
             if (SetProperty(ref _filter, value ?? string.Empty))
             {
                 ApplyFilter();
+                if (_started && HasHostedSession && !_disposed)
+                {
+                    InvalidateQuery();
+                    _ = SearchAfterTypingAsync(_queryRevision);
+                }
             }
+        }
+    }
+
+    private void InvalidateQuery()
+    {
+        _queryRevision++;
+        _activeRead?.Cancel();
+    }
+
+    private async Task SearchAfterTypingAsync(int revision)
+    {
+        try
+        {
+            await Task.Delay(TimeSpan.FromMilliseconds(180), _lifetime.Token);
+            if (revision == _queryRevision && !_disposed)
+            {
+                await RefreshCoreAsync(_lifetime.Token);
+            }
+        }
+        catch (OperationCanceledException) when (_lifetime.IsCancellationRequested)
+        {
         }
     }
 
@@ -972,9 +1015,9 @@ public sealed class ProcessMonitorRuntimePanelViewModel : RuntimePanelViewModel
     /// </summary>
     public bool ShowNoProcesses => HasSnapshot && Processes.Count == 0;
 
-    public string NoProcessesHeading => string.IsNullOrWhiteSpace(Filter)
-        ? MonitorText.NoProcesses
-        : MonitorText.NoProcessesMatch;
+    public string NoProcessesHeading => Snapshot is { SourceWasTruncated: true }
+        ? KubernetesText.ResultsLimited
+        : string.IsNullOrWhiteSpace(Filter) ? MonitorText.NoProcesses : MonitorText.NoProcessesMatch;
 
     public string NoProcessesBody => string.IsNullOrWhiteSpace(Filter)
         ? MonitorText.NoReadableProcesses
@@ -992,15 +1035,29 @@ public sealed class ProcessMonitorRuntimePanelViewModel : RuntimePanelViewModel
         ? MonitorText.CapturedAt(DateText.FormatTime(snapshot.CapturedAtUtc))
         : MonitorText.NoSampleCaptured;
 
-    /// <summary>
-    /// How many are in the list. It used to also say how the sample was taken
-    /// and how many were walked to get it — three facts where one was wanted,
-    /// and two of them about the shell rather than about the machine. Whether a
-    /// sample is bounded belongs in the settings that bound it.
-    /// </summary>
-    public string ShowingText => Snapshot is null
-        ? string.Empty
-        : MonitorText.ProcessCount(Processes.Count);
+    public string ShowingText
+    {
+        get
+        {
+            if (Snapshot is not { } snapshot)
+            {
+                return string.Empty;
+            }
+
+            // A bounded capture can miss matches even if the requested page fits.
+            if (snapshot.SourceWasTruncated)
+            {
+                return KubernetesText.ResultsLimited;
+            }
+
+            return snapshot.IsTruncated && snapshot.MatchingProcessCount is { } count
+                && count > Processes.Count && string.Equals(_sampleSearch, SearchText, StringComparison.Ordinal)
+                    ? FilesText.ShownOfTotal(Processes.Count, MonitorText.ProcessCount(count))
+                    : MonitorText.ProcessCount(Processes.Count);
+        }
+    }
+
+    private string? SearchText => string.IsNullOrWhiteSpace(Filter) ? null : Filter.Trim();
 
     public Task Start()
     {
@@ -1148,6 +1205,9 @@ public sealed class ProcessMonitorRuntimePanelViewModel : RuntimePanelViewModel
         try
         {
             await _dispatcher.InvokeAsync(() => IsRefreshing = true, linked.Token);
+            _activeRead = linked;
+            var revision = _queryRevision;
+            var search = SearchText;
             HostResult<MonitorPanelResult<ProcessMonitorSnapshot>> result;
             try
             {
@@ -1156,7 +1216,8 @@ public sealed class ProcessMonitorRuntimePanelViewModel : RuntimePanelViewModel
                         SessionId,
                         new ProcessMonitorQuery(
                             ProcessMonitorQuery.DefaultMaximumResults,
-                            Sort)),
+                            Sort,
+                            SearchText: search)),
                     OperationContext.ForHuman(_clientId, _hostRevision),
                     linked.Token);
             }
@@ -1170,6 +1231,11 @@ public sealed class ProcessMonitorRuntimePanelViewModel : RuntimePanelViewModel
                     MonitorText.ProcessRefreshFailed,
                     MonitorText.ProcessesLoadFailed(ConnectionDisplayName),
                     linked.Token);
+                return;
+            }
+
+            if (revision != _queryRevision || linked.IsCancellationRequested)
+            {
                 return;
             }
 
@@ -1210,6 +1276,12 @@ public sealed class ProcessMonitorRuntimePanelViewModel : RuntimePanelViewModel
             await _dispatcher.InvokeAsync(
                 () =>
                 {
+                    if (revision != _queryRevision || _disposed)
+                    {
+                        return;
+                    }
+
+                    _sampleSearch = search;
                     Snapshot = monitorResult.Value;
                     _latestEntries = Snapshot!.Processes;
                     ApplyFilter();
@@ -1220,8 +1292,12 @@ public sealed class ProcessMonitorRuntimePanelViewModel : RuntimePanelViewModel
                 },
                 linked.Token);
         }
+        catch (OperationCanceledException) when (linked.IsCancellationRequested)
+        {
+        }
         finally
         {
+            _activeRead = null;
             _refreshGate.Release();
             if (!_disposed)
             {
@@ -1261,21 +1337,8 @@ public sealed class ProcessMonitorRuntimePanelViewModel : RuntimePanelViewModel
 
     private void ApplyFilter()
     {
-        var hadSelection = SelectedProcess is { };
-        var selectedIdentity = SelectedProcess is { } selected
-            ? (selected.Entry.ProcessId, selected.Entry.StartedAtUtc)
-            : default;
-        var terms = Filter.Split(
-            ' ',
-            StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries);
-        var visibleEntries = _latestEntries
-            .Where(entry =>
-                terms.Length == 0
-                || terms.All(term =>
-                    entry.Name.Contains(term, StringComparison.OrdinalIgnoreCase)
-                    || entry.ProcessId.ToString(CultureInfo.InvariantCulture)
-                        .Contains(term, StringComparison.OrdinalIgnoreCase)))
-            .ToArray();
+        var selected = SelectedProcess?.Entry;
+        var visibleEntries = ProcessMonitorQuery.Search(_latestEntries, Filter).ToArray();
 
         // Rows are stable presentation slots. Rebuilding the collection every two
         // seconds makes Avalonia discard and recreate as many as 250 containers,
@@ -1299,11 +1362,18 @@ public sealed class ProcessMonitorRuntimePanelViewModel : RuntimePanelViewModel
                 Processes.Add(new ProcessMonitorEntryViewModel(visibleEntries[index]));
             }
 
-            SelectedProcess = hadSelection
-                ? Processes.FirstOrDefault(process =>
-                    process.Entry.ProcessId == selectedIdentity.ProcessId
-                    && process.Entry.StartedAtUtc == selectedIdentity.StartedAtUtc)
-                : null;
+            SelectedProcess = selected is null
+                ? null
+                : Processes.FirstOrDefault(process => SameProcess(selected, process.Entry));
+            if (_selectedIdentities.Count > 0)
+            {
+                var retained = SelectedProcesses;
+                _selectedIdentities.Clear();
+                foreach (var process in retained)
+                {
+                    _selectedIdentities[process.ProcessId] = process.Entry;
+                }
+            }
         }
         finally
         {

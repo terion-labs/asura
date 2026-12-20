@@ -84,6 +84,12 @@ public sealed partial class InMemorySessionHostClient
             if (TryGetSession(request.SessionId, out var existing))
             {
                 var existingSnapshot = existing.Snapshot();
+                if (existing.IsRetired && existingSnapshot.Descriptor.Owner == request.Owner
+                    && existingSnapshot.Descriptor.Kind == PanelKind.Kubernetes)
+                {
+                    return ClosedSession<SessionSnapshot>(existingSnapshot.Descriptor.Revision);
+                }
+
                 if (existingSnapshot.Descriptor.Owner != request.Owner
                     || existing.Engine is not IKubernetesPanelSession kubernetes
                     || existing.Engine.Kind != PanelKind.Kubernetes

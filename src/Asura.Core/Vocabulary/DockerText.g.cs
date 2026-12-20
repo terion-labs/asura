@@ -259,6 +259,9 @@ public static partial class DockerText
     /// <summary>Search this container’s logs</summary>
     public static string LogSearchWatermark => Catalog.Get(nameof(LogSearchWatermark));
 
+    /// <summary>Some log lines omitted</summary>
+    public static string LogWindowClipped => Catalog.Get(nameof(LogWindowClipped));
+
     /// <summary>Docker logs</summary>
     public static string LogsErrorTitle => Catalog.Get(nameof(LogsErrorTitle));
 
