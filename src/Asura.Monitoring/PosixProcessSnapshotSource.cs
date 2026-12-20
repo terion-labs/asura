@@ -17,7 +17,15 @@ internal sealed class PosixProcessSnapshotSource : IProcessSnapshotSource
         TimeSpan.FromSeconds(5),
         maximumOutputCharacters: 1024 * 1024);
 
+    private static readonly PosixCommand ProcessorCountCommand = new(
+        "getconf",
+        ["_NPROCESSORS_ONLN"],
+        TimeSpan.FromSeconds(3),
+        maximumOutputCharacters: 64);
+
     private readonly IPosixCommandTransport _transport;
+    private int? _processorCount;
+    private long? _capacityCheckedAt;
     private readonly TimeProvider _timeProvider;
     private readonly int? _localProcessId;
 
@@ -53,7 +61,49 @@ internal sealed class PosixProcessSnapshotSource : IProcessSnapshotSource
             throw new IOException("The target host process snapshot command failed.");
         }
 
-        return Parse(result.StandardOutput, _timeProvider.GetUtcNow());
+        var capture = Parse(result.StandardOutput, _timeProvider.GetUtcNow());
+        return capture with
+        {
+            LogicalProcessorCount = _localProcessId.HasValue
+                ? Environment.ProcessorCount
+                : await ReadTargetCapacityAsync(cancellationToken).ConfigureAwait(false),
+        };
+    }
+
+    // Probe through the same execution boundary as ps. Cache misses too, so an
+    // unsupported target does not pay for an extra SSH command on every poll.
+    private async ValueTask<int?> ReadTargetCapacityAsync(CancellationToken cancellationToken)
+    {
+        var now = _timeProvider.GetTimestamp();
+        if (_capacityCheckedAt is { } previous
+            && _timeProvider.GetElapsedTime(previous, now) < TimeSpan.FromMinutes(1))
+        {
+            return _processorCount;
+        }
+
+        int? count = null;
+        try
+        {
+            var result = await _transport.ExecuteAsync(ProcessorCountCommand, cancellationToken)
+                .ConfigureAwait(false);
+            cancellationToken.ThrowIfCancellationRequested();
+            if (result is { Outcome: PosixCommandOutcome.Exited, ExitCode: 0 }
+                && int.TryParse(result.StandardOutput.Trim(), NumberStyles.None,
+                    CultureInfo.InvariantCulture, out var parsed)
+                && parsed > 0)
+            {
+                count = parsed;
+            }
+        }
+        catch (Exception exception) when (exception is IOException or UnauthorizedAccessException
+            or PlatformNotSupportedException)
+        {
+            // Keep the process and memory sample even without target capacity.
+        }
+
+        _processorCount = count;
+        _capacityCheckedAt = now;
+        return count;
     }
 
     internal RawProcessCapture Parse(string output, DateTimeOffset capturedAtUtc)

@@ -45,7 +45,8 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
     private DockerResourceInspection? _inspection;
     private DockerPanelSection _section;
     private DockerPanelDetail _detail;
-    private readonly ObservableCollection<DockerLogRowViewModel> _logRows = [];
+    private readonly DockerLogWindow _logRows = [];
+    private bool _logWindowClipped;
     private string _logSearchText = string.Empty;
     private string? _activeLogSearchText;
     private int _logSearchContext;
@@ -632,9 +633,9 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
 
     public bool CanFollowLogs => !IsLogSearchActive;
 
-    public string LogResultSummary => IsLogSearchActive
-        ? DockerText.MatchingRowCount(LogRows.Count)
-        : DockerText.LoadedRowCount(LogRows.Count);
+    public string LogResultSummary => _logWindowClipped
+        ? DockerText.LogWindowClipped
+        : IsLogSearchActive ? DockerText.MatchingRowCount(LogRows.Count) : DockerText.LoadedRowCount(LogRows.Count);
 
     public string LogDownloadFileName => SelectedResource?.Container is { } container
         ? string.Create(CultureInfo.InvariantCulture, $"{SanitizeFileName(container.Name)}-{DateTimeOffset.Now:yyyyMMdd-HHmmss}.log")
@@ -1247,8 +1248,13 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
 
             var page = ((DockerResult<DockerContainerLogPage>.Success)result).Value;
             var prependCount = PrependWithoutOverlap(page.Lines);
+            // A cursor shared by more than a page of rows may never move.
+            // Stop retrying the same page and leave the download route visible.
+            var advanced = page.OldestTimestamp is { } older
+                && !string.Equals(_oldestLogTimestamp, older, StringComparison.Ordinal);
             _oldestLogTimestamp = page.OldestTimestamp ?? _oldestLogTimestamp;
-            HasOlderLogs = page.HasOlder;
+            HasOlderLogs = page.HasOlder && advanced;
+            _logWindowClipped |= page.HasOlder && !advanced;
             PublishLogRowsState();
             return prependCount > 0;
         }
@@ -1351,16 +1357,11 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
             }
 
             var page = ((DockerResult<DockerContainerLogPage>.Success)result).Value;
-            _logRows.Clear();
-            foreach (var line in page.Lines)
-            {
-                _logRows.Add(ToLogRow(line));
-            }
-
+            _logWindowClipped = _logRows.Replace(page.Lines.Select(ToLogRow), keepNewest: true);
             _loadedLogContainerId = expectedContainerId;
-            _oldestLogTimestamp = page.OldestTimestamp;
+            _oldestLogTimestamp = _logWindowClipped ? _logRows.OldestTimestamp : page.OldestTimestamp;
             _newestLogTimestamp = page.NewestTimestamp ?? emptyLogCursor;
-            HasOlderLogs = page.HasOlder;
+            HasOlderLogs = page.HasOlder || _logWindowClipped;
             PublishLogRowsState();
             RequestLogScrollToEnd();
             StartFollowingLogs();
@@ -1396,9 +1397,11 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
     {
         var overlap = FindPrependOverlap(lines);
         var count = lines.Count - overlap;
-        for (var index = count - 1; index >= 0; index--)
+        if (count > 0 && _logRows.Replace(lines.Take(count).Select(ToLogRow).Concat(_logRows), keepNewest: false))
         {
-            _logRows.Insert(0, ToLogRow(lines[index]));
+            _logWindowClipped = true;
+            // Resuming follow starts at the actual tail, not a discarded one.
+            _newestLogTimestamp = _logRows.NewestTimestamp ?? _newestLogTimestamp;
         }
 
         return count;
@@ -1451,9 +1454,12 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
             }
         }
 
-        for (var index = overlap; index < lines.Count; index++)
+        if (overlap < lines.Count
+            && _logRows.Replace(_logRows.Concat(lines.Skip(overlap).Select(ToLogRow)), keepNewest: true))
         {
-            _logRows.Add(ToLogRow(lines[index]));
+            _logWindowClipped = true;
+            _oldestLogTimestamp = _logRows.OldestTimestamp;
+            HasOlderLogs = true;
         }
 
         return lines.Count - overlap;
@@ -1500,9 +1506,10 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
         }
     }
 
-    private async Task LoadNewerLogsAsync(CancellationToken cancellationToken)
+    internal async Task LoadNewerLogsAsync(CancellationToken cancellationToken)
     {
-        if (_newestLogTimestamp is null
+        if (_disposed || !FollowLogs || IsLogSearchActive || !IsLogsDetail
+            || _newestLogTimestamp is null
             || SelectedResource?.Container is not { } container
             || !await _logGate.WaitAsync(0, cancellationToken))
         {
@@ -1516,7 +1523,8 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
                 _connection,
                 CreateLogRequest(container.Id, sinceTimestamp: _newestLogTimestamp),
                 cancellationToken);
-            if (!string.Equals(SelectedResource?.Container?.Id, expectedContainerId, StringComparison.Ordinal))
+            if (_disposed || cancellationToken.IsCancellationRequested || !FollowLogs || IsLogSearchActive
+                || !IsLogsDetail || !string.Equals(SelectedResource?.Container?.Id, expectedContainerId, StringComparison.Ordinal))
             {
                 return;
             }
@@ -1527,15 +1535,24 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
                 return;
             }
 
-            var success = (DockerResult<DockerContainerLogPage>.Success)result;
-
-            if (AppendWithoutOverlap(success.Value.Lines) == 0)
+            var page = ((DockerResult<DockerContainerLogPage>.Success)result).Value;
+            LogIssueMessage = null;
+            if (page.HasOlder)
+            {
+                // Docker returns the newest page since the cursor. Do not splice
+                // it onto unrelated rows across a silent gap. Start a contiguous
+                // window here and let upward paging recover the omitted range.
+                _logWindowClipped = true;
+                _logRows.Replace(page.Lines.Select(ToLogRow), keepNewest: true);
+                _oldestLogTimestamp = _logRows.OldestTimestamp;
+                HasOlderLogs = true;
+            }
+            else if (AppendWithoutOverlap(page.Lines) == 0)
             {
                 return;
             }
 
-            LogIssueMessage = null;
-            _newestLogTimestamp = success.Value.NewestTimestamp ?? _newestLogTimestamp;
+            _newestLogTimestamp = page.NewestTimestamp ?? _newestLogTimestamp;
             PublishLogRowsState();
             RequestLogScrollToEnd();
         }
@@ -1550,6 +1567,7 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
         CancelLogLoad();
         StopFollowingLogs();
         _logRows.Clear();
+        _logWindowClipped = false;
         _loadedLogContainerId = null;
         _oldestLogTimestamp = null;
         _newestLogTimestamp = null;
@@ -1615,6 +1633,14 @@ public sealed class DockerRuntimePanelViewModel : RuntimePanelViewModel
         var position = 0;
         while (position < message.Length)
         {
+            // Highlighting a one-character search must not allocate millions
+            // of view models on a long line. Preserve the entire remaining text.
+            if (segments.Count >= 256)
+            {
+                segments.Add(new DockerLogTextSegmentViewModel(message[position..], false));
+                break;
+            }
+
             var match = message.IndexOf(
                 searchText,
                 position,

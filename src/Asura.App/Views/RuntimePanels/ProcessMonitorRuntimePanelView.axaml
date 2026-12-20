@@ -70,6 +70,7 @@
         <Grid Margin="{controls:Inset Horizontal=Sm, Vertical=Xs}" ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
           <controls:SearchField
               x:Name="ProcessFilterBox"
+              MaxLength="512"
               VerticalAlignment="Center"
               Text="{Binding Filter}"
               PlaceholderText="{x:Static v:MonitorText.ProcessFilterWatermark}"

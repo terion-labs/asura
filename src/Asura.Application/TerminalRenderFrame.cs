@@ -15,7 +15,8 @@ public sealed record TerminalRenderFrame
         IReadOnlyList<TerminalRenderRow> ViewportRows,
         TerminalRenderCursor Cursor,
         TerminalRenderDelta Delta,
-        TerminalKittyGraphicsFrame? KittyGraphics = null)
+        TerminalKittyGraphicsFrame? KittyGraphics = null,
+        TerminalViewportState? ViewportState = null)
     {
         if (Revision < 0)
         {
@@ -53,6 +54,7 @@ public sealed record TerminalRenderFrame
         this.Cursor = Cursor;
         this.Delta = Delta;
         this.KittyGraphics = KittyGraphics ?? TerminalKittyGraphicsFrame.Empty;
+        this.ViewportState = ViewportState;
     }
 
     public long Revision { get; }
@@ -65,7 +67,13 @@ public sealed record TerminalRenderFrame
 
     public TerminalRenderCursor Cursor { get; }
 
-    public TerminalRenderDelta Delta { get; }
+    public TerminalRenderDelta Delta { get; private init; }
+
+    public TerminalViewportState? ViewportState { get; }
+
+    public TerminalRenderFrame WithoutDamage() => Delta.Kind == TerminalRenderDamageKind.None
+        ? this
+        : this with { Delta = new TerminalRenderDelta(TerminalRenderDamageKind.None) };
 
     public TerminalKittyGraphicsFrame KittyGraphics { get; }
 

@@ -4,4 +4,5 @@ internal sealed record RawProcessCapture(
     TimeSpan HostUptime,
     int EnumeratedProcessCount,
     IReadOnlyList<RawProcessObservation> Processes,
-    bool IsTruncated);
+    bool IsTruncated,
+    int? LogicalProcessorCount = null);

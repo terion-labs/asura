@@ -85,6 +85,12 @@ public sealed partial class InMemorySessionHostClient
             if (TryGetSession(request.SessionId, out var existing))
             {
                 var existingSnapshot = existing.Snapshot();
+                if (existing.IsRetired && existingSnapshot.Descriptor.Owner == request.Owner
+                    && existingSnapshot.Descriptor.Kind == PanelKind.Git)
+                {
+                    return ClosedSession<SessionSnapshot>(existingSnapshot.Descriptor.Revision);
+                }
+
                 if (existingSnapshot.Descriptor.Owner != request.Owner
                     || existing.Engine is not IGitPanelSession git
                     || existing.Engine.Kind != PanelKind.Git

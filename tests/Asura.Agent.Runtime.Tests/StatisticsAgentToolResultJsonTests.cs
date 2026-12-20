@@ -55,13 +55,15 @@ public sealed class StatisticsAgentToolResultJsonTests
         }
     }
 
-    [Fact]
-    public void UnknownCpuAndNetworkRatesRemainExplicitNulls()
+    [Theory]
+    [InlineData(1)]
+    [InlineData(null)]
+    public void UnknownCpuAndNetworkRatesRemainExplicitNulls(int? processorCount)
     {
         var result = ProjectResult(new SystemStatisticsSnapshot(
             DateTimeOffset.UnixEpoch,
             TimeSpan.Zero,
-            LogicalProcessorCount: 1,
+            LogicalProcessorCount: processorCount,
             EnumeratedProcessCount: 0,
             ObservedProcessCount: 0,
             ObservedCpuPercent: null,
@@ -70,6 +72,9 @@ public sealed class StatisticsAgentToolResultJsonTests
         var projection = StatisticsAgentToolResultJson.Project(result);
 
         using var document = JsonDocument.Parse(projection.Json);
+        Assert.Equal(
+            processorCount.HasValue ? JsonValueKind.Number : JsonValueKind.Null,
+            document.RootElement.GetProperty("logical_processor_count").ValueKind);
         Assert.Equal(
             JsonValueKind.Null,
             document.RootElement.GetProperty("observed_cpu_percent").ValueKind);
