@@ -14,6 +14,7 @@
     <PackageReference Include="Microsoft.Data.SqlClient" />
     <!-- SqlClient 6.1.8 pulls the MSAL broker. NativeInterop 0.20.6 forbids
          redistribution. Reference the MIT release directly on every platform. -->
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
     <PackageReference Include="Microsoft.Identity.Client.NativeInterop" />
     <PackageReference Include="SQLite3MC.PCLRaw.bundle" />
     <PackageReference Include="MySqlConnector" />
