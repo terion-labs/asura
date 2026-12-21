@@ -55,6 +55,7 @@ public sealed partial class BrowserSurface :
     private DrainingNativeNavigation? _drainingNativeNavigation;
     private long _lastTerminalNavigationGeneration;
     private volatile bool _interactionRecoveryFailed;
+    private bool _rendererReplacementFailed;
     private Func<NativeRendererPhysicalInput, bool>? _physicalInputGate;
     private bool _isAgentActive;
     private bool _disposed;
@@ -2745,6 +2746,12 @@ public sealed partial class BrowserSurface :
             return Task.FromResult(Cancelled());
         }
 
+        // Destination resolution may outlive the surface that requested it.
+        if (_disposed)
+        {
+            return Task.FromResult(SessionClosed());
+        }
+
         if (_interactionRecoveryFailed)
         {
             return Task.FromResult(
@@ -2939,6 +2946,11 @@ public sealed partial class BrowserSurface :
     private BrowserResult<BrowserSessionState> RunEngineOperation(
         Func<BrowserResult<BrowserSessionState>> operation)
     {
+        if (_disposed)
+        {
+            return SessionClosed();
+        }
+
         try
         {
             return operation();
@@ -3672,6 +3684,9 @@ public sealed partial class BrowserSurface :
         _nativeView.NavigationRejected += OnNavigationRejected;
         _nativeView.RenderProcessFailed += OnRenderProcessFailed;
         quarantined.Dispose();
+        // A cancelled request drains only its own view. No completion from
+        // that generation can arrive after the old callbacks are detached.
+        _drainingNativeNavigation = null;
         _lastTerminalNavigationGeneration = 0;
         Publish(new BrowserSessionState(
             BrowserAddress.Blank,
@@ -3714,12 +3729,23 @@ public sealed partial class BrowserSurface :
 
     private void RecoverRenderProcess(object? failedView)
     {
-        if (_disposed || !ReferenceEquals(failedView, _nativeView))
+        if (_disposed || _rendererReplacementFailed || !ReferenceEquals(failedView, _nativeView))
         {
             return;
         }
 
         var lostAddress = State.Address;
+        var error = BrowserError.Create(
+            BrowserErrorCode.RendererUnavailable,
+            BrowserText.ProcessStoppedUnexpectedly,
+            retryable: false);
+        // The failed view cannot confirm whether the request committed.
+        // Never transfer a pending request to its replacement or retry it.
+        if (_pendingGovernedNavigation is { } pending)
+        {
+            CompleteGovernedNavigation(pending, BrowserResult<BrowserSessionState>.Failure(error));
+        }
+
         if (TryReplaceCrashedNativeView())
         {
             ProductEvent?.Invoke(
@@ -3728,13 +3754,11 @@ public sealed partial class BrowserSurface :
             return;
         }
 
+        // Duplicate exit callbacks can already be queued for the same
+        // view. Do not announce recovery after reporting a terminal failure.
+        _rendererReplacementFailed = true;
         _interactionRecoveryFailed = true;
-        PublishFailure(
-            State.Address,
-            BrowserError.Create(
-                BrowserErrorCode.RendererUnavailable,
-                BrowserText.ProcessStoppedUnexpectedly,
-                retryable: false));
+        PublishFailure(State.Address, error);
         ProductEvent?.Invoke(
             this,
             new BrowserProductEvent.RendererFailed(lostAddress));
@@ -3871,6 +3895,10 @@ public sealed partial class BrowserSurface :
             BrowserError.Create(
                 BrowserErrorCode.Cancelled,
                 "The browser wait observation was canceled."));
+
+    private static BrowserResult<BrowserSessionState> SessionClosed() =>
+        BrowserResult<BrowserSessionState>.Failure(
+            BrowserError.Create(BrowserErrorCode.SessionClosed, BrowserText.SessionClosed));
 
     private static BrowserResult<BrowserSessionState> Cancelled() =>
         BrowserResult<BrowserSessionState>.Failure(

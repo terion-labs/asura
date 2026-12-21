@@ -8,6 +8,18 @@ public sealed class BrowserInputRecoveryTests
 {
     private static readonly BrowserAddress Page = new(new Uri("https://example.test/form"));
 
+    private sealed class InputClock : TimeProvider
+    {
+        public TimeSpan Deadline { get; private set; }
+
+        public override ITimer CreateTimer(TimerCallback callback, object? state, TimeSpan dueTime, TimeSpan period)
+        {
+            Deadline = dueTime;
+            // Hold the one-shot timer until the native acknowledgement cancels it.
+            return base.CreateTimer(callback, state, Timeout.InfiniteTimeSpan, Timeout.InfiniteTimeSpan);
+        }
+    }
+
     [Fact]
     public async Task DefaultInputDeadlineAllowsAcknowledgementAfterFiveSeconds()
     {
@@ -15,15 +27,16 @@ public sealed class BrowserInputRecoveryTests
         {
             PendingAutomation = new(TaskCreationOptions.RunContinuationsAsynchronously),
         };
+        var clock = new InputClock();
         var surface = new BrowserSurface(native, BrowserTestDestinationPolicy.Public,
-            InlineBrowserUiDispatcher.Instance,
+            InlineBrowserUiDispatcher.Instance, timeProvider: clock,
             capabilityProfile: BrowserCapabilityProfile.FullAutomationCandidate);
         surface.Measure(new Size(800, 600));
         surface.Arrange(new Rect(0, 0, 800, 600));
         var action = DispatchAsync(surface, "mouse",
             BrowserAutomationBinding.FromState(surface.State), CancellationToken.None).AsTask();
 
-        await Task.Delay(TimeSpan.FromSeconds(6));
+        Assert.True(clock.Deadline > TimeSpan.FromSeconds(5));
         Assert.False(action.IsCompleted);
         Assert.False(native.LastAutomationCancellation.IsCancellationRequested);
         native.PendingAutomation.SetResult(NativeBrowserAutomationResult.Acknowledged());
