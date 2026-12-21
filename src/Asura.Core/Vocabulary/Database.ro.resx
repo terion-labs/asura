@@ -873,6 +873,12 @@
   <data name="PageTruncatedSummary" xml:space="preserve">
     <value>{count, plural, one {Primul # rând · paginarea necesită o cheie primară · {elapsed} ms} few {Primele # rânduri · paginarea necesită o cheie primară · {elapsed} ms} other {Primele # de rânduri · paginarea necesită o cheie primară · {elapsed} ms}}</value>
   </data>
+  <data name="PagingRequiresKey" xml:space="preserve">
+    <value>Pentru a activa paginarea, Asura trebuie să identifice toate coloanele cheii primare a unui singur tabel.</value>
+  </data>
+  <data name="PagingRequiresSort" xml:space="preserve">
+    <value>Fă clic pe antetul unei coloane pentru a sorta rezultatele și a activa paginarea.</value>
+  </data>
   <data name="PanelKindLabel" xml:space="preserve">
     <value>Bază de date</value>
   </data>

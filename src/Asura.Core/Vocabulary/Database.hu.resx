@@ -873,6 +873,12 @@
   <data name="PageTruncatedSummary" xml:space="preserve">
     <value>{count, plural, one {Első # sor · a lapozáshoz elsődleges kulcs szükséges · {elapsed} ms} other {Első # sor · a lapozáshoz elsődleges kulcs szükséges · {elapsed} ms}}</value>
   </data>
+  <data name="PagingRequiresKey" xml:space="preserve">
+    <value>A lapozáshoz az Asurának azonosítania kell egyetlen tábla elsődleges kulcsának összes oszlopát.</value>
+  </data>
+  <data name="PagingRequiresSort" xml:space="preserve">
+    <value>Kattintson egy oszlop fejlécére az eredmények rendezéséhez és a lapozás engedélyezéséhez.</value>
+  </data>
   <data name="PanelKindLabel" xml:space="preserve">
     <value>Adatbázis</value>
   </data>

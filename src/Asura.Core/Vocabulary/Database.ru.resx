@@ -873,6 +873,12 @@
   <data name="PageTruncatedSummary" xml:space="preserve">
     <value>{count, plural, one {Первая # строка · для постраничного просмотра нужен первичный ключ · {elapsed} мс} few {Первые # строки · для постраничного просмотра нужен первичный ключ · {elapsed} мс} many {Первые # строк · для постраничного просмотра нужен первичный ключ · {elapsed} мс} other {Первые # строк · для постраничного просмотра нужен первичный ключ · {elapsed} мс}}</value>
   </data>
+  <data name="PagingRequiresKey" xml:space="preserve">
+    <value>Для постраничного просмотра Asura должна распознать все столбцы первичного ключа одной таблицы.</value>
+  </data>
+  <data name="PagingRequiresSort" xml:space="preserve">
+    <value>Нажмите на заголовок столбца, чтобы отсортировать результаты и включить постраничный просмотр.</value>
+  </data>
   <data name="PanelKindLabel" xml:space="preserve">
     <value>База данных</value>
   </data>

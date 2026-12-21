@@ -873,6 +873,12 @@
   <data name="PageTruncatedSummary" xml:space="preserve">
     <value>{count, plural, other {# hàng đầu · phân trang cần khóa chính · {elapsed} ms}}</value>
   </data>
+  <data name="PagingRequiresKey" xml:space="preserve">
+    <value>Để bật phân trang, Asura cần xác định tất cả các cột tạo thành khóa chính của một bảng duy nhất.</value>
+  </data>
+  <data name="PagingRequiresSort" xml:space="preserve">
+    <value>Nhấp vào tiêu đề cột để sắp xếp kết quả và bật phân trang.</value>
+  </data>
   <data name="PanelKindLabel" xml:space="preserve">
     <value>Cơ sở dữ liệu</value>
   </data>

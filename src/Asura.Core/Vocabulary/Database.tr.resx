@@ -873,6 +873,12 @@
   <data name="PageTruncatedSummary" xml:space="preserve">
     <value>{count, plural, one {İlk # satır · sayfalama için birincil anahtar gerekir · {elapsed} ms} other {İlk # satır · sayfalama için birincil anahtar gerekir · {elapsed} ms}}</value>
   </data>
+  <data name="PagingRequiresKey" xml:space="preserve">
+    <value>Sayfalamayı etkinleştirmek için Asura tek bir tablonun birincil anahtarını oluşturan tüm sütunları tanımlayabilmelidir.</value>
+  </data>
+  <data name="PagingRequiresSort" xml:space="preserve">
+    <value>Sonuçları sıralamak ve sayfalamayı etkinleştirmek için bir sütun başlığına tıklayın.</value>
+  </data>
   <data name="PanelKindLabel" xml:space="preserve">
     <value>Veritabanı</value>
   </data>

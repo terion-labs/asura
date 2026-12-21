@@ -873,6 +873,12 @@
   <data name="PageTruncatedSummary" xml:space="preserve">
     <value>{count, plural, one {Eerste # rij · pagineren vereist een primaire sleutel · {elapsed} ms} other {Eerste # rijen · pagineren vereist een primaire sleutel · {elapsed} ms}}</value>
   </data>
+  <data name="PagingRequiresKey" xml:space="preserve">
+    <value>Voor paginering moet Asura alle kolommen van de primaire sleutel van één tabel kunnen herkennen.</value>
+  </data>
+  <data name="PagingRequiresSort" xml:space="preserve">
+    <value>Klik op een kolomkop om de resultaten te sorteren en paginering in te schakelen.</value>
+  </data>
   <data name="PanelKindLabel" xml:space="preserve">
     <value>Database</value>
   </data>

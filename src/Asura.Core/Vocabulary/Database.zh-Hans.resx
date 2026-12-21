@@ -873,6 +873,12 @@
   <data name="PageTruncatedSummary" xml:space="preserve">
     <value>{count, plural, other {前 # 行 · 分页需要主键 · {elapsed} ms}}</value>
   </data>
+  <data name="PagingRequiresKey" xml:space="preserve">
+    <value>要启用分页，Asura 必须能识别同一张表中构成主键的所有列。</value>
+  </data>
+  <data name="PagingRequiresSort" xml:space="preserve">
+    <value>点击列标题即可对结果排序并启用分页。</value>
+  </data>
   <data name="PanelKindLabel" xml:space="preserve">
     <value>数据库</value>
   </data>
