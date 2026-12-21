@@ -596,14 +596,14 @@
         Description="{x:Static v:SettingsText.AppearanceSavedProfileShellRendersDescription}">
       <Border Padding="{DynamicResource ShellSettingsGroupContentPadding}">
         <Border
-            Height="168"
+            MinHeight="168"
             Background="{DynamicResource ShellBackgroundBrush}"
             BorderBrush="{DynamicResource ShellBorderBrush}"
             BorderThickness="1"
             CornerRadius="{DynamicResource ShellCardCornerRadius}"
             ClipToBounds="True">
-          <Grid RowDefinitions="34,*">
-            <Border Background="{DynamicResource ShellSurfaceBrush}" BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="0,0,0,1">
+          <Grid RowDefinitions="Auto,*">
+            <Border MinHeight="34" Background="{DynamicResource ShellSurfaceBrush}" BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="0,0,0,1">
               <StackPanel Margin="{controls:Inset Horizontal=Md}" VerticalAlignment="Center" Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
                 <Border Width="9" Height="9" Background="{DynamicResource ShellMutedBrush}" CornerRadius="{DynamicResource ShellPillCornerRadius}" Opacity="0.5" />
                 <Border Width="9" Height="9" Background="{DynamicResource ShellMutedBrush}" CornerRadius="{DynamicResource ShellPillCornerRadius}" Opacity="0.5" />
@@ -611,15 +611,10 @@
                 <TextBlock Margin="{controls:Inset Left=Sm}" Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" FontWeight="SemiBold" Text="Asura" />
               </StackPanel>
             </Border>
-            <!-- The sidebar is at least 112 wide and as wide as its longest
-                 name: "Einstellungen" and "Strona główna" ran past a fixed
-                 112. -->
-            <Grid Grid.Row="1">
-              <Grid.ColumnDefinitions>
-                <ColumnDefinition Width="Auto" MinWidth="112" />
-                <ColumnDefinition Width="*" />
-              </Grid.ColumnDefinitions>
-              <Border Background="{DynamicResource ShellSurfaceBrush}" BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="0,0,1,0">
+            <!-- At large text sizes the connection preview moves below the
+                 sidebar so both keep room for their localized labels. -->
+            <WrapPanel Grid.Row="1">
+              <Border MinWidth="112" Background="{DynamicResource ShellSurfaceBrush}" BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="0,0,1,0">
                 <StackPanel Margin="{controls:Inset Sm}" Spacing="{DynamicResource ShellSpaceXs}">
                   <Border Background="{DynamicResource ShellSurfaceHoverBrush}" CornerRadius="{DynamicResource ShellControlCornerRadius}" Padding="{controls:Inset Sm}">
                     <TextBlock FontSize="{DynamicResource ShellSecondaryFontSize}" FontWeight="SemiBold" Text="{x:Static v:CommonText.Home}" />
@@ -628,11 +623,8 @@
                   <Border Padding="{controls:Inset Sm}"><TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}" Text="{x:Static v:SettingsText.AppearanceSettingsText}" /></Border>
                 </StackPanel>
               </Border>
-              <StackPanel Grid.Column="1" Margin="{controls:Inset Md}" Spacing="{DynamicResource ShellSpaceSm}">
-                <!-- The preview is a fixed-height picture of the window, so
-                     its title cannot take a second line; past the column's
-                     width it ends in an ellipsis, as a window's title does. -->
-                <TextBlock FontSize="{DynamicResource ShellFontSize13}" FontWeight="Bold" Text="{x:Static v:SettingsText.AppearanceSavedConnectionsText}" TextTrimming="CharacterEllipsis" />
+              <StackPanel Margin="{controls:Inset Md}" Spacing="{DynamicResource ShellSpaceSm}">
+                <TextBlock FontSize="{DynamicResource ShellFontSize13}" FontWeight="Bold" Text="{x:Static v:SettingsText.AppearanceSavedConnectionsText}" TextWrapping="Wrap" />
                 <Border Background="{DynamicResource ShellSurfaceRaisedBrush}" BorderBrush="{DynamicResource ShellBorderBrush}" BorderThickness="1" CornerRadius="{DynamicResource ShellCardCornerRadius}" Padding="{controls:Inset Horizontal=Md, Vertical=Sm}">
                   <StackPanel Spacing="{DynamicResource ShellSpaceXs}">
                     <StackPanel Orientation="Horizontal" Spacing="{DynamicResource ShellSpaceSm}">
@@ -653,7 +645,7 @@
                   </Border>
                 </WrapPanel>
               </StackPanel>
-            </Grid>
+            </WrapPanel>
           </Grid>
         </Border>
       </Border>
