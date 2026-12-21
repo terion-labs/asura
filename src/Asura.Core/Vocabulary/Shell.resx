@@ -3382,6 +3382,22 @@ Automatically runs:
     <value>Choose a workspace to recover</value>
     <comment>Startup failure alert title.</comment>
   </data>
+  <data name="StartupLinuxProfileDetail" xml:space="preserve">
+    <value>Older Linux releases of Asura and development builds used the same profile. Choose which profile to use from now on. Your data stays in place in each profile.</value>
+    <comment>Linux startup profile selection. Keep the directory names asura and asura-development unchanged.</comment>
+  </data>
+  <data name="StartupLinuxProfileLegacy" xml:space="preserve">
+    <value>Use the older profile (asura-development)</value>
+    <comment>Linux startup profile selection. Keep the directory names asura and asura-development unchanged.</comment>
+  </data>
+  <data name="StartupLinuxProfileStandard" xml:space="preserve">
+    <value>Use the standard profile (asura)</value>
+    <comment>Linux startup profile selection. Keep the directory names asura and asura-development unchanged.</comment>
+  </data>
+  <data name="StartupLinuxProfileTitle" xml:space="preserve">
+    <value>Choose a Profile</value>
+    <comment>Linux startup profile selection. Keep the directory names asura and asura-development unchanged.</comment>
+  </data>
   <data name="StartupLocalDataUnavailable" xml:space="preserve">
     <value>{code, select, StorageUnavailable {Local application data is unavailable. The data is in use or locked. If another copy of Asura is running, quit it and try again.} StorageFailure {Local application data is unavailable. Asura couldn't read or write the data.} other {Local application data is unavailable.}}</value>
     <comment>Startup failure alert message. The keys are error codes; translate the text in braces.</comment>

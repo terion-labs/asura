@@ -306,6 +306,7 @@ jobs:
             --runtime "${{ matrix.rid }}" \
             --self-contained true \
             --no-restore \
+            -p:AsuraProductionBuild=true \
             -p:RestoreLockedMode=true \
             -p:DebugType=None \
             -p:DebugSymbols=false \
@@ -354,6 +355,7 @@ jobs:
           ./scripts/check-appimage-keyring.sh "${unpack}/squashfs-root/usr/bin/secret-service/secret-tool"
           app="${unpack}/squashfs-root/usr/bin"
           test -x "${app}/Asura"
+          cmp "${ASURA_PACKAGE}/Asura.Infrastructure.dll" "${app}/Asura.Infrastructure.dll"
           test -f "${app}/libcef.so"
           test -f "${app}/libagent_desktop_ffi.so"
           test -x "${app}/agent-desktop-linux-clipboard-owner"
@@ -387,6 +389,7 @@ jobs:
           test "$(stat -c '%a %U' /opt/asura/chrome-sandbox)" = "4755 root"
           test "$(readlink -f /usr/bin/asura)" = "/opt/asura/Asura"
           test -f /opt/asura/libagent_desktop_ffi.so
+          cmp "${ASURA_PACKAGE}/Asura.Infrastructure.dll" /opt/asura/Asura.Infrastructure.dll
           test "$(stat -c '%a %U' /opt/asura/agent-desktop-linux-clipboard-owner)" = "755 root"
           for notice in AGENT-DESKTOP-LICENSE AGENT-DESKTOP-THIRD-PARTY-NOTICES.md RUST-STANDARD-LIBRARY-COPYRIGHT.html; do
             test -f "/opt/asura/${notice}"

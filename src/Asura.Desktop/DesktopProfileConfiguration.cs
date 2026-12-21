@@ -34,22 +34,49 @@ public sealed class DesktopProfileConfiguration
     {
         ArgumentOutOfRangeException.ThrowIfLessThan(number, 1);
         var suffix = RecoverySuffix(number);
-        var root = RecoveryRoot(number, throwaway?.Data.DataDirectory);
+        var owner = throwaway ?? CreateDefault(recovery: true);
+        var root = RecoveryRoot(number, owner.Data.DataDirectory);
         var data = Path.Combine(root, "data");
         return new(new(data, Path.Combine(data, "asura.db")),
             new(Path.Combine(root, "cache"), Path.Combine(root, "logs"), durableDataDirectory: data),
             new(Path.Combine(data, "browser", "state"),
                 throwaway is null
-                    ? Path.Combine(MacOsAppGroupStorage.Root
-                        ?? Path.Combine(MacOsAppGroupStorage.SystemTemporaryDirectory(), ApplicationStorageIdentity.DirectoryName), "recovery-browser-runtime" + suffix)
+                    ? Path.Combine(Path.GetDirectoryName(owner.Browser.RuntimeDirectory)!, "recovery-browser-runtime" + suffix)
                     : throwaway.Browser.RuntimeDirectory + ".recovery" + suffix),
-            (throwaway?.SecretServiceName ?? ApplicationStorageIdentity.SecretServiceName) + ".recovery" + suffix,
+            owner.SecretServiceName + ".recovery" + suffix,
             throwaway is not null, true);
     }
 
-    public static DesktopProfileConfiguration CreateDefault() => new(
-        AsuraDataPaths.CreateDefault(), LocalArtifactPaths.CreateDefault(),
-        BrowserProfileStoragePaths.CreateDefault(), ApplicationStorageIdentity.SecretServiceName, false);
+    public static DesktopProfileConfiguration CreateDefault() => CreateDefault(recovery: false);
+
+    private static DesktopProfileConfiguration CreateDefault(bool recovery)
+    {
+        var artifacts = LocalArtifactPaths.CreateDefault();
+        return LinuxProfileSelection.Resolve(recovery) is { UseLegacy: true } selection
+            ? LinuxLegacyProfile(selection, artifacts)
+            : new DesktopProfileConfiguration(AsuraDataPaths.CreateDefault(), artifacts,
+                BrowserProfileStoragePaths.CreateDefault(), ApplicationStorageIdentity.SecretServiceName, false);
+    }
+
+    internal static DesktopProfileConfiguration LinuxLegacyProfile(
+        LinuxProfileSelection selection, LocalArtifactPaths standardArtifacts)
+    {
+        if (!selection.UseLegacy)
+        {
+            throw new InvalidOperationException("The user has not selected the legacy profile.");
+        }
+
+        static string LegacySibling(string path) =>
+            Path.Combine(Path.GetDirectoryName(path)!, LinuxProfileSelection.Legacy);
+
+        var data = selection.LegacyDirectory;
+        var logs = LegacySibling(Path.GetDirectoryName(standardArtifacts.ApplicationLogDirectory)!);
+        return new(new(data, Path.Combine(data, "asura.db")),
+            new(LegacySibling(standardArtifacts.CacheDirectory), Path.Combine(logs, "logs"), durableDataDirectory: data),
+            new(Path.Combine(data, "browser", "state"),
+                Path.Combine(MacOsAppGroupStorage.SystemTemporaryDirectory(), "Asura Development", "browser-runtime")),
+            "sh.asura.development", false);
+    }
 
     internal static DesktopProfileConfiguration FromCommandLine(string[] arguments) =>
         FromCommandLine(arguments,
@@ -194,7 +221,9 @@ public sealed class DesktopProfileConfiguration
     internal static string DataDirectoryFor(string[] arguments, bool productionBuild)
     {
         ArgumentNullException.ThrowIfNull(arguments);
-        var defaultDirectory = AsuraDataPaths.CreateDefault().DataDirectory;
+        var defaultDirectory = LinuxProfileSelection.ForArguments(arguments) is { UseLegacy: true } selection
+            ? selection.LegacyDirectory
+            : AsuraDataPaths.CreateDefault().DataDirectory;
         string? throwawayData = null;
         if (!productionBuild)
         {
@@ -223,14 +252,14 @@ public sealed class DesktopProfileConfiguration
             return defaultDirectory;
         }
 
-        return Path.Combine(RecoveryRoot(number, throwawayData), "data");
+        return Path.Combine(RecoveryRoot(number, throwawayData ?? defaultDirectory), "data");
     }
 
     private static string RecoverySuffix(int number) =>
         number == 1 ? "" : "." + number.ToString(System.Globalization.CultureInfo.InvariantCulture);
 
-    private static string RecoveryRoot(int number, string? throwawayDataDirectory) =>
-        (throwawayDataDirectory ?? AsuraDataPaths.CreateDefault().DataDirectory) + " Recovery" + RecoverySuffix(number);
+    private static string RecoveryRoot(int number, string dataDirectory) =>
+        dataDirectory + " Recovery" + RecoverySuffix(number);
 
     private static string ThrowawayDataDirectory(string root) => Path.Combine(root, "data");
 
