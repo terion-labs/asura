@@ -3784,19 +3784,22 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         CancellationToken cancellationToken = default)
     {
         ClearError();
+        if (RuntimeWorkspace is { } workspace)
+        {
+            // The profile may change owners while the tab waits for the graph gate.
+            return await AppendRuntimeTabAsync(
+                workspace,
+                runtime => ResolveDatabaseLaunch(profileId) is { } current
+                    ? CreateSavedDatabaseTab(current, runtime.Id)
+                    : null,
+                RuntimeGraphOperation.DatabaseConnectionTabCreation,
+                cancellationToken);
+        }
+
         var profile = ResolveDatabaseLaunch(profileId);
         if (profile is null)
         {
             return false;
-        }
-
-        if (RuntimeWorkspace is { } workspace)
-        {
-            return await AppendRuntimeTabAsync(
-                workspace,
-                runtime => CreateSavedDatabaseTab(profile, runtime.Id),
-                RuntimeGraphOperation.DatabaseConnectionTabCreation,
-                cancellationToken);
         }
 
         var runtimeWorkspace = new RuntimeWorkspaceViewModel(

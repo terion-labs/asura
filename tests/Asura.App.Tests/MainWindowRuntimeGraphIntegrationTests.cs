@@ -6904,6 +6904,39 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
     }
 
     [Fact]
+    public async Task Queued_database_launch_rechecks_workspace_visibility_before_opening()
+    {
+        var profile = new DatabaseConnectionProfile(
+            DatabaseConnectionProfileId.New(),
+            DatabaseConnectionProfile.CurrentSchemaVersion,
+            "Inventory",
+            "sqlite",
+            "Data Source=inventory.db");
+        var snapshot = CreateTabAppendCatalogSnapshot() with { DatabaseConnections = [Store(profile)] };
+        var catalog = CreateFixedCatalog(snapshot);
+        var (client, recorder) = CreateSessionClient();
+        using var viewModel = CreateViewModel(client, catalog, databasePanelClient: new HostedDatabaseClient());
+        Assert.True(await viewModel.OpenWorkspaceAsync(WorkspaceId));
+        var runtime = Assert.IsType<RuntimeWorkspaceViewModel>(viewModel.RuntimeWorkspace);
+        var initialTabCount = runtime.Tabs.Count;
+
+        recorder.DelayNextRegistration = true;
+        var blocker = viewModel.LaunchConnectionAsync(AppendedConnectionId);
+        await recorder.DelayedRegistrationEntered.Task.WaitAsync(TimeSpan.FromSeconds(5));
+        var queued = viewModel.LaunchSavedDatabaseAsync(profile.Id);
+        ((FixedCatalogProxy)(object)catalog).Snapshot = snapshot with
+        {
+            DatabaseConnections = [Store(profile with { OwnerWorkspaceId = SecondWorkspaceId })],
+        };
+        recorder.AllowDelayedRegistration.TrySetResult();
+
+        Assert.True(await blocker);
+        Assert.False(await queued);
+        Assert.Equal(initialTabCount + 1, runtime.Tabs.Count);
+        Assert.Equal(2, recorder.Registrations.Count);
+    }
+
+    [Fact]
     public void Saved_connection_shortcuts_are_projected_from_target_capabilities()
     {
         var sshId = new ConnectionId("connections.production-ssh");
