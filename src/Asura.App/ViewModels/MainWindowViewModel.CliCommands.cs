@@ -207,6 +207,11 @@ public sealed partial class MainWindowViewModel
                 {
                     return CliResponse.Error("invalid_arguments");
                 }
+            case ["panels", "check", var phase, .. var selectors]:
+                return await CliPanelCheck.RunAsync(tools, phase, selectors,
+                    () => workspace == RuntimeWorkspace && !HasOverlay && IsParticipant(panel, peer)
+                        && _workspaceAgentChats.TryGetValue(workspace.Id, out var live) && live.Tools == tools,
+                    _timeProvider, token);
             case ["panels", "list"]:
                 return await InvokeCliToolAsync(tools, BuiltInAgentTools.PanelList, [], token);
             case ["agent", "run", ..]:

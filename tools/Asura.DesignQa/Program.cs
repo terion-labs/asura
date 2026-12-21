@@ -2730,6 +2730,16 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
             first.HasAttention = true;
             return ChooserWindow(model, 1440);
         }, null),
+        ("dialog-connection-ssh-config", () =>
+        {
+            var editor = CreateQaConnectionEditor();
+            editor.SelectedType = editor.TypeOptions.Single(option =>
+                option.TerminalKind == ConnectionKind.Ssh && !option.GitRepository);
+            editor.Terminal.SshConfig.ShowPreview("/home/dev/.ssh/config", new SshConfigPreview(
+                [new SshConfigAlias("staging", new ConnectionEndpoint.Ssh("api.example.test", 2222, "deploy"))],
+                ["IdentityFile", "ProxyJump"], true));
+            return new ConnectionEditorDialog(editor);
+        }, null),
         ("dialog-connection-password", () =>
         {
             var editor = CreateQaConnectionEditor();

@@ -216,6 +216,9 @@
   <data name="CopyValueFailed" xml:space="preserve">
     <value>Asura n’a pas pu copier la valeur sélectionnée. {reason}</value>
   </data>
+  <data name="CountQueryRows" xml:space="preserve">
+    <value>Relancer la requête pour compter toutes les lignes correspondantes</value>
+  </data>
   <data name="CsvColumnNameTooLong" xml:space="preserve">
     <value>Un nom de colonne dans la première ligne du fichier CSV dépasse {limit} caractères. Raccourcissez-le, puis réimportez le fichier.</value>
   </data>
@@ -1061,6 +1064,9 @@
   </data>
   <data name="RowsPerPageTooltip" xml:space="preserve">
     <value>Lignes par page, de 1 à 5000</value>
+  </data>
+  <data name="RowsShown" xml:space="preserve">
+    <value>Lignes affichées · {count, number}</value>
   </data>
   <data name="RunSqlName" xml:space="preserve">
     <value>Exécuter l'instruction SQL</value>

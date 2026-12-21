@@ -112,7 +112,7 @@ public sealed class VocabularyContractTests
             ("Title", "Dateien {user}"),
             ("Missing", "Fehlt"));
         directory.Write("Common.fr.resx", ("Files", "{count} fichiers"), ("Title", "Fichiers {"));
-        directory.Write("Other.ru.resx", ("Title", "Файлы"));
+        directory.Write("Other.uk.resx", ("Title", "Файли"));
 
         var errors = VocabularyGenerator.Generate(directory.Path).Errors;
 
@@ -121,7 +121,7 @@ public sealed class VocabularyContractTests
         Assert.Contains(errors, error => error.StartsWith("Common.de.resx:", StringComparison.Ordinal) && error.Contains("Missing: Common.resx has no such key", StringComparison.Ordinal));
         Assert.Contains(errors, error => error.StartsWith("Common.fr.resx:", StringComparison.Ordinal) && error.Contains("Files: the placeholder 'count' takes a number in English", StringComparison.Ordinal));
         Assert.Contains(errors, error => error.StartsWith("Common.fr.resx:", StringComparison.Ordinal) && error.Contains("Title: Expected a placeholder name", StringComparison.Ordinal));
-        Assert.Contains(errors, error => error.StartsWith("Other.ru.resx: there is no Other.resx", StringComparison.Ordinal));
+        Assert.Contains(errors, error => error.StartsWith("Other.uk.resx: there is no Other.resx", StringComparison.Ordinal));
     }
 
     [Theory]

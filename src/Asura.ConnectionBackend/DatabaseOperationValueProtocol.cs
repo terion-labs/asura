@@ -82,9 +82,11 @@ internal static class DatabaseOperationValueProtocol
                 }
                 break;
             case byte[] bytes:
-                await using (var source = new MemoryStream(bytes, writable: false))
+                for (var offset = 0; offset < bytes.Length;)
                 {
-                    await WriteBodyAsync(destination, source, token).ConfigureAwait(false);
+                    var length = Math.Min(bytes.Length - offset, MaximumChunkBytes);
+                    await DatabaseOperationProtocol.WriteFrameAsync(destination, bytes.AsMemory(offset, length), token).ConfigureAwait(false);
+                    offset += length;
                 }
                 break;
             case Array array:
@@ -115,8 +117,16 @@ internal static class DatabaseOperationValueProtocol
                 using (var scalar = new MemoryStream())
                 {
                     DatabaseArrayContent.WriteScalarValue(scalar, value.RawValue!);
-                    scalar.Position = 0;
-                    await WriteBodyAsync(destination, scalar, token).ConfigureAwait(false);
+                    if (scalar.Length is > 0 and <= MaximumChunkBytes)
+                    {
+                        await DatabaseOperationProtocol.WriteFrameAsync(
+                            destination, scalar.GetBuffer().AsMemory(0, (int)scalar.Length), token).ConfigureAwait(false);
+                    }
+                    else
+                    {
+                        scalar.Position = 0;
+                        await WriteBodyAsync(destination, scalar, token).ConfigureAwait(false);
+                    }
                 }
                 break;
         }
@@ -390,9 +400,12 @@ internal static class DatabaseOperationValueProtocol
     private static Task<byte[]> ReadChunkAsync(Stream source, CancellationToken token) =>
         DatabaseOperationProtocol.ReadFrameAsync(source, MaximumChunkBytes, token);
 
+    private static byte[] ChunkBuffer(Stream destination) =>
+        destination is DatabaseOperationProtocol.ResultBatch batch ? batch.Scratch : new byte[MaximumChunkBytes];
+
     private static async Task WriteBodyAsync(Stream destination, Stream source, CancellationToken token)
     {
-        var buffer = new byte[MaximumChunkBytes];
+        var buffer = ChunkBuffer(destination);
         int count;
         while ((count = await source.ReadAsync(buffer, token).ConfigureAwait(false)) != 0)
         {
@@ -402,8 +415,19 @@ internal static class DatabaseOperationValueProtocol
 
     private static async Task WriteTextAsync(Stream destination, string text, CancellationToken token)
     {
+        if (text.Length == 0)
+        {
+            return;
+        }
+
+        if (text.Length <= MaximumInlineBytes / 4)
+        {
+            await DatabaseOperationProtocol.WriteFrameAsync(destination, Utf8.GetBytes(text), token).ConfigureAwait(false);
+            return;
+        }
+
         var encoder = Utf8.GetEncoder();
-        var buffer = new byte[MaximumChunkBytes];
+        var buffer = ChunkBuffer(destination);
         var offset = 0;
         while (offset < text.Length)
         {
@@ -426,7 +450,7 @@ internal static class DatabaseOperationValueProtocol
     // second complete payload. The process owner closes pipes on cancellation.
     private sealed class ChunkWriter(Stream destination, CancellationToken token) : Stream
     {
-        private readonly byte[] _buffer = new byte[MaximumChunkBytes];
+        private readonly byte[] _buffer = ChunkBuffer(destination);
         private int _count;
         public override bool CanRead => false;
         public override bool CanSeek => false;

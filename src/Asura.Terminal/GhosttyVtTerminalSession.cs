@@ -311,14 +311,8 @@ internal sealed partial class GhosttyVtTerminalSession : ITerminalPanelSession, 
             if (_deliveredRenderRevision == frame.Revision
                 && frame.Delta.Kind != TerminalRenderDamageKind.None)
             {
-                return ValueTask.FromResult(new TerminalRenderFrame(
-                    frame.Revision,
-                    frame.Rows,
-                    frame.Columns,
-                    frame.ViewportRows,
-                    frame.Cursor,
-                    new TerminalRenderDelta(TerminalRenderDamageKind.None),
-                    frame.KittyGraphics));
+                _cachedRenderFrame = frame.WithoutDamage();
+                return ValueTask.FromResult(_cachedRenderFrame);
             }
 
             _deliveredRenderRevision = frame.Revision;
@@ -955,6 +949,9 @@ internal sealed partial class GhosttyVtTerminalSession : ITerminalPanelSession, 
         }
 
         _semanticMarkers.Clear();
+        _cachedRenderFrame = null;
+        _lastObservedScreen = null;
+        _kittyImages.Clear();
         Dispose(_kittyVirtualPlacementIterator);
         Dispose(_kittyPlacementIterator);
         Dispose(_mouseEncoder);

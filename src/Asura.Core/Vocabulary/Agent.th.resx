@@ -2215,7 +2215,7 @@
     <value>ปลายทางหลักของ API</value>
   </data>
   <data name="ProviderEndpointPolicy" xml:space="preserve">
-    <value>ต้องใช้ HTTPS ยกเว้นปลายทาง loopback ที่ตรงกัน ระบบจะปฏิเสธการเปลี่ยนเส้นทาง ข้อมูลรับรองที่ฝังใน URL พารามิเตอร์ query และ fragment</value>
+    <value>ต้องใช้ HTTPS ยกเว้นปลายทาง loopback ที่ตรงกัน ระบบจะปฏิเสธการเปลี่ยนเส้นทาง ข้อมูลรับรองที่ฝังใน URL พารามิเตอร์คิวรีและส่วนย่อยของ URL</value>
   </data>
   <data name="ProviderEndpointPolicyOAuth" xml:space="preserve">
     <value>ปลายทางคำขอ OAuth ถูกตรึงไว้ที่ปลายทางอย่างเป็นทางการของผู้ให้บริการ</value>

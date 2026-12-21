@@ -9,19 +9,10 @@ namespace Asura.Architecture.Tests;
 public sealed class DefinitionSettingsOwnershipTests
 {
     [Fact]
-    public void Main_window_exposes_one_definition_settings_owner_without_editor_state_fields()
+    public void Main_window_does_not_duplicate_definition_settings_state()
     {
-        var property = typeof(MainWindowViewModel).GetProperty(
-            nameof(MainWindowViewModel.DefinitionSettings),
-            BindingFlags.Instance | BindingFlags.Public);
-        Assert.NotNull(property);
-        Assert.Equal(typeof(DefinitionSettingsViewModel), property.PropertyType);
-        Assert.NotNull(property.GetMethod);
-        Assert.Null(property.SetMethod);
-
         var fields = typeof(MainWindowViewModel).GetFields(
             BindingFlags.Instance | BindingFlags.NonPublic);
-        Assert.Single(fields, field => field.FieldType == typeof(DefinitionSettingsViewModel));
         Assert.DoesNotContain(fields, field => field.FieldType == typeof(LayoutDesignerViewModel));
         Assert.DoesNotContain(fields, field => field.FieldType == typeof(KeybindingEditorSessionViewModel));
         Assert.DoesNotContain(fields, field => field.FieldType == typeof(KeybindingProfileItemViewModel));

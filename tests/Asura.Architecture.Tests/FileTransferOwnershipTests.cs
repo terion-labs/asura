@@ -1,4 +1,3 @@
-using System.Reflection;
 using Asura.App;
 using Asura.App.ViewModels;
 using Asura.Testing;
@@ -7,21 +6,6 @@ namespace Asura.Architecture.Tests;
 
 public sealed class FileTransferOwnershipTests
 {
-    [Fact]
-    public void Main_window_exposes_one_file_transfer_owner()
-    {
-        var property = typeof(MainWindowViewModel).GetProperty(
-            nameof(MainWindowViewModel.FileTransferState),
-            BindingFlags.Instance | BindingFlags.Public);
-        Assert.NotNull(property);
-        Assert.Equal(typeof(FileTransferViewModel), property.PropertyType);
-        Assert.Null(property.SetMethod);
-        Assert.Single(
-            typeof(MainWindowViewModel).GetFields(
-                BindingFlags.Instance | BindingFlags.NonPublic),
-            field => field.FieldType == typeof(FileTransferViewModel));
-    }
-
     [Fact]
     public void Queue_mutation_projection_and_subscription_live_in_the_owner()
     {

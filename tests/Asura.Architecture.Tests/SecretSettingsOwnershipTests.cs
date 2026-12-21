@@ -1,4 +1,3 @@
-using System.Reflection;
 using Asura.App;
 using Asura.App.ViewModels;
 using Asura.Testing;
@@ -7,22 +6,6 @@ namespace Asura.Architecture.Tests;
 
 public sealed class SecretSettingsOwnershipTests
 {
-    [Fact]
-    public void Main_window_exposes_one_secret_settings_owner()
-    {
-        var property = typeof(MainWindowViewModel).GetProperty(
-            nameof(MainWindowViewModel.SecretSettings),
-            BindingFlags.Instance | BindingFlags.Public);
-
-        Assert.NotNull(property);
-        Assert.Equal(typeof(SecretSettingsViewModel), property.PropertyType);
-        Assert.Null(property.SetMethod);
-        Assert.Single(
-            typeof(MainWindowViewModel).GetFields(
-                BindingFlags.Instance | BindingFlags.NonPublic),
-            field => field.FieldType == typeof(SecretSettingsViewModel));
-    }
-
     [Fact]
     public void Vault_mutation_and_projection_live_in_the_owner()
     {

@@ -64,9 +64,8 @@ jobs:
           retention-days: 1
           include-hidden-files: true
 
-  # A job and an artifact of its own, so the test jobs below keep the native
-  # directory they have always had: the desktop automation tests run where
-  # the library is staged, and they have not been run on Linux.
+  # Run the non-interactive loader checks against the staged release on
+  # both architectures. No graphical session or accessibility grants needed.
   desktop-automation-native-assets:
     name: Desktop automation library (${{ matrix.rid }})
     strategy:
@@ -125,6 +124,18 @@ jobs:
       - name: Verify the staged release payload
         shell: bash
         run: ./scripts/build-agent-desktop.sh --verify-staged --rid "${{ matrix.rid }}"
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+        with:
+          global-json-file: global.json
+      - name: Require the release ABI and export checks
+        shell: bash
+        run: |
+          mkdir -p .dotnet
+          ln -s "$(command -v dotnet)" .dotnet/dotnet
+          project=tests/Asura.DesktopAutomation.Tests/Asura.DesktopAutomation.Tests.csproj
+          ./.dotnet/dotnet restore "$project" --locked-mode
+          python3 scripts/run_test_projects.py --dotnet ./.dotnet/dotnet \
+            --results .test-results --no-restore --desktop-abi "$project"
       - name: Upload the desktop automation library
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:

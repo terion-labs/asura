@@ -55,6 +55,7 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
             TerminalActivitySource.Program, 1, DateTimeOffset.UtcNow, App: "codex");
         panel.TerminalActivity.Apply(new(1, [idle], ForegroundProgram: "cat"));
         Assert.Equal(CliResponse.Error("access_disabled"), await call(["tools", "list"], token));
+        Assert.Equal(CliResponse.Error("access_disabled"), await call(["panels", "check", "before", "panel:one"], token));
         panel.TerminalActivity.Apply(new(2, [idle], ForegroundProgram: "codex"));
         Assert.Contains("\"enabled\":true", (await call(["whoami"], token)).Json, StringComparison.Ordinal);
         Assert.Empty(factory.CreatedRuntimes);
@@ -64,6 +65,9 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
         var row = Assert.Single(model.CliAgents);
         Assert.True(row.HasToolAccess);
         var runtime = Assert.Single(factory.CreatedRuntimes);
+        var preview = await call(["panels", "check", "preview", "panel:" + panel.Id.Value], token);
+        Assert.True(preview.Success);
+        Assert.Contains(panel.Id.Value, preview.Json, StringComparison.Ordinal);
         var port = runtime.LayoutPort!;
         var scope = new AgentTarget.Workspace(port.WindowId, port.WorkspaceId);
         Assert.Null(await port.ResolveExternalPolicyAsync(scope, [], token));

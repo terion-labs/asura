@@ -244,6 +244,10 @@
     <value>Asura couldn’t copy the selected value. {reason}</value>
     <comment>Error line. {reason} is a sentence saying why.</comment>
   </data>
+  <data name="CountQueryRows" xml:space="preserve">
+    <value>Run the query again to count all matching rows</value>
+    <comment>Tooltip and accessible name for the optional row count. This runs the displayed query again.</comment>
+  </data>
   <data name="CsvColumnNameTooLong" xml:space="preserve">
     <value>A column name in the first row of the CSV file is longer than {limit} characters. Shorten it, then import again.</value>
     <comment>{limit} is the largest name length, written with grouping, such as 4,096.</comment>
@@ -1227,6 +1231,10 @@
   </data>
   <data name="RowsPerPageTooltip" xml:space="preserve">
     <value>Rows per page, from 1 to 5000</value>
+  </data>
+  <data name="RowsShown" xml:space="preserve">
+    <value>Rows shown · {count, number}</value>
+    <comment>Pager when the total is unknown. {count} is the number of visible rows.</comment>
   </data>
   <data name="RunSqlName" xml:space="preserve">
     <value>Run the SQL statement</value>
