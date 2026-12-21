@@ -6871,6 +6871,39 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
     }
 
     [Fact]
+    public async Task Saved_database_shortcut_opens_the_profile_in_a_tab_and_in_a_split()
+    {
+        var profile = new DatabaseConnectionProfile(
+            DatabaseConnectionProfileId.New(),
+            DatabaseConnectionProfile.CurrentSchemaVersion,
+            "Inventory",
+            "sqlite",
+            "Data Source=inventory.db");
+        var snapshot = CreateCatalogSnapshot() with { DatabaseConnections = [Store(profile)] };
+        var (client, _) = CreateSessionClient();
+        using var viewModel = CreateViewModel(client, snapshot, databasePanelClient: new HostedDatabaseClient());
+
+        var shortcut = Assert.Single(viewModel.SavedConnectionShortcuts,
+            item => item.Target is PanelConnectionOptionViewModel.Target.Database);
+        Assert.Equal(profile.Name, shortcut.Name);
+        Assert.True(shortcut.CanOpen);
+        Assert.Equal(PanelKind.DatabaseViewer, shortcut.DefaultLaunch.Panel);
+        Assert.Empty(shortcut.AlternativeLaunches);
+
+        Assert.True(await viewModel.AddSavedConnectionTabAsync(shortcut.DefaultLaunch));
+        var tab = Assert.Single(viewModel.RuntimeWorkspace!.Tabs);
+        var first = Assert.IsType<DatabaseRuntimePanelViewModel>(Assert.Single(tab.Panels));
+        Assert.Equal(profile.Id, first.SavedConnectionId);
+
+        Assert.True(await viewModel.AddSavedConnectionPanelAsync(shortcut.DefaultLaunch));
+        Assert.Same(tab, Assert.Single(viewModel.RuntimeWorkspace.Tabs));
+        var second = Assert.IsType<DatabaseRuntimePanelViewModel>(tab.ActivePanel);
+        Assert.NotSame(first, second);
+        Assert.Equal(profile.Id, second.SavedConnectionId);
+        Assert.Contains(first, tab.Panels);
+    }
+
+    [Fact]
     public void Saved_connection_shortcuts_are_projected_from_target_capabilities()
     {
         var sshId = new ConnectionId("connections.production-ssh");
