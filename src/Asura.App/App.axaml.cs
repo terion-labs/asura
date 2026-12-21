@@ -1678,9 +1678,7 @@ public sealed partial class App : Avalonia.Application
             return;
         }
 
-        // The history load the window construction queued hit that same
-        // closed database; asked again now, it answers.
-        _ = MainWindowViewModel.RetryRecentSessionHistoryAsync(CancellationToken.None);
+        MainWindowViewModel.OnProfileInitialized();
         _ = await MainWindowViewModel.RestoreSessionOnStartupAsync(CancellationToken.None);
         // The other windows the last run had open come back too, each to its
         // own workspace and frame — when sessions are restored at all.
