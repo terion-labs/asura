@@ -3061,11 +3061,11 @@ public sealed partial class GovernedAgentRuntime :
         AgentAuthorizationResult result,
         bool approved)
     {
-        awaiter.Completion.TrySetResult(result);
         lock (_gate)
         {
             if (!ReferenceEquals(_approvalAwaiter, awaiter) || _disposed)
             {
+                // The operation that detached this approval owns its completion.
                 return;
             }
 
@@ -3092,6 +3092,9 @@ public sealed partial class GovernedAgentRuntime :
             };
         }
 
+        // The resumed turn can finish immediately. Publish its approval state
+        // first so this decision cannot overwrite the turn's terminal state.
+        awaiter.Completion.TrySetResult(result);
         NotifyChanged();
     }
 

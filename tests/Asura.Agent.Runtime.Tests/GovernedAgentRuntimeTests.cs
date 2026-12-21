@@ -955,6 +955,41 @@ public sealed partial class GovernedAgentRuntimeTests
     }
 
     [Fact]
+    public async Task StopDuringApprovalAuditPreventsTheDecisionFromResumingTheTurn()
+    {
+        await using var fixture = new RuntimeFixture(ProviderRound.SendTextThenAnswer("date"));
+        var sending = fixture.Runtime.SendAsync(
+            fixture.Prompt("Run date."), CancellationToken.None).AsTask();
+        var pending = await WaitForNewApprovalAsync(fixture.Runtime, previousApproval: null);
+
+        // Stop detaches the approval before the broker returns its decision.
+        // Revocation itself waits for the broker to finish this audit.
+        Task<GovernedAgentStopResult>? stopping = null;
+        fixture.Audit.BeforeAppendAsync = auditEvent =>
+        {
+            if (auditEvent.Outcome == AuditOutcome.Approved)
+            {
+                stopping = fixture.Runtime.StopAsync(CancellationToken.None).AsTask();
+            }
+
+            return ValueTask.CompletedTask;
+        };
+
+        var decision = await fixture.Runtime.DecideAsync(
+            pending.Id, approved: true, CancellationToken.None);
+
+        Assert.False(decision.IsAccepted);
+        Assert.Equal("run_cancelled", decision.Code);
+        Assert.NotNull(stopping);
+        Assert.True((await stopping.WaitAsync(TimeSpan.FromSeconds(5))).WasRunning);
+        Assert.False((await sending.WaitAsync(TimeSpan.FromSeconds(5))).IsSuccess);
+        Assert.Equal(GovernedAgentState.Cancelled, fixture.Runtime.Snapshot.State);
+        Assert.Null(fixture.Runtime.Snapshot.PendingApproval);
+        Assert.Empty(fixture.Terminal.Actions);
+        Assert.Single(fixture.Provider.Requests);
+    }
+
+    [Fact]
     public async Task DenialExecutesNothingAndReturnsStructuredFailureToProvider()
     {
         await using var fixture = new RuntimeFixture(
