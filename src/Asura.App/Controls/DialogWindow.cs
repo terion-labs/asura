@@ -124,9 +124,13 @@ public class DialogWindow : Window
     public new Task<TResult> ShowDialog<TResult>(Window owner)
     {
         ArgumentNullException.ThrowIfNull(owner);
-        return SheetWindowFor(owner) is { } window
+        var window = SheetWindowFor(owner);
+        // A sheet inherits its owner's disabled state. During restart all
+        // existing windows are paused, so use a separate owned modal for
+        // the confirmation and leave the background paused until it ends.
+        return window is { IsEffectivelyEnabled: true }
             ? ShowAsSheetAsync<TResult>(window)
-            : base.ShowDialog<TResult>(owner);
+            : base.ShowDialog<TResult>(window ?? owner);
     }
 
     /// <inheritdoc cref="ShowDialog{TResult}(Window)"/>

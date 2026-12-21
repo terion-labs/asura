@@ -219,11 +219,17 @@ public sealed partial class App
         internal RestartInputGuard(IEnumerable<Window> windows)
         {
             _enabled = [.. windows.Where(window => window.IsEnabled)];
+            // Settings is a separate window. Keep the question over the window
+            // that initiated the restart even if pausing input moves focus.
+            PromptOwner = _enabled.FirstOrDefault(window => window.IsActive)
+                ?? _enabled.OfType<SettingsWindow>().FirstOrDefault(window => window.IsVisible);
             foreach (var window in _enabled)
             {
                 window.IsEnabled = false;
             }
         }
+
+        internal Window? PromptOwner { get; }
 
         public void Dispose()
         {
@@ -234,7 +240,7 @@ public sealed partial class App
         }
     }
 
-    private async Task ConfirmRestartAsync()
+    private async Task ConfirmRestartAsync(Window? promptOwner)
     {
         if (_quitApproved)
         {
@@ -256,7 +262,7 @@ public sealed partial class App
                 InspectQuickTerminalAsync,
                 census => CloseConfirmation(windows).ConfirmAsync(
                     () => Confirmations.QuitApplication(census),
-                    ActiveMainWindow()),
+                    promptOwner is { IsVisible: true } ? promptOwner : ActiveMainWindow()),
                 verifyBeforeRestart: true)
                 || !windows.SequenceEqual(OpenMainWindows()))
             {

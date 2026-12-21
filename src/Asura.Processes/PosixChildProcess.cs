@@ -49,7 +49,7 @@ internal sealed class PosixChildProcess : IChildProcessBackend
         : LinuxResidentMemoryBytes(Id);
 
 
-    public static PosixChildProcess Start(ProcessStartInfo startInfo)
+    public static PosixChildProcess Start(ProcessStartInfo startInfo, bool newProcessGroup)
     {
         var executable = ExecutablePath.Resolve(startInfo.FileName);
         AnonymousPipeServerStream? input = null;
@@ -81,7 +81,8 @@ internal sealed class PosixChildProcess : IChildProcessBackend
                 string.IsNullOrEmpty(startInfo.WorkingDirectory) ? null : startInfo.WorkingDirectory,
                 StandardDescriptor(input),
                 StandardDescriptor(output),
-                StandardDescriptor(error));
+                StandardDescriptor(error),
+                newProcessGroup);
 
             // The child holds its own copies now.
             input?.DisposeLocalCopyOfClientHandle();
