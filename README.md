@@ -24,12 +24,10 @@ Asura consolidates those tools into one window:
 
 ## How the agent works
 
-The agent is designed to work alongside you rather than running uncontrolled in the background:
-
-- **Approval for every mutation.** The agent proposes typed actions for terminal commands, browser clicks, file edits, database queries, and Kubernetes cluster operations. Every action requires your click to approve, or an explicit, time-bounded run window you choose to grant.
+- **Choose how actions are approved.** Set permissions per capability in AI Settings. Off blocks that capability, Ask prompts you to review proposed changes, and Auto allows supported actions without a prompt. Full Access lets the agent act without asking for the rest of the current run. Starting a new conversation clears that choice.
 - **Immediate manual override.** The agent types directly into the terminal. The moment you press any key on your keyboard, the agent's input lease is revoked immediately. You always retain control.
 - **Semantic browser navigation.** The agent inspects pages through accessibility tree snapshots and element references rather than guessed screen coordinates. Stale element references are rejected automatically.
-- **Credentials stay in your OS vault.** Passwords, SSH keys, and API tokens are stored in the macOS Keychain, under Windows DPAPI, or in the Linux Secret Service. The agent receives only opaque session handles, never raw secrets.
+- **Stored credentials and chat content.** Connections use credential references backed by your configured vault. Asura masks recognized secrets in chat. You can explicitly disclose a hidden value to the selected provider for one request. Check text and attachments before sending them, since masking may miss sensitive information.
 - **Bring your own model.** Asura supports Anthropic, OpenAI, xAI, DeepSeek, Moonshot AI, OpenRouter, GitHub Copilot, Ollama, or any custom OpenAI-compatible endpoint. Google and Amazon Bedrock are in the provider catalog but not usable yet.
 - **MCP support.** Connects to Model Context Protocol servers over stdio or Streamable HTTP. External harnesses can also access Asura tools via an opt-in localhost MCP server. See [tool sequences and MCP setup](./docs/agent-tool-sequences-and-mcp.md).
 
@@ -65,7 +63,26 @@ Asura is in early alpha.
 - **Linux (x64 and arm64):** Install the `.deb` or `.rpm` from the same release, run the AppImage, or unpack the portable archive; the [Linux install steps](#linux) are below. The builds are unsigned. The AppImage updates in-app; for the packages and the archive, install a newer release the same way.
 - **Windows:** On the way. The build steps further down are for development on Windows.
 
+### Platform support
+
+| Capability | macOS on Apple silicon | Linux x64 and arm64 |
+| --- | --- | --- |
+| Terminal, browser, files, databases, Kubernetes and AI agent | Available | Available with the Linux prerequisites below |
+| Docker | Inspection and management | Read-only |
+| Git panel and isolated workspaces | Available | Unavailable |
+| Credential storage | Keychain | Secret Service through the session bus |
+| In-app updates | Signed application | AppImage only |
+| Global Quick Terminal shortcut | Available | X11 only |
+
+On Linux, use X11 or XWayland with a session D-Bus. The embedded browser requires a working Chromium sandbox. Check the installation steps for your package type before choosing a download.
+
 ### Linux
+
+**Upgrading an older Linux install?** If Asura finds data under
+`asura-development`, choose the older profile to keep using those workspaces,
+browser data and credentials in place. That profile is also used by local builds.
+Choose the standard profile for separate storage. You can
+[change the selection later](docs/development-storage.md#linux-upgrades).
 
 The Linux build is an early one. It runs on an X11 session, or on Wayland through XWayland, and needs a session D-Bus. Today it has the terminal, browser, files, database, Docker (read-only) and Kubernetes panels and the agent; the Git panel and isolated workspaces are still macOS-only, and in-app updates exist only in the AppImage. The global Quick Terminal hotkey works on X11 only. For builds after 0.1.114, the minimum is glibc 2.35, as shipped with Ubuntu 22.04. Release 0.1.114 requires glibc 2.38.
 

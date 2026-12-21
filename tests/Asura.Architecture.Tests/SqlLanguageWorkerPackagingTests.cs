@@ -231,7 +231,7 @@ public sealed class SqlLanguageWorkerPackagingTests
     }
 
     [Fact]
-    public void Dormant_database_conformance_preserves_the_native_worker_contract()
+    public void Database_conformance_runs_the_native_worker_contract_on_Linux()
     {
         var workflow = File.ReadAllText(Path.Combine(
             RepositoryRoot,
@@ -243,9 +243,13 @@ public sealed class SqlLanguageWorkerPackagingTests
             "scripts",
             "test-database-viewer-integration.sh"));
 
-        Assert.Equal(
-            2,
-            workflow.Split("if: ${{ false }}", StringSplitOptions.None).Length - 1);
+        Assert.DoesNotContain("if: ${{ false }}", workflow, StringComparison.Ordinal);
+        Assert.Equal(2, workflow.Split("runs-on: ubuntu-24.04", StringSplitOptions.None).Length - 1);
+        Assert.Contains("workflow_call:", workflow, StringComparison.Ordinal);
+        Assert.Contains("-p:RuntimeIdentifier=linux-x64", workflow, StringComparison.Ordinal);
+        var probeLock = File.ReadAllText(Path.Combine(
+            RepositoryRoot, "tools", "Asura.SqlLanguageAotProbe", "packages.linux-x64.lock.json"));
+        Assert.Contains("runtime.linux-x64.Microsoft.DotNet.ILCompiler", probeLock, StringComparison.Ordinal);
         Assert.Contains("needs: sql-language-worker", workflow, StringComparison.Ordinal);
         Assert.Contains(
             "ASURA_RUN_SQL_LANGUAGE_NATIVE: \"1\"",
@@ -517,7 +521,7 @@ public sealed class SqlLanguageWorkerPackagingTests
             "src",
             "Asura.Desktop",
             "Asura.Desktop.csproj"));
-        Assert.Equal("10.0.14", project.Descendants("AsuraRuntimePackVersion").Single().Value);
+        Assert.Equal("10.0.16", project.Descendants("AsuraRuntimePackVersion").Single().Value);
         Assert.Contains(
             "$(AsuraRuntimePackVersion)",
             project.Descendants("AsuraRuntimePackDirectory").Single().Value,
@@ -537,10 +541,10 @@ public sealed class SqlLanguageWorkerPackagingTests
             RepositoryRoot,
             "global.json")));
         Assert.Equal(
-            "10.0.403",
+            "10.0.405",
             globalConfiguration.RootElement.GetProperty("sdk").GetProperty("version").GetString());
         Assert.Contains(
-            "sdk_version=\"10.0.403\"",
+            "sdk_version=\"10.0.405\"",
             File.ReadAllText(Path.Combine(RepositoryRoot, "scripts", "bootstrap.sh")),
             StringComparison.Ordinal);
         var canonicalGate = File.ReadAllText(Path.Combine(RepositoryRoot, "scripts", "check.sh"));
@@ -557,8 +561,8 @@ public sealed class SqlLanguageWorkerPackagingTests
             .GetProperty("dependencies")
             .GetProperty("net10.0")
             .GetProperty("Microsoft.NET.ILLink.Tasks");
-        Assert.Equal("[10.0.14, )", linkerTasks.GetProperty("requested").GetString());
-        Assert.Equal("10.0.14", linkerTasks.GetProperty("resolved").GetString());
+        Assert.Equal("[10.0.16, )", linkerTasks.GetProperty("requested").GetString());
+        Assert.Equal("10.0.16", linkerTasks.GetProperty("resolved").GetString());
 
         var supportedRids = new[] { "linux-x64", "linux-arm64", "osx-x64", "osx-arm64", "win-x64" };
         var sourceRoot = Path.Combine(RepositoryRoot, "src");
@@ -713,11 +717,11 @@ public sealed class SqlLanguageWorkerPackagingTests
                 "runtimepack",
                 StringComparison.Ordinal)).ToArray();
         Assert.Equal(
-            ["runtimepack.Microsoft.AspNetCore.App.Runtime.osx-arm64/10.0.14", "runtimepack.Microsoft.NETCore.App.Runtime.osx-arm64/10.0.14"],
+            ["runtimepack.Microsoft.AspNetCore.App.Runtime.osx-arm64/10.0.16", "runtimepack.Microsoft.NETCore.App.Runtime.osx-arm64/10.0.16"],
             runtimeEvidence.Select(item => item.GetProperty("identity").GetString()).Order(StringComparer.Ordinal), StringComparer.Ordinal);
         Assert.All(runtimeEvidence, item =>
         {
-            Assert.Equal("runtimepack." + item.GetProperty("nuGetId").GetString() + "/10.0.14",
+            Assert.Equal("runtimepack." + item.GetProperty("nuGetId").GetString() + "/10.0.16",
                 item.GetProperty("identity").GetString());
             Assert.False(string.IsNullOrWhiteSpace(item.GetProperty("contentHash").GetString()));
             Assert.False(string.IsNullOrWhiteSpace(item.GetProperty("nupkgSha512").GetString()));

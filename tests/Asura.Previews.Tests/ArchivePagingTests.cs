@@ -14,7 +14,7 @@ public sealed class ArchivePagingTests
         // The old source fork added this public method. Keep the compatibility
         // test from accidentally passing against a stale fork in build output.
         Assert.Null(typeof(SharpCompress.Archives.Zip.ZipArchive).GetMethod("EnumerateEntriesUncached"));
-        Assert.Equal(new Version(0, 50, 3, 0), typeof(SharpCompress.Archives.Zip.ZipArchive).Assembly.GetName().Version);
+        Assert.Equal(new Version(0, 50, 12, 0), typeof(SharpCompress.Archives.Zip.ZipArchive).Assembly.GetName().Version);
     }
 
     [Fact]

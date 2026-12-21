@@ -34,7 +34,7 @@
     <PackageReference Include="Microsoft.Extensions.DependencyInjection" />
     <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
     <PackageReference Include="Tmds.DBus.Protocol" />
-    <PackageReference Include="Tmds.DBus.SourceGenerator" PrivateAssets="all" />
+    <PackageReference Include="Tmds.DBus.Generator" PrivateAssets="all" />
   </ItemGroup>
 
   <ItemGroup Condition="'$(AsuraWindowsBuild)' == 'true'">
@@ -42,8 +42,8 @@
   </ItemGroup>
 
   <ItemGroup>
-    <AdditionalFiles Include="DBusXml/org.freedesktop.portal.Notification.xml" DBusGeneratorMode="Proxy" />
-    <AdditionalFiles Include="DBusXml/org.freedesktop.portal.Settings.xml" DBusGeneratorMode="Proxy" />
+    <AdditionalFiles Include="DBusXml/org.freedesktop.portal.Notification.xml" Namespace="Asura.Desktop.Portals" DBusGeneratorMode="Proxy" />
+    <AdditionalFiles Include="DBusXml/org.freedesktop.portal.Settings.xml" Namespace="Asura.Desktop.Portals" DBusGeneratorMode="Proxy" />
   </ItemGroup>
 
   <ItemGroup>
@@ -77,7 +77,7 @@
     <AssemblyName>Asura</AssemblyName>
     <AsuraEffectiveRuntimeIdentifier Condition="'$(RuntimeIdentifier)' != ''">$(RuntimeIdentifier)</AsuraEffectiveRuntimeIdentifier>
     <AsuraEffectiveRuntimeIdentifier Condition="'$(RuntimeIdentifier)' == ''">$(NETCoreSdkRuntimeIdentifier)</AsuraEffectiveRuntimeIdentifier>
-    <AsuraRuntimePackVersion>10.0.14</AsuraRuntimePackVersion>
+    <AsuraRuntimePackVersion>10.0.16</AsuraRuntimePackVersion>
     <AsuraRuntimePackDirectory>$(NuGetPackageRoot)/microsoft.netcore.app.runtime.$(AsuraEffectiveRuntimeIdentifier)/$(AsuraRuntimePackVersion)</AsuraRuntimePackDirectory>
     <AsuraNativeTerminalLibrary Condition="'$(AsuraEffectiveRuntimeIdentifier)' == 'osx-arm64' or '$(AsuraEffectiveRuntimeIdentifier)' == 'osx-x64'">libghostty-vt.dylib</AsuraNativeTerminalLibrary>
     <AsuraNativeTerminalLibrary Condition="'$(AsuraEffectiveRuntimeIdentifier)' == 'linux-arm64' or '$(AsuraEffectiveRuntimeIdentifier)' == 'linux-x64'">libghostty-vt.so</AsuraNativeTerminalLibrary>
@@ -152,9 +152,10 @@
 
   <!-- The macOS bundle already collects these from the managed evidence catalog. -->
   <ItemGroup Condition="'$(AsuraEffectiveRuntimeIdentifier)' == 'linux-x64' or '$(AsuraEffectiveRuntimeIdentifier)' == 'linux-arm64' or '$(AsuraWindowsBuild)' == 'true'">
-    <Content Include="$(NuGetPackageRoot)/oracle.manageddataaccess.core/23.7.0/LICENSE.txt" Link="ORACLE-LICENSE.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
-    <Content Include="$(NuGetPackageRoot)/firebirdsql.data.firebirdclient/10.3.1/license.txt" Link="FIREBIRD-LICENSE.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
-    <Content Include="$(NuGetPackageRoot)/microsoft.data.sqlclient.sni.runtime/6.0.2/LICENSE.txt" Link="SNI-LICENSE.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" Condition="'$(AsuraWindowsBuild)' == 'true'" />
+    <Content Include="$(NuGetPackageRoot)/oracle.manageddataaccess.core/23.26.401/LICENSE.txt" Link="ORACLE-LICENSE.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="$(NuGetPackageRoot)/microsoft.identity.client.nativeinterop/0.20.8/LICENSE" Link="MSAL-NATIVEINTEROP-LICENSE.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="$(NuGetPackageRoot)/firebirdsql.data.firebirdclient/10.3.4/license.txt" Link="FIREBIRD-LICENSE.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="$(NuGetPackageRoot)/microsoft.data.sqlclient.sni.runtime/6.0.3/LICENSE.txt" Link="SNI-LICENSE.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" Condition="'$(AsuraWindowsBuild)' == 'true'" />
   </ItemGroup>
 
   <ItemGroup Condition="Exists('$(AsuraRuntimePackDirectory)/LICENSE.TXT') and Exists('$(AsuraRuntimePackDirectory)/THIRD-PARTY-NOTICES.TXT')">

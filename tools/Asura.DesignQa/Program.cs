@@ -290,17 +290,16 @@ internal static class Program
             });
         if (IsWebsiteExport || UsesProductFont)
         {
-            // Website artwork must show the face the real app gets from macOS.
-            // The headless platform cannot ask the host for it, so the export
-            // reads SF Pro Text from disk and makes it the default family that
-            // the app's "$Default" font resolves to.
+            // Headless Skia defaults to Helvetica on macOS. Layout checks
+            // can use the OS font directly. Artwork keeps its explicit OTFs.
+            var systemFont = !IsWebsiteExport && OperatingSystem.IsMacOS();
             builder = builder
                 .With(new FontManagerOptions
                 {
-                    DefaultFamilyName = WebsiteUiFontCollection.FamilyReference,
+                    DefaultFamilyName = WebsiteUiFontCollection.FamilyReference(systemFont),
                 })
                 .ConfigureFonts(fontManager =>
-                    fontManager.AddFontCollection(new WebsiteUiFontCollection()));
+                    fontManager.AddFontCollection(new WebsiteUiFontCollection(systemFont)));
         }
         else
         {
@@ -472,6 +471,8 @@ internal sealed class QaApplication : Avalonia.Application
             vm => vm.ShowSettings(SettingsPage.Appearance),
             Theme: AppearanceScale(2.5)),
         new("settings-about", vm => vm.ShowSettings(SettingsPage.About)),
+        new("linux-profile-choice", vm => vm.ShowWorkspace(),
+            Dialog: static _ => new LinuxProfileChoiceWindow(_ => { })),
         new("settings-notifications", vm => vm.ShowSettings(SettingsPage.Notifications)),
         new("settings-git", vm => vm.ShowSettings(SettingsPage.Git)),
         // About Asura is a small window of its own, opened from the
@@ -2729,6 +2730,16 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
             first.HasAttention = true;
             return ChooserWindow(model, 1440);
         }, null),
+        ("dialog-connection-ssh-config", () =>
+        {
+            var editor = CreateQaConnectionEditor();
+            editor.SelectedType = editor.TypeOptions.Single(option =>
+                option.TerminalKind == ConnectionKind.Ssh && !option.GitRepository);
+            editor.Terminal.SshConfig.ShowPreview("/home/dev/.ssh/config", new SshConfigPreview(
+                [new SshConfigAlias("staging", new ConnectionEndpoint.Ssh("api.example.test", 2222, "deploy"))],
+                ["IdentityFile", "ProxyJump"], true));
+            return new ConnectionEditorDialog(editor);
+        }, null),
         ("dialog-connection-password", () =>
         {
             var editor = CreateQaConnectionEditor();
@@ -4912,7 +4923,7 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
             new PixelSize((int)Math.Ceiling(width), (int)height),
             new Vector(96, 96));
         bitmap.Render(page);
-        bitmap.Save(path);
+        bitmap.Save(path, PngBitmapEncoderOptions.Default);
     }
 
     private static async Task CaptureDialogAsync(string name, Window dialog)
@@ -4965,7 +4976,7 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
             new PixelSize(width, height),
             new Vector(96 * scale, 96 * scale));
         bitmap.Render(captureTarget);
-        bitmap.Save(path);
+        bitmap.Save(path, PngBitmapEncoderOptions.Default);
 
         contextMenu?.Close();
         dialog.Close();
@@ -5410,7 +5421,7 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
                     new PixelSize((int)dialog.Width, (int)dialog.Height),
                     new Vector(96, 96));
                 dialogBitmap.Render(dialog);
-                dialogBitmap.Save(path);
+                dialogBitmap.Save(path, PngBitmapEncoderOptions.Default);
             }
 
             dialog.Close();
@@ -5440,7 +5451,7 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
         using (var bitmap = new RenderTargetBitmap(bitmapSize, bitmapDpi))
         {
             bitmap.Render(captureRoot);
-            bitmap.Save(path);
+            bitmap.Save(path, PngBitmapEncoderOptions.Default);
         }
 
         Console.WriteLine($"CAPTURE {route.Name} -> {path}");
@@ -5456,7 +5467,7 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
                 new PixelSize(route.Width * 2, route.Height * 2),
                 new Vector(192, 192));
             retina.Render(window);
-            retina.Save(retinaPath);
+            retina.Save(retinaPath, PngBitmapEncoderOptions.Default);
             Console.WriteLine($"CAPTURE workspace-2x -> {retinaPath}");
         }
     }

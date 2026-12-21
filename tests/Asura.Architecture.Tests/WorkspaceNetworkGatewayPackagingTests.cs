@@ -14,7 +14,7 @@ public sealed class WorkspaceNetworkGatewayPackagingTests
             "scripts",
             "build-workspace-network-gateway.sh"));
 
-        Assert.Contains("expected_go_version=\"go1.26.3\"", script, StringComparison.Ordinal);
+        Assert.Contains("expected_go_version=\"go1.26.12\"", script, StringComparison.Ordinal);
         Assert.Contains("CGO_ENABLED=0", script, StringComparison.Ordinal);
         Assert.Contains("GOOS=\"${goos}\" GOARCH=\"${goarch}\" go build", script, StringComparison.Ordinal);
         Assert.Contains("-trimpath", script, StringComparison.Ordinal);

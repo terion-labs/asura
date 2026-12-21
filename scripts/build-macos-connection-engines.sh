@@ -4,7 +4,7 @@ set -euo pipefail
 script_dir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)"
 repository_dir="$(cd -- "${script_dir}/.." && pwd -P)"
 artifact_directory="${repository_dir}/native/artifacts/osx-arm64/connection-engines"
-expected_go_version="go1.26.3"
+expected_go_version="go1.26.12"
 tailscale_module="tailscale.com"
 tailscale_version="v1.98.2"
 tailscale_sum="h1:HP5gt0qyLKtJoDV7PMUvPpiXjMFk4nzXMbm7JdjttMY="
@@ -136,16 +136,28 @@ cleanup() {
 trap cleanup EXIT
 
 download_archive() {
-    local url="$1"
-    local expected_sha256="$2"
-    local output="$3"
-    curl --fail --location --silent --show-error "${url}" --output "${output}"
-    local actual_sha256
-    actual_sha256="$(shasum -a 256 "${output}" | awk '{print $1}')"
-    if [[ "${actual_sha256}" != "${expected_sha256}" ]]; then
-        echo "The downloaded source archive checksum is not reviewed: ${url}" >&2
-        exit 1
-    fi
+    local expected_sha256="$1"
+    local output="$2"
+    shift 2
+    local url actual_sha256
+    for url in "$@"; do
+        if ! curl --fail --location --silent --show-error --proto '=https' \
+            --connect-timeout 10 --max-time 300 --retry 1 --output "${output}" "${url}"; then
+            echo "Could not download ${url}" >&2
+            rm -f -- "${output}"
+            continue
+        fi
+
+        # Only download failures permit a fallback. Never mask an unexpected archive.
+        actual_sha256="$(shasum -a 256 "${output}" | awk '{print $1}')"
+        if [[ "${actual_sha256}" != "${expected_sha256}" ]]; then
+            echo "The downloaded source archive checksum is not reviewed: ${url}" >&2
+            return 1
+        fi
+        return 0
+    done
+    echo "No source available for ${output##*/}" >&2
+    return 1
 }
 
 download_module() {
@@ -153,16 +165,33 @@ download_module() {
     local version="$2"
     local expected_sum="$3"
     local metadata
-    metadata="$(go mod download -json "${module}@${version}")"
-    local actual_sum
-    actual_sum="$(python3 -c 'import json,sys; print(json.load(sys.stdin)["Sum"])' <<< "${metadata}")"
-    if [[ "${actual_sum}" != "${expected_sum}" ]]; then
-        echo "The downloaded ${module} ${version} source checksum is not reviewed." >&2
-        exit 1
+    if ! metadata="$(go mod download -json "${module}@${version}")"; then
+        echo "Could not download ${module}@${version}." >&2
+        return 1
     fi
-
-    python3 -c 'import json,sys; print(json.load(sys.stdin)["Dir"])' <<< "${metadata}"
+    python3 -c '
+import json, os, sys
+name, expected = sys.argv[1:]
+module = json.load(sys.stdin)
+if module.get("Sum") != expected:
+    sys.exit(f"The downloaded {name} source checksum is not reviewed.")
+directory = module.get("Dir")
+if not directory or not os.path.isdir(directory):
+    sys.exit(f"Missing source directory for {name}.")
+print(directory)
+' "${module}@${version}" "${expected_sum}" <<< "${metadata}"
 }
+
+source_directory="${staging_directory}/sources"
+mkdir -p "${source_directory}"
+openconnect_archive="${source_directory}/openconnect-${openconnect_version}.tar.gz"
+openssl_archive="${staging_directory}/openssl-${openssl_version}.tar.gz"
+download_archive "${openconnect_sha256}" "${openconnect_archive}" \
+    "https://www.infradead.org/openconnect/download/openconnect-${openconnect_version}.tar.gz" \
+    "https://distfiles.macports.org/openconnect/openconnect-${openconnect_version}.tar.gz" \
+    "https://sources.buildroot.net/openconnect/openconnect-${openconnect_version}.tar.gz"
+download_archive "${openssl_sha256}" "${openssl_archive}" \
+    "https://github.com/openssl/openssl/releases/download/openssl-${openssl_version}/openssl-${openssl_version}.tar.gz"
 
 tailscale_directory="$(download_module \
     "${tailscale_module}" \
@@ -194,19 +223,6 @@ build_go_executable() {
 tailscale_linker_flags="-buildid= -X tailscale.com/version.longStamp=${tailscale_version#v} -X tailscale.com/version.shortStamp=${tailscale_version#v}"
 build_go_executable "${tailscale_directory}" ./cmd/tailscale tailscale "${tailscale_linker_flags}"
 build_go_executable "${tailscale_directory}" ./cmd/tailscaled tailscaled "${tailscale_linker_flags}"
-
-source_directory="${staging_directory}/sources"
-mkdir -p "${source_directory}"
-openconnect_archive="${source_directory}/openconnect-${openconnect_version}.tar.gz"
-openssl_archive="${staging_directory}/openssl-${openssl_version}.tar.gz"
-download_archive \
-    "https://www.infradead.org/openconnect/download/openconnect-${openconnect_version}.tar.gz" \
-    "${openconnect_sha256}" \
-    "${openconnect_archive}"
-download_archive \
-    "https://github.com/openssl/openssl/releases/download/openssl-${openssl_version}/openssl-${openssl_version}.tar.gz" \
-    "${openssl_sha256}" \
-    "${openssl_archive}"
 
 tar -xzf "${openssl_archive}" -C "${staging_directory}"
 tar -xzf "${openconnect_archive}" -C "${staging_directory}"
@@ -340,6 +356,17 @@ linked_modules="${staging_directory}/linked-modules.tsv"
     done
 } | LC_ALL=C sort -u > "${linked_modules}"
 
+# Collect notices from the same source directories that built the binaries.
+# Re-downloading every linked module outside the build graph can require a
+# second proxy lookup even after both executables compiled successfully.
+module_sources="${staging_directory}/module-sources.tsv"
+(
+    cd "${tailscale_directory}"
+    GOPROXY=off go list -mod=readonly -deps \
+        -f '{{with .Module}}{{.Path}}{{"\t"}}{{.Version}}{{"\t"}}{{.Dir}}{{end}}' \
+        ./cmd/tailscale ./cmd/tailscaled
+) | LC_ALL=C sort -u > "${module_sources}"
+
 notices="${staging_directory}/THIRD-PARTY-NOTICES.md"
 {
     printf '# Bundled connection engine notices\n\n'
@@ -349,8 +376,12 @@ notices="${staging_directory}/THIRD-PARTY-NOTICES.md"
         if [[ "${module}:${version}" == "${tailscale_module}:${tailscale_version}" ]]; then
             module_directory="${tailscale_directory}"
         else
-            module_directory="$(go mod download -json "${module}@${version}" \
-                | python3 -c 'import json,sys; print(json.load(sys.stdin)["Dir"])')"
+            module_directory="$(awk -F '\t' -v path="${module}" -v version="${version}" \
+                '$1 == path && $2 == version { print $3 }' "${module_sources}")"
+            if [[ ! -d "${module_directory}" ]]; then
+                echo "Expected one source directory for linked module ${module}@${version}." >&2
+                exit 1
+            fi
         fi
         license_source="$(find "${module_directory}" -maxdepth 1 -type f \
             \( -iname 'LICENSE*' -o -iname 'COPYING*' -o -iname 'NOTICE*' \) \
@@ -376,7 +407,7 @@ notices="${staging_directory}/THIRD-PARTY-NOTICES.md"
         printf '\n```\n'
     done
 } > "${notices}"
-rm "${linked_modules}"
+rm "${linked_modules}" "${module_sources}"
 
 manifest="${staging_directory}/MANIFEST.sha256"
 (

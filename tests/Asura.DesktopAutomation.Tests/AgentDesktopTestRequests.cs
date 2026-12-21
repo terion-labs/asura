@@ -52,8 +52,10 @@ internal static class AgentDesktopTestRequests
         var guard = AgentDesktopSelfTargetGuard.ForCurrentProcess();
         var found = Process.GetProcesses()
             .Select(ProcessIdOf)
-            .Prepend(1u)
             .Distinct()
+            // macOS can enumerate newly spawned build helpers first. Prefer stable
+            // system processes so a target stays alive throughout the native call.
+            .Order()
             .Where(processId => guard.Classify(processId) == AgentDesktopProcessOwnership.Foreign)
             .Take(count)
             .ToArray();

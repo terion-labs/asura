@@ -33,7 +33,7 @@
         <TextBlock Classes="Title3"
             Text="{Binding AgentChat.PendingApproval.ToolTitle}" TextWrapping="Wrap" />
         <SelectableTextBlock FontSize="{DynamicResource ShellSecondaryFontSize}"
-            Text="{Binding AgentChat.PendingApproval.TargetDisplayTitle, Converter={x:Static ac:AgentTextConverters.ApprovalTargetIn}}" TextWrapping="Wrap" />
+            Text="{Binding AgentChat.PendingApproval.ApprovalDestination, Converter={x:Static ac:AgentTextConverters.ApprovalTargetIn}}" TextWrapping="Wrap" />
         <TextBlock Classes="Muted" FontSize="{DynamicResource ShellSecondaryFontSize}"
             Text="{Binding AgentChat.PendingApproval.Host}" TextWrapping="Wrap"
             IsVisible="{Binding AgentChat.PendingApproval.HasHost}" />

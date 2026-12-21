@@ -2944,6 +2944,18 @@ Menjalankan otomatis:
   <data name="StartupChooseRecoveryTitle" xml:space="preserve">
     <value>Pilih ruang kerja untuk dipulihkan</value>
   </data>
+  <data name="StartupLinuxProfileDetail" xml:space="preserve">
+    <value>Rilis Asura terdahulu untuk Linux dan versi pengembangan menggunakan profil yang sama. Pilih profil yang akan digunakan mulai sekarang. Data di setiap profil tetap di tempatnya.</value>
+  </data>
+  <data name="StartupLinuxProfileLegacy" xml:space="preserve">
+    <value>Gunakan profil lama (asura-development)</value>
+  </data>
+  <data name="StartupLinuxProfileStandard" xml:space="preserve">
+    <value>Gunakan profil standar (asura)</value>
+  </data>
+  <data name="StartupLinuxProfileTitle" xml:space="preserve">
+    <value>Pilih profil</value>
+  </data>
   <data name="StartupLocalDataUnavailable" xml:space="preserve">
     <value>{code, select, StorageUnavailable {Data aplikasi lokal tidak tersedia. Data sedang digunakan atau terkunci. Jika salinan Asura lain sedang berjalan, tutup salinan itu, lalu coba lagi.} StorageFailure {Data aplikasi lokal tidak tersedia. Asura tidak dapat membaca atau menulis data.} other {Data aplikasi lokal tidak tersedia.}}</value>
   </data>

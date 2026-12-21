@@ -3258,6 +3258,130 @@ public sealed class BrowserSurfaceTests
         Assert.IsType<BrowserProductEvent.RendererRecovered>(observed);
     }
 
+    [Theory]
+    [InlineData(false)]
+    [InlineData(true)]
+    public async Task RendererExitReleasesGovernedNavigationWithoutReplayingIt(bool cancelBeforeRecovery)
+    {
+        var nativeView = new RecordingEmbeddedBrowserView();
+        var replacement = new RecordingEmbeddedBrowserView();
+        var dispatcher = new QueuedBrowserUiDispatcher();
+        using var surface = new BrowserSurface(
+            nativeView, BrowserTestDestinationPolicy.Public, dispatcher, () => replacement);
+        using var cancellation = new CancellationTokenSource();
+        var requested = Address("https://example.test/interrupted");
+        var navigation = BeginGovernedNavigation(surface, requested, cancellation.Token);
+        Assert.False(nativeView.RaiseNavigationStarted(requested));
+
+        nativeView.RaiseRenderProcessFailed();
+        if (cancelBeforeRecovery)
+        {
+            cancellation.Cancel();
+        }
+        dispatcher.Drain();
+
+        Assert.Equal(BrowserAddress.Blank, surface.State.Address);
+        Assert.Equal(0, replacement.NavigateCount);
+
+        var next = Address("https://example.test/next");
+        var retry = BeginGovernedNavigation(surface, next, CancellationToken.None);
+        Assert.Equal(1, replacement.NavigateCount);
+        nativeView.RaiseNavigationCompleted(requested, isSuccess: true);
+        Assert.False(retry.IsCompleted);
+        Assert.False(replacement.RaiseNavigationStarted(next));
+        replacement.RaiseNavigationCompleted(next, isSuccess: true);
+        surface.Dispose();
+
+        var result = await navigation.WaitAsync(TimeSpan.FromSeconds(2));
+        Assert.Equal(
+            cancelBeforeRecovery ? BrowserErrorCode.Cancelled : BrowserErrorCode.RendererUnavailable,
+            result.Error?.Code);
+        Assert.False(result.Error?.Retryable);
+        Assert.Equal(next, (await retry.WaitAsync(TimeSpan.FromSeconds(2))).Value?.Address);
+    }
+
+    [Fact]
+    public async Task FailedReplacementAlsoSettlesGovernedNavigation()
+    {
+        var nativeView = new RecordingEmbeddedBrowserView();
+        var dispatcher = new QueuedBrowserUiDispatcher();
+        var attempts = 0;
+        using var surface = new BrowserSurface(
+            nativeView, BrowserTestDestinationPolicy.Public, dispatcher,
+            () =>
+            {
+                attempts++;
+                throw new InvalidOperationException();
+            });
+        var requested = Address("https://example.test/interrupted");
+        var navigation = BeginGovernedNavigation(surface, requested, CancellationToken.None);
+        nativeView.RaiseRenderProcessFailed();
+        nativeView.RaiseRenderProcessFailed();
+        dispatcher.Drain();
+
+        Assert.Equal(1, attempts);
+        Assert.Equal(BrowserLoadState.Failed, surface.State.LoadState);
+        var subsequent = surface.NavigateAsync(requested, CancellationToken.None);
+        Assert.Equal(1, nativeView.NavigateCount);
+        surface.Dispose();
+
+        var result = await navigation.WaitAsync(TimeSpan.FromSeconds(2));
+        Assert.Equal(BrowserErrorCode.RendererUnavailable, result.Error?.Code);
+        Assert.False(result.Error?.Retryable);
+        Assert.False((await subsequent).IsSuccess);
+    }
+
+    [Fact]
+    public async Task NavigationQueuedBeforeProfileDisposalNeverReachesTheDiscardedView()
+    {
+        var nativeView = new RecordingEmbeddedBrowserView();
+        var dispatcher = new QueuedBrowserUiDispatcher();
+        using var surface = new BrowserSurface(nativeView, BrowserTestDestinationPolicy.Public, dispatcher);
+        var requested = Address("https://example.test/closed");
+        dispatcher.Suspend();
+        var governed = BeginGovernedNavigation(surface, requested, CancellationToken.None);
+        var direct = surface.NavigateAsync(requested, CancellationToken.None);
+        surface.Dispose();
+        dispatcher.Drain();
+
+        Assert.Equal(0, nativeView.NavigateCount);
+        Assert.Equal(BrowserErrorCode.SessionClosed, (await governed.WaitAsync(TimeSpan.FromSeconds(2))).Error?.Code);
+        Assert.Equal(BrowserErrorCode.SessionClosed, (await direct).Error?.Code);
+    }
+
+    [Fact]
+    public void RepeatedRendererExitsReplaceOnlyTheCurrentViewAndStopAtDisposal()
+    {
+        var current = new RecordingEmbeddedBrowserView();
+        var dispatcher = new QueuedBrowserUiDispatcher();
+        var replacements = 0;
+        using var surface = new BrowserSurface(
+            current, BrowserTestDestinationPolicy.Public, dispatcher,
+            () =>
+            {
+                replacements++;
+                return current = new RecordingEmbeddedBrowserView();
+            });
+
+        for (var iteration = 1; iteration <= 20; iteration++)
+        {
+            var failed = current;
+            failed.RaiseRenderProcessFailed();
+            failed.RaiseRenderProcessFailed();
+            dispatcher.Drain();
+            Assert.Equal(iteration, replacements);
+            Assert.True(failed.IsDisposed);
+            Assert.Same(current.View, surface.Content);
+        }
+
+        current.RaiseRenderProcessFailed();
+        surface.Dispose();
+        dispatcher.Drain();
+        Assert.True(current.IsDisposed);
+        Assert.Null(surface.Content);
+        Assert.Equal(20, replacements);
+    }
+
     [Fact]
     public void PublicApiDoesNotExposeTheVendorWebView()
     {

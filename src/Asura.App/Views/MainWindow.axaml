@@ -53,6 +53,8 @@
               HistorySearchKeyDownRequested="OnHistorySearchKeyDown"
               RetryOnboardingRequested="OnRetryOnboardingClick"
               OpenScreenRequested="OnOpenScreenClick"
+              OpenWorkspaceRequested="OnOpenWorkspaceClick"
+              OpenRecentSessionRequested="OnOpenRecentSessionClick"
               ShowCommandPaletteRequested="OnShowCommandPaletteClick"
               ShowLayoutDesignerRequested="OnShowLayoutDesignerClick" />
         </ScrollViewer>
@@ -377,6 +379,8 @@
           HistorySearchKeyDownRequested="OnHistorySearchKeyDown"
           RetryOnboardingRequested="OnRetryOnboardingClick"
           OpenScreenRequested="OnOpenScreenClick"
+          OpenWorkspaceRequested="OnOpenWorkspaceClick"
+          OpenRecentSessionRequested="OnOpenRecentSessionClick"
           PointerPressed="OnRuntimePanelPointerPressed"
           ProcessMonitorRequested="OnPlaceholderProcessMonitorClick"
           ShowCommandPaletteRequested="OnShowCommandPaletteClick"

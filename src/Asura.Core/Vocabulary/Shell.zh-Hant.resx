@@ -2944,6 +2944,18 @@
   <data name="StartupChooseRecoveryTitle" xml:space="preserve">
     <value>選擇要復原的工作區</value>
   </data>
+  <data name="StartupLinuxProfileDetail" xml:space="preserve">
+    <value>Asura 的舊版 Linux 發行版與開發版使用相同的設定檔。請選擇今後要使用的設定檔。每個設定檔的資料都會保留在原處。</value>
+  </data>
+  <data name="StartupLinuxProfileLegacy" xml:space="preserve">
+    <value>使用舊設定檔（asura-development）</value>
+  </data>
+  <data name="StartupLinuxProfileStandard" xml:space="preserve">
+    <value>使用標準設定檔（asura）</value>
+  </data>
+  <data name="StartupLinuxProfileTitle" xml:space="preserve">
+    <value>選擇設定檔</value>
+  </data>
   <data name="StartupLocalDataUnavailable" xml:space="preserve">
     <value>{code, select, StorageUnavailable {無法使用本機應用程式資料。資料正在使用中或已鎖定。如果有另一個 Asura 正在執行，請結束它後再試一次。} StorageFailure {無法使用本機應用程式資料。Asura 無法讀取或寫入資料。} other {無法使用本機應用程式資料。}}</value>
   </data>

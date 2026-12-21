@@ -2,8 +2,8 @@
 # Draws every Design QA capture in English and in each shipped language, then
 # reports where a language's text does not fit although the English does.
 #
-#   ./scripts/check-design-qa-locales.sh            every shipped language
-#   ./scripts/check-design-qa-locales.sh de ja      only these
+#   ./scripts/check-design-qa-locales.sh                     every shipped language
+#   ./scripts/check-design-qa-locales.sh de uk fi ja th vi   recommended layout checks
 #
 # ASURA_DESIGN_QA_CAPTURE_DIR keeps the captures; ASURA_DESIGN_QA_JOBS sets how
 # many languages are drawn at once; ASURA_DESIGN_QA_ROUTES draws only the routes
@@ -60,6 +60,7 @@ draw() {
     if ! "${dotnet}" "${repository_dir}/tools/Asura.DesignQa/bin/Release/net10.0/Asura.DesignQa.dll" \
         --culture "${language}" "$@" "${capture_dir}/${language}" ${routes} \
         >"${capture_dir}/${language}.log" 2>&1; then
+        tail -n 20 "${capture_dir}/${language}.log" >&2
         echo "Design QA failed for ${language}; see ${capture_dir}/${language}.log" >&2
         return 1
     fi

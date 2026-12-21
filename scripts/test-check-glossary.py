@@ -32,8 +32,8 @@ class GlossaryCheckTests(unittest.TestCase):
             vocab.mkdir()
             glossary = vocab / "glossary.csv"
             glossary.write_text(
-                "term,note,ru,uk\n"
-                'workspace,"A window\'s set of tabs and panels",рабочее пространство,робочий простір\n'
+                "term,note,de,uk\n"
+                'workspace,"A window\'s set of tabs and panels",Arbeitsbereich,робочий простір\n'
                 "Git,do not translate,Git,Git\n",
                 encoding="utf-8",
             )
@@ -47,7 +47,7 @@ class GlossaryCheckTests(unittest.TestCase):
                                 "term": "workspace",
                                 "en_pattern": r"\bworkspaces?\b",
                                 "languages": {
-                                    "ru": [r"рабоч\w*\s+област\w*"],
+                                    "de": [r"Arbeitsraum"],
                                     "uk": [r"робоч\w*\s+област\w*"],
                                 },
                             }
@@ -66,11 +66,11 @@ class GlossaryCheckTests(unittest.TestCase):
                 ],
             )
             write_resx(
-                vocab / "Common.ru.resx",
+                vocab / "Common.de.resx",
                 [
-                    ("OkCase", "Откройте это рабочее пространство и репозиторий Git."),
-                    ("BadCase", "Настройки для рабочих областей."),
-                    ("MissingDnt", "Проверьте состояние Гит."),
+                    ("OkCase", "Öffnen Sie diesen Arbeitsbereich und das Git-Repository."),
+                    ("BadCase", "Einstellungen für den Arbeitsraum."),
+                    ("MissingDnt", "Prüfen Sie den Git-Status."),
                 ],
             )
             write_resx(
@@ -78,7 +78,7 @@ class GlossaryCheckTests(unittest.TestCase):
                 [
                     ("OkCase", "Відкрийте цей робочий простір і репозиторій Git."),
                     ("BadCase", "Налаштування робочої області."),
-                    ("MissingDnt", "Перевірте стан Git."),
+                    ("MissingDnt", "Перевірте стан Гіт."),
                 ],
             )
 
@@ -86,25 +86,25 @@ class GlossaryCheckTests(unittest.TestCase):
                 vocab_dir=vocab,
                 glossary_path=glossary,
                 checks_path=checks,
-                shipped_languages=["ru", "uk"],
+                shipped_languages=["de", "uk"],
             )
 
             self.assertEqual(len(errors), 3)
-            self.assertTrue(any("Common.ru.resx: BadCase" in e and "рабочих областей" in e for e in errors))
+            self.assertTrue(any("Common.de.resx: BadCase" in e and "Arbeitsraum" in e for e in errors))
             self.assertTrue(any("Common.uk.resx: BadCase" in e and "робочої області" in e for e in errors))
-            self.assertTrue(any("Common.ru.resx: MissingDnt" in e and "'Git'" in e for e in errors))
+            self.assertTrue(any("Common.uk.resx: MissingDnt" in e and "'Git'" in e for e in errors))
 
     def test_validates_missing_language_columns_and_do_not_translate(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             glossary = Path(tmp) / "glossary.csv"
             glossary.write_text(
-                "term,note,ru\n"
-                "Git,do not translate,Гит\n",
+                "term,note,uk\n"
+                "Git,do not translate,Гіт\n",
                 encoding="utf-8",
             )
-            errors = check_glossary.validate_glossary(glossary, shipped_languages=["ru", "uk"])
+            errors = check_glossary.validate_glossary(glossary, shipped_languages=["de", "uk"])
             self.assertEqual(len(errors), 2)
-            self.assertTrue(any("missing language columns: uk" in e for e in errors))
+            self.assertTrue(any("missing language columns: de" in e for e in errors))
             self.assertTrue(any("do not translate" in e for e in errors))
 
     def test_enforces_majority_term_usage_against_pack(self) -> None:

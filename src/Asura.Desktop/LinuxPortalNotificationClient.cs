@@ -1,5 +1,4 @@
 using Tmds.DBus.Protocol;
-using Tmds.DBus.SourceGenerator;
 
 namespace Asura.Desktop;
 
@@ -23,24 +22,28 @@ internal sealed class LinuxPortalNotificationClient : ILinuxPortalNotificationCl
     private const string ServiceName = "org.freedesktop.portal.Desktop";
     private const string ObjectPath = "/org/freedesktop/portal/desktop";
 
-#pragma warning disable CS0618 // Tmds source generator 0.0.22 still emits the legacy Connection API.
-    private readonly OrgFreedesktopPortalNotificationProxy _proxy = new(
-        Connection.Session,
+    private readonly Portals.Notification _proxy = new(
+        DBusConnection.Session,
         ServiceName,
         ObjectPath);
-#pragma warning restore CS0618
 
     public ValueTask<IDisposable> WatchActionInvokedAsync(
         Action<Exception?, LinuxPortalNotificationAction> handler)
     {
         ArgumentNullException.ThrowIfNull(handler);
-        return _proxy.WatchActionInvokedAsync((exception, action) =>
-            handler(
-                exception,
-                new LinuxPortalNotificationAction(
-                    action.Id,
-                    action.Action,
-                    action.Parameter)),
+        return _proxy.WatchActionInvokedAsync(
+            notification =>
+            {
+                if (notification.IsCompletion)
+                {
+                    handler(notification.CompletionReason, default);
+                    return;
+                }
+
+                var action = notification.Value;
+                handler(null, new LinuxPortalNotificationAction(action.Id, action.Action, action.Parameter));
+            },
+            ObserverFlags.EmitOnConnectionClosed | ObserverFlags.EmitOnConnectionFailed | ObserverFlags.EmitOnReaderFailed,
             emitOnCapturedContext: false);
     }
 
@@ -55,6 +58,6 @@ internal sealed class LinuxPortalNotificationClient : ILinuxPortalNotificationCl
 
     public void Dispose()
     {
-        // Connection.Session is shared. This client owns only its signal match.
+        // DBusConnection.Session is shared. This client owns only its signal match.
     }
 }

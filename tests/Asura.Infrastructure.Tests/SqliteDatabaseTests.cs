@@ -55,9 +55,9 @@ public sealed class SqliteDatabaseTests
             connection,
             "SELECT sqlite3mc_version();");
         Assert.True(
-            sqliteVersion >= new Version(3, 53, 4),
-            $"Expected SQLite 3.53.4 or newer, found {sqliteVersion}.");
-        Assert.Equal("SQLite3 Multiple Ciphers 2.4.0", sqlite3McVersion);
+            sqliteVersion >= new Version(3, 54, 1),
+            $"Expected SQLite 3.54.1 or newer, found {sqliteVersion}.");
+        Assert.Equal("SQLite3 Multiple Ciphers 2.8.0", sqlite3McVersion);
     }
 
     [Fact]

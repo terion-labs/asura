@@ -2944,6 +2944,18 @@
   <data name="StartupChooseRecoveryTitle" xml:space="preserve">
     <value>복구할 작업 공간 선택</value>
   </data>
+  <data name="StartupLinuxProfileDetail" xml:space="preserve">
+    <value>Asura의 이전 Linux 버전과 개발 버전은 같은 프로필을 사용했습니다. 앞으로 사용할 프로필을 선택하세요. 각 프로필의 데이터는 원래 위치에 유지됩니다.</value>
+  </data>
+  <data name="StartupLinuxProfileLegacy" xml:space="preserve">
+    <value>이전 프로필 사용(asura-development)</value>
+  </data>
+  <data name="StartupLinuxProfileStandard" xml:space="preserve">
+    <value>표준 프로필 사용(asura)</value>
+  </data>
+  <data name="StartupLinuxProfileTitle" xml:space="preserve">
+    <value>프로필 선택</value>
+  </data>
   <data name="StartupLocalDataUnavailable" xml:space="preserve">
     <value>{code, select, StorageUnavailable {로컬 애플리케이션 데이터를 사용할 수 없습니다. 데이터가 사용 중이거나 잠겨 있습니다. 다른 Asura가 실행 중이면 종료한 후 다시 시도하세요.} StorageFailure {로컬 애플리케이션 데이터를 사용할 수 없습니다. Asura가 데이터를 읽거나 쓰지 못했습니다.} other {로컬 애플리케이션 데이터를 사용할 수 없습니다.}}</value>
   </data>

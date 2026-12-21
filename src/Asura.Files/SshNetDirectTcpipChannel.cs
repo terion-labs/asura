@@ -12,9 +12,9 @@ namespace Asura.Files;
 internal sealed class SshNetDirectTcpipChannel : ISshDirectTcpipChannel
 {
     private const string SessionType =
-        "Renci.SshNet.ISession, Renci.SshNet, Version=2026.0.0.1, Culture=neutral, PublicKeyToken=1cee9f8bde3db106";
+        "Renci.SshNet.ISession, Renci.SshNet, Version=2026.0.1.1, Culture=neutral, PublicKeyToken=1cee9f8bde3db106";
     private const string ChannelType =
-        "Renci.SshNet.Channels.IChannelDirectTcpip, Renci.SshNet, Version=2026.0.0.1, Culture=neutral, PublicKeyToken=1cee9f8bde3db106";
+        "Renci.SshNet.Channels.IChannelDirectTcpip, Renci.SshNet, Version=2026.0.1.1, Culture=neutral, PublicKeyToken=1cee9f8bde3db106";
     private object? _channel;
 
     private SshNetDirectTcpipChannel(object channel) => _channel = channel;
@@ -22,7 +22,7 @@ internal sealed class SshNetDirectTcpipChannel : ISshDirectTcpipChannel
     internal static void ValidateVersion(Version? version)
     {
         // Assembly binding alone does not enforce the version in UnsafeAccessorType.
-        if (version != new Version(2026, 0, 0, 1))
+        if (version != new Version(2026, 0, 1, 1))
         {
             throw new NotSupportedException("The installed SSH channel implementation is not supported.");
         }

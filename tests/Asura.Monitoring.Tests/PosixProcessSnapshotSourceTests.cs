@@ -75,6 +75,7 @@ public sealed class PosixProcessSnapshotSourceTests
         var transport = new RecordingPosixCommandTransport();
         transport.Results.Enqueue(Success(
             "1 1024 00:01 1000000-00:00:00 /sbin/init"));
+        transport.Results.Enqueue(Success("2"));
         var source = new PosixProcessSnapshotSource(
             transport,
             new ManualTimeProvider(CapturedAt),

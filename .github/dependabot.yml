@@ -1,31 +1,57 @@
 version: 2
 updates:
+  # Weekly maintenance owns regular central NuGet and website versions.
+  # Zero limits only disable version PRs. Keep security fixes independent.
   - package-ecosystem: nuget
     directory: /
     schedule:
       interval: weekly
-      day: monday
-      time: "04:00"
-      timezone: Europe/Kyiv
-    open-pull-requests-limit: 10
-    rebase-strategy: auto
+    open-pull-requests-limit: 0
+    groups:
+      nuget-security:
+        applies-to: security-updates
+        patterns: ["*"]
 
+  - package-ecosystem: npm
+    directory: /website
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 0
+    groups:
+      website-security:
+        applies-to: security-updates
+        patterns: ["*"]
+
+  # Keep upstream snapshots, workflow permissions and Go notices isolated.
   - package-ecosystem: nuget
     directory: /vendor/exclr8cef
     schedule:
-      interval: weekly
-      day: monday
-      time: "04:15"
-      timezone: Europe/Kyiv
-    open-pull-requests-limit: 5
-    rebase-strategy: auto
+      interval: monthly
+    cooldown:
+      default-days: 7
+    open-pull-requests-limit: 1
+    groups:
+      cef-binding:
+        patterns: ["*"]
 
   - package-ecosystem: github-actions
     directory: /
     schedule:
-      interval: weekly
-      day: monday
-      time: "04:30"
-      timezone: Europe/Kyiv
-    open-pull-requests-limit: 10
-    rebase-strategy: auto
+      interval: monthly
+    cooldown:
+      default-days: 7
+    open-pull-requests-limit: 1
+    groups:
+      workflows:
+        patterns: ["*"]
+
+  - package-ecosystem: gomod
+    directory: /native/workspace-network-gateway
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 7
+    open-pull-requests-limit: 1
+    groups:
+      gateway:
+        patterns: ["*"]

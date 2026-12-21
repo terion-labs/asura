@@ -75,6 +75,40 @@ agent_desktop_legal_files=(
 )
 agent_desktop_receipt="agent-desktop-build-receipt.json"
 
+# DuckDB.NET ships a universal dylib even for the arm64-only desktop. Work
+# on the isolated Native AOT publish before the bundle is measured or signed.
+# Publish may hard-link NuGet files, so never strip or chmod the input in place.
+stage_arm64_duckdb() {
+    local library="$1" temporary="$2/libduckdb-arm64.dylib" architectures
+    if [[ ! -f "${library}" || -L "${library}" || -e "${temporary}" || -L "${temporary}" ]]; then
+        echo "Cannot safely stage the published DuckDB library." >&2
+        return 1
+    fi
+
+    architectures="$(/usr/bin/lipo -archs "${library}")"
+    case "${architectures}" in
+        "x86_64 arm64"|"arm64 x86_64")
+            /usr/bin/lipo "${library}" -thin arm64 -output "${temporary}"
+            ;;
+        arm64)
+            /bin/cp "${library}" "${temporary}"
+            ;;
+        *)
+            echo "Unexpected DuckDB architectures: ${architectures}." >&2
+            return 1
+            ;;
+    esac
+    if [[ "$(/usr/bin/lipo -archs "${temporary}")" != arm64 \
+        || "$(/usr/bin/file -b "${temporary}")" != "Mach-O 64-bit dynamically linked shared library arm64"* \
+        || "$(/usr/bin/stat -f '%l' "${temporary}")" != 1 ]] \
+        || ! /usr/bin/otool -D "${temporary}" | grep -Fxq '@rpath/libduckdb.dylib'; then
+        echo "The staged DuckDB file is not the expected arm64 library." >&2
+        return 1
+    fi
+    /bin/chmod 755 "${temporary}"
+    /bin/mv -f "${temporary}" "${library}"
+}
+
 # The published and the bundled copies must be the verified build byte for
 # byte; release signing rewrites them only after the last comparison.
 verify_agent_desktop_code() {
@@ -401,7 +435,7 @@ if [[ -n "${sign_identity}" && ! -x "${sign_notarize_macos}" ]]; then
     exit 1
 fi
 if [[ ! -x "${prepare_avalonia_native}" ]]; then
-    echo "The patched Avalonia Native build helper is unavailable." >&2
+    echo "The Avalonia Native build helper is unavailable." >&2
     exit 1
 fi
 if [[ ! -x "${compile_macos_app_icon}" ]]; then
@@ -918,6 +952,8 @@ if find "${publish_dir}" ! -type f ! -type d -print -quit | grep -q .; then
     exit 1
 fi
 
+stage_arm64_duckdb "${publish_dir}/libduckdb.dylib" "${working_dir}"
+
 if ! /usr/bin/file "${publish_dir}/Asura" \
         | grep -Eq "Mach-O 64-bit executable ${expected_macho_architecture}"; then
     echo "The published Asura executable has the wrong macOS architecture." >&2
@@ -1120,6 +1156,14 @@ fi
 # with them. They are added here rather than published because everything
 # published beside the executable must be code.
 candidate_licenses="${candidate}/Contents/Resources/Licenses"
+candidate_duckdb="${candidate}/Contents/MacOS/libduckdb.dylib"
+if [[ ! -f "${candidate_duckdb}" || -L "${candidate_duckdb}" \
+    || "$(/usr/bin/stat -f '%l' "${candidate_duckdb}")" != 1 ]] \
+    || ! /usr/bin/cmp -s "${publish_dir}/libduckdb.dylib" "${candidate_duckdb}" \
+    || ! find "${candidate_licenses}" -type f -name LICENSE-DuckDB.txt -size +0c -print -quit | grep -q .; then
+    echo "The packaged arm64 DuckDB library or its license is missing, linked, or altered." >&2
+    exit 1
+fi
 for required in "${agent_desktop_legal_files[@]}"; do
     /bin/cp "${agent_desktop_directory}/${required}" "${candidate_licenses}/${required}"
     /bin/chmod 644 "${candidate_licenses}/${required}"

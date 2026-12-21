@@ -216,6 +216,9 @@
   <data name="CopyValueFailed" xml:space="preserve">
     <value>Asura ไม่สามารถคัดลอกค่าที่เลือกได้ {reason}</value>
   </data>
+  <data name="CountQueryRows" xml:space="preserve">
+    <value>เรียกใช้คิวรีอีกครั้งเพื่อนับแถวที่ตรงกันทั้งหมด</value>
+  </data>
   <data name="CsvColumnNameTooLong" xml:space="preserve">
     <value>ชื่อคอลัมน์ในแถวแรกของไฟล์ CSV ยาวเกิน {limit} อักขระ โปรดย่อให้สั้นลงแล้วนำเข้าอีกครั้ง</value>
   </data>
@@ -1061,6 +1064,9 @@
   </data>
   <data name="RowsPerPageTooltip" xml:space="preserve">
     <value>จำนวนแถวต่อหน้า ตั้งแต่ 1 ถึง 5000</value>
+  </data>
+  <data name="RowsShown" xml:space="preserve">
+    <value>แถวที่แสดง · {count, number}</value>
   </data>
   <data name="RunSqlName" xml:space="preserve">
     <value>เรียกใช้คำสั่ง SQL</value>

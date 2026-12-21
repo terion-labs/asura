@@ -24,6 +24,24 @@ public sealed class WorkspaceChatSecrets(ISecretVault vault, AgentConversationSc
     private ChatHiddenReference? _capacityReference;
     private readonly HashSet<string> _disclosedValues = new(StringComparer.Ordinal);
     private int _disclosedBytes;
+    private long _protectionRevision;
+
+    /// <summary>
+    /// Identifies the currently protected literals and placeholder mappings for
+    /// this workspace. A caller projecting several fields must recheck it after
+    /// projection, since disclosure and reclamation may run concurrently.
+    /// </summary>
+    public long ProtectionRevision
+    {
+        get
+        {
+            lock (_gate)
+            {
+                ObjectDisposedException.ThrowIf(_disposed, this);
+                return _protectionRevision;
+            }
+        }
+    }
 
     public ProtectedChatText Protect(string text)
     {
@@ -149,6 +167,10 @@ public sealed class WorkspaceChatSecrets(ISecretVault vault, AgentConversationSc
             {
                 return false;
             }
+            if (additions.Length > 0)
+            {
+                _protectionRevision++;
+            }
             _disclosedValues.UnionWith(additions);
             _disclosedBytes += bytes;
             return true;
@@ -182,6 +204,8 @@ public sealed class WorkspaceChatSecrets(ISecretVault vault, AgentConversationSc
                         ? SecretMaterial.CopyFrom(bytes) : null;
                     _pendingBytes += material?.Length ?? 0;
                     entry = new(new ChatHiddenReference(Guid.NewGuid().ToString("N")), material);
+                    // Adding a new digest does not change existing projections.
+                    // Removing one can change a placeholder when it is next used.
                     _entries.Add(digest, entry);
                 }
                 return new(entry.Reference.Placeholder, [entry.Reference]);
@@ -205,11 +229,13 @@ public sealed class WorkspaceChatSecrets(ISecretVault vault, AgentConversationSc
                 _pendingBytes -= material?.Length ?? 0;
                 material?.Dispose();
                 _entries.Remove(digest);
+                _protectionRevision++;
             }
             _unavailableReferences.RemoveWhere(id => !liveReferences.Contains(id));
             if (_capacityReference is { } capacity && !liveReferences.Contains(capacity.Id))
             {
                 _capacityReference = null;
+                _protectionRevision++;
             }
         }
     }
@@ -345,6 +371,7 @@ public sealed class WorkspaceChatSecrets(ISecretVault vault, AgentConversationSc
                 {
                     if (_entries.Remove(item.Key, out var removed))
                     {
+                        _protectionRevision++;
                         _pendingBytes -= removed.Material?.Length ?? 0;
                         removed.Material?.Dispose();
                         removed.Material = null;
@@ -365,6 +392,7 @@ public sealed class WorkspaceChatSecrets(ISecretVault vault, AgentConversationSc
                         if (digest is not null)
                         {
                             _entries.Remove(digest);
+                            _protectionRevision++;
                         }
                     }
                 }

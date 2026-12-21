@@ -45,6 +45,7 @@ export NUGET_PACKAGES="${repository_dir}/.nuget/packages"
 
 cd "${repository_dir}"
 
+python3 -B -m unittest discover -s scripts/maintenance -p 'test_*.py'
 python3 "${script_dir}/check-product-name.py"
 python3 "${script_dir}/check-ui-copy.py"
 python3 "${script_dir}/test-check-ui-copy.py"
@@ -63,6 +64,13 @@ python3 "${script_dir}/test-avalonia-source-archive.py"
 "${script_dir}/check-network-native.sh" "${mode}"
 if [[ "${mode}" == --full && "$(uname -s)" == Darwin ]]; then
     "${script_dir}/prepare-avalonia-native-macos.sh"
+    if [[ "$(uname -m)" == arm64 ]]; then
+        # The browser probe is outside Asura.slnx. Only the Native AOT
+        # configuration includes the compiler in its osx-arm64 lock.
+        "${dotnet}" build scripts/acceptance/browser-agent -c Release -r osx-arm64 \
+            -p:AsuraBrowserAcceptanceNativeAot=true -p:RestoreLockedMode=true \
+            --artifacts-path "${repository_dir}/.test-results/browser-agent-aot"
+    fi
 fi
 "${dotnet}" tool restore
 "${dotnet}" restore Asura.slnx --locked-mode
@@ -79,43 +87,11 @@ fi
     --nologo
 "${script_dir}/test-section.sh" validate
 
-run_test_project() {
-    local project="$1"
-    local project_name
-    local results_directory
-    local results_root
-    local run
-    local -a test_command
-
-    project_name="$(basename "${project}" .csproj)"
-    results_root="${ASURA_TEST_RESULTS_ROOT:-${repository_dir}/.test-results}"
-    results_directory="${results_root}/${project_name}"
-
-    while IFS='|' read -r run filter; do
-        test_command=("${dotnet}" test "${project}" \
-            --configuration Release \
-            --no-build \
-            --no-restore \
-            --results-directory "${results_directory}" \
-            --logger "trx;LogFileName=${project_name}${run}.trx")
-        if [[ -n "${filter}" ]]; then
-            test_command+=(--filter "${filter}")
-        fi
-
-        if [[ "${ASURA_COLLECT_COVERAGE:-0}" == "1" ]] &&
-           grep -q '<PackageReference Include="coverlet.collector"' "${project}"; then
-            test_command+=(--collect "XPlat Code Coverage")
-        fi
-
-        "${test_command[@]}"
-    done < <("${script_dir}/test-processes.sh" "${project}")
-}
-
 if [[ "${mode}" == "--quick" ]]; then
-    run_test_project \
-        "${repository_dir}/tests/Asura.Architecture.Tests/Asura.Architecture.Tests.csproj"
+    projects=("${repository_dir}/tests/Asura.Architecture.Tests/Asura.Architecture.Tests.csproj")
 else
-    while IFS= read -r project; do
-        run_test_project "${project}"
-    done < <(find "${repository_dir}/tests" -mindepth 2 -maxdepth 2 -name '*.csproj' -print | sort)
+    projects=("${repository_dir}"/tests/*/*.csproj)
 fi
+python3 "${script_dir}/run_test_projects.py" \
+    --dotnet "${dotnet}" --results "${ASURA_TEST_RESULTS_ROOT:-${repository_dir}/.test-results}" \
+    --no-build --no-restore "${projects[@]}"

@@ -43,7 +43,13 @@ public sealed partial class CodeEditBox
         // so moving a selection inside the editor still works.
         DragDrop.DragEnterEvent.AddClassHandler<TextArea>((area, e) => OwnerOf(area)?.OnFileDragOver(area, e));
         DragDrop.DragOverEvent.AddClassHandler<TextArea>((area, e) => OwnerOf(area)?.OnFileDragOver(area, e));
-        DragDrop.DropEvent.AddClassHandler<TextArea>((area, e) => OwnerOf(area)?.OnFileDrop(area, e));
+        DragDrop.DropEvent.AddClassHandler<TextArea>((area, e) =>
+        {
+            if (OwnerOf(area) is { } owner)
+            {
+                RoutedEventTask.Run(owner.OnFileDropAsync(e));
+            }
+        });
     }
 
     private static CodeEditBox? OwnerOf(TextArea area) =>
@@ -57,7 +63,7 @@ public sealed partial class CodeEditBox
         AddHandler(DragDrop.DragEnterEvent, OnFileDragOver);
         AddHandler(DragDrop.DragOverEvent, OnFileDragOver);
         AddHandler(DragDrop.DragLeaveEvent, OnFileDragLeave, RoutingStrategies.Bubble, handledEventsToo: true);
-        AddHandler(DragDrop.DropEvent, OnFileDrop);
+        AddHandler(DragDrop.DropEvent, (_, e) => RoutedEventTask.Run(OnFileDropAsync(e)));
     }
 
     private void SyncAllowDrop() => DragDrop.SetAllowDrop(this, AcceptsFileDrop);
@@ -104,9 +110,8 @@ public sealed partial class CodeEditBox
         EndFileDragFeedback(restoreCaret: true);
     }
 
-    private async void OnFileDrop(object? sender, DragEventArgs e)
+    private async Task OnFileDropAsync(DragEventArgs e)
     {
-        _ = sender;
         if (!CarriesFiles(e))
         {
             EndFileDragFeedback(restoreCaret: true);

@@ -101,7 +101,11 @@ find "$package_directory" -maxdepth 1 -type f -print0 \
   | sort -z \
   | xargs -0 sha256sum >"$output_directory/package-files.sha256"
 
-Xvfb :99 -screen 0 1440x900x24 -nolisten tcp >"$xvfb_log" 2>&1 &
+# Both display probes disconnect before Openbox starts. Keep this private
+# server running without a last-client reset between those connections.
+display_file="$runtime_evidence/xvfb-display.txt"
+Xvfb -displayfd 3 -screen 0 1440x900x24 -nolisten tcp -noreset \
+  3>"$display_file" >"$xvfb_log" 2>&1 &
 xvfb_pid=$!
 openbox_pid=''
 cleanup() {
@@ -114,28 +118,41 @@ cleanup() {
 }
 trap cleanup EXIT
 
-export DISPLAY=:99
-export XDG_SESSION_TYPE=x11
+# Xvfb reports its own display once it is listening. Never probe a display
+# that might belong to another session.
+display_number=''
 for _ in {1..100}; do
-  if xdpyinfo >/dev/null 2>&1; then
+  if [[ -s "$display_file" ]] && IFS= read -r number <"$display_file"; then
+    display_number=$number
     break
   fi
+  kill -0 "$xvfb_pid" 2>/dev/null || break
   sleep 0.1
 done
+if [[ ! "$display_number" =~ ^[0-9]+$ ]] || ! kill -0 "$xvfb_pid" 2>/dev/null; then
+  echo 'Xvfb did not allocate a display for the smoke test.' >&2
+  cat "$xvfb_log" >&2
+  exit 70
+fi
+export DISPLAY=":$display_number"
+export XDG_SESSION_TYPE=x11
 xdpyinfo >"$output_directory/xdpyinfo.txt"
 xmodmap -pm >"$output_directory/xmodmap-modifiers.txt"
 openbox --sm-disable >"$openbox_log" 2>&1 &
 openbox_pid=$!
 for _ in {1..100}; do
+  kill -0 "$openbox_pid" 2>/dev/null || break
   if xprop -root _NET_SUPPORTING_WM_CHECK 2>/dev/null | grep -q 'window id'; then
     break
   fi
   sleep 0.1
 done
-if ! kill -0 "$openbox_pid" 2>/dev/null \
+if ! kill -0 "$xvfb_pid" 2>/dev/null \
+  || ! kill -0 "$openbox_pid" 2>/dev/null \
   || ! xprop -root _NET_SUPPORTING_WM_CHECK >"$output_directory/window-manager.txt" 2>&1 \
   || ! grep -q 'window id' "$output_directory/window-manager.txt"; then
   echo 'Openbox did not publish the X11 window-manager boundary.' >&2
+  cat "$openbox_log" "$xvfb_log" >&2
   exit 70
 fi
 

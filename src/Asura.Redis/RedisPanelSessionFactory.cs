@@ -129,6 +129,7 @@ internal sealed class RedisPanelSession : IRedisPanelSession
         {
             throw new RedisConnectionException(
                 ConnectionFailureType.UnableToResolvePhysicalConnection,
+                CommandFlags.None,
                 "Redis did not establish a connection to a usable primary. "
                 + "Verify that the server is running and that the host, port, TLS, and credentials are correct.");
         }
@@ -207,6 +208,7 @@ internal sealed class RedisPanelSession : IRedisPanelSession
         {
             throw new RedisConnectionException(
                 ConnectionFailureType.UnableToResolvePhysicalConnection,
+                CommandFlags.None,
                 "The Redis primary connection was lost. Reconnect and try again.");
         }
 
@@ -230,11 +232,11 @@ internal sealed class RedisPanelSession : IRedisPanelSession
             .WaitAsync(cancellationToken)
             .ConfigureAwait(false);
         var parts = (RedisResult[]?)result
-            ?? throw new RedisServerException("Redis returned an invalid SCAN response.");
+            ?? throw new RedisServerException(RedisErrorKind.Unknown, CommandFlags.None, "Redis returned an invalid SCAN response.");
         if (parts.Length != 2
             || !long.TryParse(parts[0].ToString(), NumberStyles.None, CultureInfo.InvariantCulture, out var next))
         {
-            throw new RedisServerException("Redis returned an invalid SCAN cursor.");
+            throw new RedisServerException(RedisErrorKind.Unknown, CommandFlags.None, "Redis returned an invalid SCAN cursor.");
         }
 
         var rawKeys = (RedisResult[]?)parts[1] ?? [];
@@ -709,7 +711,7 @@ internal sealed class RedisPanelSession : IRedisPanelSession
                 [maximumBytes])
             .ConfigureAwait(false);
         var parts = (RedisResult[]?)result
-            ?? throw new RedisServerException("Redis returned an invalid bounded JSON response.");
+            ?? throw new RedisServerException(RedisErrorKind.Unknown, CommandFlags.None, "Redis returned an invalid bounded JSON response.");
         if (parts.Length != 3
             || !long.TryParse(
                 parts[1].ToString(),
@@ -722,7 +724,7 @@ internal sealed class RedisPanelSession : IRedisPanelSession
                 CultureInfo.InvariantCulture,
                 out var serverTruncated))
         {
-            throw new RedisServerException("Redis returned an invalid bounded JSON response.");
+            throw new RedisServerException(RedisErrorKind.Unknown, CommandFlags.None, "Redis returned an invalid bounded JSON response.");
         }
 
         var json = Encoding.UTF8.GetString((byte[]?)parts[0] ?? []);

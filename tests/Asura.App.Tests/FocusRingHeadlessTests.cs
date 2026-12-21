@@ -362,7 +362,7 @@ public sealed class FocusRingHeadlessTests
     private static string Describe(IBrush? brush) => brush switch
     {
         null => "-",
-        ISolidColorBrush solid => solid.Color.ToString(),
+        ISolidColorBrush solid => solid.Color.ToString(null, CultureInfo.InvariantCulture),
         _ => brush.GetType().Name,
     };
 

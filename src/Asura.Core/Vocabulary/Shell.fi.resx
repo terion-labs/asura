@@ -2944,6 +2944,18 @@ Suorittaa automaattisesti:
   <data name="StartupChooseRecoveryTitle" xml:space="preserve">
     <value>Valitse palautettava työtila</value>
   </data>
+  <data name="StartupLinuxProfileDetail" xml:space="preserve">
+    <value>Asura-sovelluksen vanhemmat Linux-versiot ja kehitysversiot käyttivät samaa profiilia. Valitse jatkossa käytettävä profiili. Kunkin profiilin tiedot säilyvät paikoillaan.</value>
+  </data>
+  <data name="StartupLinuxProfileLegacy" xml:space="preserve">
+    <value>Käytä vanhempaa profiilia (asura-development)</value>
+  </data>
+  <data name="StartupLinuxProfileStandard" xml:space="preserve">
+    <value>Käytä vakioprofiilia (asura)</value>
+  </data>
+  <data name="StartupLinuxProfileTitle" xml:space="preserve">
+    <value>Valitse profiili</value>
+  </data>
   <data name="StartupLocalDataUnavailable" xml:space="preserve">
     <value>{code, select, StorageUnavailable {Paikalliset sovellustiedot eivät ole käytettävissä. Tiedot ovat käytössä tai lukittuina. Jos toinen Asura-kopio on käynnissä, sulje se ja yritä uudelleen.} StorageFailure {Paikalliset sovellustiedot eivät ole käytettävissä. Asura ei voinut lukea eikä kirjoittaa tietoja.} other {Paikalliset sovellustiedot eivät ole käytettävissä.}}</value>
   </data>

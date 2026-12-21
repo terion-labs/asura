@@ -168,7 +168,8 @@ internal sealed partial class GhosttyVtTerminalSession
             renderRows,
             cursor,
             new TerminalRenderDelta(damageKind, dirtyRows),
-            kittyGraphics);
+            kittyGraphics,
+            ReadViewportStateUnsafe());
         return _cachedRenderFrame;
     }
 
@@ -719,6 +720,34 @@ internal sealed partial class GhosttyVtTerminalSession
             GhosttyVtNative.KittyGraphicsImageGet(image, data, output),
             $"read Kitty image {data}");
 
+    private unsafe TerminalViewportState ReadViewportStateUnsafe()
+    {
+        GhosttyVtTerminalScreen activeScreen = GhosttyVtTerminalScreen.Primary;
+        byte mouseTracking = 0;
+        var scrollbar = new GhosttyVtTerminalScrollbar();
+        var title = new GhosttyVtString();
+        EnsureSuccess(GhosttyVtNative.TerminalGet(
+            _terminal, GhosttyVtTerminalData.ActiveScreen, &activeScreen), "read active screen");
+        EnsureSuccess(GhosttyVtNative.TerminalGet(
+            _terminal, GhosttyVtTerminalData.MouseTracking, &mouseTracking), "read mouse tracking");
+        EnsureSuccess(GhosttyVtNative.TerminalGet(
+            _terminal, GhosttyVtTerminalData.Scrollbar, &scrollbar), "read terminal scrollbar");
+        EnsureSuccess(GhosttyVtNative.TerminalGet(
+            _terminal, GhosttyVtTerminalData.Title, &title), "read terminal title");
+        var above = checked((int)Math.Min(scrollbar.Offset, int.MaxValue));
+        var remainingBelow = scrollbar.Total > scrollbar.Offset + scrollbar.Length
+            ? scrollbar.Total - scrollbar.Offset - scrollbar.Length
+            : 0;
+        var below = checked((int)Math.Min(remainingBelow, int.MaxValue));
+        return new TerminalViewportState(
+            activeScreen == GhosttyVtTerminalScreen.Alternate,
+            mouseTracking != 0,
+            ModeEnabledUnsafe(2004),
+            NullIfEmpty(title.CopyUtf8()),
+            above,
+            below);
+    }
+
     private unsafe TerminalScreenSnapshot BuildScreenSnapshotUnsafe(TerminalRenderFrame frame)
     {
         var capturedRowCount = Math.Min(
@@ -783,29 +812,13 @@ internal sealed partial class GhosttyVtTerminalSession
             }
         }
 
-        GhosttyVtTerminalScreen activeScreen = GhosttyVtTerminalScreen.Primary;
-        byte mouseTracking = 0;
-        var scrollbar = new GhosttyVtTerminalScrollbar();
-        var title = new GhosttyVtString();
+        var viewport = frame.ViewportState!;
         var workingDirectory = new GhosttyVtString();
-        EnsureSuccess(GhosttyVtNative.TerminalGet(
-            _terminal, GhosttyVtTerminalData.ActiveScreen, &activeScreen), "read active screen");
-        EnsureSuccess(GhosttyVtNative.TerminalGet(
-            _terminal, GhosttyVtTerminalData.MouseTracking, &mouseTracking), "read mouse tracking");
-        EnsureSuccess(GhosttyVtNative.TerminalGet(
-            _terminal, GhosttyVtTerminalData.Scrollbar, &scrollbar), "read terminal scrollbar");
-        EnsureSuccess(GhosttyVtNative.TerminalGet(
-            _terminal, GhosttyVtTerminalData.Title, &title), "read terminal title");
         EnsureSuccess(GhosttyVtNative.TerminalGet(
             _terminal, GhosttyVtTerminalData.WorkingDirectory, &workingDirectory), "read terminal working directory");
 
         var cursorRow = Math.Clamp(frame.Cursor.ViewportRow ?? 0, 0, Math.Max(0, frame.Rows - 1));
         var cursorColumn = Math.Clamp(frame.Cursor.ViewportColumn ?? 0, 0, Math.Max(0, frame.Columns - 1));
-        var above = checked((int)Math.Min(scrollbar.Offset, int.MaxValue));
-        var remainingBelow = scrollbar.Total > scrollbar.Offset + scrollbar.Length
-            ? scrollbar.Total - scrollbar.Offset - scrollbar.Length
-            : 0;
-        var below = checked((int)Math.Min(remainingBelow, int.MaxValue));
         var capturedAtUtc = DateTimeOffset.UtcNow;
         if (_interactiveState is { } interactiveState
             && interactiveState.ExpiresAtUtc <= capturedAtUtc)
@@ -819,19 +832,21 @@ internal sealed partial class GhosttyVtTerminalSession
             cursorColumn,
             frame.Rows,
             frame.Columns,
-            activeScreen == GhosttyVtTerminalScreen.Alternate,
+            viewport.IsAlternateScreen,
             NullIfEmpty(workingDirectory.CopyUtf8()) ?? _launch.WorkingDirectory,
             capturedAtUtc,
             truncated,
             rows,
-            ModeEnabledUnsafe(2004),
-            mouseTracking != 0,
+            viewport.IsBracketedPasteEnabled,
+            viewport.IsMouseTrackingEnabled,
             _contentRevision,
-            NullIfEmpty(title.CopyUtf8()),
+            viewport.WindowTitle,
             frame.Cursor.IsVisible && frame.Cursor.IsInViewport,
-            above,
-            below,
-            BuildVisibleCommandBoundaries(frame, activeScreen),
+            viewport.ScrollbackLinesAbove,
+            viewport.ScrollbackLinesBelow,
+            BuildVisibleCommandBoundaries(frame, viewport.IsAlternateScreen
+                ? GhosttyVtTerminalScreen.Alternate
+                : GhosttyVtTerminalScreen.Primary),
             [.. _semanticMarkers.Select(marker => marker.Event)],
             _interactiveState);
     }

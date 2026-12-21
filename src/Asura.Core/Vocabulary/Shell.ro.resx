@@ -2944,6 +2944,18 @@ Rulează automat:
   <data name="StartupChooseRecoveryTitle" xml:space="preserve">
     <value>Alege un spațiu de lucru de recuperat</value>
   </data>
+  <data name="StartupLinuxProfileDetail" xml:space="preserve">
+    <value>Versiunile mai vechi de Asura pentru Linux și versiunile de dezvoltare foloseau același profil. Alege profilul pe care vrei să îl folosești de acum înainte. Datele rămân în fiecare profil.</value>
+  </data>
+  <data name="StartupLinuxProfileLegacy" xml:space="preserve">
+    <value>Folosește profilul mai vechi (asura-development)</value>
+  </data>
+  <data name="StartupLinuxProfileStandard" xml:space="preserve">
+    <value>Folosește profilul standard (asura)</value>
+  </data>
+  <data name="StartupLinuxProfileTitle" xml:space="preserve">
+    <value>Alege un profil</value>
+  </data>
   <data name="StartupLocalDataUnavailable" xml:space="preserve">
     <value>{code, select, StorageUnavailable {Datele locale ale aplicației sunt indisponibile. Datele sunt în uz sau blocate. Dacă rulează o altă copie Asura, închideți-o și încercați din nou.} StorageFailure {Datele locale ale aplicației sunt indisponibile. Asura nu a putut citi sau scrie datele.} other {Datele locale ale aplicației sunt indisponibile.}}</value>
   </data>

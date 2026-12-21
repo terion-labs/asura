@@ -470,6 +470,93 @@ public sealed class SystemMonitorRuntimePanelViewModelTests
     }
 
     [Fact]
+    public async Task ProcessSearchIsSentToTheHostAndReportsTruncatedMatches()
+    {
+        var (client, host) = CreateHost();
+        host.ProcessResults.Enqueue(ProcessSuccess(ProcessRange(0)));
+        host.ProcessResults.Enqueue(ProcessSuccess(ProcessRange(1) with { MatchingProcessCount = 300, IsTruncated = true }));
+        using var panel = CreateProcessPanel(client);
+        await panel.Start();
+        panel.Filter = "process";
+
+        await panel.RefreshAsync();
+
+        Assert.Equal("process", host.ProcessRequests[^1].Query.SearchText);
+        Assert.Equal("250 of 300 processes", panel.ShowingText);
+    }
+
+    [Fact]
+    public async Task IncompleteProcessCaptureWarnsEvenWhenNoRowsMatch()
+    {
+        var (client, host) = CreateHost();
+        var limited = ProcessRange(0) with { IsTruncated = true, SourceWasTruncated = true, MatchingProcessCount = 300 };
+        host.ProcessResults.Enqueue(ProcessSuccess(limited));
+        host.ProcessResults.Enqueue(ProcessSuccess(limited with { Processes = [], MatchingProcessCount = 0 }));
+        using var panel = CreateProcessPanel(client);
+        await panel.Start();
+        Assert.Equal("Results limited", panel.ShowingText);
+
+        panel.Filter = "beyond-capture";
+        await panel.RefreshAsync();
+
+        Assert.True(panel.ShowNoProcesses);
+        Assert.Equal("Results limited", panel.ShowingText);
+        Assert.Equal("Results limited", panel.NoProcessesHeading);
+    }
+
+    [Fact]
+    public async Task SupersededProcessSearchCannotReplaceTheNewRows()
+    {
+        var (client, host) = CreateHost();
+        var initial = ProcessRange(0);
+        host.ProcessResults.Enqueue(ProcessSuccess(initial));
+        using var panel = CreateProcessPanel(client);
+        await panel.Start();
+        var response = new TaskCompletionSource<HostResult<MonitorPanelResult<ProcessMonitorSnapshot>>>(
+            TaskCreationOptions.RunContinuationsAsynchronously);
+        host.NextProcessRead = response.Task;
+        var pending = panel.RefreshAsync();
+        var staleToken = host.LastProcessReadToken;
+
+        panel.Filter = "process-23";
+        Assert.True(staleToken.IsCancellationRequested);
+        response.SetResult(ProcessSuccess(ProcessSample()));
+        await pending;
+
+        Assert.Same(initial, panel.Snapshot);
+        Assert.NotEmpty(panel.Processes);
+        Assert.All(panel.Processes, row => Assert.StartsWith("process-23", row.Name, StringComparison.Ordinal));
+    }
+
+    [Fact]
+    public async Task EstimatedStartJitterKeepsSelectionUntilPidReuse()
+    {
+        var (client, host) = CreateHost();
+        var initial = ProcessRange(0);
+        var process = initial.Processes[0];
+        host.ProcessResults.Enqueue(ProcessSuccess(initial));
+        foreach (var offset in new[] { 0.7, 15 })
+        {
+            host.ProcessResults.Enqueue(ProcessSuccess(initial with
+            {
+                Processes = [process with { StartedAtUtc = process.StartedAtUtc!.Value.AddSeconds(offset) }],
+            }));
+        }
+
+        using var panel = CreateProcessPanel(client);
+        await panel.Start();
+        panel.SelectedProcess = panel.Processes[0];
+        panel.SetSelectedProcesses([panel.Processes[0]]);
+        await panel.RefreshAsync();
+        Assert.Same(panel.Processes[0], Assert.Single(panel.SelectedProcesses));
+        Assert.Same(panel.Processes[0], panel.SelectedProcess);
+
+        await panel.RefreshAsync();
+        Assert.Empty(panel.SelectedProcesses);
+        Assert.Null(panel.SelectedProcess);
+    }
+
+    [Fact]
     public async Task ProcessRefreshRetainsRowsWithoutCollectionChurn()
     {
         var (client, host) = CreateHost();
@@ -838,6 +925,10 @@ public sealed class SystemMonitorRuntimePanelViewModelTests
             ProcessResults
         { get; } = [];
 
+        public Task<HostResult<MonitorPanelResult<ProcessMonitorSnapshot>>>? NextProcessRead { get; set; }
+
+        public CancellationToken LastProcessReadToken { get; private set; }
+
         public List<EnsureStatisticsSessionRequest> StatisticsRequests { get; } = [];
 
         public List<EnsureProcessMonitorSessionRequest> ProcessEnsureRequests { get; } = [];
@@ -960,6 +1051,13 @@ public sealed class SystemMonitorRuntimePanelViewModelTests
             Assert.Equal(Assert.Single(ProcessEnsureRequests).SessionId, request.SessionId);
             ProcessRequests.Add(request);
             ProcessContexts.Add(context);
+            LastProcessReadToken = cancellationToken;
+            if (NextProcessRead is { } read)
+            {
+                NextProcessRead = null;
+                return new ValueTask<HostResult<MonitorPanelResult<ProcessMonitorSnapshot>>>(read);
+            }
+
             return ValueTask.FromResult(ProcessResults.Count > 0
                 ? ProcessResults.Dequeue()
                 : throw new InvalidOperationException(

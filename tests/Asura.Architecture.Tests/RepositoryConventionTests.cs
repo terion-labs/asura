@@ -56,11 +56,13 @@ public sealed partial class RepositoryConventionTests
         var workflowDirectory = Path.Combine(RepositoryRoot, ".github", "workflows");
         var expectedRunners = new Dictionary<string, string[]>(StringComparer.Ordinal)
         {
-            ["database-viewer-integration.yml"] = ["runs-on: macos-15"],
+            ["database-viewer-integration.yml"] = ["runs-on: ubuntu-24.04"],
             // The Linux lane picks its runner per architecture from a matrix;
             // the matrix entries are held to the same reviewed list below.
             ["linux-lane.yml"] = ["runs-on: ubuntu-24.04", "runs-on: ${{ matrix.runner }}"],
             ["macos-product-identity.yml"] = ["runs-on: macos-26"],
+            ["macos-validation.yml"] = ["runs-on: macos-26"],
+            ["weekly-maintenance.yml"] = ["runs-on: macos-26", "runs-on: ubuntu-24.04"],
             ["repository-gate.yml"] = ["runs-on: macos-15", "runs-on: macos-26", "runs-on: ${{ matrix.runner }}"],
             ["website.yml"] = ["runs-on: ubuntu-latest"],
         };
@@ -457,6 +459,26 @@ public sealed partial class RepositoryConventionTests
         }
     }
 
+    [Theory]
+    [InlineData("Asura.Desktop")]
+    [InlineData("Asura.Backend")]
+    public void SqlClient_ships_the_reviewed_MIT_broker_runtime(string project)
+    {
+        // The broker's minimum NativeInterop version (0.20.6) prohibits redistribution.
+        const string package = "Microsoft.Identity.Client.NativeInterop";
+        var directory = Path.Combine(RepositoryRoot, "src", project);
+        foreach (var path in Directory.EnumerateFiles(directory, "packages*.lock.json"))
+        {
+            using var graph = JsonDocument.Parse(File.ReadAllBytes(path));
+            var versions = graph.RootElement.GetProperty("dependencies").EnumerateObject()
+                .Where(target => target.Value.TryGetProperty(package, out _))
+                .Select(target => target.Value.GetProperty(package).GetProperty("resolved").GetString())
+                .ToArray();
+            Assert.NotEmpty(versions);
+            Assert.All(versions, version => Assert.Equal("0.20.8", version));
+        }
+    }
+
     [Fact]
     public void Managed_third_party_notice_table_matches_the_macos_catalog()
     {
@@ -502,15 +524,17 @@ public sealed partial class RepositoryConventionTests
             expectedRows,
             noticeLines[(tableStart + 2)..tableEnd],
             StringComparer.Ordinal);
-        Assert.Equal(119, expectedRows.Length);
-        Assert.Equal(117, catalog.RootElement.GetProperty("dependencies").EnumerateArray()
+        Assert.Equal(134, expectedRows.Length);
+        Assert.Equal(132, catalog.RootElement.GetProperty("dependencies").EnumerateArray()
             .Count(component => string.Equals(component.GetProperty("kind").GetString(), "nuget", StringComparison.Ordinal)));
-        Assert.Contains("| `Fractions` | `7.3.0` | NOASSERTION (nuspec file: `license.txt`) |", expectedRows, StringComparer.Ordinal);
-        Assert.Contains("| `KubernetesClient.Aot` | `19.0.2` | Apache-2.0 |", expectedRows, StringComparer.Ordinal);
-        Assert.Contains("| `YamlDotNet` | `16.3.0` | MIT |", expectedRows, StringComparer.Ordinal);
+        Assert.Contains("| `Microsoft.Extensions.DependencyInjection` | `11.0.1` | MIT |", expectedRows, StringComparer.Ordinal);
+        Assert.Contains("| `AWSSDK.Extensions.Numerics` | `4.1.100` | Apache-2.0 |", expectedRows, StringComparer.Ordinal);
+        Assert.Contains("| `Fractions` | `8.3.2` | MIT |", expectedRows, StringComparer.Ordinal);
+        Assert.Contains("| `KubernetesClient.Aot` | `21.0.41` | Apache-2.0 |", expectedRows, StringComparer.Ordinal);
+        Assert.Contains("| `YamlDotNet` | `18.1.1` | MIT |", expectedRows, StringComparer.Ordinal);
         Assert.Equal(0, catalog.RootElement.GetProperty("dependencies").EnumerateArray()
             .Count(component => component.TryGetProperty("vendorSource", out _)));
-        Assert.Contains(expectedRows, row => row.Contains("DuckDB.NET.Bindings.Full` | `1.5.5` | MIT", StringComparison.Ordinal));
+        Assert.Contains(expectedRows, row => row.Contains("DuckDB.NET.Bindings.Full` | `2.0.1` | MIT", StringComparison.Ordinal));
         Assert.DoesNotContain(expectedRows, row => row.Contains("DuckDB.NET.Bindings.Full` | `1.2.1`", StringComparison.Ordinal));
     }
 

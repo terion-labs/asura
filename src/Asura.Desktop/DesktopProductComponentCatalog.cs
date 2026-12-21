@@ -7,7 +7,7 @@ internal sealed class DesktopProductComponentCatalog : IProductComponentCatalog
 {
     public IReadOnlyList<ProductComponentViewModel> Components { get; } =
     [
-        new("Avalonia Desktop", "12.0.5", ShellText.AboutComponentDesktopUi, "MIT"),
+        new("Avalonia Desktop", "12.2.2", ShellText.AboutComponentDesktopUi, "MIT"),
         new(
             "Chromium Embedded Framework",
             "150.0.9",
@@ -26,10 +26,10 @@ internal sealed class DesktopProductComponentCatalog : IProductComponentCatalog
         new(".NET", "10", ShellText.AboutComponentRuntime, "MIT + bundled notices"),
         new(
             "SQLite3 Multiple Ciphers",
-            "2.4.0",
+            "2.8.0",
             ShellText.AboutComponentStorage,
             "MIT"),
-        new("SSH.NET", "2026.0.0", ShellText.AboutComponentSsh, "MIT"),
-        new("Fluent Icons", "2.1.333", ShellText.AboutComponentIcons, "MIT"),
+        new("SSH.NET", "2026.0.1", ShellText.AboutComponentSsh, "MIT"),
+        new("Fluent Icons", "2.1.345", ShellText.AboutComponentIcons, "MIT"),
     ];
 }

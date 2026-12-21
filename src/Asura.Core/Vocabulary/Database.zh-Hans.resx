@@ -216,6 +216,9 @@
   <data name="CopyValueFailed" xml:space="preserve">
     <value>Asura 无法复制所选值。{reason}</value>
   </data>
+  <data name="CountQueryRows" xml:space="preserve">
+    <value>重新运行查询以统计所有匹配的行</value>
+  </data>
   <data name="CsvColumnNameTooLong" xml:space="preserve">
     <value>CSV 文件第一行中的某个列名超过了 {limit} 个字符。请缩短后再重新导入。</value>
   </data>
@@ -1061,6 +1064,9 @@
   </data>
   <data name="RowsPerPageTooltip" xml:space="preserve">
     <value>每页行数，范围为 1 到 5000</value>
+  </data>
+  <data name="RowsShown" xml:space="preserve">
+    <value>已显示行数 · {count, number}</value>
   </data>
   <data name="RunSqlName" xml:space="preserve">
     <value>运行 SQL 语句</value>

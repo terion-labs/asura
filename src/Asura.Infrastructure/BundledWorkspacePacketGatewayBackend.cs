@@ -1158,9 +1158,9 @@ internal sealed class WorkspaceGatewayProcessRunner : IWorkspaceGatewayProcessRu
                     ignoredCharacters += line.Length;
                 }
             }
-            catch (OperationCanceledException) when (!cancellationToken.IsCancellationRequested)
+            catch (OperationCanceledException exception) when (!cancellationToken.IsCancellationRequested)
             {
-                throw new IOException("The workspace gateway helper did not become ready in time.");
+                throw new IOException("The workspace gateway helper did not become ready in time.", exception);
             }
 
             if (readiness is null || process.HasExited)
@@ -1227,10 +1227,10 @@ internal sealed class WorkspaceGatewayProcessRunner : IWorkspaceGatewayProcessRu
                     ? diagnostic
                     : diagnostic[..MaximumDiagnosticCharacters]);
         }
-        catch (OperationCanceledException) when (!cancellationToken.IsCancellationRequested)
+        catch (OperationCanceledException exception) when (!cancellationToken.IsCancellationRequested)
         {
             TryKill(process);
-            throw new IOException("The workspace gateway command did not finish in time.");
+            throw new IOException("The workspace gateway command did not finish in time.", exception);
         }
         catch
         {

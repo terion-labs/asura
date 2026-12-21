@@ -42,7 +42,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-dotnet@a98b56852c35b8e3190ac28c8c2271da59106c68 # v6.0.0
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
         with:
           global-json-file: global.json
       - name: Expose the SDK at the repository-local path
@@ -54,7 +54,7 @@ jobs:
         with:
           rid: ${{ matrix.rid }}
       - name: Upload native payloads
-        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: native-${{ matrix.rid }}
           path: |
@@ -64,9 +64,8 @@ jobs:
           retention-days: 1
           include-hidden-files: true
 
-  # A job and an artifact of its own, so the test jobs below keep the native
-  # directory they have always had: the desktop automation tests run where
-  # the library is staged, and they have not been run on Linux.
+  # Run the non-interactive loader checks against the staged release on
+  # both architectures. No graphical session or accessibility grants needed.
   desktop-automation-native-assets:
     name: Desktop automation library (${{ matrix.rid }})
     strategy:
@@ -125,8 +124,20 @@ jobs:
       - name: Verify the staged release payload
         shell: bash
         run: ./scripts/build-agent-desktop.sh --verify-staged --rid "${{ matrix.rid }}"
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+        with:
+          global-json-file: global.json
+      - name: Require the release ABI and export checks
+        shell: bash
+        run: |
+          mkdir -p .dotnet
+          ln -s "$(command -v dotnet)" .dotnet/dotnet
+          project=tests/Asura.DesktopAutomation.Tests/Asura.DesktopAutomation.Tests.csproj
+          ./.dotnet/dotnet restore "$project" --locked-mode
+          python3 scripts/run_test_projects.py --dotnet ./.dotnet/dotnet \
+            --results .test-results --no-restore --desktop-abi "$project"
       - name: Upload the desktop automation library
-        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: desktop-automation-native-${{ matrix.rid }}
           path: native/artifacts/${{ matrix.rid }}/agent-desktop
@@ -146,7 +157,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-dotnet@a98b56852c35b8e3190ac28c8c2271da59106c68 # v6.0.0
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
         with:
           global-json-file: global.json
       - name: Expose the SDK at the repository-local path
@@ -161,7 +172,7 @@ jobs:
             libx11-6 libxext6 libxrender1 libxi6 libxcursor1 libxrandr2 libgl1 \
             libsecret-1-0 libdbus-1-3 git
       - name: Download native payloads
-        uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: native-linux-x64
           path: native/artifacts
@@ -173,7 +184,7 @@ jobs:
         run: ./scripts/test-section.sh "${{ matrix.section }}" --no-restore
       - name: Upload test results
         if: always()
-        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: test-results-linux-${{ matrix.section }}
           path: ".test-results/**/*.trx"
@@ -181,7 +192,7 @@ jobs:
           include-hidden-files: true
 
   fast-gate:
-    name: Repository gate (Linux)
+    name: Format, architecture and networking (Linux)
     needs: native-assets
     runs-on: ubuntu-24.04
     timeout-minutes: 45
@@ -189,13 +200,13 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-dotnet@a98b56852c35b8e3190ac28c8c2271da59106c68 # v6.0.0
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
         with:
           global-json-file: global.json
       - name: Set up the pinned networking Go toolchain
-        uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16 # v6
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
-          go-version: '1.26.3'
+          go-version: '1.26.12'
           cache: false
       - name: Expose the SDK at the repository-local path
         run: |
@@ -209,7 +220,7 @@ jobs:
             libx11-6 libxext6 libxrender1 libxi6 libxcursor1 libxrandr2 libgl1 \
             libsecret-1-0 libdbus-1-3 git
       - name: Download native payloads
-        uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: native-linux-x64
           path: native/artifacts
@@ -240,7 +251,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-dotnet@a98b56852c35b8e3190ac28c8c2271da59106c68 # v6.0.0
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
         with:
           global-json-file: global.json
       - name: Expose the SDK at the repository-local path
@@ -264,12 +275,12 @@ jobs:
       - name: Restore the pinned Velopack tool that builds the AppImage
         run: dotnet tool restore
       - name: Download native payloads
-        uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: native-${{ matrix.rid }}
           path: native/artifacts
       - name: Download the desktop automation library
-        uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: desktop-automation-native-${{ matrix.rid }}
           path: native/artifacts/${{ matrix.rid }}/agent-desktop
@@ -295,6 +306,7 @@ jobs:
             --runtime "${{ matrix.rid }}" \
             --self-contained true \
             --no-restore \
+            -p:AsuraProductionBuild=true \
             -p:RestoreLockedMode=true \
             -p:DebugType=None \
             -p:DebugSymbols=false \
@@ -343,6 +355,7 @@ jobs:
           ./scripts/check-appimage-keyring.sh "${unpack}/squashfs-root/usr/bin/secret-service/secret-tool"
           app="${unpack}/squashfs-root/usr/bin"
           test -x "${app}/Asura"
+          cmp "${ASURA_PACKAGE}/Asura.Infrastructure.dll" "${app}/Asura.Infrastructure.dll"
           test -f "${app}/libcef.so"
           test -f "${app}/libagent_desktop_ffi.so"
           test -x "${app}/agent-desktop-linux-clipboard-owner"
@@ -365,7 +378,7 @@ jobs:
           app="${RUNNER_TEMP}/asura-appimage-unpack/squashfs-root/usr/bin"
           # Keep libcef ahead of libc for Chromium’s interposed close(), as in asura-cef-helper.
           cc native/browser-profile-tests/linux_renderer.c -Ivendor/exclr8cef/native/shim \
-            -L"${app}" -Wl,-rpath,'$ORIGIN' -Wl,-rpath-link,"${app}" -Wl,--no-as-needed -lcef -lexclr8cef -o "${app}/renderer-check"
+            -L"${app}" -Wl,-rpath,\$ORIGIN -Wl,-rpath-link,"${app}" -Wl,--no-as-needed -lcef -lexclr8cef -o "${app}/renderer-check"
           mkdir -m 0700 "${RUNNER_TEMP}/renderer-home"
           HOME="${RUNNER_TEMP}/renderer-home" timeout 60s dbus-run-session -- xvfb-run -a \
             "${app}/renderer-check" "${app}/asura-cef-helper"
@@ -376,6 +389,7 @@ jobs:
           test "$(stat -c '%a %U' /opt/asura/chrome-sandbox)" = "4755 root"
           test "$(readlink -f /usr/bin/asura)" = "/opt/asura/Asura"
           test -f /opt/asura/libagent_desktop_ffi.so
+          cmp "${ASURA_PACKAGE}/Asura.Infrastructure.dll" /opt/asura/Asura.Infrastructure.dll
           test "$(stat -c '%a %U' /opt/asura/agent-desktop-linux-clipboard-owner)" = "755 root"
           for notice in AGENT-DESKTOP-LICENSE AGENT-DESKTOP-THIRD-PARTY-NOTICES.md RUST-STANDARD-LIBRARY-COPYRIGHT.html; do
             test -f "/opt/asura/${notice}"
@@ -391,7 +405,7 @@ jobs:
           sudo apt-get remove -y asura
           test ! -e /opt/asura
       - name: Upload the packages
-        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: asura-${{ matrix.rid }}-package
           path: artifacts/linux-package
@@ -412,10 +426,107 @@ jobs:
             "github-actions:${{ matrix.runner }}"
       - name: Upload the smoke-run evidence
         if: always()
-        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: xvfb-acceptance-${{ matrix.rid }}
           path: artifacts/platform-acceptance
           if-no-files-found: error
           retention-days: 14
           include-hidden-files: true
+
+  scope:
+    name: Select additional checks
+    runs-on: ubuntu-24.04
+    outputs:
+      macos: ${{ steps.scope.outputs.macos }}
+      browser: ${{ steps.scope.outputs.browser }}
+      database: ${{ steps.scope.outputs.database }}
+      website: ${{ steps.scope.outputs.website }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - id: scope
+        if: github.event_name == 'pull_request'
+        run: python3 scripts/maintenance/ci_scope.py >> "$GITHUB_OUTPUT"
+
+  macos:
+    needs: scope
+    if: needs.scope.outputs.macos == 'true'
+    uses: ./.github/workflows/macos-validation.yml
+    with:
+      browser: ${{ needs.scope.outputs.browser == 'true' }}
+
+  database:
+    needs: [scope, native-assets]
+    if: needs.scope.outputs.database == 'true'
+    uses: ./.github/workflows/database-viewer-integration.yml
+    with:
+      use-lane-payloads: true
+
+  website:
+    name: Verify website without deploying
+    needs: scope
+    if: needs.scope.outputs.website == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: website
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+        with:
+          package_json_file: website/package.json
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+          cache: pnpm
+          cache-dependency-path: website/pnpm-lock.yaml
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+      - name: Validate i18n catalogs
+        run: pnpm check:i18n
+      - name: Generate static site
+        run: pnpm generate
+        env:
+          # The site lives at the root of the custom domain
+          # (asura.sh); the repo-path URL redirects there.
+          NUXT_APP_BASE_URL: "/"
+      - name: Verify localized static pages
+        run: pnpm check:prerender
+
+  # Keep the protected context stable. A skipped prerequisite must not count
+  # as a successful check when a dependency or a platform job failed.
+  required:
+    name: Repository gate (Linux)
+    if: always()
+    needs: [scope, fast-gate, tests, package, macos, database, website]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Require every selected check
+        env:
+          RESULTS: ${{ toJSON(needs) }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          python3 - <<'PY'
+          import json, os
+          jobs = json.loads(os.environ['RESULTS'])
+          scope = jobs['scope']['outputs']
+          for name in ('scope', 'fast-gate', 'tests', 'package', 'macos', 'database', 'website'):
+              expected = 'success'
+              if name in ('macos', 'database', 'website'):
+                  flag = scope.get(name)
+                  if os.environ['EVENT'] == 'pull_request' and flag not in ('true', 'false'):
+                      raise SystemExit(f'Missing decision for {name}')
+                  if flag != 'true':
+                      expected = 'skipped'
+              actual = jobs[name]['result']
+              if actual != expected:
+                  raise SystemExit(f'{name} ended with {actual}, expected {expected}')
+              print(name, actual)
+          PY

@@ -216,6 +216,9 @@
   <data name="CopyValueFailed" xml:space="preserve">
     <value>Asura tidak dapat menyalin nilai yang dipilih. {reason}</value>
   </data>
+  <data name="CountQueryRows" xml:space="preserve">
+    <value>Jalankan kembali kueri untuk menghitung semua baris yang cocok</value>
+  </data>
   <data name="CsvColumnNameTooLong" xml:space="preserve">
     <value>Nama kolom di baris pertama file CSV lebih panjang dari {limit} karakter. Perpendek namanya, lalu impor lagi.</value>
   </data>
@@ -1061,6 +1064,9 @@
   </data>
   <data name="RowsPerPageTooltip" xml:space="preserve">
     <value>Baris per halaman, dari 1 hingga 5000</value>
+  </data>
+  <data name="RowsShown" xml:space="preserve">
+    <value>Baris yang ditampilkan · {count, number}</value>
   </data>
   <data name="RunSqlName" xml:space="preserve">
     <value>Jalankan pernyataan SQL</value>

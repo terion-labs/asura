@@ -529,6 +529,36 @@ public sealed partial class AgentChatViewModelTests
     }
 
     [Fact]
+    public void Streaming_only_replaces_changed_rows_and_does_not_transfer_disclosure_to_new_secrets()
+    {
+        var hidden = new ChatHiddenReference(Guid.NewGuid().ToString("N"));
+        var first = new AgentChatMessage(AgentChatMessageRole.User, hidden.Placeholder,
+            HiddenReferences: [hidden], ChatMessageId: "first");
+        var second = new AgentChatMessage(AgentChatMessageRole.Assistant, "Reply");
+        using var runtime = new StubGovernedRuntime { Snapshot = Snapshot(messages: [first, second]) };
+        using var profiles = new StubProfileRuntime();
+        using var chat = new AgentChatViewModel(runtime, profiles, ImmediateUiThreadDispatcher.Instance);
+        var selected = chat.Messages[0];
+        selected.ExposeSecretsOnNextRequest = true;
+        var reply = chat.Messages[1];
+
+        runtime.Snapshot = runtime.Snapshot with { Messages = [first with { HiddenReferences = [hidden] }, second] };
+        runtime.RaiseChanged();
+        Assert.Same(selected, chat.Messages[0]);
+        Assert.True(selected.ExposeSecretsOnNextRequest);
+
+        var changed = new ChatHiddenReference(Guid.NewGuid().ToString("N"));
+        runtime.Snapshot = runtime.Snapshot with
+        {
+            Messages = [first with { Content = changed.Placeholder, HiddenReferences = [changed] }, second],
+        };
+        runtime.RaiseChanged();
+        Assert.NotSame(selected, chat.Messages[0]);
+        Assert.False(chat.Messages[0].ExposeSecretsOnNextRequest);
+        Assert.Same(reply, chat.Messages[1]);
+    }
+
+    [Fact]
     public async Task Assistant_fork_point_is_projected_and_forwarded()
     {
         var forkPoint = new AgentConversationForkPoint(2);
@@ -2538,8 +2568,9 @@ public sealed partial class AgentChatViewModelTests
         // The trusted title binds the exact panel and session; the card's
         // heading names the panel the way the tab strip does.
         Assert.Equal("Runbook", approval.TargetDisplayTitle);
+        Assert.Equal("Runbook · Workspace · Production workspace", approval.ApprovalDestination);
         Assert.Equal(
-            "Approval required · Navigate browser · in Runbook · Makes changes",
+            "Approval required · Navigate browser · in Runbook · Workspace · Production workspace · Makes changes",
             approval.AccessibleName);
         // Details names the place level by level from the run's context; the
         // identifiers stay with Technical Details.
@@ -4736,6 +4767,8 @@ public sealed partial class AgentChatViewModelTests
 
         public int EnableYoloCount { get; private set; }
 
+        public TaskCompletionSource<GovernedAgentPolicyResult>? PendingFullAccess { get; init; }
+
         public int EnableFullAccessCount { get; private set; }
 
         public int DisableYoloCount { get; private set; }
@@ -4868,7 +4901,9 @@ public sealed partial class AgentChatViewModelTests
         {
             LastYoloCancellationToken = cancellationToken;
             EnableFullAccessCount++;
-            return ValueTask.FromResult(PolicyResult);
+            return PendingFullAccess is null
+                ? ValueTask.FromResult(PolicyResult)
+                : new ValueTask<GovernedAgentPolicyResult>(PendingFullAccess.Task);
         }
 
         public ValueTask<GovernedAgentPolicyResult> DisableYoloAsync(

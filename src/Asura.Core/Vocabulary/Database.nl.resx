@@ -216,6 +216,9 @@
   <data name="CopyValueFailed" xml:space="preserve">
     <value>Asura kon de geselecteerde waarde niet kopiëren. {reason}</value>
   </data>
+  <data name="CountQueryRows" xml:space="preserve">
+    <value>Voer de query opnieuw uit om alle overeenkomende rijen te tellen</value>
+  </data>
   <data name="CsvColumnNameTooLong" xml:space="preserve">
     <value>Een kolomnaam in de eerste rij van het CSV-bestand is langer dan {limit} tekens. Kort deze in en importeer opnieuw.</value>
   </data>
@@ -1061,6 +1064,9 @@
   </data>
   <data name="RowsPerPageTooltip" xml:space="preserve">
     <value>Rijen per pagina, van 1 tot 5000</value>
+  </data>
+  <data name="RowsShown" xml:space="preserve">
+    <value>Getoonde rijen · {count, number}</value>
   </data>
   <data name="RunSqlName" xml:space="preserve">
     <value>De SQL-instructie uitvoeren</value>

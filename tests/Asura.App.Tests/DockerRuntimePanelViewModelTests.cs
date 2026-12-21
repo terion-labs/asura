@@ -759,6 +759,91 @@ public sealed class DockerRuntimePanelViewModelTests
     }
 
     [Fact]
+    public async Task FollowBurstStartsAContiguousWindowAndReportsEvenATiedTimestampGap()
+    {
+        const string oldest = "2026-08-10T12:00:00Z";
+        const string latest = "2026-08-10T12:00:01Z";
+        var client = new FakeDockerEngineClient(Snapshot())
+        {
+            LogPageFactory = request => request switch
+            {
+                { SinceTimestamp: oldest } => new DockerContainerLogPage(
+                    [new(latest, "burst"), new(latest, "tail")], true, latest, latest),
+                { SinceTimestamp: latest } => new DockerContainerLogPage(
+                    [new(latest, "tail"), new(latest, "tail")], false, latest, latest),
+                { BeforeTimestamp: latest } => new DockerContainerLogPage(
+                    [new(latest, "earlier"), new(latest, "burst")], true, latest, latest),
+                _ => new DockerContainerLogPage([new(oldest, "start")], false, oldest, oldest),
+            },
+        };
+        using var panel = new DockerRuntimePanelViewModel(
+            PanelInstanceId.New(), "Docker", client, BuiltInConnections.Local);
+        await panel.Initialization;
+        panel.SelectDetail(DockerPanelDetail.Logs);
+        await WaitUntilAsync(() => panel.LogRows.Count == 1);
+        await panel.LoadNewerLogsAsync(default);
+        Assert.Equal(["burst", "tail"], panel.LogRows.Select(row => row.Message), StringComparer.Ordinal);
+        Assert.True(panel.HasOlderLogs);
+        Assert.Equal(DockerText.LogWindowClipped, panel.LogResultSummary);
+
+        await panel.LoadNewerLogsAsync(default);
+        Assert.Equal(["burst", "tail", "tail"], panel.LogRows.Select(row => row.Message), StringComparer.Ordinal);
+        Assert.Equal(DockerText.LogWindowClipped, panel.LogResultSummary);
+        panel.FollowLogs = false;
+        Assert.True(await panel.LoadOlderLogsAsync());
+        Assert.Equal("earlier", panel.LogRows[0].Message);
+        Assert.Equal(latest, client.LogRequests[^1].BeforeTimestamp);
+        Assert.False(panel.HasOlderLogs);
+        Assert.Equal(DockerText.LogWindowClipped, panel.LogResultSummary);
+    }
+
+    [Fact]
+    public async Task SearchReportsClippedResultsWhenTheTimestampCursorCannotAdvance()
+    {
+        const string cursor = "2026-08-10T12:00:00Z";
+        var client = new FakeDockerEngineClient(Snapshot())
+        {
+            LogPageFactory = _ => new DockerContainerLogPage([new(cursor, "match")], true, cursor, cursor),
+        };
+        using var panel = new DockerRuntimePanelViewModel(
+            PanelInstanceId.New(), "Docker", client, BuiltInConnections.Local);
+        await panel.Initialization;
+        panel.LogSearchText = "match";
+        await panel.SearchLogsAsync();
+
+        Assert.Equal(DockerText.MatchingRowCount(1), panel.LogResultSummary);
+        Assert.False(await panel.LoadOlderLogsAsync());
+        Assert.True(panel.IsLogSearchActive);
+        Assert.False(panel.HasOlderLogs);
+        Assert.Equal(DockerText.LogWindowClipped, panel.LogResultSummary);
+    }
+
+    [Fact]
+    public void LogWindowBoundsBothTextAndRowsAndPublishesOneNotificationPerPage()
+    {
+        var rows = new DockerLogWindow(rowLimit: 3, byteLimit: 18);
+        var changes = 0;
+        rows.CollectionChanged += (_, _) => changes++;
+        DockerLogRowViewModel[] source =
+        [
+            new("1", "a", false, []),
+            new("2", "b", false, []),
+            new("3", "c", false, []),
+            new("4", "d", false, []),
+        ];
+        Assert.True(rows.Replace(source, keepNewest: true));
+        Assert.Equal("2", rows.OldestTimestamp);
+        Assert.Equal("4", rows.NewestTimestamp);
+        Assert.Equal(3, rows.Count);
+
+        Assert.True(rows.Replace([new("0", "large", false, []), .. rows], keepNewest: false));
+        Assert.Equal("0", rows.OldestTimestamp);
+        Assert.Equal("2", rows.NewestTimestamp);
+        Assert.Equal(2, rows.Count);
+        Assert.Equal(2, changes);
+    }
+
+    [Fact]
     public async Task OlderLogPageIsPrependedWithoutRepeatingCursorOverlap()
     {
         var client = new FakeDockerEngineClient(Snapshot())

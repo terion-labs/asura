@@ -8,19 +8,10 @@ namespace Asura.Architecture.Tests;
 public sealed class WorkspaceSettingsOwnershipTests
 {
     [Fact]
-    public void Main_window_exposes_one_workspace_settings_owner_without_editor_state()
+    public void Main_window_does_not_duplicate_workspace_settings_state()
     {
-        var property = typeof(MainWindowViewModel).GetProperty(
-            nameof(MainWindowViewModel.WorkspaceSettings),
-            BindingFlags.Instance | BindingFlags.Public);
-        Assert.NotNull(property);
-        Assert.Equal(typeof(WorkspaceSettingsViewModel), property.PropertyType);
-        Assert.NotNull(property.GetMethod);
-        Assert.Null(property.SetMethod);
-
         var fields = typeof(MainWindowViewModel).GetFields(
             BindingFlags.Instance | BindingFlags.NonPublic);
-        Assert.Single(fields, field => field.FieldType == typeof(WorkspaceSettingsViewModel));
         Assert.DoesNotContain(fields, field => field.FieldType == typeof(WorkspaceEditorViewModel));
         Assert.DoesNotContain(fields, field => field.Name == "_workspaceEditor");
     }

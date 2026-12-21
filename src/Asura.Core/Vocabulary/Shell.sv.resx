@@ -2937,6 +2937,18 @@
   <data name="StartupChooseRecoveryTitle" xml:space="preserve">
     <value>Välj en arbetsyta att återställa</value>
   </data>
+  <data name="StartupLinuxProfileDetail" xml:space="preserve">
+    <value>Äldre Linux-utgåvor av Asura och utvecklingsversioner använde samma profil. Välj vilken profil du vill använda framöver. Uppgifterna blir kvar i respektive profil.</value>
+  </data>
+  <data name="StartupLinuxProfileLegacy" xml:space="preserve">
+    <value>Använd den äldre profilen (asura-development)</value>
+  </data>
+  <data name="StartupLinuxProfileStandard" xml:space="preserve">
+    <value>Använd standardprofilen (asura)</value>
+  </data>
+  <data name="StartupLinuxProfileTitle" xml:space="preserve">
+    <value>Välj en profil</value>
+  </data>
   <data name="StartupLocalDataUnavailable" xml:space="preserve">
     <value>{code, select, StorageUnavailable {Lokala programdata är otillgängliga. Data används eller är låsta. Om en annan kopia av Asura körs avslutar du den och försöker igen.} StorageFailure {Lokala programdata är otillgängliga. Asura kunde inte läsa eller skriva data.} other {Lokala programdata är otillgängliga.}}</value>
   </data>

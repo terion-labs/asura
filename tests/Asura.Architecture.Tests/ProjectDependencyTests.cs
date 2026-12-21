@@ -405,11 +405,8 @@ public sealed class ProjectDependencyTests
     }
 
     /// <summary>
-    /// Avalonia framework packages that do not ship on the framework's own
-    /// release train. DataGrid stopped at 12.0.1 while the framework went on
-    /// to 12.0.5; its package dependencies explicitly resolve Avalonia 12.0.5,
-    /// so holding the framework back to match its package label would lose
-    /// later fixes for nothing.
+    /// DataGrid releases independently and can reference an earlier patch
+    /// of the same Avalonia release series.
     /// </summary>
     private static readonly string[] IndependentlyReleasedAvaloniaPackages =
     [
@@ -434,7 +431,7 @@ public sealed class ProjectDependencyTests
         && !NonFrameworkAvaloniaPackages.Contains(include, StringComparer.Ordinal);
 
     [Fact]
-    public void DesktopUsesAvaloniasDbusProtocolVersionForItsPortalClient()
+    public void DesktopUsesTheVerifiedDbusProtocolAndGeneratorForItsPortalClient()
     {
         var project = LoadProject("src/Asura.Desktop/Asura.Desktop.csproj");
         var reference = Assert.Single(project.Descendants("PackageReference"), element =>
@@ -444,7 +441,10 @@ public sealed class ProjectDependencyTests
                 StringComparison.Ordinal));
 
         Assert.Null(reference.Attribute("Version"));
-        Assert.Equal("0.92.0", CentralPackageVersion("Tmds.DBus.Protocol"));
+        // The generator ships a separate patch. Pin both sides of the
+        // portal binding so a change to either requires revalidation.
+        Assert.Equal("0.95.2", CentralPackageVersion("Tmds.DBus.Protocol"));
+        Assert.Equal("0.95.3", CentralPackageVersion("Tmds.DBus.Generator"));
     }
 
     [Fact]
@@ -454,7 +454,7 @@ public sealed class ProjectDependencyTests
         var reference = Assert.Single(project.Descendants("PackageReference"), element =>
             string.Equals(
                 (string?)element.Attribute("Include"),
-                "Tmds.DBus.SourceGenerator",
+                "Tmds.DBus.Generator",
                 StringComparison.Ordinal));
 
         Assert.Equal("all", (string?)reference.Attribute("PrivateAssets"));

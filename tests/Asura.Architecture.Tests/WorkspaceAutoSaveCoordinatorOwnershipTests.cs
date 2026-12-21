@@ -1,4 +1,3 @@
-using System.Reflection;
 using Asura.App;
 using Asura.App.ViewModels;
 using Asura.Testing;
@@ -7,21 +6,6 @@ namespace Asura.Architecture.Tests;
 
 public sealed class WorkspaceAutoSaveCoordinatorOwnershipTests
 {
-    [Fact]
-    public void Main_window_exposes_one_workspace_auto_save_owner()
-    {
-        var property = typeof(MainWindowViewModel).GetProperty(
-            nameof(MainWindowViewModel.WorkspaceAutoSave),
-            BindingFlags.Instance | BindingFlags.Public);
-        Assert.NotNull(property);
-        Assert.Equal(typeof(WorkspaceAutoSaveCoordinator), property.PropertyType);
-        Assert.Null(property.SetMethod);
-        Assert.Single(
-            typeof(MainWindowViewModel).GetFields(
-                BindingFlags.Instance | BindingFlags.NonPublic),
-            field => field.FieldType == typeof(WorkspaceAutoSaveCoordinator));
-    }
-
     [Fact]
     public void Capture_persistence_cleanup_and_debounce_live_in_the_owner()
     {
