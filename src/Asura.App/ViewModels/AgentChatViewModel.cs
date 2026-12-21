@@ -30,15 +30,14 @@ public sealed record AgentChatMessageViewModel(
 
     // UI subscriptions and the next-request lock state do not change a
     // committed message. Fresh snapshot lists must not recreate its controls.
-    internal bool HasSamePresentation(AgentChatMessageViewModel other) =>
+    internal bool HasSamePresentation(AgentChatMessage other, string? disclosureDestination) =>
         Role == other.Role && string.Equals(Content, other.Content, StringComparison.Ordinal)
         && string.Equals(ReasoningSummary, other.ReasoningSummary, StringComparison.Ordinal) && Usage == other.Usage
         && RequestedReasoningEffort == other.RequestedReasoningEffort
         && ForkPoint == other.ForkPoint && Kind == other.Kind
         && string.Equals(ChatMessageId, other.ChatMessageId, StringComparison.Ordinal)
         && DisclosedHiddenCount == other.DisclosedHiddenCount
-        && string.Equals(DisclosureDestination, other.DisclosureDestination, StringComparison.Ordinal)
-        && ReferenceEquals(SecretRuntime, other.SecretRuntime)
+        && string.Equals(DisclosureDestination, disclosureDestination, StringComparison.Ordinal)
         && (Files ?? []).SequenceEqual(other.Files ?? [], StringComparer.Ordinal)
         && (HiddenReferences ?? []).SequenceEqual(other.HiddenReferences ?? [])
         && SameImages(Images ?? [], other.Images ?? []);
@@ -397,8 +396,15 @@ public sealed record AgentApprovalCardViewModel(
     public IReadOnlyList<AgentApprovalFactViewModel> TargetFacts =>
         TargetPlace.Count > 0 ? TargetPlace : [new(AgentText.ApprovalTargetFact, TargetDisplayTitle)];
 
+    public string? WorkspaceName { get; init; }
+
+    public string ApprovalDestination => string.IsNullOrEmpty(WorkspaceName)
+        || string.Equals(TargetDisplayTitle, WorkspaceName, StringComparison.Ordinal)
+        ? TargetDisplayTitle
+        : $"{TargetDisplayTitle} · {CommonText.Workspace} · {WorkspaceName}";
+
     public string AccessibleName =>
-        AgentText.ApprovalCardName(ToolTitle, TargetDisplayTitle, Risk);
+        AgentText.ApprovalCardName(ToolTitle, ApprovalDestination, Risk);
 
     public IReadOnlyList<AgentApprovalArgumentViewModel> ActionArguments =>
         [.. Arguments.Where(argument => !argument.IsRoutingIdentifier)];
@@ -715,7 +721,7 @@ public sealed partial class AgentChatViewModel : ObservableObject, IDisposable
     private AgentProgressViewModel? _currentProgress;
     private AgentYoloAuthorityViewModel? _yoloAuthority;
     private bool _fullAccessSelected;
-    private bool _approvalModeInitialized;
+    private long _approvalRevision;
     private bool _approvalModeChangePending;
     private AgentRunId? _runId;
     private AgentRunId? _auditRunId;
@@ -2018,6 +2024,10 @@ public sealed partial class AgentChatViewModel : ObservableObject, IDisposable
         ? FullAccessModeTitle
         : AskForApprovalModeTitle;
 
+    public string AccessModeHelp => AccessModeLabel + " · " + (_fullAccessSelected
+        ? AgentText.ApprovalModeFullAccessTooltip
+        : AgentText.ApprovalModeAskTooltip);
+
     public bool IsFullAccessSelected => _fullAccessSelected;
 
     public bool IsAskForApprovalSelected => !_fullAccessSelected;
@@ -2029,6 +2039,14 @@ public sealed partial class AgentChatViewModel : ObservableObject, IDisposable
     public bool ShowProviderPicker => HasMultipleProviders || (HasProvider && SelectedProvider is null);
 
     public bool HasNoProvider => !HasProvider;
+
+    public string ProviderSetupHeading => _profiles.Profiles.Count == 0
+        ? AgentText.ConnectProviderHeading
+        : AgentText.ProviderUnavailableName;
+
+    public string ProviderSetupBody => _profiles.Profiles.Count == 0
+        ? AgentText.ConnectProviderBody
+        : string.Join(Environment.NewLine, _profiles.Profiles.Select(profile => AgentText.PolicyProviderDisabled(profile.Name)));
 
     public bool HasConversation => Messages.Count > 0 || HasProvisionalAgentContent;
 
@@ -2365,6 +2383,14 @@ public sealed partial class AgentChatViewModel : ObservableObject, IDisposable
             return Task.CompletedTask;
         }
 
+        if (_fullAccessSelected && !IsApprovalScopeCurrent())
+        {
+            // A restore may have finished before its UI notification. Let
+            // the user review that conversation before sending their draft.
+            Refresh();
+            return Task.CompletedTask;
+        }
+
         if (!routed
             && IsAutoSelected
             && _autoRoute is { } route
@@ -2642,10 +2668,30 @@ public sealed partial class AgentChatViewModel : ObservableObject, IDisposable
     public Task DisableYoloAsync(CancellationToken cancellationToken) =>
         SelectAskApprovalAsync(cancellationToken);
 
+    private bool IsApprovalScopeCurrent()
+    {
+        var snapshot = _runtime.Snapshot;
+        return _runId == snapshot.RunId
+            && _auditRunId == (snapshot.SelectedConversationRunId ?? snapshot.RunId)
+            && (snapshot.State != GovernedAgentState.Cancelled || State == snapshot.State);
+    }
+
     private async Task SelectApprovalModeAsync(
         bool fullAccess,
         CancellationToken cancellationToken)
     {
+        if (_clearInFlight || _disposed)
+        {
+            return;
+        }
+
+        if (!IsApprovalScopeCurrent())
+        {
+            Refresh();
+            return;
+        }
+
+        _approvalRevision++;
         _fullAccessSelected = fullAccess;
         _approvalModeChangePending = true;
         NotifyPolicyAvailabilityChanged();
@@ -2657,11 +2703,14 @@ public sealed partial class AgentChatViewModel : ObservableObject, IDisposable
     {
         if (!_approvalModeChangePending
             || _policyChangeInFlight
+            || _clearInFlight
+            || State is GovernedAgentState.Cancelling or GovernedAgentState.Cancelled
             || !_isRunBound)
         {
             return;
         }
 
+        var revision = _approvalRevision;
         var fullAccess = _fullAccessSelected;
         _approvalModeChangePending = false;
         _policyChangeInFlight = true;
@@ -2671,6 +2720,11 @@ public sealed partial class AgentChatViewModel : ObservableObject, IDisposable
             var result = fullAccess
                 ? await _runtime.EnableFullAccessAsync(cancellationToken)
                 : await _runtime.DisableYoloAsync(cancellationToken);
+            if (_disposed || revision != _approvalRevision)
+            {
+                return;
+            }
+
             if (!result.IsAccepted)
             {
                 if (result.Code is "agent_run_not_bound" or "agent_busy")
@@ -2688,33 +2742,40 @@ public sealed partial class AgentChatViewModel : ObservableObject, IDisposable
         {
             _policyChangeInFlight = false;
             NotifyPolicyAvailabilityChanged();
-        }
-    }
-
-    public async Task ClearAsync(CancellationToken cancellationToken)
-    {
-        if (!CanClear || _clearInFlight)
-        {
-            return;
-        }
-
-        _clearInFlight = true;
-        NotifyAvailabilityChanged();
-        try
-        {
-            if (!await _runtime.ClearAsync(cancellationToken))
+            if (!_disposed && revision != _approvalRevision && _approvalModeChangePending)
             {
-                Status = AgentText.ClearWhileWorking;
+                await ApplySelectedApprovalModeAsync(_lifetime.Token);
             }
         }
-        finally
-        {
-            _clearInFlight = false;
-            NotifyAvailabilityChanged();
-        }
     }
 
-    public async Task StartNewConversationAsync(CancellationToken cancellationToken)
+    public Task ClearAsync(CancellationToken cancellationToken) =>
+        CanClear
+            ? ChangeConversationAsync(_runtime.ClearAsync, AgentText.ClearWhileWorking, cancellationToken)
+            : Task.CompletedTask;
+
+    public Task StartNewConversationAsync(CancellationToken cancellationToken) =>
+        ChangeConversationAsync(
+            _runtime.StartNewConversationAsync,
+            AgentText.NewConversationWhileWorking,
+            cancellationToken);
+
+    public Task OpenConversationAsync(AgentRunId runId, CancellationToken cancellationToken) =>
+        ChangeConversationAsync(
+            token => _runtime.OpenConversationAsync(runId, token),
+            AgentText.OpenConversationFailed,
+            cancellationToken);
+
+    public Task ForkConversationAsync(AgentConversationForkPoint forkPoint, CancellationToken cancellationToken) =>
+        ChangeConversationAsync(
+            token => _runtime.ForkConversationAsync(forkPoint, token),
+            AgentText.CopyConversationFailed,
+            cancellationToken);
+
+    private async Task ChangeConversationAsync(
+        Func<CancellationToken, ValueTask<bool>> change,
+        string failure,
+        CancellationToken cancellationToken)
     {
         if (IsBusy || _clearInFlight)
         {
@@ -2725,9 +2786,16 @@ public sealed partial class AgentChatViewModel : ObservableObject, IDisposable
         NotifyAvailabilityChanged();
         try
         {
-            if (!await _runtime.StartNewConversationAsync(cancellationToken))
+            if (!await change(cancellationToken))
             {
-                Status = AgentText.NewConversationWhileWorking;
+                Status = failure;
+            }
+            else if (!_disposed)
+            {
+                // A new draft has no run ID, just like the preceding draft.
+                // Apply the new snapshot before re-enabling the composer,
+                // even when the runtime notification is still queued.
+                Refresh(conversationChanged: true);
             }
         }
         finally
@@ -2799,56 +2867,6 @@ public sealed partial class AgentChatViewModel : ObservableObject, IDisposable
                 : AgentText.FavoriteSaveFailed;
     }
 
-    public async Task OpenConversationAsync(
-        AgentRunId runId,
-        CancellationToken cancellationToken)
-    {
-        if (IsBusy || _clearInFlight)
-        {
-            return;
-        }
-
-        _clearInFlight = true;
-        NotifyAvailabilityChanged();
-        try
-        {
-            if (!await _runtime.OpenConversationAsync(runId, cancellationToken))
-            {
-                Status = AgentText.OpenConversationFailed;
-            }
-        }
-        finally
-        {
-            _clearInFlight = false;
-            NotifyAvailabilityChanged();
-        }
-    }
-
-    public async Task ForkConversationAsync(
-        AgentConversationForkPoint forkPoint,
-        CancellationToken cancellationToken)
-    {
-        if (IsBusy || _clearInFlight)
-        {
-            return;
-        }
-
-        _clearInFlight = true;
-        NotifyAvailabilityChanged();
-        try
-        {
-            if (!await _runtime.ForkConversationAsync(forkPoint, cancellationToken))
-            {
-                Status = AgentText.CopyConversationFailed;
-            }
-        }
-        finally
-        {
-            _clearInFlight = false;
-            NotifyAvailabilityChanged();
-        }
-    }
-
     public async Task DeleteConversationAsync(
         AgentRunId runId,
         CancellationToken cancellationToken)
@@ -2866,8 +2884,9 @@ public sealed partial class AgentChatViewModel : ObservableObject, IDisposable
             {
                 Status = AgentText.DeleteConversationFailed;
             }
-            else
+            else if (!_disposed)
             {
+                Refresh(conversationChanged: runId == _auditRunId);
                 Status = AgentText.ConversationDeleted;
             }
         }
@@ -3274,7 +3293,60 @@ public sealed partial class AgentChatViewModel : ObservableObject, IDisposable
         }
     }
 
-    private void Refresh()
+    private void SynchronizeMessages(IReadOnlyList<AgentChatMessage> messages)
+    {
+        // Streaming ticks normally change only provisional text. Compare the
+        // protected snapshot directly before allocating any row or replacing
+        // its control. A changed secret occurrence needs a fresh disclosure.
+        var destination = $"{SelectedProvider?.Name ?? AgentText.SelectedProviderFallback} / {SelectedModelName}";
+        for (var index = 0; index < messages.Count; index++)
+        {
+            var message = messages[index];
+            var disclosedTo = DisclosureDestinationLabel(message.DisclosureDestination);
+            var existing = index < Messages.Count ? Messages[index] : null;
+            if (existing is not null && existing.HasSamePresentation(message, disclosedTo))
+            {
+                existing.NextDisclosureDestination = destination;
+                continue;
+            }
+
+            var projected = new AgentChatMessageViewModel(
+                message.Role,
+                message.Content,
+                message.ReasoningSummary,
+                message.Usage,
+                message.Images,
+                message.RequestedReasoningEffort,
+                message.ForkPoint,
+                message.Kind,
+                message.Files,
+                message.HiddenReferences,
+                _runtime as IAgentChatSecretRuntime,
+                message.DisclosedHiddenCount,
+                disclosedTo,
+                message.ChatMessageId)
+            {
+                NextDisclosureDestination = destination,
+            };
+            if (existing is null)
+            {
+                Messages.Add(projected);
+            }
+            else
+            {
+                Messages[index] = projected;
+            }
+        }
+
+        while (Messages.Count > messages.Count)
+        {
+            Messages.RemoveAt(Messages.Count - 1);
+        }
+    }
+
+    private void Refresh() => Refresh(conversationChanged: false);
+
+    private void Refresh(bool conversationChanged)
     {
         var snapshot = _runtime.Snapshot;
         var previousState = State;
@@ -3304,6 +3376,11 @@ public sealed partial class AgentChatViewModel : ObservableObject, IDisposable
             OnPropertyChanged(nameof(HasProvider));
             OnPropertyChanged(nameof(HasNoProvider));
         }
+        if (HasNoProvider)
+        {
+            OnPropertyChanged(nameof(ProviderSetupHeading));
+            OnPropertyChanged(nameof(ProviderSetupBody));
+        }
         OnPropertyChanged(nameof(HasMultipleProviders));
         OnPropertyChanged(nameof(ShowProviderPicker));
 
@@ -3320,39 +3397,7 @@ public sealed partial class AgentChatViewModel : ObservableObject, IDisposable
 
         _contextTokensUsed = snapshot.ContextTokensUsed;
 
-        var selectedSecretMessages = Messages.Where(message => message.ExposeSecretsOnNextRequest)
-            .Select(message => message.ChatMessageId).ToHashSet(StringComparer.Ordinal);
-        Replace(
-            Messages,
-            snapshot.Messages.Select((message, index) =>
-            {
-                var projected = new AgentChatMessageViewModel(
-                    message.Role,
-                    message.Content,
-                    message.ReasoningSummary,
-                    message.Usage,
-                    message.Images,
-                    message.RequestedReasoningEffort,
-                    message.ForkPoint,
-                    message.Kind,
-                    message.Files,
-                    message.HiddenReferences,
-                    _runtime as IAgentChatSecretRuntime,
-                    message.DisclosedHiddenCount,
-                    DisclosureDestinationLabel(message.DisclosureDestination),
-                    message.ChatMessageId)
-                {
-                    ExposeSecretsOnNextRequest = selectedSecretMessages.Contains(message.ChatMessageId),
-                    NextDisclosureDestination = $"{SelectedProvider?.Name ?? AgentText.SelectedProviderFallback} / {SelectedModelName}",
-                };
-                if (index < Messages.Count && Messages[index].HasSamePresentation(projected))
-                {
-                    var retained = Messages[index];
-                    retained.NextDisclosureDestination = projected.NextDisclosureDestination;
-                    return retained;
-                }
-                return projected;
-            }));
+        SynchronizeMessages(snapshot.Messages);
         if (_auditRunId != (snapshot.SelectedConversationRunId ?? snapshot.RunId))
         {
             ResetHiddenDisclosure();
@@ -3465,10 +3510,19 @@ public sealed partial class AgentChatViewModel : ObservableObject, IDisposable
                 ? CreateToolActivity(snapshot.PanelActivity, snapshot.ContextItems)
                 : null;
         _terminalMutationPermission = snapshot.TerminalMutationPermission;
-        if (!_approvalModeInitialized)
+        // Restored history has a selected conversation but no live run.
+        // A stopped run can also retain its ID after authority was revoked.
+        var approvalScopeChanged = conversationChanged || auditRunChanged || _runId != snapshot.RunId
+            || (snapshot.State == GovernedAgentState.Cancelled && previousState != snapshot.State);
+        if (approvalScopeChanged)
+        {
+            _approvalRevision++;
+            _approvalModeChangePending = false;
+        }
+
+        if (approvalScopeChanged || (!_approvalModeChangePending && !_policyChangeInFlight))
         {
             _fullAccessSelected = snapshot.YoloAuthority is not null;
-            _approvalModeInitialized = true;
         }
 
         YoloAuthority = CreateYoloAuthority(snapshot.YoloAuthority);
@@ -4064,6 +4118,15 @@ public sealed partial class AgentChatViewModel : ObservableObject, IDisposable
             approval.Presentation.TargetTitle,
             approval.Target,
             context: context);
+        var workspace = approval.Target switch
+        {
+            AgentTarget.Panel panel => panel.WorkspaceId,
+            AgentTarget.OpenTab tab => tab.WorkspaceId,
+            AgentTarget.SelectedPanels panels => panels.Panels[0].WorkspaceId,
+            AgentTarget.ConnectionSession session =>
+                context.FirstOrDefault(item => item.SessionId == session.SessionId)?.WorkspaceId,
+            _ => null,
+        };
         return new AgentApprovalCardViewModel(
             approval.Id,
             approval.ToolName,
@@ -4084,6 +4147,9 @@ public sealed partial class AgentChatViewModel : ObservableObject, IDisposable
         {
             TargetDisplayTitle = displayTitle,
             TargetPlace = AgentTargetPresentation.Place(displayTitle, approval.Target, context),
+            WorkspaceName = workspace is { } id
+                ? context.FirstOrDefault(item => item.WorkspaceId == id)?.WorkspaceTitle
+                : null,
         };
     }
 
@@ -4502,6 +4568,7 @@ public sealed partial class AgentChatViewModel : ObservableObject, IDisposable
         OnPropertyChanged(nameof(CanDisableYolo));
         OnPropertyChanged(nameof(PolicyModeLabel));
         OnPropertyChanged(nameof(AccessModeLabel));
+        OnPropertyChanged(nameof(AccessModeHelp));
         OnPropertyChanged(nameof(IsFullAccessSelected));
         OnPropertyChanged(nameof(IsAskForApprovalSelected));
     }

@@ -4348,6 +4348,38 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
             factory.CreatedWorkspaceIds);
     }
 
+    private static async Task RunLauncherAsync(
+        Func<MainWindow, MainWindowViewModel, RecordingSessionClient, Task> test,
+        bool multipleWorkspaces = false)
+    {
+        using var timeout = new CancellationTokenSource(TimeSpan.FromSeconds(25));
+        await using var session = HeadlessSessions.StartNew(typeof(SqlEditorHeadlessApplication));
+        Assert.True(await session.Dispatch(async () =>
+        {
+            var (client, recorder) = CreateSessionClient();
+            // The recorder has a single graph. Cross-workspace focus needs
+            // the host to retain both graphs and validate the addressed IDs.
+            await using var host = multipleWorkspaces
+                ? new InMemorySessionHostClient(new FakeTerminalSessionFactory(), new DesktopLifecyclePolicy())
+                : null;
+            using var model = CreateViewModel(host ?? client, CreateCatalogSnapshot(),
+                databaseConnectionCatalog: new RedisPanelFixtures.StubCatalog());
+            Assert.True(await model.OpenWorkspaceAsync(WorkspaceId));
+            var window = new MainWindow { DataContext = model, Width = 1400, Height = 1200 };
+            window.Show();
+            try
+            {
+                window.UpdateLayout();
+                await test(window, model, recorder);
+                return true;
+            }
+            finally
+            {
+                window.Close();
+            }
+        }, timeout.Token));
+    }
+
     [Fact]
     public async Task Attached_agent_view_renders_late_workspace_chat_at_its_end()
     {

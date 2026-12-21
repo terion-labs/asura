@@ -64,6 +64,25 @@ public sealed class SettingsSystemLayoutHeadlessTests
     }
 
     [Fact]
+    public Task Ai_settings_offer_provider_setup_in_the_first_viewport_and_keep_the_prompt_last() =>
+        RunInSettingsWindowAsync(SettingsPage.Agent, (_, settings, view, model) =>
+        {
+            Assert.True(model.HasNoAiProviders);
+            var page = view.FindControl<StackPanel>("AiSettingsPage")!;
+            var add = Assert.Single(page.GetVisualDescendants().OfType<Button>(),
+                button => button.IsEffectivelyVisible && Equals("Add Provider…", button.Content));
+            var position = add.TranslatePoint(default, settings)!.Value;
+            Assert.InRange(position.Y, 0, settings.ClientSize.Height - add.Bounds.Height);
+            Assert.True(add.Focus(NavigationMethod.Tab));
+
+            var finalGroup = Assert.IsType<SettingsGroup>(page.Children.Last());
+            var prompt = Assert.Single(finalGroup.GetVisualDescendants().OfType<TextBox>());
+            Assert.True(prompt.AcceptsReturn);
+            Assert.Equal(model.DefaultAgentPolicy.SystemPrompt, prompt.Text);
+            return Task.CompletedTask;
+        });
+
+    [Fact]
     public async Task Back_and_forward_walk_the_pages_visited_by_button_and_by_command_bracket()
     {
         await RunInSettingsWindowAsync(SettingsPage.Appearance, async (window, settings, view, viewModel) =>

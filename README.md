@@ -24,12 +24,10 @@ Asura consolidates those tools into one window:
 
 ## How the agent works
 
-The agent is designed to work alongside you rather than running uncontrolled in the background:
-
-- **Approval for every mutation.** The agent proposes typed actions for terminal commands, browser clicks, file edits, database queries, and Kubernetes cluster operations. Every action requires your click to approve, or an explicit, time-bounded run window you choose to grant.
+- **Choose how actions are approved.** Set permissions per capability in AI Settings. Off blocks that capability, Ask prompts you to review proposed changes, and Auto allows supported actions without a prompt. Full Access lets the agent act without asking for the rest of the current run. Starting a new conversation clears that choice.
 - **Immediate manual override.** The agent types directly into the terminal. The moment you press any key on your keyboard, the agent's input lease is revoked immediately. You always retain control.
 - **Semantic browser navigation.** The agent inspects pages through accessibility tree snapshots and element references rather than guessed screen coordinates. Stale element references are rejected automatically.
-- **Credentials stay in your OS vault.** Passwords, SSH keys, and API tokens are stored in the macOS Keychain, under Windows DPAPI, or in the Linux Secret Service. The agent receives only opaque session handles, never raw secrets.
+- **Stored credentials and chat content.** Connections use credential references backed by your configured vault. Asura masks recognized secrets in chat. You can explicitly disclose a hidden value to the selected provider for one request. Check text and attachments before sending them, since masking may miss sensitive information.
 - **Bring your own model.** Asura supports Anthropic, OpenAI, xAI, DeepSeek, Moonshot AI, OpenRouter, GitHub Copilot, Ollama, or any custom OpenAI-compatible endpoint. Google and Amazon Bedrock are in the provider catalog but not usable yet.
 - **MCP support.** Connects to Model Context Protocol servers over stdio or Streamable HTTP. External harnesses can also access Asura tools via an opt-in localhost MCP server. See [tool sequences and MCP setup](./docs/agent-tool-sequences-and-mcp.md).
 
