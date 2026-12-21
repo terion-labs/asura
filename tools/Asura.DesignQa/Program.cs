@@ -471,6 +471,8 @@ internal sealed class QaApplication : Avalonia.Application
             vm => vm.ShowSettings(SettingsPage.Appearance),
             Theme: AppearanceScale(2.5)),
         new("settings-about", vm => vm.ShowSettings(SettingsPage.About)),
+        new("linux-profile-choice", vm => vm.ShowWorkspace(),
+            Dialog: static _ => new LinuxProfileChoiceWindow(_ => { })),
         new("settings-notifications", vm => vm.ShowSettings(SettingsPage.Notifications)),
         new("settings-git", vm => vm.ShowSettings(SettingsPage.Git)),
         // About Asura is a small window of its own, opened from the
@@ -2727,6 +2729,16 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
             first.LiveActivity = new ActivitySummary(Running: 1);
             first.HasAttention = true;
             return ChooserWindow(model, 1440);
+        }, null),
+        ("dialog-connection-ssh-config", () =>
+        {
+            var editor = CreateQaConnectionEditor();
+            editor.SelectedType = editor.TypeOptions.Single(option =>
+                option.TerminalKind == ConnectionKind.Ssh && !option.GitRepository);
+            editor.Terminal.SshConfig.ShowPreview("/home/dev/.ssh/config", new SshConfigPreview(
+                [new SshConfigAlias("staging", new ConnectionEndpoint.Ssh("api.example.test", 2222, "deploy"))],
+                ["IdentityFile", "ProxyJump"], true));
+            return new ConnectionEditorDialog(editor);
         }, null),
         ("dialog-connection-password", () =>
         {

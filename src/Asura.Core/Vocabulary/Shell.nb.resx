@@ -2944,6 +2944,18 @@ Kjører automatisk:
   <data name="StartupChooseRecoveryTitle" xml:space="preserve">
     <value>Velg et arbeidsområde å gjenopprette</value>
   </data>
+  <data name="StartupLinuxProfileDetail" xml:space="preserve">
+    <value>Eldre Linux-utgaver av Asura og utviklingsversjoner brukte samme profil. Velg hvilken profil du vil bruke fremover. Dataene blir liggende i hver sin profil.</value>
+  </data>
+  <data name="StartupLinuxProfileLegacy" xml:space="preserve">
+    <value>Bruk den eldre profilen (asura-development)</value>
+  </data>
+  <data name="StartupLinuxProfileStandard" xml:space="preserve">
+    <value>Bruk standardprofilen (asura)</value>
+  </data>
+  <data name="StartupLinuxProfileTitle" xml:space="preserve">
+    <value>Velg en profil</value>
+  </data>
   <data name="StartupLocalDataUnavailable" xml:space="preserve">
     <value>{code, select, StorageUnavailable {Lokale programdata er utilgjengelige. Dataene er i bruk eller låst. Hvis en annen kopi av Asura kjører, avslutter du den og prøver på nytt.} StorageFailure {Lokale programdata er utilgjengelige. Asura kunne ikke lese eller skrive dataene.} other {Lokale programdata er utilgjengelige.}}</value>
   </data>

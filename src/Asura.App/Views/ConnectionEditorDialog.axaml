@@ -8,6 +8,7 @@
     xmlns:components="using:Asura.App.Views.Components"
     xmlns:vm="using:Asura.App.ViewModels"
     xmlns:core="using:Asura.Core"
+    xmlns:app="using:Asura.Application"
     xmlns:controls="using:Asura.App.Controls"
     Width="760"
     Height="780"
@@ -92,6 +93,35 @@
                   IsVisible="{Binding !ShowsSshEndpointFields}" />
 
               <StackPanel Spacing="{DynamicResource ShellSpaceMd}" IsVisible="{Binding ShowsSshEndpointFields}">
+                <StackPanel Spacing="{DynamicResource ShellSpaceSm}" IsEnabled="{Binding !IsTesting}">
+                  <StackPanel DataContext="{Binding SshConfig}" Spacing="{DynamicResource ShellSpaceSm}" IsEnabled="{Binding !IsLoading}">
+                    <WrapPanel Orientation="Horizontal" ItemSpacing="{DynamicResource ShellSpaceSm}" LineSpacing="{DynamicResource ShellSpaceXs}">
+                      <Button Classes="SecondaryButton" Click="OnChooseSshConfigClick"
+                              Content="{x:Static v:ConnectionsText.SshConfigChoose}" />
+                      <Button Classes="SecondaryButton" Click="OnRefreshSshConfigClick"
+                              Content="{x:Static v:CommonText.Refresh}" IsVisible="{Binding HasSource}" />
+                    </WrapPanel>
+                    <TextBlock Classes="Muted" Text="{Binding Source}" IsVisible="{Binding HasSource}" TextWrapping="Wrap" />
+                    <TextBlock Classes="Muted" Text="{Binding Notice}" IsVisible="{Binding HasNotice}" TextWrapping="Wrap" />
+                    <StackPanel Spacing="{DynamicResource ShellSpaceSm}" IsVisible="{Binding HasAliases}">
+                      <controls:LabeledField Label="{x:Static v:ConnectionsText.SshConfigAlias}">
+                        <Grid ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
+                          <ComboBox ItemsSource="{Binding Aliases}" SelectedItem="{Binding Selected}"
+                                    HorizontalAlignment="Stretch" AutomationProperties.Name="{x:Static v:ConnectionsText.SshConfigAlias}">
+                            <ComboBox.ItemTemplate>
+                              <DataTemplate x:DataType="app:SshConfigAlias">
+                                <TextBlock Text="{Binding Name}" />
+                              </DataTemplate>
+                            </ComboBox.ItemTemplate>
+                          </ComboBox>
+                          <Button Grid.Column="1" Classes="SecondaryButton" Click="OnApplySshConfigClick"
+                                  Content="{x:Static v:CommonText.Apply}" IsEnabled="{Binding CanApply}" />
+                        </Grid>
+                      </controls:LabeledField>
+                      <TextBlock Text="{Binding Destination}" TextWrapping="Wrap" />
+                    </StackPanel>
+                  </StackPanel>
+                </StackPanel>
                 <Grid ColumnDefinitions="*,110,180" ColumnSpacing="{DynamicResource ShellSpaceSm}">
                   <controls:LabeledField Label="{x:Static v:CommonText.Host}" controls:FieldValidation.For="Host"><TextBox Text="{Binding Host}" PlaceholderText="server.example.com" /></controls:LabeledField>
                   <controls:LabeledField Grid.Column="1" Label="{x:Static v:CommonText.Port}" controls:FieldValidation.For="Port"><TextBox Text="{Binding PortText}" AutomationProperties.Name="{x:Static v:CommonText.Port}" /></controls:LabeledField>

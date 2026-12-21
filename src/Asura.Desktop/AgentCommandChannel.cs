@@ -266,6 +266,9 @@ public sealed class AgentCommandChannel : ICliAgentChannel, IDisposable
         "$ASURA_CLI" agent wait ID. If blocked, point the user to that panel for approval or sign-in.
         Prefer this workflow over a nested CLI or another app unless the user specifies otherwise.
         agents list | panels list | agent profiles
+        panels check preview|before|after KIND:PANEL_ID … (1-6 read-only checks)
+        Kinds: browser, database, docker, git, statistics, panel. Preview lists targets without reading them.
+        Before and after omit identifiers and panel content. Review the facts before saving any report.
         agent run PROFILE [--name NAME] [--role TEXT] [--task TEXT] [--split right|down | --background] [--connection REF]
         agent send TARGET TEXT | agent reply TEXT | agent inbox | agent wait TARGET | agent wait --children any|all
         agent post TARGET TEXT | agent history | agent limits MAX_WORKERS MAX_DEPTH

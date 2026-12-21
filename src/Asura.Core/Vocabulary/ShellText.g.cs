@@ -3088,6 +3088,18 @@ public static partial class ShellText
     /// <summary>Choose a workspace to recover</summary>
     public static string StartupChooseRecoveryTitle => Catalog.Get(nameof(StartupChooseRecoveryTitle));
 
+    /// <summary>Older Linux releases of Asura and development builds used the same profile. Choose which profile to use from now on. Your data stays in place in each profile.</summary>
+    public static string StartupLinuxProfileDetail => Catalog.Get(nameof(StartupLinuxProfileDetail));
+
+    /// <summary>Use the older profile (asura-development)</summary>
+    public static string StartupLinuxProfileLegacy => Catalog.Get(nameof(StartupLinuxProfileLegacy));
+
+    /// <summary>Use the standard profile (asura)</summary>
+    public static string StartupLinuxProfileStandard => Catalog.Get(nameof(StartupLinuxProfileStandard));
+
+    /// <summary>Choose a Profile</summary>
+    public static string StartupLinuxProfileTitle => Catalog.Get(nameof(StartupLinuxProfileTitle));
+
     /// <summary>{code, select, StorageUnavailable {Local application data is unavailable. The data is in use or locked. If another copy of Asura is running, quit it and try again.} StorageFailure {Local application data is unavailable. Asura couldn't read or write the data.} other {Local application data is unavailable.}}</summary>
     public static string StartupLocalDataUnavailable(string code) => Catalog.Format(nameof(StartupLocalDataUnavailable), MessageArgument.Of(code));
 

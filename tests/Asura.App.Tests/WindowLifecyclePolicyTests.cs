@@ -624,6 +624,68 @@ public sealed class WindowLifecyclePolicyTests
         Assert.Equal([ClosedWindowFate.Forgotten], fates);
     }
 
+    [Theory]
+    [InlineData(false, true, true)]
+    [InlineData(true, false, true)]
+    [InlineData(true, true, false)]
+    [InlineData(true, true, true)]
+    public async Task Restart_preflight_checks_every_window_and_quick_terminal_before_closing_anything(
+        bool discardEdits, bool endSessions, bool saveSucceeds)
+    {
+        var first = new FakeQuitWindow { Running = [Session("build")] };
+        var second = new FakeQuitWindow { DiscardsEdits = discardEdits, Saves = saveSucceeds };
+        var approved = await ApplicationQuit.ConfirmAsync(
+            [first, second],
+            () => Task.FromResult<IReadOnlyList<ActiveSessionSummary>?>([Session("quick")]),
+            census =>
+            {
+                Assert.Equal(2, census.Sessions.Count);
+                Assert.True(census.IncludesQuickTerminal);
+                return Task.FromResult(endSessions);
+            });
+
+        Assert.Equal(discardEdits && endSessions && saveSucceeds, approved);
+        Assert.True(second.WasAskedAboutEdits);
+        Assert.Equal(discardEdits, first.WasInspected);
+        Assert.Equal(discardEdits && endSessions, second.WasFlushed);
+        Assert.False(first.Closed);
+        Assert.False(second.Closed);
+    }
+
+    [Theory]
+    [InlineData("new-session", false)]
+    [InlineData("late-edit", false)]
+    [InlineData("unavailable", false)]
+    [InlineData("progress", true)]
+    public async Task Restart_checks_for_new_work_while_another_window_flushes(string change, bool expected)
+    {
+        var first = new FakeQuitWindow();
+        var terminal = Session("quick");
+        IReadOnlyList<ActiveSessionSummary>? running = [terminal];
+        var second = new FakeQuitWindow
+        {
+            OnFlushed = () =>
+            {
+                first.HasPendingWorkspaceWrites = change == "late-edit";
+                running = change switch
+                {
+                    "new-session" => [Session("quick")],
+                    "unavailable" => null,
+                    _ => [terminal with { Revision = 2 }],
+                };
+            },
+        };
+        var approved = await ApplicationQuit.ConfirmAsync(
+            [first, second],
+            () => Task.FromResult<IReadOnlyList<ActiveSessionSummary>?>(running),
+            _ => Task.FromResult(true),
+            verifyBeforeRestart: true);
+
+        Assert.Equal(expected, approved);
+        Assert.False(first.Closed);
+        Assert.False(second.Closed);
+    }
+
     private sealed class FakeQuitWindow : IQuitParticipant
     {
         public bool DiscardsEdits { get; init; } = true;
@@ -631,6 +693,21 @@ public sealed class WindowLifecyclePolicyTests
         public IReadOnlyList<ActiveSessionSummary>? Running { get; init; } = [];
 
         public bool Closes { get; init; } = true;
+
+        public bool Saves { get; init; } = true;
+
+        public bool HasPendingWorkspaceWrites { get; set; }
+
+        public Action? OnFlushed { get; init; }
+
+        public bool WasFlushed { get; private set; }
+
+        public Task<bool> FlushWorkspaceAsync()
+        {
+            WasFlushed = true;
+            OnFlushed?.Invoke();
+            return Task.FromResult(Saves);
+        }
 
         public Action? OnClosed { get; init; }
 

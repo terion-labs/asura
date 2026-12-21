@@ -216,6 +216,9 @@
   <data name="CopyValueFailed" xml:space="preserve">
     <value>Asura ei voinut kopioida valittua arvoa. {reason}</value>
   </data>
+  <data name="CountQueryRows" xml:space="preserve">
+    <value>Laske kaikki täsmäävät rivit suorittamalla kysely uudelleen</value>
+  </data>
   <data name="CsvColumnNameTooLong" xml:space="preserve">
     <value>CSV-tiedoston ensimmäisellä rivillä oleva sarakkeen nimi on pidempi kuin {limit} merkkiä. Lyhennä sitä ja tuo tiedosto uudelleen.</value>
   </data>
@@ -1061,6 +1064,9 @@
   </data>
   <data name="RowsPerPageTooltip" xml:space="preserve">
     <value>Riviä sivulla, 1–5000</value>
+  </data>
+  <data name="RowsShown" xml:space="preserve">
+    <value>Näytetyt rivit · {count, number}</value>
   </data>
   <data name="RunSqlName" xml:space="preserve">
     <value>Suorita SQL-lause</value>

@@ -25,6 +25,8 @@ public sealed class WorkspaceAutoSaveCoordinator : IDisposable
     private string? _captureError;
     private readonly CancellationTokenSource _lifetime = new();
     private CancellationTokenSource? _debounce;
+    private readonly Dictionary<WorkspaceId, RuntimeWorkspaceViewModel> _pending = [];
+    private TaskCompletionSource<bool>? _drain;
     private bool _sealed;
     private bool _disposed;
     private bool _isSavingLayout;
@@ -113,11 +115,16 @@ public sealed class WorkspaceAutoSaveCoordinator : IDisposable
     /// </summary>
     public void Queue()
     {
-        if (_sealed || _isShutdown() || AutoSaveSourceWorkspace() is null)
+        if (_sealed || _isShutdown() || AutoSaveSourceWorkspace() is not { } source
+            || _runtimeWorkspace() is not { } runtime)
         {
             return;
         }
 
+        // Navigation can change the active source while an earlier write is
+        // awaiting the catalog. Bind the runtime now, but read the current
+        // revision only when this entry reaches the front of the queue.
+        _pending[source.Value.Id] = runtime;
         _debounce?.Cancel();
         var debounce = CancellationTokenSource.CreateLinkedTokenSource(_lifetime.Token);
         _debounce = debounce;
@@ -165,55 +172,95 @@ public sealed class WorkspaceAutoSaveCoordinator : IDisposable
             return;
         }
 
-        await PersistWorkspaceAutoSaveAsync();
+        await FlushAsync();
     }
 
-    /// <summary>
-    /// Writes the pending autosave now instead of when the debounce elapses.
-    ///
-    /// Leaving a workspace is exactly when the debounce would be lost: it fires
-    /// against whichever workspace is active at the time, so a switch a second
-    /// after a change used to save the wrong one — or nothing. Every path that
-    /// changes which workspace is in front flushes first.
-    /// </summary>
-    public async Task FlushAsync()
+    /// <summary>Drain both delayed and already running writes, including edits queued during a save.</summary>
+    public async Task FlushAsync() => await DrainAsync();
+
+    internal bool HasPendingWrites => _drain is not null || _pending.Count != 0;
+
+    internal async Task<bool> FlushForCloseAsync()
     {
-        var pending = _debounce;
-        if (pending is null || pending.IsCancellationRequested || _sealed || _isShutdown())
+        if (await DrainAsync())
         {
-            return;
+            return true;
         }
 
-        pending.Cancel();
-        _debounce = null;
-        await PersistWorkspaceAutoSaveAsync();
+        _reportCaptureError?.Invoke(_captureError ?? WorkspacesText.SaveErrorFailed);
+        return false;
     }
 
-    private async Task PersistWorkspaceAutoSaveAsync()
+    private async Task<bool> DrainAsync()
     {
-        if (AutoSaveSourceWorkspace() is not { } stored || _runtimeWorkspace() is not { } runtime)
+        if (_sealed || _isShutdown())
         {
-            return;
+            return true;
         }
 
-        WorkspaceAutoSaveCapture? capture;
+        if (_drain is { } active)
+        {
+            return await active.Task;
+        }
+
+        // Publish the barrier before calling the catalog. It can notify
+        // listeners synchronously, including listeners that queue new edits.
+        var drain = new TaskCompletionSource<bool>(TaskCreationOptions.RunContinuationsAsynchronously);
+        _drain = drain;
+        var succeeded = false;
         try
         {
-            capture = await CaptureWorkspaceAutoSaveAsync(runtime, stored.Value, stored.Revision, _lifetime.Token);
-        }
-        catch (Exception exception) when (exception is
-            ArgumentException or InvalidOperationException or FormatException)
-        {
-            SecretSafeDiagnostics.WriteTraceAndStandardError(
-                "autosave.workspace-capture.failed",
-                exception);
-            return;
-        }
-        catch (OperationCanceledException) when (_lifetime.IsCancellationRequested) { return; }
+            while (_pending.Count != 0 && !_sealed && !_isShutdown())
+            {
+                var (workspaceId, runtime) = _pending.First();
+                _pending.Remove(workspaceId);
+                var pending = _debounce;
+                _debounce = null;
+                pending?.Cancel();
 
+                try
+                {
+                    if (await PersistWorkspaceAutoSaveAsync(workspaceId, runtime))
+                    {
+                        continue;
+                    }
+                }
+                catch (Exception exception) when (exception is not OutOfMemoryException)
+                {
+                    SecretSafeDiagnostics.WriteTraceAndStandardError("autosave.workspace-write.failed", exception);
+                }
+
+                // Let a subsequent edit or explicit close retry this workspace.
+                if (!_sealed && !_isShutdown())
+                {
+                    _pending.TryAdd(workspaceId, runtime);
+                }
+
+                return false;
+            }
+
+            succeeded = true;
+            return true;
+        }
+        finally
+        {
+            _drain = null;
+            drain.TrySetResult(succeeded);
+        }
+    }
+
+    private async Task<bool> PersistWorkspaceAutoSaveAsync(WorkspaceId workspaceId, RuntimeWorkspaceViewModel runtime)
+    {
+        var stored = _catalog.Snapshot.Workspaces.SingleOrDefault(item => item.Value.Id == workspaceId);
+        if (stored is not { Value.AutoSave: true })
+        {
+            return true;
+        }
+
+        var capture = await CaptureWorkspaceAutoSaveAsync(runtime, stored.Value, stored.Revision, _lifetime.Token);
         if (capture is null)
         {
-            return;
+            return _captureError is null;
         }
 
         var shape = CaptureLayoutShape(runtime);
@@ -227,18 +274,17 @@ public sealed class WorkspaceAutoSaveCoordinator : IDisposable
             _savedLayouts.Remove(runtime);
             _savedLayouts.Add(runtime, shape);
             await CleanUpOrphanedAutoSaveLayoutsAsync(capture.Workspace);
-            return;
+            return true;
         }
 
-        // A revision conflict means another writer got there first; the next
-        // change captures against the fresh revision. Anything else is logged
-        // rather than surfaced — autosave must not nag while the user works.
         if (error.Code != DefinitionStoreErrorCode.RevisionConflict)
         {
             SecretSafeDiagnosticProjection.WriteStandardError(
                 $"workspace.autosave.failed.{StoreErrorCode(error.Code)}",
                 SecretSafeDiagnosticKind.Unexpected);
         }
+
+        return false;
     }
 
     private static string StoreErrorCode(DefinitionStoreErrorCode code) => code switch
@@ -693,6 +739,7 @@ public sealed class WorkspaceAutoSaveCoordinator : IDisposable
         }
 
         _sealed = true;
+        _pending.Clear();
         var pending = _debounce;
         _debounce = null;
         pending?.Cancel();

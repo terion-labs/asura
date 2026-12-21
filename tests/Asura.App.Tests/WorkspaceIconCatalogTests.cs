@@ -67,8 +67,8 @@ public sealed class WorkspaceIconCatalogTests
     [InlineData("de", "bereitstellung", "rocket")]
     [InlineData("de", "deploy", "rocket")]
     [InlineData("de", "rocket", "rocket")]
-    [InlineData("ru", "бд", "database")]
-    [InlineData("ru", "database", "database")]
+    [InlineData("uk", "сховище", "database")]
+    [InlineData("uk", "database", "database")]
     [InlineData("ja", "本番", "rocket")]
     public void A_catalog_in_another_language_finds_icons_by_its_words_and_by_English(
         string language,

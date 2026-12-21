@@ -204,6 +204,10 @@ internal sealed class VelopackApplicationUpdateService : IApplicationUpdateServi
             }).ConfigureAwait(false);
             _log.LogInformation("Asura update restart: desktop shutdown requested.");
         }
+        catch (UpdateRestartDeclinedException)
+        {
+            SetSnapshot(Snapshot with { Stage = ApplicationUpdateStage.ReadyToRestart });
+        }
         catch (Exception exception)
         {
             // Exception messages can contain workspace paths or credentials.

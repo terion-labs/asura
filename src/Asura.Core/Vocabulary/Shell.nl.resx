@@ -2944,6 +2944,18 @@ Voert automatisch uit:
   <data name="StartupChooseRecoveryTitle" xml:space="preserve">
     <value>Kies een werkruimte om te herstellen</value>
   </data>
+  <data name="StartupLinuxProfileDetail" xml:space="preserve">
+    <value>Oudere Linux-versies van Asura en ontwikkelversies gebruikten hetzelfde profiel. Kies het profiel dat je voortaan wilt gebruiken. De gegevens van elk profiel blijven op hun plek.</value>
+  </data>
+  <data name="StartupLinuxProfileLegacy" xml:space="preserve">
+    <value>Ouder profiel gebruiken (asura-development)</value>
+  </data>
+  <data name="StartupLinuxProfileStandard" xml:space="preserve">
+    <value>Standaardprofiel gebruiken (asura)</value>
+  </data>
+  <data name="StartupLinuxProfileTitle" xml:space="preserve">
+    <value>Kies een profiel</value>
+  </data>
   <data name="StartupLocalDataUnavailable" xml:space="preserve">
     <value>{code, select, StorageUnavailable {Lokale applicatiegegevens zijn niet beschikbaar. De gegevens zijn in gebruik of vergrendeld. Als er nog een exemplaar van Asura actief is, sluit dat dan af en probeer het opnieuw.} StorageFailure {Lokale applicatiegegevens zijn niet beschikbaar. Asura kon de gegevens niet lezen of schrijven.} other {Lokale applicatiegegevens zijn niet beschikbaar.}}</value>
   </data>

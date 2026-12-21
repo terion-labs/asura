@@ -1,4 +1,5 @@
 using System.Reflection;
+using Asura.Application.ApplicationUpdates;
 using Asura.Desktop;
 using Avalonia.Controls.ApplicationLifetimes;
 
@@ -154,6 +155,62 @@ public sealed class DesktopUpdateShutdownTests
         await Assert.ThrowsAsync<InvalidOperationException>(() => request);
         Assert.False(updaterStarted);
         Assert.Equal(0, ((RecordingDesktopLifetime)(object)lifetime).ShutdownCount);
+    }
+
+    [Theory]
+    [InlineData(true)]
+    [InlineData(false)]
+    public async Task DecliningOrFailingALanguageRestartLeavesTheDesktopRunningAndDoesNotArmNextQuit(bool declined)
+    {
+        Func<Task>? scheduled = null;
+        var shutdown = new DesktopUpdateShutdown(work => scheduled = work);
+        var lifetime = DispatchProxy.Create<IClassicDesktopStyleApplicationLifetime, RecordingDesktopLifetime>();
+        var recorder = (RecordingDesktopLifetime)(object)lifetime;
+        var restart = false;
+        shutdown.Attach(lifetime, _ => Task.FromException(declined
+            ? new UpdateRestartDeclinedException()
+            : new IOException()));
+        shutdown.RequestRestart(() => restart = true);
+        await Assert.IsType<Func<Task>>(scheduled)();
+        Assert.False(restart);
+        Assert.Equal(0, recorder.ShutdownCount);
+
+        shutdown.Attach(lifetime, _ => Task.CompletedTask);
+        shutdown.Request();
+        await Assert.IsType<Func<Task>>(scheduled)();
+        Assert.False(restart);
+        Assert.Equal(1, recorder.ShutdownCount);
+    }
+
+    [Theory]
+    [InlineData(true)]
+    [InlineData(false)]
+    public async Task FailureAfterTeardownHandsControlBackToTheCurrentVersion(bool launchFails)
+    {
+        Func<Task>? scheduled = null;
+        var shutdown = new DesktopUpdateShutdown(work => scheduled = work);
+        var lifetime = DispatchProxy.Create<IClassicDesktopStyleApplicationLifetime, RecordingDesktopLifetime>();
+        var recorder = (RecordingDesktopLifetime)(object)lifetime;
+        var recoveries = 0;
+        var launches = 0;
+        shutdown.Attach(lifetime, _ => launchFails ? Task.CompletedTask : Task.FromException(new IOException()),
+            () =>
+            {
+                Assert.Equal(0, recorder.ShutdownCount);
+                recoveries++;
+                return true;
+            });
+
+        var request = shutdown.RequestAsync(() =>
+        {
+            launches++;
+            throw new IOException();
+        });
+        await Assert.IsType<Func<Task>>(scheduled)();
+        await Assert.ThrowsAsync<IOException>(() => request);
+        Assert.Equal(launchFails ? 1 : 0, launches);
+        Assert.Equal(1, recoveries);
+        Assert.Equal(1, recorder.ShutdownCount);
     }
 
     public class RecordingDesktopLifetime : DispatchProxy

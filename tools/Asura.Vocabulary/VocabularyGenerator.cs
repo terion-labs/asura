@@ -220,7 +220,7 @@ internal static class VocabularyGenerator
         return entries;
     }
 
-    /// <summary>The culture of a translated file such as <c>Git.ru.resx</c>, or null for a neutral file.</summary>
+    /// <summary>The culture of a translated file such as <c>Git.uk.resx</c>, or null for a neutral file.</summary>
     public static string? CultureOf(string fileName)
     {
         var stem = Path.GetFileNameWithoutExtension(fileName);
@@ -245,7 +245,7 @@ internal static class VocabularyGenerator
 
         if (!IsKnownCulture(culture))
         {
-            errors.Add($"{fileName}: '{culture}' is not a culture name, such as ru or pt-BR.");
+            errors.Add($"{fileName}: '{culture}' is not a culture name, such as uk or pt-BR.");
             return;
         }
 

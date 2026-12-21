@@ -157,7 +157,7 @@ internal sealed class DesktopWorkspaceRuntimeServicesFactory(
         var browserFactory = new IsolatedBrowserRendererViewFactory(
             browserRendererViewFactory,
             socksProxy);
-        var monitors = new SystemMonitorPanelSessionFactory(executor, timeProvider);
+        var monitors = new SystemMonitorPanelSessionFactory(executor, timeProvider, localRunsOnDesktop: false);
         var monitorRegistration = systemMonitorFactory.Register(
             request.WorkspaceId,
             monitors);

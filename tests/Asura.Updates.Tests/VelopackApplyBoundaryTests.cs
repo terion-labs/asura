@@ -104,6 +104,39 @@ public sealed class VelopackApplyBoundaryTests
         }
     }
 
+    [Fact]
+    public async Task DeclinedRestartKeepsTheDownloadedUpdateReadyToApply()
+    {
+        var directory = Directory.CreateTempSubdirectory("asura-updater-declined-").FullName;
+        try
+        {
+            var updater = Path.Combine(directory, "Update");
+            File.WriteAllText(updater, "test placeholder; never executed");
+            var process = new CapturingProcess();
+            var locator = new CapturingLocator("/Applications/Asura.app", directory, updater, process);
+            var attempts = 0;
+            var service = new VelopackApplicationUpdateService(
+                new DistributionIdentity(DistributionSource.GitHubRelease, ApplicationUpdateStrategy.Velopack, "stable"),
+                launch =>
+                {
+                    if (++attempts == 1) { throw new UpdateRestartDeclinedException(); }
+                    launch();
+                    return Task.CompletedTask;
+                },
+                locator);
+            await service.RestartToApplyAsync();
+            Assert.Null(process.Executable);
+            Assert.Equal(ApplicationUpdateStage.ReadyToRestart, service.Snapshot.Stage);
+            Assert.Equal(ApplicationUpdateError.None, service.Snapshot.Error);
+            await service.RestartToApplyAsync();
+            Assert.Equal(updater, process.Executable);
+        }
+        finally
+        {
+            Directory.Delete(directory, recursive: true);
+        }
+    }
+
     private sealed class CapturingLogger : IVelopackLogger
     {
         public List<string> Errors { get; } = [];

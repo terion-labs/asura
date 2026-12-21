@@ -931,7 +931,13 @@ public sealed class ManagedTerminalSessionHost : ContentControl, IManagedTermina
         _ = ApplyClipboardWriteAsync(generation, lifetime.Token);
         try
         {
-            await ReadAndApplyTerminalStateAsync(generation, lifetime.Token);
+            // Background panels keep their leases, activity and startup checks.
+            // The first visible tick fetches the current complete viewport.
+            if (IsEffectivelyVisible)
+            {
+                await ReadAndApplyTerminalStateAsync(generation, lifetime.Token);
+            }
+
             if (generation != _initializationGeneration)
             {
                 return;
@@ -940,11 +946,10 @@ public sealed class ManagedTerminalSessionHost : ContentControl, IManagedTermina
             _pollTicks++;
             if (_pollTicks % StatePollInterval == 0)
             {
-                if (_renderFramesSupported == true)
+                if (IsEffectivelyVisible && _renderFramesSupported == true
+                    && _surface.RenderFrame?.ViewportState is null)
                 {
-                    // The rich frame deliberately excludes interaction metadata
-                    // such as alternate-screen and mouse-reporting modes. Keep a
-                    // low-frequency bounded snapshot for input routing only.
+                    // Compatibility for renderers without frame-associated input modes.
                     await ReadAndApplyScreenAsync(generation, lifetime.Token);
                 }
 

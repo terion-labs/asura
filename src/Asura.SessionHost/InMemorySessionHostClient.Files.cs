@@ -93,8 +93,8 @@ public sealed partial class InMemorySessionHostClient
 
                 if (existingSnapshot.Descriptor.FileMetadata
                         is not { } existingFileMetadata
-                    || existing.Engine is not IFilePanelSession existingFiles
-                    || existingFiles.Metadata != existingFileMetadata
+                    || !existing.IsRetired && (existing.Engine is not IFilePanelSession existingFiles
+                        || existingFiles.Metadata != existingFileMetadata)
                     || existingFileMetadata.TrustedRoot
                         != request.InitialLocation)
                 {

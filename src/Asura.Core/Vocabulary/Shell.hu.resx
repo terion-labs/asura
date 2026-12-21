@@ -2944,6 +2944,18 @@ Automatikusan futtatja:
   <data name="StartupChooseRecoveryTitle" xml:space="preserve">
     <value>Válasszon egy munkaterületet a helyreállításhoz</value>
   </data>
+  <data name="StartupLinuxProfileDetail" xml:space="preserve">
+    <value>Az Asura korábbi linuxos kiadásai és fejlesztői verziói ugyanazt a profilt használták. Válassza ki a mostantól használni kívánt profilt. Az adatok mindegyik profilban a helyükön maradnak.</value>
+  </data>
+  <data name="StartupLinuxProfileLegacy" xml:space="preserve">
+    <value>Korábbi profil használata (asura-development)</value>
+  </data>
+  <data name="StartupLinuxProfileStandard" xml:space="preserve">
+    <value>Normál profil használata (asura)</value>
+  </data>
+  <data name="StartupLinuxProfileTitle" xml:space="preserve">
+    <value>Profil kiválasztása</value>
+  </data>
   <data name="StartupLocalDataUnavailable" xml:space="preserve">
     <value>{code, select, StorageUnavailable {A helyi alkalmazásadatok nem érhetők el. Az adatok használatban vannak vagy zárolva vannak. Ha az Asura egy másik példánya fut, lépjen ki belőle, és próbálja újra.} StorageFailure {A helyi alkalmazásadatok nem érhetők el. Az Asura nem tudta olvasni vagy írni az adatokat.} other {A helyi alkalmazásadatok nem érhetők el.}}</value>
   </data>

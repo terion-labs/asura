@@ -65,6 +65,12 @@ Asura is in early alpha.
 
 ### Linux
 
+**Upgrading an older Linux install?** If Asura finds data under
+`asura-development`, choose the older profile to keep using those workspaces,
+browser data and credentials in place. That profile is also used by local builds.
+Choose the standard profile for separate storage. You can
+[change the selection later](docs/development-storage.md#linux-upgrades).
+
 The Linux build is an early one. It runs on an X11 session, or on Wayland through XWayland, and needs a session D-Bus. Today it has the terminal, browser, files, database, Docker (read-only) and Kubernetes panels and the agent; the Git panel and isolated workspaces are still macOS-only, and in-app updates exist only in the AppImage. The global Quick Terminal hotkey works on X11 only. For builds after 0.1.114, the minimum is glibc 2.35, as shipped with Ubuntu 22.04. Release 0.1.114 requires glibc 2.38.
 
 Every download below has a `.sha256` file beside it on the release. Replace `linux-x64` with `linux-arm64` on 64-bit Arm.

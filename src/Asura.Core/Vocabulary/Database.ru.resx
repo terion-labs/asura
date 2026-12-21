@@ -216,6 +216,9 @@
   <data name="CopyValueFailed" xml:space="preserve">
     <value>Asura не удалось скопировать выбранное значение. {reason}</value>
   </data>
+  <data name="CountQueryRows" xml:space="preserve">
+    <value>Повторить запрос, чтобы подсчитать все подходящие строки</value>
+  </data>
   <data name="CsvColumnNameTooLong" xml:space="preserve">
     <value>Имя столбца в первой строке CSV-файла длиннее {limit} символов. Сократите его и повторите импорт.</value>
   </data>
@@ -1061,6 +1064,9 @@
   </data>
   <data name="RowsPerPageTooltip" xml:space="preserve">
     <value>Строк на странице, от 1 до 5000</value>
+  </data>
+  <data name="RowsShown" xml:space="preserve">
+    <value>Показано строк · {count, number}</value>
   </data>
   <data name="RunSqlName" xml:space="preserve">
     <value>Выполнить SQL-запрос</value>

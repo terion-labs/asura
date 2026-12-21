@@ -74,6 +74,10 @@ internal sealed class FakeTerminalSession(
 
     public int CloseCount { get; private set; }
 
+    public int DisposeCount { get; private set; }
+
+    public bool ThrowOnDispose { get; set; }
+
     public int WriteCount { get; private set; }
 
     public string? LastWrittenText { get; private set; }
@@ -796,6 +800,12 @@ internal sealed class FakeTerminalSession(
 
     public ValueTask DisposeAsync()
     {
+        DisposeCount++;
+        if (ThrowOnDispose)
+        {
+            throw new InvalidOperationException();
+        }
+
         _closed = true;
         _rendererAttached = false;
         _notifications.Writer.TryComplete();
