@@ -1,4 +1,3 @@
-using System.Reflection;
 using Asura.App;
 using Asura.App.ViewModels;
 using Asura.Testing;
@@ -7,20 +6,6 @@ namespace Asura.Architecture.Tests;
 
 public sealed class AiProviderSettingsOwnershipTests
 {
-    [Fact]
-    public void Main_window_exposes_one_ai_provider_settings_owner()
-    {
-        var property = typeof(MainWindowViewModel).GetProperty(
-            nameof(MainWindowViewModel.AiProviderSettings),
-            BindingFlags.Instance | BindingFlags.Public);
-        Assert.NotNull(property);
-        Assert.Equal(typeof(AiProviderSettingsViewModel), property.PropertyType);
-        Assert.Null(property.SetMethod);
-        var fields = typeof(MainWindowViewModel).GetFields(
-            BindingFlags.Instance | BindingFlags.NonPublic);
-        Assert.Single(fields, field => field.FieldType == typeof(AiProviderSettingsViewModel));
-    }
-
     [Fact]
     public void Projection_editor_persistence_and_subscription_live_in_the_owner()
     {

@@ -93,8 +93,9 @@ public sealed class AgentApprovalCardViewContractTests
     {
         var document = LoadComponent();
         var target = Assert.Single(document.Descendants(), element =>
-            AttributeValue(element, "Text") == "{Binding AgentChat.PendingApproval.TargetDisplayTitle, Converter={x:Static ac:AgentTextConverters.ApprovalTargetIn}}");
+            AttributeValue(element, "Text") == "{Binding AgentChat.PendingApproval.ApprovalDestination, Converter={x:Static ac:AgentTextConverters.ApprovalTargetIn}}");
         Assert.Equal("In Production", AgentText.ApprovalTargetIn("Production"));
+        Assert.Equal("Wrap", AttributeValue(target, "TextWrapping"));
         Assert.DoesNotContain(target.Ancestors(), element => element.Name.LocalName == "Expander");
     }
 

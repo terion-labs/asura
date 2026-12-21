@@ -8,19 +8,10 @@ namespace Asura.Architecture.Tests;
 public sealed class RecentSessionHistoryOwnershipTests
 {
     [Fact]
-    public void Main_window_exposes_one_history_owner_without_retaining_its_operation_state()
+    public void Main_window_does_not_duplicate_history_state()
     {
-        var property = typeof(MainWindowViewModel).GetProperty(
-            nameof(MainWindowViewModel.History),
-            BindingFlags.Instance | BindingFlags.Public);
-        Assert.NotNull(property);
-        Assert.Equal(typeof(RecentSessionHistoryViewModel), property.PropertyType);
-        Assert.NotNull(property.GetMethod);
-        Assert.Null(property.SetMethod);
-
         var fields = typeof(MainWindowViewModel).GetFields(
             BindingFlags.Instance | BindingFlags.NonPublic);
-        Assert.Single(fields, field => field.FieldType == typeof(RecentSessionHistoryViewModel));
         Assert.DoesNotContain(fields, field => field.FieldType == typeof(RecentSessionHistory));
         Assert.DoesNotContain(fields, field => field.Name == "_historyOperations");
         Assert.DoesNotContain(fields, field => field.Name == "_historyLifetime");

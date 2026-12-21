@@ -2159,6 +2159,47 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
         Assert.Equal(binding.LeaseId, stopped.LeaseId);
     }
 
+    [Fact]
+    public async Task Restart_pauses_existing_windows_but_accepts_dialog_input_and_restores_after_cancel()
+    {
+        using var timeout = new CancellationTokenSource(TimeSpan.FromSeconds(25));
+        await using var session = HeadlessSessions.StartNew(typeof(SqlEditorHeadlessApplication));
+        Assert.True(await session.Dispatch(async () =>
+        {
+            var first = new Window();
+            var second = new Window();
+            var disabled = new Window { IsEnabled = false };
+            first.Show();
+            second.Show();
+            try
+            {
+                using (new App.RestartInputGuard([first, second, disabled]))
+                {
+                    Assert.False(first.IsEnabled);
+                    Assert.False(second.IsEnabled);
+                    var prompt = new Window();
+                    var confirmation = prompt.ShowDialog<bool>(second);
+                    Assert.True(prompt.IsEnabled);
+                    prompt.Close(false);
+                    Assert.False(await confirmation);
+                    Assert.False(first.IsEnabled);
+                    Assert.False(second.IsEnabled);
+                }
+
+                Assert.True(first.IsEnabled);
+                Assert.True(second.IsEnabled);
+                Assert.False(disabled.IsEnabled);
+                return true;
+            }
+            finally
+            {
+                first.Close();
+                second.Close();
+                disabled.Close();
+            }
+        }, timeout.Token));
+    }
+
     [Theory]
     [InlineData(SessionCloseOutcome.Cancelled, "update.restart.session-close.cancelled")]
     [InlineData(SessionCloseOutcome.EngineFailed, "update.restart.session-close.engine-failed")]
@@ -3097,6 +3138,39 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
         Assert.DoesNotContain(
             recorder.CurrentWorkspace!.Workspace.Tabs.SelectMany(tab => tab.Panels),
             graphPanel => graphPanel.SessionId == staleSessionId);
+    }
+
+    [Fact]
+    public async Task Closing_a_window_retries_failed_autosave_before_releasing_its_panels()
+    {
+        var snapshot = CreateCatalogSnapshot();
+        var workspace = snapshot.Workspaces.Single(item => item.Value.Id == WorkspaceId).Value;
+        var autosave = new WorkspaceDefinition(workspace.Id, workspace.SchemaVersion,
+            workspace.Name, workspace.Description, workspace.Accent, workspace.Entries, autoSave: true);
+        var (client, _) = CreateSessionClient();
+        var catalog = DispatchProxy.Create<IDefinitionCatalog, RecordingAutoSaveCatalogProxy>();
+        var proxy = (RecordingAutoSaveCatalogProxy)(object)catalog;
+        proxy.Snapshot = snapshot with { Workspaces = [Store(autosave)] };
+        proxy.BatchError = new DefinitionStoreError(DefinitionStoreErrorCode.StorageFailure, "write failed");
+        using var viewModel = CreateViewModel(client, catalog);
+        Assert.True(await viewModel.OpenWorkspaceAsync(WorkspaceId));
+        var closed = false;
+        var presenter = new ShellClosePresentation(
+            () => Task.FromResult(true), (_, _) => Task.FromResult(true),
+            _ => Task.FromResult(true), _ => Task.CompletedTask,
+            () => { }, () => { }, () => closed = true);
+        var close = new ShellCloseCoordinator(viewModel, presenter, CancellationToken.None);
+
+        viewModel.WorkspaceAutoSave.Queue();
+        await close.RequestWindowCloseAsync();
+        Assert.False(closed);
+        Assert.False(close.IsWindowCloseApproved);
+        Assert.Null(proxy.SavedWorkspace);
+        Assert.False(string.IsNullOrWhiteSpace(viewModel.OperationError));
+        proxy.BatchError = null;
+        await close.RequestWindowCloseAsync();
+        Assert.True(closed);
+        Assert.Equal(WorkspaceId, proxy.SavedWorkspace?.Id);
     }
 
     [Fact]
@@ -4272,6 +4346,38 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
         Assert.Equal(
             [browserWorkspace.Id, statisticsWorkspace.Id],
             factory.CreatedWorkspaceIds);
+    }
+
+    private static async Task RunLauncherAsync(
+        Func<MainWindow, MainWindowViewModel, RecordingSessionClient, Task> test,
+        bool multipleWorkspaces = false)
+    {
+        using var timeout = new CancellationTokenSource(TimeSpan.FromSeconds(25));
+        await using var session = HeadlessSessions.StartNew(typeof(SqlEditorHeadlessApplication));
+        Assert.True(await session.Dispatch(async () =>
+        {
+            var (client, recorder) = CreateSessionClient();
+            // The recorder has a single graph. Cross-workspace focus needs
+            // the host to retain both graphs and validate the addressed IDs.
+            await using var host = multipleWorkspaces
+                ? new InMemorySessionHostClient(new FakeTerminalSessionFactory(), new DesktopLifecyclePolicy())
+                : null;
+            using var model = CreateViewModel(host ?? client, CreateCatalogSnapshot(),
+                databaseConnectionCatalog: new RedisPanelFixtures.StubCatalog());
+            Assert.True(await model.OpenWorkspaceAsync(WorkspaceId));
+            var window = new MainWindow { DataContext = model, Width = 1400, Height = 1200 };
+            window.Show();
+            try
+            {
+                window.UpdateLayout();
+                await test(window, model, recorder);
+                return true;
+            }
+            finally
+            {
+                window.Close();
+            }
+        }, timeout.Token));
     }
 
     [Fact]

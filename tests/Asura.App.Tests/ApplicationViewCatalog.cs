@@ -4,52 +4,45 @@ namespace Asura.Testing;
 
 internal sealed class ApplicationViewCatalog
 {
-    private readonly IReadOnlyList<ApplicationViewDocument> _documents;
-    private readonly IReadOnlyList<(string Path, string Source)> _codeBehindDocuments;
+    // Root-only tests do not need to parse XAML. The two source indexes
+    // are shared read-only snapshots for the lifetime of the test process.
+    private static readonly ApplicationViewCatalog Shared = new();
+    private readonly Lazy<ApplicationViewDocument[]> _views;
+    private readonly Lazy<(string Path, string Source)[]> _sources;
 
-    private ApplicationViewCatalog(
-        string repositoryRoot,
-        IReadOnlyList<ApplicationViewDocument> documents,
-        IReadOnlyList<(string Path, string Source)> codeBehindDocuments)
+    private ApplicationViewCatalog()
     {
-        RepositoryRoot = repositoryRoot;
-        _documents = documents;
-        _codeBehindDocuments = codeBehindDocuments;
+        RepositoryRoot = FindRepositoryRoot();
+        var viewsRoot = Path.Combine(
+            RepositoryRoot,
+            "src",
+            "Asura.App",
+            "Views");
+        _views = new(() =>
+        {
+            var documents = Directory
+                .EnumerateFiles(viewsRoot, "*.axaml", SearchOption.AllDirectories)
+                .Order(StringComparer.Ordinal)
+                .Select(path => new ApplicationViewDocument(
+                    path,
+                    XamlVocabulary.Load(path, LoadOptions.SetLineInfo)))
+                .ToArray();
+            Assert.NotEmpty(documents);
+            return documents;
+        });
+        _sources = new(() => [.. Directory
+            .EnumerateFiles(viewsRoot, "*.cs", SearchOption.AllDirectories)
+            .Order(StringComparer.Ordinal)
+            .Select(path => (Path: path, Source: File.ReadAllText(path)))]);
     }
 
     public string RepositoryRoot { get; }
 
-    public static ApplicationViewCatalog Load()
-    {
-        var repositoryRoot = FindRepositoryRoot();
-        var viewsRoot = Path.Combine(
-            repositoryRoot,
-            "src",
-            "Asura.App",
-            "Views");
-        var documents = Directory
-            .EnumerateFiles(viewsRoot, "*.axaml", SearchOption.AllDirectories)
-            .Order(StringComparer.Ordinal)
-            .Select(path => new ApplicationViewDocument(
-                path,
-                XamlVocabulary.Load(path, LoadOptions.SetLineInfo)))
-            .ToArray();
-        var codeBehindDocuments = Directory
-            .EnumerateFiles(viewsRoot, "*.cs", SearchOption.AllDirectories)
-            .Order(StringComparer.Ordinal)
-            .Select(path => (Path: path, Source: File.ReadAllText(path)))
-            .ToArray();
-
-        Assert.NotEmpty(documents);
-        return new ApplicationViewCatalog(
-            repositoryRoot,
-            documents,
-            codeBehindDocuments);
-    }
+    public static ApplicationViewCatalog Load() => Shared;
 
     public OwnedApplicationViewElement FindUniqueNamedElement(string name)
     {
-        var matches = _documents
+        var matches = _views.Value
             .SelectMany(document => Elements(document)
                 .Where(element => string.Equals(
                     AttributeValue(element, "Name"),
@@ -72,7 +65,7 @@ internal sealed class ApplicationViewCatalog
         string description,
         Func<XElement, bool> predicate)
     {
-        var matches = _documents
+        var matches = _views.Value
             .Where(document => Elements(document).Any(predicate))
             .ToArray();
 
@@ -86,7 +79,7 @@ internal sealed class ApplicationViewCatalog
 
     public string FindUniqueCodeBehindSourceContaining(string text)
     {
-        var matches = _codeBehindDocuments
+        var matches = _sources.Value
             .Where(document => document.Source.Contains(
                 text,
                 StringComparison.Ordinal))
@@ -105,7 +98,7 @@ internal sealed class ApplicationViewCatalog
         ArgumentException.ThrowIfNullOrWhiteSpace(typeName);
         var filePrefix = $"{typeName}.";
         var declaration = $"partial class {typeName}";
-        var matches = _codeBehindDocuments
+        var matches = _sources.Value
             .Where(document =>
                 Path.GetFileName(document.Path).StartsWith(
                     filePrefix,

@@ -1,4 +1,5 @@
 using Asura.Application;
+using Asura.Application.ApplicationUpdates;
 using Avalonia.Controls.ApplicationLifetimes;
 using Avalonia.Threading;
 
@@ -10,6 +11,7 @@ internal sealed class DesktopUpdateShutdown
     private readonly Action<Func<Task>> _schedule;
     private IClassicDesktopStyleApplicationLifetime? _lifetime;
     private Func<CancellationToken, Task>? _quiesce;
+    private Func<bool>? _recoverCommittedRestart;
     private bool _requestActive;
 
     public DesktopUpdateShutdown()
@@ -24,7 +26,8 @@ internal sealed class DesktopUpdateShutdown
 
     public void Attach(
         IClassicDesktopStyleApplicationLifetime lifetime,
-        Func<CancellationToken, Task> quiesce)
+        Func<CancellationToken, Task> quiesce,
+        Func<bool>? recoverCommittedRestart = null)
     {
         ArgumentNullException.ThrowIfNull(lifetime);
         ArgumentNullException.ThrowIfNull(quiesce);
@@ -32,6 +35,7 @@ internal sealed class DesktopUpdateShutdown
         {
             _lifetime = lifetime;
             _quiesce = quiesce;
+            _recoverCommittedRestart = recoverCommittedRestart;
         }
     }
 
@@ -41,10 +45,17 @@ internal sealed class DesktopUpdateShutdown
         {
             _lifetime = null;
             _quiesce = null;
+            _recoverCommittedRestart = null;
         }
     }
 
     public void Request() => _ = BeginRequest(beforeShutdown: null);
+
+    public void RequestRestart(Action restart)
+    {
+        ArgumentNullException.ThrowIfNull(restart);
+        _ = BeginRequest(beforeShutdown: null, restart);
+    }
 
     public Task RequestAsync(Action beforeShutdown)
     {
@@ -52,7 +63,7 @@ internal sealed class DesktopUpdateShutdown
         return BeginRequest(beforeShutdown);
     }
 
-    private Task BeginRequest(Action? beforeShutdown)
+    private Task BeginRequest(Action? beforeShutdown, Action? restart = null)
     {
         IClassicDesktopStyleApplicationLifetime lifetime;
         Func<CancellationToken, Task> quiesce;
@@ -83,7 +94,7 @@ internal sealed class DesktopUpdateShutdown
             {
                 try
                 {
-                    await QuiesceAndShutdownAsync(lifetime, quiesce, beforeShutdown);
+                    await QuiesceAndShutdownAsync(lifetime, quiesce, beforeShutdown, restart);
                     completion.SetResult();
                 }
                 catch (Exception exception)
@@ -108,16 +119,18 @@ internal sealed class DesktopUpdateShutdown
     private async Task QuiesceAndShutdownAsync(
         IClassicDesktopStyleApplicationLifetime lifetime,
         Func<CancellationToken, Task> quiesce,
-        Action? beforeShutdown)
+        Action? beforeShutdown,
+        Action? restart)
     {
+        var shutdownStarted = false;
         try
         {
             try
             {
                 await quiesce(CancellationToken.None);
             }
-            catch (Exception exception) when (beforeShutdown is null
-                && exception is not OutOfMemoryException)
+            catch (Exception exception) when (beforeShutdown is null && restart is null
+                && exception is not (OutOfMemoryException or UpdateRestartDeclinedException))
             {
                 SecretSafeDiagnosticProjection.WriteStandardError(
                     "desktop.update-restart-quiesce.failed",
@@ -138,14 +151,32 @@ internal sealed class DesktopUpdateShutdown
                 }
             }
 
-            // Failed preparation or updater launch must not silently close the
-            // app. The update service owns reporting those failures to the user.
+            // Set relaunch arguments only after permission and preparation.
+            // A declined restart must not leave them armed for a later Quit.
             beforeShutdown?.Invoke();
+            restart?.Invoke();
+            shutdownStarted = true;
             lifetime.Shutdown();
         }
-        catch (Exception exception) when (beforeShutdown is null
-            && exception is not OutOfMemoryException)
+        catch (UpdateRestartDeclinedException) when (beforeShutdown is null)
         {
+            // No updater is waiting for a result. Keep the desktop usable.
+        }
+        catch (Exception exception) when (exception is not OutOfMemoryException)
+        {
+            if (!shutdownStarted && ReferenceEquals(_lifetime, lifetime)
+                && _recoverCommittedRestart?.Invoke() == true)
+            {
+                // The old UI has been disposed. End this lifetime and let
+                // Program relaunch this version after releasing the profile.
+                lifetime.Shutdown();
+            }
+
+            if (beforeShutdown is not null)
+            {
+                throw;
+            }
+
             SecretSafeDiagnosticProjection.WriteStandardError(
                 "desktop.update-restart-shutdown.failed",
                 exception);

@@ -315,6 +315,10 @@
   <data name="LogSearchWatermark" xml:space="preserve">
     <value>Search this container’s logs</value>
   </data>
+  <data name="LogWindowClipped" xml:space="preserve">
+    <value>Some log lines omitted</value>
+    <comment>Persistent Docker log status after a burst or retention limit. The download button retrieves the full log.</comment>
+  </data>
   <data name="LogsErrorTitle" xml:space="preserve">
     <value>Docker logs</value>
     <comment>Title of an error notice about container logs.</comment>

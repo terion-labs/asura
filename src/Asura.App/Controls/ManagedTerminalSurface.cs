@@ -408,8 +408,14 @@ public sealed class ManagedTerminalSurface : Control
             return;
         }
 
+        var previousTitle = WindowTitle;
         _renderFrame = frame;
         _snapshotIsNewerThanFrame = false;
+        if (!string.Equals(previousTitle, WindowTitle, StringComparison.Ordinal))
+        {
+            UpdateAccessibleName();
+        }
+
         RemoveUnusedKittyBitmaps(frame.KittyGraphics.Images.Keys);
         UpdateAccessibleText();
         UpdateAutomationStatus();
@@ -451,8 +457,8 @@ public sealed class ManagedTerminalSurface : Control
             || IsInteractionModalVisible
             || lines == 0
             || _snapshot is null
-            || _snapshot.IsAlternateScreen
-            || _snapshot.IsMouseTrackingEnabled)
+            || IsAlternateScreen
+            || IsMouseTrackingEnabled)
         {
             return false;
         }
@@ -895,7 +901,7 @@ public sealed class ManagedTerminalSurface : Control
     {
         if (!_isInputReady
             || IsInteractionModalVisible
-            || _snapshot is not { IsMouseTrackingEnabled: true }
+            || !IsMouseTrackingEnabled
             || modifiers.HasFlag(AvaloniaKeyModifiers.Shift))
         {
             return ValueTask.FromResult(false);
@@ -1055,11 +1061,11 @@ public sealed class ManagedTerminalSurface : Control
             return;
         }
 
-        if (_snapshot is { IsAlternateScreen: false, IsMouseTrackingEnabled: false }
+        if (_snapshot is not null && !IsAlternateScreen && !IsMouseTrackingEnabled
             && ManagedTerminalInput.TryMapScrollShortcut(
                 e.Key,
                 e.KeyModifiers,
-                Math.Max(1, _snapshot.Rows - 1),
+                Math.Max(1, ViewportRowCount - 1),
                 out var scrollInput))
         {
             e.Handled = true;
@@ -1163,7 +1169,7 @@ public sealed class ManagedTerminalSurface : Control
         e.Pointer.Capture(this);
         e.Handled = true;
         var useLocalSelection = button == TerminalMouseButton.Left
-            && (_snapshot?.IsMouseTrackingEnabled != true
+            && (!IsMouseTrackingEnabled
                 || e.KeyModifiers.HasFlag(AvaloniaKeyModifiers.Shift));
         if (useLocalSelection)
         {
@@ -1171,7 +1177,7 @@ public sealed class ManagedTerminalSurface : Control
             return;
         }
 
-        if (_snapshot?.IsMouseTrackingEnabled != true)
+        if (!IsMouseTrackingEnabled)
         {
             e.Pointer.Capture(null);
             e.Handled = false;
@@ -1202,7 +1208,7 @@ public sealed class ManagedTerminalSurface : Control
             return;
         }
 
-        if (_snapshot?.IsMouseTrackingEnabled != true)
+        if (!IsMouseTrackingEnabled)
         {
             return;
         }
@@ -1255,7 +1261,7 @@ public sealed class ManagedTerminalSurface : Control
         };
         if (button != TerminalMouseButton.None)
         {
-            e.Handled = _snapshot?.IsMouseTrackingEnabled == true;
+            e.Handled = IsMouseTrackingEnabled;
             ObserveInputAsync(SubmitMouseAsync(
                 button,
                 TerminalMouseEventKind.Up,
@@ -1297,7 +1303,7 @@ public sealed class ManagedTerminalSurface : Control
 
         var up = e.Delta.Y > 0;
         e.Handled = true;
-        if (_snapshot.IsMouseTrackingEnabled)
+        if (IsMouseTrackingEnabled)
         {
             ObserveInputAsync(SubmitMouseAsync(
                 up ? TerminalMouseButton.WheelUp : TerminalMouseButton.WheelDown,
@@ -1305,7 +1311,7 @@ public sealed class ManagedTerminalSurface : Control
                 e.GetPosition(this),
                 e.KeyModifiers).AsValueTask());
         }
-        else if (!_snapshot.IsAlternateScreen)
+        else if (!IsAlternateScreen)
         {
             ObserveInputAsync(ScrollViewportAsync(up ? -3 : 3).AsValueTask());
         }
@@ -1802,7 +1808,7 @@ public sealed class ManagedTerminalSurface : Control
             return TerminalText.CopyTurnedOff;
         }
 
-        return _snapshot?.IsMouseTrackingEnabled == true
+        return IsMouseTrackingEnabled
             ? TerminalText.NoSelectionMouse
             : TerminalText.NoSelection;
     }
@@ -2595,6 +2601,15 @@ public sealed class ManagedTerminalSurface : Control
         ? AvaloniaKeyModifiers.Meta
         : AvaloniaKeyModifiers.Control;
 
+    private TerminalViewportState? ViewportState => _snapshotIsNewerThanFrame ? null : _renderFrame?.ViewportState;
+
+    private bool IsMouseTrackingEnabled =>
+        ViewportState?.IsMouseTrackingEnabled ?? _snapshot?.IsMouseTrackingEnabled == true;
+
+    private bool IsAlternateScreen => ViewportState?.IsAlternateScreen ?? _snapshot?.IsAlternateScreen == true;
+
+    private string? WindowTitle => ViewportState is { } state ? state.WindowTitle : _snapshot?.WindowTitle;
+
     private int ViewportRowCount => _renderFrame?.Rows ?? _snapshot?.Rows ?? 0;
 
     private int ViewportColumnCount => _renderFrame?.Columns ?? _snapshot?.Columns ?? 0;
@@ -2835,7 +2850,7 @@ public sealed class ManagedTerminalSurface : Control
         int lines,
         CancellationToken cancellationToken)
     {
-        if (_snapshot?.IsAlternateScreen == true)
+        if (IsAlternateScreen)
         {
             return 0;
         }
@@ -2965,7 +2980,7 @@ public sealed class ManagedTerminalSurface : Control
     private void UpdateAccessibleName() =>
         AutomationProperties.SetName(
             this,
-            TerminalAccessibleName(AccessibleTitle, _snapshot?.WindowTitle));
+            TerminalAccessibleName(AccessibleTitle, WindowTitle));
 
     /// <summary>
     /// Keeps the accessible text current and gathers new output for the next
@@ -2984,7 +2999,7 @@ public sealed class ManagedTerminalSurface : Control
         var output = _accessibleText.Update(
             CurrentLines(),
             CurrentCursorPosition().Row,
-            _snapshot?.IsAlternateScreen == true,
+            IsAlternateScreen,
             rebaseline);
         if (output.Count > 0 && IsUserWorkingHere)
         {
@@ -3022,7 +3037,7 @@ public sealed class ManagedTerminalSurface : Control
         // iTerm2. Shift asks for the terminal's own menu instead, as it does for
         // selection.
         return secondaryClick
-            && (_snapshot?.IsMouseTrackingEnabled != true
+            && (!IsMouseTrackingEnabled
                 || modifiers.HasFlag(AvaloniaKeyModifiers.Shift));
     }
 
@@ -3184,10 +3199,10 @@ public sealed class ManagedTerminalSurface : Control
     {
         // The parts join as a list: "24 rows by 80 columns, normal screen, input ready".
         var parts = new List<string>(5);
-        if (_snapshot is { } snapshot)
+        if (_snapshot is not null || ViewportState is not null)
         {
-            parts.Add(TerminalText.StatusSize(snapshot.Rows, snapshot.Columns));
-            parts.Add(snapshot.IsAlternateScreen
+            parts.Add(TerminalText.StatusSize(ViewportRowCount, ViewportColumnCount));
+            parts.Add(IsAlternateScreen
                 ? TerminalText.StatusAlternateScreen
                 : TerminalText.StatusNormalScreen);
         }

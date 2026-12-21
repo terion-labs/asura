@@ -47,9 +47,17 @@ public sealed partial class App
         }
     }
 
+    private void ResumeFolderRequests()
+    {
+        if (!IsQuitting && _folderOpens.Count != 0)
+        {
+            Dispatcher.UIThread.Post(OpenRequestedFolders, DispatcherPriority.Background);
+        }
+    }
+
     private void OpenRequestedFolders()
     {
-        if (_folderOpens.Count == 0 || _desktopExitStarted || _quitApproved)
+        if (_folderOpens.Count == 0 || IsQuitting)
         {
             return;
         }

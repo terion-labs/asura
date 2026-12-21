@@ -682,6 +682,31 @@ public sealed class ManagedTerminalSurfaceTests
     }
 
     [Fact]
+    public async Task FrameModeChangesRouteMouseInputBeforeAnotherScreenSnapshot()
+    {
+        var sink = new RecordingInputSink();
+        var surface = new ManagedTerminalSurface { InputSink = sink, Profile = Profile() };
+        surface.UpdateSnapshot(Snapshot(mouseTracking: false, columns: 1, rows: 1));
+        surface.SetInputReady(true);
+        surface.UpdateRenderFrame(Frame(1, tracking: true));
+        Assert.True(await ClickAsync());
+        surface.UpdateRenderFrame(Frame(2, tracking: false));
+        Assert.False(await ClickAsync());
+        Assert.Single(sink.Mouse);
+
+        ValueTask<bool> ClickAsync() => surface.SubmitMouseAsync(
+            TerminalMouseButton.Left, TerminalMouseEventKind.Down, new Point(1, 1), AvaloniaKeyModifiers.None);
+
+        static TerminalRenderFrame Frame(int revision, bool tracking) => new(
+            revision, 1, 1,
+            [new TerminalRenderRow(0,
+                [new TerminalRenderCell("x", TerminalRenderCellWidth.Narrow, TerminalCellColor.Default, TerminalCellColor.Default)])],
+            new TerminalRenderCursor(TerminalCursorVisualStyle.Block, false, false, false),
+            new TerminalRenderDelta(TerminalRenderDamageKind.None),
+            ViewportState: new TerminalViewportState(tracking, tracking, false, null, 0, 0));
+    }
+
+    [Fact]
     public async Task Input_is_suppressed_until_the_host_marks_the_surface_ready()
     {
         var sink = new RecordingInputSink();

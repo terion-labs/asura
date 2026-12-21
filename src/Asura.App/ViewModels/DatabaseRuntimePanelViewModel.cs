@@ -107,6 +107,9 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel, ISqlQ
     private string? _rawQuerySql;
     private IReadOnlyList<DatabaseColumnDescriptor> _rawQueryColumns = [];
     private bool _rawQueryCanBrowse;
+    private bool _unknownQueryTotal;
+    private int _shownQueryRows;
+    private CancellationTokenSource? _statementCancellation;
     private bool _hasNextPage;
     private long _totalRows;
     private string _pageLimitText = PreviewRows.ToString(CultureInfo.InvariantCulture);
@@ -221,6 +224,12 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel, ISqlQ
         RunQueryCommand = new AsyncActionCommand(
             RunQueryAsync,
             () => !IsBusy && IsConnected && !HasPendingChanges);
+        CountQueryCommand = new AsyncActionCommand(
+            CountQueryAsync,
+            () => CanCountQuery);
+        StopQueryCommand = new AsyncActionCommand(
+            StopQueryAsync,
+            () => _statementCancellation is { IsCancellationRequested: false });
         // Recovery may construct this panel during application startup. A
         // stored database or tunnel credential must not make that construction
         // open the OS credential store before the user presses Connect.
@@ -277,6 +286,41 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel, ISqlQ
     public DatabaseConnectionProfileId? SavedConnectionId => _savedConnection?.Id;
 
     public string? SavedConnectionName => _savedConnection?.Name;
+
+    // Use only display identities here. Never put the connection string or
+    // its driver-specific options in a label, even on an unsaved connection.
+    public string QueryDestination
+    {
+        get
+        {
+            if (!IsConnected)
+            {
+                return string.Empty;
+            }
+
+            string? endpoint = null;
+            try
+            {
+                var details = ParseConnectionDetails();
+                var kind = Uri.CheckHostName(details.Host);
+                if (details.Host is { Length: > 0 } host && kind != UriHostNameType.Unknown)
+                {
+                    var label = kind == UriHostNameType.IPv6 ? $"[{host.Trim('[', ']')}]" : host;
+                    endpoint = details.Port is > 0 and <= 65535
+                        ? string.Create(CultureInfo.InvariantCulture, $"{label}:{details.Port}")
+                        : label;
+                }
+            }
+            catch (Exception exception) when (exception is ArgumentException or FormatException)
+            {
+                // A driver may only expose a database name.
+            }
+
+            return string.Join(" · ", new[] { SavedConnectionName, _tunnelConnection?.Name, endpoint, CurrentDatabaseLabel }
+                .Where(value => !string.IsNullOrWhiteSpace(value))
+                .Distinct(StringComparer.Ordinal));
+        }
+    }
 
     public bool CanStorePassword =>
         _passwordPersister is not null
@@ -453,6 +497,16 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel, ISqlQ
     public ICommand ReconnectCommand { get; }
 
     public ICommand RunQueryCommand { get; }
+
+    public ICommand CountQueryCommand { get; }
+
+    public ICommand StopQueryCommand { get; }
+
+    public bool IsStatementRunning => _statementCancellation is not null;
+
+    public bool ShowQueryCount => _unknownQueryTotal && _rawQueryCanBrowse && _resultSource == DatabaseResultSource.RawQuery;
+
+    private bool CanCountQuery => ShowQueryCount && CanRefreshTable && IsConnected && _rawQuerySql is not null;
 
     public DatabaseWorkspaceMode SelectedMode
     {
@@ -873,7 +927,9 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel, ISqlQ
     /// The matching-row count as the pager states it: "6 rows", in the reader's
     /// own digit grouping.
     /// </summary>
-    public string TotalRowsText => DatabaseText.RowCountPlain(TotalRows);
+    public string TotalRowsText => _unknownQueryTotal
+        ? DatabaseText.RowsShown(_shownQueryRows)
+        : DatabaseText.RowCountPlain(TotalRows);
 
     /// <summary>
     /// Where the page on screen sits in the result: "Page 2 of 5" when the
@@ -1633,6 +1689,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel, ISqlQ
                     : [table.Descriptor.Name, table.KindLabel],
                 widths))];
         // The pager counts what the grid shows: every object, on one page.
+        _unknownQueryTotal = false;
         _totalRows = _allTables.Count;
         _hasNextPage = false;
         _tableQuery = _tableQuery with { Offset = 0 };
@@ -2763,6 +2820,49 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel, ISqlQ
         }
     }
 
+    private async Task StopQueryAsync()
+    {
+        if (_statementCancellation is { } cancellation)
+        {
+            await cancellation.CancelAsync();
+        }
+    }
+
+    internal async Task CountQueryAsync()
+    {
+        if (!CanCountQuery || _rawQuerySql is not { } source)
+        {
+            return;
+        }
+
+        // Count the displayed source, never an unsent edit in the SQL box.
+        var query = _tableQuery;
+        var columns = _rawQueryColumns;
+        await RunGuardedAsync(DatabaseOperation.RunStatement, async cancellationToken =>
+        {
+            var connectionString = await ResolveEffectiveConnectionStringAsync(cancellationToken);
+            var count = await _client.CountQueryRowsAsync(
+                SelectedDriver.Id, connectionString, _tunnelConnection, source, columns, query.Filters, cancellationToken);
+            cancellationToken.ThrowIfCancellationRequested();
+            if (!ReferenceEquals(query, _tableQuery) || !ReferenceEquals(columns, _rawQueryColumns))
+            {
+                return;
+            }
+
+            _totalRows = count;
+            _unknownQueryTotal = false;
+            OnPropertyChanged(nameof(TotalRows));
+            OnPropertyChanged(nameof(TotalRowsText));
+            OnPropertyChanged(nameof(PagePositionText));
+        });
+    }
+
+    private static bool HasUnambiguousColumns(DatabaseQueryPage result)
+    {
+        var names = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        return result.Columns.All(column => !string.IsNullOrWhiteSpace(column.Name) && names.Add(column.Name));
+    }
+
     private async Task ExecuteQueryAsync(string sql) =>
         await RunGuardedAsync(DatabaseOperation.RunStatement, async cancellationToken =>
         {
@@ -2783,31 +2883,29 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel, ISqlQ
                     sql,
                     MaxRows,
                     cancellationToken);
+            // The grid uses ordinals, but sorting, filtering and edits use names.
+            canBrowse = canBrowse && HasUnambiguousColumns(page);
             var match = _queryProvenanceCandidate is null || !canBrowse
                 ? null
                 : DatabaseQueryProvenanceResolver.ResolveExactTableProjection(
                     page,
                     [.. _allTables.Select(table => table.Descriptor)],
                     _queryProvenanceCandidate);
+            // A Stop racing a confirmed response must not hide a committed
+            // statement or suppress schema invalidation.
+            if (_lifetime.IsCancellationRequested)
+            {
+                return;
+            }
+
             var query = DatabaseTableQuery.FirstPage(MaxRows);
-            var totalRows = canBrowse && page.Columns.Count > 0
-                ? await _client.CountQueryRowsAsync(
-                    SelectedDriver.Id,
-                    connectionString,
-                    _tunnelConnection,
-                    sql,
-                    page.Columns,
-                    query.Filters,
-                    cancellationToken)
-                : page.ValueRows.Count;
-            cancellationToken.ThrowIfCancellationRequested();
             ApplyRawQueryPage(
                 new DatabaseTablePage(
                     page,
                     0,
                     MaxRows,
                     page.Truncated,
-                    totalRows),
+                    page.Truncated ? 0 : page.ValueRows.Count),
                 match?.Details,
                 sql,
                 query,
@@ -2839,7 +2937,8 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel, ISqlQ
 
     private async Task LoadRawQueryAsync(DatabaseTableQuery requestedQuery)
     {
-        if (_rawQuerySql is null
+        if (!_rawQueryCanBrowse
+            || _rawQuerySql is null
             || _rawQueryColumns.Count == 0
             || _lifetime.IsCancellationRequested)
         {
@@ -3020,20 +3119,12 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel, ISqlQ
                 cancellationToken);
             try
             {
-                var totalRows = await _client.CountQueryRowsAsync(
-                    SelectedDriver.Id,
-                    connectionString,
-                    _tunnelConnection,
-                    sourceSql,
-                    _rawQueryColumns,
-                    query.Filters,
-                    cancellationToken);
                 return new DatabaseTablePage(
                     PreserveRawQueryColumnContext(result),
                     0,
                     query.Limit,
                     result.Truncated,
-                    totalRows);
+                    result.Truncated ? 0 : result.ValueRows.Count);
             }
             catch
             {
@@ -3048,7 +3139,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel, ISqlQ
             _tunnelConnection,
             sourceSql,
             _rawQueryColumns,
-            query,
+            query with { SkipQueryCounts = true },
             cancellationToken);
         return page with { Result = PreserveRawQueryColumnContext(page.Result) };
     }
@@ -3093,12 +3184,14 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel, ISqlQ
     {
         var result = page.Result;
         var isNewSource = !string.Equals(_rawQuerySql, sourceSql, StringComparison.Ordinal);
+        if (canBrowse is null && !HasUnambiguousColumns(result))
+        {
+            details = null;
+            _rawQueryCanBrowse = false;
+        }
         var isExplicitSourceExecution = canBrowse is not null;
         _rawQuerySql = sourceSql;
-        if (canBrowse is not null)
-        {
-            _rawQueryCanBrowse = canBrowse.Value;
-        }
+        _rawQueryCanBrowse = canBrowse ?? _rawQueryCanBrowse;
         if (isNewSource || isExplicitSourceExecution || _rawQueryColumns.Count == 0)
         {
             _rawQueryColumns = [.. result.Columns];
@@ -3141,8 +3234,8 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel, ISqlQ
         Indexes = [];
         _deletedRows.Clear();
         SelectRow(null);
-        ApplyPagerState(page, requestedQuery);
         _resultSource = DatabaseResultSource.RawQuery;
+        ApplyPagerState(page, requestedQuery);
         var selectedFilterColumnName = FilterColumn?.Name;
         var selectedFilterOperator = FilterOperator?.Operator;
         FilterColumns = [.. result.Columns
@@ -3300,8 +3393,8 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel, ISqlQ
         FilterOperator = FilterOperators.FirstOrDefault(option =>
                 option.Operator == selectedFilterOperator)
             ?? FilterOperators.FirstOrDefault();
-        ApplyPagerState(page, requestedQuery);
         _resultSource = resultSource;
+        ApplyPagerState(page, requestedQuery);
         if (resultSource == DatabaseResultSource.StructuredTable)
         {
             _rawQuerySql = null;
@@ -3376,6 +3469,9 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel, ISqlQ
 
     private void ApplyPagerState(DatabaseTablePage page, DatabaseTableQuery requestedQuery)
     {
+        _unknownQueryTotal = _resultSource == DatabaseResultSource.RawQuery
+            && (page.HasMore || page.Result.Truncated || (page.Offset > 0 && page.Result.ValueRows.Count == 0));
+        _shownQueryRows = page.Result.ValueRows.Count;
         _hasNextPage = page.HasMore;
         _totalRows = page.TotalRows;
         _tableQuery = requestedQuery with { Offset = page.Offset, Limit = page.Limit };
@@ -3444,6 +3540,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel, ISqlQ
         _rawQueryColumns = [];
         _rawQueryCanBrowse = false;
         _hasNextPage = false;
+        _unknownQueryTotal = false;
         _totalRows = 0;
         PageLimitText = PreviewRows.ToString(CultureInfo.InvariantCulture);
         _deletedRows.Clear();
@@ -3563,6 +3660,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel, ISqlQ
     {
         OnPropertyChanged(nameof(ConnectionSummary));
         OnPropertyChanged(nameof(CurrentDatabaseLabel));
+        OnPropertyChanged(nameof(QueryDestination));
         OnPropertyChanged(nameof(CanMutateRows));
         OnPropertyChanged(nameof(CanDeleteSelectedRow));
         OnPropertyChanged(nameof(CanDuplicateSelectedRow));
@@ -3573,6 +3671,8 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel, ISqlQ
         OnPropertyChanged(nameof(CanChangeConnection));
         OnPropertyChanged(nameof(CanFilterTable));
         OnPropertyChanged(nameof(CanRefreshTable));
+        OnPropertyChanged(nameof(ShowQueryCount));
+        OnPropertyChanged(nameof(IsStatementRunning));
         OnPropertyChanged(nameof(CanSortTable));
         OnPropertyChanged(nameof(CanChangePageLimit));
         OnPropertyChanged(nameof(CanGoToPreviousPage));
@@ -3718,6 +3818,9 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel, ISqlQ
         }
 
         var activity = kind == DatabaseOperation.RunStatement ? QueryActivity : null;
+        using var statement = activity is null ? null : CancellationTokenSource.CreateLinkedTokenSource(_lifetime.Token);
+        _statementCancellation = statement;
+        var token = statement?.Token ?? _lifetime.Token;
         activity?.Start(DateTimeOffset.UtcNow);
         bool? succeeded = null;
         IsBusy = true;
@@ -3725,11 +3828,13 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel, ISqlQ
         OnPropertyChanged(nameof(StatusText));
         try
         {
-            await operation(_lifetime.Token);
+            await operation(token);
             succeeded = true;
         }
-        catch (OperationCanceledException) when (_lifetime.IsCancellationRequested)
+        catch (OperationCanceledException) when (token.IsCancellationRequested)
         {
+            // The worker reports a lost outcome after dispatch as an IOException.
+            // Keep that on the normal error path even if Stop was requested.
         }
         catch (Exception exception) when (IsRecoverableDatabaseException(exception))
         {
@@ -3738,6 +3843,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel, ISqlQ
         }
         finally
         {
+            _statementCancellation = null;
             activity?.End(succeeded);
             IsBusy = false;
             OnPropertyChanged(nameof(StatusText));
@@ -4546,6 +4652,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel, ISqlQ
 
     private void PublishConnectionStatus()
     {
+        OnPropertyChanged(nameof(QueryDestination));
         OnPropertyChanged(nameof(ConnectionStatusTone));
         OnPropertyChanged(nameof(ConnectionStatusLabel));
     }
@@ -4578,5 +4685,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel, ISqlQ
         (ToggleConnectionCommand as AsyncActionCommand)?.RaiseCanExecuteChanged();
         (ReconnectCommand as AsyncActionCommand)?.RaiseCanExecuteChanged();
         (RunQueryCommand as AsyncActionCommand)?.RaiseCanExecuteChanged();
+        (CountQueryCommand as AsyncActionCommand)?.RaiseCanExecuteChanged();
+        (StopQueryCommand as AsyncActionCommand)?.RaiseCanExecuteChanged();
     }
 }

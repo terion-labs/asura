@@ -278,7 +278,8 @@ public sealed class ProcessResourceSamplerTests
             TimeSpan.FromHours(3),
             processes.Length,
             Array.AsReadOnly(processes),
-            false);
+            false,
+            Environment.ProcessorCount);
 
     private static RawProcessObservation Process(
         int processId,

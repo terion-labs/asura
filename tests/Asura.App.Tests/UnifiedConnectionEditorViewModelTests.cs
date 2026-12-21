@@ -1,3 +1,4 @@
+using System.Text;
 using Asura.App.ViewModels;
 using Asura.Application;
 using Asura.Core;
@@ -6,6 +7,105 @@ namespace Asura.App.Tests;
 
 public sealed class UnifiedConnectionEditorViewModelTests
 {
+    [Fact]
+    public async Task Ssh_config_refresh_changes_only_the_preview_until_explicit_apply()
+    {
+        var editor = CreateEditor();
+        editor.SelectedType = editor.TypeOptions.Single(type =>
+            type.TerminalKind == ConnectionKind.Ssh && !type.GitRepository);
+        var terminal = editor.Terminal;
+        terminal.Host = "before.test";
+        terminal.Authentication = ConnectionAuthenticationChoice.SshAgent;
+        terminal.PortText = "invalid";
+        var picker = terminal.SshConfig;
+        var config = """
+            Host production
+              HostName api.test
+              User deploy
+              StrictHostKeyChecking no
+              IdentityFile /private/secret
+            """;
+        Task<Stream> Open() => Task.FromResult<Stream>(new MemoryStream(Encoding.UTF8.GetBytes(config)));
+        await picker.ReadAsync("/home/local/.ssh/config", Open, CancellationToken.None);
+        Assert.Equal("/home/local/.ssh/config", picker.Source);
+        Assert.Equal("production", picker.Selected?.Name);
+        Assert.Contains("IdentityFile", picker.Notice, StringComparison.Ordinal);
+        Assert.DoesNotContain("/private", picker.Notice, StringComparison.Ordinal);
+        Assert.Contains("deploy@api.test", picker.Destination, StringComparison.Ordinal);
+        Assert.Equal("before.test", terminal.Host);
+        Assert.Equal("invalid", terminal.PortText);
+        Assert.Empty(editor.Name);
+        editor.ApplySshConfigAlias();
+        Assert.Equal("production", editor.Name);
+        Assert.Equal("api.test", terminal.Host);
+        Assert.Equal("22", terminal.PortText);
+        Assert.Equal("deploy", terminal.Username);
+        Assert.Equal(SshHostKeyPolicy.Strict, terminal.HostKeyPolicy);
+        Assert.Equal(ConnectionAuthenticationChoice.SshAgent, terminal.Authentication);
+        Assert.Empty(terminal.SecretReference);
+
+        editor.Name = "Keep this name";
+        config = "Host another\nHost production\n HostName updated.test\n User admin\n Port 2222";
+        await picker.ReadAsync("/home/local/.ssh/config", Open, CancellationToken.None);
+        Assert.Equal("production", picker.Selected?.Name);
+        Assert.Contains("admin@updated.test", picker.Destination, StringComparison.Ordinal);
+        Assert.Equal("api.test", terminal.Host);
+        editor.ApplySshConfigAlias();
+        var saved = terminal.CreateSaveRequest().Profile;
+        Assert.Equal("Keep this name", saved.Name);
+        Assert.Equal(new ConnectionEndpoint.Ssh("updated.test", 2222, "admin"), saved.Endpoint);
+
+        config = "Host another";
+        await picker.ReadAsync("/home/local/.ssh/config", Open, CancellationToken.None);
+        Assert.Null(picker.Selected);
+        Assert.False(picker.CanApply);
+        editor.ApplySshConfigAlias();
+        Assert.Equal("updated.test", terminal.Host);
+    }
+
+    [Theory]
+    [InlineData("another.test", 22, "ops", true)]
+    [InlineData("server.test", 2222, "ops", true)]
+    [InlineData("server.test", 22, "deploy", true)]
+    [InlineData("SERVER.test", 22, "ops", false)]
+    public void Changing_an_SSH_destination_requires_explicit_credential_selection(
+        string host, int port, string user, bool changed)
+    {
+        var editor = CreateEditor();
+        editor.SelectedType = editor.TypeOptions.Single(type =>
+            type.TerminalKind == ConnectionKind.Ssh && !type.GitRepository);
+        var terminal = editor.Terminal;
+        terminal.Host = "server.test";
+        terminal.Username = "ops";
+        terminal.Authentication = ConnectionAuthenticationChoice.PrivateKey;
+        terminal.SecretReference = "key-ref";
+        terminal.PassphraseSecretReference = "phrase-ref";
+        terminal.SshConfig.ShowPreview("config", new SshConfigPreview(
+            [new SshConfigAlias("alias", new ConnectionEndpoint.Ssh(host, port, user))], [], false));
+
+        editor.ApplySshConfigAlias();
+
+        Assert.Equal(ConnectionAuthenticationChoice.PrivateKey, terminal.Authentication);
+        Assert.Equal(changed ? string.Empty : "key-ref", terminal.SecretReference);
+        Assert.Equal(changed ? string.Empty : "phrase-ref", terminal.PassphraseSecretReference);
+        Assert.Equal(SshHostKeyPolicy.Strict, terminal.HostKeyPolicy);
+    }
+
+    [Fact]
+    public async Task A_failed_SSH_refresh_discards_stale_suggestions_and_sensitive_failure_details()
+    {
+        var editor = CreateEditor();
+        var picker = editor.Terminal.SshConfig;
+        await picker.ReadAsync("config", () => Task.FromResult<Stream>(new MemoryStream("Host stale"u8.ToArray())),
+            CancellationToken.None);
+        Assert.True(picker.CanApply);
+        await picker.ReadAsync("config", () => throw new IOException("private failure"), CancellationToken.None);
+        Assert.False(picker.CanApply);
+        Assert.Empty(picker.Aliases);
+        Assert.NotNull(picker.Notice);
+        Assert.DoesNotContain("private failure", picker.Notice, StringComparison.Ordinal);
+    }
+
     [Fact]
     public async Task Inline_database_tunnel_requires_exact_host_key_review_and_keeps_its_draft_identity()
     {

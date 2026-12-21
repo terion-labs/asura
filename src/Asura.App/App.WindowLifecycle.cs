@@ -1,6 +1,7 @@
 using Asura.App.ViewModels;
 using Asura.App.Views;
 using Asura.Application;
+using Asura.Application.ApplicationUpdates;
 using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Controls;
@@ -190,6 +191,7 @@ public sealed partial class App
         {
             _quitClosedWindows.Clear();
             _quitInProgress = false;
+            ResumeFolderRequests();
         }
     }
 
@@ -208,6 +210,65 @@ public sealed partial class App
         }
     }
 
+    // Only the windows already present are paused. Each confirmation dialog
+    // opens separately and stays interactive, including for an inactive owner.
+    internal sealed class RestartInputGuard : IDisposable
+    {
+        private readonly Window[] _enabled;
+
+        internal RestartInputGuard(IEnumerable<Window> windows)
+        {
+            _enabled = [.. windows.Where(window => window.IsEnabled)];
+            foreach (var window in _enabled)
+            {
+                window.IsEnabled = false;
+            }
+        }
+
+        public void Dispose()
+        {
+            foreach (var window in _enabled)
+            {
+                window.IsEnabled = true;
+            }
+        }
+    }
+
+    private async Task ConfirmRestartAsync()
+    {
+        if (_quitApproved)
+        {
+            // Quit has already checked every window and Quick Terminal.
+            return;
+        }
+
+        if (_quitInProgress || _desktopExitStarted)
+        {
+            throw new UpdateRestartDeclinedException();
+        }
+
+        _quitInProgress = true;
+        try
+        {
+            var windows = OpenMainWindows();
+            if (!await ApplicationQuit.ConfirmAsync(
+                [.. windows.Select(window => new MainWindowQuitParticipant(window))],
+                InspectQuickTerminalAsync,
+                census => CloseConfirmation(windows).ConfirmAsync(
+                    () => Confirmations.QuitApplication(census),
+                    ActiveMainWindow()),
+                verifyBeforeRestart: true)
+                || !windows.SequenceEqual(OpenMainWindows()))
+            {
+                throw new UpdateRestartDeclinedException();
+            }
+        }
+        finally
+        {
+            _quitInProgress = false;
+        }
+    }
+
     private sealed class MainWindowQuitParticipant(MainWindow window) : IQuitParticipant
     {
         public Task<bool> ConfirmDiscardPendingEditsAsync() =>
@@ -217,6 +278,14 @@ public sealed partial class App
             window.DataContext is MainWindowViewModel viewModel
                 ? await viewModel.InspectRunningSessionsAsync(CancellationToken.None)
                 : [];
+
+        public Task<bool> FlushWorkspaceAsync() =>
+            window.DataContext is MainWindowViewModel viewModel
+                ? viewModel.WorkspaceAutoSave.FlushForCloseAsync()
+                : Task.FromResult(true);
+
+        public bool HasPendingWorkspaceWrites =>
+            window.DataContext is MainWindowViewModel viewModel && viewModel.WorkspaceAutoSave.HasPendingWrites;
 
         public Task<bool> CloseForQuitAsync() => window.CloseForQuitAsync();
     }
@@ -346,7 +415,7 @@ public sealed partial class App
         var showQuickTerminal = new NativeMenuItem { Header = WorkspacesText.MenuShowQuickTerminal };
         showQuickTerminal.Click += (_, _) =>
         {
-            if (_quickTerminalController is { IsVisible: false } controller && !_quitApproved)
+            if (_quickTerminalController is { IsVisible: false } controller && !IsQuitting)
             {
                 controller.Toggle();
             }
@@ -377,7 +446,7 @@ public sealed partial class App
     /// </summary>
     public void ShowOrOpenMainWindow()
     {
-        if (_desktopExitStarted || _quitApproved)
+        if (IsQuitting)
         {
             return;
         }

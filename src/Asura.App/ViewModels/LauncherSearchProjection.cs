@@ -13,12 +13,13 @@ internal static class LauncherSearchProjection
         ArgumentNullException.ThrowIfNull(candidates);
         var normalizedQuery = query?.Trim() ?? string.Empty;
 
+        var words = normalizedQuery.Split((char[]?)null, StringSplitOptions.RemoveEmptyEntries);
         return [.. candidates
             .Select((candidate, sourceIndex) => new
             {
                 Candidate = candidate,
                 SourceIndex = sourceIndex,
-                Score = Score(candidate, normalizedQuery),
+                Score = Score(candidate, normalizedQuery, words),
             })
             .Where(item => item.Score != NoMatch)
             .OrderBy(item => item.Score)
@@ -69,7 +70,7 @@ internal static class LauncherSearchProjection
             ? items.FirstOrDefault(item => item.IsAvailable)
             : items.FirstOrDefault(item =>
                 item.IsAvailable
-                && string.Equals(StableTargetId(item.Target), StableTargetId(preferredTarget), StringComparison.Ordinal))
+                && item.Target.IdentifiesSameAs(preferredTarget))
                 ?? items.FirstOrDefault(item => item.IsAvailable);
     }
 
@@ -77,7 +78,7 @@ internal static class LauncherSearchProjection
         LauncherSearchResultViewModel? selected) =>
         selected is { IsAvailable: true } ? selected.Target : null;
 
-    private static int Score(LauncherSearchResultViewModel candidate, string query)
+    private static int Score(LauncherSearchResultViewModel candidate, string query, string[] words)
     {
         if (query.Length == 0)
         {
@@ -87,7 +88,7 @@ internal static class LauncherSearchProjection
         var titleScore = MatchScore(candidate.Title, query);
         if (titleScore != NoMatch)
         {
-            return titleScore;
+            return titleScore == 0 && candidate.Target is LauncherSearchTarget.OpenPanel ? -1 : titleScore;
         }
 
         // The group label is in the current language, so "Verbindung" finds a
@@ -97,7 +98,19 @@ internal static class LauncherSearchProjection
             .Select(term => MatchScore(term, query))
             .DefaultIfEmpty(NoMatch)
             .Min();
-        return secondaryScore == NoMatch ? NoMatch : secondaryScore + 30;
+        if (secondaryScore != NoMatch)
+        {
+            return secondaryScore + 30;
+        }
+
+        // Rank an exact phrase above words scattered across workspace, tab,
+        // panel or connection names. Every word must occur somewhere.
+        return words.Length > 1 && words.All(word =>
+            candidate.Title.Contains(word, StringComparison.OrdinalIgnoreCase)
+            || candidate.Group.Contains(word, StringComparison.OrdinalIgnoreCase)
+            || candidate.SearchTerms.Any(term => term.Contains(word, StringComparison.OrdinalIgnoreCase)))
+            ? 60
+            : NoMatch;
     }
 
     private static int MatchScore(string value, string query)
@@ -117,6 +130,8 @@ internal static class LauncherSearchProjection
 
     private static string StableTargetId(LauncherSearchTarget target) => target switch
     {
+        LauncherSearchTarget.OpenPanel panel =>
+            $"open:{panel.WorkspaceId.Value}:{panel.TabId.Value}:{panel.PanelId.Value}",
         LauncherSearchTarget.CreatePanel createPanel => $"create:{createPanel.Kind}",
         LauncherSearchTarget.Command command =>
             $"command:{command.Id.Value}{command.InvocationKey}",

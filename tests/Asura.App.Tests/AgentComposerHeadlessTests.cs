@@ -799,17 +799,29 @@ public sealed partial class AgentChatViewModelTests
                 var visibleButtons = toolbar.Children
                     .OfType<Button>()
                     .Where(button => button.IsEffectivelyVisible)
-                    .OrderBy(button => button.Bounds.Left)
                     .ToArray();
                 Assert.Equal(5, visibleButtons.Length);
-                for (var index = 1; index < visibleButtons.Length; index++)
+                for (var index = 0; index < visibleButtons.Length; index++)
                 {
-                    Assert.True(
-                        visibleButtons[index - 1].Bounds.Right
-                            <= visibleButtons[index].Bounds.Left,
-                        $"{AutomationProperties.GetName(visibleButtons[index - 1])} "
-                            + "overlaps "
-                            + AutomationProperties.GetName(visibleButtons[index]));
+                    var button = visibleButtons[index];
+                    Assert.True(button.Bounds.Width > 0);
+                    Assert.True(button.Bounds.Right <= toolbar.Bounds.Width);
+                    foreach (var other in visibleButtons.Skip(index + 1))
+                    {
+                        Assert.False(button.Bounds.Intersects(other.Bounds),
+                            $"{AutomationProperties.GetName(button)} overlaps {AutomationProperties.GetName(other)}");
+                    }
+                }
+                var accessButton = Assert.IsType<Button>(view.FindControl<Button>("AgentAccessModeButton"));
+                var mode = Assert.Single(accessButton.GetVisualDescendants().OfType<TextBlock>(),
+                    block => string.Equals(block.Text, viewModel.AccessModeLabel, StringComparison.Ordinal));
+                Assert.DoesNotContain(mode.TextLayout.TextLines, line => line.HasCollapsed);
+                Assert.Contains(viewModel.AccessModeLabel, AutomationProperties.GetHelpText(accessButton), StringComparison.Ordinal);
+                var picker = Assert.IsType<Button>(view.FindControl<Button>("AgentModelPickerButton"));
+                Assert.Equal(viewModel.SelectedModelName, AutomationProperties.GetHelpText(picker));
+                if (toolbar.Bounds.Width <= 500)
+                {
+                    Assert.True(accessButton.Bounds.Bottom <= picker.Bounds.Top);
                 }
 
                 context.Flyout!.ShowAt(context);
@@ -840,6 +852,7 @@ public sealed partial class AgentChatViewModelTests
 
                 Assert.Equal("Full Access", viewModel.AccessModeLabel);
                 Assert.Equal(0, runtime.EnableFullAccessCount);
+                Assert.Contains("rest of this run", AutomationProperties.GetHelpText(access), StringComparison.Ordinal);
                 Assert.False(access.Flyout.IsOpen);
 
                 access.Flyout.ShowAt(access);

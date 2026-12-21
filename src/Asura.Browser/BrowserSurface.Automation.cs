@@ -357,7 +357,7 @@ public sealed partial class BrowserSurface
     {
         try
         {
-            await Task.Delay(pending.Deadline, pending.DeadlineCancellation.Token)
+            await Task.Delay(pending.Deadline, _timeProvider, pending.DeadlineCancellation.Token)
                 .ConfigureAwait(false);
         }
         catch (OperationCanceledException)

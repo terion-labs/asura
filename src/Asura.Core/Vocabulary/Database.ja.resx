@@ -216,6 +216,9 @@
   <data name="CopyValueFailed" xml:space="preserve">
     <value>Asuraは選択した値をコピーできませんでした。{reason}</value>
   </data>
+  <data name="CountQueryRows" xml:space="preserve">
+    <value>クエリを再実行して一致するすべての行を数える</value>
+  </data>
   <data name="CsvColumnNameTooLong" xml:space="preserve">
     <value>CSVファイルの1行目にある列名が{limit}文字を超えています。短くしてから再度インポートしてください。</value>
   </data>
@@ -1061,6 +1064,9 @@
   </data>
   <data name="RowsPerPageTooltip" xml:space="preserve">
     <value>1ページあたりの行数（1〜5000）</value>
+  </data>
+  <data name="RowsShown" xml:space="preserve">
+    <value>表示行数 · {count, number}</value>
   </data>
   <data name="RunSqlName" xml:space="preserve">
     <value>SQL 文を実行</value>

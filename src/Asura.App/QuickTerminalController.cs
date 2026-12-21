@@ -141,7 +141,7 @@ public sealed class QuickTerminalController : IDisposable
     public void Toggle()
     {
         ObjectDisposedException.ThrowIf(_disposed, this);
-        if (_isShuttingDown)
+        if (_isShuttingDown || Avalonia.Application.Current is App { IsQuitting: true })
         {
             return;
         }

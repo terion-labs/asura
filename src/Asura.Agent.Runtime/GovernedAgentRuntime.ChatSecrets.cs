@@ -1,3 +1,4 @@
+using System.Collections.Immutable;
 using Asura.Application;
 using Asura.Core;
 
@@ -64,6 +65,47 @@ public sealed partial class GovernedAgentRuntime
         return _chatSecrets.ResolveTextAsync(reference, SecretUseKind.ChatLocalReveal, cancellationToken);
     }
 
+    private sealed record ProtectedHistory(
+        IReadOnlyList<AgentChatMessage> Source,
+        long Revision,
+        IReadOnlyList<AgentChatMessage> Messages);
+
+    private ProtectedHistory? _protectedHistory;
+
+    // Called under _gate. Only CopyMessages creates nonempty runtime histories.
+    // Keep the original identity for cancellation and question withdrawal.
+    private GovernedAgentSnapshot ProtectSnapshotUnsafe(
+        GovernedAgentSnapshot snapshot,
+        WorkspaceChatSecrets secrets)
+    {
+        while (true)
+        {
+            var revision = secrets.ProtectionRevision;
+            var history = _protectedHistory;
+            if (history is null || history.Revision != revision || !ReferenceEquals(history.Source, snapshot.Messages))
+            {
+                history = new(snapshot.Messages, revision, CopyMessages(snapshot.Messages));
+            }
+
+            // Provisional text is never cached. A later fragment can complete
+            // a secret whose prefix was not recognizable on the previous read.
+            var text = ProtectStreamingText(snapshot.ProvisionalAssistantText);
+            var reasoning = ProtectStreamingText(snapshot.ProvisionalReasoningSummary);
+            if (secrets.ProtectionRevision != revision)
+            {
+                continue;
+            }
+
+            _protectedHistory = snapshot.Messages is ImmutableArray<AgentChatMessage> ? history : null;
+            return snapshot with
+            {
+                Messages = history.Messages,
+                ProvisionalAssistantText = text,
+                ProvisionalReasoningSummary = reasoning,
+            };
+        }
+    }
+
     private AgentChatMessage ProtectPresentationMessage(AgentChatMessage message)
     {
         if (_chatSecrets is null)
@@ -71,8 +113,21 @@ public sealed partial class GovernedAgentRuntime
             return message;
         }
         var content = _chatSecrets.Protect(message.Content);
-        var images = message.Images?.Select(image => image with { FileName = _chatSecrets.Protect(image.FileName).Text }).ToArray();
-        var files = message.Files?.Select(file => _chatSecrets.Protect(file).Text).ToArray();
+        var images = message.Images?.Select(image =>
+        {
+            var name = _chatSecrets.Protect(image.FileName).Text;
+            var attachment = image.Attachment;
+            if (attachment is not null && !string.Equals(attachment.FileName, name, StringComparison.Ordinal))
+            {
+                // A new disclosure can make an earlier filename sensitive.
+                // The preview carries its own copy of that name.
+                attachment = name.Length <= AgentImageAttachment.MaximumFileNameLength
+                    ? new AgentImageAttachment(name, attachment.MediaType, attachment.Content)
+                    : null;
+            }
+            return image with { FileName = name, Attachment = attachment };
+        }).ToImmutableArray();
+        var files = message.Files?.Select(file => _chatSecrets.Protect(file).Text).ToImmutableArray();
         var reasoning = message.ReasoningSummary is { } summary ? _chatSecrets.Protect(summary) : null;
         return message with
         {
@@ -80,7 +135,8 @@ public sealed partial class GovernedAgentRuntime
             ReasoningSummary = reasoning?.Text,
             Images = images,
             Files = files,
-            HiddenReferences = [.. (message.HiddenReferences ?? []).Concat(content.References).Concat(reasoning?.References ?? []).Distinct()],
+            HiddenReferences = (ImmutableArray<ChatHiddenReference>)[.. (message.HiddenReferences ?? [])
+                .Concat(content.References).Concat(reasoning?.References ?? []).Distinct()],
         };
     }
 

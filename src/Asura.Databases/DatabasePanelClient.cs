@@ -1249,6 +1249,15 @@ public sealed partial class DatabasePanelClient : IDatabasePanelClient, IAsyncDi
                             Truncated = true,
                         }
                         : result;
+                    if (query.SkipQueryCounts)
+                    {
+                        // A non-empty last page (or an empty first page) establishes
+                        // the total. Zero otherwise means the total is unknown.
+                        var complete = !hasLookAheadRow && (query.Offset == 0 || pageResult.ValueRows.Count > 0);
+                        return new DatabaseTablePage(pageResult, query.Offset, requestedLimit, hasLookAheadRow,
+                            complete ? (long)query.Offset + pageResult.ValueRows.Count : 0);
+                    }
+
                     var filteredRows = await ExecuteCountAsync(
                             connection,
                             dialect.BuildQueryCount(sourceSql, sourceColumns, query.Filters),

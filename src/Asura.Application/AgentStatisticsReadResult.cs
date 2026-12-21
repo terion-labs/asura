@@ -8,7 +8,7 @@ public sealed record AgentStatisticsReadResult
     internal AgentStatisticsReadResult(
         DateTimeOffset capturedAtUtc,
         TimeSpan hostUptime,
-        int logicalProcessorCount,
+        int? logicalProcessorCount,
         int enumeratedProcessCount,
         int observedProcessCount,
         double? observedCpuPercent,
@@ -42,7 +42,7 @@ public sealed record AgentStatisticsReadResult
 
     public TimeSpan HostUptime { get; }
 
-    public int LogicalProcessorCount { get; }
+    public int? LogicalProcessorCount { get; }
 
     public int EnumeratedProcessCount { get; }
 
@@ -59,7 +59,7 @@ public sealed record AgentStatisticsReadResult
     private static void Validate(
         DateTimeOffset capturedAtUtc,
         TimeSpan hostUptime,
-        int logicalProcessorCount,
+        int? logicalProcessorCount,
         int enumeratedProcessCount,
         int observedProcessCount,
         double? observedCpuPercent,
@@ -79,7 +79,11 @@ public sealed record AgentStatisticsReadResult
             throw new ArgumentOutOfRangeException(nameof(hostUptime));
         }
 
-        ArgumentOutOfRangeException.ThrowIfLessThan(logicalProcessorCount, 1);
+        if (logicalProcessorCount is <= 0 || logicalProcessorCount is null && observedCpuPercent is not null)
+        {
+            throw new ArgumentOutOfRangeException(nameof(logicalProcessorCount));
+        }
+
         ArgumentOutOfRangeException.ThrowIfNegative(enumeratedProcessCount);
         ArgumentOutOfRangeException.ThrowIfNegative(observedProcessCount);
         ArgumentOutOfRangeException.ThrowIfNegative(observedWorkingSetBytes);

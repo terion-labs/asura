@@ -2048,6 +2048,142 @@ public sealed class DatabaseRuntimePanelViewModelTests
     }
 
     [Fact]
+    public async Task Stop_cannot_hide_an_already_confirmed_write()
+    {
+        var client = new FakeDatabasePanelClient();
+        using var panel = new DatabaseRuntimePanelViewModel(PanelInstanceId.New(), "Database", client,
+            driverId: "sqlite", connectionString: "Data Source=demo.db");
+        await panel.Initialization;
+        panel.QueryText = "UPDATE people SET active = 1";
+        client.PendingQuery = token =>
+        {
+            panel.StopQueryCommand.Execute(null);
+            Assert.True(token.IsCancellationRequested);
+            return Task.FromResult(new DatabaseQueryPage([], [], false, 3, TimeSpan.FromMilliseconds(5)));
+        };
+
+        await panel.RunQueryAsync();
+        Assert.Equal(Asura.Core.Vocabulary.DatabaseText.RowsAffectedSummary(3, "5"), panel.ResultSummary);
+        Assert.Null(panel.ErrorMessage);
+    }
+
+    [Theory]
+    [InlineData("staging.example.test", "staging.example.test:5432 · orders")]
+    [InlineData("prod.example.test", "prod.example.test:5432 · orders")]
+    [InlineData("user:secret@prod.example.test", "orders")]
+    public async Task Run_target_displays_only_safe_endpoint_fields(string host, string expected)
+    {
+        var client = new FakeDatabasePanelClient
+        {
+            ConnectionDetails = new(Host: host, Port: 5432, Database: "orders", Password: "secret", Options: "token=secret"),
+        };
+        using var panel = new DatabaseRuntimePanelViewModel(PanelInstanceId.New(), "Database", client,
+            driverId: "sqlite", connectionString: "Data Source=orders");
+        await panel.Initialization;
+        Assert.Equal(expected, panel.QueryDestination);
+    }
+
+    [Fact]
+    public async Task Duplicate_labels_keep_both_cells_and_do_not_trigger_name_based_operations()
+    {
+        var client = new FakeDatabasePanelClient { DuplicateQueryLabels = true, QueryProvenance = QueryProvenanceShape.Exact };
+        using var panel = new DatabaseRuntimePanelViewModel(PanelInstanceId.New(), "Database", client,
+            driverId: "sqlite", connectionString: "Data Source=demo.db");
+        await panel.Initialization;
+        await panel.PreviewTableAsync(panel.Tables[0]);
+        panel.QueryText = "SELECT id, name AS id FROM people";
+        await panel.RunQueryAsync();
+
+        Assert.Null(panel.ErrorMessage);
+        Assert.Equal(1, client.QueryCallCount);
+        Assert.Equal(0, client.CountCallCount);
+        Assert.Equal(["id", "id"], panel.ResultColumns.Select(column => column.Name), StringComparer.Ordinal);
+        Assert.Equal(["1", "Ada"], panel.ResultRows[0].Cells.Select(cell => cell.Text), StringComparer.Ordinal);
+        Assert.Equal(2, panel.TotalRows);
+        Assert.False(panel.CanSortTable);
+        Assert.False(panel.CanEditRows);
+        Assert.False(panel.CanFilterTable);
+        Assert.False(panel.ShowQueryCount);
+    }
+
+    [Fact]
+    public async Task Truncated_results_survive_a_failed_count_and_refresh_never_requests_a_total()
+    {
+        var client = new FakeDatabasePanelClient { TruncateQuery = true, TableTotalRows = 750 };
+        using var panel = new DatabaseRuntimePanelViewModel(PanelInstanceId.New(), "Database", client,
+            driverId: "sqlite", connectionString: "Data Source=demo.db");
+        await panel.Initialization;
+        const string source = "SELECT id, name FROM people";
+        panel.QueryText = source;
+        await panel.RunQueryAsync();
+
+        Assert.Equal(1, client.QueryCallCount);
+        Assert.Equal(0, client.CountCallCount);
+        Assert.True(panel.CountQueryCommand.CanExecute(null));
+        Assert.Equal("Page 1", panel.PagePositionText);
+        Assert.Equal(0, panel.TotalRows);
+        var rows = panel.ResultRows;
+        panel.QueryText = "SELECT name FROM names";
+        client.FailWith = "Count timed out";
+        await panel.CountQueryAsync();
+        Assert.NotNull(panel.ErrorMessage);
+        Assert.Same(rows, panel.ResultRows);
+        Assert.True(panel.ShowQueryCount);
+
+        client.FailWith = null;
+        await panel.CountQueryAsync();
+        Assert.Equal(2, client.CountCallCount);
+        Assert.Equal(source, client.LastReadQuerySql);
+        Assert.Equal(750, panel.TotalRows);
+        Assert.False(panel.ShowQueryCount);
+        Assert.Same(rows, panel.ResultRows);
+        await panel.RefreshTableAsync();
+        Assert.Equal(2, client.QueryCallCount);
+        Assert.Equal(2, client.CountCallCount);
+        Assert.True(panel.ShowQueryCount);
+    }
+
+    [Theory]
+    [InlineData(false)]
+    [InlineData(true)]
+    public async Task Stop_targets_one_statement_and_keeps_unknown_outcomes_visible(bool dispatched)
+    {
+        var client = new FakeDatabasePanelClient();
+        using var panel = new DatabaseRuntimePanelViewModel(PanelInstanceId.New(), "Database", client,
+            driverId: "sqlite", connectionString: "Data Source=demo.db");
+        await panel.Initialization;
+        panel.QueryText = "SELECT id FROM people";
+        client.PendingQuery = async token =>
+        {
+            try
+            {
+                await Task.Delay(Timeout.Infinite, token);
+                throw new InvalidOperationException();
+            }
+            catch (OperationCanceledException) when (dispatched)
+            {
+                throw new DatabaseMutationOutcomeUnknownException();
+            }
+        };
+
+        var running = panel.RunQueryAsync();
+        Assert.True(panel.IsStatementRunning);
+        Assert.True(panel.StopQueryCommand.CanExecute(null));
+        panel.StopQueryCommand.Execute(null);
+        await running.WaitAsync(TimeSpan.FromSeconds(5));
+        Assert.Equal(dispatched ? Asura.Core.Vocabulary.DatabaseText.ErrorOutcomeUnknown : null, panel.ErrorMessage);
+        Assert.False(panel.StopQueryCommand.CanExecute(null));
+        Assert.False(panel.IsBusy);
+
+        client.PendingQuery = null;
+        await panel.RunQueryAsync();
+        Assert.Null(panel.ErrorMessage);
+        Assert.Equal(2, panel.TotalRows);
+        Assert.Equal(0, client.CountCallCount);
+        Assert.Equal(2, client.QueryCallCount);
+    }
+
+    [Fact]
     public async Task Arbitrary_query_results_filter_sort_and_refresh_through_the_raw_source()
     {
         var client = new FakeDatabasePanelClient { TableHasMore = true };
@@ -2077,6 +2213,8 @@ public sealed class DatabaseRuntimePanelViewModelTests
         await panel.ApplyFilterAsync();
 
         var filtered = Assert.IsType<DatabaseTableQuery>(client.LastReadQuery);
+        Assert.True(filtered.SkipQueryCounts);
+        Assert.Equal(0, client.CountCallCount);
         Assert.Equal(sql, client.LastReadQuerySql);
         Assert.Equal(["id", "name"], client.LastReadQueryColumns!.Select(column => column.Name), StringComparer.Ordinal);
         var condition = Assert.Single(filtered.Filters);
@@ -3105,6 +3243,11 @@ public sealed class DatabaseRuntimePanelViewModelTests
         public bool DiagramCanceled { get; private set; }
         public string? FailWith { get; set; }
 
+        public DatabaseConnectionDetails? ConnectionDetails { get; init; }
+        public int CountCallCount { get; private set; }
+        public bool TruncateQuery { get; init; }
+        public bool DuplicateQueryLabels { get; init; }
+        public Func<CancellationToken, Task<DatabaseQueryPage>>? PendingQuery { get; set; }
         public string? LastSql { get; private set; }
 
         public ConnectionProfile? LastTunnel { get; private set; }
@@ -3225,7 +3368,8 @@ public sealed class DatabaseRuntimePanelViewModelTests
             LastTunnel = tunnel;
             LastConnectionString = connectionString;
             LastSql = sql;
-            return Task.FromResult(BuildQueryPage(QueryColumns()));
+            return PendingQuery?.Invoke(cancellationToken)
+                ?? Task.FromResult(BuildQueryPage(QueryColumns()) with { Truncated = TruncateQuery });
         }
 
         public Task<DatabaseTablePage> ReadQueryAsync(
@@ -3266,6 +3410,7 @@ public sealed class DatabaseRuntimePanelViewModelTests
             IReadOnlyList<DatabaseFilterCondition> filters,
             CancellationToken cancellationToken)
         {
+            CountCallCount++;
             ThrowIfConfigured();
             LastTunnel = tunnel;
             LastConnectionString = connectionString;
@@ -3629,9 +3774,9 @@ public sealed class DatabaseRuntimePanelViewModelTests
         public DatabaseConnectionDetails ParseConnectionDetails(
             string driverId,
             string connectionString) =>
-            connectionString.Contains("Password=", StringComparison.OrdinalIgnoreCase)
+            ConnectionDetails ?? (connectionString.Contains("Password=", StringComparison.OrdinalIgnoreCase)
                 ? new(Options: connectionString, Password: "present")
-                : new(Options: connectionString);
+                : new(Options: connectionString));
 
         public string BuildConnectionString(string driverId, DatabaseConnectionDetails details) =>
             details.Password is { } password
@@ -3686,7 +3831,7 @@ public sealed class DatabaseRuntimePanelViewModelTests
             if (QueryProvenance != QueryProvenanceShape.Incomplete)
             {
                 columns.Add(new DatabaseColumnDescriptor(
-                    "name",
+                    DuplicateQueryLabels ? idName : "name",
                     "TEXT",
                     DatabaseValueKind.Text,
                     typeof(string).FullName,

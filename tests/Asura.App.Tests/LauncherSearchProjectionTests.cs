@@ -40,6 +40,21 @@ public sealed class LauncherSearchProjectionTests
     }
 
     [Fact]
+    public void Search_prefers_exact_live_titles_and_matches_every_word_across_fields()
+    {
+        var live = Result(new LauncherSearchTarget.OpenPanel(
+            WorkspaceInstanceId.New(), TabInstanceId.New(), PanelInstanceId.New()),
+            "Database", searchTerms: ["Production", "Cache", "Redis"]);
+        var create = Result(new LauncherSearchTarget.CreatePanel(PanelKind.DatabaseViewer), "Database");
+        var phrase = Result(new LauncherSearchTarget.Workspace(new WorkspaceId("cache")), "Cache production");
+
+        Assert.Equal([live, create], LauncherSearchProjection.Search("database", [create, live]));
+        Assert.Equal([phrase, live], LauncherSearchProjection.Search("cache production", [live, phrase]));
+        Assert.Equal([live], LauncherSearchProjection.Search("redis   prod   data", [live, create, phrase]));
+        Assert.Empty(LauncherSearchProjection.Search("redis staging data", [live, create, phrase]));
+    }
+
+    [Fact]
     public void Equal_scores_are_stable_by_availability_kind_title_and_target_id()
     {
         var candidates = new[]

@@ -209,7 +209,8 @@ internal sealed class ShellCloseCoordinator(
                 return;
             }
 
-            if (await RunHostCloseAsync(viewModel.CloseWindowAsync))
+            if (await viewModel.WorkspaceAutoSave.FlushForCloseAsync()
+                && await RunHostCloseAsync(viewModel.CloseWindowAsync))
             {
                 await viewModel.QuiesceForShutdownAsync(CancellationToken.None);
                 _windowCloseApproved = true;

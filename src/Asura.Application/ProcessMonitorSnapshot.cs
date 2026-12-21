@@ -6,4 +6,5 @@ public sealed record ProcessMonitorSnapshot(
     int EnumeratedProcessCount,
     int ObservedProcessCount,
     bool IsTruncated,
-    int? MatchingProcessCount = null);
+    int? MatchingProcessCount = null,
+    bool SourceWasTruncated = false);

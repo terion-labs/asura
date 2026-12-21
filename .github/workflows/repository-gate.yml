@@ -413,6 +413,7 @@ jobs:
             --runtime "${{ matrix.rid }}" \
             --self-contained true \
             --no-restore \
+            -p:AsuraProductionBuild=true \
             -p:RestoreLockedMode=true \
             -p:AsuraProductVersion="${version}" \
             -p:DebugType=None \
@@ -472,6 +473,7 @@ jobs:
           ./scripts/check-appimage-keyring.sh "${unpack}/squashfs-root/usr/bin/secret-service/secret-tool"
           app="${unpack}/squashfs-root/usr/bin"
           test -x "${app}/Asura"
+          cmp "${ASURA_PACKAGE}/Asura.Infrastructure.dll" "${app}/Asura.Infrastructure.dll"
           test -f "${app}/libcef.so"
           test -f "${app}/libagent_desktop_ffi.so"
           test -x "${app}/agent-desktop-linux-clipboard-owner"
@@ -495,6 +497,7 @@ jobs:
           test "$(stat -c '%a %U' /opt/asura/chrome-sandbox)" = "4755 root"
           test "$(readlink -f /usr/bin/asura)" = "/opt/asura/Asura"
           test -f /opt/asura/libagent_desktop_ffi.so
+          cmp "${ASURA_PACKAGE}/Asura.Infrastructure.dll" /opt/asura/Asura.Infrastructure.dll
           test "$(stat -c '%a %U' /opt/asura/agent-desktop-linux-clipboard-owner)" = "755 root"
           for notice in AGENT-DESKTOP-LICENSE AGENT-DESKTOP-THIRD-PARTY-NOTICES.md RUST-STANDARD-LIBRARY-COPYRIGHT.html; do
             test -f "/opt/asura/${notice}"
@@ -872,6 +875,26 @@ jobs:
             --dependency-evidence "${ASURA_RELEASE_ARTIFACTS}/dependency-security-evidence/evidence.json" \
             --notarization-evidence "${ASURA_RELEASE_ARTIFACTS}/release-evidence/notarization.json" \
             --evidence "${ASURA_RELEASE_ARTIFACTS}/security-campaign"
+      - name: Compare the shipped payloads with the last published release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          name="Asura-package-sizes.json"
+          previous="${RUNNER_TEMP}/previous-release-sizes"
+          mkdir -p "${previous}"
+          baseline=()
+          if gh release download --pattern "${name}" --dir "${previous}"; then
+            baseline=(--baseline "${previous}/${name}")
+          else
+            echo "::notice::No previous inventory available. Recording a fresh size baseline."
+          fi
+          distribution="${ASURA_RELEASE_ARTIFACTS}/distribution"
+          python3 "${ASURA_RELEASE_SOURCE_ROOT}/scripts/maintenance/release_sizes.py" \
+            --tag "${ASURA_RELEASE_TAG}" "${baseline[@]}" --output "${distribution}/${name}" \
+            "${distribution}/Asura-macOS-arm64.zip" \
+            "${ASURA_RELEASE_ARTIFACTS}/linux/Asura-linux-x64.tar.gz" \
+            "${ASURA_RELEASE_ARTIFACTS}/linux/Asura-linux-arm64.tar.gz" >> "${GITHUB_STEP_SUMMARY}"
+          (cd "${distribution}" && shasum -a 256 "${name}" > "${name}.sha256")
       - name: Upload macOS release candidate
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
@@ -909,6 +932,8 @@ jobs:
             "${ASURA_RELEASE_ARTIFACTS}/distribution/Asura-networking-sources.zip.sha256" \
             "${ASURA_RELEASE_ARTIFACTS}/distribution/Asura-macOS-arm64.zip" \
             "${ASURA_RELEASE_ARTIFACTS}/distribution/Asura-macOS-arm64.zip.sha256" \
+            "${ASURA_RELEASE_ARTIFACTS}/distribution/Asura-package-sizes.json" \
+            "${ASURA_RELEASE_ARTIFACTS}/distribution/Asura-package-sizes.json.sha256" \
             "${ASURA_RELEASE_ARTIFACTS}/distribution/sh.asura-${RELEASE_VERSION}-osx-arm64-stable-full.nupkg" \
             "${ASURA_RELEASE_ARTIFACTS}/distribution/sh.asura-${RELEASE_VERSION}-osx-arm64-stable-full.nupkg.sha256" \
             "${ASURA_RELEASE_ARTIFACTS}/distribution/releases.osx-arm64-stable.json" \

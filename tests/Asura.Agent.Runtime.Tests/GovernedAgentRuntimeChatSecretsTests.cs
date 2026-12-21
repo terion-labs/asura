@@ -7,6 +7,146 @@ namespace Asura.Agent.Runtime.Tests;
 
 public sealed partial class GovernedAgentRuntimeTests
 {
+    [Theory]
+    [InlineData(false)]
+    [InlineData(true)]
+    public async Task DisposalDuringCompactionKeepsTheTranscriptEmptyAfterTheOperationDrains(bool protectedHistory)
+    {
+        using var timeout = new CancellationTokenSource(TimeSpan.FromSeconds(15));
+        using var vault = new ChatSecretTestVault();
+        var provider = new ProviderRound((_, _) => ProviderRound.Answer("Answer")) { BlockOnCall = 3 };
+        await using var fixture = new RuntimeFixture(provider,
+            secretVault: protectedHistory ? vault : null, conversationScopeId: ChatScope);
+        var runtime = fixture.Runtime;
+        Assert.True((await runtime.SendAsync(fixture.Prompt("First question"), timeout.Token)).IsSuccess);
+        Assert.True((await runtime.SendAsync(fixture.Prompt("Second question"), timeout.Token)).IsSuccess);
+        var compaction = runtime.CompactAsync(timeout.Token).AsTask();
+        await provider.BlockedCall.Task.WaitAsync(timeout.Token);
+        Assert.NotEmpty(runtime.Snapshot.Messages);
+
+        await runtime.DisposeAsync();
+        Assert.Empty(runtime.Snapshot.Messages);
+        provider.ReleaseBlockedCall.TrySetResult();
+        await compaction.WaitAsync(timeout.Token);
+
+        var disposed = runtime.Snapshot;
+        Assert.Empty(disposed.Messages);
+        Assert.Empty(disposed.ProvisionalAssistantText);
+        Assert.Empty(disposed.ProvisionalReasoningSummary);
+    }
+
+    [Fact]
+    public async Task ProtectedHistoryIsImmutableAndRecheckedWhenAnEarlierValueBecomesSensitive()
+    {
+        using var vault = new ChatSecretTestVault();
+        const string value = "orchid";
+        var provider = new ProviderRound((_, _) =>
+        [
+            new AgentProviderEvent.ResponseStarted(),
+            new AgentProviderEvent.ReasoningSummaryDelta("Inspect orchid"),
+            new AgentProviderEvent.TextDelta("Found orchid"),
+            new AgentProviderEvent.ResponseCompleted(AgentProviderStopReason.EndTurn),
+        ]);
+        await using var fixture = new RuntimeFixture(provider, checkpointStore: new InMemoryCheckpointStore(),
+            secretVault: vault, conversationScopeId: ChatScope);
+        var runtime = fixture.Runtime;
+        var prompt = new GovernedAgentPrompt(new AiProviderProfileId("provider-1"), "Inspect orchid", fixture.Target,
+            [new AgentImageAttachment("orchid.png", "image/png", [0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a])],
+            AgentReasoningEffort.Automatic, fixture.ConfiguredPolicy);
+        Assert.True((await runtime.SendAsync(prompt, default)).IsSuccess);
+        var before = runtime.Snapshot.Messages;
+        Assert.Same(before, runtime.Snapshot.Messages);
+        Assert.Contains(value, before[0].Content, StringComparison.Ordinal);
+        Assert.Throws<NotSupportedException>(() => ((IList<AgentChatMessage>)before)[0] = before[1]);
+        var images = before[0].Images!;
+        Assert.Throws<NotSupportedException>(() => ((IList<AgentChatImage>)images)[0] = images[0] with { FileName = "changed" });
+
+        var secrets = fixture.ChatSecrets!;
+        var reference = Assert.Single(secrets.Hide(value).References);
+        Assert.IsType<SecretVaultResult<string>.Success>(await secrets.ResolveTextAsync(
+            reference, SecretUseKind.ChatModelDisclosure, default));
+        var after = runtime.Snapshot.Messages;
+        Assert.NotSame(before, after);
+        Assert.Same(after, runtime.Snapshot.Messages);
+        Assert.All(after, message => Assert.DoesNotContain(value, message.Content, StringComparison.Ordinal));
+        Assert.DoesNotContain(value, after[1].ReasoningSummary!, StringComparison.Ordinal);
+        var image = Assert.Single(after[0].Images!);
+        Assert.DoesNotContain(value, image.FileName, StringComparison.Ordinal);
+        Assert.Equal(image.FileName, image.Attachment!.FileName, StringComparer.Ordinal);
+        var references = after[0].HiddenReferences!;
+        Assert.Equal(reference, Assert.Single(references));
+        Assert.Throws<NotSupportedException>(() => ((IList<ChatHiddenReference>)references).Clear());
+
+        secrets.PruneStaged(new HashSet<string>(StringComparer.Ordinal));
+        var replacement = Assert.Single(runtime.Snapshot.Messages[0].HiddenReferences!);
+        Assert.NotEqual(reference, replacement);
+        Assert.IsType<SecretVaultResult<string>.Failure>(await runtime.RevealChatSecretAsync(reference, default));
+        Assert.True(await runtime.ClearAsync(default));
+        Assert.Empty(runtime.Snapshot.Messages);
+        Assert.True((await runtime.SendAsync(fixture.Prompt("Fresh conversation"), default)).IsSuccess);
+        Assert.Equal("Fresh conversation", runtime.Snapshot.Messages[0].Content);
+        await runtime.DisposeAsync();
+        Assert.Empty(runtime.Snapshot.Messages);
+    }
+
+    [Theory]
+    [InlineData("確認しています。")]
+    [InlineData("正在检查。")]
+    public async Task StreamingKeepsUnfinishedTextPrivateWhileReusingCommittedRows(string prefix)
+    {
+        using var vault = new ChatSecretTestVault();
+        using var timeout = new CancellationTokenSource(TimeSpan.FromSeconds(10));
+        var next = new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously);
+        var finish = new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously);
+        var provider = new ProviderRound((_, _) =>
+        [
+            new AgentProviderEvent.ResponseStarted(),
+            new AgentProviderEvent.TextDelta(prefix),
+            new AgentProviderEvent.ReasoningSummaryDelta("Reading "),
+            new AgentProviderEvent.TextDelta(" password=fixture-"),
+            new AgentProviderEvent.TextDelta("chat-value done "),
+            new AgentProviderEvent.ResponseCompleted(AgentProviderStopReason.EndTurn),
+        ])
+        {
+            AfterEvent = async (item, token) =>
+            {
+                if (item is AgentProviderEvent.ReasoningSummaryDelta)
+                {
+                    await next.Task.WaitAsync(token);
+                }
+                if (item is AgentProviderEvent.TextDelta { Value: "chat-value done " })
+                {
+                    await finish.Task.WaitAsync(token);
+                }
+            },
+        };
+        await using var fixture = new RuntimeFixture(provider, secretVault: vault, conversationScopeId: ChatScope);
+        var runtime = fixture.Runtime;
+        var sending = runtime.SendAsync(fixture.Prompt("Inspect output"), timeout.Token).AsTask();
+        try
+        {
+            await WaitUntilAsync(() => runtime.Snapshot.ProvisionalReasoningSummary == "Reading ");
+            var first = runtime.Snapshot;
+            Assert.Empty(first.ProvisionalAssistantText);
+            next.TrySetResult();
+            await WaitUntilAsync(() => runtime.Snapshot.ProvisionalAssistantText.EndsWith("done ", StringComparison.Ordinal));
+            var second = runtime.Snapshot;
+            Assert.Same(first.Messages, second.Messages);
+            Assert.Equal(prefix + " ⟦hidden content⟧ done ", second.ProvisionalAssistantText);
+        }
+        finally
+        {
+            next.TrySetResult();
+            finish.TrySetResult();
+        }
+
+        Assert.True((await sending).IsSuccess);
+        var committed = runtime.Snapshot.Messages.Last();
+        Assert.StartsWith(prefix, committed.Content, StringComparison.Ordinal);
+        Assert.DoesNotContain("fixture-chat-value", committed.Content, StringComparison.Ordinal);
+        Assert.Single(committed.HiddenReferences!);
+    }
+
     [Fact]
     public async Task CompactedReasoningSourceIncludesAuthorizedSecretOnItsOwnBodyOnce()
     {

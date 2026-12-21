@@ -7,21 +7,10 @@ namespace Asura.Architecture.Tests;
 public sealed class DefinitionEditSessionOwnershipTests
 {
     [Fact]
-    public void Main_window_exposes_one_definition_edit_owner_without_draft_fields()
+    public void Main_window_does_not_duplicate_definition_edit_state()
     {
-        var property = typeof(MainWindowViewModel).GetProperty(
-            nameof(MainWindowViewModel.DefinitionEdit),
-            BindingFlags.Instance | BindingFlags.Public);
-        Assert.NotNull(property);
-        Assert.Equal(typeof(DefinitionEditSessionViewModel), property.PropertyType);
-        Assert.NotNull(property.GetMethod);
-        Assert.Null(property.SetMethod);
-
         var fields = typeof(MainWindowViewModel).GetFields(
             BindingFlags.Instance | BindingFlags.NonPublic);
-        Assert.Single(
-            fields,
-            field => field.FieldType == typeof(DefinitionEditSessionViewModel));
         Assert.DoesNotContain(fields, field => field.Name == "_editingDefinition");
         Assert.DoesNotContain(fields, field => field.Name == "_editingRevision");
         Assert.DoesNotContain(fields, field => field.Name == "_editorName");

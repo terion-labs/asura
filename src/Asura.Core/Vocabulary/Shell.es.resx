@@ -2944,6 +2944,18 @@ Se ejecuta automáticamente:
   <data name="StartupChooseRecoveryTitle" xml:space="preserve">
     <value>Elige un espacio de trabajo para recuperar</value>
   </data>
+  <data name="StartupLinuxProfileDetail" xml:space="preserve">
+    <value>Las versiones anteriores de Asura para Linux y las de desarrollo usaban el mismo perfil. Elige qué perfil usar a partir de ahora. Los datos de cada perfil se quedan en su sitio.</value>
+  </data>
+  <data name="StartupLinuxProfileLegacy" xml:space="preserve">
+    <value>Usar el perfil anterior (asura-development)</value>
+  </data>
+  <data name="StartupLinuxProfileStandard" xml:space="preserve">
+    <value>Usar el perfil estándar (asura)</value>
+  </data>
+  <data name="StartupLinuxProfileTitle" xml:space="preserve">
+    <value>Elige un perfil</value>
+  </data>
   <data name="StartupLocalDataUnavailable" xml:space="preserve">
     <value>{code, select, StorageUnavailable {Los datos locales de la aplicación no están disponibles. Los datos están en uso o bloqueados. Si hay otra copia de Asura en ejecución, ciérrala e inténtalo de nuevo.} StorageFailure {Los datos locales de la aplicación no están disponibles. Asura no pudo leer ni escribir los datos.} other {Los datos locales de la aplicación no están disponibles.}}</value>
   </data>

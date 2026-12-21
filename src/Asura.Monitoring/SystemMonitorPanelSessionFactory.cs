@@ -6,6 +6,7 @@ namespace Asura.Monitoring;
 public sealed class SystemMonitorPanelSessionFactory : ISystemMonitorPanelSessionFactory, IDisposable
 {
     private readonly IConnectionCommandExecutor? _executor;
+    private readonly bool _localRunsOnDesktop;
     private readonly INetworkSnapshotSource? _networkSource;
     private readonly IProcessSnapshotSource? _source;
     private readonly object _samplerGate = new();
@@ -26,8 +27,10 @@ public sealed class SystemMonitorPanelSessionFactory : ISystemMonitorPanelSessio
 
     public SystemMonitorPanelSessionFactory(
         IConnectionCommandExecutor executor,
-        TimeProvider timeProvider)
+        TimeProvider timeProvider,
+        bool localRunsOnDesktop = true)
     {
+        _localRunsOnDesktop = localRunsOnDesktop;
         _executor = executor ?? throw new ArgumentNullException(nameof(executor));
         _timeProvider = timeProvider ?? throw new ArgumentNullException(nameof(timeProvider));
     }
@@ -150,10 +153,9 @@ public sealed class SystemMonitorPanelSessionFactory : ISystemMonitorPanelSessio
         }
 
         var transport = new ConnectionPosixCommandTransport(_executor!, connection);
-        int? localProcessId = connection.ConnectionKind == ConnectionKind.Local
-            ? Environment.ProcessId
-            : null;
-        var networkSource = connection.ConnectionKind == ConnectionKind.Local
+        var onDesktop = _localRunsOnDesktop && connection.ConnectionKind == ConnectionKind.Local;
+        int? localProcessId = onDesktop ? Environment.ProcessId : null;
+        var networkSource = onDesktop
             ? (INetworkSnapshotSource)new SystemNetworkSnapshotSource()
             : new PosixNetworkSnapshotSource(transport);
         return new ProcessResourceSampler(

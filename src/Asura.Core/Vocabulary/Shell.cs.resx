@@ -2944,6 +2944,18 @@ Automaticky spouští:
   <data name="StartupChooseRecoveryTitle" xml:space="preserve">
     <value>Vyberte pracovní prostor k obnovení</value>
   </data>
+  <data name="StartupLinuxProfileDetail" xml:space="preserve">
+    <value>Starší verze Asura pro Linux a vývojová sestavení používaly stejný profil. Zvolte, který profil chcete odteď používat. Data v každém profilu zůstanou na svém místě.</value>
+  </data>
+  <data name="StartupLinuxProfileLegacy" xml:space="preserve">
+    <value>Použít starší profil (asura-development)</value>
+  </data>
+  <data name="StartupLinuxProfileStandard" xml:space="preserve">
+    <value>Použít standardní profil (asura)</value>
+  </data>
+  <data name="StartupLinuxProfileTitle" xml:space="preserve">
+    <value>Vyberte profil</value>
+  </data>
   <data name="StartupLocalDataUnavailable" xml:space="preserve">
     <value>{code, select, StorageUnavailable {Místní data aplikace nejsou k dispozici. Data se používají nebo jsou uzamčena. Pokud běží jiná kopie aplikace Asura, ukončete ji a zkuste to znovu.} StorageFailure {Místní data aplikace nejsou k dispozici. Asura nemohla data přečíst ani zapsat.} other {Místní data aplikace nejsou k dispozici.}}</value>
   </data>

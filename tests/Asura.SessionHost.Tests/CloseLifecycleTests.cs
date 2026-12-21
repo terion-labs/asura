@@ -6,6 +6,74 @@ namespace Asura.SessionHost.Tests;
 public sealed class CloseLifecycleTests
 {
     [Fact]
+    public async Task CloseReleasesTheEngineOnceAndAllowsLateReplayAndWatch()
+    {
+        await using var harness = new SessionHostTestHarness();
+        await harness.OpenAsync();
+        var request = CloseScopeRequest.Session(harness.SessionId, CloseDecision.Request);
+        var context = harness.HumanContext(idempotencyKey: IdempotencyKey.New());
+        var first = await harness.Client.CloseAsync(request, context, default);
+        Assert.Equal(1, harness.Factory[harness.SessionId].DisposeCount);
+        Assert.Equal(first, await harness.Client.CloseAsync(request, context, default));
+        var retry = (await harness.Client.CloseAsync(request, harness.HumanContext(), default)).Value();
+        var completed = Assert.IsType<CloseScopeResult.Completed>(retry);
+        Assert.Equal(SessionCloseOutcome.AlreadyClosed, Assert.Single(completed.Sessions).Outcome);
+        Assert.Equal(1, harness.Factory[harness.SessionId].CloseCount);
+        Assert.Equal(1, harness.Factory[harness.SessionId].DisposeCount);
+
+        using var timeout = new CancellationTokenSource(TimeSpan.FromSeconds(5));
+        var events = new List<SessionEventKind>();
+        await foreach (var item in harness.Client.WatchAsync(
+            new WatchSessionRequest(harness.SessionId, 0), harness.HumanContext(), timeout.Token))
+        {
+            events.Add(Assert.IsType<SessionStreamItem.Event>(item).Value.Kind);
+        }
+
+        Assert.Equal(SessionEventKind.Closed, events[^1]);
+    }
+
+    [Fact]
+    public async Task ClosedHistoryIsBoundedWithoutEvictingLiveSessions()
+    {
+        await using var harness = new SessionHostTestHarness();
+        var original = await harness.OpenAsync();
+        var first = SessionId.New();
+        var last = first;
+        for (var index = 0; index < 200; index++)
+        {
+            last = index == 0 ? first : SessionId.New();
+            await harness.OpenAsync(sessionId: last, panelId: PanelInstanceId.New());
+            _ = (await harness.Client.CloseAsync(
+                CloseScopeRequest.Session(last, CloseDecision.Request), harness.HumanContext(), default)).Value();
+            Assert.Equal(1, harness.Factory[last].DisposeCount);
+        }
+
+        var expired = await harness.Client.GetSnapshotAsync(first, harness.HumanContext(), default);
+        Assert.Equal(HostErrorCode.NotFound, expired.Error().Code);
+        var recent = await harness.Client.GetSnapshotAsync(last, harness.HumanContext(), default);
+        Assert.Equal(SessionLifecycle.Closed, recent.Value().Descriptor.Lifecycle);
+        var live = await harness.Client.GetSnapshotAsync(harness.SessionId, harness.HumanContext(), default);
+        Assert.Equal(original.Descriptor.Lifecycle, live.Value().Descriptor.Lifecycle);
+        Assert.Equal(0, harness.Factory[harness.SessionId].DisposeCount);
+    }
+
+    [Fact]
+    public async Task ShutdownAttemptsEveryEngineEvenWhenOneFails()
+    {
+        await using var harness = new SessionHostTestHarness();
+        await harness.OpenAsync();
+        var second = SessionId.New();
+        await harness.OpenAsync(sessionId: second, panelId: PanelInstanceId.New());
+        harness.Factory[harness.SessionId].ThrowOnDispose = true;
+
+        var failure = await Assert.ThrowsAsync<AggregateException>(() => harness.Client.DisposeAsync().AsTask());
+
+        Assert.IsType<InvalidOperationException>(Assert.Single(failure.InnerExceptions));
+        Assert.Equal(1, harness.Factory[harness.SessionId].DisposeCount);
+        Assert.Equal(1, harness.Factory[second].DisposeCount);
+    }
+
+    [Fact]
     public async Task ConcurrentIdempotentCloseDispatchesEngineOnce()
     {
         await using var harness = new SessionHostTestHarness();
