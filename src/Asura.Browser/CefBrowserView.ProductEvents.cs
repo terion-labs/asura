@@ -3,6 +3,7 @@ using Asura.Core.Vocabulary;
 using Avalonia.Controls;
 using Avalonia.Platform.Storage;
 using Avalonia.Threading;
+using Avalonia.VisualTree;
 using Exclr8Cef;
 
 namespace Asura.Browser;
@@ -11,6 +12,7 @@ internal sealed partial class CefBrowserView
 {
     private const int MaximumProductTextLength = 512;
     private readonly BrowserProductEventDispatch _productEvents;
+    private CancellationTokenSource? _beforeUnload;
     private string? _activeFindText;
     private readonly Dictionary<int, string> _downloadFileNames = [];
 
@@ -59,9 +61,15 @@ internal sealed partial class CefBrowserView
         return true;
     }
 
-    private void BlockJavaScriptDialog(object? sender, JsDialogEventArgs args)
+    private void OnJavaScriptDialog(object? sender, JsDialogEventArgs args)
     {
-        _ = sender;
+        if (args.Type == Cef.JsDialogType.BeforeUnload)
+        {
+            var navigation = _activeNavigation;
+            Dispatcher.UIThread.Post(() => _ = ConfirmBeforeUnloadAsync(sender, navigation, args));
+            return;
+        }
+
         args.Cancel();
         PublishProductEvent(new BrowserProductEvent.JavaScriptDialogBlocked(
             args.Type switch
@@ -69,10 +77,70 @@ internal sealed partial class CefBrowserView
                 Cef.JsDialogType.Alert => BrowserJavaScriptDialogKind.Alert,
                 Cef.JsDialogType.Confirm => BrowserJavaScriptDialogKind.Confirmation,
                 Cef.JsDialogType.Prompt => BrowserJavaScriptDialogKind.Prompt,
-                Cef.JsDialogType.BeforeUnload => BrowserJavaScriptDialogKind.BeforeUnload,
                 _ => BrowserJavaScriptDialogKind.Alert,
             },
             Bound(args.Message)));
+    }
+
+    private async Task ConfirmBeforeUnloadAsync(
+        object? sender,
+        ActiveNativeNavigation? navigation,
+        JsDialogEventArgs args)
+    {
+        bool IsCurrent() => !_disposed && ReferenceEquals(sender, _browser)
+            && ReferenceEquals(navigation, _activeNavigation);
+
+        if (!IsCurrent() || _beforeUnload is not null)
+        {
+            args.Cancel();
+            return;
+        }
+
+        using var lifetime = CancellationTokenSource.CreateLinkedTokenSource(_lifetime.Token);
+        _beforeUnload = lifetime;
+        var confirmed = false;
+        void CancelOnDetach(object? source, Avalonia.VisualTreeAttachmentEventArgs e) => lifetime.Cancel();
+        _view.DetachedFromVisualTree += CancelOnDetach;
+        try
+        {
+            if (navigation?.StopRequested != true
+                && _contentPolicy != CefBrowserContentPolicy.RestrictedLocalPreview
+                && _view.GetVisualAncestors().OfType<IBrowserBeforeUnloadPrompt>().FirstOrDefault() is { } host)
+            {
+                // The binding does not expose CEF's is_reload flag. Only label
+                // the action Reload when the host actually requested one.
+                confirmed = await host.ConfirmBeforeUnloadAsync(
+                    navigation?.IsReload == true, lifetime.Token).ConfigureAwait(true);
+            }
+        }
+        catch (OperationCanceledException) when (lifetime.IsCancellationRequested)
+        {
+            // The owning view went away or Stop was requested.
+        }
+        catch (InvalidOperationException exception)
+        {
+            SecretSafeDiagnosticProjection.WriteTrace("browser.before-unload.failed", exception);
+        }
+        finally
+        {
+            _view.DetachedFromVisualTree -= CancelOnDetach;
+            _beforeUnload = null;
+            if (confirmed && !lifetime.IsCancellationRequested && IsCurrent())
+            {
+                args.Continue();
+            }
+            else
+            {
+                args.Cancel();
+                // Staying can suppress LoadStart and LoadError entirely. Release
+                // this request so the next reload or navigation can start.
+                if (navigation is not null && IsCurrent())
+                {
+                    _queuedAddress = null;
+                    CompleteNavigation(null, isSuccess: false, wasStopped: true);
+                }
+            }
+        }
     }
 
     /// <summary>

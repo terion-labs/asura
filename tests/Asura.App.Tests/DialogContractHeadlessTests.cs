@@ -4,6 +4,7 @@ using Asura.App.Views;
 using Asura.App.Views.RuntimePanels;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 using Asura.Git;
 using Avalonia;
 using Avalonia.Controls;
@@ -24,6 +25,47 @@ namespace Asura.App.Tests;
 [Collection(AvaloniaUiCollection.Name)]
 public sealed class DialogContractHeadlessTests
 {
+    [Fact]
+    public async Task Browser_reload_can_be_declined_then_leaving_can_be_confirmed()
+    {
+        await RunAsync(async () =>
+        {
+            var host = new BrowserPresentationHost();
+            IBrowserBeforeUnloadPrompt prompt = host;
+            var owner = new Window { Content = host };
+            owner.Show();
+            await Idle();
+
+            var reload = prompt.ConfirmBeforeUnloadAsync(true, CancellationToken.None);
+            await Idle();
+            var question = Assert.IsType<ConfirmationDialog>(SheetHost.For(owner).Front);
+            Assert.Equal(BrowserText.BeforeUnloadReloadHeading, question.Title);
+            Assert.False(question.FindControl<Button>("ConfirmButton")!.IsDefault);
+            var stay = question.FindControl<Button>("CancelButton")!;
+            Assert.Equal(BrowserText.BeforeUnloadStay, question.CancelLabel);
+            stay.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+            Assert.False(await reload);
+
+            var leave = prompt.ConfirmBeforeUnloadAsync(false, CancellationToken.None);
+            await Idle();
+            question = Assert.IsType<ConfirmationDialog>(SheetHost.For(owner).Front);
+            Assert.Equal(BrowserText.BeforeUnloadLeaveHeading, question.Title);
+            var confirm = question.FindControl<Button>("ConfirmButton")!;
+            Assert.Equal(BrowserText.BeforeUnloadLeave, question.ConfirmLabel);
+            confirm.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+            Assert.True(await leave);
+
+            using var lifetime = new CancellationTokenSource();
+            var pending = prompt.ConfirmBeforeUnloadAsync(true, lifetime.Token);
+            await Idle();
+            lifetime.Cancel();
+            Assert.False(await pending);
+            Assert.Null(SheetHost.For(owner).Front);
+            owner.Close();
+            Assert.False(await prompt.ConfirmBeforeUnloadAsync(false, CancellationToken.None));
+        });
+    }
+
     [Fact]
     public async Task Escape_presses_the_dialogs_cancel_button()
     {

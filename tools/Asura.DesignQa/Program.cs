@@ -2730,6 +2730,8 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
             first.HasAttention = true;
             return ChooserWindow(model, 1440);
         }, null),
+        ("dialog-browser-reload", () => BrowserPresentationHost.CreateBeforeUnloadDialog(isReload: true), null),
+        ("dialog-browser-leave", () => BrowserPresentationHost.CreateBeforeUnloadDialog(isReload: false), null),
         ("dialog-connection-ssh-config", () =>
         {
             var editor = CreateQaConnectionEditor();
