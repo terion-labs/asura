@@ -75,6 +75,10 @@ public static class BuiltInPanelLaunchCapabilities
         PanelKind.Statistics,
         PanelKind.ProcessMonitor);
 
+    public static PanelLaunchCapabilities DatabaseOnly { get; } = new(
+        PanelKind.DatabaseViewer,
+        PanelKind.DatabaseViewer);
+
     public static PanelLaunchCapabilities FilesOnly { get; } = new(
         PanelKind.FileViewer,
         PanelKind.FileViewer);

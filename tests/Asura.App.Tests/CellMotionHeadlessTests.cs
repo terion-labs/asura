@@ -117,20 +117,9 @@ public sealed class CellMotionHeadlessTests
             var restingWidth = launcher.Bounds.Width;
 
             tab.AddPlaceholder(PanelSide.Right);
-            var frames = new List<(bool Shown, double Width)>();
-            // Watched until the launcher has reflowed, not for a set time, as
-            // a busy machine can take far longer than the motion's duration.
-            var watched = Stopwatch.StartNew();
-            while ((frames.Count == 0 || frames[^1].Width > restingWidth * 0.6)
-                && watched.Elapsed < TimeSpan.FromSeconds(10))
-            {
-                await Task.Delay(8);
-                Dispatcher.UIThread.RunJobs();
-                window.UpdateLayout();
-                frames.Add((
-                    Views(canvas, first).Single().GetVisualDescendants().Contains(launcher),
-                    launcher.Bounds.Width));
-            }
+            var frames = await WatchAsync(window, () => (
+                Shown: Views(canvas, first).Single().GetVisualDescendants().Contains(launcher),
+                Width: launcher.Bounds.Width));
 
             Assert.All(frames, frame => Assert.True(frame.Shown));
             var moving = frames.TakeWhile(frame => frame.Width == restingWidth).Count();
@@ -144,23 +133,23 @@ public sealed class CellMotionHeadlessTests
                 && ReferenceEquals(view.DataContext, panel))];
 
     /// <summary>
-    /// The widths a cell is laid out at until its motion ends. Each layout
+    /// The state of a cell until its motion ends. Each layout
     /// pass is recorded, not only those a timer happens to catch: a busy
     /// runner can starve the timer through the whole motion and see only its
     /// end (the v0.1.111 release run). The watch lasts until the canvas stops
     /// holding its content still, which it does for exactly as long as cells
     /// move, so a slow machine is watched to the end of the motion.
     /// </summary>
-    private static async Task<List<double>> WatchAsync(Window window, Func<double> width)
+    private static async Task<List<T>> WatchAsync<T>(Window window, Func<T> sample)
     {
-        var widths = new List<double>();
+        var samples = new List<T>();
         var canvas = (Control)window.Content!;
         var moved = false;
         void Record(object? sender, EventArgs e)
         {
             _ = sender;
             _ = e;
-            widths.Add(width());
+            samples.Add(sample());
         }
 
         window.LayoutUpdated += Record;
@@ -172,7 +161,7 @@ public sealed class CellMotionHeadlessTests
                 await Task.Delay(8);
                 Dispatcher.UIThread.RunJobs();
                 window.UpdateLayout();
-                widths.Add(width());
+                samples.Add(sample());
                 var moving = IdleContent.GetHoldStill(canvas);
                 moved |= moving;
                 if (!moving && (moved || watched.Elapsed >= TimeSpan.FromMilliseconds(600)))
@@ -186,7 +175,7 @@ public sealed class CellMotionHeadlessTests
             window.LayoutUpdated -= Record;
         }
 
-        return widths;
+        return samples;
     }
 
     private static double Width(Control canvas, RuntimePanelViewModel panel) =>

@@ -2343,6 +2343,7 @@ public sealed class FileRuntimePanelViewModelTests
     {
         var panel = await PreviewOf("notes.md", "# Title", out var client);
         panel.PreviewToggles.Single().IsOn = true;
+        await panel.PreviewPresentation;
 
         client.Entries.Add(Entry(client.Root, "readme.txt", FilePanelEntryKind.File, 5));
         client.Preview = new FilePanelPreview(
