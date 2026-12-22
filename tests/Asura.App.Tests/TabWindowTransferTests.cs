@@ -14,8 +14,13 @@ namespace Asura.App.Tests;
 /// </summary>
 public sealed partial class MainWindowRuntimeGraphIntegrationTests
 {
+    // The host ownership event and tab removal both update the old window's
+    // terminal selection. Run both on the presentation thread, as the app does.
     [Fact]
-    public async Task Moved_terminal_routes_its_existing_cli_channel_to_the_new_window()
+    public Task Moved_terminal_routes_its_existing_cli_channel_to_the_new_window() =>
+        RunOnPresentationThreadAsync(VerifyMovedTerminalChannelAsync);
+
+    private static async Task VerifyMovedTerminalChannelAsync()
     {
         await using var host = new InMemorySessionHostClient(
             new FakeTerminalSessionFactory
