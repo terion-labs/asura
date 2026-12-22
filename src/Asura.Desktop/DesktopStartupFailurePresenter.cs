@@ -202,9 +202,9 @@ internal static class DesktopStartupFailurePresenter
 
     internal static void Launch(string[] arguments)
     {
-        // Spawned, not forked: the new Asura inherits none of this one's
-        // descriptors, so it never holds the profile lock this run releases.
-        using var process = ChildProcess.Start(CreateRestartStartInfo(arguments));
+        // The replacement must outlive this instance without inheriting
+        // its profile lock or tying its lifetime to the old macOS job.
+        using var process = ChildProcess.StartReplacement(CreateRestartStartInfo(arguments));
     }
 
     internal static ProcessStartInfo CreateRestartStartInfo(string[] arguments)
