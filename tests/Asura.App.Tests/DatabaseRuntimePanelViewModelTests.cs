@@ -1,6 +1,7 @@
 using Asura.App.ViewModels;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.Tests;
 
@@ -2107,6 +2108,44 @@ public sealed class DatabaseRuntimePanelViewModelTests
     }
 
     [Fact]
+    public async Task Ordered_sql_still_needs_a_grid_sort_to_page_even_after_counting()
+    {
+        var client = new FakeDatabasePanelClient
+        {
+            QueryProvenance = QueryProvenanceShape.Exact,
+            TruncateQuery = true,
+            TableHasMore = true,
+            TableTotalRows = 1234,
+        };
+        using var panel = new DatabaseRuntimePanelViewModel(PanelInstanceId.New(), "Database", client,
+            driverId: "sqlite", connectionString: "Data Source=demo.db");
+        await panel.Initialization;
+        await panel.PreviewTableAsync(panel.Tables[0]);
+        Assert.True(panel.CanGoToNextPage);
+        Assert.Null(panel.PagingHint);
+
+        panel.QueryText = "SELECT id, name FROM people ORDER BY id";
+        await panel.RunQueryAsync();
+        Assert.Equal(DatabaseText.PagingRequiresSort, panel.PagingHint);
+        Assert.Equal("Page 1", panel.PagePositionText);
+        await panel.CountQueryAsync();
+        Assert.Equal("Page 1 of 3", panel.PagePositionText);
+        Assert.Equal(DatabaseText.PagingRequiresSort, panel.PagingHint);
+        Assert.False(panel.CanGoToNextPage);
+        await panel.NextPageAsync();
+        Assert.Equal(0, client.ReadQueryCallCount);
+
+        await panel.ToggleTableSortAsync("id");
+        Assert.Null(panel.PagingHint);
+        Assert.True(panel.CanGoToNextPage);
+        Assert.Equal("Page 1", panel.PagePositionText);
+        await panel.NextPageAsync();
+        Assert.Equal(DatabaseRuntimePanelViewModel.MaxRows, client.LastReadQuery!.Offset);
+        Assert.Equal("Page 2", panel.PagePositionText);
+        Assert.Equal(1, client.CountCallCount);
+    }
+
+    [Fact]
     public async Task Truncated_results_survive_a_failed_count_and_refresh_never_requests_a_total()
     {
         var client = new FakeDatabasePanelClient { TruncateQuery = true, TableTotalRows = 750 };
@@ -2120,6 +2159,7 @@ public sealed class DatabaseRuntimePanelViewModelTests
         Assert.Equal(1, client.QueryCallCount);
         Assert.Equal(0, client.CountCallCount);
         Assert.True(panel.CountQueryCommand.CanExecute(null));
+        Assert.Equal(DatabaseText.PagingRequiresKey, panel.PagingHint);
         Assert.Equal("Page 1", panel.PagePositionText);
         Assert.Equal(0, panel.TotalRows);
         var rows = panel.ResultRows;
@@ -2233,8 +2273,11 @@ public sealed class DatabaseRuntimePanelViewModelTests
         Assert.Equal(false, panel.ResultColumns.Single(column => string.Equals(column.Name, "id", StringComparison.Ordinal)).SortDescending);
         Assert.True(panel.HasNextPage);
         Assert.False(panel.CanGoToNextPage);
+        Assert.Equal(DatabaseText.PagingRequiresKey, panel.PagingHint);
 
         var readCalls = client.ReadQueryCallCount;
+        await panel.NextPageAsync();
+        Assert.Equal(readCalls, client.ReadQueryCallCount);
         await panel.RefreshTableAsync();
 
         Assert.Equal(readCalls + 1, client.ReadQueryCallCount);
@@ -2258,6 +2301,7 @@ public sealed class DatabaseRuntimePanelViewModelTests
             // Even convincing provider lineage must not turn a data-changing
             // statement into a refreshable/editable table projection.
             QueryProvenance = QueryProvenanceShape.Exact,
+            TruncateQuery = true,
         };
         using var panel = new DatabaseRuntimePanelViewModel(
             PanelInstanceId.New(),
@@ -2277,6 +2321,7 @@ public sealed class DatabaseRuntimePanelViewModelTests
         Assert.False(panel.CanFilterTable);
         Assert.False(panel.CanSortTable);
         Assert.False(panel.CanRefreshTable);
+        Assert.Null(panel.PagingHint);
         Assert.Contains("not rerun", panel.ReadOnlyReason, StringComparison.Ordinal);
         var queryCalls = client.QueryCallCount;
 

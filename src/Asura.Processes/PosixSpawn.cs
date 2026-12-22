@@ -16,6 +16,7 @@ internal static unsafe partial class PosixSpawn
     // bytes. One generous zeroed block suits each everywhere.
     private const nuint OpaqueSize = 1024;
 
+    private const short SetProcessGroup = 0x02;
     private const short SetSignalDefaults = 0x04;
     private const short SetSignalMask = 0x08;
 
@@ -40,7 +41,8 @@ internal static unsafe partial class PosixSpawn
         string? workingDirectory,
         int standardInput,
         int standardOutput,
-        int standardError)
+        int standardError,
+        bool newProcessGroup)
     {
         var actions = NativeMemory.AllocZeroed(OpaqueSize);
         var attributes = NativeMemory.AllocZeroed(OpaqueSize);
@@ -85,6 +87,13 @@ internal static unsafe partial class PosixSpawn
             Check(posix_spawnattr_setsigmask(attributes, signalMask));
             Check(posix_spawnattr_setsigdefault(attributes, signalDefaults));
             var flags = (short)(SetSignalDefaults | SetSignalMask | (macOs ? CloseOnExecByDefault : 0));
+            if (newProcessGroup)
+            {
+                // POSIX_SPAWN_SETPGROUP with the initial group ID (0)
+                // makes the child the leader of a new group atomically.
+                flags |= SetProcessGroup;
+            }
+
             Check(posix_spawnattr_setflags(attributes, flags));
 
             int pid;

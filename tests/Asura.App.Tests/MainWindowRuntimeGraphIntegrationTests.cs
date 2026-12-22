@@ -2159,6 +2159,54 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
         Assert.Equal(binding.LeaseId, stopped.LeaseId);
     }
 
+    [Theory]
+    [InlineData(false)]
+    [InlineData(true)]
+    public async Task Restart_accepts_the_quit_answer_over_Settings_while_existing_windows_are_paused(bool quit)
+    {
+        using var timeout = new CancellationTokenSource(TimeSpan.FromSeconds(25));
+        await using var session = HeadlessSessions.StartNew(typeof(SqlEditorHeadlessApplication));
+        Assert.True(await session.Dispatch(async () =>
+        {
+            var main = new Window();
+            var settings = new SettingsWindow();
+            main.Show();
+            settings.Show();
+            settings.Activate();
+            try
+            {
+                using (var guard = new App.RestartInputGuard([main, settings]))
+                {
+                    Assert.Same(settings, guard.PromptOwner);
+                    var prompt = Confirmations.QuitApplication(RunningSessionCensus.Empty.WithWindow(null));
+                    var confirmation = prompt.ShowAsync(guard.PromptOwner);
+                    Dispatcher.UIThread.RunJobs();
+                    prompt.UpdateLayout();
+                    Assert.Same(prompt, Assert.Single(settings.OwnedWindows));
+                    Assert.False(main.IsEnabled);
+                    Assert.False(settings.IsEnabled);
+                    var button = prompt.FindControl<Button>(quit ? "ConfirmButton" : "CancelButton")!;
+                    Assert.True(button.IsEffectivelyEnabled);
+                    var center = button.TranslatePoint(
+                        new Point(button.Bounds.Width / 2, button.Bounds.Height / 2), prompt)!.Value;
+                    prompt.MouseDown(center, MouseButton.Left);
+                    prompt.MouseUp(center, MouseButton.Left);
+                    Assert.Equal(quit, await confirmation.WaitAsync(timeout.Token));
+                    Assert.False(settings.IsEnabled);
+                }
+
+                Assert.True(main.IsEnabled);
+                Assert.True(settings.IsEnabled);
+                return true;
+            }
+            finally
+            {
+                settings.CloseForHost();
+                main.Close();
+            }
+        }, timeout.Token));
+    }
+
     [Fact]
     public async Task Restart_pauses_existing_windows_but_accepts_dialog_input_and_restores_after_cancel()
     {
@@ -6871,6 +6919,72 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
     }
 
     [Fact]
+    public async Task Saved_database_shortcut_opens_the_profile_in_a_tab_and_in_a_split()
+    {
+        var profile = new DatabaseConnectionProfile(
+            DatabaseConnectionProfileId.New(),
+            DatabaseConnectionProfile.CurrentSchemaVersion,
+            "Inventory",
+            "sqlite",
+            "Data Source=inventory.db");
+        var snapshot = CreateCatalogSnapshot() with { DatabaseConnections = [Store(profile)] };
+        var (client, _) = CreateSessionClient();
+        using var viewModel = CreateViewModel(client, snapshot, databasePanelClient: new HostedDatabaseClient());
+
+        var shortcut = Assert.Single(viewModel.SavedConnectionShortcuts,
+            item => item.Target is PanelConnectionOptionViewModel.Target.Database);
+        Assert.Equal(profile.Name, shortcut.Name);
+        Assert.True(shortcut.CanOpen);
+        Assert.Equal(PanelKind.DatabaseViewer, shortcut.DefaultLaunch.Panel);
+        Assert.Empty(shortcut.AlternativeLaunches);
+
+        Assert.True(await viewModel.AddSavedConnectionTabAsync(shortcut.DefaultLaunch));
+        var tab = Assert.Single(viewModel.RuntimeWorkspace!.Tabs);
+        var first = Assert.IsType<DatabaseRuntimePanelViewModel>(Assert.Single(tab.Panels));
+        Assert.Equal(profile.Id, first.SavedConnectionId);
+
+        Assert.True(await viewModel.AddSavedConnectionPanelAsync(shortcut.DefaultLaunch));
+        Assert.Same(tab, Assert.Single(viewModel.RuntimeWorkspace.Tabs));
+        var second = Assert.IsType<DatabaseRuntimePanelViewModel>(tab.ActivePanel);
+        Assert.NotSame(first, second);
+        Assert.Equal(profile.Id, second.SavedConnectionId);
+        Assert.Contains(first, tab.Panels);
+    }
+
+    [Fact]
+    public async Task Queued_database_launch_rechecks_workspace_visibility_before_opening()
+    {
+        var profile = new DatabaseConnectionProfile(
+            DatabaseConnectionProfileId.New(),
+            DatabaseConnectionProfile.CurrentSchemaVersion,
+            "Inventory",
+            "sqlite",
+            "Data Source=inventory.db");
+        var snapshot = CreateTabAppendCatalogSnapshot() with { DatabaseConnections = [Store(profile)] };
+        var catalog = CreateFixedCatalog(snapshot);
+        var (client, recorder) = CreateSessionClient();
+        using var viewModel = CreateViewModel(client, catalog, databasePanelClient: new HostedDatabaseClient());
+        Assert.True(await viewModel.OpenWorkspaceAsync(WorkspaceId));
+        var runtime = Assert.IsType<RuntimeWorkspaceViewModel>(viewModel.RuntimeWorkspace);
+        var initialTabCount = runtime.Tabs.Count;
+
+        recorder.DelayNextRegistration = true;
+        var blocker = viewModel.LaunchConnectionAsync(AppendedConnectionId);
+        await recorder.DelayedRegistrationEntered.Task.WaitAsync(TimeSpan.FromSeconds(5));
+        var queued = viewModel.LaunchSavedDatabaseAsync(profile.Id);
+        ((FixedCatalogProxy)(object)catalog).Snapshot = snapshot with
+        {
+            DatabaseConnections = [Store(profile with { OwnerWorkspaceId = SecondWorkspaceId })],
+        };
+        recorder.AllowDelayedRegistration.TrySetResult();
+
+        Assert.True(await blocker);
+        Assert.False(await queued);
+        Assert.Equal(initialTabCount + 1, runtime.Tabs.Count);
+        Assert.Equal(2, recorder.Registrations.Count);
+    }
+
+    [Fact]
     public void Saved_connection_shortcuts_are_projected_from_target_capabilities()
     {
         var sshId = new ConnectionId("connections.production-ssh");
@@ -9486,6 +9600,17 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
         new("runtime-graph-screen");
     private static readonly ConnectionId UnavailableAgentConnectionId =
         new("agent-unavailable");
+
+    private static async Task RunOnPresentationThreadAsync(Func<Task> scenario)
+    {
+        using var timeout = new CancellationTokenSource(TimeSpan.FromSeconds(20));
+        await using var session = HeadlessSessions.StartNew(typeof(SqlEditorHeadlessApplication));
+        Assert.True(await session.Dispatch(async () =>
+        {
+            await scenario();
+            return true;
+        }, timeout.Token));
+    }
 
     private static async Task WaitForAsync(Func<bool> predicate)
     {

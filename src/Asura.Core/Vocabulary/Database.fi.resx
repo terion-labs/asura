@@ -873,6 +873,12 @@
   <data name="PageTruncatedSummary" xml:space="preserve">
     <value>{count, plural, one {Ensimmäinen # rivi · sivutus vaatii pääavaimen · {elapsed} ms} other {Ensimmäiset # riviä · sivutus vaatii pääavaimen · {elapsed} ms}}</value>
   </data>
+  <data name="PagingRequiresKey" xml:space="preserve">
+    <value>Sivutusta varten Asuran on tunnistettava yhden taulun pääavaimen kaikki sarakkeet.</value>
+  </data>
+  <data name="PagingRequiresSort" xml:space="preserve">
+    <value>Lajittele tulokset ja ota sivutus käyttöön napsauttamalla sarakkeen otsikkoa.</value>
+  </data>
   <data name="PanelKindLabel" xml:space="preserve">
     <value>Tietokanta</value>
   </data>

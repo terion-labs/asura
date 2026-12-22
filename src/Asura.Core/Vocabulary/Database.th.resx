@@ -873,6 +873,12 @@
   <data name="PageTruncatedSummary" xml:space="preserve">
     <value>{count, plural, other {# แถวแรก · การแบ่งหน้าต้องใช้คีย์หลัก · {elapsed} ms}}</value>
   </data>
+  <data name="PagingRequiresKey" xml:space="preserve">
+    <value>หากต้องการแบ่งหน้า Asura ต้องระบุคอลัมน์ทั้งหมดที่ประกอบเป็นคีย์หลักของตารางเดียวกันได้</value>
+  </data>
+  <data name="PagingRequiresSort" xml:space="preserve">
+    <value>คลิกส่วนหัวของคอลัมน์เพื่อเรียงลำดับผลลัพธ์และเปิดใช้การแบ่งหน้า</value>
+  </data>
   <data name="PanelKindLabel" xml:space="preserve">
     <value>ฐานข้อมูล</value>
   </data>
