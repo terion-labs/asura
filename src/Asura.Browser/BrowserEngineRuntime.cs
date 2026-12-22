@@ -16,7 +16,7 @@ public static class BrowserEngineRuntime
 {
     private const string ExpectedCefVersion = "150.0.9";
     private const string ExpectedChromiumVersion = "150.0.7871.46";
-    private const string ExpectedShimVersion = "0.8.0-asura.11";
+    private const string ExpectedShimVersion = "0.8.0-asura.12";
     // In the pinned Chromium build this gate forces the normal OSCrypt cache
     // implementation without enterprise policy enrollment. It does not select
     // test keys or weaken encryption. Key failure disables the disk backend.

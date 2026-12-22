@@ -15,7 +15,7 @@ internal sealed class DesktopProductComponentCatalog : IProductComponentCatalog
             "BSD-3-Clause + bundled third-party notices"),
         new(
             "Exclr8CEF",
-            "0.8.0-asura.11",
+            "0.8.0-asura.12",
             ShellText.AboutComponentChromiumBinding,
             "MIT"),
         new(
