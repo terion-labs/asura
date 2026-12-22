@@ -23,7 +23,7 @@ public sealed class DefinitionCatalogTests
     }
 
     [Fact]
-    public async Task Initialize_empty_catalog_seeds_a_bootable_local_workspace()
+    public async Task Initialize_empty_catalog_offers_local_terminal_and_screen_without_auto_opening_them()
     {
         var fixture = new CatalogFixture();
 
@@ -47,12 +47,8 @@ public sealed class DefinitionCatalogTests
         var workspace = Assert.Single(snapshot.Workspaces).Value;
         Assert.Null(workspace.Accent);
         Assert.Equal(WorkspaceBrowserProfileMode.Isolated, workspace.BrowserProfileOverride);
-        Assert.Contains(workspace.Entries, entry =>
-            entry is WorkspaceEntry.ConnectionReference reference
-            && reference.ConnectionId == connection.Id);
-        Assert.Contains(workspace.Entries, entry =>
-            entry is WorkspaceEntry.ScreenReference reference
-            && reference.ScreenId == screen.Id);
+        Assert.Equal(WorkspaceDefinition.DefaultWorkspaceId, workspace.Id.Value);
+        Assert.Empty(workspace.Entries);
 
         Assert.Equal(ThemePreference.Default, Assert.Single(snapshot.Themes).Value);
         var terminalProfile = Assert.Single(snapshot.TerminalProfiles).Value;

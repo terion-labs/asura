@@ -1871,14 +1871,9 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
             WorkspaceDefinition.DefaultWorkspaceName,
             "Your local Asura workspace.",
             null,
-            [
-                new WorkspaceEntry.ConnectionReference(
-                    new WorkspaceEntryId("local-connection"),
-                    connection.Id),
-                new WorkspaceEntry.ScreenReference(
-                    new WorkspaceEntryId("local-screen"),
-                    screen.Id),
-            ],
+            // Entries auto-open when Main starts. Keep the local connection and
+            // screen in the catalog for the launcher without starting a shell.
+            [],
             browserProfileOverride: WorkspaceBrowserProfileMode.Isolated);
         return new FirstRunDefinitions(connection, layout, screen, workspace);
     }

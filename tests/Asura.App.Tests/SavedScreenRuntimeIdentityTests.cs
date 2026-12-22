@@ -327,6 +327,11 @@ public sealed class SavedScreenRuntimeIdentityTests
         var launcher = Assert.IsType<RuntimeTabViewModel>(opened.ActiveTab);
         Assert.IsType<PanelPlaceholderViewModel>(Assert.Single(launcher.Panels));
 
+        // Explicit startup entries still open alongside the launcher.
+        var terminal = Assert.Single(opened.Tabs, tab => tab != launcher);
+        Assert.Equal(connection.Id, Assert.IsType<TerminalRuntimePanelViewModel>(
+            Assert.Single(terminal.Panels)).ConnectionId);
+
         // Something is already in the window, so this has no claim on it.
         Assert.True(await viewModel.OpenWorkspaceAsync(other.Id));
         Assert.False(await viewModel.OpenDefaultLauncherIfIdleAsync());
@@ -370,23 +375,37 @@ public sealed class SavedScreenRuntimeIdentityTests
             null,
             null,
             []);
+        var local = LocalConnection("builtin.local", "Local terminal");
         var snapshot = new DefinitionCatalogSnapshot(
-            [],
+            [Store(local)],
             [],
             [],
             [Store(main)],
             [], [], [], [], []);
+        var progress = new IncompleteOnboardingProgressStore();
+        ConnectionProfile? available = null;
         var onboarding = new OnboardingViewModel(
-            new IncompleteOnboardingProgressStore(),
-            new FixedDefinitionCatalog(snapshot),
+            progress,
+            () => available,
             new SuccessfulConnectionRuntime(),
-            new EmptySecretVault().Availability);
+            new SecretVaultAvailability(
+                SecretVaultAvailabilityState.Available,
+                SecretVaultPersistenceKind.PassphraseProtectedPersistent,
+                SecretVaultCapabilities.All,
+                "test", "ready", "Ready"));
         using var viewModel = CreateViewModel(
             snapshot,
             new EmptyFileClients(),
             onboarding: onboarding);
+
+        // A passphrase can leave the catalog unavailable when the window is built.
+        Assert.Equal(0, progress.ReadCalls);
+        available = local;
+        viewModel.OnProfileInitialized();
         await onboarding.Initialization;
+        Assert.Equal(1, progress.ReadCalls);
         Assert.True(onboarding.IsVisible);
+        Assert.False(onboarding.HasFailure);
 
         Assert.True(await viewModel.OpenDefaultLauncherIfIdleAsync());
 
@@ -2931,7 +2950,16 @@ public sealed class SavedScreenRuntimeIdentityTests
         public ValueTask<ConnectionRuntimeResult<ConnectionTestReport>> TestAsync(
             ConnectionProfile profile,
             IProgress<ConnectionProgress>? progress,
-            CancellationToken cancellationToken) => throw new NotSupportedException();
+            CancellationToken cancellationToken)
+        {
+            cancellationToken.ThrowIfCancellationRequested();
+            return ValueTask.FromResult(ConnectionRuntimeResult<ConnectionTestReport>.Succeed(
+                new ConnectionTestReport(
+                    profile.Id,
+                    ConnectionKind.Local,
+                    ConnectionTestVerification.RuntimeAvailable,
+                    endpointReached: false)));
+        }
     }
 
     private sealed class DelayedConnectionRuntime(ConnectionId delayedConnectionId)

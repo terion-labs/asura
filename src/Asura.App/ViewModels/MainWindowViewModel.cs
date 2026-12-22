@@ -502,7 +502,6 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         RefreshCatalog(_catalog.Snapshot);
         if (role == MainWindowRole.Primary)
         {
-            Onboarding?.Start();
             History.StartLoading();
 
             // The editor displays a complete default as soon as an enabled
@@ -511,6 +510,14 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             // up. Subsequent edits are persisted by OnDefaultAgentPolicyChanged.
             DefaultAgentPolicySettings.QueuePersistence(onlyWhenMissing: true);
         }
+    }
+
+    internal void OnProfileInitialized()
+    {
+        // The startup lock can delay both the local terminal's catalog entry
+        // and the database behind the history load queued by the constructor.
+        Onboarding?.Start();
+        _ = RetryRecentSessionHistoryAsync(CancellationToken.None);
     }
 
     public ISessionHostClient SessionClient { get; }
@@ -3236,9 +3243,15 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             .FirstOrDefault(item => item.Value.Key == source.SourceDefinition);
     }
 
-    public async Task<bool> OpenWorkspaceAsync(
+    public Task<bool> OpenWorkspaceAsync(
         WorkspaceId workspaceId,
-        CancellationToken cancellationToken = default)
+        CancellationToken cancellationToken = default) =>
+        OpenWorkspaceAsync(workspaceId, openFallbackConnection: true, cancellationToken);
+
+    private async Task<bool> OpenWorkspaceAsync(
+        WorkspaceId workspaceId,
+        bool openFallbackConnection,
+        CancellationToken cancellationToken)
     {
         ClearError();
         if (_shutdownStarted || _runtimeGraphLifetime.IsCancellationRequested)
@@ -3437,7 +3450,9 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 }
             }
 
-            if (runtime.Tabs.Count == 0)
+            // Opening a workspace explicitly may use its first connection.
+            // Idle startup must not connect just because a profile is visible.
+            if (openFallbackConnection && runtime.Tabs.Count == 0)
             {
                 var firstConnection = ResolveWorkspaceConnectionDefinitions(workspace).FirstOrDefault()
                     ?? _catalog.Snapshot.VisibleIn(workspace.Id).Connections.FirstOrDefault()?.Value;
@@ -4214,7 +4229,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             WorkspaceDefinition.DefaultWorkspaceId,
             StringComparison.Ordinal));
         if (main is null
-            || !await OpenWorkspaceAsync(main.Id, cancellationToken))
+            || !await OpenWorkspaceAsync(main.Id, openFallbackConnection: false, cancellationToken))
         {
             return false;
         }
