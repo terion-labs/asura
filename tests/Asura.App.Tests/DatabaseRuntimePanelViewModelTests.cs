@@ -2107,6 +2107,44 @@ public sealed class DatabaseRuntimePanelViewModelTests
         Assert.False(panel.ShowQueryCount);
     }
 
+    [Theory]
+    [InlineData(true)]
+    [InlineData(false)]
+    public async Task First_query_without_preview_uses_table_metadata_without_replaying_sql(bool metadataAvailable)
+    {
+        var client = new FakeDatabasePanelClient
+        {
+            QueryProvenance = QueryProvenanceShape.Exact,
+            TruncateQuery = true,
+            TableHasMore = true,
+            TableTotalRows = 1234,
+            FailDetails = !metadataAvailable,
+        };
+        using var panel = new DatabaseRuntimePanelViewModel(PanelInstanceId.New(), "Database", client,
+            driverId: "sqlite", connectionString: "Data Source=demo.db");
+        await panel.Initialization;
+        panel.QueryText = "SELECT * FROM people";
+        await panel.RunQueryAsync();
+
+        Assert.Equal(1, client.QueryCallCount);
+        Assert.Equal(1, client.GetObjectDetailsCallCount);
+        Assert.NotEmpty(panel.ResultRows);
+        Assert.False(panel.CanGoToNextPage);
+        if (!metadataAvailable)
+        {
+            Assert.False(panel.CanEditRows);
+            Assert.Equal(DatabaseText.PagingRequiresKey, panel.PagingHint);
+            return;
+        }
+
+        Assert.Equal(DatabaseText.PagingRequiresSort, panel.PagingHint);
+        await panel.ToggleTableSortAsync("id");
+        Assert.True(panel.CanGoToNextPage);
+        await panel.NextPageAsync();
+        Assert.Equal(DatabaseRuntimePanelViewModel.MaxRows, client.LastReadQuery!.Offset);
+        Assert.Equal(1, client.QueryCallCount);
+    }
+
     [Fact]
     public async Task Ordered_sql_still_needs_a_grid_sort_to_page_even_after_counting()
     {
@@ -3319,6 +3357,8 @@ public sealed class DatabaseRuntimePanelViewModelTests
 
         public int QueryCallCount { get; private set; }
 
+        public bool FailDetails { get; init; }
+
         public int GetObjectDetailsCallCount { get; private set; }
 
         public int SchemaGraphCallCount { get; private set; }
@@ -3473,6 +3513,11 @@ public sealed class DatabaseRuntimePanelViewModelTests
         {
             ThrowIfConfigured();
             GetObjectDetailsCallCount++;
+            if (FailDetails)
+            {
+                throw new InvalidOperationException("Metadata unavailable");
+            }
+
             LastTunnel = tunnel;
             LastConnectionString = connectionString;
             LastDetailsObject = databaseObject;

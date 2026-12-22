@@ -7,24 +7,19 @@ namespace Asura.Application;
 /// </summary>
 public static class DatabaseQueryProvenanceResolver
 {
-    public static DatabaseQueryTableProvenance? ResolveExactTableProjection(
+    // A candidate only identifies which metadata to fetch. It does not authorize edits.
+    public static DatabaseTableDescriptor? FindSourceTable(
         DatabaseQueryPage page,
-        IReadOnlyList<DatabaseTableDescriptor> catalog,
-        DatabaseObjectDetails details)
+        IEnumerable<DatabaseTableDescriptor> catalog)
     {
         ArgumentNullException.ThrowIfNull(page);
         ArgumentNullException.ThrowIfNull(catalog);
-        ArgumentNullException.ThrowIfNull(details);
 
-        if (page.Columns.Count == 0
-            || page.Columns.Count != details.Columns.Count
-            || details.PrimaryKey.Count == 0)
-        {
-            return null;
-        }
-
-        var source = page.Columns[0].BaseObject;
-        if (source is null)
+        var source = page.Columns.FirstOrDefault()?.BaseObject;
+        if (source is null || page.Columns.Any(column =>
+            column.BaseObject != source
+            || (column.BaseColumnName is not null && !string.Equals(
+                column.Name, column.BaseColumnName, StringComparison.Ordinal))))
         {
             return null;
         }
@@ -45,8 +40,27 @@ public static class DatabaseQueryProvenanceResolver
             table = candidate;
         }
 
-        if (table is not { Kind: DatabaseTableKind.Table }
-            || details.Object != table)
+        return table is { Kind: DatabaseTableKind.Table } ? table : null;
+    }
+
+    public static DatabaseQueryTableProvenance? ResolveExactTableProjection(
+        DatabaseQueryPage page,
+        IReadOnlyList<DatabaseTableDescriptor> catalog,
+        DatabaseObjectDetails details)
+    {
+        ArgumentNullException.ThrowIfNull(page);
+        ArgumentNullException.ThrowIfNull(catalog);
+        ArgumentNullException.ThrowIfNull(details);
+
+        if (page.Columns.Count == 0
+            || page.Columns.Count != details.Columns.Count
+            || details.PrimaryKey.Count == 0)
+        {
+            return null;
+        }
+
+        var table = FindSourceTable(page, catalog);
+        if (table is null || details.Object != table)
         {
             return null;
         }
@@ -63,18 +77,11 @@ public static class DatabaseQueryProvenanceResolver
         var projectedColumns = new HashSet<string>(StringComparer.Ordinal);
         foreach (var column in page.Columns)
         {
-            // SqlClient reports the exact BaseObject for ordinary table
-            // projections but leaves BaseColumnName null. In that case the
-            // output name is still a safe fallback because the checks below
-            // require a unique, complete, unaliased metadata-name set from one
-            // exact base object. Originless providers do not enter this path.
-            var baseColumnName = column.BaseColumnName
-                ?? (column.BaseObject is not null ? column.Name : null);
-            if (column.BaseObject != source
-                || string.IsNullOrWhiteSpace(baseColumnName)
-                || !string.Equals(column.Name, baseColumnName, StringComparison.Ordinal)
-                || !metadataColumns.Contains(baseColumnName)
-                || !projectedColumns.Add(baseColumnName))
+            // SqlClient may omit BaseColumnName. FindSourceTable already ruled
+            // out mixed origins and reported aliases.
+            if (string.IsNullOrWhiteSpace(column.Name)
+                || !metadataColumns.Contains(column.Name)
+                || !projectedColumns.Add(column.Name))
             {
                 return null;
             }
