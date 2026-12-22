@@ -764,9 +764,11 @@ class AcceptanceRun:
         self.click(self.main_window, 700, 420)
         time.sleep(0.3)
         shell_identity_path = self.runtime_evidence / "active-shell.txt"
+        # Publish the PID and start time together. The reader can observe
+        # the marker as soon as it contains even one byte.
+        marker = self.runtime_path_for_shell("active-shell.txt")
         self.send_command(
-            "{ printf '%s ' \"$$\"; awk '{print $22}' /proc/$$/stat; } "
-            f"> {self.runtime_path_for_shell('active-shell.txt')}"
+            f"awk '{{print $1, $22}}' /proc/$$/stat > {marker}.tmp && mv {marker}.tmp {marker}"
         )
         try:
             identity_parts = self.wait_for_file(shell_identity_path).read_text(

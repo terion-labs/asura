@@ -873,6 +873,12 @@
   <data name="PageTruncatedSummary" xml:space="preserve">
     <value>{count, plural, one {Första # raden · siduppdelning kräver en primärnyckel · {elapsed} ms} other {Första # raderna · siduppdelning kräver en primärnyckel · {elapsed} ms}}</value>
   </data>
+  <data name="PagingRequiresKey" xml:space="preserve">
+    <value>För att aktivera sidindelning måste Asura kunna identifiera alla kolumner i primärnyckeln för en och samma tabell.</value>
+  </data>
+  <data name="PagingRequiresSort" xml:space="preserve">
+    <value>Klicka på en kolumnrubrik för att sortera resultaten och aktivera sidindelning.</value>
+  </data>
   <data name="PanelKindLabel" xml:space="preserve">
     <value>Databas</value>
   </data>

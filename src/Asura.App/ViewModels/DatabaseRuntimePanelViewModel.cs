@@ -873,6 +873,20 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel, ISqlQ
         && CanFilterTable
         && CanPageCurrentResults;
 
+    public string? PagingHint
+    {
+        get
+        {
+            if (!HasNextPage || !CanBrowseCurrentResults || CanPageCurrentResults)
+            {
+                return null;
+            }
+
+            // A grid sort cannot make up for a missing part of a composite key.
+            return HasCompleteRawResultKey ? DatabaseText.PagingRequiresSort : DatabaseText.PagingRequiresKey;
+        }
+    }
+
     private bool CanPageCurrentResults => _resultSource == DatabaseResultSource.StructuredTable
         || (_resultSource == DatabaseResultSource.RawQuery
             && _rawQueryCanBrowse
@@ -935,7 +949,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel, ISqlQ
     /// Where the page on screen sits in the result: "Page 2 of 5" when the
     /// total is known, "Page 2" while it is not.
     /// </summary>
-    public string PagePositionText => PagePosition(_tableQuery.Offset, _tableQuery.Limit, TotalRows);
+    public string PagePositionText => PagePosition(_tableQuery.Offset, _tableQuery.Limit, _unknownQueryTotal ? 0 : TotalRows);
 
     internal static string PagePosition(int offset, int limit, long totalRows)
     {
@@ -2175,7 +2189,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel, ISqlQ
 
     public async Task NextPageAsync()
     {
-        if (IsBusy || !CanDiscardCurrentPage() || !HasNextPage)
+        if (IsBusy || !CanDiscardCurrentPage() || !CanGoToNextPage)
         {
             return;
         }
@@ -2186,7 +2200,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel, ISqlQ
 
     public async Task PreviousPageAsync()
     {
-        if (IsBusy || !CanDiscardCurrentPage() || !HasPreviousPage)
+        if (IsBusy || !CanDiscardCurrentPage() || !CanGoToPreviousPage)
         {
             return;
         }
@@ -3677,6 +3691,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel, ISqlQ
         OnPropertyChanged(nameof(CanChangePageLimit));
         OnPropertyChanged(nameof(CanGoToPreviousPage));
         OnPropertyChanged(nameof(CanGoToNextPage));
+        OnPropertyChanged(nameof(PagingHint));
         OnPropertyChanged(nameof(CanRevertChanges));
         OnPropertyChanged(nameof(CanSaveChanges));
     }

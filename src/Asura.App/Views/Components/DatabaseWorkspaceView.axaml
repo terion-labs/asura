@@ -712,7 +712,9 @@
                         Classes="SecondaryButton Dense"
                         Click="OnAddRowClick"
                         IsEnabled="{Binding CanMutateRows}"
-                        ToolTip.Tip="{x:Static vm:DatabaseRuntimePanelViewModel.AddRowTip}"
+                        ToolTip.Tip="{Binding ReadOnlyReason, TargetNullValue={x:Static vm:DatabaseRuntimePanelViewModel.AddRowTip}}"
+                        ToolTip.ShowOnDisabled="True"
+                        AutomationProperties.HelpText="{Binding ReadOnlyReason}"
                         AutomationProperties.Name="{x:Static v:DatabaseText.AddRowName}">
                       <Panel>
                         <TextBlock Classes="rowActionLabel" Text="{x:Static v:DatabaseText.AddRow}" />
@@ -820,7 +822,9 @@
                             Classes="IconButton"
                             Click="OnNextPageClick"
                             IsEnabled="{Binding CanGoToNextPage}"
-                            ToolTip.Tip="{x:Static v:DatabaseText.NextPageTooltip}"
+                            ToolTip.Tip="{Binding PagingHint, TargetNullValue={x:Static v:DatabaseText.NextPageTooltip}}"
+                            ToolTip.ShowOnDisabled="True"
+                            AutomationProperties.HelpText="{Binding PagingHint}"
                             AutomationProperties.Name="{x:Static v:DatabaseText.NextPageName}">
                           <icons:SymbolIcon Symbol="ChevronRight" FontSize="{DynamicResource ShellIconSizeXs}" />
                         </Button>
@@ -828,19 +832,22 @@
                     </StackPanel>
                   </WrapPanel>
 
-                  <!-- Why the rows cannot be changed, on a line of its own
-                       where it can be read whole rather than clipped at the
-                       end of the action strip. -->
-                  <TextBlock
-                      Grid.Row="2"
-                      Grid.ColumnSpan="2"
-                      Classes="Muted"
-                      FontSize="{DynamicResource ShellSecondaryFontSize}"
-                      Text="{Binding ReadOnlyReason}"
-                      IsVisible="{Binding HasReadOnlyReason}"
-                      TextTrimming="CharacterEllipsis"
-                      ToolTip.Tip="{Binding ReadOnlyReason}"
-                      AutomationProperties.Name="{x:Static v:DatabaseText.ReadOnlyReasonName}" />
+                  <StackPanel x:Name="ResultHints" Grid.Row="2" Grid.ColumnSpan="2" Spacing="{DynamicResource ShellSpaceXs}">
+                    <TextBlock
+                        Classes="Muted"
+                        FontSize="{DynamicResource ShellSecondaryFontSize}"
+                        Text="{Binding PagingHint}"
+                        IsVisible="{Binding PagingHint, Converter={x:Static StringConverters.IsNotNullOrEmpty}}"
+                        TextWrapping="Wrap" />
+                    <TextBlock
+                        Classes="Muted"
+                        FontSize="{DynamicResource ShellSecondaryFontSize}"
+                        Text="{Binding ReadOnlyReason}"
+                        IsVisible="{Binding HasReadOnlyReason}"
+                        TextWrapping="Wrap"
+                        ToolTip.Tip="{Binding ReadOnlyReason}"
+                        AutomationProperties.Name="{x:Static v:DatabaseText.ReadOnlyReasonName}" />
+                  </StackPanel>
                 </Grid>
               </StackPanel>
             </Border>

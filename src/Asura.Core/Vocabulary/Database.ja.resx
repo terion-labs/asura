@@ -873,6 +873,12 @@
   <data name="PageTruncatedSummary" xml:space="preserve">
     <value>{count, plural, other {最初の#行 · ページングには主キーが必要です · {elapsed} ms}}</value>
   </data>
+  <data name="PagingRequiresKey" xml:space="preserve">
+    <value>ページを切り替えるには、Asura が 1 つのテーブルの主キーを構成するすべての列を識別できる必要があります。</value>
+  </data>
+  <data name="PagingRequiresSort" xml:space="preserve">
+    <value>列見出しをクリックして結果を並べ替えると、ページを切り替えられます。</value>
+  </data>
   <data name="PanelKindLabel" xml:space="preserve">
     <value>データベース</value>
   </data>

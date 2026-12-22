@@ -873,6 +873,12 @@
   <data name="PageTruncatedSummary" xml:space="preserve">
     <value>{count, plural, one {Erste # Zeile · Seitenumbruch erfordert einen Primärschlüssel · {elapsed} ms} other {Erste # Zeilen · Seitenumbruch erfordert einen Primärschlüssel · {elapsed} ms}}</value>
   </data>
+  <data name="PagingRequiresKey" xml:space="preserve">
+    <value>Für die Seitennavigation muss Asura alle Spalten des Primärschlüssels einer einzelnen Tabelle erkennen.</value>
+  </data>
+  <data name="PagingRequiresSort" xml:space="preserve">
+    <value>Klicken Sie auf eine Spaltenüberschrift, um die Ergebnisse zu sortieren und die Seitennavigation zu aktivieren.</value>
+  </data>
   <data name="PanelKindLabel" xml:space="preserve">
     <value>Datenbank</value>
   </data>

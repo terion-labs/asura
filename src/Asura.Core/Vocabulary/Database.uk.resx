@@ -873,6 +873,12 @@
   <data name="PageTruncatedSummary" xml:space="preserve">
     <value>{count, plural, one {Перший # рядок · для посторінкового перегляду потрібен первинний ключ · {elapsed} мс} few {Перші # рядки · для посторінкового перегляду потрібен первинний ключ · {elapsed} мс} many {Перші # рядків · для посторінкового перегляду потрібен первинний ключ · {elapsed} мс} other {Перші # рядків · для посторінкового перегляду потрібен первинний ключ · {elapsed} мс}}</value>
   </data>
+  <data name="PagingRequiresKey" xml:space="preserve">
+    <value>Для посторінкового перегляду Asura має розпізнати всі стовпці первинного ключа однієї таблиці.</value>
+  </data>
+  <data name="PagingRequiresSort" xml:space="preserve">
+    <value>Натисніть заголовок стовпця, щоб відсортувати результати й увімкнути посторінковий перегляд.</value>
+  </data>
   <data name="PanelKindLabel" xml:space="preserve">
     <value>База даних</value>
   </data>

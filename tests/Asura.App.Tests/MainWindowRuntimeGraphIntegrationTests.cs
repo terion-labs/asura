@@ -2159,6 +2159,54 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
         Assert.Equal(binding.LeaseId, stopped.LeaseId);
     }
 
+    [Theory]
+    [InlineData(false)]
+    [InlineData(true)]
+    public async Task Restart_accepts_the_quit_answer_over_Settings_while_existing_windows_are_paused(bool quit)
+    {
+        using var timeout = new CancellationTokenSource(TimeSpan.FromSeconds(25));
+        await using var session = HeadlessSessions.StartNew(typeof(SqlEditorHeadlessApplication));
+        Assert.True(await session.Dispatch(async () =>
+        {
+            var main = new Window();
+            var settings = new SettingsWindow();
+            main.Show();
+            settings.Show();
+            settings.Activate();
+            try
+            {
+                using (var guard = new App.RestartInputGuard([main, settings]))
+                {
+                    Assert.Same(settings, guard.PromptOwner);
+                    var prompt = Confirmations.QuitApplication(RunningSessionCensus.Empty.WithWindow(null));
+                    var confirmation = prompt.ShowAsync(guard.PromptOwner);
+                    Dispatcher.UIThread.RunJobs();
+                    prompt.UpdateLayout();
+                    Assert.Same(prompt, Assert.Single(settings.OwnedWindows));
+                    Assert.False(main.IsEnabled);
+                    Assert.False(settings.IsEnabled);
+                    var button = prompt.FindControl<Button>(quit ? "ConfirmButton" : "CancelButton")!;
+                    Assert.True(button.IsEffectivelyEnabled);
+                    var center = button.TranslatePoint(
+                        new Point(button.Bounds.Width / 2, button.Bounds.Height / 2), prompt)!.Value;
+                    prompt.MouseDown(center, MouseButton.Left);
+                    prompt.MouseUp(center, MouseButton.Left);
+                    Assert.Equal(quit, await confirmation.WaitAsync(timeout.Token));
+                    Assert.False(settings.IsEnabled);
+                }
+
+                Assert.True(main.IsEnabled);
+                Assert.True(settings.IsEnabled);
+                return true;
+            }
+            finally
+            {
+                settings.CloseForHost();
+                main.Close();
+            }
+        }, timeout.Token));
+    }
+
     [Fact]
     public async Task Restart_pauses_existing_windows_but_accepts_dialog_input_and_restores_after_cancel()
     {
@@ -9552,6 +9600,17 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
         new("runtime-graph-screen");
     private static readonly ConnectionId UnavailableAgentConnectionId =
         new("agent-unavailable");
+
+    private static async Task RunOnPresentationThreadAsync(Func<Task> scenario)
+    {
+        using var timeout = new CancellationTokenSource(TimeSpan.FromSeconds(20));
+        await using var session = HeadlessSessions.StartNew(typeof(SqlEditorHeadlessApplication));
+        Assert.True(await session.Dispatch(async () =>
+        {
+            await scenario();
+            return true;
+        }, timeout.Token));
+    }
 
     private static async Task WaitForAsync(Func<bool> predicate)
     {
