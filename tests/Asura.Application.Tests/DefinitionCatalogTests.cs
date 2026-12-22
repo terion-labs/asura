@@ -443,11 +443,13 @@ public sealed class DefinitionCatalogTests
         Assert.Equal(0, fixture.Workspaces.SaveAttempts);
     }
 
-    [Fact]
-    public async Task Initialize_updates_the_legacy_default_terminal_background_once()
+    [Theory]
+    [InlineData("#12100E")]
+    [InlineData("#111111")]
+    public async Task Initialize_updates_the_legacy_default_terminal_palette_once(string background)
     {
         var fixture = new CatalogFixture();
-        var legacyProfile = CreateCustomizedLegacyDefaultTerminalProfile();
+        var legacyProfile = CreateCustomizedLegacyDefaultTerminalProfile(background);
         fixture.TerminalProfiles.Add(
             legacyProfile,
             revision: 7);
@@ -1726,7 +1728,7 @@ public sealed class DefinitionCatalogTests
             palette,
             BuiltInKeymaps.MacOsTerminalId);
 
-    private static TerminalProfile CreateCustomizedLegacyDefaultTerminalProfile() =>
+    private static TerminalProfile CreateCustomizedLegacyDefaultTerminalProfile(string background) =>
         new(
             new TerminalProfileId("builtin.terminal.default"),
             "Customized built-in terminal",
@@ -1736,7 +1738,7 @@ public sealed class DefinitionCatalogTests
             TerminalCursorStyle.Underline,
             cursorBlink: false,
             43_210,
-            LegacyAsuraDark(),
+            LegacyAsuraDark(background),
             BuiltInKeymaps.LinuxTerminalId,
             new TerminalClipboardPolicy(
                 TerminalClipboardAccess.Deny,
@@ -1769,10 +1771,10 @@ public sealed class DefinitionCatalogTests
             profile.BellMode,
             profile.Compatibility);
 
-    private static TerminalPalette LegacyAsuraDark() => new(
+    private static TerminalPalette LegacyAsuraDark(string background = "#12100E") => new(
         "Asura Dark",
         RgbColor.Parse("#E8E4DE"),
-        RgbColor.Parse("#12100E"),
+        RgbColor.Parse(background),
         RgbColor.Parse("#D9944D"),
         RgbColor.Parse("#4A3828"),
         [
