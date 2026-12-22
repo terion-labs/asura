@@ -190,13 +190,22 @@ public sealed class ChildProcessTests
         child.Kill(entireProcessTree: true);
         await child.WaitForExitAsync().WaitAsync(Patience);
 
+        // Process lookup and reading /proc can straddle an exit. Require two
+        // consecutive observations of the stopped process within the deadline.
         var deadline = DateTime.UtcNow + Patience;
-        while (IsRunning(grandchild) && DateTime.UtcNow < deadline)
+        var stoppedSamples = 0;
+        while (DateTime.UtcNow < deadline)
         {
+            stoppedSamples = IsRunning(grandchild) ? 0 : stoppedSamples + 1;
+            if (stoppedSamples == 2)
+            {
+                break;
+            }
+
             await Task.Delay(50);
         }
 
-        Assert.False(IsRunning(grandchild), $"The grandchild {grandchild} outlived the tree kill.");
+        Assert.Equal(2, stoppedSamples);
     }
 
     [Fact]
