@@ -9601,6 +9601,17 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
     private static readonly ConnectionId UnavailableAgentConnectionId =
         new("agent-unavailable");
 
+    private static async Task RunOnPresentationThreadAsync(Func<Task> scenario)
+    {
+        using var timeout = new CancellationTokenSource(TimeSpan.FromSeconds(20));
+        await using var session = HeadlessSessions.StartNew(typeof(SqlEditorHeadlessApplication));
+        Assert.True(await session.Dispatch(async () =>
+        {
+            await scenario();
+            return true;
+        }, timeout.Token));
+    }
+
     private static async Task WaitForAsync(Func<bool> predicate)
     {
         for (var attempt = 0; attempt < 100; attempt++)

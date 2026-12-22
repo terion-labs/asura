@@ -3955,11 +3955,10 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
     private static Window CreateDatabaseCellEditorCompactProbe() =>
         CreateDatabaseCellEditorProbe(width: 920, stacked: false);
 
-    // At 720 points, a window the product allows, the grid beside the row
-    // inspector is about 160 points wide. The editor follows it, and its
-    // actions stack at its full width, Apply first, as a narrow alert does.
+    // At 704 points the editor is narrower than the two English actions
+    // even in SF Pro. Exercise the full-width stack with Apply first.
     private static Window CreateDatabaseCellEditorStackedProbe() =>
-        CreateDatabaseCellEditorProbe(width: 720, stacked: true);
+        CreateDatabaseCellEditorProbe(width: 704, stacked: true);
 
     private static Window CreateDatabaseCellEditorProbe(double width, bool stacked) =>
         CreatePreparedDatabaseProbe(

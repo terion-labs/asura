@@ -303,7 +303,7 @@ its own .NET runtime and dependency notices beside its verified Linux payload.
 | `bblanchon.PDFium.macOS` | `160.0.8193` | Apache-2.0 |
 | `Fractions` | `8.3.2` | MIT |
 | `KubernetesClient.Aot` | `21.0.41` | Apache-2.0 |
-| `YamlDotNet` | `18.1.1` | MIT |
+| `YamlDotNet` | `18.1.2` | MIT |
 | `AWSSDK.Extensions.Numerics` | `4.1.100` | Apache-2.0 |
 | `Microsoft.Bcl.Memory` | `11.0.1` | MIT |
 | `Microsoft.Extensions.ObjectPool` | `11.0.1` | MIT |

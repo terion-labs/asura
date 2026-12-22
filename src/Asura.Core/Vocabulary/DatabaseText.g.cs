@@ -871,6 +871,12 @@ public static partial class DatabaseText
     /// <summary>{count, plural, one {First # row · paging needs a primary key · {elapsed} ms} other {First # rows · paging needs a primary key · {elapsed} ms}}</summary>
     public static string PageTruncatedSummary(long count, string elapsed) => Catalog.Format(nameof(PageTruncatedSummary), MessageArgument.Of(count), MessageArgument.Of(elapsed));
 
+    /// <summary>To enable paging, Asura must identify all columns of one table’s primary key.</summary>
+    public static string PagingRequiresKey => Catalog.Get(nameof(PagingRequiresKey));
+
+    /// <summary>Click a column header to sort the results and enable paging.</summary>
+    public static string PagingRequiresSort => Catalog.Get(nameof(PagingRequiresSort));
+
     /// <summary>Database</summary>
     public static string PanelKindLabel => Catalog.Get(nameof(PanelKindLabel));
 

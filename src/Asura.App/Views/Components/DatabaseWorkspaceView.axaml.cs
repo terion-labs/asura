@@ -22,6 +22,7 @@ public sealed partial class DatabaseWorkspaceView : UserControl
     private const double ObjectsListMinimumWorkspaceWidth = 520;
     private const double ObjectsListMinimumWidth = 120;
     private const double ResultsMinimumWidth = 240;
+    private const double MinimumHeightForResultHints = 520;
 
     private DatabaseRuntimePanelViewModel? _observedPanel;
     private GridLength _objectsWidth = new(196);
@@ -180,9 +181,10 @@ public sealed partial class DatabaseWorkspaceView : UserControl
     protected override void OnSizeChanged(SizeChangedEventArgs e)
     {
         base.OnSizeChanged(e);
-        // The row-action labels fold by width class; only the objects list,
-        // whose folding changes layout structure, still needs code.
         SetObjectsFolded(e.NewSize.Width < ObjectsListMinimumWorkspaceWidth);
+        // Keep room for rows in short panels. Next Page and Add Row still
+        // explain their disabled states in tooltips and accessibility help.
+        ResultHints.IsVisible = e.NewSize.Height >= MinimumHeightForResultHints;
     }
 
     /// <summary>
