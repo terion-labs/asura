@@ -873,6 +873,12 @@
   <data name="PageTruncatedSummary" xml:space="preserve">
     <value>{count, plural, other {前 # 個資料列 · 分頁需要主鍵 · {elapsed} ms}}</value>
   </data>
+  <data name="PagingRequiresKey" xml:space="preserve">
+    <value>若要啟用分頁，Asura 必須能辨識同一資料表中組成主鍵的所有欄位。</value>
+  </data>
+  <data name="PagingRequiresSort" xml:space="preserve">
+    <value>按一下欄標題即可排序結果並啟用分頁。</value>
+  </data>
   <data name="PanelKindLabel" xml:space="preserve">
     <value>資料庫</value>
   </data>

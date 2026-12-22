@@ -873,6 +873,12 @@
   <data name="PageTruncatedSummary" xml:space="preserve">
     <value>{count, plural, one {Pierwszy # wiersz · stronicowanie wymaga klucza głównego · {elapsed} ms} few {Pierwsze # wiersze · stronicowanie wymaga klucza głównego · {elapsed} ms} many {Pierwszych # wierszy · stronicowanie wymaga klucza głównego · {elapsed} ms} other {Pierwszych # wierszy · stronicowanie wymaga klucza głównego · {elapsed} ms}}</value>
   </data>
+  <data name="PagingRequiresKey" xml:space="preserve">
+    <value>Aby włączyć stronicowanie, Asura musi rozpoznać wszystkie kolumny klucza głównego jednej tabeli.</value>
+  </data>
+  <data name="PagingRequiresSort" xml:space="preserve">
+    <value>Kliknij nagłówek kolumny, aby posortować wyniki i włączyć stronicowanie.</value>
+  </data>
   <data name="PanelKindLabel" xml:space="preserve">
     <value>Baza danych</value>
   </data>

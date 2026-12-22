@@ -15,6 +15,31 @@ public sealed class ChildProcessTests
     private static readonly TimeSpan Patience = TimeSpan.FromSeconds(20);
 
     [Fact]
+    public async Task Only_the_desktop_replacement_starts_a_new_process_group_on_macOS()
+    {
+        if (!OperatingSystem.IsMacOS())
+        {
+            return;
+        }
+
+        // launchd cleans up the original job's process group when it exits.
+        // Check membership directly without sending signals to the test runner.
+        const string command = "/bin/ps -o pgid= -p $$";
+        using var helper = ChildProcess.Start(Shell(command));
+        using var replacement = ChildProcess.StartReplacement(Shell(command));
+
+        Assert.NotEqual(helper.Id, await GroupOfAsync(helper));
+        Assert.Equal(replacement.Id, await GroupOfAsync(replacement));
+
+        static async Task<int> GroupOfAsync(ChildProcess process)
+        {
+            await process.WaitForExitAsync().WaitAsync(Patience);
+            Assert.Equal(0, process.ExitCode);
+            return int.Parse(await process.StandardOutput.ReadToEndAsync(), System.Globalization.CultureInfo.InvariantCulture);
+        }
+    }
+
+    [Fact]
     public async Task Arguments_environment_and_folder_reach_the_program_as_given()
     {
         if (OperatingSystem.IsWindows())
@@ -165,13 +190,22 @@ public sealed class ChildProcessTests
         child.Kill(entireProcessTree: true);
         await child.WaitForExitAsync().WaitAsync(Patience);
 
+        // Process lookup and reading /proc can straddle an exit. Require two
+        // consecutive observations of the stopped process within the deadline.
         var deadline = DateTime.UtcNow + Patience;
-        while (IsRunning(grandchild) && DateTime.UtcNow < deadline)
+        var stoppedSamples = 0;
+        while (DateTime.UtcNow < deadline)
         {
+            stoppedSamples = IsRunning(grandchild) ? 0 : stoppedSamples + 1;
+            if (stoppedSamples == 2)
+            {
+                break;
+            }
+
             await Task.Delay(50);
         }
 
-        Assert.False(IsRunning(grandchild), $"The grandchild {grandchild} outlived the tree kill.");
+        Assert.Equal(2, stoppedSamples);
     }
 
     [Fact]

@@ -159,39 +159,51 @@ internal sealed class ProbeApp : Avalonia.Application
 
             // The renderer's initial about:blank is not a page anyone visited:
             // Back must not lead to it.
-            BeginStage("history starts at the first real page");
-            await RequireStateAsync(surface, state => !state.CanGoBack, "no Back to the initial blank page", deadline.Token);
+            BeginStage("Back and Forward between real pages");
+            Task RequireHistoryAsync(BrowserAddress page, bool back, bool forward) =>
+                RequireStateAsync(
+                    surface,
+                    state => state.Address == page && state.LoadState == BrowserLoadState.Ready
+                        && state.CanGoBack == back && state.CanGoForward == forward,
+                    $"history at {page.Value} with Back {back}, Forward {forward}",
+                    deadline.Token);
+
+            await RequireHistoryAsync(address, back: false, forward: false);
             var second = new BrowserAddress(new Uri(Program.Fixture + "/agent-form?history=2"));
             Require((await surface.NavigateWithinOriginAsync(
                 new BrowserOriginConstrainedNavigationRequest.Navigate(second),
                 BrowserNavigationOrigin.WorkspaceNetwork,
                 BrowserNavigationStartBinding.FromState(surface.State), deadline.Token)).IsSuccess,
                 "second history page", null);
-            await RequireStateAsync(surface, state => state.CanGoBack, "Back to the first page", deadline.Token);
-            Require((await surface.GoBackAsync(deadline.Token)).IsSuccess, "go back", null);
-            await RequireStateAsync(
-                surface,
-                state => state.Address == address && !state.CanGoBack,
-                "back on the first page with no Back to blank",
-                deadline.Token);
+            await RequireHistoryAsync(second, back: true, forward: false);
+
+            // A third page lets Forward change while Back stays enabled.
+            var third = new BrowserAddress(new Uri(Program.Fixture + "/agent-form?history=3"));
+            Require((await surface.NavigateAsync(third, deadline.Token)).IsSuccess, "third history page", null);
+            await RequireHistoryAsync(third, back: true, forward: false);
+            Require((await surface.GoBackAsync(deadline.Token)).IsSuccess, "go back to the second page", null);
+            await RequireHistoryAsync(second, back: true, forward: true);
+            Require((await surface.GoForwardAsync(deadline.Token)).IsSuccess, "go forward to the third page", null);
+            await RequireHistoryAsync(third, back: true, forward: false);
+            Require((await surface.GoBackAsync(deadline.Token)).IsSuccess, "go back again", null);
+            await RequireHistoryAsync(second, back: true, forward: true);
+            Require((await surface.GoBackAsync(deadline.Token)).IsSuccess, "go back to the first page", null);
+            await RequireHistoryAsync(address, back: false, forward: true);
+
             // A single-page app's route is history too, without a load. A
             // route pushed without a user gesture makes Chromium's Back skip
             // the page that pushed it, which here is the first page.
             var pageBrowser = surface.GetVisualDescendants().OfType<Exclr8Cef.WebView.WebView>().Single().Browser
                 ?? throw new InvalidOperationException("The fixture browser is not ready.");
             await pageBrowser.EvaluateJavaScriptAsync("history.pushState({}, '', '?route=2')").WaitAsync(deadline.Token);
-            await RequireStateAsync(surface, state => state.CanGoBack, "Back from a pushState route", deadline.Token);
+            await RequireHistoryAsync(new BrowserAddress(new Uri(Program.Fixture + "/agent-form?route=2")), back: true, forward: false);
             Require((await surface.GoBackAsync(deadline.Token)).IsSuccess, "go back from the route", null);
-            await RequireStateAsync(
-                surface,
-                state => state.Address == address && !state.CanGoBack,
-                "back from the route with no Back to blank",
-                deadline.Token);
+            await RequireHistoryAsync(address, back: false, forward: true);
             // Settled: the page stays where Back left it.
             await Task.Delay(500, deadline.Token);
             var settledAt = await pageBrowser.EvaluateJavaScriptAsync("location.href").WaitAsync(deadline.Token);
             Require(settledAt.Contains(address.Value.AbsoluteUri, StringComparison.Ordinal), "page settled after Back: " + settledAt, null);
-            Console.WriteLine("PASS history starts at the first real page, not the renderer's blank page");
+            Console.WriteLine("PASS Back and Forward between real pages and across a pushState route");
 
             BeginStage("snapshot of a page too large to read whole");
             var longPage = new BrowserAddress(new Uri(Program.Fixture + "/agent-long-page"));
@@ -417,7 +429,7 @@ internal sealed class ProbeApp : Avalonia.Application
 
         Require(
             condition(surface.State),
-            $"{label} (at {surface.State.Address.Value}, Back {surface.State.CanGoBack}, {surface.State.LoadState})",
+            $"{label} (at {surface.State.Address.Value}, Back {surface.State.CanGoBack}, Forward {surface.State.CanGoForward}, {surface.State.LoadState})",
             null);
     }
 

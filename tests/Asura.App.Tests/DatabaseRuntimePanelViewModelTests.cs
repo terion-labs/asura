@@ -1,6 +1,7 @@
 using Asura.App.ViewModels;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.Tests;
 
@@ -2106,6 +2107,82 @@ public sealed class DatabaseRuntimePanelViewModelTests
         Assert.False(panel.ShowQueryCount);
     }
 
+    [Theory]
+    [InlineData(true)]
+    [InlineData(false)]
+    public async Task First_query_without_preview_uses_table_metadata_without_replaying_sql(bool metadataAvailable)
+    {
+        var client = new FakeDatabasePanelClient
+        {
+            QueryProvenance = QueryProvenanceShape.Exact,
+            TruncateQuery = true,
+            TableHasMore = true,
+            TableTotalRows = 1234,
+            FailDetails = !metadataAvailable,
+        };
+        using var panel = new DatabaseRuntimePanelViewModel(PanelInstanceId.New(), "Database", client,
+            driverId: "sqlite", connectionString: "Data Source=demo.db");
+        await panel.Initialization;
+        panel.QueryText = "SELECT * FROM people";
+        await panel.RunQueryAsync();
+
+        Assert.Equal(1, client.QueryCallCount);
+        Assert.Equal(1, client.GetObjectDetailsCallCount);
+        Assert.NotEmpty(panel.ResultRows);
+        Assert.False(panel.CanGoToNextPage);
+        if (!metadataAvailable)
+        {
+            Assert.False(panel.CanEditRows);
+            Assert.Equal(DatabaseText.PagingRequiresKey, panel.PagingHint);
+            return;
+        }
+
+        Assert.Equal(DatabaseText.PagingRequiresSort, panel.PagingHint);
+        await panel.ToggleTableSortAsync("id");
+        Assert.True(panel.CanGoToNextPage);
+        await panel.NextPageAsync();
+        Assert.Equal(DatabaseRuntimePanelViewModel.MaxRows, client.LastReadQuery!.Offset);
+        Assert.Equal(1, client.QueryCallCount);
+    }
+
+    [Fact]
+    public async Task Ordered_sql_still_needs_a_grid_sort_to_page_even_after_counting()
+    {
+        var client = new FakeDatabasePanelClient
+        {
+            QueryProvenance = QueryProvenanceShape.Exact,
+            TruncateQuery = true,
+            TableHasMore = true,
+            TableTotalRows = 1234,
+        };
+        using var panel = new DatabaseRuntimePanelViewModel(PanelInstanceId.New(), "Database", client,
+            driverId: "sqlite", connectionString: "Data Source=demo.db");
+        await panel.Initialization;
+        await panel.PreviewTableAsync(panel.Tables[0]);
+        Assert.True(panel.CanGoToNextPage);
+        Assert.Null(panel.PagingHint);
+
+        panel.QueryText = "SELECT id, name FROM people ORDER BY id";
+        await panel.RunQueryAsync();
+        Assert.Equal(DatabaseText.PagingRequiresSort, panel.PagingHint);
+        Assert.Equal("Page 1", panel.PagePositionText);
+        await panel.CountQueryAsync();
+        Assert.Equal("Page 1 of 3", panel.PagePositionText);
+        Assert.Equal(DatabaseText.PagingRequiresSort, panel.PagingHint);
+        Assert.False(panel.CanGoToNextPage);
+        await panel.NextPageAsync();
+        Assert.Equal(0, client.ReadQueryCallCount);
+
+        await panel.ToggleTableSortAsync("id");
+        Assert.Null(panel.PagingHint);
+        Assert.True(panel.CanGoToNextPage);
+        Assert.Equal("Page 1", panel.PagePositionText);
+        await panel.NextPageAsync();
+        Assert.Equal(DatabaseRuntimePanelViewModel.MaxRows, client.LastReadQuery!.Offset);
+        Assert.Equal("Page 2", panel.PagePositionText);
+        Assert.Equal(1, client.CountCallCount);
+    }
+
     [Fact]
     public async Task Truncated_results_survive_a_failed_count_and_refresh_never_requests_a_total()
     {
@@ -2120,6 +2197,7 @@ public sealed class DatabaseRuntimePanelViewModelTests
         Assert.Equal(1, client.QueryCallCount);
         Assert.Equal(0, client.CountCallCount);
         Assert.True(panel.CountQueryCommand.CanExecute(null));
+        Assert.Equal(DatabaseText.PagingRequiresKey, panel.PagingHint);
         Assert.Equal("Page 1", panel.PagePositionText);
         Assert.Equal(0, panel.TotalRows);
         var rows = panel.ResultRows;
@@ -2233,8 +2311,11 @@ public sealed class DatabaseRuntimePanelViewModelTests
         Assert.Equal(false, panel.ResultColumns.Single(column => string.Equals(column.Name, "id", StringComparison.Ordinal)).SortDescending);
         Assert.True(panel.HasNextPage);
         Assert.False(panel.CanGoToNextPage);
+        Assert.Equal(DatabaseText.PagingRequiresKey, panel.PagingHint);
 
         var readCalls = client.ReadQueryCallCount;
+        await panel.NextPageAsync();
+        Assert.Equal(readCalls, client.ReadQueryCallCount);
         await panel.RefreshTableAsync();
 
         Assert.Equal(readCalls + 1, client.ReadQueryCallCount);
@@ -2258,6 +2339,7 @@ public sealed class DatabaseRuntimePanelViewModelTests
             // Even convincing provider lineage must not turn a data-changing
             // statement into a refreshable/editable table projection.
             QueryProvenance = QueryProvenanceShape.Exact,
+            TruncateQuery = true,
         };
         using var panel = new DatabaseRuntimePanelViewModel(
             PanelInstanceId.New(),
@@ -2277,6 +2359,7 @@ public sealed class DatabaseRuntimePanelViewModelTests
         Assert.False(panel.CanFilterTable);
         Assert.False(panel.CanSortTable);
         Assert.False(panel.CanRefreshTable);
+        Assert.Null(panel.PagingHint);
         Assert.Contains("not rerun", panel.ReadOnlyReason, StringComparison.Ordinal);
         var queryCalls = client.QueryCallCount;
 
@@ -3274,6 +3357,8 @@ public sealed class DatabaseRuntimePanelViewModelTests
 
         public int QueryCallCount { get; private set; }
 
+        public bool FailDetails { get; init; }
+
         public int GetObjectDetailsCallCount { get; private set; }
 
         public int SchemaGraphCallCount { get; private set; }
@@ -3428,6 +3513,11 @@ public sealed class DatabaseRuntimePanelViewModelTests
         {
             ThrowIfConfigured();
             GetObjectDetailsCallCount++;
+            if (FailDetails)
+            {
+                throw new InvalidOperationException("Metadata unavailable");
+            }
+
             LastTunnel = tunnel;
             LastConnectionString = connectionString;
             LastDetailsObject = databaseObject;

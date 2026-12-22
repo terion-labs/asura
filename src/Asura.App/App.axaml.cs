@@ -1156,15 +1156,18 @@ public sealed partial class App : Avalonia.Application
             "ShellWorkspaceRailTileSaveWidth",
             Math.Round(resources.ControlMinHeight * 1.05) * 3);
 
+        // Keep the left inset on the spacing scale. The right inset matches
+        // the gap above the close button as the header changes height.
+        const double compactIconButtonSize = 28;
+        var panelHeaderHeight = Math.Round(resources.ControlMinHeight * 1.3);
+        var endInset = Math.Max(0, (panelHeaderHeight - compactIconButtonSize) / 2);
+        Publish("ShellCompactIconButtonSize", compactIconButtonSize);
+        Publish("ShellPanelHeaderHeight", panelHeaderHeight);
+        Publish("ShellPanelHeaderMargin", new Thickness(resources.Spacing.Medium, 0, endInset, 0));
+
         // The attention dot, and the ring that keeps it legible on top of a
         // saturated tile. Derived like the tiles so a compact density does not
         // leave a mark sized for a roomier one.
-        // A panel's header: one control's height plus the clearance around it, so
-        // a compact density gives back the same proportion of the panel to its
-        // content rather than leaving a bar sized for a roomier setting.
-        Publish(
-            "ShellPanelHeaderHeight",
-            Math.Round(resources.ControlMinHeight * 1.3));
         Publish("ShellSignalDotSize", Math.Round(resources.ControlMinHeight * 0.42));
         Publish("ShellSignalDotRing", new Thickness(
             Math.Max(1, Math.Round(resources.ControlMinHeight * 0.06))));
@@ -1455,7 +1458,7 @@ public sealed partial class App : Avalonia.Application
             : null;
         try
         {
-            await ConfirmRestartAsync();
+            await ConfirmRestartAsync(guard?.PromptOwner);
             cancellationToken.ThrowIfCancellationRequested();
         }
         catch
@@ -1678,9 +1681,7 @@ public sealed partial class App : Avalonia.Application
             return;
         }
 
-        // The history load the window construction queued hit that same
-        // closed database; asked again now, it answers.
-        _ = MainWindowViewModel.RetryRecentSessionHistoryAsync(CancellationToken.None);
+        MainWindowViewModel.OnProfileInitialized();
         _ = await MainWindowViewModel.RestoreSessionOnStartupAsync(CancellationToken.None);
         // The other windows the last run had open come back too, each to its
         // own workspace and frame — when sessions are restored at all.

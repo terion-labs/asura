@@ -873,6 +873,12 @@
   <data name="PageTruncatedSummary" xml:space="preserve">
     <value>{count, plural, other {# baris pertama · paginasi memerlukan primary key · {elapsed} ms}}</value>
   </data>
+  <data name="PagingRequiresKey" xml:space="preserve">
+    <value>Untuk mengaktifkan paginasi, Asura harus mengenali semua kolom primary key dari satu tabel.</value>
+  </data>
+  <data name="PagingRequiresSort" xml:space="preserve">
+    <value>Klik judul kolom untuk mengurutkan hasil dan mengaktifkan paginasi.</value>
+  </data>
   <data name="PanelKindLabel" xml:space="preserve">
     <value>Database</value>
   </data>

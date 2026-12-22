@@ -11,6 +11,7 @@
 #include <unistd.h>
 
 static atomic_int stopped, ready[64], loaded[64], closed[64], cookie_seen;
+static atomic_int readable_canvas[64];
 static atomic_int proxy_auth, server_auth, reply_ready;
 static atomic_int preference_completed, preference_accepted;
 static int owners[64], children[64], last_child, close_during_creation, close_child_during_creation, proxy_port;
@@ -29,7 +30,15 @@ static int wait_value(atomic_int* value, int minimum) {
     return atomic_load(value) >= minimum;
 }
 static void paint(int id, const void* buffer, int width, int height) {
-    (void)id; (void)buffer; (void)width; (void)height;
+    if (id < 0 || id >= 64 || !buffer || width < 64 || height < 64) return;
+    // The yellow corner identifies our document, not a blank startup frame.
+    // Sample the unstyled center of that same BGRA frame, including opacity.
+    const unsigned char* pixels = buffer;
+    const unsigned char* corner = pixels + 4 * ((height - 4) * width + width - 4);
+    if (corner[0] > 8 || corner[1] < 247 || corner[2] < 247 || corner[3] != 255) return;
+    const unsigned char* canvas = pixels + 4 * ((height / 2) * width + width / 2);
+    if (canvas[0] >= 247 && canvas[1] >= 247 && canvas[2] >= 247 && canvas[3] == 255)
+        atomic_store(&readable_canvas[id], 1);
 }
 static void initialized(int id) { if (id < 64) atomic_store(&ready[id], 1); }
 static void preference_applied(int request, int result) {
@@ -187,7 +196,7 @@ static void* serve(void* argument) {
         if (count > 0) {
             const char* status = "200 OK";
             const char* authentication = "";
-            const char* body = "<!doctype html><html><body>Popup fixture<script>window.messages=[];window.onmessage=e=>messages.push(e.data);if(window.opener)opener.postMessage('ready',location.origin);</script></body></html>";
+            const char* body = "<!doctype html><html><body>Popup fixture<div style='position:fixed;right:0;bottom:0;width:24px;height:24px;background:yellow'></div><script>window.messages=[];window.onmessage=e=>messages.push(e.data);if(window.opener)opener.postMessage('ready',location.origin);</script></body></html>";
             if (!strstr(request, "Proxy-Authorization: Basic cHJveHk6Zml4dHVyZQ==")) {
                 status = "407 Proxy Authentication Required";
                 authentication = "Proxy-Authenticate: Basic realm=\"proxy-fixture\"\r\n";
@@ -253,12 +262,14 @@ int main(int argc, char** argv) {
     if (!excef_set_preference_async(context, "asura.invalid.preference", "true", 2)
         || !wait_value(&preference_completed, 1) || atomic_load(&preference_accepted)) return 4;
     int parent = create_parent(context), success = parent > 0;
+    if (success) success = wait_value(&readable_canvas[parent], 1);
     if (success) success = test_context_menu(parent);
     if (success) success = evaluate(parent, "document.cookie='fixture=shared; path=/'; document.cookie.includes('fixture=shared')");
     if (success) success = evaluate(parent, "window.popup=window.open('', 'fixture'); !!window.popup && popup.opener===window");
     int child = children[parent];
     if (success) success = child > 0 && wait_value(&ready[child], 1);
     if (success) success = evaluate(parent, "popup.location='/child'; true") && wait_value(&loaded[child], 1);
+    if (success) success = wait_value(&readable_canvas[child], 1);
     if (success) success = eventually(parent, "messages.includes('ready')") && atomic_load(&cookie_seen);
     if (success) success = evaluate(parent, "popup.postMessage('reply',location.origin); true") && eventually(child, "messages.includes('reply')");
     if (success) success = evaluate(parent, "popup.location='/auth'; true") && wait_value(&loaded[child], 2) && atomic_load(&server_auth);

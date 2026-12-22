@@ -225,6 +225,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                     DistributionIdentity.Development),
             _uiThreadDispatcher);
         OpenWorkspaces = new(_openWorkspaces);
+        WorkspaceCanvases = new(_workspaceCanvases);
+        _openWorkspaces.CollectionChanged += OnOpenWorkspacesChanged;
         Notifications = new ShellNotificationCenter(
             () => RuntimeWorkspace,
             () => IsWindowFocused,
@@ -502,7 +504,6 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         RefreshCatalog(_catalog.Snapshot);
         if (role == MainWindowRole.Primary)
         {
-            Onboarding?.Start();
             History.StartLoading();
 
             // The editor displays a complete default as soon as an enabled
@@ -511,6 +512,14 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             // up. Subsequent edits are persisted by OnDefaultAgentPolicyChanged.
             DefaultAgentPolicySettings.QueuePersistence(onlyWhenMissing: true);
         }
+    }
+
+    internal void OnProfileInitialized()
+    {
+        // The startup lock can delay both the local terminal's catalog entry
+        // and the database behind the history load queued by the constructor.
+        Onboarding?.Start();
+        _ = RetryRecentSessionHistoryAsync(CancellationToken.None);
     }
 
     public ISessionHostClient SessionClient { get; }
@@ -1255,6 +1264,11 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
     /// </summary>
     public ReadOnlyObservableCollection<RuntimeWorkspaceViewModel> OpenWorkspaces { get; }
 
+    // OpenWorkspaces moves the most recently used workspace to the end.
+    // Avalonia recreates an item's presenter on Move, including the dock and
+    // every panel. Keep the canvases in creation order and switch by visibility.
+    public ReadOnlyObservableCollection<RuntimeWorkspaceViewModel> WorkspaceCanvases { get; }
+
     /// <summary>
     /// Whether the shell has the user's attention. The window tells it; a
     /// notification arriving while the app is in the background always leaves a
@@ -1277,6 +1291,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
     internal ShellNotificationCenter Notifications { get; }
 
     private readonly ObservableCollection<RuntimeWorkspaceViewModel> _openWorkspaces = [];
+    private readonly ObservableCollection<RuntimeWorkspaceViewModel> _workspaceCanvases = [];
     private bool _isLayoutDesignerOpen;
     private DockDragOrigin _dockDragOrigin;
     private bool _isWorkspaceEditorOpen;
@@ -3236,9 +3251,15 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             .FirstOrDefault(item => item.Value.Key == source.SourceDefinition);
     }
 
-    public async Task<bool> OpenWorkspaceAsync(
+    public Task<bool> OpenWorkspaceAsync(
         WorkspaceId workspaceId,
-        CancellationToken cancellationToken = default)
+        CancellationToken cancellationToken = default) =>
+        OpenWorkspaceAsync(workspaceId, openFallbackConnection: true, cancellationToken);
+
+    private async Task<bool> OpenWorkspaceAsync(
+        WorkspaceId workspaceId,
+        bool openFallbackConnection,
+        CancellationToken cancellationToken)
     {
         ClearError();
         if (_shutdownStarted || _runtimeGraphLifetime.IsCancellationRequested)
@@ -3437,7 +3458,9 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 }
             }
 
-            if (runtime.Tabs.Count == 0)
+            // Opening a workspace explicitly may use its first connection.
+            // Idle startup must not connect just because a profile is visible.
+            if (openFallbackConnection && runtime.Tabs.Count == 0)
             {
                 var firstConnection = ResolveWorkspaceConnectionDefinitions(workspace).FirstOrDefault()
                     ?? _catalog.Snapshot.VisibleIn(workspace.Id).Connections.FirstOrDefault()?.Value;
@@ -3784,26 +3807,22 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         CancellationToken cancellationToken = default)
     {
         ClearError();
-        if (_databaseConnectionCatalog is null)
-        {
-            SetError(ShellText.MainDatabaseDriversUnavailable);
-            return false;
-        }
-
-        var profile = FindDatabaseConnection(profileId);
-        if (profile is null)
-        {
-            SetError(ShellText.MainDatabaseConnectionMissing);
-            return false;
-        }
-
         if (RuntimeWorkspace is { } workspace)
         {
+            // The profile may change owners while the tab waits for the graph gate.
             return await AppendRuntimeTabAsync(
                 workspace,
-                runtime => CreateSavedDatabaseTab(profile, runtime.Id),
+                runtime => ResolveDatabaseLaunch(profileId) is { } current
+                    ? CreateSavedDatabaseTab(current, runtime.Id)
+                    : null,
                 RuntimeGraphOperation.DatabaseConnectionTabCreation,
                 cancellationToken);
+        }
+
+        var profile = ResolveDatabaseLaunch(profileId);
+        if (profile is null)
+        {
+            return false;
         }
 
         var runtimeWorkspace = new RuntimeWorkspaceViewModel(
@@ -3834,21 +3853,43 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         }
     }
 
+    private DatabaseConnectionProfile? ResolveDatabaseLaunch(DatabaseConnectionProfileId profileId)
+    {
+        if (_databaseConnectionCatalog is null)
+        {
+            SetError(ShellText.MainDatabaseDriversUnavailable);
+            return null;
+        }
+
+        var profile = VisibleCatalog.DatabaseConnections
+            .SingleOrDefault(item => item.Value.Id == profileId)?.Value;
+        if (profile is null)
+        {
+            SetError(ShellText.MainDatabaseConnectionMissing);
+        }
+
+        return profile;
+    }
+
+    private RuntimePanelViewModel CreateSavedDatabasePanel(
+        DatabaseConnectionProfile profile,
+        WorkspaceInstanceId workspaceId) =>
+        CreateDatabasePanel(
+            PanelInstanceId.New(),
+            profile.Name,
+            tunnelConnection: ResolveDatabaseTunnel(profile),
+            savedConnection: profile,
+            workspaceId: workspaceId);
+
     private RuntimeTabViewModel CreateSavedDatabaseTab(
         DatabaseConnectionProfile profile,
-        WorkspaceInstanceId? workspaceId = null)
+        WorkspaceInstanceId workspaceId)
     {
         var tab = new RuntimeTabViewModel(
             TabInstanceId.New(),
             profile.Name,
             "Database");
-        var panel = CreateDatabasePanelFromTarget(
-            PanelInstanceId.New(),
-            profile.Name,
-            SavedDatabaseTargetPrefix + profile.Id.Value,
-            recoveredTunnel: null,
-            workspaceId: workspaceId);
-        AddPanelOrDispose(tab, panel);
+        AddPanelOrDispose(tab, CreateSavedDatabasePanel(profile, workspaceId));
         return tab;
     }
 
@@ -4196,7 +4237,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             WorkspaceDefinition.DefaultWorkspaceId,
             StringComparison.Ordinal));
         if (main is null
-            || !await OpenWorkspaceAsync(main.Id, cancellationToken))
+            || !await OpenWorkspaceAsync(main.Id, openFallbackConnection: false, cancellationToken))
         {
             return false;
         }
@@ -6457,6 +6498,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         ArgumentNullException.ThrowIfNull(launch);
         return launch.Target switch
         {
+            PanelConnectionOptionViewModel.Target.Database database =>
+                AddDatabasePanelAsync(cancellationToken, database.Id),
             PanelConnectionOptionViewModel.Target.Kubernetes kubernetes => AddKubernetesPanelAsync(cancellationToken, kubernetes.Id),
             PanelConnectionOptionViewModel.Target.Connection connection =>
                 AddConnectionPanelAsync(connection.Id, launch.Panel, cancellationToken),
@@ -6952,7 +6995,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         AddMonitorPanelAsync(PanelKind.ProcessMonitor, cancellationToken);
 
     public async Task<bool> AddDatabasePanelAsync(
-        CancellationToken cancellationToken = default)
+        CancellationToken cancellationToken = default,
+        DatabaseConnectionProfileId? profileId = null)
     {
         var workspace = RuntimeWorkspace;
         var tab = workspace?.ActiveTab;
@@ -6962,10 +7006,15 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             return false;
         }
 
-        var panel = CreateDatabasePanel(
-            PanelInstanceId.New(),
-            ShellText.MainDatabaseTitle,
-            workspaceId: workspace.Id);
+        var profile = profileId is { } id ? ResolveDatabaseLaunch(id) : null;
+        if (profileId is not null && profile is null)
+        {
+            return false;
+        }
+
+        var panel = profile is null
+            ? CreateDatabasePanel(PanelInstanceId.New(), ShellText.MainDatabaseTitle, workspaceId: workspace.Id)
+            : CreateSavedDatabasePanel(profile, workspace.Id);
         return await AddRuntimePanelUnderReceiptAsync(
             workspace,
             tab,
@@ -7255,6 +7304,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         ArgumentNullException.ThrowIfNull(launch);
         return launch.Target switch
         {
+            PanelConnectionOptionViewModel.Target.Database database =>
+                LaunchSavedDatabaseAsync(database.Id, cancellationToken),
             PanelConnectionOptionViewModel.Target.Kubernetes kubernetes => LaunchSavedKubernetesAsync(kubernetes.Id, cancellationToken),
             PanelConnectionOptionViewModel.Target.Connection connection =>
                 AddConnectionPanelTabAsync(
@@ -8651,6 +8702,35 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         }
     }
 
+    private void OnOpenWorkspacesChanged(object? sender, NotifyCollectionChangedEventArgs args)
+    {
+        if (args.Action == NotifyCollectionChangedAction.Move)
+        {
+            return;
+        }
+
+        if (args.Action == NotifyCollectionChangedAction.Reset)
+        {
+            _workspaceCanvases.Clear();
+        }
+
+        if (args.OldItems is { } removed)
+        {
+            foreach (RuntimeWorkspaceViewModel workspace in removed)
+            {
+                _workspaceCanvases.Remove(workspace);
+            }
+        }
+
+        if (args.NewItems is { } added)
+        {
+            foreach (RuntimeWorkspaceViewModel workspace in added)
+            {
+                _workspaceCanvases.Add(workspace);
+            }
+        }
+    }
+
     /// <summary>
     /// Keeps the open set in the order the workspaces were last looked at,
     /// least recent first. That ordering is what makes "the one before this
@@ -9560,6 +9640,10 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 FileProviderEndpoint(item.Value.Configuration),
                 liveFileProfiles.Contains(item.Value.Id.Value),
                 item.Value.Configuration.PanelLaunchCapabilities)));
+        shortcuts.AddRange(DatabasePanelConnectionOptionsIn(visible).Select(option =>
+            CreateSavedConnectionShortcut(
+                option.Selection, option.Name, option.Kind, option.Detail, option.CanOpen,
+                BuiltInPanelLaunchCapabilities.DatabaseOnly)));
         shortcuts.AddRange(visible.KubernetesConnections.Select(item => CreateSavedConnectionShortcut(
             new PanelConnectionOptionViewModel.Target.Kubernetes(item.Value.Id), item.Value.Name, "Kubernetes",
             item.Value.ContextName, item.Value.IsEnabled, item.Value.PanelLaunchCapabilities)));
@@ -9604,6 +9688,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         PanelKind.Docker => ShellText.MainOpenDocker,
         PanelKind.Kubernetes => ShellText.MainOpenKubernetes,
         PanelKind.Git => ShellText.MainOpenGit,
+        PanelKind.DatabaseViewer => KubernetesText.OpenDatabase,
         _ => throw new ArgumentOutOfRangeException(nameof(panel), panel, null),
     };
 
@@ -9616,6 +9701,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         PanelKind.Docker => Symbol.Box,
         PanelKind.Kubernetes => Symbol.Grid,
         PanelKind.Git => Symbol.BranchFork,
+        PanelKind.DatabaseViewer => Symbol.Database,
         _ => throw new ArgumentOutOfRangeException(nameof(panel), panel, null),
     };
 
@@ -12724,6 +12810,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         OnPropertyChanged(nameof(DatabaseConnectionOptions));
         OnPropertyChanged(nameof(DatabasePanelConnectionOptions));
         OnPropertyChanged(nameof(KubernetesPanelConnectionOptions));
+        OnPropertyChanged(nameof(SavedConnectionShortcuts));
+        OnPropertyChanged(nameof(SavedConnectionShortcutCount));
     }
 
     private void StartAcceptedRuntimePanels(RuntimeWorkspaceViewModel runtime)
@@ -13615,6 +13703,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         }
 
         _openWorkspaces.Clear();
+        _openWorkspaces.CollectionChanged -= OnOpenWorkspacesChanged;
         _runtimeSources.Clear();
         foreach (var workspaceId in _workspaceNetworkControls.Keys.ToArray())
         {
