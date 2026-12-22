@@ -1455,7 +1455,7 @@ public sealed partial class App : Avalonia.Application
             : null;
         try
         {
-            await ConfirmRestartAsync();
+            await ConfirmRestartAsync(guard?.PromptOwner);
             cancellationToken.ThrowIfCancellationRequested();
         }
         catch

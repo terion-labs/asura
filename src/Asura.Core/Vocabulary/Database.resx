@@ -1015,6 +1015,14 @@
     <value>{count, plural, one {First # row · paging needs a primary key · {elapsed} ms} other {First # rows · paging needs a primary key · {elapsed} ms}}</value>
     <comment>Result line of a table page that could not be paged. # is the number of rows; {elapsed} is the time in milliseconds.</comment>
   </data>
+  <data name="PagingRequiresKey" xml:space="preserve">
+    <value>To enable paging, Asura must identify all columns of one table’s primary key.</value>
+    <comment>Shown below the SQL result pager and on the disabled next button when a complete primary key cannot be verified.</comment>
+  </data>
+  <data name="PagingRequiresSort" xml:space="preserve">
+    <value>Click a column header to sort the results and enable paging.</value>
+    <comment>Shown below the SQL result pager and on the disabled next button. The results grid needs its own sort even if the SQL is already ordered.</comment>
+  </data>
   <data name="PanelKindLabel" xml:space="preserve">
     <value>Database</value>
     <comment>The type name of the Database panel, shown where panels are listed.</comment>

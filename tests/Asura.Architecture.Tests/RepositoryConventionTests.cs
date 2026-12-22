@@ -531,7 +531,7 @@ public sealed partial class RepositoryConventionTests
         Assert.Contains("| `AWSSDK.Extensions.Numerics` | `4.1.100` | Apache-2.0 |", expectedRows, StringComparer.Ordinal);
         Assert.Contains("| `Fractions` | `8.3.2` | MIT |", expectedRows, StringComparer.Ordinal);
         Assert.Contains("| `KubernetesClient.Aot` | `21.0.41` | Apache-2.0 |", expectedRows, StringComparer.Ordinal);
-        Assert.Contains("| `YamlDotNet` | `18.1.1` | MIT |", expectedRows, StringComparer.Ordinal);
+        Assert.Contains("| `YamlDotNet` | `18.1.2` | MIT |", expectedRows, StringComparer.Ordinal);
         Assert.Equal(0, catalog.RootElement.GetProperty("dependencies").EnumerateArray()
             .Count(component => component.TryGetProperty("vendorSource", out _)));
         Assert.Contains(expectedRows, row => row.Contains("DuckDB.NET.Bindings.Full` | `2.0.1` | MIT", StringComparison.Ordinal));

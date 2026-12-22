@@ -115,7 +115,18 @@ public sealed class ChildProcess : IDisposable
     /// single argument string are not supported. Throws
     /// <see cref="Win32Exception"/> when the program cannot be started.
     /// </summary>
-    public static ChildProcess Start(ProcessStartInfo startInfo)
+    public static ChildProcess Start(ProcessStartInfo startInfo) =>
+        Start(startInfo, newProcessGroup: false);
+
+    /// <summary>
+    /// Starts the next desktop instance. On macOS launchd cleans up the
+    /// outgoing job's process group when it exits, so the replacement needs
+    /// its own group from the moment it starts. Helpers stay with the job.
+    /// </summary>
+    public static ChildProcess StartReplacement(ProcessStartInfo startInfo) =>
+        Start(startInfo, newProcessGroup: OperatingSystem.IsMacOS());
+
+    private static ChildProcess Start(ProcessStartInfo startInfo, bool newProcessGroup)
     {
         ArgumentNullException.ThrowIfNull(startInfo);
         ArgumentException.ThrowIfNullOrWhiteSpace(startInfo.FileName);
@@ -133,7 +144,7 @@ public sealed class ChildProcess : IDisposable
 
         return new ChildProcess(OperatingSystem.IsWindows()
             ? WindowsChildProcess.Start(startInfo)
-            : PosixChildProcess.Start(startInfo));
+            : PosixChildProcess.Start(startInfo, newProcessGroup));
     }
 
     /// <summary>

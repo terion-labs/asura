@@ -873,6 +873,12 @@
   <data name="PageTruncatedSummary" xml:space="preserve">
     <value>{count, plural, one {Første # række · sideinddeling kræver en primærnøgle · {elapsed} ms} other {Første # rækker · sideinddeling kræver en primærnøgle · {elapsed} ms}}</value>
   </data>
+  <data name="PagingRequiresKey" xml:space="preserve">
+    <value>For at kunne vise resultaterne på flere sider skal Asura kunne identificere alle kolonner i den primære nøgle for én tabel.</value>
+  </data>
+  <data name="PagingRequiresSort" xml:space="preserve">
+    <value>Klik på en kolonneoverskrift for at sortere resultaterne og aktivere sideinddeling.</value>
+  </data>
   <data name="PanelKindLabel" xml:space="preserve">
     <value>Database</value>
   </data>

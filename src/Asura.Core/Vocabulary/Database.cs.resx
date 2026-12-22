@@ -873,6 +873,12 @@
   <data name="PageTruncatedSummary" xml:space="preserve">
     <value>{count, plural, one {První # řádek · stránkování vyžaduje primární klíč · {elapsed} ms} few {První # řádky · stránkování vyžaduje primární klíč · {elapsed} ms} other {Prvních # řádků · stránkování vyžaduje primární klíč · {elapsed} ms}}</value>
   </data>
+  <data name="PagingRequiresKey" xml:space="preserve">
+    <value>Aby bylo možné výsledky stránkovat, musí Asura rozpoznat všechny sloupce primárního klíče jedné tabulky.</value>
+  </data>
+  <data name="PagingRequiresSort" xml:space="preserve">
+    <value>Kliknutím na záhlaví sloupce seřadíte výsledky a zapnete stránkování.</value>
+  </data>
   <data name="PanelKindLabel" xml:space="preserve">
     <value>Databáze</value>
   </data>

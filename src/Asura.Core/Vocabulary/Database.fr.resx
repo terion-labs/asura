@@ -873,6 +873,12 @@
   <data name="PageTruncatedSummary" xml:space="preserve">
     <value>{count, plural, one {# première ligne · la pagination nécessite une clé primaire · {elapsed} ms} other {# premières lignes · la pagination nécessite une clé primaire · {elapsed} ms}}</value>
   </data>
+  <data name="PagingRequiresKey" xml:space="preserve">
+    <value>Pour activer la pagination, Asura doit identifier toutes les colonnes de la clé primaire d’une seule table.</value>
+  </data>
+  <data name="PagingRequiresSort" xml:space="preserve">
+    <value>Cliquez sur un en-tête de colonne pour trier les résultats et activer la pagination.</value>
+  </data>
   <data name="PanelKindLabel" xml:space="preserve">
     <value>Base de données</value>
   </data>
