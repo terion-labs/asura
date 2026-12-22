@@ -1042,7 +1042,7 @@ internal sealed partial class CefBrowserView : IEmbeddedBrowserView
     /// <summary>
     /// Whether the only entry behind the current page is the renderer's
     /// initial about:blank, read from the browser's history once loading
-    /// settles. Back and Forward availability is republished when it changes.
+    /// settles. Refresh both history buttons from the settled state.
     /// </summary>
     private async Task RefreshInitialBlankBoundaryAsync(CefBrowser browser)
     {
@@ -1090,11 +1090,9 @@ internal sealed partial class CefBrowserView : IEmbeddedBrowserView
                 _returningFromInitialBlank = false;
             }
 
-            if (_backReachesOnlyInitialBlank == reachesOnlyInitialBlank)
-            {
-                return;
-            }
-
+            // CEF can update CanGoForward after LoadEnd without crossing the
+            // initial blank boundary. BrowserSurface compares both buttons
+            // with the state it actually published at navigation completion.
             _backReachesOnlyInitialBlank = reachesOnlyInitialBlank;
             HistoryChanged?.Invoke(this, EventArgs.Empty);
         });
