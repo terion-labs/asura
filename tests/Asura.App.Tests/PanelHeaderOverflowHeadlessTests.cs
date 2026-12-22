@@ -47,6 +47,8 @@ public sealed class PanelHeaderOverflowHeadlessTests
             address.Text = "https://example.test/unsent-address";
             var browserOverflow = view.FindControl<Button>("BrowserOverflowButton")!;
             var panelOverflow = chrome.GetVisualDescendants().OfType<Button>().Single(button => button.Name == "PART_Overflow");
+            var close = chrome.GetVisualDescendants().OfType<Button>().Single(button => button.Name == "PART_Close");
+            var header = close.GetVisualAncestors().OfType<Border>().First(border => border.Classes.Contains("PanelHeader"));
 
             foreach (var width in new[] { 1000, 470, 280, 470, 1000 })
             {
@@ -60,6 +62,8 @@ public sealed class PanelHeaderOverflowHeadlessTests
                 Assert.Equal("https://example.test/unsent-address", address.Text);
                 Assert.Equal(width < 1000, panelOverflow.IsEffectivelyVisible);
                 Assert.False(browserOverflow.IsEffectivelyVisible);
+                var closeOrigin = close.TranslatePoint(default, header)!.Value;
+                Assert.Equal(closeOrigin.Y, header.Bounds.Width - closeOrigin.X - close.Bounds.Width, 0.5);
                 var origin = address.TranslatePoint(default, chrome)!.Value;
                 Assert.True(origin.X >= 0);
                 Assert.True(origin.X + address.Bounds.Width <= chrome.Bounds.Width);

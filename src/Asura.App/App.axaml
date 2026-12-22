@@ -252,7 +252,9 @@
            the token set rather than to each of the eight views that draw one. It
            used to be 36 in six of them and 40 in two, which read as two panel
            kinds sitting at different heights beside each other. -->
+      <x:Double x:Key="ShellCompactIconButtonSize">28</x:Double>
       <x:Double x:Key="ShellPanelHeaderHeight">36</x:Double>
+      <Thickness x:Key="ShellPanelHeaderMargin">12,0,4,0</Thickness>
       <x:Double x:Key="ShellSpaceNone">0</x:Double>
       <x:Double x:Key="ShellSpaceXs">4</x:Double>
       <x:Double x:Key="ShellSpaceSm">8</x:Double>
