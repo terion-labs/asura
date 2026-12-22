@@ -1754,7 +1754,7 @@ bool Exclr8CefOsrHandler::OnBeforePopup(
         const CefPopupFeatures& /*popupFeatures*/,
         CefWindowInfo& windowInfo,
         CefRefPtr<CefClient>& client,
-        CefBrowserSettings& /*settings*/,
+        CefBrowserSettings& settings,
         CefRefPtr<CefDictionaryValue>& extra_info,
         bool* /*no_javascript_access*/) {
     extra_info = CreateBrowserExtraInfo();
@@ -1775,6 +1775,7 @@ bool Exclr8CefOsrHandler::OnBeforePopup(
         pending_popups_[popup_id] = child;
         windowInfo.SetAsWindowless((CefWindowHandle)0);
         windowInfo.runtime_style = CEF_RUNTIME_STYLE_ALLOY;
+        settings.background_color = 0xFFFFFFFF;
         windowInfo.shared_texture_enabled = false;
         windowInfo.external_begin_frame_enabled = false;
         client = child;
@@ -2442,6 +2443,9 @@ int CreateOffscreenBrowserImpl(int width, int height,
     if (flags & 0x2) window_info.shared_texture_enabled = true;
 
     CefBrowserSettings browser_settings;
+    // A transparent windowless browser loses its default page background
+    // when the compositor presents the frame as opaque.
+    browser_settings.background_color = 0xFFFFFFFF;
     browser_settings.windowless_frame_rate = 30;
 
     if (!CefBrowserHost::CreateBrowser(window_info, handler.get(), url,
