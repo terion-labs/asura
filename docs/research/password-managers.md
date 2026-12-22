@@ -2,6 +2,8 @@
 
 **Design proposal · 22 December 2026 · asura-7960 and asura-7963 · reviewed against main at `0577b998`**
 
+[Try the workspace prototype](credential-workspace.html) · [Workspace scopes, panel actions, one-time codes and passkeys](credential-workspace.md)
+
 **Recommendation.** Add a native **Credentials** window for finding a login and seeing where it is used. Put **Link from a manager** beside the password field in connection editors. Save one reference for each destination. After a rotation, refresh the source and read the new value on the next approved connection.
 
 There are three useful integrations with different access requirements.
@@ -56,7 +58,7 @@ Existing secrets consist of a label, kind, scope and timestamps plus separately 
 
 ## Interaction design
 
-Use the [KeeWeb reference](https://github.com/keeweb/keeweb) for its source tree, search, compact list and persistent detail pane. Use Asura's native Avalonia components, appearance tokens and shortcuts. Keep startup protection and local maintenance in **Security & Secrets**. Add **Open Credentials** there and make it reachable from the workspace key menu and command palette.
+Use the [KeeWeb reference](https://github.com/keeweb/keeweb) for its source tree, search, compact list and persistent detail pane. Use Asura's native Avalonia components, appearance tokens and shortcuts. Keep startup protection and local maintenance in **Security & Secrets**. Add **Open Credentials** there and make it reachable from the top-right workspace key and command palette. The key opens a contextual drawer first. See the [panel walkthrough](credential-workspace.md).
 
 - **Left pane** shows All entries, Favorites, In use and sources. Expand a file into groups on demand. A source can show Read only, Linked items, Site matches, Locked, Disconnected or Unavailable. Counts include only visible entries. Favorites are local preferences.
 - **List** searches permitted titles, source aliases, groups and allowed account hints in memory. No cross-provider query on typing, background unlock, remote favicon lookup, password search, hidden notes or attachment previews. Distinguish duplicate titles by source, account and group.
