@@ -1227,7 +1227,9 @@
             Classes="Muted"
             FontSize="{DynamicResource ShellSecondaryFontSize}"
             Text="{CompiledBinding ValidationSummary}"
+            MaxLines="3"
             TextTrimming="CharacterEllipsis"
+            TextWrapping="Wrap"
             ToolTip.Tip="{CompiledBinding ValidationSummary}" />
         <!-- What stops the save may be on another tab; this goes to it. -->
         <Button
