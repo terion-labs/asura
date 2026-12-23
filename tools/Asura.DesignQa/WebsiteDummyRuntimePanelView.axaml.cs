@@ -15,6 +15,8 @@ internal enum WebsiteDummyPanelContent
     TerminalLocal,
     /// <summary>A shell inside the edge-proxy Docker container.</summary>
     TerminalContainer,
+    Codex,
+    Claude,
     /// <summary>A local browser on example.com.</summary>
     Browser,
     /// <summary>A browser bound to an SSH connection, on that host's own localhost.</summary>
@@ -22,7 +24,7 @@ internal enum WebsiteDummyPanelContent
 }
 
 /// <summary>One row of a dummy terminal. Blank text is an empty line.</summary>
-internal sealed record WebsiteTerminalLine(string Text, bool IsMuted = false, bool IsSuccess = false);
+internal sealed record WebsiteTerminalLine(string Text, bool IsMuted = false, bool IsSuccess = false, bool IsAccent = false);
 
 internal sealed class WebsiteDummyRuntimePanelViewModel(
     PanelInstanceId id,
@@ -40,9 +42,11 @@ internal sealed class WebsiteDummyRuntimePanelViewModel(
         ? "production-api"
         : "Local";
 
-    public bool ShowsTerminal => content is WebsiteDummyPanelContent.Terminal
+    private bool IsLocalTerminal => content is WebsiteDummyPanelContent.TerminalLocal
+        or WebsiteDummyPanelContent.Codex or WebsiteDummyPanelContent.Claude;
+
+    public bool ShowsTerminal => IsLocalTerminal || content is WebsiteDummyPanelContent.Terminal
         or WebsiteDummyPanelContent.TerminalDeploy
-        or WebsiteDummyPanelContent.TerminalLocal
         or WebsiteDummyPanelContent.TerminalContainer;
 
     public bool ShowsBrowser => content is WebsiteDummyPanelContent.Browser
@@ -54,6 +58,65 @@ internal sealed class WebsiteDummyRuntimePanelViewModel(
 
     public IReadOnlyList<WebsiteTerminalLine> TerminalLines => content switch
     {
+        // Captured CLI excerpts from a disposable SQLite migration project.
+        // Keep startup notices and account details out of the public export.
+        WebsiteDummyPanelContent.Codex =>
+        [
+            new("$ codex"),
+            new("  >_ OpenAI Codex (v0.178.0)", IsAccent: true),
+            new("     ~/production-api", IsMuted: true),
+            new(""),
+            new("• You ran git diff -- db/042_sessions.sql"),
+            new("  └ diff --git a/db/042_sessions.sql b/db/042_sessions.sql", IsMuted: true),
+            new("    index 6b1007f..22cd84d 100644", IsMuted: true),
+            new("    --- a/db/042_sessions.sql", IsMuted: true),
+            new("    +++ b/db/042_sessions.sql", IsMuted: true),
+            new("    @@ -3,3 +3,6 @@ CREATE TABLE sessions (", IsAccent: true),
+            new("       user_id INTEGER NOT NULL,"),
+            new("       expires_at INTEGER NOT NULL"),
+            new("     );"),
+            new("    +", IsSuccess: true),
+            new("    +CREATE INDEX idx_sessions_expiry", IsSuccess: true),
+            new("    +  ON sessions (expires_at);", IsSuccess: true),
+            new(""),
+            new("  Worked for <1s", IsMuted: true),
+            new(""),
+            new("  Select a review preset"),
+            new(""),
+            new("  1. Review against a base branch  (PR Style)"),
+            new("› 2. Review uncommitted changes", IsAccent: true),
+            new("  3. Review a commit"),
+            new("  4. Custom review instructions"),
+            new(""),
+            new("  enter select · esc back", IsMuted: true),
+        ],
+        WebsiteDummyPanelContent.Claude =>
+        [
+            new("$ claude"),
+            new(" ▐▛███▛█   Claude Code v2.1.285\n▝▜██████▀  Opus 5.5 · API Usage Billing\n ▝▝   ▝▝   ~/production-api", IsAccent: true),
+            new(""),
+            new("! node --no-warnings --test sessions.test.mjs"),
+            new("  ⎿  ▶ Session migration"),
+            new("       ✓ creates the sessions table (1.473625ms)", IsSuccess: true),
+            new("       ✓ adds the expiry index (0.446709ms)", IsSuccess: true),
+            new("       ✓ rejects a missing user (0.176083ms)", IsSuccess: true),
+            new("       ✓ stores active sessions (0.100208ms)", IsSuccess: true),
+            new("       ✓ uses the index for expiry scans (0.124459ms)", IsSuccess: true),
+            new("       ✓ removes expired sessions (0.075375ms)", IsSuccess: true),
+            new("       ✓ keeps active sessions (0.111291ms)", IsSuccess: true),
+            new("     ✓ Session migration (3.680917ms)", IsSuccess: true),
+            new("     ⓘ tests 8"),
+            new("     ⓘ suites 0"),
+            new("     ⓘ pass 8"),
+            new("     ⓘ fail 0"),
+            new("     ⓘ cancelled 0", IsMuted: true),
+            new("     ⓘ skipped 0", IsMuted: true),
+            new("     ⓘ todo 0", IsMuted: true),
+            new("     ⓘ duration_ms 53.237958", IsMuted: true),
+            new("────────────────────────────────────────────────────────", IsMuted: true),
+            new("❯ █"),
+            new("────────────────────────────────────────────────────────", IsMuted: true),
+        ],
         WebsiteDummyPanelContent.TerminalDeploy =>
         [
             new("deploy@staging-web:~/app$ ./deploy.sh --env staging"),
@@ -110,12 +173,12 @@ internal sealed class WebsiteDummyRuntimePanelViewModel(
     public string TerminalFooterLeft => content switch
     {
         WebsiteDummyPanelContent.TerminalDeploy => "SSH · deploy@10.0.1.57",
-        WebsiteDummyPanelContent.TerminalLocal => "Local · /bin/zsh",
+        _ when IsLocalTerminal => "Local · /bin/zsh",
         WebsiteDummyPanelContent.TerminalContainer => "Docker · edge-proxy",
         _ => "SSH · deploy@10.0.1.42",
     };
 
-    public string TerminalFooterRight => content == WebsiteDummyPanelContent.TerminalLocal
+    public string TerminalFooterRight => IsLocalTerminal
         ? "UTF-8"
         : "Connected · UTF-8";
 }

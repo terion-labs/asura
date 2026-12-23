@@ -544,7 +544,7 @@ internal sealed class QaApplication : Avalonia.Application
         }),
         new("workspace-cli-stacked", vm => ShowCliList(vm, TabStripPlacement.Left)),
         new("workspace-cli-stacked-right", vm => ShowCliList(vm, TabStripPlacement.Right)),
-        new("workspace-cli-list", vm => ShowCliList(vm, TabStripPlacement.Top)),
+        new("workspace-cli-list", ShowCliWorkspace),
         new("workspace-cli-list-light", vm => ShowCliList(vm, TabStripPlacement.Top), Theme: new ThemePreference(
             ThemePreference.Default.Id, ThemePreference.Default.Name, AppearanceMode.Light,
             PlatformProfile.Automatic, AccentPreference.FollowHost)),
@@ -1726,6 +1726,33 @@ internal sealed class QaApplication : Avalonia.Application
 
         var button = NamedControl<Button>(window, ShellText.CliNewAgent);
         s_undoAfterRoute.Add(() => button.RaiseEvent(new RoutedEventArgs(Button.ClickEvent)));
+    }
+
+    private static void ShowCliWorkspace(MainWindowViewModel viewModel)
+    {
+        ShowCliList(viewModel, TabStripPlacement.Top);
+        if (!Program.IsWebsiteExport || viewModel.RuntimeWorkspace is not { ActiveTab: { } previous } workspace)
+        {
+            return;
+        }
+
+        var tab = new RuntimeTabViewModel(new("qa-tab-cli"), "CLI Agents", "local");
+        var codex = new WebsiteDummyRuntimePanelViewModel(
+            new("qa-cli-codex"), PanelKind.Terminal, "Codex · Review migration", "LOCAL", WebsiteDummyPanelContent.Codex);
+        var claude = new WebsiteDummyRuntimePanelViewModel(
+            new("qa-cli-claude"), PanelKind.Terminal, "Claude Code · Tests", "LOCAL", WebsiteDummyPanelContent.Claude);
+        tab.AddPanel(codex);
+        _ = tab.SplitWithPanel(codex.Id, PanelSplitOrientation.LeftRight, claude);
+        _ = tab.ActivatePanel(codex.Id);
+        tab.NotifyPanelLayoutChanged();
+        AddSampleTab(workspace, tab);
+        ActivateTab(workspace, tab);
+        s_undoAfterRoute.Add(() =>
+        {
+            ActivateTab(workspace, previous);
+            workspace.Tabs.Remove(tab);
+            tab.DisposePanels();
+        });
     }
 
     private static void ShowCliList(MainWindowViewModel viewModel, TabStripPlacement placement)
