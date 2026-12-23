@@ -6,10 +6,16 @@ namespace Asura.Application;
 public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
 {
     private const string DefaultTerminalProfileId = "builtin.terminal.default";
-    private static readonly TerminalPalette LegacyAsuraDarkPalette = new(
+    private static readonly TerminalPalette[] LegacyAsuraDarkPalettes =
+    [
+        LegacyAsuraDark("#12100E"),
+        LegacyAsuraDark("#111111"),
+    ];
+
+    private static TerminalPalette LegacyAsuraDark(string background) => new(
         "Asura Dark",
         RgbColor.Parse("#E8E4DE"),
-        RgbColor.Parse("#12100E"),
+        RgbColor.Parse(background),
         RgbColor.Parse("#D9944D"),
         RgbColor.Parse("#4A3828"),
         [
@@ -1786,16 +1792,15 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
         if (stored is null
             || !string.Equals(
                 stored.Value.Palette.Name,
-                LegacyAsuraDarkPalette.Name,
+                TerminalPalette.AsuraDark.Name,
                 StringComparison.Ordinal)
-            || !stored.Value.Palette.Matches(LegacyAsuraDarkPalette))
+            || !LegacyAsuraDarkPalettes.Any(stored.Value.Palette.Matches))
         {
             return DefinitionStoreResult<Unit>.Success(Unit.Value);
         }
 
-        // The built-in profile is editable. Replace only the exact palette that
-        // shipped before the neutral background; every other profile value stays
-        // under user ownership.
+        // Both previous defaults have the same selection and ANSI colors.
+        // Only migrate an exact match on the editable built-in profile.
         var profile = stored.Value;
         var migrated = new TerminalProfile(
             profile.Id,
@@ -1871,14 +1876,9 @@ public sealed partial class DefinitionCatalog : IDefinitionCatalog, IDisposable
             WorkspaceDefinition.DefaultWorkspaceName,
             "Your local Asura workspace.",
             null,
-            [
-                new WorkspaceEntry.ConnectionReference(
-                    new WorkspaceEntryId("local-connection"),
-                    connection.Id),
-                new WorkspaceEntry.ScreenReference(
-                    new WorkspaceEntryId("local-screen"),
-                    screen.Id),
-            ],
+            // Entries auto-open when Main starts. Keep the local connection and
+            // screen in the catalog for the launcher without starting a shell.
+            [],
             browserProfileOverride: WorkspaceBrowserProfileMode.Isolated);
         return new FirstRunDefinitions(connection, layout, screen, workspace);
     }

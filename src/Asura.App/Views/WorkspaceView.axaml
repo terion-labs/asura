@@ -243,7 +243,12 @@
                   VerticalAlignment="Center"
                   FontSize="{DynamicResource ShellSecondaryFontSize}"
                   FontWeight="Medium"
-                  Text="{Binding WorkspaceNetwork.RouteLabel}" />
+                  Text="{Binding WorkspaceNetwork.RouteLabel}">
+                <!-- Match the optical offset of the adjacent tab titles. -->
+                <TextBlock.RenderTransform>
+                  <TranslateTransform Y="1" />
+                </TextBlock.RenderTransform>
+              </TextBlock>
             </StackPanel>
             <!-- A menu, not a popover of buttons: the offered routes are
                  radio items with the route in use checked, so arrow keys and
@@ -734,7 +739,7 @@
              The depth that lets a canvas being left cover the arriving one is
              set on the item's container: the dock control sits alone inside
              it, and depth orders only siblings. -->
-        <ItemsControl Classes="WorkspaceCanvases" ItemsSource="{Binding OpenWorkspaces}">
+        <ItemsControl Classes="WorkspaceCanvases" ItemsSource="{Binding WorkspaceCanvases}">
           <ItemsControl.Styles>
             <Style Selector="ItemsControl.WorkspaceCanvases > ContentPresenter" x:DataType="vm:RuntimeWorkspaceViewModel">
               <Setter Property="ZIndex" Value="{Binding CanvasDepth}" />

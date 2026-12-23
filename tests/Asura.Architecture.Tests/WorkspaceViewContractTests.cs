@@ -465,10 +465,9 @@ public sealed class WorkspaceViewContractTests
         var canvases = Assert.Single(
             root.Descendants(),
             element => string.Equals(element.Name.LocalName, "ItemsControl", StringComparison.Ordinal)
-                && string.Equals(
-                    AttributeValue(element, "ItemsSource"),
-                    "{Binding OpenWorkspaces}",
-                    StringComparison.Ordinal));
+                && HasClass(element, "WorkspaceCanvases"));
+        // Binding the most-recently-used list here recreates the dock on every Move.
+        Assert.Equal("{Binding WorkspaceCanvases}", AttributeValue(canvases, "ItemsSource"));
         var tabCanvases = Assert.Single(
             canvases.Descendants(),
             element => string.Equals(element.Name.LocalName, "ItemsControl", StringComparison.Ordinal)

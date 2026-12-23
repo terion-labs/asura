@@ -160,7 +160,7 @@
                   order in which the row gives up space instead — secondary actions move to overflow when space is tight. The
                   browser keeps the remaining width for its address field.
                 -->
-                <DockPanel Margin="{controls:Inset Horizontal=Md}" LastChildFill="True">
+                <DockPanel Margin="{DynamicResource ShellPanelHeaderMargin}" LastChildFill="True">
                   <!--
                     One group of square glyphs, touching. They are the same four
                     actions on every panel and read as a set; spacing them apart

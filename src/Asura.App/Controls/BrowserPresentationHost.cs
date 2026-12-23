@@ -1,6 +1,7 @@
 using System.Diagnostics;
 using System.Globalization;
 using Asura.App.ViewModels;
+using Asura.App.Views;
 using Asura.Application;
 using Asura.Core;
 using Asura.Core.Vocabulary;
@@ -9,11 +10,12 @@ using Avalonia.Automation;
 using Avalonia.Controls;
 using Avalonia.Input;
 using Avalonia.Media;
+using Avalonia.Threading;
 using Avalonia.VisualTree;
 
 namespace Asura.App.Controls;
 
-public sealed class BrowserPresentationHost : ContentControl
+public sealed class BrowserPresentationHost : ContentControl, IBrowserBeforeUnloadPrompt
 {
     public static readonly StyledProperty<ISessionHostClient?> SessionClientProperty =
         AvaloniaProperty.Register<BrowserPresentationHost, ISessionHostClient?>(
@@ -534,6 +536,40 @@ public sealed class BrowserPresentationHost : ContentControl
             NewContext(),
             cancellationToken);
         ApplyOperationResult(result);
+    }
+
+    internal static ConfirmationDialog CreateBeforeUnloadDialog(bool isReload) =>
+        new(new ConfirmationDialogOptions
+        {
+            Heading = isReload ? BrowserText.BeforeUnloadReloadHeading : BrowserText.BeforeUnloadLeaveHeading,
+            Detail = BrowserText.BeforeUnloadWarning,
+            ConfirmLabel = isReload ? BrowserText.ReloadTooltip : BrowserText.BeforeUnloadLeave,
+            CancelLabel = BrowserText.BeforeUnloadStay,
+            Intent = ConfirmationIntent.Destructive,
+        });
+
+    async Task<bool> IBrowserBeforeUnloadPrompt.ConfirmBeforeUnloadAsync(
+        bool isReload,
+        CancellationToken cancellationToken)
+    {
+        if (cancellationToken.IsCancellationRequested || !IsEffectivelyVisible
+            || TopLevel.GetTopLevel(this) is not Window { IsVisible: true } owner)
+        {
+            return false;
+        }
+
+        var dialog = CreateBeforeUnloadDialog(isReload);
+        using var registration = cancellationToken.Register(() => Dispatcher.UIThread.Post(() =>
+        {
+            if (dialog.IsShowing)
+            {
+                dialog.Close(false);
+            }
+        }));
+        return await dialog.ShowDialog<bool>(owner)
+            && !cancellationToken.IsCancellationRequested
+            && IsEffectivelyVisible
+            && ReferenceEquals(TopLevel.GetTopLevel(this), owner);
     }
 
     protected override void OnAttachedToVisualTree(VisualTreeAttachmentEventArgs e)

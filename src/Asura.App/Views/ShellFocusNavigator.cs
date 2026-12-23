@@ -107,15 +107,44 @@ internal sealed class ShellFocusNavigator(
             : (current + (direction >= 0 ? 1 : -1) + count) % count;
     }
 
-    public TerminalPresentationHost? FindActiveTerminalHost()
+    public TerminalPresentationHost? FindActiveTerminalHost() =>
+        viewModel.ActivePanel is TerminalRuntimePanelViewModel terminal
+            ? FindTerminalHost(FindPanelView(window, terminal), terminal)
+            : null;
+
+    private static TerminalPresentationHost? FindTerminalHost(Control? panelView, RuntimePanelViewModel panel) =>
+        panelView?.GetVisualDescendants()
+            .OfType<TerminalPresentationHost>()
+            .FirstOrDefault(host => ReferenceEquals(host.DataContext, panel));
+
+    // Inactive tabs retain their visual trees. Skip those branches and stop at
+    // the active panel root, before walking its grid rows or editor contents.
+    private static Control? FindPanelView(Visual parent, RuntimePanelViewModel panel)
     {
-        var activePanel = viewModel.ActivePanel;
-        return activePanel is null
-            ? null
-            : window.GetVisualDescendants()
-                .OfType<TerminalPresentationHost>()
-                .FirstOrDefault(control =>
-                    ReferenceEquals(control.DataContext, activePanel));
+        foreach (var child in parent.GetVisualChildren())
+        {
+            if (!child.IsVisible)
+            {
+                continue;
+            }
+
+            if (child is Control control && control.Classes.Contains("RuntimePanelFocusTarget"))
+            {
+                if (ReferenceEquals(control.DataContext, panel))
+                {
+                    return control;
+                }
+
+                continue;
+            }
+
+            if (FindPanelView(child, panel) is { } match)
+            {
+                return match;
+            }
+        }
+
+        return null;
     }
 
     public void RestoreAfterCancelledClose()
@@ -140,18 +169,18 @@ internal sealed class ShellFocusNavigator(
             return;
         }
 
-        var terminal = FindActiveTerminalHost();
-        if (terminal is not null)
+        var panelView = FindPanelView(window, activePanel);
+        if (activePanel is TerminalRuntimePanelViewModel
+            && FindTerminalHost(panelView, activePanel) is { } terminal)
         {
             terminal.RequestInputFocus();
             return;
         }
 
-        var browser = window.GetVisualDescendants()
-            .OfType<BrowserPresentationHost>()
-            .FirstOrDefault(control =>
-                ReferenceEquals(control.DataContext, activePanel));
-        if (browser is not null)
+        if (activePanel is BrowserRuntimePanelViewModel
+            && panelView?.GetVisualDescendants()
+                .OfType<BrowserPresentationHost>()
+                .FirstOrDefault(host => ReferenceEquals(host.DataContext, activePanel)) is { } browser)
         {
             browser.RequestInputFocus();
             return;
@@ -175,12 +204,7 @@ internal sealed class ShellFocusNavigator(
                 SecretSafeDiagnosticKind.Unexpected);
         }
 
-        window.GetVisualDescendants()
-            .OfType<Control>()
-            .FirstOrDefault(control =>
-                ReferenceEquals(control.DataContext, activePanel)
-                && control.Classes.Contains("RuntimePanelFocusTarget"))
-            ?.Focus();
+        panelView?.Focus();
     });
 
     private IEnumerable<FocusArea> FocusAreas()

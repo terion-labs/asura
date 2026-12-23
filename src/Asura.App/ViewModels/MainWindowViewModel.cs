@@ -225,6 +225,8 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                     DistributionIdentity.Development),
             _uiThreadDispatcher);
         OpenWorkspaces = new(_openWorkspaces);
+        WorkspaceCanvases = new(_workspaceCanvases);
+        _openWorkspaces.CollectionChanged += OnOpenWorkspacesChanged;
         Notifications = new ShellNotificationCenter(
             () => RuntimeWorkspace,
             () => IsWindowFocused,
@@ -502,7 +504,6 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         RefreshCatalog(_catalog.Snapshot);
         if (role == MainWindowRole.Primary)
         {
-            Onboarding?.Start();
             History.StartLoading();
 
             // The editor displays a complete default as soon as an enabled
@@ -511,6 +512,14 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             // up. Subsequent edits are persisted by OnDefaultAgentPolicyChanged.
             DefaultAgentPolicySettings.QueuePersistence(onlyWhenMissing: true);
         }
+    }
+
+    internal void OnProfileInitialized()
+    {
+        // The startup lock can delay both the local terminal's catalog entry
+        // and the database behind the history load queued by the constructor.
+        Onboarding?.Start();
+        _ = RetryRecentSessionHistoryAsync(CancellationToken.None);
     }
 
     public ISessionHostClient SessionClient { get; }
@@ -1255,6 +1264,11 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
     /// </summary>
     public ReadOnlyObservableCollection<RuntimeWorkspaceViewModel> OpenWorkspaces { get; }
 
+    // OpenWorkspaces moves the most recently used workspace to the end.
+    // Avalonia recreates an item's presenter on Move, including the dock and
+    // every panel. Keep the canvases in creation order and switch by visibility.
+    public ReadOnlyObservableCollection<RuntimeWorkspaceViewModel> WorkspaceCanvases { get; }
+
     /// <summary>
     /// Whether the shell has the user's attention. The window tells it; a
     /// notification arriving while the app is in the background always leaves a
@@ -1277,6 +1291,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
     internal ShellNotificationCenter Notifications { get; }
 
     private readonly ObservableCollection<RuntimeWorkspaceViewModel> _openWorkspaces = [];
+    private readonly ObservableCollection<RuntimeWorkspaceViewModel> _workspaceCanvases = [];
     private bool _isLayoutDesignerOpen;
     private DockDragOrigin _dockDragOrigin;
     private bool _isWorkspaceEditorOpen;
@@ -3236,9 +3251,15 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             .FirstOrDefault(item => item.Value.Key == source.SourceDefinition);
     }
 
-    public async Task<bool> OpenWorkspaceAsync(
+    public Task<bool> OpenWorkspaceAsync(
         WorkspaceId workspaceId,
-        CancellationToken cancellationToken = default)
+        CancellationToken cancellationToken = default) =>
+        OpenWorkspaceAsync(workspaceId, openFallbackConnection: true, cancellationToken);
+
+    private async Task<bool> OpenWorkspaceAsync(
+        WorkspaceId workspaceId,
+        bool openFallbackConnection,
+        CancellationToken cancellationToken)
     {
         ClearError();
         if (_shutdownStarted || _runtimeGraphLifetime.IsCancellationRequested)
@@ -3437,7 +3458,9 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                 }
             }
 
-            if (runtime.Tabs.Count == 0)
+            // Opening a workspace explicitly may use its first connection.
+            // Idle startup must not connect just because a profile is visible.
+            if (openFallbackConnection && runtime.Tabs.Count == 0)
             {
                 var firstConnection = ResolveWorkspaceConnectionDefinitions(workspace).FirstOrDefault()
                     ?? _catalog.Snapshot.VisibleIn(workspace.Id).Connections.FirstOrDefault()?.Value;
@@ -4214,7 +4237,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             WorkspaceDefinition.DefaultWorkspaceId,
             StringComparison.Ordinal));
         if (main is null
-            || !await OpenWorkspaceAsync(main.Id, cancellationToken))
+            || !await OpenWorkspaceAsync(main.Id, openFallbackConnection: false, cancellationToken))
         {
             return false;
         }
@@ -8676,6 +8699,35 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
                     ", ",
                     _steps.Select(step => $"{step.Step} {step.Milliseconds} ms"));
             return true;
+        }
+    }
+
+    private void OnOpenWorkspacesChanged(object? sender, NotifyCollectionChangedEventArgs args)
+    {
+        if (args.Action == NotifyCollectionChangedAction.Move)
+        {
+            return;
+        }
+
+        if (args.Action == NotifyCollectionChangedAction.Reset)
+        {
+            _workspaceCanvases.Clear();
+        }
+
+        if (args.OldItems is { } removed)
+        {
+            foreach (RuntimeWorkspaceViewModel workspace in removed)
+            {
+                _workspaceCanvases.Remove(workspace);
+            }
+        }
+
+        if (args.NewItems is { } added)
+        {
+            foreach (RuntimeWorkspaceViewModel workspace in added)
+            {
+                _workspaceCanvases.Add(workspace);
+            }
         }
     }
 
@@ -13651,6 +13703,7 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         }
 
         _openWorkspaces.Clear();
+        _openWorkspaces.CollectionChanged -= OnOpenWorkspacesChanged;
         _runtimeSources.Clear();
         foreach (var workspaceId in _workspaceNetworkControls.Keys.ToArray())
         {

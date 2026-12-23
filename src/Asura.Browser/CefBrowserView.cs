@@ -209,6 +209,7 @@ internal sealed partial class CefBrowserView : IEmbeddedBrowserView
         }
 
         var navigation = BeginExplicitNavigation(pendingAddress: null);
+        navigation.IsReload = true;
         try
         {
             _ignoreInitialBlank = false;
@@ -237,6 +238,7 @@ internal sealed partial class CefBrowserView : IEmbeddedBrowserView
             RollBackLocalDocumentAccess();
         }
 
+        _beforeUnload?.Cancel();
         browser.StopLoad();
         return true;
     }
@@ -673,7 +675,7 @@ internal sealed partial class CefBrowserView : IEmbeddedBrowserView
         browser.BeforePopup += OnBeforePopup;
         browser.ContextMenu += OnContextMenu;
         browser.HostPopup += OnHostPopup;
-        browser.JsDialog += BlockJavaScriptDialog;
+        browser.JsDialog += OnJavaScriptDialog;
         browser.FileDialog += OnFileDialog;
         browser.DownloadStarting += OnDownloadStarting;
         browser.DownloadProgress += OnDownloadProgress;
@@ -702,7 +704,7 @@ internal sealed partial class CefBrowserView : IEmbeddedBrowserView
         browser.BeforePopup -= OnBeforePopup;
         browser.ContextMenu -= OnContextMenu;
         browser.HostPopup -= OnHostPopup;
-        browser.JsDialog -= BlockJavaScriptDialog;
+        browser.JsDialog -= OnJavaScriptDialog;
         browser.FileDialog -= OnFileDialog;
         browser.DownloadStarting -= OnDownloadStarting;
         browser.DownloadProgress -= OnDownloadProgress;
@@ -1260,6 +1262,7 @@ internal sealed partial class CefBrowserView : IEmbeddedBrowserView
                 return;
             }
 
+            _beforeUnload?.Cancel();
             BrowserEngineRuntime.RecordRendererExit(
                 _browser?.Id ?? 0, (int)args.Status, args.ErrorCode, _activeNavigation is not null);
             SecretSafeDiagnosticProjection.WriteStandardError(
@@ -1797,6 +1800,8 @@ internal sealed partial class CefBrowserView : IEmbeddedBrowserView
         public bool HasDocumentLoadStarted { get; set; }
 
         public bool HasObservedAddressChange { get; set; }
+
+        public bool IsReload { get; set; }
 
         public bool StopRequested { get; set; }
 

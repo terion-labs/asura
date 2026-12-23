@@ -897,7 +897,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel, ISqlQ
     {
         get
         {
-            var expectedKeys = _queryProvenanceCandidate?.PrimaryKey;
+            var expectedKeys = _selectedObjectDetails?.PrimaryKey;
             if (expectedKeys is null || expectedKeys.Count == 0)
             {
                 return false;
@@ -2877,12 +2877,43 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel, ISqlQ
         return result.Columns.All(column => !string.IsNullOrWhiteSpace(column.Name) && names.Add(column.Name));
     }
 
+    private async Task<DatabaseObjectDetails?> ResolveQueryDetailsAsync(
+        DatabaseQueryPage page,
+        string connectionString,
+        CancellationToken cancellationToken)
+    {
+        var source = DatabaseQueryProvenanceResolver.FindSourceTable(
+            page, _allTables.Select(table => table.Descriptor));
+        if (source is null)
+        {
+            return null;
+        }
+
+        var details = _queryProvenanceCandidate;
+        if (details?.Object != source)
+        {
+            try
+            {
+                details = await _client.GetObjectDetailsAsync(
+                    SelectedDriver.Id, connectionString, _tunnelConnection, source, cancellationToken);
+            }
+            catch (Exception exception) when (IsRecoverableDatabaseException(exception))
+            {
+                // The statement already succeeded. Keep its rows read-only if
+                // metadata is unavailable, without executing the SQL again.
+                return null;
+            }
+        }
+
+        return DatabaseQueryProvenanceResolver.ResolveExactTableProjection(page, [source], details)?.Details;
+    }
+
     private async Task ExecuteQueryAsync(string sql) =>
         await RunGuardedAsync(DatabaseOperation.RunStatement, async cancellationToken =>
         {
             var connectionString = await ResolveEffectiveConnectionStringAsync(cancellationToken);
             var canBrowse = IsBrowsableResultQuery(sql);
-            using var page = _queryProvenanceCandidate is null || !canBrowse
+            using var page = !canBrowse || _allTables.Count == 0
                 ? await _client.QueryAsync(
                     SelectedDriver.Id,
                     connectionString,
@@ -2899,12 +2930,9 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel, ISqlQ
                     cancellationToken);
             // The grid uses ordinals, but sorting, filtering and edits use names.
             canBrowse = canBrowse && HasUnambiguousColumns(page);
-            var match = _queryProvenanceCandidate is null || !canBrowse
-                ? null
-                : DatabaseQueryProvenanceResolver.ResolveExactTableProjection(
-                    page,
-                    [.. _allTables.Select(table => table.Descriptor)],
-                    _queryProvenanceCandidate);
+            var details = canBrowse && !cancellationToken.IsCancellationRequested
+                ? await ResolveQueryDetailsAsync(page, connectionString, cancellationToken)
+                : null;
             // A Stop racing a confirmed response must not hide a committed
             // statement or suppress schema invalidation.
             if (_lifetime.IsCancellationRequested)
@@ -2920,7 +2948,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel, ISqlQ
                     MaxRows,
                     page.Truncated,
                     page.Truncated ? 0 : page.ValueRows.Count),
-                match?.Details,
+                details,
                 sql,
                 query,
                 canBrowse);

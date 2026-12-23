@@ -66,7 +66,7 @@
   "downloadSection": {
     "titleStandalone": "Todos os downloads",
     "titleEmbedded": "Baixar o Asura",
-    "lede": "Gratuito e de código aberto (AGPL-3.0-only) — traga sua própria IA sem margem sobre tokens. Alfa inicial para macOS e Linux. Windows está a caminho.",
+    "lede": "Gratuito e de código aberto (AGPL-3.0-only) — traga sua própria IA sem margem sobre tokens. Beta para macOS e Linux. Windows está a caminho.",
     "macosSubtitle": "Apple silicon · macOS 13 ou posterior",
     "downloadZip": "Baixar .zip",
     "macosNote": "Assinado e autenticado. Atualiza dentro do aplicativo.",
@@ -230,13 +230,13 @@
   },
   "home": {
     "metaTitle": "Terminais, servidores e ferramentas dev — com sua própria IA",
-    "metaDescription": "Um espaço de trabalho desktop rápido e nativo que reúne terminais Ghostty, navegador roteado por SSH, continuidade automática com tmux/GNU Screen, clientes SQL e Redis, Docker, Kubernetes, VPNs por espaço de trabalho e um agente opcional com sua própria IA, sem margem sobre tokens. Sem instalar nada nos seus servidores.",
+    "metaDescription": "Um espaço de trabalho desktop rápido e nativo que reúne terminais Ghostty, navegador roteado por SSH, continuidade automática com tmux/GNU Screen, clientes SQL e Redis, Docker, Kubernetes, VPNs por espaço de trabalho, coordenação de agentes CLI e um agente opcional com sua própria IA com roteamento de modelos Automático e controle de desktop. Sem instalar nada nos seus servidores.",
     "heroHeadline1": "Terminais, servidores e dados",
     "heroHeadline2": "em uma única janela, com sua própria IA.",
-    "heroLede": "Terminais Ghostty com reconexão automática, navegador roteado por SSH, clientes SQL e Redis, Docker, Kubernetes, VPNs por espaço de trabalho e um agente opcional movido pela sua própria IA — construído nativamente, sem margem sobre tokens e sem precisar instalar nada nos seus servidores.",
+    "heroLede": "Terminais Ghostty com reconexão automática, navegador roteado por SSH, clientes SQL e Redis, Docker, Kubernetes, VPNs por espaço de trabalho, gerenciamento de agentes CLI e um agente opcional movido pela sua própria IA — construído nativamente, sem margem sobre tokens e sem precisar instalar nada nos seus servidores.",
     "seeAllPanels": "Ver todos os 10 painéis",
     "availOpenSource": "Código aberto (AGPL-3.0)",
-    "availEarlyAlpha": "Alfa inicial",
+    "availBeta": "Beta",
     "availMacos": "macOS",
     "availAppleSilicon": " (Apple silicon)",
     "availAndLinux": " e Linux",
@@ -312,24 +312,39 @@
     },
     "agentTitle": "Um agente dentro das suas ferramentas.",
     "agentEmphasis": "Nunca pelas suas costas.",
-    "agentLede": "Diferente de barras laterais de editor que só enxergam arquivos locais — ou ferramentas que prendem você à própria cobrança de tokens — o agente integrado do Asura roda com sua própria IA dentro dos terminais, navegadores roteados por SSH, bancos de dados e clusters que você já abriu, sob rigorosas permissões.",
-    "agentShotAlt": "Painel Kubernetes do Asura ao lado do Agente de IA propondo escalar um deployment de 2 para 3 réplicas, com botões Negar e Aprovar uma vez",
-    "agentShotCaption": "Cartão de aprovação real no modo Perguntar: o alvo exato e o diff aguardam seu clique, e segredos ficam ocultos do modelo por padrão.",
+    "agentLede": "Use o agente integrado do Asura com sua própria IA em terminais, navegadores roteados por SSH, bancos de dados, clusters e até outros aplicativos desktop — ou inicie e coordene agentes CLI como Codex e Claude Code entre espaços de trabalho sob as mesmas permissões.",
+    "agentTabsAria": "Visualizações do agente",
+    "agentTabApprovals": "Agente integrado",
+    "agentTabCli": "Agentes de CLI",
+    "agentShots": {
+      "approvals": {
+        "alt": "Painel Kubernetes do Asura ao lado do Agente de IA propondo escalar um deployment de 2 para 3 réplicas, com botões Negar e Aprovar uma vez",
+        "caption": "Cartão de aprovação real no modo Perguntar: o alvo exato e o diff aguardam seu clique, e segredos ficam ocultos do modelo por padrão."
+      },
+      "cli": {
+        "alt": "Barra lateral Agentes de CLI do Asura acompanhando uma sessão do Codex aguardando permissão e um worker aninhado do Claude Code executando testes de integração no espaço de trabalho",
+        "caption": "Acompanhe Codex, Claude Code, OpenCode, Gemini CLI e agentes personalizados entre espaços de trabalho, vá direto para prompts aguardando resposta e delegue tarefas entre painéis."
+      }
+    },
     "agentRows": [
       {
-        "title": "Zero rastros em servidores remotos",
-        "body": "O agente roda localmente dentro do Asura e opera via SSH puro. Ele envia teclas reais — lidando com prompts interativos, `vim` e TUIs — e inspeciona páginas web privadas pelo navegador roteado via SSH."
+        "title": "Terminais, navegadores SSH e seu desktop",
+        "body": "Roda localmente via SSH puro com teclas reais (`vim`, TUIs, prompts), navega semanticamente em páginas web roteadas por SSH e — quando você ativa — opera outros aplicativos desktop nativos pela árvore de acessibilidade do sistema (nunca as janelas do próprio Asura, nunca campos de senha)."
       },
       {
         "title": "Pergunta antes de alterar o estado",
-        "body": "Comandos, edições de arquivos, escritas SQL e alterações no Kubernetes aguardam sua aprovação no modo Perguntar. Ações de Kubernetes e de desktop começam desativadas. Pressione qualquer tecla em um terminal para retomar o controle imediatamente."
+        "body": "No modo Perguntar, comandos, edições de arquivos, escritas SQL e alterações no Kubernetes aguardam sua aprovação; cliques e teclas em outros aplicativos desktop continuam exigindo aprovação mesmo no modo Automático. Kubernetes e controle de desktop começam desativados. Pressione qualquer tecla em um terminal para retomar o controle imediatamente."
       },
       {
-        "title": "Traga sua própria IA — nunca compre tokens de nós",
-        "body": "Use suas próprias chaves de API, assinaturas ou modelos locais do Ollama diretamente — o Asura nunca revende tokens nem fica no meio do caminho. Conecte Anthropic, OpenAI, OpenRouter, GitHub Copilot ou agentes externos via MCP em localhost, ou deixe a IA desativada."
+        "title": "Traga sua própria IA — com roteamento de modelos Automático",
+        "body": "Use suas próprias chaves de API, GitHub Copilot ou modelos locais do Ollama sem margem sobre tokens. Ative **Automático** para deixar um modelo de decisão escolher o modelo candidato e o esforço de raciocínio certos para cada mensagem, preservando o cache de prompts."
+      },
+      {
+        "title": "Gerencie e coordene agentes CLI",
+        "body": "Inicie, monitore e alterne entre Codex, Claude Code, OpenCode, Gemini CLI e agentes CLI personalizados na barra lateral **Agentes de CLI** — e deixe agentes locais delegarem tarefas, trocarem mensagens e chamarem ferramentas do espaço de trabalho do Asura sob suas aprovações."
       }
     ],
-    "agentMore": "Como funcionam permissões, segredos e MCP",
+    "agentMore": "Explore controle de desktop, roteamento Automático, agentes CLI e permissões",
     "securityTitle": "Segurança além",
     "securityEmphasis": "do túnel SSH.",
     "securityLede": "O SSH criptografa o tráfego até o servidor. O Asura protege também o que fica no seu notebook.",
@@ -370,7 +385,7 @@
       },
       {
         "q": "Quais plataformas são suportadas agora?",
-        "a": "O Asura está em alfa inicial com compilações assinadas e autenticadas para {shipped}, além de pacotes não assinados (.deb, .rpm, AppImage, .tar.gz) para {linux}. No Linux, o painel Docker é somente leitura, e o painel Git e os espaços de trabalho isolados estão disponíveis atualmente no macOS. {upcoming}."
+        "a": "O Asura está em beta com compilações assinadas e autenticadas para {shipped}, além de pacotes não assinados (.deb, .rpm, AppImage, .tar.gz) para {linux}. No Linux, o painel Docker é somente leitura, e o painel Git e os espaços de trabalho isolados estão disponíveis atualmente no macOS. {upcoming}."
       }
     ]
   },
@@ -444,7 +459,7 @@
     "stackNetworkBody": "Motores em userspace integrados para {networkRoutes}.",
     "stackPlatformsTitle": "Plataformas desktop",
     "stackMacos": "**macOS:** {shipped} (assinado e autenticado, atualizações no app).",
-    "stackLinux": "**Linux:** {linux} (alfa inicial não assinado; o painel Docker é somente leitura no momento, e o painel Git e os espaços de trabalho isolados são exclusivos do macOS por enquanto).",
+    "stackLinux": "**Linux:** {linux} (beta não assinado; o painel Docker é somente leitura no momento, e o painel Git e os espaços de trabalho isolados são exclusivos do macOS por enquanto).",
     "stackWindows": "**Windows:** {upcoming}.",
     "stackDownloadMore": "Baixar para sua plataforma"
   },
@@ -513,10 +528,10 @@
     "vpnIsolatedDesc": "A VM aplica o kill switch na fronteira de rede. Use esta opção quando todo processo dentro do convidado precisar parar de enviar tráfego se o túnel falhar.",
     "vpnLink": "Ler o design de isolamento",
     "agentTitle": "O que um Agente de IA pode ver e fazer?",
-    "agentP1": "A IA é opcional. Se você ativá-la, defina permissões para cada capacidade no espaço de trabalho. No modo Perguntar, revise a ação proposta e o alvo antes de clicar em Aprovar uma vez ou Negar. Digitar no terminal retoma o controle imediatamente.",
+    "agentP1": "A IA é opcional. Se você ativá-la, defina permissões para cada capacidade no espaço de trabalho. No modo Perguntar, revise a ação proposta e o alvo antes de clicar em Aprovar uma vez ou Negar. Digitar no terminal retoma o controle imediatamente. A automação opcional da área de trabalho começa desativada, nunca observa nem opera as janelas do próprio Asura e recusa campos seguros de senha.",
     "agentShotAlt": "Agente de IA pedindo permissão para abrir fleet.example.dev no navegador, com botões Negar e Aprovar uma vez",
     "agentShotCaption": "Aprovar esta solicitação autoriza uma única navegação para o endereço exibido.",
-    "agentP2": "O Asura fornece ao agente um identificador da sessão sem entregar a senha salva. Segredos reconhecidos colados no chat são ocultados por padrão. Revise separadamente a saída compartilhada do terminal, pois comandos podem imprimir valores sensíveis.",
+    "agentP2": "O Asura fornece ao agente um identificador da sessão sem entregar a senha salva e oculta por padrão segredos reconhecidos colados no chat — inclusive antes de o roteamento de modelos Automático inspecionar um prompt. Agentes CLI com acesso às ferramentas do Asura obedecem às mesmas permissões do espaço de trabalho, aprovações e revogação instantânea. Revise separadamente a saída compartilhada do terminal, pois comandos podem imprimir valores sensíveis.",
     "agentPermissionsLink": "Comparar modos de permissão",
     "agentThreatModelLink": "Ler o modelo de ameaças do agente",
     "dataTitle": "O que sai da minha máquina?",
@@ -543,20 +558,22 @@
     "finishCta": "Baixar para macOS ou Linux"
   },
   "ai": {
-    "metaTitle": "Agente de IA, permissões e privacidade",
-    "metaDescription": "Saiba como o Agente de IA opcional e integrado do Asura opera nos seus terminais, navegador roteado por SSH, bancos de dados e clusters Kubernetes com aprovações explícitas, retomada instantânea pelo teclado e cofres de credenciais.",
+    "metaTitle": "Agente de IA, controle de desktop, roteamento Automático e agentes CLI",
+    "metaDescription": "Saiba como o Agente de IA opcional e integrado do Asura opera em terminais, navegadores roteados por SSH, bancos de dados, Kubernetes e outros aplicativos desktop — além de seleção automática de modelos (Automático) e gerenciamento e coordenação nativos de agentes CLI.",
     "heroHeadline": "Sua própria IA,",
     "heroEmphasis": "dentro das suas ferramentas.",
-    "heroLede": "Traga suas próprias chaves de API, seu plano de provedor atual ou modelos locais do Ollama — o Asura nunca vende tokens nem impõe um proxy hospedado. Deixe um agente opcional trabalhar nos seus terminais, navegadores, bancos de dados e clusters.",
+    "heroLede": "Traga suas próprias chaves de API, planos de provedores ou modelos locais do Ollama — o Asura nunca vende tokens. Opere terminais, navegadores, clusters e aplicativos desktop com aprovações explícitas, roteie cada mensagem automaticamente com Automático ou gerencie e coordene agentes CLI como Codex e Claude Code.",
     "heroCta": "Comparar permissões",
     "topicsAria": "Tópicos de IA",
     "topics": {
-      "agent": "Controles do agente",
+      "agent": "Agente e desktop",
+      "routing": "Roteamento Automático",
+      "cli": "Agentes de CLI",
       "permissions": "Permissões",
       "data": "Compartilhamento de dados"
     },
-    "agentTitle": "Como o agente funciona?",
-    "agentLede": "O agente roda localmente dentro do Asura e trabalha nas sessões que você já tem abertas. Você não precisa instalar nada nos seus servidores.",
+    "agentTitle": "Agente integrado e controle de desktop",
+    "agentLede": "O agente roda localmente dentro do Asura nas sessões que você já tem abertas — sem nada para instalar em servidores remotos e com controle governado opcional de outros aplicativos no seu computador.",
     "agentShotAlt": "Asura solicitando aprovação explícita para escalar deployment/api de 2 para 3 réplicas, com botões Negar e Aprovar uma vez e ocultação de segredos ativada",
     "agentShotCaption": "Aprovação no modo Perguntar para uma alteração no Kubernetes: cluster exato, namespace e diff aparecem antes da execução, com ocultação de segredos ativa no canto inferior direito.",
     "agentRows": [
@@ -565,8 +582,12 @@
         "body": "Envia teclas reais pela sua sessão SSH existente — lidando com prompts interativos, `vim` e TUIs — e inspeciona páginas web tuneladas via SSH por snapshots semânticos de acessibilidade, em vez de chutes por coordenadas."
       },
       {
+        "title": "Controla outros aplicativos desktop via acessibilidade",
+        "body": "Quando você ativa esse recurso e concede acesso de Acessibilidade do sistema, o agente pode inspecionar janelas e operar outros aplicativos desktop nativos (Xcode, interfaces de fornecedores, diálogos do sistema) por referências curtas de elementos de acessibilidade — nunca coordenadas cegas na tela. Uma proteção rígida contra auto-operação bloqueia as janelas do próprio Asura para que o modelo nunca clique nos próprios cartões de aprovação, e campos seguros de senha são sempre recusados."
+      },
+      {
         "title": "Aprovações tipadas com alvos exatos",
-        "body": "No modo Perguntar, toda ação que altera estado exibe o recurso exato, o comando ou a prévia do diff. Aprove uma vez ou negue com um clique."
+        "body": "No modo Perguntar, toda ação que altera estado exibe o recurso exato, o comando ou a prévia do diff. Aprove uma vez ou negue com um clique. Cliques, teclas, aberturas e fechamentos em outros aplicativos desktop continuam exigindo aprovação explícita mesmo no modo Automático."
       },
       {
         "title": "Retomada instantânea pelo teclado",
@@ -577,23 +598,62 @@
         "body": "O agente usa identificadores de sessão para operar conexões salvas. O Asura busca as credenciais no cofre ao conectar e oculta por padrão segredos reconhecidos colados no chat."
       }
     ],
+    "routingTitle": "Seleção automática de modelos (Automático)",
+    "routingLede": "Deixe um modelo de decisão rápido escolher o modelo e o esforço de raciocínio certos para cada mensagem — usando seus próprios provedores, sem margem sobre tokens.",
+    "routingRows": [
+      {
+        "title": "Defina de 2 a 8 candidatos em linguagem simples",
+        "body": "Configure sua lista de candidatos em **Configurações → IA** combinando cada provedor, modelo e esforço de raciocínio com uma breve descrição do trabalho para o qual ele serve. Você pode até listar o mesmo modelo duas vezes com esforços de raciocínio diferentes."
+      },
+      {
+        "title": "Funciona com APIs de decisão ou qualquer modelo de chat",
+        "body": "Use o protocolo System One da TypeSafe (também servido pelo OpenRouter), a OpenAI Decisions API (também servida pelo GitHub Copilot) ou qualquer modelo de chat comum como roteador. Selecione **Automático** no menu de modelos do chat; escolher um modelo manualmente desativa o modo Automático naquele painel."
+      },
+      {
+        "title": "Protege caches de prompts, imagens e segredos",
+        "body": "O roteador passa pela mesma proteção de conteúdo oculto contra segredos que o seu chat, pula candidatos cujo provedor não aceita imagens anexadas, mantém o modelo da conversa atual a menos que a confiança seja alta (preservando o cache de prompts) e volta suavemente para o modelo anterior ou padrão se o roteador estiver indisponível."
+      }
+    ],
+    "cliTitle": "Agentes além do integrado do Asura: gerencie e coordene agentes CLI",
+    "cliLede": "Já usa Codex, Claude Code, OpenCode ou Gemini CLI? O Asura acompanha a atividade dos terminais entre espaços de trabalho, inicia agentes instalados e permite que agentes deleguem tarefas e conversem entre si.",
+    "cliShotAlt": "Barra lateral Agentes de CLI do Asura mostrando uma sessão do Codex aguardando permissão e um worker aninhado do Claude Code executando testes de integração",
+    "cliShotCaption": "Barra lateral Agentes de CLI mostrando progresso OSC 7501 ao vivo, um prompt aguardando permissão, um worker delegado aninhado e selos de acesso às Ferramentas do Asura.",
+    "cliRows": [
+      {
+        "title": "Uma barra lateral para cada agente CLI entre espaços de trabalho",
+        "body": "O Asura reconhece 19 agentes CLI integrados — incluindo Codex, Claude Code, OpenCode, Gemini CLI, Cursor, Copilot CLI, Goose, Grok, Kimi, Amp e Antigravity CLI — além dos seus próprios perfis de inicialização salvos por conexão. Indicadores OSC 7501 ao vivo mostram progresso em andamento, pedidos de permissão, falhas e tarefas concluídas mesmo em espaços de trabalho em segundo plano."
+      },
+      {
+        "title": "Vá direto para o próximo agente aguardando entrada",
+        "body": "Acione **Próximo agente aguardando entrada** (`Control+Command+I` no macOS) de qualquer lugar da janela para focar o terminal que espera há mais tempo, expanda linhas para inspecionar tarefas e mensagens aninhadas ou fixe, renomeie, silencie, interrompa e mova sessões entre espaços de trabalho."
+      },
+      {
+        "title": "Delegação e troca de mensagens entre agentes",
+        "body": "Sessões locais do Codex e do Claude Code recebem automaticamente um servidor MCP stdio `asura_terminal` (sem porta de rede nem edição de configuração) e `$ASURA_CLI` (`agent run`, `send`, `post`, `reply`, `wait`, `inbox`, `read`, `stop`). Os agentes podem abrir agentes workers em abas ou divisões, trocar mensagens, aguardar resultados e chamar as ferramentas de navegador, arquivos, processos e layout do Asura sob suas aprovações."
+      },
+      {
+        "title": "Skills, hooks e revogação instantânea",
+        "body": "Execute `$ASURA_CLI skill setup` uma vez para instalar skills opcionais e hooks de inicialização para sessões iniciadas manualmente do Codex, Claude Code, Antigravity CLI, OpenCode ou Pi. Desmarcar **Permitir ferramentas do Asura** em qualquer linha revoga imediatamente o acesso daquele agente e de todos os seus workers."
+      }
+    ],
+    "cliDocLink": "Ler o guia de agentes CLI e atividade",
     "permissionsTitle": "O que o agente pode fazer sozinho?",
     "permissionsLede": "Defina um nível de permissão para cada capacidade em cada espaço de trabalho.",
     "permissions": [
       {
         "level": "Desativado",
         "badge": "Inativo",
-        "text": "A capacidade fica totalmente indisponível para o agente. Kubernetes e automação de aplicativos desktop começam em Desativado por padrão."
+        "text": "A capacidade fica totalmente indisponível para o agente. Kubernetes e todos os três níveis de automação da área de trabalho (dados, interação e controle) começam em Desativado por padrão; o controle de desktop só pode ser ativado manualmente em Configurações."
       },
       {
         "level": "Perguntar",
         "badge": "Padrão para alterações",
-        "text": "Cada comando proposto, edição de arquivo, escrita SQL ou alteração de cluster pausa e mostra o alvo exato até você clicar em Aprovar uma vez ou Negar."
+        "text": "Cada comando proposto, edição de arquivo, escrita SQL, alteração de cluster ou ação em aplicativo desktop pausa e mostra o alvo exato até você clicar em Aprovar uma vez ou Negar."
       },
       {
         "level": "Automático",
         "badge": "Rotina e somente leitura",
-        "text": "Permite observações elegíveis e ações rotineiras sem pedir confirmação toda vez. Cliques e teclas em outros aplicativos desktop continuam exigindo aprovação."
+        "text": "Permite observações elegíveis e ações rotineiras sem pedir confirmação toda vez. Cliques, teclas, digitação de texto e aberturas ou fechamentos em outros aplicativos desktop continuam exigindo aprovação explícita."
       },
       {
         "level": "Acesso total",
@@ -606,11 +666,11 @@
     "dataLocalTitle": "Fica no seu computador",
     "dataLocalBody": "O agente roda dentro do aplicativo desktop. O Asura guarda credenciais salvas no [seu cofre de credenciais](credentials). Segredos impressos no terminal ainda podem aparecer na saída que você compartilhar com um modelo.",
     "dataModelTitle": "Direto para o seu modelo — zero intermediários",
-    "dataModelBody": "Traga suas próprias chaves ou modelos locais. Mensagens, saídas de terminal selecionadas e conteúdo de páginas inspecionadas vão direto da sua máquina para o provedor configurado — nunca por um proxy do Asura ou camada de cobrança de tokens — ou ficam 100% locais com o Ollama.",
+    "dataModelBody": "Traga suas próprias chaves ou modelos locais. Mensagens, saídas de terminal selecionadas e conteúdo de páginas inspecionadas vão direto da sua máquina para o provedor configurado (e para o modelo de decisão Automático escolhido, após a mesma ocultação de segredos) — nunca por um proxy do Asura ou camada de cobrança de tokens — ou ficam 100% locais com o Ollama.",
     "dataSupportedNow": "**Suportados agora:** {providers}.",
     "dataComingSoon": "Em breve: {providersComingSoon}.",
     "dataMcpTitle": "Agentes externos via MCP em localhost",
-    "dataMcpBody": "Prefere usar Claude Code, Codex ou outro cliente MCP? Ative o servidor MCP opcional do Asura em localhost (desativado por padrão). Ferramentas externas passam exatamente pelas mesmas permissões do espaço de trabalho, solicitações de aprovação e trilha de auditoria.",
+    "dataMcpBody": "Prefere conectar um cliente MCP externo fora dos terminais do Asura? Ative o servidor MCP opcional do Asura em localhost (desativado por padrão). Ferramentas externas passam exatamente pelas mesmas permissões do espaço de trabalho, solicitações de aprovação e trilha de auditoria.",
     "dataMcpLink": "Ler o guia de configuração do MCP"
   },
   "start": {
@@ -618,7 +678,7 @@
     "metaDescription": "Baixe o Asura para macOS (Apple silicon) ou Linux (.deb, .rpm, AppImage, .tar.gz), instale em segundos e teste seu primeiro espaço de trabalho roteado por SSH.",
     "heroHeadline": "Baixe o Asura para",
     "heroEmphasis": "macOS e Linux.",
-    "heroLede": "Gratuito e de código aberto sob AGPL-3.0-only. O alfa inicial roda em Apple silicon e Linux. Windows está a caminho.",
+    "heroLede": "Gratuito e de código aberto sob AGPL-3.0-only. O beta roda em Apple silicon e Linux. Windows está a caminho.",
     "heroCta": "Guia de instalação",
     "installTitle": "Pronto para usar em um minuto.",
     "installLede": "No macOS, descompacte e arraste o Asura para Aplicativos (assinado e autenticado, com atualizações no app). No Linux, copie o comando do pacote abaixo.",
@@ -667,7 +727,7 @@
       },
       {
         "q": "Quais são as diferenças atuais entre macOS e Linux?",
-        "a": "O Asura para {shipped} inclui o painel Git, espaços de trabalho isolados, compilações assinadas e atualizações no app. As versões iniciais para {linux} não são assinadas e trazem o painel Docker em modo somente leitura. {upcoming}."
+        "a": "O Asura para {shipped} inclui o painel Git, espaços de trabalho isolados, compilações assinadas e atualizações no app. As versões beta para {linux} não são assinadas e trazem o painel Docker em modo somente leitura. {upcoming}."
       },
       {
         "q": "Posso usar o Asura só localmente, sem servidores remotos nem IA?",
@@ -832,7 +892,7 @@
         },
         {
           "q": "O Docker é suportado no macOS e no Linux?",
-          "a": "Sim, mas no alfa inicial atual do Linux o painel Docker é somente leitura (inspeção de contêineres e streaming de logs). As ações completas de contêineres estão disponíveis no macOS."
+          "a": "Sim, mas no beta atual do Linux o painel Docker é somente leitura (inspeção de contêineres e streaming de logs). As ações completas de contêineres estão disponíveis no macOS."
         }
       ]
     },
@@ -989,39 +1049,39 @@
       ]
     },
     "ai-agent": {
-      "label": "Operações seguras com IA",
+      "label": "IA segura e agentes CLI",
       "audience": "Equipes usando IA em sistemas reais",
-      "summary": "Traga seu próprio Agente de IA para dentro dos seus terminais, navegadores roteados por SSH, bancos de dados e clusters — sem margem sobre tokens, com aprovações no modo Perguntar, retomada imediata pelo teclado e cofres de credenciais.",
-      "pageTitle": "Asura para fluxos de servidor e desenvolvimento assistidos por IA com segurança",
-      "description": "Um agente opcional e integrado com sua própria IA e sem margem sobre tokens que opera dentro de terminais SSH reais, navegadores privados, bancos de dados e clusters Kubernetes — com solicitações de aprovação explícitas, retomada imediata pelo teclado, credenciais em cofre e MCP em localhost.",
+      "summary": "Use sua própria IA em terminais, navegadores SSH, clusters e aplicativos desktop com roteamento de modelos Automático — ou inicie, monitore e coordene agentes CLI como Codex e Claude Code entre espaços de trabalho.",
+      "pageTitle": "Asura para operações seguras com IA e coordenação de agentes CLI",
+      "description": "Um agente opcional e integrado com sua própria IA, controle de aplicativos desktop, seleção automática de modelos (Automático), aprovações explícitas e gerenciamento e delegação nativos para agentes CLI como Codex e Claude Code.",
       "hero": {
-        "headline": "Um agente que você",
-        "emphasis": "pode interromper.",
-        "lede": "Investigue um deploy com falha usando sua própria IA — chaves de API, Copilot ou Ollama local, sem margem sobre tokens da nossa parte. Revise alterações propostas no modo Perguntar e retome o terminal com uma tecla.",
+        "headline": "Todo agente que você roda,",
+        "emphasis": "sob seu controle.",
+        "lede": "Execute o agente integrado do Asura em terminais, navegadores, clusters e aplicativos desktop com seleção automática de modelos (Automático) — ou inicie e coordene Codex, Claude Code e outros agentes CLI entre espaços de trabalho sem margem sobre tokens.",
         "alt": "Agente de IA do Asura aguardando aprovação para abrir fleet.example.dev no navegador integrado ao lado de um terminal SSH"
       },
       "comparisons": [
         {
-          "before": "Copiar e colar saídas de terminal, erros SQL e capturas de tela em uma janela separada de chat com IA.",
-          "after": "O agente enxerga diretamente os terminais, páginas do navegador roteado por SSH, bancos de dados e clusters do espaço de trabalho ativo — sem nenhum agente no servidor."
+          "before": "Copiar saídas de terminal, erros SQL e capturas de tela em uma janela separada de chat com IA — ou concluir manualmente etapas em diálogos desktop nativos.",
+          "after": "O agente integrado atua dentro dos seus terminais, navegadores SSH, bancos de dados, clusters e (quando ativado) outros aplicativos desktop nativos via referências de acessibilidade."
         },
         {
-          "before": "Deixar um agente CLI autônomo executar comandos de shell sem revisão ou vazar segredos de ambiente sem querer.",
-          "after": "Ações que alteram estado aguardam seu clique no modo Perguntar, o agente usa identificadores de sessão e digitar devolve o terminal na hora."
+          "before": "Trocar de modelo manualmente entre prompts simples e difíceis, ou pagar tarifas com margem sobre tokens por meio de um proxy fechado.",
+          "after": "Traga suas próprias chaves ou o Ollama e ative o modo Automático para que um modelo de decisão escolha o modelo candidato e o esforço de raciocínio certos por mensagem mantendo o cache de prompts."
         },
         {
-          "before": "Ser obrigado a comprar tokens de IA com margem ou mais uma assinatura fechada por meio de um proxy de nuvem de terceiros.",
-          "after": "Traga sua própria chave de API ou plano atual, rode 100% localmente com Ollama ou conecte Claude Code ou Codex via MCP em localhost — nós nunca revendemos tokens."
+          "before": "Perder o controle de cinco terminais do Codex e do Claude Code espalhados em abas e copiar e colar entregas entre eles na mão.",
+          "after": "Monitore cada agente CLI em uma única barra lateral, vá direto para prompts aguardando resposta e deixe os agentes delegarem tarefas e trocarem resultados entre si."
         }
       ],
       "examples": {
         "approval": {
-          "label": "Aprovações",
-          "title": "Aprove cada alteração vendo o alvo exato e a prévia do diff",
-          "scenario": "Peça ao agente para investigar um rollout com falha ou escalar um deployment. No modo Perguntar, ele coleta evidências somente leitura primeiro e depois para em um cartão de aprovação tipado com cluster, recurso e mudança exatos antes de rodar qualquer coisa.",
+          "label": "Aprovações e desktop",
+          "title": "Aprove cada alteração — de mudanças no Kubernetes a outros apps desktop",
+          "scenario": "Peça ao agente para inspecionar um rollout com falha ou concluir uma etapa em outro aplicativo nativo no seu desktop. Ele coleta contexto somente leitura primeiro e pausa em um cartão de aprovação tipado com o alvo exato antes de alterar qualquer coisa.",
           "points": [
             "Quatro níveis de capacidade por espaço de trabalho: Desativado, Perguntar (padrão para alterações), Automático (rotina e somente leitura) e Acesso total por tempo limitado.",
-            "Kubernetes e automação de aplicativos desktop começam em Desativado por padrão até que você os ative explicitamente.",
+            "A automação da área de trabalho usa referências de elementos de acessibilidade (nunca coordenadas cegas), bloqueia as janelas do próprio Asura, recusa campos de senha e exige aprovação explícita para cliques, teclas, aberturas e fechamentos nos modos Perguntar e Automático.",
             "Segredos brutos colados no chat permanecem ocultados por padrão antes de as mensagens saírem do computador."
           ],
           "alt": "Aprovação de deployment Kubernetes mostrando o cluster de destino e a proposta de mudança de duas para três réplicas"
@@ -1033,20 +1093,31 @@
           "points": [
             "Zero rastros em máquinas remotas: o agente roda localmente no mesmo processo e conversa pela sua sessão SSH normal.",
             "Pressione qualquer tecla em um terminal que o agente esteja usando e a concessão de entrada é revogada imediatamente.",
-            "Troque de modelo no meio da conversa sem perder o histórico visível do chat nem o contexto do espaço de trabalho."
+            "Troque de modelo manualmente ou com o modo Automático no meio da conversa sem perder o histórico visível do chat nem o contexto do espaço de trabalho."
           ],
           "alt": "Agente de IA do Asura executando um comando no terminal production-api em destaque com botão Cancelar ação"
         },
         "models": {
-          "label": "Modelos e MCP",
-          "title": "Traga sua própria IA — sem margem sobre tokens, ou conecte Claude Code e Codex via MCP",
-          "scenario": "O Asura nunca obriga você a comprar tokens de nós. Conecte suas chaves de provedor ou assinaturas existentes, rode modelos open-weight locais com Ollama ou ative o servidor MCP opcional do Asura em localhost para que agentes de código externos operem seus painéis sob exatamente as mesmas aprovações do espaço de trabalho.",
+          "label": "Automático e modelos",
+          "title": "Traga sua própria IA — com seleção Automática de modelos e zero margem sobre tokens",
+          "scenario": "Conecte suas chaves de provedor existentes, GitHub Copilot ou modelos locais do Ollama. Ative Automático em Configurações para deixar um modelo de decisão (System One, OpenRouter, OpenAI Decisions ou um modelo de chat) escolher entre 2 e 8 modelos candidatos e esforços de raciocínio por mensagem.",
           "points": [
             "Provedores suportados: {providers}.",
-            "O servidor MCP em localhost vem desativado por padrão; quando ativado, agentes externos herdam as permissões, aprovações e trilha de auditoria do Asura.",
+            "O modo Automático respeita a ocultação de segredos, pula modelos que não aceitam imagens anexadas e mantém o modelo atual a menos que a confiança seja alta, mantendo seu cache de prompts aquecido.",
             "Desative a IA completamente a qualquer momento — cada painel do Asura é uma ferramenta nativa completa por si só."
           ],
           "alt": "Configurações de Novo provedor de IA mostrando endpoint da OpenAI, modelo padrão e autenticação por chave de API"
+        },
+        "cli": {
+          "label": "Agentes de CLI",
+          "title": "Gerencie e coordene Codex, Claude Code e mais de 17 outros agentes CLI",
+          "scenario": "Inicie agentes CLI instalados entre espaços de trabalho em uma única barra lateral, acompanhe progresso OSC 7501 e pedidos de permissão ao vivo num relance e deixe os agentes delegarem tarefas para painéis irmãos ou workers pelo servidor MCP de terminal integrado e CLI do Asura.",
+          "points": [
+            "Reconhece 19 agentes CLI integrados (Codex, Claude Code, OpenCode, Gemini CLI, Cursor, Copilot CLI, Goose, Grok, Kimi, Amp, Antigravity CLI e outros), além de perfis personalizados salvos por conexão.",
+            "Acione Próximo agente aguardando entrada de qualquer lugar para ir direto ao prompt bloqueado mais antigo, ou fixe, renomeie, silencie e mova sessões de agentes.",
+            "Sessões locais do Codex e do Claude Code recebem automaticamente o servidor MCP stdio asura_terminal e $ASURA_CLI para delegar, enviar mensagens, aguardar e chamar ferramentas do espaço de trabalho do Asura sob suas permissões."
+          ],
+          "alt": "Barra lateral Agentes de CLI do Asura acompanhando uma sessão do Codex aguardando permissão e um worker aninhado do Claude Code executando testes de integração"
         }
       },
       "faqs": [

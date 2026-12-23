@@ -3,14 +3,14 @@ namespace Asura.Core.Tests;
 public sealed class AppearanceContrastTests
 {
     [Fact]
-    public void Readable_terminal_palette_meets_text_and_cursor_thresholds()
+    public void Default_terminal_palette_meets_contrast_thresholds()
     {
-        Assert.True(
-            AppearanceContrast.TerminalForeground(TerminalPalette.AsuraDark)
-                .MeetsRequirement);
-        Assert.True(
-            AppearanceContrast.TerminalCursor(TerminalPalette.AsuraDark)
-                .MeetsRequirement);
+        var palette = TerminalPalette.AsuraDark;
+        Assert.True(AppearanceContrast.TerminalForeground(palette).MeetsRequirement);
+        Assert.True(AppearanceContrast.TerminalCursor(palette).MeetsRequirement);
+        Assert.True(AppearanceContrast.TerminalSelectionBackground(palette).MeetsRequirement);
+        Assert.True(AppearanceContrast.TerminalSelectionText(palette).MeetsRequirement);
+        Assert.All(AppearanceContrast.TerminalAnsi(palette), color => Assert.True(color.MeetsRequirement));
     }
 
     [Fact]
@@ -23,7 +23,7 @@ public sealed class AppearanceContrastTests
             background,
             background,
             background,
-            TerminalPalette.AsuraDark.AnsiColors);
+            [.. Enumerable.Repeat(background, 16)]);
 
         var foreground = AppearanceContrast.TerminalForeground(palette);
         var cursor = AppearanceContrast.TerminalCursor(palette);
@@ -40,7 +40,7 @@ public sealed class AppearanceContrastTests
         Assert.Equal(1, selectionBackground.Ratio);
         Assert.False(selectionText.MeetsRequirement);
         Assert.Equal(1, selectionText.Ratio);
-        Assert.Contains(ansi, result => !result.MeetsRequirement);
+        Assert.All(ansi, result => Assert.False(result.MeetsRequirement));
     }
 
     [Theory]

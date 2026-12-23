@@ -3,7 +3,7 @@
 This directory vendors Exclr8CEF commit
 `7751a0b76cbabaf1fa81ef2b71b694a44c87f77e` and applies the reviewed
 Asura hardening needed for a production off-screen browser host. The
-resulting native binding version is `0.8.0-asura.11`.
+resulting native binding version is `0.8.0-asura.12`.
 
 `ASURA-PATCHSET.sha256` is the canonical, path-sorted manifest of every
 file that differs from that upstream commit. Its own SHA-256 is recorded in
@@ -25,6 +25,10 @@ modifier/middle-click new-tab routing.
 The v2 authentication callback carries CEF's challenge origin URL unchanged
 to the managed boundary. The versioned export prevents older native libraries
 from being mistaken for the origin-aware ABI used by saved credentials.
+
+Off-screen browser views and hosted popups use an opaque white default
+canvas so unstyled black text stays legible. Website backgrounds still
+paint over the canvas.
 
 Hosted popups reserve a managed OSR browser before native creation and adopt
 the original CEF popup instead of canceling/recreating its URL. This preserves

@@ -2262,6 +2262,31 @@ public sealed class BrowserSurfaceTests
     }
 
     [Fact]
+    public async Task StayingBeforeLoadStartsRestoresTheCurrentAddressAndAllowsRetry()
+    {
+        var nativeView = new RecordingEmbeddedBrowserView();
+        var surface = Surface(nativeView);
+        var draft = Address("https://example.test/draft");
+        var destination = Address("https://other.test/");
+        nativeView.RaiseNavigationStarted(draft);
+        nativeView.RaiseNavigationCompleted(draft, isSuccess: true);
+
+        Assert.True((await surface.NavigateAsync(destination, CancellationToken.None)).IsSuccess);
+        Assert.Equal(destination, surface.State.Address);
+        nativeView.RaiseNavigationCompleted(destination, isSuccess: false, wasStopped: true);
+
+        Assert.Equal(BrowserLoadState.Ready, surface.State.LoadState);
+        Assert.Equal(draft, surface.State.Address);
+        Assert.Equal(1, surface.State.DocumentRevision);
+        Assert.Null(surface.State.Failure);
+
+        Assert.True((await surface.NavigateAsync(destination, CancellationToken.None)).IsSuccess);
+        nativeView.RaiseNavigationCompleted(destination, isSuccess: true);
+        Assert.Equal(destination, surface.State.Address);
+        Assert.Equal(2, surface.State.DocumentRevision);
+    }
+
+    [Fact]
     public async Task ReloadAndStopPublishLoadingThenReadyWithoutAdvancingRevision()
     {
         var nativeView = new RecordingEmbeddedBrowserView

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import {
-  Activity, Box, Cable, Database, GitBranch, Globe, History, Keyboard,
+  Activity, Bot, Box, Cable, Database, GitBranch, Globe, History, Keyboard,
   KeyRound, Layers, LayoutGrid, Monitor, Network, PanelsTopLeft, ShieldCheck,
 } from '@lucide/vue'
 import { useLocalizedUseCases } from '~/content/use-cases'
@@ -37,6 +37,7 @@ const exampleIcons: Record<string, typeof Layers> = {
   git: GitBranch,
   takeover: Keyboard,
   models: Network,
+  cli: Bot,
 }
 
 const topics = computed(() => [

@@ -153,6 +153,8 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
             Assert.Equal(PanelKind.Statistics, panel.Kind);
             var tabs = workspace.Tabs.ToArray();
             var target = new LauncherSearchTarget.OpenPanel(workspace.Id, tab.Id, panel.Id);
+            var originalDock = DockForTab();
+
             Assert.True(await model.OpenWorkspaceAsync(SecondWorkspaceId));
             var other = model.RuntimeWorkspace!;
             Assert.NotSame(workspace, other);
@@ -166,8 +168,15 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
             Assert.Same(workspace, model.RuntimeWorkspace);
             Assert.Same(tab, workspace.ActiveTab);
             Assert.Same(panel, model.ActivePanel);
+            await WaitForAsync(() => window.FocusManager?.GetFocusedElement() is Control focused
+                && ReferenceEquals(focused.DataContext, panel));
             Assert.Equal(tabs, workspace.Tabs);
             Assert.Equal(otherTabs, other.Tabs);
+            Assert.Same(originalDock, DockForTab());
+
+            RuntimeDockControl DockForTab() => Assert.Single(
+                window.GetVisualDescendants().OfType<RuntimeDockControl>(),
+                dock => ReferenceEquals(dock.RuntimeTab, tab));
         }, multipleWorkspaces: true);
 
     private static void ChoosePaletteResult(
