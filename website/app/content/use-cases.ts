@@ -88,6 +88,7 @@ export const useCaseStructures: readonly UseCaseStructure[] = [
       { id: 'approval', shot: 'workspace-kubernetes-agent.webp' },
       { id: 'takeover', shot: 'workspace-agent.webp' },
       { id: 'models', shot: 'settings-sheet-ai-provider.webp' },
+      { id: 'cli', shot: 'workspace-cli-list.webp' },
     ],
   },
 ]

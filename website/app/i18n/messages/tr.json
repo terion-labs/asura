@@ -66,7 +66,7 @@
   "downloadSection": {
     "titleStandalone": "Tüm indirmeler",
     "titleEmbedded": "Asura'yı İndir",
-    "lede": "Ücretsiz ve açık kaynaklı (AGPL-3.0-only) — token komisyonu olmadan kendi yapay zekanızı getirin. macOS ve Linux için erken alfa. Windows yolda.",
+    "lede": "Ücretsiz ve açık kaynaklı (AGPL-3.0-only) — token komisyonu olmadan kendi yapay zekanızı getirin. macOS ve Linux için beta. Windows yolda.",
     "macosSubtitle": "Apple silicon · macOS 13 veya üzeri",
     "downloadZip": ".zip indir",
     "macosNote": "İmzalı ve noter onaylı. Uygulama içinden güncellenir.",
@@ -230,13 +230,13 @@
   },
   "home": {
     "metaTitle": "Terminaller, sunucular ve geliştirici araçları — kendi yapay zekanızla",
-    "metaDescription": "Ghostty terminalleri, SSH üzerinden yönlendirilen tarayıcı, otomatik tmux/Screen sürekliliği, SQL ve Redis istemcileri, Docker, Kubernetes, çalışma alanı bazlı VPN'ler ve token komisyonu olmadan kendi yapay zekanızla çalışan isteğe bağlı Yapay Zeka Ajanını birleştiren hızlı, yerel masaüstü çalışma alanı. Sunucularınıza kurulum gerekmez.",
+    "metaDescription": "Ghostty terminalleri, SSH üzerinden yönlendirilen tarayıcı, otomatik tmux/Screen sürekliliği, SQL ve Redis istemcileri, Docker, Kubernetes, çalışma alanı bazlı VPN'ler, CLI ajanı koordinasyonu ve Otomatik model yönlendirmesi ile masaüstü denetimine sahip isteğe bağlı kendi-AI'ını-getir ajanını birleştiren hızlı, yerel masaüstü çalışma alanı. Sunucularınıza kurulum gerekmez.",
     "heroHeadline1": "Terminaller, sunucular ve veriler",
     "heroHeadline2": "tek pencerede, kendi yapay zekanızla.",
-    "heroLede": "Otomatik yeniden bağlanan Ghostty terminalleri, SSH yönlendirmeli tarayıcı, SQL ve Redis istemcileri, Docker, Kubernetes, çalışma alanı bazlı VPN'ler ve kendi yapay zekanızla çalışan isteğe bağlı ajan — tamamen yerel, token komisyonu olmadan ve sunucularınıza hiçbir şey kurmadan.",
+    "heroLede": "Otomatik yeniden bağlanan Ghostty terminalleri, SSH yönlendirmeli tarayıcı, SQL ve Redis istemcileri, Docker, Kubernetes, çalışma alanı bazlı VPN'ler, CLI ajanı yönetimi ve kendi yapay zekanızla çalışan isteğe bağlı ajan — tamamen yerel, token komisyonu olmadan ve sunucularınıza hiçbir şey kurmadan.",
     "seeAllPanels": "10 panelin tamamını gör",
     "availOpenSource": "Açık kaynak (AGPL-3.0)",
-    "availEarlyAlpha": "Erken alfa",
+    "availBeta": "Beta",
     "availMacos": "macOS",
     "availAppleSilicon": " (Apple silicon)",
     "availAndLinux": " ve Linux",
@@ -312,24 +312,39 @@
     },
     "agentTitle": "Araçlarınızın içinde bir ajan.",
     "agentEmphasis": "Asla arkanızdan iş çevirmez.",
-    "agentLede": "Yalnızca yerel dosyaları gören editör kenar çubuklarının — veya sizi kendi token faturalandırmasına kilitleyen araçların — aksine, Asura'nın uygulama içi ajanı zaten açık olan terminallerinizde, SSH yönlendirmeli tarayıcılarınızda, veritabanlarınızda ve kümelerinizde kendi yapay zekanızla, sıkı izin kapıları altında çalışır.",
-    "agentShotAlt": "Reddet ve Bir Kez Onayla düğmeleriyle bir dağıtımı 2 replikadan 3 replikaya ölçeklendirmeyi öneren Yapay Zeka Ajanının yanında Asura Kubernetes paneli",
-    "agentShotCaption": "Sor modunda gerçek onay kartı: tam hedef ve fark tıklamanızı bekler, gizli bilgiler ise varsayılan olarak modelden gizlenir.",
+    "agentLede": "Asura'nın uygulama içi ajanını terminaller, SSH yönlendirmeli tarayıcılar, veritabanları, kümeler ve hatta diğer masaüstü uygulamalarında kendi yapay zekanızla kullanın — ya da Codex ve Claude Code gibi CLI ajanlarını çalışma alanları boyunca aynı izin kapıları altında başlatıp koordine edin.",
+    "agentTabsAria": "Ajan görünümleri",
+    "agentTabApprovals": "Yerleşik ajan",
+    "agentTabCli": "CLI ajanları",
+    "agentShots": {
+      "approvals": {
+        "alt": "Reddet ve Bir Kez Onayla düğmeleriyle bir dağıtımı 2 replikadan 3 replikaya ölçeklendirmeyi öneren Yapay Zeka Ajanının yanında Asura Kubernetes paneli",
+        "caption": "Sor modunda gerçek onay kartı: tam hedef ve fark tıklamanızı bekler, gizli bilgiler ise varsayılan olarak modelden gizlenir."
+      },
+      "cli": {
+        "alt": "İzin bekleyen bir Codex oturumunu ve çalışma alanı genelinde entegrasyon testleri çalıştıran iç içe bir Claude Code çalışanını izleyen Asura CLI Ajanları kenar çubuğu",
+        "caption": "Codex, Claude Code, OpenCode, Gemini CLI ve özel ajanları çalışma alanları boyunca izleyin, bekleyen istemlere doğrudan atlayın ve paneller arasında iş devredin."
+      }
+    },
     "agentRows": [
       {
-        "title": "Uzak sunucularda sıfır iz",
-        "body": "Ajan yerelde Asura içinde çalışır ve düz SSH üzerinden iletişim kurar. Gerçek tuş vuruşları gönderir — bu sayede etkileşimli istemleri, `vim` ve TUI uygulamalarını yönetebilir — ve SSH yönlendirmeli tarayıcınız üzerinden özel web sayfalarını inceleyebilir."
+        "title": "Terminaller, SSH tarayıcıları ve masaüstünüz",
+        "body": "Düz SSH üzerinden gerçek tuş vuruşlarıyla (`vim`, TUI'ler, istemler) yerelde çalışır, SSH yönlendirmeli web sayfalarında anlamsal olarak gezinir ve onay verdiğinizde işletim sisteminin erişilebilirlik ağacı üzerinden diğer yerel masaüstü uygulamalarını yönetir (asla Asura'nın kendi pencereleri veya parola alanları değil)."
       },
       {
         "title": "Durumu değiştirmeden önce sorar",
-        "body": "Komutlar, dosya düzenlemeleri, SQL yazma işlemleri ve Kubernetes değişiklikleri Sor modunda onayınızı bekler. Kubernetes ve masaüstü eylemleri varsayılan olarak Kapalı başlar. Giriş kontrolünü anında geri almak için terminalde herhangi bir tuşa basın."
+        "body": "Sor modunda komutlar, dosya düzenlemeleri, SQL yazma işlemleri ve Kubernetes değişiklikleri onayınızı bekler; diğer masaüstü uygulamalarındaki tıklamalar ve tuş vuruşları Otomatik modda bile hâlâ onay gerektirir. Kubernetes ve masaüstü denetimi varsayılan olarak Kapalı başlar. Giriş kontrolünü anında geri almak için terminalde herhangi bir tuşa basın."
       },
       {
-        "title": "Kendi yapay zekanızı getirin — bizden asla token almayın",
-        "body": "Kendi API anahtarlarınızı, aboneliklerinizi veya yerel Ollama modellerinizi doğrudan kullanın — Asura asla token satmaz ya da arada durmaz. Anthropic, OpenAI, OpenRouter, GitHub Copilot veya localhost MCP üzerinden harici ajanlar bağlayın ya da yapay zekayı kapalı bırakın."
+        "title": "Kendi yapay zekanızı getirin — Otomatik model yönlendirmesiyle",
+        "body": "Kendi API anahtarlarınızı, GitHub Copilot'u veya yerel Ollama modellerinizi sıfır token komisyonuyla kullanın. İstem önbelleğinizi korurken her mesaj için doğru aday modeli ve akıl yürütme düzeyini bir karar modelinin seçmesi için **Otomatik** seçeneğini açın."
+      },
+      {
+        "title": "CLI ajanlarını yönetin ve koordine edin",
+        "body": "**CLI ajanları** kenar çubuğunda Codex, Claude Code, OpenCode, Gemini CLI ve özel CLI ajanlarını başlatın, izleyin ve aralarında geçiş yapın — yerel ajanların onaylarınız altında görev devretmesine, mesajlaşmasına ve Asura çalışma alanı araçlarını çağırmasına izin verin."
       }
     ],
-    "agentMore": "İzinler, gizli bilgiler ve MCP nasıl çalışır",
+    "agentMore": "Masaüstü denetimi, Otomatik yönlendirme, CLI ajanları ve izinleri keşfedin",
     "securityTitle": "SSH tünelinin ötesinde",
     "securityEmphasis": "güvenlik.",
     "securityLede": "SSH sunucunuza giden trafiği şifreler. Asura dizüstünüzde kalan verileri de korur.",
@@ -370,7 +385,7 @@
       },
       {
         "q": "Şu anda hangi platformlar destekleniyor?",
-        "a": "Asura şu anda {shipped} için imzalı ve noter onaylı derlemeler ile {linux} için imzasız derlemeler (.deb, .rpm, AppImage, .tar.gz) sunan erken alfa aşamasındadır. Linux'ta Docker paneli salt okunurdur; Git paneli ve yalıtılmış çalışma alanları şu an yalnızca macOS'ta bulunur. {upcoming}."
+        "a": "Asura şu anda {shipped} için imzalı ve noter onaylı derlemeler ile {linux} için imzasız derlemeler (.deb, .rpm, AppImage, .tar.gz) sunan beta aşamasındadır. Linux'ta Docker paneli salt okunurdur; Git paneli ve yalıtılmış çalışma alanları şu an yalnızca macOS'ta bulunur. {upcoming}."
       }
     ]
   },
@@ -444,7 +459,7 @@
     "stackNetworkBody": "{networkRoutes} için yerleşik kullanıcı alanı motorları.",
     "stackPlatformsTitle": "Masaüstü platformları",
     "stackMacos": "**macOS:** {shipped} (imzalı ve noter onaylı, uygulama içi güncellemeler).",
-    "stackLinux": "**Linux:** {linux} (imzasız erken alfa; Docker paneli şu anda salt okunurdur ve Git paneli ile yalıtılmış çalışma alanları şu an yalnızca macOS'ta bulunur).",
+    "stackLinux": "**Linux:** {linux} (imzasız beta; Docker paneli şu anda salt okunurdur ve Git paneli ile yalıtılmış çalışma alanları şu an yalnızca macOS'ta bulunur).",
     "stackWindows": "**Windows:** {upcoming}.",
     "stackDownloadMore": "Platformunuz için indirin"
   },
@@ -513,10 +528,10 @@
     "vpnIsolatedDesc": "VM, ağ kesiciyi ağ sınırında zorunlu kılar. Tünel koparsa konuktaki her sürecin trafik göndermeyi durdurması gerektiğinde bunu kullanın.",
     "vpnLink": "Yalıtım tasarımını oku",
     "agentTitle": "Yapay Zeka Ajanı ne görebilir ve ne yapabilir?",
-    "agentP1": "Yapay zeka isteğe bağlıdır. Etkinleştirirseniz çalışma alanındaki her yetenek için izin düzeyini belirleyin. Sor modunda önerilen eylemi ve hedefini inceleyip Bir Kez Onayla veya Reddet seçin. Terminalde yazmaya başlamak kontrolü ajandan geri alır.",
+    "agentP1": "Yapay zeka isteğe bağlıdır. Etkinleştirirseniz çalışma alanındaki her yetenek için izin düzeyini belirleyin. Sor modunda önerilen eylemi ve hedefini inceleyip Bir Kez Onayla veya Reddet seçin. Terminalde yazmaya başlamak kontrolü ajandan geri alır. İsteğe bağlı masaüstü otomasyonu kapalı başlar, Asura'nın kendi pencerelerini asla gözlemlemez veya kullanmaz ve güvenli parola alanlarını reddeder.",
     "agentShotAlt": "Reddet ve Bir Kez Onayla düğmeleriyle tarayıcıda fleet.example.dev adresini açmak için izin isteyen Yapay Zeka Ajanı",
     "agentShotCaption": "Bu isteği onaylamak gösterilen adrese tek bir gezinmeye izin verir.",
-    "agentP2": "Asura ajana kayıtlı parolayı vermeden bir oturum tanıtıcısı verir. Sohbete yapıştırılan tanınmış gizli bilgileri varsayılan olarak sansürler. Paylaşılan terminal çıktısını ayrıca gözden geçirin, çünkü komutlar hassas değerler yazdırabilir.",
+    "agentP2": "Asura ajana kayıtlı parolayı vermeden bir oturum tanıtıcısı verir ve sohbete yapıştırılan tanınmış gizli bilgileri varsayılan olarak sansürler — Otomatik model yönlendirmesi bir istemi incelemeden önce de dahil. Asura araçlarına erişim verilen CLI ajanları aynı çalışma alanı izinlerine, onaylarına ve anında iptal kurallarına uyar. Paylaşılan terminal çıktısını ayrıca gözden geçirin, çünkü komutlar hassas değerler yazdırabilir.",
     "agentPermissionsLink": "İzin modlarını karşılaştır",
     "agentThreatModelLink": "Ajan tehdit modelini oku",
     "dataTitle": "Bilgisayarımdan dışarı ne gider?",
@@ -543,20 +558,22 @@
     "finishCta": "macOS veya Linux için indir"
   },
   "ai": {
-    "metaTitle": "Yapay Zeka Ajanı, izinler ve gizlilik",
-    "metaDescription": "Asura'nın isteğe bağlı uygulama içi Yapay Zeka Ajanının açık onaylar, anında klavye devralma ve kimlik bilgisi kasalarıyla terminallerinizde, SSH yönlendirmeli tarayıcınızda, veritabanlarınızda ve Kubernetes kümelerinizde nasıl çalıştığını öğrenin.",
+    "metaTitle": "Yapay Zeka Ajanı, masaüstü denetimi, Otomatik yönlendirme ve CLI ajanları",
+    "metaDescription": "Asura'nın isteğe bağlı uygulama içi Yapay Zeka Ajanının terminaller, SSH yönlendirmeli tarayıcılar, veritabanları, Kubernetes ve diğer masaüstü uygulamalarında nasıl çalıştığını — ayrıca Otomatik model seçimini ve yerel CLI ajanı yönetimi ile ajanlar arası koordinasyonu öğrenin.",
     "heroHeadline": "Kendi yapay zekanız,",
     "heroEmphasis": "araçlarınızın içinde.",
-    "heroLede": "Kendi API anahtarlarınızı, mevcut sağlayıcı planınızı veya yerel Ollama modellerinizi getirin — Asura asla token satmaz veya barındırılan bir proxy dayatmaz. İsteğe bağlı bir ajanın terminallerinizde, tarayıcılarınızda, veritabanlarınızda ve kümelerinizde çalışmasına izin verin.",
+    "heroLede": "Kendi API anahtarlarınızı, sağlayıcı planlarınızı veya yerel Ollama modellerinizi getirin — Asura asla token satmaz. Açık onaylarla terminalleri, tarayıcıları, kümeleri ve masaüstü uygulamalarını yönetin, her mesajı Otomatik ile yönlendirin ya da Codex ve Claude Code gibi CLI ajanlarını yönetip koordine edin.",
     "heroCta": "İzinleri karşılaştır",
     "topicsAria": "Yapay zeka konuları",
     "topics": {
-      "agent": "Ajan denetimleri",
+      "agent": "Ajan ve masaüstü",
+      "routing": "Otomatik yönlendirme",
+      "cli": "CLI ajanları",
       "permissions": "İzinler",
       "data": "Veri paylaşımı"
     },
-    "agentTitle": "Ajan nasıl çalışır?",
-    "agentLede": "Ajan yerelde Asura içinde çalışır ve zaten açık olan oturumlarınızda görev alır. Sunucularınıza hiçbir şey kurmanız gerekmez.",
+    "agentTitle": "Yerleşik ajan ve masaüstü denetimi",
+    "agentLede": "Ajan yerelde Asura içinde zaten açık olan oturumlarınızda çalışır — uzak sunuculara hiçbir şey kurmanız gerekmez ve isteğe bağlı olarak bilgisayarınızdaki diğer uygulamalar üzerinde denetimli kontrol sunar.",
     "agentShotAlt": "Reddet ve Bir Kez Onayla düğmeleri ve ham gizli bilgi sansürleme etkin halde deployment/api dağıtımını 2'den 3 replikaya ölçeklendirmek için açık onay isteyen Asura",
     "agentShotCaption": "Bir Kubernetes değişikliği için Sor modu onayı: çalıştırılmadan önce tam küme, ad alanı ve fark gösterilir; sağ altta gizli bilgi sansürleme aktiftir.",
     "agentRows": [
@@ -565,8 +582,12 @@
         "body": "Mevcut SSH oturumunuza gerçek tuş vuruşları gönderir — bu sayede etkileşimli istemleri, `vim` ve TUI uygulamalarını yönetebilir — ve tahmin edilen koordinatlar yerine anlamsal erişilebilirlik anlık görüntüleriyle SSH tünelli web sayfalarını inceler."
       },
       {
+        "title": "Diğer masaüstü uygulamalarını erişilebilirlik üzerinden yönetir",
+        "body": "Etkinleştirip işletim sistemi Erişilebilirlik izni verdiğinizde ajan, kör ekran koordinatları yerine kısa ömürlü erişilebilirlik öğesi referanslarıyla pencereleri inceleyebilir ve diğer yerel masaüstü uygulamalarını (Xcode, üretici GUI'leri, sistem iletişim kutuları) yönetebilir. Sıkı bir öz-işlem koruması Asura'nın kendi pencerelerini engeller, böylece model kendi onay kartlarına asla tıklayamaz ve güvenli parola alanları her zaman reddedilir."
+      },
+      {
         "title": "Tam hedefli türlendirilmiş onaylar",
-        "body": "Sor modunda durumu değiştiren her eylem tam kaynağı, komutu veya fark önizlemesini gösterir. Tek tıkla bir kez onaylayın veya reddedin."
+        "body": "Sor modunda durumu değiştiren her eylem tam kaynağı, komutu veya fark önizlemesini gösterir. Tek tıkla bir kez onaylayın veya reddedin. Diğer masaüstü uygulamalarındaki tıklamalar, tuş vuruşları, uygulama başlatma ve kapatma işlemleri Otomatik modda bile hâlâ açık onay gerektirir."
       },
       {
         "title": "Anında klavye devralma",
@@ -577,23 +598,62 @@
         "body": "Ajan kayıtlı bağlantılarla çalışmak için oturum tanıtıcılarını kullanır. Asura bağlanırken kimlik bilgilerini kasadan alır ve sohbete yapıştırılan tanınmış gizli bilgileri varsayılan olarak sansürler."
       }
     ],
+    "routingTitle": "Otomatik model seçimi (Otomatik)",
+    "routingLede": "Hızlı bir karar modelinin her mesaj için doğru modeli ve akıl yürütme düzeyini seçmesine izin verin — kendi sağlayıcılarınızla ve sıfır token komisyonuyla.",
+    "routingRows": [
+      {
+        "title": "2 ile 8 aday modeli sade bir dille tanımlayın",
+        "body": "**Ayarlar → Yapay Zeka** bölümünde her sağlayıcıyı, modeli ve akıl yürütme düzeyini hangi işe uygun olduğunu anlatan kısa bir açıklamayla eşleştirerek aday listenizi yapılandırın. Aynı modeli farklı akıl yürütme düzeyleriyle iki kez bile ekleyebilirsiniz."
+      },
+      {
+        "title": "Karar API'leriyle veya herhangi bir sohbet modeliyle çalışır",
+        "body": "Yönlendirici olarak TypeSafe'in System One protokolünü (OpenRouter üzerinden de sunulur), OpenAI'ın Decisions API'sini (GitHub Copilot üzerinden de sunulur) veya sıradan herhangi bir sohbet modelini kullanın. Sohbet modeli menüsünde **Otomatik** seçeneğini seçin; elle bir model seçmek o panel için Otomatik modunu kapatır."
+      },
+      {
+        "title": "İstem önbelleklerini, görselleri ve gizli bilgileri korur",
+        "body": "Yönlendirici sohbetinizle aynı gizli içerik korumasından geçer, sağlayıcısı ekli görselleri kabul etmeyen adayları atlar, güven düzeyi yüksek olmadığı sürece mevcut konuşmanın modelini korur (istem önbelleğinizi muhafaza eder) ve yönlendirici kullanılamıyorsa önceki veya varsayılan modelinize sorunsuz biçimde geri döner."
+      }
+    ],
+    "cliTitle": "Asura'nın ajanının ötesinde: CLI ajanlarını yönetin ve koordine edin",
+    "cliLede": "Zaten Codex, Claude Code, OpenCode veya Gemini CLI mi kullanıyorsunuz? Asura çalışma alanları boyunca terminal etkinliğini izler, kurulu ajanları başlatır ve ajanların birbirine iş devredip iletişim kurmasını sağlar.",
+    "cliShotAlt": "İzin bekleyen bir Codex oturumunu ve entegrasyon testleri çalıştıran iç içe bir Claude Code çalışanını gösteren Asura CLI Ajanları kenar çubuğu",
+    "cliShotCaption": "Canlı OSC 7501 ilerlemesini, bekleyen bir izin istemini, iç içe devredilmiş bir çalışanı ve Asura Araçları erişimi için anahtar rozetlerini gösteren CLI Ajanları kenar çubuğu.",
+    "cliRows": [
+      {
+        "title": "Çalışma alanları boyunca tüm CLI ajanları için tek kenar çubuğu",
+        "body": "Asura; Codex, Claude Code, OpenCode, Gemini CLI, Cursor, Copilot CLI, Goose, Grok, Kimi, Amp ve Antigravity CLI dahil 19 yerleşik CLI ajanının yanı sıra bağlantı başına kendi kayıtlı başlatma profillerinizi de tanır. Canlı OSC 7501 göstergeleri arka plandaki çalışma alanlarında bile devam eden ilerlemeyi, izin isteklerini, hataları ve tamamlanan işleri görünür kılar."
+      },
+      {
+        "title": "Girdi bekleyen sonraki ajana doğrudan atlayın",
+        "body": "En eski bekleyen terminale odaklanmak için pencerenin herhangi bir yerinden **Girdi bekleyen sonraki ajan** (`Control+Command+I`, macOS) kısayoluna basın; iç içe görevleri ve mesajları incelemek için satırları genişletin ya da oturumları sabitleyin, yeniden adlandırın, sessize alın, durdurun ve çalışma alanları arasında taşıyın."
+      },
+      {
+        "title": "Ajanlar arası görev devri ve mesajlaşma",
+        "body": "Yerel Codex ve Claude Code oturumları otomatik olarak bir stdio `asura_terminal` MCP sunucusu (ağ bağlantı noktası veya yapılandırma düzenlemesi gerekmeden) ve `$ASURA_CLI` (`agent run`, `send`, `post`, `reply`, `wait`, `inbox`, `read`, `stop`) alır. Ajanlar sekmelerde veya bölmelerde çalışan ajanlar başlatabilir, mesajlaşabilir, sonuçları bekleyebilir ve çalışma alanı onaylarınız altında Asura'nın tarayıcı, dosya, işlem ve düzen araçlarını çağırabilir."
+      },
+      {
+        "title": "Beceriler, kancalar ve anında iptal",
+        "body": "Elle başlatılan Codex, Claude Code, Antigravity CLI, OpenCode veya Pi oturumları için isteğe bağlı becerileri ve başlangıç kancalarını kurmak üzere `$ASURA_CLI skill setup` komutunu bir kez çalıştırın. Herhangi bir satırda **Asura araçlarına izin ver** seçeneğini kaldırmak o ajanın ve tüm çalışanlarının erişimini anında iptal eder."
+      }
+    ],
+    "cliDocLink": "CLI ajanları ve etkinlik kılavuzunu oku",
     "permissionsTitle": "Ajan kendi başına neler yapabilir?",
     "permissionsLede": "Her çalışma alanında her yetenek için bir izin düzeyi belirleyin.",
     "permissions": [
       {
         "level": "Kapalı",
         "badge": "Devre dışı",
-        "text": "Yetenek ajan için tamamen kapalıdır. Kubernetes ve masaüstü uygulaması otomasyonu varsayılan olarak Kapalı başlar."
+        "text": "Yetenek ajan için tamamen kapalıdır. Kubernetes ve üç masaüstü otomasyon düzeyinin tamamı (veri, etkileşim ve denetim) varsayılan olarak Kapalı başlar; masaüstü denetimi yalnızca Ayarlar'dan elle açılabilir."
       },
       {
         "level": "Sor",
         "badge": "Değişiklikler için varsayılan",
-        "text": "Önerilen her komut, dosya düzenlemesi, SQL yazma işlemi veya küme değişikliği duraklatılır ve siz Bir Kez Onayla veya Reddet diyene kadar tam hedefini gösterir."
+        "text": "Önerilen her komut, dosya düzenlemesi, SQL yazma işlemi, küme değişikliği veya masaüstü uygulaması eylemi duraklatılır ve siz Bir Kez Onayla veya Reddet diyene kadar tam hedefini gösterir."
       },
       {
         "level": "Otomatik",
         "badge": "Rutin ve salt okunur",
-        "text": "Uygun gözlemlere ve rutin eylemlere her seferinde sormadan izin verir. Diğer masaüstü uygulamalarındaki tıklama ve tuş vuruşları yine de onay gerektirir."
+        "text": "Uygun gözlemlere ve rutin eylemlere her seferinde sormadan izin verir. Diğer masaüstü uygulamalarındaki tıklamalar, tuş vuruşları, metin girişleri ve uygulama başlatma veya kapatma işlemleri yine de açık onay gerektirir."
       },
       {
         "level": "Tam erişim",
@@ -606,11 +666,11 @@
     "dataLocalTitle": "Bilgisayarınızda kalır",
     "dataLocalBody": "Ajan masaüstü uygulamasının içinde çalışır. Asura kayıtlı kimlik bilgilerini [kimlik bilgisi kasanızda](credentials) saklar. Terminalde yazdırılan gizli bilgiler bir modelle paylaştığınız çıktıda yine de görünebilir.",
     "dataModelTitle": "Doğrudan kendi modelinize — aracısız",
-    "dataModelBody": "Kendi anahtarlarınızı veya yerel modellerinizi getirin. Mesajlar, seçilen terminal çıktısı ve incelenen sayfa içeriği doğrudan makinenizden yapılandırdığınız sağlayıcıya gider — asla bir Asura proxy'sinden veya token faturalandırma katmanından geçmez — ya da Ollama ile %100 yerelde kalır.",
+    "dataModelBody": "Kendi anahtarlarınızı veya yerel modellerinizi getirin. Mesajlar, seçilen terminal çıktısı ve incelenen sayfa içeriği doğrudan makinenizden yapılandırdığınız sağlayıcıya (ve aynı gizli bilgi sansürlemesinden sonra seçtiğiniz Otomatik karar modeline) gider — asla bir Asura proxy'sinden veya token faturalandırma katmanından geçmez — ya da Ollama ile %100 yerelde kalır.",
     "dataSupportedNow": "**Şimdi desteklenenler:** {providers}.",
     "dataComingSoon": "Yakında: {providersComingSoon}.",
     "dataMcpTitle": "localhost MCP üzerinden harici ajanlar",
-    "dataMcpBody": "Claude Code, Codex veya başka bir MCP istemcisi mi tercih ediyorsunuz? Asura'nın isteğe bağlı localhost MCP sunucusunu açın (varsayılan olarak kapalıdır). Harici araçlar birebir aynı çalışma alanı izinlerinden, onay istemlerinden ve denetim günlüğünden geçer.",
+    "dataMcpBody": "Asura'nın terminalleri dışından harici bir MCP istemcisi bağlamayı mı tercih ediyorsunuz? Asura'nın isteğe bağlı localhost MCP sunucusunu açın (varsayılan olarak kapalıdır). Harici araçlar birebir aynı çalışma alanı izinlerinden, onay istemlerinden ve denetim günlüğünden geçer.",
     "dataMcpLink": "MCP kurulum kılavuzunu oku"
   },
   "start": {
@@ -618,7 +678,7 @@
     "metaDescription": "macOS (Apple silicon) veya Linux (.deb, .rpm, AppImage, .tar.gz) için Asura'yı indirin, saniyeler içinde kurun ve ilk SSH yönlendirmeli çalışma alanınızı deneyin.",
     "heroHeadline": "macOS ve Linux için",
     "heroEmphasis": "Asura'yı edinin.",
-    "heroLede": "AGPL-3.0-only lisansı altında ücretsiz ve açık kaynaklı. Erken alfa Apple silicon ve Linux'ta çalışır. Windows yolda.",
+    "heroLede": "AGPL-3.0-only lisansı altında ücretsiz ve açık kaynaklı. Beta sürümü Apple silicon ve Linux'ta çalışır. Windows yolda.",
     "heroCta": "Kurulum kılavuzu",
     "installTitle": "Bir dakikada hazır.",
     "installLede": "macOS'ta arşivi açın ve Asura'yı Uygulamalar klasörüne sürükleyin (imzalı, noter onaylı ve uygulama içi güncellemeli). Linux'ta aşağıdaki paket komutunu kopyalayın.",
@@ -667,7 +727,7 @@
       },
       {
         "q": "Şu anda macOS ve Linux arasındaki platform farkları neler?",
-        "a": "{shipped} için Asura; Git panelini, yalıtılmış çalışma alanlarını, imzalı derlemeleri ve uygulama içi güncellemeleri içerir. {linux} için erken derlemeler imzasızdır ve salt okunur Docker paneli içerir. {upcoming}."
+        "a": "{shipped} için Asura; Git panelini, yalıtılmış çalışma alanlarını, imzalı derlemeleri ve uygulama içi güncellemeleri içerir. {linux} için beta derlemeleri imzasızdır ve salt okunur Docker paneli içerir. {upcoming}."
       },
       {
         "q": "Asura'yı uzak sunucular ve yapay zeka olmadan tamamen yerel olarak kullanabilir miyim?",
@@ -832,7 +892,7 @@
         },
         {
           "q": "Docker hem macOS hem de Linux'ta destekleniyor mu?",
-          "a": "Evet, ancak mevcut erken Linux alfa sürümünde Docker paneli salt okunurdur (konteyner inceleme ve günlük akışı). Tam konteyner eylemleri macOS'ta sunulur."
+          "a": "Evet, ancak mevcut Linux beta sürümünde Docker paneli salt okunurdur (konteyner inceleme ve günlük akışı). Tam konteyner eylemleri macOS'ta sunulur."
         }
       ]
     },
@@ -989,39 +1049,39 @@
       ]
     },
     "ai-agent": {
-      "label": "Güvenli Yapay Zeka Operasyonları",
+      "label": "Güvenli Yapay Zeka ve CLI Ajanları",
       "audience": "Gerçek Sistemlerde Yapay Zeka Kullanan Ekipler",
-      "summary": "Terminallerinizde, SSH yönlendirmeli tarayıcılarınızda, veritabanlarınızda ve kümelerinizde kendi Yapay Zeka Ajanınızı getirin — token komisyonu olmadan, Sor modu onayları, anında klavye devralma ve kimlik bilgisi kasalarıyla.",
-      "pageTitle": "Güvenli yapay zeka destekli sunucu ve geliştirme iş akışları için Asura",
-      "description": "Gerçek SSH terminallerinde, özel tarayıcılarda, veritabanlarında ve Kubernetes kümelerinde token komisyonu olmadan kendi yapay zekanızla çalışan isteğe bağlı uygulama içi Yapay Zeka Ajanı — açık onay istemleri, anında klavye devralma, kasa destekli kimlik bilgileri ve localhost MCP ile.",
+      "summary": "Otomatik model yönlendirmesiyle kendi yapay zekanızı terminaller, SSH tarayıcıları, kümeler ve masaüstü uygulamalarında kullanın — ya da Codex ve Claude Code gibi CLI ajanlarını çalışma alanları boyunca başlatın, izleyin ve koordine edin.",
+      "pageTitle": "Güvenli yapay zeka operasyonları ve CLI ajanı koordinasyonu için Asura",
+      "description": "Masaüstü uygulama denetimi, Otomatik model seçimi, açık onaylar ve Codex ile Claude Code gibi CLI ajanları için yerel yönetim ve ajanlar arası görev devri sunan isteğe bağlı kendi-AI'ını-getir uygulama içi ajan.",
       "hero": {
-        "headline": "İstediğiniz an",
-        "emphasis": "durdurabileceğiniz ajan.",
-        "lede": "Başarısız bir dağıtımı kendi yapay zekanızla inceleyin — API anahtarları, Copilot veya yerel Ollama, bizden token komisyonu olmadan. Sor modunda önerilen değişiklikleri gözden geçirin ve tek tuşla terminali geri alın.",
+        "headline": "Çalıştırdığınız her ajan,",
+        "emphasis": "sizin kontrolünüzde.",
+        "lede": "Asura'nın yerleşik ajanını Otomatik model seçimiyle terminaller, tarayıcılar, kümeler ve masaüstü uygulamalarında çalıştırın — ya da Codex, Claude Code ve diğer CLI ajanlarını çalışma alanları boyunca sıfır token komisyonuyla başlatıp koordine edin.",
         "alt": "Bir SSH terminalinin yanında gömülü tarayıcıda fleet.example.dev adresini açmak için onay bekleyen Asura Yapay Zeka Ajanı"
       },
       "comparisons": [
         {
-          "before": "Terminal çıktısını, SQL hatalarını ve ekran görüntülerini ayrı bir yapay zeka sohbet penceresine kopyalayıp yapıştırmak.",
-          "after": "Ajan etkin çalışma alanının terminallerini, SSH yönlendirmeli tarayıcı sayfalarını, veritabanlarını ve kümelerini doğrudan görür — sunucu ajanı gerekmez."
+          "before": "Terminal çıktısını, SQL hatalarını ve ekran görüntülerini ayrı bir yapay zeka sohbet penceresine kopyalamak — ya da yerel masaüstü iletişim kutusu adımlarını elle tamamlamak.",
+          "after": "Yerleşik ajan terminallerinizin, SSH tarayıcılarınızın, veritabanlarınızın, kümelerinizin ve (etkinleştirildiğinde) erişilebilirlik referansları aracılığıyla diğer yerel masaüstü uygulamalarının içinde çalışır."
         },
         {
-          "before": "Özerk bir CLI ajanının incelenmemiş kabuk komutları çalıştırmasına veya ortam gizli bilgilerini yanlışlıkla sızdırmasına izin vermek.",
-          "after": "Durum değiştiren eylemler Sor modunda tıklamanızı bekler, ajan oturum tanıtıcılarını kullanır ve yazmaya başladığınızda terminal anında size döner."
+          "before": "Basit ve zor istemler için modelleri elle değiştirmek ya da kapalı bir proxy üzerinden komisyonlu token ücretleri ödemek.",
+          "after": "Kendi anahtarlarınızı veya Ollama'yı getirin ve istem önbelleğinizi korurken bir karar modelinin her mesaj için doğru aday modeli ve akıl yürütme düzeyini seçmesi için Otomatik'i açın."
         },
         {
-          "before": "Üçüncü taraf bir bulut proxy'si üzerinden komisyonlu yapay zeka tokenları veya başka bir kapalı abonelik almaya zorlanmak.",
-          "after": "Kendi API anahtarınızı veya mevcut planınızı getirin, Ollama ile %100 yerel çalıştırın ya da localhost MCP üzerinden Claude Code veya Codex bağlayın — asla token satmıyoruz."
+          "before": "Sekmelere dağılmış beş Codex ve Claude Code terminalinin izini kaybetmek ve aralarında elle kopyala-yapıştır yaparak iş aktarmak.",
+          "after": "Her CLI ajanını tek kenar çubuğunda izleyin, bekleyen istemlere doğrudan atlayın ve ajanların görev devredip sonuçları birbiriyle paylaşmasını sağlayın."
         }
       ],
       "examples": {
         "approval": {
-          "label": "Onaylar",
-          "title": "Tam hedef ve fark önizlemesi gözünüzün önündeyken her değişikliği onaylayın",
-          "scenario": "Ajandan başarısız bir yayını incelemesini veya bir dağıtımı ölçeklendirmesini isteyin. Sor modunda önce salt okunur kanıtları toplar, ardından bir şey çalıştırmadan önce tam kümeyi, kaynağı ve değişikliği gösteren türlendirilmiş bir onay kartında durur.",
+          "label": "Onaylar ve masaüstü",
+          "title": "Her değişikliği onaylayın — Kubernetes güncellemelerinden diğer masaüstü uygulamalarına kadar",
+          "scenario": "Ajandan başarısız bir yayını incelemesini veya masaüstünüzdeki başka bir yerel uygulamada bir adımı tamamlamasını isteyin. Önce salt okunur bağlamı toplar, ardından bir şeyi değiştirmeden önce tam hedefi gösteren türlendirilmiş bir onay kartında durur.",
           "points": [
             "Çalışma alanı başına dört yetenek düzeyi: Kapalı, Sor (değişiklikler için varsayılan), Otomatik (rutin ve salt okunur) ve süre sınırlı Tam erişim.",
-            "Kubernetes ve masaüstü uygulaması otomasyonu siz açıkça etkinleştirene kadar varsayılan olarak Kapalı başlar.",
+            "Masaüstü otomasyonu erişilebilirlik öğesi referanslarını kullanır (asla kör koordinatlar değil), Asura'nın kendi pencerelerini engeller, parola alanlarını reddeder ve hem Sor hem de Otomatik modlarında tıklamalar, tuş vuruşları, başlatma ve kapatma işlemleri için açık onay gerektirir.",
             "Sohbete yapıştırılan ham gizli bilgiler, mesajlar bilgisayarınızdan ayrılmadan önce varsayılan olarak sansürlenir."
           ],
           "alt": "Hedef kümeyi ve iki replikadan üç replikaya önerilen değişikliği gösteren Kubernetes dağıtım onayı"
@@ -1033,20 +1093,31 @@
           "points": [
             "Uzak makinelerde sıfır iz: ajan yerelde uygulama içinde çalışır ve normal SSH oturumunuz üzerinden iletişim kurar.",
             "Ajanın kullandığı bir terminalde herhangi bir tuşa basın; giriş izni anında iptal edilir.",
-            "Görünür sohbet geçmişini veya çalışma alanı bağlamını kaybetmeden konuşma ortasında model değiştirin."
+            "Görünür sohbet geçmişini veya çalışma alanı bağlamını kaybetmeden konuşma ortasında elle ya da Otomatik ile model değiştirin."
           ],
           "alt": "Eylemi İptal Et düğmesiyle vurgulanan production-api terminalinde bir komut çalıştıran Asura Yapay Zeka Ajanı"
         },
         "models": {
-          "label": "Modeller ve MCP",
-          "title": "Kendi yapay zekanızı getirin — token komisyonu yok, veya MCP üzerinden Claude Code ve Codex bağlayın",
-          "scenario": "Asura sizi asla bizden token almaya zorlamaz. Mevcut sağlayıcı anahtarlarınızı veya aboneliklerinizi bağlayın, Ollama üzerinden yerel açık ağırlıklı modeller çalıştırın ya da harici kodlama ajanlarının birebir aynı çalışma alanı onaylarıyla panellerinizi kullanabilmesi için Asura'nın isteğe bağlı localhost MCP sunucusunu açın.",
+          "label": "Otomatik ve modeller",
+          "title": "Kendi yapay zekanızı getirin — Otomatik model seçimi ve sıfır token komisyonuyla",
+          "scenario": "Mevcut sağlayıcı anahtarlarınızı, GitHub Copilot'u veya yerel Ollama modellerini bağlayın. Bir karar modelinin (System One, OpenRouter, OpenAI Decisions veya bir sohbet modeli) her mesaj için 2 ile 8 aday model ve akıl yürütme düzeyi arasından seçim yapması için Ayarlar'dan Otomatik'i etkinleştirin.",
           "points": [
             "Desteklenen sağlayıcılar: {providers}.",
-            "localhost MCP sunucusu varsayılan olarak kapalıdır; etkinleştirildiğinde harici ajanlar Asura'nın izinlerini, onaylarını ve denetim günlüğünü devralır.",
+            "Otomatik, gizli bilgi sansürlemesine uyar, ekli görselleri kabul etmeyen modelleri atlar ve istem önbelleğinizin sıcak kalması için güven düzeyi yüksek olmadığı sürece mevcut modeli korur.",
             "Yapay zekayı istediğiniz zaman tamamen kapatın — Asura'daki her panel tek başına eksiksiz bir yerel araçtır."
           ],
           "alt": "OpenAI uç noktası, varsayılan model ve API anahtarı kimlik doğrulamasını gösteren Yeni Yapay Zeka Sağlayıcısı ayarları"
+        },
+        "cli": {
+          "label": "CLI ajanları",
+          "title": "Codex, Claude Code ve 17+ diğer CLI ajanını yönetin ve koordine edin",
+          "scenario": "Kurulu CLI ajanlarını tek kenar çubuğundan çalışma alanları boyunca başlatın, canlı OSC 7501 ilerlemesini ve izin istemlerini tek bakışta görün ve ajanların Asura'nın yerleşik terminal MCP sunucusu ile CLI'ı üzerinden kardeş veya çalışan panellere görev devretmesini sağlayın.",
+          "points": [
+            "19 yerleşik CLI ajanını (Codex, Claude Code, OpenCode, Gemini CLI, Cursor, Copilot CLI, Goose, Grok, Kimi, Amp, Antigravity CLI ve daha fazlası) ve bağlantı başına özel kayıtlı profilleri tanır.",
+            "En eski bekleyen isteme doğrudan atlamak için herhangi bir yerden Girdi bekleyen sonraki ajan komutunu kullanın ya da ajan oturumlarını sabitleyin, yeniden adlandırın, sessize alın ve taşıyın.",
+            "Yerel Codex ve Claude Code oturumları; izinleriniz dahilinde görev devri, mesajlaşma, bekleme ve Asura çalışma alanı araçlarını çağırma için otomatik olarak stdio asura_terminal MCP sunucusunu ve $ASURA_CLI aracını alır."
+          ],
+          "alt": "İzin bekleyen bir Codex oturumunu ve entegrasyon testleri çalıştıran iç içe bir Claude Code çalışanını izleyen Asura CLI Ajanları kenar çubuğu"
         }
       },
       "faqs": [

@@ -66,7 +66,7 @@
   "downloadSection": {
     "titleStandalone": "所有下載項目",
     "titleEmbedded": "下載 Asura",
-    "lede": "免費且開源（AGPL-3.0-only）——自備 AI，零 Token 加價。現已推出 macOS 與 Linux 早期 Alpha 版本，Windows 版本開發中。",
+    "lede": "免費且開源（AGPL-3.0-only）——自備 AI，零 Token 加價。現已推出 macOS 與 Linux Beta 版本，Windows 版本開發中。",
     "macosSubtitle": "Apple silicon · macOS 13 或以上版本",
     "downloadZip": "下載 .zip",
     "macosNote": "已完成簽章與公證，支援應用程式內自動更新。",
@@ -230,13 +230,13 @@
   },
   "home": {
     "metaTitle": "終端機、伺服器與開發工具——搭配你自己的 AI",
-    "metaDescription": "高速原生桌面工作區，結合 Ghostty 終端機、SSH 路由瀏覽器、自動 tmux/Screen 工作階段延續、SQL 與 Redis 用戶端、Docker、Kubernetes、工作區獨立 VPN，以及零 Token 加價的選用自備 AI 代理程式。伺服器端零安裝。",
+    "metaDescription": "高速原生桌面工作區，結合 Ghostty 終端機、SSH 路由瀏覽器、自動 tmux/Screen 工作階段延續、SQL 與 Redis 用戶端、Docker、Kubernetes、工作區獨立 VPN、CLI 代理程式協作，以及支援自動模型路由與桌面控制的選用自備 AI 代理程式。伺服器端零安裝。",
     "heroHeadline1": "終端機、伺服器與資料，",
     "heroHeadline2": "收進同一個視窗，搭配你自己的 AI。",
-    "heroLede": "自動重連的 Ghostty 終端機、SSH 路由瀏覽器、SQL 與 Redis 用戶端、Docker、Kubernetes、工作區獨立 VPN，以及由你自己的 AI 驅動的選用代理程式——全面原生打造，零 Token 加價，伺服器端完全免安裝。",
+    "heroLede": "自動重連的 Ghostty 終端機、SSH 路由瀏覽器、SQL 與 Redis 用戶端、Docker、Kubernetes、工作區獨立 VPN、CLI 代理程式管理，以及由你自己的 AI 驅動的選用代理程式——全面原生打造，零 Token 加價，伺服器端完全免安裝。",
     "seeAllPanels": "查看全部 10 個面板",
     "availOpenSource": "開源（AGPL-3.0）",
-    "availEarlyAlpha": "早期 Alpha",
+    "availBeta": "Beta",
     "availMacos": "macOS",
     "availAppleSilicon": "（Apple silicon）",
     "availAndLinux": " 與 Linux",
@@ -312,24 +312,39 @@
     },
     "agentTitle": "就在工具裡的代理程式，",
     "agentEmphasis": "絕不擅作主張。",
-    "agentLede": "不同於只能讀取本機檔案的編輯器側邊欄，也不同於把你綁在自家 Token 計費的工具，Asura 的同程序代理程式採用你自己的 AI，直接在你已開啟的終端機、SSH 路由瀏覽器、資料庫與叢集中協作，全程受嚴格權限把關。",
-    "agentShotAlt": "Asura Kubernetes 面板旁的 AI 代理程式提議將 Deployment 從 2 個複本擴展至 3 個，並提供拒絕與核准一次按鈕",
-    "agentShotCaption": "詢問模式下的真實核准卡片：明確列出目標與變更差異等你點選，機密資訊預設對模型隱藏。",
+    "agentLede": "用你自己的 AI 驅動 Asura 同程序代理程式，橫跨終端機、SSH 路由瀏覽器、資料庫、叢集乃至其他桌面應用程式協作——或在同樣的權限把關下，跨工作區啟動並協調 Codex、Claude Code 等 CLI 代理程式。",
+    "agentTabsAria": "代理程式檢視",
+    "agentTabApprovals": "內建代理程式",
+    "agentTabCli": "CLI 代理",
+    "agentShots": {
+      "approvals": {
+        "alt": "Asura Kubernetes 面板旁的 AI 代理程式提議將 Deployment 從 2 個複本擴展至 3 個，並提供拒絕與核准一次按鈕",
+        "caption": "詢問模式下的真實核准卡片：明確列出目標與變更差異等你點選，機密資訊預設對模型隱藏。"
+      },
+      "cli": {
+        "alt": "Asura CLI 代理側邊欄，正在追蹤等待權限核准的 Codex 工作階段以及跨工作區執行整合測試的巢狀 Claude Code 工作代理",
+        "caption": "跨工作區追蹤 Codex、Claude Code、OpenCode、Gemini CLI 與自訂代理程式，直接跳至等待中的提示，並在面板之間委派工作。"
+      }
+    },
     "agentRows": [
       {
-        "title": "遠端伺服器零痕跡",
-        "body": "代理程式於 Asura 本機執行並透過標準 SSH 運作。它送出真實按鍵——能操作互動提示、`vim` 與各種 TUI——也能經由 SSH 路由瀏覽器檢視內部網頁。"
+        "title": "終端機、SSH 瀏覽器與你的桌面",
+        "body": "於本機透過標準 SSH 送出真實按鍵（`vim`、TUI、互動提示），以語意方式導覽 SSH 路由網頁，並在你主動啟用後透過作業系統無障礙樹操作其他原生桌面應用程式（絕不觸碰 Asura 自身視窗，也絕不觸碰密碼欄位）。"
       },
       {
         "title": "修改狀態前先詢問",
-        "body": "在詢問模式下，指令執行、檔案編輯、SQL 寫入與 Kubernetes 變更都須經你核准。Kubernetes 與桌面動作預設關閉。在終端機按下任何鍵即可立刻取回輸入控制權。"
+        "body": "在詢問模式下，指令執行、檔案編輯、SQL 寫入與 Kubernetes 變更都須經你核准；其他桌面應用程式中的點擊與按鍵即使在自動模式下仍須核准。Kubernetes 與桌面控制預設關閉。在終端機按下任何鍵即可立即取回輸入控制權。"
       },
       {
-        "title": "自備你的 AI——絕不向你賣 Token",
-        "body": "直接使用自己的 API 金鑰、訂閱方案或本機 Ollama 模型——Asura 絕不轉售 Token，也不介入中間層。可串接 Anthropic、OpenAI、OpenRouter、GitHub Copilot，或透過 localhost MCP 連接外部代理程式，也能讓 AI 保持關閉。"
+        "title": "自備你的 AI——支援自動模型路由",
+        "body": "使用自己的 API 金鑰、GitHub Copilot 或本機 Ollama 模型，零 Token 加價。開啟 **自動**，讓決策模型為每則訊息挑出最適合的候選模型與推理強度，同時保留你的提示詞快取。"
+      },
+      {
+        "title": "管理與協調 CLI 代理程式",
+        "body": "在 **CLI 代理** 側邊欄中啟動、監控並切換 Codex、Claude Code、OpenCode、Gemini CLI 與自訂 CLI 代理程式——並讓本機代理程式在你的核准下委派任務、互傳訊息及呼叫 Asura 工作區工具。"
       }
     ],
-    "agentMore": "了解權限、機密與 MCP 的運作方式",
+    "agentMore": "探索桌面控制、自動路由、CLI 代理程式與權限機制",
     "securityTitle": "安全防護，",
     "securityEmphasis": "超越 SSH 通道。",
     "securityLede": "SSH 加密傳往伺服器的連線，Asura 進一步保護留在你筆電上的所有資料。",
@@ -370,7 +385,7 @@
       },
       {
         "q": "目前支援哪些作業平台？",
-        "a": "Asura 現正處於早期 Alpha 階段，提供 {shipped} 的已簽章公證版本，以及 {linux} 的未簽章版本（.deb、.rpm、AppImage、.tar.gz）。Linux 的 Docker 面板目前為唯讀，Git 面板與隔離工作區目前僅支援 macOS。{upcoming}。"
+        "a": "Asura 現正處於 Beta 階段，提供 {shipped} 的已簽章公證版本，以及 {linux} 的未簽章版本（.deb、.rpm、AppImage、.tar.gz）。Linux 的 Docker 面板目前為唯讀，Git 面板與隔離工作區目前僅支援 macOS。{upcoming}。"
       }
     ]
   },
@@ -444,7 +459,7 @@
     "stackNetworkBody": "內建支援 {networkRoutes} 的使用者空間引擎。",
     "stackPlatformsTitle": "桌面平台",
     "stackMacos": "**macOS：** {shipped}（已簽章公證，支援應用程式內更新）。",
-    "stackLinux": "**Linux：** {linux}（未簽章早期 Alpha；Docker 面板目前為唯讀，Git 面板與隔離工作區目前僅支援 macOS）。",
+    "stackLinux": "**Linux：** {linux}（未簽章 Beta；Docker 面板目前為唯讀，Git 面板與隔離工作區目前僅支援 macOS）。",
     "stackWindows": "**Windows：** {upcoming}。",
     "stackDownloadMore": "下載適用你平台的版本"
   },
@@ -513,10 +528,10 @@
     "vpnIsolatedDesc": "由 VM 在網路邊界強制執行斷網開關。若通道中斷時必須確保客體內所有處理程序停止對外連線，請選用此模式。",
     "vpnLink": "閱讀隔離架構設計",
     "agentTitle": "AI 代理程式能看見什麼、能做什麼？",
-    "agentP1": "AI 為選用功能。若啟用，請為每個工作區的各項能力分別設定權限。在詢問模式下，先檢視提議的動作與目標，再選擇核准一次或拒絕。在終端機打字就能立即拿回控制權。",
+    "agentP1": "AI 為選用功能。若啟用，請為每個工作區的各項能力分別設定權限。在詢問模式下，先檢視提議的動作與目標，再選擇核准一次或拒絕。在終端機打字就能立即拿回控制權。選用的桌面自動化預設關閉，絕不觀察或操作 Asura 自身視窗，並一律拒絕安全密碼欄位。",
     "agentShotAlt": "AI 代理程式請求在瀏覽器開啟 fleet.example.dev，並顯示拒絕與核准一次按鈕",
     "agentShotCaption": "核准此請求後，僅允許單次導覽至顯示的網址。",
-    "agentP2": "Asura 只把工作階段控制代碼交給代理程式，絕不洩漏已儲存的密碼，並預設遮蔽貼入對話中的已辨識機密。因指令輸出本身可能印出敏感值，分享終端機輸出時仍請額外檢查。",
+    "agentP2": "Asura 只把工作階段控制代碼交給代理程式，絕不洩漏已儲存的密碼，並預設遮蔽貼入對話中的已辨識機密——包括在自動模型路由檢視提示詞之前。獲准使用 Asura 工具的 CLI 代理程式同樣遵守工作區權限、核准機制與即時撤銷規則。因指令輸出本身可能印出敏感值，分享終端機輸出時仍請額外檢查。",
     "agentPermissionsLink": "比較權限模式",
     "agentThreatModelLink": "閱讀代理程式威脅模型",
     "dataTitle": "哪些資料會離開我的電腦？",
@@ -543,20 +558,22 @@
     "finishCta": "下載 macOS 或 Linux 版"
   },
   "ai": {
-    "metaTitle": "AI 代理程式、權限與隱私權",
-    "metaDescription": "了解 Asura 選用的同程序 AI 代理程式如何在終端機、SSH 路由瀏覽器、資料庫與 Kubernetes 叢集中運作，並提供明確核准、即時鍵盤接管與憑證保管庫。",
+    "metaTitle": "AI 代理程式、桌面控制、自動路由與 CLI 代理程式",
+    "metaDescription": "了解 Asura 選用的同程序 AI 代理程式如何橫跨終端機、SSH 路由瀏覽器、資料庫、Kubernetes 與其他桌面應用程式運作，加上自動模型選擇以及原生 CLI 代理程式管理與跨代理協作。",
     "heroHeadline": "屬於你的 AI，",
     "heroEmphasis": "就在你的工具裡。",
-    "heroLede": "自備 API 金鑰、既有模型提供者方案或本機 Ollama 模型——Asura 絕不販售 Token，也不強迫經過託管式代理伺服器。讓選用代理程式在你的終端機、瀏覽器、資料庫與叢集中協助作業。",
+    "heroLede": "自備 API 金鑰、模型提供者方案或本機 Ollama 模型——Asura 絕不販售 Token。在明確核准下操作終端機、瀏覽器、叢集與桌面應用程式，以「自動」為每則訊息智慧選型，或管理並協調 Codex、Claude Code 等 CLI 代理程式。",
     "heroCta": "比較權限層級",
     "topicsAria": "AI 主題",
     "topics": {
-      "agent": "代理程式控制",
+      "agent": "代理程式與桌面",
+      "routing": "自動路由",
+      "cli": "CLI 代理",
       "permissions": "權限",
       "data": "資料分享"
     },
-    "agentTitle": "代理程式如何運作？",
-    "agentLede": "代理程式於 Asura 本機執行，直接操作你已開啟的工作階段，伺服器端完全無須安裝任何元件。",
+    "agentTitle": "內建代理程式與桌面控制",
+    "agentLede": "代理程式於 Asura 本機執行，直接操作你已開啟的工作階段——遠端伺服器零安裝，並可選用受控方式操作電腦上的其他應用程式。",
     "agentShotAlt": "Asura 請求明確核准將 deployment/api 從 2 個複本擴展至 3 個，顯示拒絕與核准一次按鈕並開啟原始機密遮蔽",
     "agentShotCaption": "Kubernetes 變更的詢問模式核准：執行前清楚顯示目標叢集、Namespace 與差異，右下角已啟用機密遮蔽。",
     "agentRows": [
@@ -565,8 +582,12 @@
         "body": "透過既有 SSH 連線送出真實按鍵——可處理互動提示、`vim` 與 TUI——並以語意無障礙快照而非猜測座標來檢視經由 SSH 通道載入的網頁。"
       },
       {
+        "title": "透過無障礙機制控制其他桌面應用程式",
+        "body": "當你主動啟用並授予系統無障礙權限後，代理程式便能以短生命週期的無障礙元素參照（絕非盲猜螢幕座標）檢視視窗並操作其他原生桌面應用程式（Xcode、廠商 GUI、系統對話方塊）。嚴格的自我操作防護會封鎖 Asura 自身視窗，使模型永遠無法點擊自己的核准卡片，且安全密碼欄位一律遭到拒絕。"
+      },
+      {
         "title": "清楚標示目標的型別化核准",
-        "body": "在詢問模式下，每一項會改變狀態的操作都會列出確切資源、指令或預覽差異，按一下即可核准一次或拒絕。"
+        "body": "在詢問模式下，每一項會改變狀態的操作都會列出確切資源、指令或預覽差異，按一下即可核准一次或拒絕。其他桌面應用程式中的點擊、按鍵、啟動與關閉即使在自動模式下仍須明確核准。"
       },
       {
         "title": "即時鍵盤接管",
@@ -577,23 +598,62 @@
         "body": "代理程式使用工作階段控制代碼操作已儲存的連線。建立連線時由 Asura 從保管庫取出憑證，貼入對話的已辨識機密也會預設自動遮蔽。"
       }
     ],
+    "routingTitle": "自動模型選擇（自動）",
+    "routingLede": "讓高速決策模型為每則訊息挑選最適合的模型與推理強度——沿用你自己的提供者，零 Token 加價。",
+    "routingRows": [
+      {
+        "title": "以自然語言定義 2 至 8 個候選模型",
+        "body": "在 **設定 → AI** 中配置候選清單，將各個提供者、模型與推理強度搭配一段簡短的適用任務描述。你甚至能將同一個模型以不同推理強度各列一次。"
+      },
+      {
+        "title": "支援決策 API 或任何對話模型",
+        "body": "可使用 TypeSafe 的 System One 協定（OpenRouter 亦有提供）、OpenAI Decisions API（GitHub Copilot 亦有提供），或任意一般對話模型作為路由器。在聊天模型選單中選擇 **自動**；手動挑選模型則會關閉該面板的自動模式。"
+      },
+      {
+        "title": "守護提示詞快取、圖片與機密",
+        "body": "路由器套用與對話相同的隱藏內容機密防護，會跳過不支援附加圖片的提供者候選，在信心度不夠高時維持目前對話的模型（保留你的提示詞快取），並在路由器無法使用時順暢退回前一個或預設模型。"
+      }
+    ],
+    "cliTitle": "超越 Asura 內建代理程式：管理與協調 CLI 代理程式",
+    "cliLede": "已經在使用 Codex、Claude Code、OpenCode 或 Gemini CLI？Asura 會跨工作區追蹤終端機活動、啟動已安裝的代理程式，並讓代理程式彼此委派任務與互通訊息。",
+    "cliShotAlt": "Asura CLI 代理側邊欄，顯示等待權限核准的 Codex 工作階段以及執行整合測試的巢狀 Claude Code 工作代理",
+    "cliShotCaption": "CLI 代理側邊欄即時呈現 OSC 7501 進度、等待中的權限提示、巢狀委派的工作代理，以及代表 Asura 工具存取權的鑰匙徽章。",
+    "cliRows": [
+      {
+        "title": "單一側邊欄掌握所有工作區的 CLI 代理程式",
+        "body": "Asura 內建辨識 19 款 CLI 代理程式——包含 Codex、Claude Code、OpenCode、Gemini CLI、Cursor、Copilot CLI、Goose、Grok、Kimi、Amp 與 Antigravity CLI——外加你依連線儲存的自訂啟動設定檔。即時 OSC 7501 指示器即便在背景工作區也能清楚呈現執行進度、權限請求、失敗狀態與已完成的工作。"
+      },
+      {
+        "title": "直達下一個等待輸入的代理",
+        "body": "從視窗任何位置按下 **下一個等待輸入的代理**（macOS 快捷鍵 `Control+Command+I`）即可聚焦等待最久的終端機，展開列檢視巢狀任務與訊息，或釘選、重新命名、靜音、中斷及跨工作區移動工作階段。"
+      },
+      {
+        "title": "跨代理委派與訊息傳遞",
+        "body": "本機 Codex 與 Claude Code 工作階段會自動取得 stdio `asura_terminal` MCP 伺服器（免開網路連接埠、免改設定檔）與 `$ASURA_CLI`（`agent run`、`send`、`post`、`reply`、`wait`、`inbox`、`read`、`stop`）。代理程式能在分頁或分割窗格中啟動工作代理、交換訊息、等待結果，並在你的工作區核准下呼叫 Asura 的瀏覽器、檔案、程序與版面配置工具。"
+      },
+      {
+        "title": "技能、掛鉤與即時撤銷",
+        "body": "執行一次 `$ASURA_CLI skill setup`，即可為手動啟動的 Codex、Claude Code、Antigravity CLI、OpenCode 或 Pi 工作階段安裝選用技能與啟動掛鉤。在任何一列取消勾選 **允許使用 Asura 工具**，該代理程式及其所有工作代理的存取權會立即撤銷。"
+      }
+    ],
+    "cliDocLink": "閱讀 CLI 代理與活動追蹤指南",
     "permissionsTitle": "代理程式能自行做哪些事？",
     "permissionsLede": "在每個工作區中，針對每項能力分別設定權限層級。",
     "permissions": [
       {
         "level": "關閉",
         "badge": "已停用",
-        "text": "代理程式完全無法使用該能力。Kubernetes 與桌面應用程式自動化預設為關閉。"
+        "text": "代理程式完全無法使用該能力。Kubernetes 與全部三層桌面自動化權限（資料、互動與控制）預設皆為關閉；桌面控制僅能在「設定」中手動開啟。"
       },
       {
         "level": "詢問",
         "badge": "變更作業預設",
-        "text": "所有提議的指令、檔案編輯、SQL 寫入或叢集異動都會暫停並顯示確切目標，直到你點選核准一次或拒絕。"
+        "text": "所有提議的指令、檔案編輯、SQL 寫入、叢集異動或桌面應用程式動作都會暫停並顯示確切目標，直到你點選核准一次或拒絕。"
       },
       {
         "level": "自動",
         "badge": "例行與唯讀",
-        "text": "允許符合條件的檢視與例行動作免逐次確認即可執行。其他桌面應用程式中的點擊與按鍵仍須經過核准。"
+        "text": "允許符合條件的檢視與例行動作免逐次確認即可執行。其他桌面應用程式中的點擊、按鍵、文字輸入及應用程式啟動或關閉仍須經過明確核准。"
       },
       {
         "level": "完全存取",
@@ -606,11 +666,11 @@
     "dataLocalTitle": "留在你的電腦上",
     "dataLocalBody": "代理程式在桌面應用程式內部執行，已儲存憑證存放於[你的憑證保管庫](credentials)。需注意，終端機輸出的機密仍可能出現在你分享給模型的內容裡。",
     "dataModelTitle": "直連你自己的模型——零中間商",
-    "dataModelBody": "自備金鑰或本機模型。訊息、選取的終端機輸出與檢視過的網頁內容會從你的電腦直接傳給設定好的模型提供者——絕不經過 Asura 代理伺服器或 Token 計費層——使用 Ollama 則 100% 留在本機。",
+    "dataModelBody": "自備金鑰或本機模型。訊息、選取的終端機輸出與檢視過的網頁內容會從你的電腦直接傳給設定好的模型提供者（以及經相同機密遮蔽後送往你選擇的自動決策模型）——絕不經過 Asura 代理伺服器或 Token 計費層——使用 Ollama 則 100% 留在本機。",
     "dataSupportedNow": "**現已支援：** {providers}。",
     "dataComingSoon": "即將推出：{providersComingSoon}。",
     "dataMcpTitle": "透過 localhost MCP 串接外部代理程式",
-    "dataMcpBody": "偏好使用 Claude Code、Codex 或其他 MCP 用戶端？啟用 Asura 選用的 localhost MCP 伺服器（預設關閉），外部工具同樣會經過完全一致的工作區權限、核准提示與稽核軌跡。",
+    "dataMcpBody": "偏好從 Asura 終端機以外連接外部 MCP 用戶端環境？啟用 Asura 選用的 localhost MCP 伺服器（預設關閉），外部工具同樣會經過完全一致的工作區權限、核准提示與稽核軌跡。",
     "dataMcpLink": "閱讀 MCP 設定指南"
   },
   "start": {
@@ -618,7 +678,7 @@
     "metaDescription": "下載 macOS（Apple silicon）或 Linux（.deb、.rpm、AppImage、.tar.gz）版 Asura，數秒完成安裝並體驗你的第一個 SSH 路由工作區。",
     "heroHeadline": "下載 Asura，",
     "heroEmphasis": "支援 macOS 與 Linux。",
-    "heroLede": "採用 AGPL-3.0-only 授權的免費開源軟體。早期 Alpha 支援 Apple silicon 與 Linux，Windows 版本正在開發中。",
+    "heroLede": "採用 AGPL-3.0-only 授權的免費開源軟體。Beta 版支援 Apple silicon 與 Linux，Windows 版本正在開發中。",
     "heroCta": "安裝指南",
     "installTitle": "一分鐘內完成安裝並上線。",
     "installLede": "在 macOS 上解壓縮並將 Asura 拖進「應用程式」即可（已簽章公證，支援應用程式內更新）。在 Linux 上直接複製下方的套件指令。",
@@ -667,7 +727,7 @@
       },
       {
         "q": "目前 macOS 與 Linux 版本有哪些差異？",
-        "a": "{shipped} 版 Asura 包含 Git 面板、隔離工作區、已簽章建置與應用程式內更新。{linux} 的早期建置尚未簽章，且 Docker 面板目前為唯讀。{upcoming}。"
+        "a": "{shipped} 版 Asura 包含 Git 面板、隔離工作區、已簽章建置與應用程式內更新。{linux} 的 Beta 建置尚未簽章，且 Docker 面板目前為唯讀。{upcoming}。"
       },
       {
         "q": "完全不連遠端伺服器也不用 AI，能純本機使用 Asura 嗎？",
@@ -832,7 +892,7 @@
         },
         {
           "q": "macOS 與 Linux 都支援 Docker 嗎？",
-          "a": "皆支援，但在目前的 Linux 早期 Alpha 版中，Docker 面板為唯讀（提供容器檢視與記錄串流）；完整容器操作目前於 macOS 提供。"
+          "a": "皆支援，但在目前的 Linux Beta 版中，Docker 面板為唯讀（提供容器檢視與記錄串流）；完整容器操作目前於 macOS 提供。"
         }
       ]
     },
@@ -989,39 +1049,39 @@
       ]
     },
     "ai-agent": {
-      "label": "安全的 AI 維運",
+      "label": "安全 AI 與 CLI 代理程式",
       "audience": "在真實系統導入 AI 的團隊",
-      "summary": "把你自己的 AI 代理程式帶進終端機、SSH 路由瀏覽器、資料庫與叢集——零 Token 加價，具備詢問模式核准、即時鍵盤接管與憑證保管庫。",
-      "pageTitle": "專為安全 AI 輔助伺服器與開發流程打造的 Asura",
-      "description": "選用的自備 AI 同程序代理程式，零 Token 加價，直接操作真實 SSH 終端機、私密瀏覽器、資料庫與 Kubernetes 叢集——內建明確核准提示、即時鍵盤接管、保管庫保護憑證與 localhost MCP。",
+      "summary": "搭配自動模型路由，在終端機、SSH 瀏覽器、叢集與桌面應用程式中使用你自己的 AI——或跨工作區啟動、監控並協調 Codex、Claude Code 等 CLI 代理程式。",
+      "pageTitle": "專為安全 AI 維運與 CLI 代理程式協作打造的 Asura",
+      "description": "選用的自備 AI 同程序代理程式，具備桌面應用程式控制、自動模型選擇、明確核准，以及專為 Codex、Claude Code 等 CLI 代理程式設計的原生管理與跨代理委派能力。",
       "hero": {
-        "headline": "隨時能打斷的",
-        "emphasis": "AI 代理程式。",
-        "lede": "用你自己的 AI 排查失敗部署——支援 API 金鑰、Copilot 或本機 Ollama，我們絕不加收 Token 費用。透過詢問模式逐項審查變更提案，敲一下鍵盤就能立即取回終端機。",
+        "headline": "你執行的每個代理程式，",
+        "emphasis": "盡在你的掌控。",
+        "lede": "以自動模型選擇驅動 Asura 內建代理程式，橫跨終端機、瀏覽器、叢集與桌面應用程式作業——或跨工作區啟動並協調 Codex、Claude Code 及其他 CLI 代理程式，全程零 Token 加價。",
         "alt": "在 SSH 終端機旁的內嵌瀏覽器中等待核准開啟 fleet.example.dev 的 Asura AI 代理程式"
       },
       "comparisons": [
         {
-          "before": "不斷將終端機輸出、SQL 錯誤與螢幕截圖複製貼上到獨立的 AI 聊天視窗。",
-          "after": "代理程式直接看見目前工作區的終端機、SSH 路由瀏覽器頁面、資料庫與叢集——且無須伺服器代理程式。"
+          "before": "把終端機輸出、SQL 錯誤與螢幕截圖複製貼上到獨立的 AI 聊天視窗——或還得親手點完原生桌面對話方塊的步驟。",
+          "after": "內建代理程式直接在你的終端機、SSH 瀏覽器、資料庫、叢集中運作，並在啟用後透過無障礙參照操作其他原生桌面應用程式。"
         },
         {
-          "before": "擔心自主 CLI 代理程式未經審查就執行 Shell 指令，或不小心外洩環境變數中的機密。",
-          "after": "異動操作在詢問模式下須點選核准，代理程式僅持有工作階段控制代碼，打字即可瞬間接管終端機。"
+          "before": "為了簡單與困難的提示詞反覆手動切換模型，或透過封閉式代理伺服器支付加價的 Token 費用。",
+          "after": "自備金鑰或使用 Ollama，開啟「自動」讓決策模型依每則訊息挑選最適合的候選模型與推理強度，同時保住提示詞快取。"
         },
         {
-          "before": "被迫透過第三方雲端代理伺服器購買加價的 AI Token，或再綁定另一份訂閱方案。",
-          "after": "自備 API 金鑰或既有方案、用 Ollama 100% 本機執行，或透過 localhost MCP 連接 Claude Code 與 Codex——我們絕不轉售 Token。"
+          "before": "五個 Codex 與 Claude Code 終端機散落各個分頁難以追蹤，還得手動複製貼上交接結果。",
+          "after": "在單一側邊欄監控所有 CLI 代理程式，直接跳至等待中的提示，並讓代理程式彼此委派任務、交換結果。"
         }
       ],
       "examples": {
         "approval": {
-          "label": "核准機制",
-          "title": "看清確切目標與差異預覽，再核准每一次異動",
-          "scenario": "請代理程式調查失敗的發布或擴展 Deployment。詢問模式下它會先以唯讀方式蒐集線索，執行任何動作前停在型別化核准卡片，清楚呈現叢集、資源與變更內容。",
+          "label": "核准與桌面",
+          "title": "核准每一次異動——從 Kubernetes 變更到其他桌面應用程式",
+          "scenario": "請代理程式檢查失敗的發布，或協助完成桌面上另一個原生應用程式的步驟。它會先以唯讀方式蒐集脈絡，執行任何變更前停在型別化核准卡片，清楚呈現確切目標。",
           "points": [
             "每個工作區提供四個能力層級：關閉、詢問（變更預設）、自動（例行與唯讀）與限時的完全存取。",
-            "Kubernetes 與桌面應用程式自動化預設關閉，直到你明確啟用。",
+            "桌面自動化採用無障礙元素參照（絕非盲猜座標）、封鎖 Asura 自身視窗、拒絕密碼欄位，且在詢問模式與自動模式下，點擊、按鍵、啟動與關閉都須明確核准。",
             "貼入對話的原始機密在訊息離開電腦前預設會自動遮蔽。"
           ],
           "alt": "顯示目標叢集與提議將複本數從 2 調整為 3 的 Kubernetes Deployment 核准卡片"
@@ -1033,20 +1093,31 @@
           "points": [
             "遠端機器零負擔：代理程式於本機同程序執行，經由標準 SSH 工作階段互動。",
             "在代理程式使用的終端機按下任何鍵，其輸入授權立刻撤銷。",
-            "對話中途可自由切換模型，不遺失既有對話記錄或工作區上下文。"
+            "對話中途可手動或透過「自動」切換模型，不遺失既有對話記錄或工作區上下文。"
           ],
           "alt": "醒目標示 production-api 終端機並附有取消動作按鈕、正在執行指令的 Asura AI 代理程式"
         },
         "models": {
-          "label": "模型與 MCP",
-          "title": "自備你的 AI——零 Token 加價，或透過 MCP 串接 Claude Code 與 Codex",
-          "scenario": "Asura 絕不強迫你向我們購買 Token。接入現有的模型提供者金鑰或訂閱方案、以 Ollama 執行本機開源權重模型，或開啟 Asura 選用的 localhost MCP 伺服器，讓外部寫程式代理程式在同樣的工作區核准機制下操作面板。",
+          "label": "自動與模型",
+          "title": "自備你的 AI——搭配自動模型選擇與零 Token 加價",
+          "scenario": "接入現有的提供者金鑰、GitHub Copilot 或本機 Ollama 模型。在「設定」中啟用「自動」，讓決策模型（System One、OpenRouter、OpenAI Decisions 或對話模型）為每則訊息從 2 至 8 個候選模型與推理強度中擇優。",
           "points": [
             "支援的模型提供者：{providers}。",
-            "localhost MCP 伺服器預設關閉；啟用後外部代理程式自動沿用 Asura 的權限、核准流程與稽核軌跡。",
+            "「自動」遵循機密遮蔽規則、跳過無法接收附加圖片的模型，且除非信心度夠高否則維持目前模型，讓提示詞快取常保溫熱。",
             "隨時可徹底關閉 AI——Asura 裡每個面板本身都是功能完整的原生工具。"
           ],
           "alt": "顯示 OpenAI 端點、預設模型與 API 金鑰驗證的新增 AI 服務提供者設定"
+        },
+        "cli": {
+          "label": "CLI 代理",
+          "title": "管理與協調 Codex、Claude Code 及其他 17+ 款 CLI 代理程式",
+          "scenario": "從單一側邊欄跨工作區啟動已安裝的 CLI 代理程式，一眼掌握即時 OSC 7501 進度與權限提示，並讓代理程式透過 Asura 內建終端機 MCP 伺服器與 CLI 將任務委派給同層或工作面板。",
+          "points": [
+            "內建辨識 19 款 CLI 代理程式（Codex、Claude Code、OpenCode、Gemini CLI、Cursor、Copilot CLI、Goose、Grok、Kimi、Amp、Antigravity CLI 等），並支援依連線儲存自訂設定檔。",
+            "在任何位置按下「下一個等待輸入的代理」即可直接跳至等待最久的受阻提示，或釘選、重新命名、靜音與移動代理工作階段。",
+            "本機 Codex 與 Claude Code 工作階段自動取得 stdio asura_terminal MCP 伺服器與 $ASURA_CLI，在你的權限下進行委派、傳訊、等待及呼叫 Asura 工作區工具。"
+          ],
+          "alt": "Asura CLI 代理側邊欄，正在追蹤等待權限核准的 Codex 工作階段以及執行整合測試的巢狀 Claude Code 工作代理"
         }
       },
       "faqs": [

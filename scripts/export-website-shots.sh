@@ -18,6 +18,7 @@ shots_dir="${repository_dir}/website/public/shots"
 site_routes=(
     workspace
     workspace-terminals
+    workspace-cli-list
     workspace-agent
     workspace-agent-reasoning
     workspace-agent-approval

@@ -24,9 +24,11 @@ files to `.output/public`.
 - `/security` covers local encryption, credential handling, workspace isolation,
   VPN failure, agent access, and outgoing data. The homepage keeps its
   `/#security` overview and links to the full page.
-- `/ai` explains how the optional in-process AI agent works inside terminals
-  and SSH-routed browsers, permission levels (`Off`, `Ask`, `Auto`,
-  `Full access`), instant keyboard takeover, Keychain secret handling,
+- `/ai` explains how the optional in-process AI agent works across terminals,
+  SSH-routed browsers, and governed desktop automation, automatic model
+  selection (`Auto`), native CLI agent management and cross-agent delegation
+  (`CLI Agents` sidebar and `$ASURA_CLI`), permission levels (`Off`, `Ask`,
+  `Auto`, `Full access`), instant keyboard takeover, Keychain secret handling,
   model providers, and the opt-in localhost MCP server.
 - `/start` provides macOS and Linux downloads, copy-paste Linux package
   install commands, a 2-minute SSH localhost walkthrough, and platform FAQ.
