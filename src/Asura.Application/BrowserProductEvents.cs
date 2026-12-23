@@ -1,6 +1,15 @@
 namespace Asura.Application;
 
 /// <summary>
+/// A document may be discarded only after the visible browser host agrees.
+/// This decision needs a reply, so it cannot use the product event queue.
+/// </summary>
+public interface IBrowserBeforeUnloadPrompt
+{
+    Task<bool> ConfirmBeforeUnloadAsync(bool isReload, CancellationToken cancellationToken);
+}
+
+/// <summary>
 /// Closed, engine-neutral events that require visible browser chrome. Native
 /// browser types must not cross this boundary.
 /// </summary>

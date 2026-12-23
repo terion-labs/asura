@@ -185,8 +185,8 @@ internal sealed class NativeBrowserNavigationCompletedEventArgs(
         : isSuccess;
 
     /// <summary>
-    /// The host explicitly requested Stop and CEF acknowledged it with this
-    /// terminal event. This is neither a committed document nor a load error.
+    /// The host stopped navigation or the person chose to stay on the page.
+    /// The current document remains in place without a load error.
     /// </summary>
     public bool WasStopped { get; } = wasStopped;
 

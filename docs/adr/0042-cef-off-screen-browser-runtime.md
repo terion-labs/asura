@@ -44,9 +44,11 @@ port and an opt-in-disabled JavaScript bridge. Popups cross an explicit shell
 new-tab policy. JavaScript/file dialogs, permission requests, certificate
 exceptions, downloads, find results, and renderer failure cross a closed
 Asura-owned product-event family; vendor event types remain private.
-JavaScript dialogs, permissions, and certificate exceptions still default
-closed; a page's file dialog opens the system picker, and only what the person
-picks reaches the page.
+Alerts, confirms, prompts, permissions, and certificate exceptions default
+closed. A beforeunload request instead awaits an Asura confirmation from the
+visible host, using trusted localized copy. Dismissal or loss of the host keeps
+the current document. A page's file dialog opens the system picker, and only
+what the person picks reaches the page.
 Downloads use an explicit Save As destination and publish typed progress, while
 find-in-page delegates through a narrow engine-neutral controller.
 Durable named profiles use private runtime directories whose complete state is

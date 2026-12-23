@@ -218,6 +218,26 @@
   <data name="DevToolsUnavailable" xml:space="preserve">
     <value>Developer tools are unavailable until the browser is ready.</value>
   </data>
+  <data name="BeforeUnloadLeave" xml:space="preserve">
+    <value>Leave</value>
+    <comment>Button that continues navigation away from the current page.</comment>
+  </data>
+  <data name="BeforeUnloadLeaveHeading" xml:space="preserve">
+    <value>Leave this page?</value>
+    <comment>Question before navigating away from a browser page with unsaved work.</comment>
+  </data>
+  <data name="BeforeUnloadReloadHeading" xml:space="preserve">
+    <value>Reload this page?</value>
+    <comment>Question before reloading a browser page with unsaved work.</comment>
+  </data>
+  <data name="BeforeUnloadStay" xml:space="preserve">
+    <value>Stay</value>
+    <comment>Button that cancels navigation and keeps the current page open.</comment>
+  </data>
+  <data name="BeforeUnloadWarning" xml:space="preserve">
+    <value>Unsaved changes may be lost.</value>
+    <comment>Warning below the question about leaving or reloading a browser page.</comment>
+  </data>
   <data name="DialogBlockedBody" xml:space="preserve">
     <value>This page tried to interrupt the browser with a dialog.</value>
   </data>

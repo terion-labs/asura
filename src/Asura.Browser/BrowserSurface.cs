@@ -35,6 +35,7 @@ public sealed partial class BrowserSurface :
         throwOnInvalidBytes: true);
 
     private IEmbeddedBrowserView _nativeView;
+    private BrowserAddress? _addressBeforeNavigation;
     private readonly BrowserDestinationPolicy _destinationPolicy;
     private readonly IBrowserUiDispatcher _dispatcher;
     private readonly Func<IEmbeddedBrowserView>? _nativeViewReplacementFactory;
@@ -3185,12 +3186,10 @@ public sealed partial class BrowserSurface :
         RecordTerminalNavigation(args.NavigationGeneration);
         if (args.WasStopped)
         {
-            // StopAsync has already restored Ready in the usual asynchronous
-            // path. Keep this callback correct if CEF reports the terminal
-            // abort synchronously: stopping neither commits a document nor
-            // turns the current document into a navigation failure.
+            // Loading may have shown a typed destination before the person
+            // chose Stay. Keep the address of the document still on screen.
             Publish(new BrowserSessionState(
-                State.Address,
+                _addressBeforeNavigation ?? State.Address,
                 State.Title,
                 BrowserLoadState.Ready,
                 _nativeView.CanGoBack,
@@ -4139,6 +4138,15 @@ public sealed partial class BrowserSurface :
             || State.DocumentRevision != state.DocumentRevision)
         {
             InvalidateElementReferences();
+        }
+
+        if (state.LoadState != BrowserLoadState.Loading)
+        {
+            _addressBeforeNavigation = null;
+        }
+        else if (State.LoadState != BrowserLoadState.Loading)
+        {
+            _addressBeforeNavigation = State.Address;
         }
 
         State = state;

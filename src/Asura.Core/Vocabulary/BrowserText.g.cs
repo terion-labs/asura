@@ -64,6 +64,21 @@ public static partial class BrowserText
     /// <summary>Browser automation is paused after an uncertain or disallowed action. The page has been preserved; open a new tab to continue automation.</summary>
     public static string AutomationPausedNewTab => Catalog.Get(nameof(AutomationPausedNewTab));
 
+    /// <summary>Leave</summary>
+    public static string BeforeUnloadLeave => Catalog.Get(nameof(BeforeUnloadLeave));
+
+    /// <summary>Leave this page?</summary>
+    public static string BeforeUnloadLeaveHeading => Catalog.Get(nameof(BeforeUnloadLeaveHeading));
+
+    /// <summary>Reload this page?</summary>
+    public static string BeforeUnloadReloadHeading => Catalog.Get(nameof(BeforeUnloadReloadHeading));
+
+    /// <summary>Stay</summary>
+    public static string BeforeUnloadStay => Catalog.Get(nameof(BeforeUnloadStay));
+
+    /// <summary>Unsaved changes may be lost.</summary>
+    public static string BeforeUnloadWarning => Catalog.Get(nameof(BeforeUnloadWarning));
+
     /// <summary>Basic</summary>
     public static string BrowserAuthenticationSchemeBasic => Catalog.Get(nameof(BrowserAuthenticationSchemeBasic));
 
