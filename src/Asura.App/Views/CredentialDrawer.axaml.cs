@@ -14,17 +14,32 @@ using FluentIcons.Common;
 
 namespace Asura.App.Views;
 
-internal sealed record CredentialRow(WorkspaceCredential Entry, string Caption, string Scope, bool ShowScope, bool ShowChevron)
+internal sealed record CredentialRow(WorkspaceCredential Entry, string Caption, string Scope, bool ShowScope, bool ShowChevron, bool InUse)
 {
     public string Label => Entry.Registration.Label;
     public bool Starred => Entry.Registration.Favorite;
-    public Symbol Icon => Entry.Registration.Destination.Profile is null ? Symbol.Globe : Symbol.Database;
+    public bool Linked => !ShowChevron && InUse;
+    public bool Orange => !ShowChevron && Entry.Registration.Destination.Profile is null;
+    public bool Green => ShowChevron && Entry.Registration.Provider == CredentialFieldProvider.KeePassXc;
+    public bool Blue => !Green && !Orange;
+    public Symbol Icon => ShowChevron ? CredentialStoreRow.ProviderIcon(Entry.Registration.Provider)
+        : Entry.Registration.Destination.Profile is null ? Symbol.Globe : Symbol.Database;
     public override string ToString() => Label + " · " + Caption;
 }
 
-internal sealed record CredentialStoreRow(CredentialStore? Store, string Name, string Scope, int Count)
+internal sealed record CredentialFolder(string Name, int Count, bool Selected);
+
+internal sealed record CredentialStoreRow(CredentialStore? Store, string Name, string Scope, int Count, bool Locked = false)
 {
-    public Symbol Icon => Store?.Provider switch
+    public Symbol Icon => ProviderIcon(Store?.Provider);
+    public bool File => Store?.Provider == CredentialFieldProvider.KeePassXc;
+    public bool Local => Store?.Provider is null;
+    public bool Cloud => !Local && !File;
+    public string Description => Locked ? Scope + " · " + WorkspacesText.CredentialLocked
+        : File ? FilesText.PrivilegeReadOnly + " · " + Scope : Scope;
+    public CredentialFolder[] Folders { get; init; } = [];
+    public bool Expanded => Folders.Length > 0;
+    public static Symbol ProviderIcon(CredentialFieldProvider? provider) => provider switch
     {
         CredentialFieldProvider.KeePassXc => Symbol.Database,
         null => Symbol.Key,
@@ -46,6 +61,11 @@ public sealed partial class CredentialDrawer : UserControl
     private BrowserCredentialActions? _actions;
     private CredentialStoreRow? _filter;
     private string _workspace = string.Empty;
+    private readonly DispatcherTimer _countdown = new() { Interval = TimeSpan.FromSeconds(1) };
+    private IReadOnlyList<CredentialConnectionLink> _links = [];
+    private string? _folder;
+    private bool _returnToViewer;
+    private bool _inUse;
     private bool _favorites;
     private bool _manage;
     private bool _wide;
@@ -58,6 +78,9 @@ public sealed partial class CredentialDrawer : UserControl
     public CredentialDrawer()
     {
         InitializeComponent();
+        SearchShortcut.Text = ShortcutText.Format(new KeyStroke(nameof(Key.F), OperatingSystem.IsMacOS()
+            ? Asura.Core.KeyModifiers.Meta : Asura.Core.KeyModifiers.Control), HostPlatform.Current);
+        _countdown.Tick += (_, _) => UpdateCountdown();
         AddHandler(KeyDownEvent, OnDrawerKey, RoutingStrategies.Tunnel, handledEventsToo: true);
         AddHandler(PointerPressedEvent, (_, _) => RestartTimer(), RoutingStrategies.Tunnel);
         DetachedFromVisualTree += (_, _) => Dismiss(restoreFocus: false);
@@ -150,7 +173,11 @@ public sealed partial class CredentialDrawer : UserControl
         _request?.Dispose();
         _request = null;
         _stores = null;
-        _busy = _manage = _favorites = false;
+        _busy = _manage = _favorites = _inUse = _returnToViewer = false;
+        SetVeil(false);
+        _folder = null;
+        _links = [];
+        LockedSources.ItemsSource = null;
         IsVisible = false;
         _entries = [];
         _sources = [];
@@ -161,6 +188,7 @@ public sealed partial class CredentialDrawer : UserControl
         ClearDetail();
         Entries.ItemsSource = StoreList.ItemsSource = Filter.ItemsSource = null;
         Search.Clear();
+        ListTitle.Text = SourceNote.Text = string.Empty;
         _rendering = false;
         Target.Text = Hint.Text = PanelTitle.Text = string.Empty;
         ScopeWorkspace.Content = StoreScopeWorkspace.Content = CommonText.Workspace;
@@ -175,7 +203,16 @@ public sealed partial class CredentialDrawer : UserControl
 
     private void ClearDetail()
     {
+        _countdown.Stop();
+        TimeLeft.IsVisible = false;
+        Favorite.IsVisible = LockSource.IsVisible = false;
         _selected = null;
+        ConnectionReview.IsVisible = false;
+        Profiles.ItemsSource = null;
+        _pendingLink = null;
+        LinkChoices.Children.Clear();
+        LinkTitle.Text = Endpoint.Text = ConnectionHint.Text = string.Empty;
+        Breadcrumb.Text = SummaryLabel.Text = ReviewPanel.Text = SiteTitle.Text = string.Empty;
         _editing = _passkey = _confirmRemoval = false;
         Editor.IsVisible = StoreEditor.IsVisible = StoreInfo.IsVisible = Review.IsVisible = false;
         OtherActions.IsVisible = false;
@@ -189,7 +226,7 @@ public sealed partial class CredentialDrawer : UserControl
         RemoveCode.IsChecked = false;
         CodeOptions.IsExpanded = false;
         ReviewLabel.Text = ReviewDetails.Text = ReviewSource.Text = ReviewNotes.Text = ReviewSite.Text = string.Empty;
-        OnlyStore.Text = StoreTitle.Text = StoreDescription.Text = SavedScope.Text = SavedStore.Text = Account.Text = Site.Text = string.Empty;
+        OnlyStore.Text = StoreTitle.Text = StoreDescription.Text = SavedStore.Text = Account.Text = Site.Text = string.Empty;
         DetailScroll.ScrollToHome();
         Message(string.Empty);
     }
@@ -202,34 +239,50 @@ public sealed partial class CredentialDrawer : UserControl
 
     private void OnHostSizeChanged(object? sender, SizeChangedEventArgs args) => ArrangePanes();
 
+    private void SetVeil(bool active)
+    {
+        if (this.FindAncestorOfType<WorkspaceView>()?.FindControl<Border>("CredentialVeil") is { } veil)
+        {
+            veil.IsVisible = active;
+        }
+    }
+
     private void ArrangePanes()
     {
         var width = (Parent as Grid)?.Bounds.Width ?? 0;
         var docked = !_manage && width >= 1040;
         _wide = _manage && width >= 960;
+        SetVeil(_manage);
+        PickerHeader.IsVisible = !_wide;
+        Body.Classes.Set("wide", _wide);
+        ViewerBar.IsVisible = SourceFooter.IsVisible = ListCaption.IsVisible = _wide;
+        SearchShortcut.IsVisible = _wide;
         Grid.SetColumn(this, docked ? 1 : 0);
         Grid.SetColumnSpan(this, docked ? 1 : 2);
         HorizontalAlignment = _manage ? HorizontalAlignment.Center : HorizontalAlignment.Right;
         VerticalAlignment = _manage ? VerticalAlignment.Center : VerticalAlignment.Stretch;
-        Width = Math.Min(_manage ? 1100 : 378, Math.Max(0, width - Margin.Left - Margin.Right));
-        Height = _manage && Parent is Grid host ? Math.Max(0, Math.Min(690, host.Bounds.Height - 72)) : double.NaN;
-        var details = Review.IsVisible || Editor.IsVisible || StoreEditor.IsVisible;
+        Width = Math.Min(_manage ? 1240 : 373, Math.Max(0, width - (_wide ? 64 : Margin.Left + Margin.Right)));
+        Height = _manage && Parent is Grid host ? Math.Max(0, Math.Min(Math.Min(830, host.Bounds.Height * 0.86), host.Bounds.Height - 32)) : double.NaN;
+        var details = Review.IsVisible || Editor.IsVisible || StoreEditor.IsVisible || ConnectionReview.IsVisible;
         var locked = _stores?.IsLocked == true;
-        var editing = Editor.IsVisible || StoreEditor.IsVisible;
+        var editing = Editor.IsVisible || StoreEditor.IsVisible || ConnectionReview.IsVisible;
         Sidebar.IsVisible = _wide;
         Sidebar.IsEnabled = !editing;
         Library.IsVisible = _wide || !details;
+        Library.VerticalAlignment = _wide ? VerticalAlignment.Stretch : VerticalAlignment.Top;
+        PickerAdd.IsVisible = false;
         Library.IsEnabled = !editing;
         DetailsPane.IsVisible = _wide || details;
-        Body.ColumnDefinitions[1].Width = _wide ? new GridLength(310) : details ? new GridLength(0) : GridLength.Star;
-        Body.ColumnDefinitions[2].Width = DetailsPane.IsVisible ? GridLength.Star : new GridLength(0);
+        Body.ColumnDefinitions[1].Width = _wide ? new GridLength(0.84, GridUnitType.Star) : details ? new GridLength(0) : GridLength.Star;
+        Body.ColumnDefinitions[2].Width = DetailsPane.IsVisible ? new GridLength(1.25, GridUnitType.Star) : new GridLength(0);
         Heading.Text = _manage ? WorkspacesText.CredentialLibrary : WorkspacesText.EditorCredentialsHeading;
         Back.IsVisible = _manage || details;
-        LockAll.IsVisible = !locked && _sources.Length > 0;
+        FooterLock.IsVisible = LockAll.IsVisible = !locked && _sources.Length > 0;
+        CompactUnlock.IsVisible = _manage && !_wide && _filter?.Locked == true;
         Footer.IsVisible = !_manage && !locked;
         Filter.IsVisible = _manage && !_wide;
         AddStore.IsVisible = !_wide && !locked && (_manage || _sources.Length == 0);
-        CompactRemoveStore.IsVisible = _manage && !_wide && _filter is { Count: 0, Store.IsImplicit: false };
+        CompactRemoveStore.IsVisible = _manage && !_wide && _filter is { Count: 0, Store.IsImplicit: false, Locked: false };
         CompactRemoveStore.Content = WorkspacesText.CredentialRemoveStore;
         StoreInfo.IsVisible = !details && _wide;
     }
@@ -238,6 +291,20 @@ public sealed partial class CredentialDrawer : UserControl
 
     private void OnBack(object? sender, RoutedEventArgs args)
     {
+        if (_returnToViewer && Review.IsVisible)
+        {
+            _returnToViewer = false;
+            _manage = true;
+            SelectEntry(_selected?.Id);
+            return;
+        }
+
+        if (ConnectionReview.IsVisible)
+        {
+            SelectEntry(_selected?.Id);
+            return;
+        }
+
         if ((_editing || _confirmRemoval) && _selected is { } selected)
         {
             StartReview(selected);
@@ -248,7 +315,8 @@ public sealed partial class CredentialDrawer : UserControl
         {
             _manage = false;
             _filter = null;
-            _favorites = false;
+            _folder = null;
+            _favorites = _inUse = false;
             Search.Clear();
         }
 
@@ -265,6 +333,15 @@ public sealed partial class CredentialDrawer : UserControl
         }
         else if (!_busy && Library.IsEffectivelyVisible && Library.IsEffectivelyEnabled)
         {
+            if (args.Key == Key.F && args.KeyModifiers == (OperatingSystem.IsMacOS()
+                ? Avalonia.Input.KeyModifiers.Meta : Avalonia.Input.KeyModifiers.Control) && SearchBar.IsVisible)
+            {
+                args.Handled = true;
+                Search.Focus();
+                Search.SelectAll();
+                return;
+            }
+
             if (Search.IsFocused && args.Key is Key.Down or Key.Enter && Entries.ItemCount > 0)
             {
                 args.Handled = true;
@@ -366,11 +443,22 @@ public sealed partial class CredentialDrawer : UserControl
                 }
                 else if (Review.IsVisible)
                 {
-                    FocusReview();
+                    if (_wide)
+                    {
+                        Search.Focus();
+                    }
+                    else
+                    {
+                        FocusReview();
+                    }
                 }
                 else if (SearchBar.IsVisible)
                 {
                     Search.Focus();
+                }
+                else if (Entries.IsVisible)
+                {
+                    Entries.Focus();
                 }
                 else if (UnlockStores.IsVisible)
                 {

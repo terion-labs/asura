@@ -2,14 +2,22 @@
 
 Select the **key** between the network indicator and the agent button in the upper-right workspace toolbar. You can also open the drawer with the key in a browser panel or an eligible PostgreSQL password prompt.
 
-The drawer shows logins for the active site or database, with workspace matches before global ones and favorites first in each group. Select a login to review it. Selecting it alone sends nothing. If the drawer is unavailable, unlock Asura and wait for any active agent task to finish.
+The compact drawer shows logins for the active site or database, with workspace matches before global ones and favorites first in each group. Select a login to review the account and destination. Only the final **Fill** or **Test** action sends a value. If the drawer is unavailable, unlock Asura and wait for any active agent task to finish.
+
+## Find a login in the library
+
+Choose **Stores & Entries**. In a wide window, the left column shows filters and a **Sources** tree, the middle column lists matching entries, and the right column shows the selected login and where it’s used. In a narrow window, use the filter and **Back** to move between views.
+
+- Choose a source to browse one store, or **All Entries** to search across unlocked stores. Press **⌘F** on macOS or **Ctrl+F** on Windows and Linux to search by label, username, host, store or manager.
+- Star an entry to keep it in **Favorites**. **In Use** includes logins tied to website origins and PostgreSQL logins linked to connections in this workspace. Select a login and check **Used by** to see its destination.
+- When the active panel matches the login, choose **Review…** to return to the compact drawer for approval. You can browse, edit and link logins without filling a form or testing a connection.
 
 ## Sign in on the web
 
 1. Open the HTTPS sign-in page in a local Asura browser panel using a direct network connection. Make the form visible. If there are several sign-in forms, select a field in the one you want before opening the drawer.
 2. Select the key, choose a login and check the site. Matching requires the same HTTPS host and port. For example, a login saved for `https://accounts.example.com/login` works on other paths at that origin, but a subdomain or a different port needs its own login.
 3. Choose **Fill**. Asura can fill the saved username and password together when the account field is empty. If that field contains a different username, clear it or choose the correct login. On a username-first page, choose **Fill Username**, continue on the site, then reopen the drawer for the password.
-4. If the site requests a code, open the drawer again and choose **Fill Code**. When several actions are available, use **Field** to choose one. A code requires its own approval. Asura can fill a single code input or a group of four to eight one-digit inputs when the code length matches.
+4. If the site requests a code, open the drawer again and choose **Fill Code**. When several actions are available, use **Field** to choose one. A code requires its own approval. For codes generated locally, the review shows how many seconds remain before the code changes. Asura can fill a single code input or a group of four to eight one-digit inputs when the code length matches.
 
 Asura does not press Submit. The site can read filled values and act on them immediately. Once Asura sends a fill, that browser surface is unavailable for agent inspection and control until you close it.
 
@@ -19,7 +27,7 @@ Asura does not press Submit. The site can read filled values and act on them imm
 
 ## Add a store and a login
 
-A store groups logins from one source. Open **Stores & Entries** to browse the whole workspace library. Wide windows show stores, entries and details together. In a narrower window, use the store filter and Back to move between views.
+A store groups logins from one source. Open **Stores & Entries** to add a store or login.
 
 1. Choose **Add Store**, select a password manager and give the store a distinctive name. Under **Available in**, the current saved workspace is the default. **Global** makes the store available to every workspace in this local Asura profile. Without a saved workspace, only Global is available.
 2. Enter the source details below and choose **Save**. Select the store, then choose **New Login**, **Link Login** or the **+** beside Search. For a first local login, you can go straight to **New Login** and choose the scope there.
@@ -38,17 +46,26 @@ Bitwarden supports `https://vault.bitwarden.com/#/vault?itemId=<uuid>` and the c
 
 ## Manage logins and codes
 
-- **Search** by label, username, host, store or manager. Choose the star on a login to add it to **Favorites**. Use **All Entries** to clear the store or favorites filter.
 - **Edit** a label, website username or notes. Leave the password blank to keep it. Create a new login to change the destination, store, scope or external item.
 - **One-time code** on a local web login accepts a Base32 setup key. Enter the key itself, without a QR image or `otpauth://` URL. Asura generates six digits every 30 seconds using the [RFC 6238](https://www.rfc-editor.org/rfc/rfc6238.html) HMAC-SHA-1 profile. Leave the key blank when editing to keep it, enter a replacement or choose **Remove one-time code**. Passwords and setup keys are protected separately from the searchable login details.
 - **Delete** a login and confirm to remove its local password and setup key or its external link. External items remain in their manager. Select an empty named store in **Stores & Entries** and choose **Remove Store**.
-- **Version 1 logins** keep their original scope, destination and saved password. Asura groups these entries automatically by manager and source. These groups disappear when their last login is removed.
+- **Version 1 logins** keep their original scope, destination and saved password. Asura groups these entries automatically by manager and source. These groups disappear when their last login is removed. For an older web login without a username, choose **Add Username** and save it to fill both fields together.
 
-## Other panels and privacy
+## Link a login to a PostgreSQL connection
 
 **PostgreSQL** supports a one-time **Test** for a saved, unmodified, disconnected profile without a stored password or tunnel. Use a single host, username and database, with optional port and `SSL Mode=VerifyFull`. Asura verifies TLS and requires SCRAM-SHA-256. The test leaves the panel disconnected and does not pool the connection or save the supplied password. Extra connection parameters, PostgreSQL environment settings, proxies or workspace isolation can prevent testing.
 
+1. In the saved workspace where you want to use the login, open **Stores & Entries** and choose **Connections…**.
+2. Choose the saved PostgreSQL profile. Check the host, port, database and username. Choose a login saved for that exact profile and confirm the link. You can also start from the login with **Link to Connection…**.
+3. Open that profile in the database panel and review the linked login before choosing **Test**.
+
+The link remembers a preference only in the current workspace, even when both the login and the profile are global. Each test still requires approval. If a saved profile changes, Asura blocks the stale link. Choose **Unlink…** and confirm before linking again. Unlinking keeps the login and the database profile.
+
+## Other panels and privacy
+
 **Terminal and Files** continue to use their connection settings and existing SSH agent support. The drawer never pastes a password into a terminal.
+
+Select a source and choose **Lock Store** to hide its entries and linked items. This cancels pending approvals across windows. Other unlocked stores remain available. Select the locked source and choose **Unlock** to see its entries again.
 
 **Lock All** closes the credential drawers for this profile and cancels pending use. Select **Unlock** to reopen them, with biometric verification where available. External password managers keep their own lock state. Escape closes the drawer and clears the form. It also closes after three minutes of inactivity. Switching workspace, tab or panel, locking Asura or losing access to the target invalidates a pending request. Already sent values cannot be recalled.
 

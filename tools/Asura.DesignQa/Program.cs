@@ -505,6 +505,9 @@ internal sealed class QaApplication : Avalonia.Application
         new("workspace-credential-editor", vm => vm.ShowWorkspace(), PrepareCapture: OpenCredentialEditor),
         new("workspace-credential-library", vm => vm.ShowWorkspace(), PrepareCapture: OpenCredentialLibrary),
         new("workspace-credential-store", vm => vm.ShowWorkspace(), PrepareCapture: OpenCredentialStore),
+        new("workspace-credential-single", vm => vm.ShowWorkspace(), PrepareCapture: OpenSingleCredential),
+        new("workspace-credential-picker", vm => vm.ShowWorkspace(), PrepareCapture: OpenCredentialPicker),
+        new("workspace-credential-review", vm => vm.ShowWorkspace(), PrepareCapture: OpenCredentialReview),
         new("workspace-credentials-minimum", vm => vm.ShowWorkspace(), Width: 640, Height: 480,
             PrepareCapture: OpenCredentials),
         // The window's own minimum, 640 × 480: the size Split View and tiling
@@ -1326,27 +1329,84 @@ internal sealed class QaApplication : Avalonia.Application
         }
     }
 
-    private static void OpenCredentialLibrary(MainWindow window)
+    private static CredentialDrawer OpenCredentialManager(MainWindow window)
     {
         OpenCredentials(window);
         var drawer = window.GetVisualDescendants().OfType<CredentialDrawer>().Single();
         drawer.FindControl<Button>("Manage")!.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+        Dispatcher.UIThread.RunJobs();
         window.UpdateLayout();
+        return drawer;
+    }
+
+    private static void OpenSingleCredential(MainWindow window)
+    {
+        var drawer = OpenCredentialManager(window);
+        var store = drawer.FindControl<ListBox>("StoreList")!.Items.OfType<CredentialStoreRow>().Single();
+        var row = drawer.FindControl<ListBox>("Entries")!.Items.OfType<CredentialRow>().Single();
+        if (store.Store is not { IsImplicit: true, Owner: null, Provider: null }
+            || row.Entry is not { Owner: null, Registration: { Label: "test", Username: "", Destination.Authority: QaCredentialLibrary.SingleOrigin } }
+            || !drawer.FindControl<Button>("PreviewUse")!.IsEffectivelyVisible
+            || !drawer.FindControl<Button>("AddUsername")!.IsEffectivelyVisible
+            || !string.Equals(drawer.FindControl<TextBlock>("ReviewLabel")!.Text, "test", StringComparison.Ordinal))
+        {
+            throw new InvalidOperationException("The global login without a username was not selected for the browser.");
+        }
+    }
+
+    private static void OpenCredentialPicker(MainWindow window)
+    {
+        OpenCredentials(window);
+        Dispatcher.UIThread.RunJobs();
+        window.UpdateLayout();
+        var drawer = window.GetVisualDescendants().OfType<CredentialDrawer>().Single();
+        var entries = drawer.FindControl<ListBox>("Entries")!;
+        if (!entries.IsEffectivelyVisible || entries.ItemCount != 3
+            || entries.Items.OfType<CredentialRow>().Count(row => row.Entry.Owner.HasValue) != 2
+            || !string.Equals(drawer.FindControl<TextBlock>("Target")!.Text, QaCredentialLibrary.DispatchOrigin, StringComparison.Ordinal))
+        {
+            throw new InvalidOperationException("The browser picker did not filter both scopes to the active site.");
+        }
+    }
+
+    private static void OpenCredentialReview(MainWindow window)
+    {
+        OpenCredentialPicker(window);
+        var drawer = window.GetVisualDescendants().OfType<CredentialDrawer>().Single();
+        var row = drawer.FindControl<ListBox>("Entries")!.GetVisualDescendants().OfType<ListBoxItem>()
+            .Single(item => item.DataContext is CredentialRow { Entry.Owner: null });
+        var point = CenterInWindow(row, window);
+        window.MouseMove(point);
+        window.MouseDown(point, MouseButton.Left);
+        window.MouseUp(point, MouseButton.Left);
+        Dispatcher.UIThread.RunJobs();
+        window.UpdateLayout();
+        var use = drawer.FindControl<Button>("Use")!;
+        if (!use.IsEffectivelyVisible || !string.Equals(use.Content as string, WorkspacesText.CredentialFillCode, StringComparison.Ordinal)
+            || !string.Equals(drawer.FindControl<TextBlock>("SummaryLabel")!.Text, "Dispatch", StringComparison.Ordinal))
+        {
+            throw new InvalidOperationException("The code-only browser form did not offer a code review.");
+        }
+    }
+
+    private static void OpenCredentialLibrary(MainWindow window)
+    {
+        var drawer = OpenCredentialManager(window);
         var stores = drawer.FindControl<ListBox>("StoreList")!;
         var entries = drawer.FindControl<ListBox>("Entries")!;
-        if (!stores.IsEffectivelyVisible || stores.ItemCount != 3 || entries.ItemCount != 6)
+        if (!stores.IsEffectivelyVisible || stores.ItemCount != 4 || entries.ItemCount != 9)
         {
             throw new InvalidOperationException("The credential library did not load both scopes.");
         }
 
         entries.SelectedIndex = -1;
-        stores.SelectedIndex = 0;
+        stores.SelectedItem = stores.Items.OfType<CredentialStoreRow>().Single(row => row.Store?.Provider == CredentialFieldProvider.KeePassXc);
         // Let the store selection finish clearing the search before selecting a result.
         Dispatcher.UIThread.RunJobs();
         entries.SelectedIndex = 0;
         window.UpdateLayout();
         if (entries.ItemCount != 4 || !drawer.FindControl<StackPanel>("Review")!.IsEffectivelyVisible
-            || !string.Equals(drawer.FindControl<TextBlock>("ReviewLabel")!.Text, "Build console", StringComparison.Ordinal))
+            || !string.Equals(drawer.FindControl<TextBlock>("ReviewLabel")!.Text, "Orders reader", StringComparison.Ordinal))
         {
             throw new InvalidOperationException("The filtered credential library did not show the selected login.");
         }
@@ -3245,13 +3305,36 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
                 new PanelInstanceId($"{background.Id.Value}-placeholder")));
         }
 
-        workspace.Tabs[0].IsActive = true;
-        // The active tab is what the canvas presents, and its setter is internal.
-        typeof(RuntimeWorkspaceViewModel)
-            .GetProperty(nameof(RuntimeWorkspaceViewModel.ActiveTab))!
-            .GetSetMethod(nonPublic: true)!
-            .Invoke(workspace, [workspace.Tabs[0]]);
+        ActivateTab(workspace, workspace.Tabs[0]);
+        InstallWorkspace(viewModel, workspace, QaRuntimeWorkspaceDefinition.Key);
+        return viewModel;
+    }
 
+    private static async Task PrepareCredentialBrowserAsync(MainWindowViewModel viewModel, bool single, bool verification)
+    {
+        var previous = viewModel.RuntimeWorkspace
+            ?? throw new InvalidOperationException("The browser capture needs an active workspace.");
+        var workspace = new RuntimeWorkspaceViewModel(WorkspaceInstanceId.New(), single ? "Main" : "Finance", "Bronze", []);
+        var tab = new RuntimeTabViewModel(new TabInstanceId("qa-credential-tab"), "Browser", "Local");
+        var panel = await QaCredentialBrowser.CreatePanelAsync(viewModel, workspace, tab, single, verification);
+        tab.AddPanel(panel);
+        _ = tab.ActivatePanel(panel.Id);
+        tab.NotifyPanelLayoutChanged();
+        workspace.Tabs.Add(tab);
+        ActivateTab(workspace, tab);
+        typeof(MainWindowViewModel)
+            .GetMethod("RegisterWorkspaceConnectionRuntime", BindingFlags.Instance | BindingFlags.NonPublic)!
+            .Invoke(viewModel, [workspace]);
+        InstallWorkspace(viewModel, workspace, new DefinitionKey(WorkspaceDefinition.Kind, single ? "main" : "finance"));
+        s_undoAfterRoute.Add(() =>
+        {
+            SetCurrentWorkspace(viewModel, previous);
+            viewModel.RemoveRuntimeWorkspace(workspace.Id);
+        });
+    }
+
+    private static void InstallWorkspace(MainWindowViewModel viewModel, RuntimeWorkspaceViewModel workspace, DefinitionKey source)
+    {
         // The canvas presents one control per open workspace, so a workspace
         // that is in front without being in the open set has nowhere to draw.
         // The product puts it there when it activates one; this harness assigns
@@ -3269,21 +3352,20 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
         var runtimeSources = (System.Collections.IDictionary)typeof(MainWindowViewModel)
             .GetField("_runtimeSources", BindingFlags.Instance | BindingFlags.NonPublic)!
             .GetValue(viewModel)!;
-        runtimeSources[workspace.Id] = new RuntimeHistorySource(
-            QaRuntimeWorkspaceDefinition.Key,
-            QaRuntimeWorkspaceDefinition.Name);
+        runtimeSources[workspace.Id] = new RuntimeHistorySource(source, workspace.Name);
         workspace.GetType()
             .GetProperty("IsCanvasShown")!
             .GetSetMethod(nonPublic: true)!
             .Invoke(workspace, [true]);
 
+        SetCurrentWorkspace(viewModel, workspace);
+    }
+
+    private static void SetCurrentWorkspace(MainWindowViewModel viewModel, RuntimeWorkspaceViewModel workspace) =>
         typeof(MainWindowViewModel)
             .GetProperty(nameof(MainWindowViewModel.RuntimeWorkspace))!
             .GetSetMethod(nonPublic: true)!
             .Invoke(viewModel, [workspace]);
-
-        return viewModel;
-    }
 
     private static void AddSampleRedisPanel(
         MainWindowViewModel viewModel,
@@ -5269,11 +5351,20 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
         }
 
         route.Apply(viewModel);
-        if (route.Name is "workspace-credential-library" or "workspace-credential-store")
+        var single = route.Name is "workspace-credential-single";
+        var browser = single || route.Name is "workspace-credential-picker" or "workspace-credential-review";
+        if (browser)
+        {
+            await PrepareCredentialBrowserAsync(viewModel, single, route.Name is "workspace-credential-review");
+        }
+
+        if (browser || route.Name is "workspace-credential-library" or "workspace-credential-store")
         {
             s_undoAfterRoute.Add(CredentialLibrary.Reset);
-            await QaCredentialLibrary.PopulateAsync(viewModel.Credentials!, QaRuntimeWorkspaceDefinition.Id);
+            await QaCredentialLibrary.PopulateAsync(viewModel.Credentials!,
+                viewModel.CredentialWorkspace ?? throw new InvalidOperationException("A saved workspace is required."), single);
         }
+
         MaterializeCurrentPresentation(window, viewModel);
         if (Program.IsWebsiteExport
             && route.Name.StartsWith("workspace-agent", StringComparison.Ordinal)

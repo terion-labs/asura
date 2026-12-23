@@ -249,6 +249,9 @@
   <data name="CredentialAllEntries" xml:space="preserve">
     <value>Όλες οι καταχωρίσεις</value>
   </data>
+  <data name="CredentialAllWorkspaces" xml:space="preserve">
+    <value>Όλοι οι χώροι εργασίας</value>
+  </data>
   <data name="CredentialBitwarden" xml:space="preserve">
     <value>Bitwarden</value>
   </data>
@@ -267,6 +270,12 @@
   <data name="CredentialCode" xml:space="preserve">
     <value>Κωδικός μίας χρήσης</value>
   </data>
+  <data name="CredentialCodeTime" xml:space="preserve">
+    <value>Ο κωδικός λήγει σε {seconds} δευτ.</value>
+  </data>
+  <data name="CredentialConnections" xml:space="preserve">
+    <value>Συνδέσεις…</value>
+  </data>
   <data name="CredentialDatabase" xml:space="preserve">
     <value>PostgreSQL</value>
   </data>
@@ -275,6 +284,9 @@
   </data>
   <data name="CredentialDeletePrompt" xml:space="preserve">
     <value>Να διαγραφούν αυτά τα στοιχεία σύνδεσης από το Asura;</value>
+  </data>
+  <data name="CredentialEntryCount" xml:space="preserve">
+    <value>Καταχωρίσεις · {count, number}</value>
   </data>
   <data name="CredentialFailed" xml:space="preserve">
     <value>Δεν ήταν δυνατή η χρήση αυτών των στοιχείων σύνδεσης. Ελέγξτε την καταχώριση και ξεκλειδώστε τη θυρίδα της.</value>
@@ -288,8 +300,14 @@
   <data name="CredentialFillUsername" xml:space="preserve">
     <value>Συμπλήρωση ονόματος χρήστη</value>
   </data>
+  <data name="CredentialFormHint" xml:space="preserve">
+    <value>Συμπλήρωση χωρίς υποβολή. Η σελίδα μπορεί να διαβάσει αυτές τις τιμές.</value>
+  </data>
   <data name="CredentialHint" xml:space="preserve">
     <value>Ανοίξτε μια σελίδα σύνδεσης HTTPS ή επιλέξτε μια αποθηκευμένη σύνδεση PostgreSQL.</value>
+  </data>
+  <data name="CredentialInUse" xml:space="preserve">
+    <value>Σε χρήση</value>
   </data>
   <data name="CredentialIncorrectEntry" xml:space="preserve">
     <value>Ελέγξτε τα στοιχεία σύνδεσης και το κλειδί ρύθμισης.</value>
@@ -306,11 +324,44 @@
   <data name="CredentialLibrary" xml:space="preserve">
     <value>Θυρίδες και καταχωρίσεις</value>
   </data>
+  <data name="CredentialLink" xml:space="preserve">
+    <value>Συσχέτιση με σύνδεση…</value>
+  </data>
+  <data name="CredentialLinkHint" xml:space="preserve">
+    <value>Μόνο αυτός ο χώρος εργασίας μπορεί να χρησιμοποιήσει αυτήν τη συσχέτιση.</value>
+  </data>
   <data name="CredentialLinkLogin" xml:space="preserve">
     <value>Συσχέτιση στοιχείων σύνδεσης</value>
   </data>
+  <data name="CredentialLinkReview" xml:space="preserve">
+    <value>Να συσχετιστούν αυτά τα στοιχεία σύνδεσης;</value>
+  </data>
+  <data name="CredentialLinkSaved" xml:space="preserve">
+    <value>Τα στοιχεία σύνδεσης συσχετίστηκαν.</value>
+  </data>
+  <data name="CredentialLinkedItems" xml:space="preserve">
+    <value>Συσχετισμένα στοιχεία</value>
+  </data>
+  <data name="CredentialLocalOnly" xml:space="preserve">
+    <value>Μόνο διαπιστευτήρια Asura</value>
+  </data>
+  <data name="CredentialLock" xml:space="preserve">
+    <value>Κλείδωμα θυρίδας</value>
+  </data>
   <data name="CredentialLockAll" xml:space="preserve">
     <value>Κλείδωμα όλων</value>
+  </data>
+  <data name="CredentialLocked" xml:space="preserve">
+    <value>Κλειδωμένη</value>
+  </data>
+  <data name="CredentialLockedStore" xml:space="preserve">
+    <value>Ξεκλειδώστε για να δείτε τις καταχωρίσεις.</value>
+  </data>
+  <data name="CredentialLogin" xml:space="preserve">
+    <value>Στοιχεία σύνδεσης</value>
+  </data>
+  <data name="CredentialLoginReview" xml:space="preserve">
+    <value>Να συμπληρωθούν τα στοιχεία σύνδεσης;</value>
   </data>
   <data name="CredentialManual" xml:space="preserve">
     <value>Χειροκίνητη εισαγωγή</value>
@@ -318,11 +369,32 @@
   <data name="CredentialManualHint" xml:space="preserve">
     <value>Συμπληρώστε τη φόρμα χωρίς να αποθηκεύσετε τα στοιχεία σύνδεσης.</value>
   </data>
+  <data name="CredentialMatchedSite" xml:space="preserve">
+    <value>Αντίστοιχος ιστότοπος</value>
+  </data>
+  <data name="CredentialMissingHint" xml:space="preserve">
+    <value>Προσθέστε όνομα χρήστη για συμπλήρωση και των δύο πεδίων μαζί.</value>
+  </data>
+  <data name="CredentialMissingUsername" xml:space="preserve">
+    <value>Προσθήκη ονόματος χρήστη</value>
+  </data>
   <data name="CredentialNewLogin" xml:space="preserve">
     <value>Νέα στοιχεία σύνδεσης</value>
   </data>
+  <data name="CredentialNoAccount" xml:space="preserve">
+    <value>Χωρίς όνομα χρήστη</value>
+  </data>
+  <data name="CredentialNoConnections" xml:space="preserve">
+    <value>Δεν υπάρχουν κατάλληλες συνδέσεις PostgreSQL σε αυτόν τον χώρο εργασίας.</value>
+  </data>
+  <data name="CredentialNoEntry" xml:space="preserve">
+    <value>Δεν υπάρχουν καταχωρίσεις σε αυτήν την προβολή.</value>
+  </data>
   <data name="CredentialNoForm" xml:space="preserve">
     <value>Δεν βρέθηκε κατάλληλη φόρμα σύνδεσης. Αν υπάρχουν πολλές, επιλέξτε ένα πεδίο και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="CredentialNoLink" xml:space="preserve">
+    <value>Δεν υπάρχουν συσχετισμένες συνδέσεις</value>
   </data>
   <data name="CredentialNoMatches" xml:space="preserve">
     <value>Δεν υπάρχουν αποθηκευμένα στοιχεία σύνδεσης για αυτόν τον ιστότοπο.</value>
@@ -335,6 +407,12 @@
   </data>
   <data name="CredentialOnePassword" xml:space="preserve">
     <value>1Password</value>
+  </data>
+  <data name="CredentialOnlyLinked" xml:space="preserve">
+    <value>Μόνο στοιχεία συσχετισμένα στο Asura</value>
+  </data>
+  <data name="CredentialOtpReview" xml:space="preserve">
+    <value>Να συμπληρωθεί ο κωδικός;</value>
   </data>
   <data name="CredentialOtpSecret" xml:space="preserve">
     <value>Κλειδί ρύθμισης (Base32)</value>
@@ -360,8 +438,26 @@
   <data name="CredentialRemoveStorePrompt" xml:space="preserve">
     <value>Να αφαιρεθεί αυτή η θυρίδα από το Asura;</value>
   </data>
+  <data name="CredentialReviewUse" xml:space="preserve">
+    <value>Έλεγχος…</value>
+  </data>
   <data name="CredentialScope" xml:space="preserve">
     <value>Διαθέσιμο σε</value>
+  </data>
+  <data name="CredentialSearch" xml:space="preserve">
+    <value>Αναζήτηση διαπιστευτηρίων</value>
+  </data>
+  <data name="CredentialShowAll" xml:space="preserve">
+    <value>Εμφάνιση όλων των καταχωρίσεων</value>
+  </data>
+  <data name="CredentialShowingUnlocked" xml:space="preserve">
+    <value>Εμφανίζονται οι ξεκλείδωτες πηγές</value>
+  </data>
+  <data name="CredentialSiteHint" xml:space="preserve">
+    <value>Το Asura συμπληρώνει αυτά τα στοιχεία σύνδεσης μόνο σε αυτόν τον ιστότοπο. Η σελίδα μπορεί να διαβάσει τις τιμές.</value>
+  </data>
+  <data name="CredentialSources" xml:space="preserve">
+    <value>Πηγές</value>
   </data>
   <data name="CredentialStore" xml:space="preserve">
     <value>Θυρίδα</value>
@@ -372,11 +468,23 @@
   <data name="CredentialUnavailableManager" xml:space="preserve">
     <value>Για να συνδέσετε αυτήν τη θυρίδα, εγκαταστήστε την εφαρμογή διαχείρισης κωδικών πρόσβασης και το εργαλείο γραμμής εντολών της.</value>
   </data>
+  <data name="CredentialUnlink" xml:space="preserve">
+    <value>Κατάργηση συσχέτισης…</value>
+  </data>
+  <data name="CredentialUnlinkReview" xml:space="preserve">
+    <value>Να καταργηθεί η συσχέτιση αυτών των στοιχείων σύνδεσης;</value>
+  </data>
   <data name="CredentialUnlock" xml:space="preserve">
     <value>Ξεκλείδωμα</value>
   </data>
   <data name="CredentialUseOnce" xml:space="preserve">
     <value>Πεδίο</value>
+  </data>
+  <data name="CredentialUsedBy" xml:space="preserve">
+    <value>Χρησιμοποιείται από</value>
+  </data>
+  <data name="CredentialWorkspaceOnly" xml:space="preserve">
+    <value>Μόνο {workspace}</value>
   </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Απευθείας. Η κίνηση του χώρου εργασίας χρησιμοποιεί το δίκτυο αυτού του υπολογιστή.</value>

@@ -249,6 +249,9 @@
   <data name="CredentialAllEntries" xml:space="preserve">
     <value>Alle vermeldingen</value>
   </data>
+  <data name="CredentialAllWorkspaces" xml:space="preserve">
+    <value>Alle werkruimten</value>
+  </data>
   <data name="CredentialBitwarden" xml:space="preserve">
     <value>Bitwarden</value>
   </data>
@@ -267,6 +270,12 @@
   <data name="CredentialCode" xml:space="preserve">
     <value>Eenmalige code</value>
   </data>
+  <data name="CredentialCodeTime" xml:space="preserve">
+    <value>Code verloopt over {seconds} s.</value>
+  </data>
+  <data name="CredentialConnections" xml:space="preserve">
+    <value>Verbindingen…</value>
+  </data>
   <data name="CredentialDatabase" xml:space="preserve">
     <value>PostgreSQL</value>
   </data>
@@ -275,6 +284,9 @@
   </data>
   <data name="CredentialDeletePrompt" xml:space="preserve">
     <value>Deze inloggegevens uit Asura verwijderen?</value>
+  </data>
+  <data name="CredentialEntryCount" xml:space="preserve">
+    <value>Vermeldingen · {count, number}</value>
   </data>
   <data name="CredentialFailed" xml:space="preserve">
     <value>Deze inloggegevens konden niet worden gebruikt. Controleer de vermelding en ontgrendel de bijbehorende kluis.</value>
@@ -288,8 +300,14 @@
   <data name="CredentialFillUsername" xml:space="preserve">
     <value>Gebruikersnaam invullen</value>
   </data>
+  <data name="CredentialFormHint" xml:space="preserve">
+    <value>Invullen zonder te verzenden. De pagina kan deze waarden lezen.</value>
+  </data>
   <data name="CredentialHint" xml:space="preserve">
     <value>Open een HTTPS-inlogpagina of selecteer een opgeslagen PostgreSQL-verbinding.</value>
+  </data>
+  <data name="CredentialInUse" xml:space="preserve">
+    <value>In gebruik</value>
   </data>
   <data name="CredentialIncorrectEntry" xml:space="preserve">
     <value>Controleer de inloggegevens en de instelsleutel.</value>
@@ -306,11 +324,44 @@
   <data name="CredentialLibrary" xml:space="preserve">
     <value>Kluizen en vermeldingen</value>
   </data>
+  <data name="CredentialLink" xml:space="preserve">
+    <value>Koppelen aan verbinding…</value>
+  </data>
+  <data name="CredentialLinkHint" xml:space="preserve">
+    <value>Alleen deze werkruimte kan deze koppeling gebruiken.</value>
+  </data>
   <data name="CredentialLinkLogin" xml:space="preserve">
     <value>Inloggegevens koppelen</value>
   </data>
+  <data name="CredentialLinkReview" xml:space="preserve">
+    <value>Deze inloggegevens koppelen?</value>
+  </data>
+  <data name="CredentialLinkSaved" xml:space="preserve">
+    <value>Inloggegevens gekoppeld.</value>
+  </data>
+  <data name="CredentialLinkedItems" xml:space="preserve">
+    <value>Gekoppelde items</value>
+  </data>
+  <data name="CredentialLocalOnly" xml:space="preserve">
+    <value>Alleen Asura-inloggegevens</value>
+  </data>
+  <data name="CredentialLock" xml:space="preserve">
+    <value>Kluis vergrendelen</value>
+  </data>
   <data name="CredentialLockAll" xml:space="preserve">
     <value>Alles vergrendelen</value>
+  </data>
+  <data name="CredentialLocked" xml:space="preserve">
+    <value>Vergrendeld</value>
+  </data>
+  <data name="CredentialLockedStore" xml:space="preserve">
+    <value>Ontgrendel om vermeldingen te zien.</value>
+  </data>
+  <data name="CredentialLogin" xml:space="preserve">
+    <value>Inloggegevens</value>
+  </data>
+  <data name="CredentialLoginReview" xml:space="preserve">
+    <value>Inloggegevens invullen?</value>
   </data>
   <data name="CredentialManual" xml:space="preserve">
     <value>Handmatig invoeren</value>
@@ -318,11 +369,32 @@
   <data name="CredentialManualHint" xml:space="preserve">
     <value>Vul dit formulier in zonder de inloggegevens op te slaan.</value>
   </data>
+  <data name="CredentialMatchedSite" xml:space="preserve">
+    <value>Overeenkomende site</value>
+  </data>
+  <data name="CredentialMissingHint" xml:space="preserve">
+    <value>Voeg een gebruikersnaam toe om beide velden tegelijk in te vullen.</value>
+  </data>
+  <data name="CredentialMissingUsername" xml:space="preserve">
+    <value>Gebruikersnaam toevoegen</value>
+  </data>
   <data name="CredentialNewLogin" xml:space="preserve">
     <value>Nieuwe inloggegevens</value>
   </data>
+  <data name="CredentialNoAccount" xml:space="preserve">
+    <value>Geen gebruikersnaam</value>
+  </data>
+  <data name="CredentialNoConnections" xml:space="preserve">
+    <value>Geen geschikte PostgreSQL-verbindingen in deze werkruimte.</value>
+  </data>
+  <data name="CredentialNoEntry" xml:space="preserve">
+    <value>Geen vermeldingen in deze weergave.</value>
+  </data>
   <data name="CredentialNoForm" xml:space="preserve">
     <value>Geen passend inlogformulier gevonden. Als er meerdere zijn, selecteer dan een veld en probeer het opnieuw.</value>
+  </data>
+  <data name="CredentialNoLink" xml:space="preserve">
+    <value>Geen gekoppelde verbindingen</value>
   </data>
   <data name="CredentialNoMatches" xml:space="preserve">
     <value>Geen opgeslagen inloggegevens voor deze site.</value>
@@ -335,6 +407,12 @@
   </data>
   <data name="CredentialOnePassword" xml:space="preserve">
     <value>1Password</value>
+  </data>
+  <data name="CredentialOnlyLinked" xml:space="preserve">
+    <value>Alleen items die in Asura zijn gekoppeld</value>
+  </data>
+  <data name="CredentialOtpReview" xml:space="preserve">
+    <value>Code invullen?</value>
   </data>
   <data name="CredentialOtpSecret" xml:space="preserve">
     <value>Instelsleutel (Base32)</value>
@@ -360,8 +438,26 @@
   <data name="CredentialRemoveStorePrompt" xml:space="preserve">
     <value>Deze kluis uit Asura verwijderen?</value>
   </data>
+  <data name="CredentialReviewUse" xml:space="preserve">
+    <value>Controleren…</value>
+  </data>
   <data name="CredentialScope" xml:space="preserve">
     <value>Beschikbaar in</value>
+  </data>
+  <data name="CredentialSearch" xml:space="preserve">
+    <value>Inloggegevens zoeken</value>
+  </data>
+  <data name="CredentialShowAll" xml:space="preserve">
+    <value>Alle vermeldingen tonen</value>
+  </data>
+  <data name="CredentialShowingUnlocked" xml:space="preserve">
+    <value>Ontgrendelde bronnen worden getoond</value>
+  </data>
+  <data name="CredentialSiteHint" xml:space="preserve">
+    <value>Asura vult deze inloggegevens alleen op deze site in. De pagina kan de ingevulde waarden lezen.</value>
+  </data>
+  <data name="CredentialSources" xml:space="preserve">
+    <value>Bronnen</value>
   </data>
   <data name="CredentialStore" xml:space="preserve">
     <value>Kluis</value>
@@ -372,11 +468,23 @@
   <data name="CredentialUnavailableManager" xml:space="preserve">
     <value>Installeer de wachtwoordmanager en het bijbehorende opdrachtregelprogramma om deze kluis te koppelen.</value>
   </data>
+  <data name="CredentialUnlink" xml:space="preserve">
+    <value>Ontkoppelen…</value>
+  </data>
+  <data name="CredentialUnlinkReview" xml:space="preserve">
+    <value>Deze inloggegevens ontkoppelen?</value>
+  </data>
   <data name="CredentialUnlock" xml:space="preserve">
     <value>Ontgrendelen</value>
   </data>
   <data name="CredentialUseOnce" xml:space="preserve">
     <value>Veld</value>
+  </data>
+  <data name="CredentialUsedBy" xml:space="preserve">
+    <value>Gebruikt door</value>
+  </data>
+  <data name="CredentialWorkspaceOnly" xml:space="preserve">
+    <value>Alleen {workspace}</value>
   </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Direct. Werkruimteverkeer gebruikt het eigen netwerk van deze computer.</value>

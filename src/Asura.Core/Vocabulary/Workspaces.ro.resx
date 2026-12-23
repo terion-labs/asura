@@ -249,6 +249,9 @@
   <data name="CredentialAllEntries" xml:space="preserve">
     <value>Toate intrările</value>
   </data>
+  <data name="CredentialAllWorkspaces" xml:space="preserve">
+    <value>Toate spațiile de lucru</value>
+  </data>
   <data name="CredentialBitwarden" xml:space="preserve">
     <value>Bitwarden</value>
   </data>
@@ -267,6 +270,12 @@
   <data name="CredentialCode" xml:space="preserve">
     <value>Cod de unică folosință</value>
   </data>
+  <data name="CredentialCodeTime" xml:space="preserve">
+    <value>Codul expiră în {seconds} s.</value>
+  </data>
+  <data name="CredentialConnections" xml:space="preserve">
+    <value>Conexiuni…</value>
+  </data>
   <data name="CredentialDatabase" xml:space="preserve">
     <value>PostgreSQL</value>
   </data>
@@ -275,6 +284,9 @@
   </data>
   <data name="CredentialDeletePrompt" xml:space="preserve">
     <value>Ștergi aceste date de autentificare din Asura?</value>
+  </data>
+  <data name="CredentialEntryCount" xml:space="preserve">
+    <value>Intrări · {count, number}</value>
   </data>
   <data name="CredentialFailed" xml:space="preserve">
     <value>Nu s-au putut folosi aceste date de autentificare. Verifică intrarea și deblochează seiful în care se află.</value>
@@ -288,8 +300,14 @@
   <data name="CredentialFillUsername" xml:space="preserve">
     <value>Completează numele de utilizator</value>
   </data>
+  <data name="CredentialFormHint" xml:space="preserve">
+    <value>Completează fără a trimite. Pagina poate citi aceste valori.</value>
+  </data>
   <data name="CredentialHint" xml:space="preserve">
     <value>Deschide o pagină de autentificare HTTPS sau selectează o conexiune PostgreSQL salvată.</value>
+  </data>
+  <data name="CredentialInUse" xml:space="preserve">
+    <value>În uz</value>
   </data>
   <data name="CredentialIncorrectEntry" xml:space="preserve">
     <value>Verifică datele de autentificare și cheia de configurare.</value>
@@ -306,11 +324,44 @@
   <data name="CredentialLibrary" xml:space="preserve">
     <value>Seifuri și intrări</value>
   </data>
+  <data name="CredentialLink" xml:space="preserve">
+    <value>Asociază cu o conexiune…</value>
+  </data>
+  <data name="CredentialLinkHint" xml:space="preserve">
+    <value>Doar acest spațiu de lucru poate folosi această asociere.</value>
+  </data>
   <data name="CredentialLinkLogin" xml:space="preserve">
     <value>Asociază date de autentificare</value>
   </data>
+  <data name="CredentialLinkReview" xml:space="preserve">
+    <value>Asociezi aceste date de autentificare?</value>
+  </data>
+  <data name="CredentialLinkSaved" xml:space="preserve">
+    <value>Datele de autentificare au fost asociate.</value>
+  </data>
+  <data name="CredentialLinkedItems" xml:space="preserve">
+    <value>Elemente asociate</value>
+  </data>
+  <data name="CredentialLocalOnly" xml:space="preserve">
+    <value>Doar acreditări Asura</value>
+  </data>
+  <data name="CredentialLock" xml:space="preserve">
+    <value>Blochează seiful</value>
+  </data>
   <data name="CredentialLockAll" xml:space="preserve">
     <value>Blochează tot</value>
+  </data>
+  <data name="CredentialLocked" xml:space="preserve">
+    <value>Blocat</value>
+  </data>
+  <data name="CredentialLockedStore" xml:space="preserve">
+    <value>Deblochează pentru a vedea intrările.</value>
+  </data>
+  <data name="CredentialLogin" xml:space="preserve">
+    <value>Autentificare</value>
+  </data>
+  <data name="CredentialLoginReview" xml:space="preserve">
+    <value>Completezi datele de autentificare?</value>
   </data>
   <data name="CredentialManual" xml:space="preserve">
     <value>Introdu manual</value>
@@ -318,11 +369,32 @@
   <data name="CredentialManualHint" xml:space="preserve">
     <value>Completează formularul fără a salva datele de autentificare.</value>
   </data>
+  <data name="CredentialMatchedSite" xml:space="preserve">
+    <value>Site corespunzător</value>
+  </data>
+  <data name="CredentialMissingHint" xml:space="preserve">
+    <value>Adaugă un nume de utilizator pentru a completa ambele câmpuri simultan.</value>
+  </data>
+  <data name="CredentialMissingUsername" xml:space="preserve">
+    <value>Adaugă nume de utilizator</value>
+  </data>
   <data name="CredentialNewLogin" xml:space="preserve">
     <value>Date de autentificare noi</value>
   </data>
+  <data name="CredentialNoAccount" xml:space="preserve">
+    <value>Fără nume de utilizator</value>
+  </data>
+  <data name="CredentialNoConnections" xml:space="preserve">
+    <value>Nu există conexiuni PostgreSQL eligibile în acest spațiu de lucru.</value>
+  </data>
+  <data name="CredentialNoEntry" xml:space="preserve">
+    <value>Nicio intrare în această vizualizare.</value>
+  </data>
   <data name="CredentialNoForm" xml:space="preserve">
     <value>Nu s-a găsit un formular de autentificare potrivit. Dacă sunt mai multe, selectează un câmp și încearcă din nou.</value>
+  </data>
+  <data name="CredentialNoLink" xml:space="preserve">
+    <value>Nicio conexiune asociată</value>
   </data>
   <data name="CredentialNoMatches" xml:space="preserve">
     <value>Nu există date de autentificare salvate pentru acest site.</value>
@@ -335,6 +407,12 @@
   </data>
   <data name="CredentialOnePassword" xml:space="preserve">
     <value>1Password</value>
+  </data>
+  <data name="CredentialOnlyLinked" xml:space="preserve">
+    <value>Doar elementele asociate în Asura</value>
+  </data>
+  <data name="CredentialOtpReview" xml:space="preserve">
+    <value>Completezi codul?</value>
   </data>
   <data name="CredentialOtpSecret" xml:space="preserve">
     <value>Cheie de configurare (Base32)</value>
@@ -360,8 +438,26 @@
   <data name="CredentialRemoveStorePrompt" xml:space="preserve">
     <value>Elimini acest seif din Asura?</value>
   </data>
+  <data name="CredentialReviewUse" xml:space="preserve">
+    <value>Verifică…</value>
+  </data>
   <data name="CredentialScope" xml:space="preserve">
     <value>Disponibil în</value>
+  </data>
+  <data name="CredentialSearch" xml:space="preserve">
+    <value>Caută acreditări</value>
+  </data>
+  <data name="CredentialShowAll" xml:space="preserve">
+    <value>Arată toate intrările</value>
+  </data>
+  <data name="CredentialShowingUnlocked" xml:space="preserve">
+    <value>Se afișează sursele deblocate</value>
+  </data>
+  <data name="CredentialSiteHint" xml:space="preserve">
+    <value>Asura completează aceste date de autentificare doar pe acest site. Pagina poate citi valorile completate.</value>
+  </data>
+  <data name="CredentialSources" xml:space="preserve">
+    <value>Surse</value>
   </data>
   <data name="CredentialStore" xml:space="preserve">
     <value>Seif</value>
@@ -372,11 +468,23 @@
   <data name="CredentialUnavailableManager" xml:space="preserve">
     <value>Instalează managerul de parole și instrumentul său de linie de comandă pentru a conecta acest seif.</value>
   </data>
+  <data name="CredentialUnlink" xml:space="preserve">
+    <value>Elimină asocierea…</value>
+  </data>
+  <data name="CredentialUnlinkReview" xml:space="preserve">
+    <value>Elimini asocierea acestor date de autentificare?</value>
+  </data>
   <data name="CredentialUnlock" xml:space="preserve">
     <value>Deblochează</value>
   </data>
   <data name="CredentialUseOnce" xml:space="preserve">
     <value>Câmp</value>
+  </data>
+  <data name="CredentialUsedBy" xml:space="preserve">
+    <value>Folosit de</value>
+  </data>
+  <data name="CredentialWorkspaceOnly" xml:space="preserve">
+    <value>Doar {workspace}</value>
   </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Direct. Traficul spațiului de lucru folosește propria rețea a acestui computer.</value>

@@ -146,7 +146,14 @@ public sealed partial class CredentialDrawer
 
     private void OnAdd(object? sender, RoutedEventArgs args) => OpenEditor(null);
 
-    private void OnEdit(object? sender, RoutedEventArgs args) => OpenEditor(_selected);
+    private void OnEdit(object? sender, RoutedEventArgs args)
+    {
+        OpenEditor(_selected);
+        if (ReferenceEquals(sender, AddUsername))
+        {
+            Username.Focus();
+        }
+    }
 
     private void OpenEditor(WorkspaceCredential? selected)
     {
@@ -164,7 +171,7 @@ public sealed partial class CredentialDrawer
         Editor.IsVisible = true;
         var source = selected is null ? _filter : StoreFor(selected);
         Scope.SelectedIndex = request.Owner.HasValue ? 0 : 1;
-        var choices = _sources.Where(row => row == source || row.Store?.Provider is not { } provider || _stores?.IsAvailable(provider) == true).ToList();
+        var choices = _sources.Where(row => !row.Locked && (row == source || row.Store?.Provider is not { } provider || _stores?.IsAvailable(provider) == true)).ToList();
         if (choices.Count == 0)
         {
             // First login provisions the local store in the explicitly displayed scope.
@@ -302,12 +309,20 @@ public sealed partial class CredentialDrawer
                     ? !known.Contains(entry.Id) && string.Equals(entry.Registration.Label, item.Label, StringComparison.Ordinal) && entry.Registration.Destination == item.Destination
                     : entry.Id == selected.Id);
                 _manage |= request.Destination is not null && destination != request.Destination;
-                _favorites = false;
+                _inUse = _favorites = false;
+                _folder = null;
                 Search.Clear();
                 ShowLibrary();
                 if (changed is not null && (_wide || request.CanUse || selected is not null))
                 {
-                    StartReview(changed);
+                    if (_wide)
+                    {
+                        SelectEntry(changed.Id);
+                    }
+                    else
+                    {
+                        StartReview(changed);
+                    }
                 }
 
                 Message(CommonText.Saved);

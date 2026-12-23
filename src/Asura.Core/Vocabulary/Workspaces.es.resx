@@ -249,6 +249,9 @@
   <data name="CredentialAllEntries" xml:space="preserve">
     <value>Todas las entradas</value>
   </data>
+  <data name="CredentialAllWorkspaces" xml:space="preserve">
+    <value>Todos los espacios de trabajo</value>
+  </data>
   <data name="CredentialBitwarden" xml:space="preserve">
     <value>Bitwarden</value>
   </data>
@@ -267,6 +270,12 @@
   <data name="CredentialCode" xml:space="preserve">
     <value>Código de un solo uso</value>
   </data>
+  <data name="CredentialCodeTime" xml:space="preserve">
+    <value>El código caduca en {seconds} s.</value>
+  </data>
+  <data name="CredentialConnections" xml:space="preserve">
+    <value>Conexiones…</value>
+  </data>
   <data name="CredentialDatabase" xml:space="preserve">
     <value>PostgreSQL</value>
   </data>
@@ -275,6 +284,9 @@
   </data>
   <data name="CredentialDeletePrompt" xml:space="preserve">
     <value>¿Eliminar este inicio de sesión de Asura?</value>
+  </data>
+  <data name="CredentialEntryCount" xml:space="preserve">
+    <value>Entradas · {count, number}</value>
   </data>
   <data name="CredentialFailed" xml:space="preserve">
     <value>No se pudo usar este inicio de sesión. Comprueba la entrada y desbloquea su bóveda.</value>
@@ -288,8 +300,14 @@
   <data name="CredentialFillUsername" xml:space="preserve">
     <value>Rellenar nombre de usuario</value>
   </data>
+  <data name="CredentialFormHint" xml:space="preserve">
+    <value>Rellenar sin enviar. La página puede leer estos valores.</value>
+  </data>
   <data name="CredentialHint" xml:space="preserve">
     <value>Abre una página de inicio de sesión HTTPS o selecciona una conexión de PostgreSQL guardada.</value>
+  </data>
+  <data name="CredentialInUse" xml:space="preserve">
+    <value>En uso</value>
   </data>
   <data name="CredentialIncorrectEntry" xml:space="preserve">
     <value>Comprueba los datos de inicio de sesión y la clave de configuración.</value>
@@ -306,11 +324,44 @@
   <data name="CredentialLibrary" xml:space="preserve">
     <value>Bóvedas y entradas</value>
   </data>
+  <data name="CredentialLink" xml:space="preserve">
+    <value>Vincular a una conexión…</value>
+  </data>
+  <data name="CredentialLinkHint" xml:space="preserve">
+    <value>Solo este espacio de trabajo puede usar este vínculo.</value>
+  </data>
   <data name="CredentialLinkLogin" xml:space="preserve">
     <value>Vincular inicio de sesión</value>
   </data>
+  <data name="CredentialLinkReview" xml:space="preserve">
+    <value>¿Vincular este inicio de sesión?</value>
+  </data>
+  <data name="CredentialLinkSaved" xml:space="preserve">
+    <value>Inicio de sesión vinculado.</value>
+  </data>
+  <data name="CredentialLinkedItems" xml:space="preserve">
+    <value>Elementos vinculados</value>
+  </data>
+  <data name="CredentialLocalOnly" xml:space="preserve">
+    <value>Solo credenciales de Asura</value>
+  </data>
+  <data name="CredentialLock" xml:space="preserve">
+    <value>Bloquear bóveda</value>
+  </data>
   <data name="CredentialLockAll" xml:space="preserve">
     <value>Bloquear todo</value>
+  </data>
+  <data name="CredentialLocked" xml:space="preserve">
+    <value>Bloqueada</value>
+  </data>
+  <data name="CredentialLockedStore" xml:space="preserve">
+    <value>Desbloquea para ver las entradas.</value>
+  </data>
+  <data name="CredentialLogin" xml:space="preserve">
+    <value>Inicio de sesión</value>
+  </data>
+  <data name="CredentialLoginReview" xml:space="preserve">
+    <value>¿Rellenar los datos de inicio de sesión?</value>
   </data>
   <data name="CredentialManual" xml:space="preserve">
     <value>Introducir manualmente</value>
@@ -318,11 +369,32 @@
   <data name="CredentialManualHint" xml:space="preserve">
     <value>Rellena este formulario sin guardar los datos de inicio de sesión.</value>
   </data>
+  <data name="CredentialMatchedSite" xml:space="preserve">
+    <value>Sitio coincidente</value>
+  </data>
+  <data name="CredentialMissingHint" xml:space="preserve">
+    <value>Añade un nombre de usuario para rellenar ambos campos a la vez.</value>
+  </data>
+  <data name="CredentialMissingUsername" xml:space="preserve">
+    <value>Añadir nombre de usuario</value>
+  </data>
   <data name="CredentialNewLogin" xml:space="preserve">
     <value>Nuevo inicio de sesión</value>
   </data>
+  <data name="CredentialNoAccount" xml:space="preserve">
+    <value>Sin nombre de usuario</value>
+  </data>
+  <data name="CredentialNoConnections" xml:space="preserve">
+    <value>No hay conexiones de PostgreSQL aptas en este espacio de trabajo.</value>
+  </data>
+  <data name="CredentialNoEntry" xml:space="preserve">
+    <value>No hay entradas en esta vista.</value>
+  </data>
   <data name="CredentialNoForm" xml:space="preserve">
     <value>No se encontró un formulario de inicio de sesión adecuado. Si hay varios, selecciona un campo y vuelve a intentarlo.</value>
+  </data>
+  <data name="CredentialNoLink" xml:space="preserve">
+    <value>No hay conexiones vinculadas</value>
   </data>
   <data name="CredentialNoMatches" xml:space="preserve">
     <value>No hay inicios de sesión guardados para este sitio.</value>
@@ -335,6 +407,12 @@
   </data>
   <data name="CredentialOnePassword" xml:space="preserve">
     <value>1Password</value>
+  </data>
+  <data name="CredentialOnlyLinked" xml:space="preserve">
+    <value>Solo elementos vinculados en Asura</value>
+  </data>
+  <data name="CredentialOtpReview" xml:space="preserve">
+    <value>¿Rellenar el código?</value>
   </data>
   <data name="CredentialOtpSecret" xml:space="preserve">
     <value>Clave de configuración (Base32)</value>
@@ -360,8 +438,26 @@
   <data name="CredentialRemoveStorePrompt" xml:space="preserve">
     <value>¿Quitar esta bóveda de Asura?</value>
   </data>
+  <data name="CredentialReviewUse" xml:space="preserve">
+    <value>Revisar…</value>
+  </data>
   <data name="CredentialScope" xml:space="preserve">
     <value>Disponible en</value>
+  </data>
+  <data name="CredentialSearch" xml:space="preserve">
+    <value>Buscar credenciales</value>
+  </data>
+  <data name="CredentialShowAll" xml:space="preserve">
+    <value>Mostrar todas las entradas</value>
+  </data>
+  <data name="CredentialShowingUnlocked" xml:space="preserve">
+    <value>Se muestran los orígenes desbloqueados</value>
+  </data>
+  <data name="CredentialSiteHint" xml:space="preserve">
+    <value>Asura solo rellena estos datos de acceso en este sitio. La página puede leer los valores introducidos.</value>
+  </data>
+  <data name="CredentialSources" xml:space="preserve">
+    <value>Orígenes</value>
   </data>
   <data name="CredentialStore" xml:space="preserve">
     <value>Bóveda</value>
@@ -372,11 +468,23 @@
   <data name="CredentialUnavailableManager" xml:space="preserve">
     <value>Para conectar esta bóveda, instala el gestor de contraseñas y su herramienta de línea de comandos.</value>
   </data>
+  <data name="CredentialUnlink" xml:space="preserve">
+    <value>Desvincular…</value>
+  </data>
+  <data name="CredentialUnlinkReview" xml:space="preserve">
+    <value>¿Desvincular este inicio de sesión?</value>
+  </data>
   <data name="CredentialUnlock" xml:space="preserve">
     <value>Desbloquear</value>
   </data>
   <data name="CredentialUseOnce" xml:space="preserve">
     <value>Campo</value>
+  </data>
+  <data name="CredentialUsedBy" xml:space="preserve">
+    <value>En uso por</value>
+  </data>
+  <data name="CredentialWorkspaceOnly" xml:space="preserve">
+    <value>Solo {workspace}</value>
   </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Directa. El tráfico del espacio de trabajo usa la red de esta computadora.</value>

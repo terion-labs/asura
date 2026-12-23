@@ -8,6 +8,8 @@ namespace Asura.Application;
 
 public sealed record CredentialCatalog(IReadOnlyList<CredentialStore> Stores, IReadOnlyList<WorkspaceCredential> Entries)
 {
+    public IReadOnlyList<CredentialConnectionLink> Links { get; init; } = [];
+
     public override string ToString() => "[credential catalog]";
 }
 
@@ -72,7 +74,7 @@ public sealed partial class WorkspaceCredentials
     {
         ArgumentNullException.ThrowIfNull(store);
         using var session = Session(cancellationToken);
-        if (store.IsImplicit || store.Owner is not null && store.Owner != workspace
+        if (IsStoreLocked(store.Id) || store.IsImplicit || store.Owner is not null && store.Owner != workspace
             || !await EnterAsync(session.Token).ConfigureAwait(false))
         {
             return false;
@@ -122,7 +124,8 @@ public sealed partial class WorkspaceCredentials
             return null;
         }
 
-        return new CredentialCatalog(catalog.Stores, catalog.Entries);
+        var result = await CompleteCatalogAsync(workspace, catalog, session.Token).ConfigureAwait(false);
+        return UnlockedCatalog(result, session.Token);
     }
 
     private async Task<bool> AppendAsync(WorkspaceId? owner, Catalog catalog, CancellationToken cancellationToken)
@@ -141,7 +144,11 @@ public sealed partial class WorkspaceCredentials
                 continue;
             }
 
-            if (string.Equals(metadata.Label, StoreLabel, StringComparison.Ordinal))
+            if (owner.HasValue && string.Equals(metadata.Label, LinkLabel, StringComparison.Ordinal))
+            {
+                catalog.LinkIds.Add(metadata.Reference);
+            }
+            else if (string.Equals(metadata.Label, StoreLabel, StringComparison.Ordinal))
             {
                 if (await StoreAsync(owner, metadata.Reference, cancellationToken).ConfigureAwait(false) is not { } store)
                 {
@@ -180,6 +187,11 @@ public sealed partial class WorkspaceCredentials
             return true;
         }
 
+        if (IsStoreLocked(id))
+        {
+            return false;
+        }
+
         if (id.Value?.StartsWith("legacy-", StringComparison.Ordinal) == true)
         {
             var catalog = new Catalog();
@@ -200,7 +212,8 @@ public sealed partial class WorkspaceCredentials
     }
 
     private async Task<bool> CurrentAsync(WorkspaceId? workspace, WorkspaceCredential selected, CancellationToken token) =>
-        !token.IsCancellationRequested && (selected.Owner is null || selected.Owner == workspace)
+        !token.IsCancellationRequested && !IsStoreLocked(StoreIdFor(selected))
+        && (selected.Owner is null || selected.Owner == workspace)
         && await RegistrationAsync(Scope(selected.Owner), selected.Id, token).ConfigureAwait(false) == selected.Registration
         && await MatchesStoreAsync(selected.Owner, selected.Registration, token).ConfigureAwait(false)
         && !token.IsCancellationRequested;
@@ -242,5 +255,6 @@ public sealed partial class WorkspaceCredentials
     {
         public List<WorkspaceCredential> Entries { get; } = [];
         public List<CredentialStore> Stores { get; } = [];
+        public List<SecretRef> LinkIds { get; } = [];
     }
 }

@@ -175,7 +175,9 @@ public static class DesktopComposition
 
             return new WorkspaceCredentials(CreateVault("entries"),
                 provider.GetRequiredService<ICredentialFieldReader>(),
-                provider.GetService<IBiometricAuthenticator>(), CreateVault("passwords"));
+                provider.GetService<IBiometricAuthenticator>(), CreateVault("passwords"),
+                definitions: provider.GetRequiredService<IDefinitionCatalog>(),
+                postgres: provider.GetRequiredService<IPostgresCredentialTest>());
         });
         services.AddSingleton(new ConnectionCredentialBrokerOptions
         {

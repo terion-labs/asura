@@ -249,6 +249,9 @@
   <data name="CredentialAllEntries" xml:space="preserve">
     <value>Все записи</value>
   </data>
+  <data name="CredentialAllWorkspaces" xml:space="preserve">
+    <value>Все рабочие пространства</value>
+  </data>
   <data name="CredentialBitwarden" xml:space="preserve">
     <value>Bitwarden</value>
   </data>
@@ -267,6 +270,12 @@
   <data name="CredentialCode" xml:space="preserve">
     <value>Одноразовый код</value>
   </data>
+  <data name="CredentialCodeTime" xml:space="preserve">
+    <value>Срок действия кода истекает через {seconds} с.</value>
+  </data>
+  <data name="CredentialConnections" xml:space="preserve">
+    <value>Подключения…</value>
+  </data>
   <data name="CredentialDatabase" xml:space="preserve">
     <value>PostgreSQL</value>
   </data>
@@ -275,6 +284,9 @@
   </data>
   <data name="CredentialDeletePrompt" xml:space="preserve">
     <value>Удалить эти данные для входа из Asura?</value>
+  </data>
+  <data name="CredentialEntryCount" xml:space="preserve">
+    <value>Записи · {count, number}</value>
   </data>
   <data name="CredentialFailed" xml:space="preserve">
     <value>Не удалось использовать эти данные для входа. Проверьте запись и разблокируйте её хранилище.</value>
@@ -288,8 +300,14 @@
   <data name="CredentialFillUsername" xml:space="preserve">
     <value>Подставить имя пользователя</value>
   </data>
+  <data name="CredentialFormHint" xml:space="preserve">
+    <value>Заполнить без отправки. Страница может прочитать эти значения.</value>
+  </data>
   <data name="CredentialHint" xml:space="preserve">
     <value>Откройте страницу входа по HTTPS или выберите сохранённое подключение PostgreSQL.</value>
+  </data>
+  <data name="CredentialInUse" xml:space="preserve">
+    <value>Используются</value>
   </data>
   <data name="CredentialIncorrectEntry" xml:space="preserve">
     <value>Проверьте данные для входа и ключ настройки.</value>
@@ -306,11 +324,44 @@
   <data name="CredentialLibrary" xml:space="preserve">
     <value>Хранилища и записи</value>
   </data>
+  <data name="CredentialLink" xml:space="preserve">
+    <value>Привязать к подключению…</value>
+  </data>
+  <data name="CredentialLinkHint" xml:space="preserve">
+    <value>Эта привязка доступна только в этом рабочем пространстве.</value>
+  </data>
   <data name="CredentialLinkLogin" xml:space="preserve">
     <value>Связать данные для входа</value>
   </data>
+  <data name="CredentialLinkReview" xml:space="preserve">
+    <value>Привязать эти данные для входа?</value>
+  </data>
+  <data name="CredentialLinkSaved" xml:space="preserve">
+    <value>Данные для входа привязаны.</value>
+  </data>
+  <data name="CredentialLinkedItems" xml:space="preserve">
+    <value>Связанные элементы</value>
+  </data>
+  <data name="CredentialLocalOnly" xml:space="preserve">
+    <value>Только учётные данные Asura</value>
+  </data>
+  <data name="CredentialLock" xml:space="preserve">
+    <value>Заблокировать хранилище</value>
+  </data>
   <data name="CredentialLockAll" xml:space="preserve">
     <value>Заблокировать все</value>
+  </data>
+  <data name="CredentialLocked" xml:space="preserve">
+    <value>Заблокировано</value>
+  </data>
+  <data name="CredentialLockedStore" xml:space="preserve">
+    <value>Разблокируйте, чтобы увидеть записи.</value>
+  </data>
+  <data name="CredentialLogin" xml:space="preserve">
+    <value>Данные для входа</value>
+  </data>
+  <data name="CredentialLoginReview" xml:space="preserve">
+    <value>Заполнить данные для входа?</value>
   </data>
   <data name="CredentialManual" xml:space="preserve">
     <value>Ввести вручную</value>
@@ -318,11 +369,32 @@
   <data name="CredentialManualHint" xml:space="preserve">
     <value>Заполните форму, не сохраняя данные для входа.</value>
   </data>
+  <data name="CredentialMatchedSite" xml:space="preserve">
+    <value>Подходящий сайт</value>
+  </data>
+  <data name="CredentialMissingHint" xml:space="preserve">
+    <value>Добавьте имя пользователя, чтобы заполнять оба поля сразу.</value>
+  </data>
+  <data name="CredentialMissingUsername" xml:space="preserve">
+    <value>Добавить имя пользователя</value>
+  </data>
   <data name="CredentialNewLogin" xml:space="preserve">
     <value>Новые данные для входа</value>
   </data>
+  <data name="CredentialNoAccount" xml:space="preserve">
+    <value>Без имени пользователя</value>
+  </data>
+  <data name="CredentialNoConnections" xml:space="preserve">
+    <value>В этом рабочем пространстве нет подходящих подключений PostgreSQL.</value>
+  </data>
+  <data name="CredentialNoEntry" xml:space="preserve">
+    <value>В этом разделе нет записей.</value>
+  </data>
   <data name="CredentialNoForm" xml:space="preserve">
     <value>Не удалось найти подходящую форму входа. Если форм несколько, выберите поле и повторите попытку.</value>
+  </data>
+  <data name="CredentialNoLink" xml:space="preserve">
+    <value>Нет связанных подключений</value>
   </data>
   <data name="CredentialNoMatches" xml:space="preserve">
     <value>Для этого сайта нет сохранённых данных для входа.</value>
@@ -335,6 +407,12 @@
   </data>
   <data name="CredentialOnePassword" xml:space="preserve">
     <value>1Password</value>
+  </data>
+  <data name="CredentialOnlyLinked" xml:space="preserve">
+    <value>Только записи, связанные в Asura</value>
+  </data>
+  <data name="CredentialOtpReview" xml:space="preserve">
+    <value>Подставить код?</value>
   </data>
   <data name="CredentialOtpSecret" xml:space="preserve">
     <value>Ключ настройки (Base32)</value>
@@ -360,8 +438,26 @@
   <data name="CredentialRemoveStorePrompt" xml:space="preserve">
     <value>Удалить это хранилище из Asura?</value>
   </data>
+  <data name="CredentialReviewUse" xml:space="preserve">
+    <value>Проверить…</value>
+  </data>
   <data name="CredentialScope" xml:space="preserve">
     <value>Где доступно</value>
+  </data>
+  <data name="CredentialSearch" xml:space="preserve">
+    <value>Поиск учётных данных</value>
+  </data>
+  <data name="CredentialShowAll" xml:space="preserve">
+    <value>Показать все записи</value>
+  </data>
+  <data name="CredentialShowingUnlocked" xml:space="preserve">
+    <value>Показаны разблокированные источники</value>
+  </data>
+  <data name="CredentialSiteHint" xml:space="preserve">
+    <value>Asura подставляет эти данные только на этом сайте. Страница может прочитать введённые значения.</value>
+  </data>
+  <data name="CredentialSources" xml:space="preserve">
+    <value>Источники</value>
   </data>
   <data name="CredentialStore" xml:space="preserve">
     <value>Хранилище</value>
@@ -372,11 +468,23 @@
   <data name="CredentialUnavailableManager" xml:space="preserve">
     <value>Чтобы подключить это хранилище, установите менеджер паролей и его утилиту командной строки.</value>
   </data>
+  <data name="CredentialUnlink" xml:space="preserve">
+    <value>Отвязать…</value>
+  </data>
+  <data name="CredentialUnlinkReview" xml:space="preserve">
+    <value>Отвязать эти данные для входа?</value>
+  </data>
   <data name="CredentialUnlock" xml:space="preserve">
     <value>Разблокировать</value>
   </data>
   <data name="CredentialUseOnce" xml:space="preserve">
     <value>Поле</value>
+  </data>
+  <data name="CredentialUsedBy" xml:space="preserve">
+    <value>Где используется</value>
+  </data>
+  <data name="CredentialWorkspaceOnly" xml:space="preserve">
+    <value>Только {workspace}</value>
   </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Напрямую. Трафик рабочего пространства использует собственную сеть этого компьютера.</value>

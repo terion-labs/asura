@@ -249,6 +249,9 @@
   <data name="CredentialAllEntries" xml:space="preserve">
     <value>Tutte le voci</value>
   </data>
+  <data name="CredentialAllWorkspaces" xml:space="preserve">
+    <value>Tutte le aree di lavoro</value>
+  </data>
   <data name="CredentialBitwarden" xml:space="preserve">
     <value>Bitwarden</value>
   </data>
@@ -267,6 +270,12 @@
   <data name="CredentialCode" xml:space="preserve">
     <value>Codice monouso</value>
   </data>
+  <data name="CredentialCodeTime" xml:space="preserve">
+    <value>Il codice scade tra {seconds} s.</value>
+  </data>
+  <data name="CredentialConnections" xml:space="preserve">
+    <value>Connessioni…</value>
+  </data>
   <data name="CredentialDatabase" xml:space="preserve">
     <value>PostgreSQL</value>
   </data>
@@ -275,6 +284,9 @@
   </data>
   <data name="CredentialDeletePrompt" xml:space="preserve">
     <value>Eliminare questi dati di accesso da Asura?</value>
+  </data>
+  <data name="CredentialEntryCount" xml:space="preserve">
+    <value>Voci · {count, number}</value>
   </data>
   <data name="CredentialFailed" xml:space="preserve">
     <value>Impossibile usare questi dati di accesso. Controlla la voce e sblocca la relativa cassaforte.</value>
@@ -288,8 +300,14 @@
   <data name="CredentialFillUsername" xml:space="preserve">
     <value>Compila nome utente</value>
   </data>
+  <data name="CredentialFormHint" xml:space="preserve">
+    <value>Compila senza inviare. La pagina può leggere questi valori.</value>
+  </data>
   <data name="CredentialHint" xml:space="preserve">
     <value>Apri una pagina di accesso HTTPS o seleziona una connessione PostgreSQL salvata.</value>
+  </data>
+  <data name="CredentialInUse" xml:space="preserve">
+    <value>In uso</value>
   </data>
   <data name="CredentialIncorrectEntry" xml:space="preserve">
     <value>Controlla i dati di accesso e la chiave di configurazione.</value>
@@ -306,11 +324,44 @@
   <data name="CredentialLibrary" xml:space="preserve">
     <value>Casseforti e voci</value>
   </data>
+  <data name="CredentialLink" xml:space="preserve">
+    <value>Collega a una connessione…</value>
+  </data>
+  <data name="CredentialLinkHint" xml:space="preserve">
+    <value>Solo questa area di lavoro può usare questo collegamento.</value>
+  </data>
   <data name="CredentialLinkLogin" xml:space="preserve">
     <value>Collega accesso</value>
   </data>
+  <data name="CredentialLinkReview" xml:space="preserve">
+    <value>Collegare questi dati di accesso?</value>
+  </data>
+  <data name="CredentialLinkSaved" xml:space="preserve">
+    <value>Dati di accesso collegati.</value>
+  </data>
+  <data name="CredentialLinkedItems" xml:space="preserve">
+    <value>Elementi collegati</value>
+  </data>
+  <data name="CredentialLocalOnly" xml:space="preserve">
+    <value>Solo credenziali di Asura</value>
+  </data>
+  <data name="CredentialLock" xml:space="preserve">
+    <value>Blocca cassaforte</value>
+  </data>
   <data name="CredentialLockAll" xml:space="preserve">
     <value>Blocca tutto</value>
+  </data>
+  <data name="CredentialLocked" xml:space="preserve">
+    <value>Bloccata</value>
+  </data>
+  <data name="CredentialLockedStore" xml:space="preserve">
+    <value>Sblocca per vedere le voci.</value>
+  </data>
+  <data name="CredentialLogin" xml:space="preserve">
+    <value>Accesso</value>
+  </data>
+  <data name="CredentialLoginReview" xml:space="preserve">
+    <value>Compilare i dati di accesso?</value>
   </data>
   <data name="CredentialManual" xml:space="preserve">
     <value>Inserisci manualmente</value>
@@ -318,11 +369,32 @@
   <data name="CredentialManualHint" xml:space="preserve">
     <value>Compila questo modulo senza salvare i dati di accesso.</value>
   </data>
+  <data name="CredentialMatchedSite" xml:space="preserve">
+    <value>Sito corrispondente</value>
+  </data>
+  <data name="CredentialMissingHint" xml:space="preserve">
+    <value>Aggiungi un nome utente per compilare entrambi i campi insieme.</value>
+  </data>
+  <data name="CredentialMissingUsername" xml:space="preserve">
+    <value>Aggiungi nome utente</value>
+  </data>
   <data name="CredentialNewLogin" xml:space="preserve">
     <value>Nuovo accesso</value>
   </data>
+  <data name="CredentialNoAccount" xml:space="preserve">
+    <value>Nessun nome utente</value>
+  </data>
+  <data name="CredentialNoConnections" xml:space="preserve">
+    <value>Nessuna connessione PostgreSQL idonea in questa area di lavoro.</value>
+  </data>
+  <data name="CredentialNoEntry" xml:space="preserve">
+    <value>Nessuna voce in questa vista.</value>
+  </data>
   <data name="CredentialNoForm" xml:space="preserve">
     <value>Nessun modulo di accesso corrispondente. Se ce n’è più di uno, seleziona un campo e riprova.</value>
+  </data>
+  <data name="CredentialNoLink" xml:space="preserve">
+    <value>Nessuna connessione collegata</value>
   </data>
   <data name="CredentialNoMatches" xml:space="preserve">
     <value>Nessun dato di accesso salvato per questo sito.</value>
@@ -335,6 +407,12 @@
   </data>
   <data name="CredentialOnePassword" xml:space="preserve">
     <value>1Password</value>
+  </data>
+  <data name="CredentialOnlyLinked" xml:space="preserve">
+    <value>Solo elementi collegati in Asura</value>
+  </data>
+  <data name="CredentialOtpReview" xml:space="preserve">
+    <value>Compilare il codice?</value>
   </data>
   <data name="CredentialOtpSecret" xml:space="preserve">
     <value>Chiave di configurazione (Base32)</value>
@@ -360,8 +438,26 @@
   <data name="CredentialRemoveStorePrompt" xml:space="preserve">
     <value>Rimuovere questa cassaforte da Asura?</value>
   </data>
+  <data name="CredentialReviewUse" xml:space="preserve">
+    <value>Rivedi…</value>
+  </data>
   <data name="CredentialScope" xml:space="preserve">
     <value>Disponibile in</value>
+  </data>
+  <data name="CredentialSearch" xml:space="preserve">
+    <value>Cerca credenziali</value>
+  </data>
+  <data name="CredentialShowAll" xml:space="preserve">
+    <value>Mostra tutte le voci</value>
+  </data>
+  <data name="CredentialShowingUnlocked" xml:space="preserve">
+    <value>Sono visibili le origini sbloccate</value>
+  </data>
+  <data name="CredentialSiteHint" xml:space="preserve">
+    <value>Asura compila questi dati di accesso solo su questo sito. La pagina può leggere i valori inseriti.</value>
+  </data>
+  <data name="CredentialSources" xml:space="preserve">
+    <value>Origini</value>
   </data>
   <data name="CredentialStore" xml:space="preserve">
     <value>Cassaforte</value>
@@ -372,11 +468,23 @@
   <data name="CredentialUnavailableManager" xml:space="preserve">
     <value>Installa il gestore delle password e il relativo strumento da riga di comando per collegare questa cassaforte.</value>
   </data>
+  <data name="CredentialUnlink" xml:space="preserve">
+    <value>Scollega…</value>
+  </data>
+  <data name="CredentialUnlinkReview" xml:space="preserve">
+    <value>Scollegare questi dati di accesso?</value>
+  </data>
   <data name="CredentialUnlock" xml:space="preserve">
     <value>Sblocca</value>
   </data>
   <data name="CredentialUseOnce" xml:space="preserve">
     <value>Campo</value>
+  </data>
+  <data name="CredentialUsedBy" xml:space="preserve">
+    <value>Usato da</value>
+  </data>
+  <data name="CredentialWorkspaceOnly" xml:space="preserve">
+    <value>Solo {workspace}</value>
   </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Diretta. Il traffico dell’area di lavoro utilizza la rete di questo computer.</value>

@@ -249,6 +249,9 @@
   <data name="CredentialAllEntries" xml:space="preserve">
     <value>Kaikki merkinnät</value>
   </data>
+  <data name="CredentialAllWorkspaces" xml:space="preserve">
+    <value>Kaikki työtilat</value>
+  </data>
   <data name="CredentialBitwarden" xml:space="preserve">
     <value>Bitwarden</value>
   </data>
@@ -267,6 +270,12 @@
   <data name="CredentialCode" xml:space="preserve">
     <value>Kertakäyttökoodi</value>
   </data>
+  <data name="CredentialCodeTime" xml:space="preserve">
+    <value>Koodi vanhenee {seconds} s kuluttua.</value>
+  </data>
+  <data name="CredentialConnections" xml:space="preserve">
+    <value>Yhteydet…</value>
+  </data>
   <data name="CredentialDatabase" xml:space="preserve">
     <value>PostgreSQL</value>
   </data>
@@ -275,6 +284,9 @@
   </data>
   <data name="CredentialDeletePrompt" xml:space="preserve">
     <value>Poistetaanko nämä kirjautumistiedot Asura-sovelluksesta?</value>
+  </data>
+  <data name="CredentialEntryCount" xml:space="preserve">
+    <value>Merkinnät · {count, number}</value>
   </data>
   <data name="CredentialFailed" xml:space="preserve">
     <value>Kirjautumistietoja ei voitu käyttää. Tarkista merkintä ja avaa sen holvin lukitus.</value>
@@ -288,8 +300,14 @@
   <data name="CredentialFillUsername" xml:space="preserve">
     <value>Täytä käyttäjätunnus</value>
   </data>
+  <data name="CredentialFormHint" xml:space="preserve">
+    <value>Täytä lähettämättä. Sivu voi lukea nämä arvot.</value>
+  </data>
   <data name="CredentialHint" xml:space="preserve">
     <value>Avaa HTTPS-kirjautumissivu tai valitse tallennettu PostgreSQL-yhteys.</value>
+  </data>
+  <data name="CredentialInUse" xml:space="preserve">
+    <value>Käytössä</value>
   </data>
   <data name="CredentialIncorrectEntry" xml:space="preserve">
     <value>Tarkista kirjautumistiedot ja määritysavain.</value>
@@ -306,11 +324,44 @@
   <data name="CredentialLibrary" xml:space="preserve">
     <value>Holvit ja merkinnät</value>
   </data>
+  <data name="CredentialLink" xml:space="preserve">
+    <value>Linkitä yhteyteen…</value>
+  </data>
+  <data name="CredentialLinkHint" xml:space="preserve">
+    <value>Vain tämä työtila voi käyttää tätä linkitystä.</value>
+  </data>
   <data name="CredentialLinkLogin" xml:space="preserve">
     <value>Linkitä kirjautumistiedot</value>
   </data>
+  <data name="CredentialLinkReview" xml:space="preserve">
+    <value>Linkitetäänkö kirjautumistiedot?</value>
+  </data>
+  <data name="CredentialLinkSaved" xml:space="preserve">
+    <value>Kirjautumistiedot linkitetty.</value>
+  </data>
+  <data name="CredentialLinkedItems" xml:space="preserve">
+    <value>Linkitetyt kohteet</value>
+  </data>
+  <data name="CredentialLocalOnly" xml:space="preserve">
+    <value>Vain Asura-sovelluksen tunnistetiedot</value>
+  </data>
+  <data name="CredentialLock" xml:space="preserve">
+    <value>Lukitse holvi</value>
+  </data>
   <data name="CredentialLockAll" xml:space="preserve">
     <value>Lukitse kaikki</value>
+  </data>
+  <data name="CredentialLocked" xml:space="preserve">
+    <value>Lukittu</value>
+  </data>
+  <data name="CredentialLockedStore" xml:space="preserve">
+    <value>Näet merkinnät avaamalla lukituksen.</value>
+  </data>
+  <data name="CredentialLogin" xml:space="preserve">
+    <value>Kirjautumistiedot</value>
+  </data>
+  <data name="CredentialLoginReview" xml:space="preserve">
+    <value>Täytetäänkö kirjautumistiedot?</value>
   </data>
   <data name="CredentialManual" xml:space="preserve">
     <value>Syötä käsin</value>
@@ -318,11 +369,32 @@
   <data name="CredentialManualHint" xml:space="preserve">
     <value>Täytä lomake tallentamatta kirjautumistietoja.</value>
   </data>
+  <data name="CredentialMatchedSite" xml:space="preserve">
+    <value>Vastaava sivusto</value>
+  </data>
+  <data name="CredentialMissingHint" xml:space="preserve">
+    <value>Lisää käyttäjätunnus, niin voit täyttää molemmat kentät kerralla.</value>
+  </data>
+  <data name="CredentialMissingUsername" xml:space="preserve">
+    <value>Lisää käyttäjätunnus</value>
+  </data>
   <data name="CredentialNewLogin" xml:space="preserve">
     <value>Uudet kirjautumistiedot</value>
   </data>
+  <data name="CredentialNoAccount" xml:space="preserve">
+    <value>Ei käyttäjätunnusta</value>
+  </data>
+  <data name="CredentialNoConnections" xml:space="preserve">
+    <value>Tässä työtilassa ei ole sopivia PostgreSQL-yhteyksiä.</value>
+  </data>
+  <data name="CredentialNoEntry" xml:space="preserve">
+    <value>Tässä näkymässä ei ole merkintöjä.</value>
+  </data>
   <data name="CredentialNoForm" xml:space="preserve">
     <value>Sopivaa kirjautumislomaketta ei löytynyt. Jos lomakkeita on useita, valitse kenttä ja yritä uudelleen.</value>
+  </data>
+  <data name="CredentialNoLink" xml:space="preserve">
+    <value>Ei linkitettyjä yhteyksiä</value>
   </data>
   <data name="CredentialNoMatches" xml:space="preserve">
     <value>Tälle sivustolle ei ole tallennettu kirjautumistietoja.</value>
@@ -335,6 +407,12 @@
   </data>
   <data name="CredentialOnePassword" xml:space="preserve">
     <value>1Password</value>
+  </data>
+  <data name="CredentialOnlyLinked" xml:space="preserve">
+    <value>Vain Asura-sovelluksessa linkitetyt kohteet</value>
+  </data>
+  <data name="CredentialOtpReview" xml:space="preserve">
+    <value>Täytetäänkö koodi?</value>
   </data>
   <data name="CredentialOtpSecret" xml:space="preserve">
     <value>Määritysavain (Base32)</value>
@@ -360,8 +438,26 @@
   <data name="CredentialRemoveStorePrompt" xml:space="preserve">
     <value>Poistetaanko tämä holvi Asura-sovelluksesta?</value>
   </data>
+  <data name="CredentialReviewUse" xml:space="preserve">
+    <value>Tarkista…</value>
+  </data>
   <data name="CredentialScope" xml:space="preserve">
     <value>Käytettävissä</value>
+  </data>
+  <data name="CredentialSearch" xml:space="preserve">
+    <value>Hae tunnistetietoja</value>
+  </data>
+  <data name="CredentialShowAll" xml:space="preserve">
+    <value>Näytä kaikki merkinnät</value>
+  </data>
+  <data name="CredentialShowingUnlocked" xml:space="preserve">
+    <value>Näytetään avatut lähteet</value>
+  </data>
+  <data name="CredentialSiteHint" xml:space="preserve">
+    <value>Asura täyttää nämä kirjautumistiedot vain tällä sivustolla. Sivu voi lukea täytetyt arvot.</value>
+  </data>
+  <data name="CredentialSources" xml:space="preserve">
+    <value>Lähteet</value>
   </data>
   <data name="CredentialStore" xml:space="preserve">
     <value>Holvi</value>
@@ -372,11 +468,23 @@
   <data name="CredentialUnavailableManager" xml:space="preserve">
     <value>Yhdistä holvi asentamalla salasanojen hallintaohjelma ja sen komentorivityökalu.</value>
   </data>
+  <data name="CredentialUnlink" xml:space="preserve">
+    <value>Poista linkitys…</value>
+  </data>
+  <data name="CredentialUnlinkReview" xml:space="preserve">
+    <value>Poistetaanko kirjautumistietojen linkitys?</value>
+  </data>
   <data name="CredentialUnlock" xml:space="preserve">
     <value>Avaa lukitus</value>
   </data>
   <data name="CredentialUseOnce" xml:space="preserve">
     <value>Kenttä</value>
+  </data>
+  <data name="CredentialUsedBy" xml:space="preserve">
+    <value>Käytössä yhteyksissä</value>
+  </data>
+  <data name="CredentialWorkspaceOnly" xml:space="preserve">
+    <value>Vain {workspace}</value>
   </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Suora. Työtilan liikenne käyttää tämän tietokoneen omaa verkkoa.</value>

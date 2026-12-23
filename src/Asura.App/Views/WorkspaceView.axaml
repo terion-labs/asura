@@ -1102,6 +1102,8 @@
         </ScrollViewer>
       </Grid>
     </controls:SurfaceCard>
+    <Border x:Name="CredentialVeil" IsVisible="False" Grid.Row="1" Grid.RowSpan="3" Grid.ColumnSpan="2"
+        ZIndex="119" Background="{DynamicResource ShellScrimBrush}" />
     <views:CredentialDrawer x:Name="CredentialsDrawer" Grid.Row="2" Grid.ColumnSpan="2"
         HorizontalAlignment="Right" VerticalAlignment="Stretch" ZIndex="120"
         Margin="{controls:Inset Left=Sm, Right=Sm, Bottom=Sm}" IsVisible="False" />

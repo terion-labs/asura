@@ -249,6 +249,9 @@
   <data name="CredentialAllEntries" xml:space="preserve">
     <value>Alla poster</value>
   </data>
+  <data name="CredentialAllWorkspaces" xml:space="preserve">
+    <value>Alla arbetsytor</value>
+  </data>
   <data name="CredentialBitwarden" xml:space="preserve">
     <value>Bitwarden</value>
   </data>
@@ -267,6 +270,12 @@
   <data name="CredentialCode" xml:space="preserve">
     <value>Engångskod</value>
   </data>
+  <data name="CredentialCodeTime" xml:space="preserve">
+    <value>Koden upphör att gälla om {seconds} s.</value>
+  </data>
+  <data name="CredentialConnections" xml:space="preserve">
+    <value>Anslutningar…</value>
+  </data>
   <data name="CredentialDatabase" xml:space="preserve">
     <value>PostgreSQL</value>
   </data>
@@ -275,6 +284,9 @@
   </data>
   <data name="CredentialDeletePrompt" xml:space="preserve">
     <value>Ta bort den här inloggningen från Asura?</value>
+  </data>
+  <data name="CredentialEntryCount" xml:space="preserve">
+    <value>Poster · {count, number}</value>
   </data>
   <data name="CredentialFailed" xml:space="preserve">
     <value>Det gick inte att använda den här inloggningen. Kontrollera posten och lås upp valvet där den finns.</value>
@@ -288,8 +300,14 @@
   <data name="CredentialFillUsername" xml:space="preserve">
     <value>Fyll i användarnamn</value>
   </data>
+  <data name="CredentialFormHint" xml:space="preserve">
+    <value>Fyll i utan att skicka. Sidan kan läsa dessa värden.</value>
+  </data>
   <data name="CredentialHint" xml:space="preserve">
     <value>Öppna en inloggningssida med HTTPS eller välj en sparad PostgreSQL-anslutning.</value>
+  </data>
+  <data name="CredentialInUse" xml:space="preserve">
+    <value>Används</value>
   </data>
   <data name="CredentialIncorrectEntry" xml:space="preserve">
     <value>Kontrollera inloggningsuppgifterna och konfigurationsnyckeln.</value>
@@ -306,11 +324,44 @@
   <data name="CredentialLibrary" xml:space="preserve">
     <value>Valv och poster</value>
   </data>
+  <data name="CredentialLink" xml:space="preserve">
+    <value>Länka till anslutning…</value>
+  </data>
+  <data name="CredentialLinkHint" xml:space="preserve">
+    <value>Endast den här arbetsytan kan använda länken.</value>
+  </data>
   <data name="CredentialLinkLogin" xml:space="preserve">
     <value>Länka inloggning</value>
   </data>
+  <data name="CredentialLinkReview" xml:space="preserve">
+    <value>Länka den här inloggningen?</value>
+  </data>
+  <data name="CredentialLinkSaved" xml:space="preserve">
+    <value>Inloggningen har länkats.</value>
+  </data>
+  <data name="CredentialLinkedItems" xml:space="preserve">
+    <value>Länkade objekt</value>
+  </data>
+  <data name="CredentialLocalOnly" xml:space="preserve">
+    <value>Endast inloggningsuppgifter från Asura</value>
+  </data>
+  <data name="CredentialLock" xml:space="preserve">
+    <value>Lås valv</value>
+  </data>
   <data name="CredentialLockAll" xml:space="preserve">
     <value>Lås alla</value>
+  </data>
+  <data name="CredentialLocked" xml:space="preserve">
+    <value>Låst</value>
+  </data>
+  <data name="CredentialLockedStore" xml:space="preserve">
+    <value>Lås upp för att se poster.</value>
+  </data>
+  <data name="CredentialLogin" xml:space="preserve">
+    <value>Inloggning</value>
+  </data>
+  <data name="CredentialLoginReview" xml:space="preserve">
+    <value>Fylla i inloggningen?</value>
   </data>
   <data name="CredentialManual" xml:space="preserve">
     <value>Ange manuellt</value>
@@ -318,11 +369,32 @@
   <data name="CredentialManualHint" xml:space="preserve">
     <value>Fyll i formuläret utan att spara inloggningen.</value>
   </data>
+  <data name="CredentialMatchedSite" xml:space="preserve">
+    <value>Matchande webbplats</value>
+  </data>
+  <data name="CredentialMissingHint" xml:space="preserve">
+    <value>Lägg till ett användarnamn för att fylla i båda fälten samtidigt.</value>
+  </data>
+  <data name="CredentialMissingUsername" xml:space="preserve">
+    <value>Lägg till användarnamn</value>
+  </data>
   <data name="CredentialNewLogin" xml:space="preserve">
     <value>Ny inloggning</value>
   </data>
+  <data name="CredentialNoAccount" xml:space="preserve">
+    <value>Inget användarnamn</value>
+  </data>
+  <data name="CredentialNoConnections" xml:space="preserve">
+    <value>Inga lämpliga PostgreSQL-anslutningar i den här arbetsytan.</value>
+  </data>
+  <data name="CredentialNoEntry" xml:space="preserve">
+    <value>Inga poster i den här vyn.</value>
+  </data>
   <data name="CredentialNoForm" xml:space="preserve">
     <value>Inget matchande inloggningsformulär hittades. Om det finns flera väljer du ett fält och försöker igen.</value>
+  </data>
+  <data name="CredentialNoLink" xml:space="preserve">
+    <value>Inga länkade anslutningar</value>
   </data>
   <data name="CredentialNoMatches" xml:space="preserve">
     <value>Inga sparade inloggningar för den här webbplatsen.</value>
@@ -335,6 +407,12 @@
   </data>
   <data name="CredentialOnePassword" xml:space="preserve">
     <value>1Password</value>
+  </data>
+  <data name="CredentialOnlyLinked" xml:space="preserve">
+    <value>Endast objekt länkade i Asura</value>
+  </data>
+  <data name="CredentialOtpReview" xml:space="preserve">
+    <value>Fylla i koden?</value>
   </data>
   <data name="CredentialOtpSecret" xml:space="preserve">
     <value>Konfigurationsnyckel (Base32)</value>
@@ -360,8 +438,26 @@
   <data name="CredentialRemoveStorePrompt" xml:space="preserve">
     <value>Ta bort det här valvet från Asura?</value>
   </data>
+  <data name="CredentialReviewUse" xml:space="preserve">
+    <value>Granska…</value>
+  </data>
   <data name="CredentialScope" xml:space="preserve">
     <value>Tillgänglig i</value>
+  </data>
+  <data name="CredentialSearch" xml:space="preserve">
+    <value>Sök inloggningsuppgifter</value>
+  </data>
+  <data name="CredentialShowAll" xml:space="preserve">
+    <value>Visa alla poster</value>
+  </data>
+  <data name="CredentialShowingUnlocked" xml:space="preserve">
+    <value>Visar upplåsta källor</value>
+  </data>
+  <data name="CredentialSiteHint" xml:space="preserve">
+    <value>Asura fyller bara i den här inloggningen på den här webbplatsen. Sidan kan läsa de ifyllda värdena.</value>
+  </data>
+  <data name="CredentialSources" xml:space="preserve">
+    <value>Källor</value>
   </data>
   <data name="CredentialStore" xml:space="preserve">
     <value>Valv</value>
@@ -372,11 +468,23 @@
   <data name="CredentialUnavailableManager" xml:space="preserve">
     <value>Installera lösenordshanteraren och dess kommandoradsverktyg för att ansluta det här valvet.</value>
   </data>
+  <data name="CredentialUnlink" xml:space="preserve">
+    <value>Ta bort länk…</value>
+  </data>
+  <data name="CredentialUnlinkReview" xml:space="preserve">
+    <value>Ta bort länken till den här inloggningen?</value>
+  </data>
   <data name="CredentialUnlock" xml:space="preserve">
     <value>Lås upp</value>
   </data>
   <data name="CredentialUseOnce" xml:space="preserve">
     <value>Fält</value>
+  </data>
+  <data name="CredentialUsedBy" xml:space="preserve">
+    <value>Används av</value>
+  </data>
+  <data name="CredentialWorkspaceOnly" xml:space="preserve">
+    <value>Endast {workspace}</value>
   </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Direkt. Arbetsytans trafik använder den här datorns eget nätverk.</value>

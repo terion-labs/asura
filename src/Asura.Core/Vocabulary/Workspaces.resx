@@ -290,6 +290,10 @@
     <value>All Entries</value>
     <comment>Filter that includes entries from every visible store</comment>
   </data>
+  <data name="CredentialAllWorkspaces" xml:space="preserve">
+    <value>All workspaces</value>
+    <comment>Availability label for a global credential store</comment>
+  </data>
   <data name="CredentialBitwarden" xml:space="preserve">
     <value>Bitwarden</value>
     <comment>Name of the password manager, keep unchanged</comment>
@@ -314,6 +318,14 @@
     <value>One-time code</value>
     <comment>One-time sign-in code supplied by a password manager in the workspace drawer</comment>
   </data>
+  <data name="CredentialCodeTime" xml:space="preserve">
+    <value>Code expires in {seconds} s.</value>
+    <comment>Countdown in the one-time code review, seconds is the remaining time in seconds</comment>
+  </data>
+  <data name="CredentialConnections" xml:space="preserve">
+    <value>Connections…</value>
+    <comment>Button to manage the saved connections linked to this login</comment>
+  </data>
   <data name="CredentialDatabase" xml:space="preserve">
     <value>PostgreSQL</value>
     <comment>Name of the supported database engine, keep unchanged</comment>
@@ -325,6 +337,10 @@
   <data name="CredentialDeletePrompt" xml:space="preserve">
     <value>Delete this login from Asura?</value>
     <comment>Confirmation before deleting a saved login</comment>
+  </data>
+  <data name="CredentialEntryCount" xml:space="preserve">
+    <value>Entries · {count, number}</value>
+    <comment>Library summary, count is the number of entries in the selected store</comment>
   </data>
   <data name="CredentialFailed" xml:space="preserve">
     <value>Couldn’t use this login. Check the entry and unlock its store.</value>
@@ -342,9 +358,17 @@
     <value>Fill Username</value>
     <comment>Action to fill the username field on the active page</comment>
   </data>
+  <data name="CredentialFormHint" xml:space="preserve">
+    <value>Fill without submitting. The page can read these values.</value>
+    <comment>What happens after approval in the browser fill dialog</comment>
+  </data>
   <data name="CredentialHint" xml:space="preserve">
     <value>Open an HTTPS sign-in page or select a saved PostgreSQL connection.</value>
     <comment>Prompt when the active panel has no supported destination</comment>
+  </data>
+  <data name="CredentialInUse" xml:space="preserve">
+    <value>In Use</value>
+    <comment>Section in the credential library for entries currently in use</comment>
   </data>
   <data name="CredentialIncorrectEntry" xml:space="preserve">
     <value>Check the login details and the setup key.</value>
@@ -366,13 +390,57 @@
     <value>Stores &amp; Entries</value>
     <comment>Navigation label for the list of credential stores and saved entries</comment>
   </data>
+  <data name="CredentialLink" xml:space="preserve">
+    <value>Link to Connection…</value>
+    <comment>Button to choose a connection to link to the selected login</comment>
+  </data>
+  <data name="CredentialLinkHint" xml:space="preserve">
+    <value>Only this workspace can use this link.</value>
+    <comment>Scope explanation in the connection link editor</comment>
+  </data>
   <data name="CredentialLinkLogin" xml:space="preserve">
     <value>Link Login</value>
     <comment>Action to link a login from an external password manager</comment>
   </data>
+  <data name="CredentialLinkReview" xml:space="preserve">
+    <value>Link this login?</value>
+    <comment>Confirmation heading before linking a saved login to a connection</comment>
+  </data>
+  <data name="CredentialLinkSaved" xml:space="preserve">
+    <value>Login linked.</value>
+    <comment>Confirmation after linking an entry to a saved connection</comment>
+  </data>
+  <data name="CredentialLinkedItems" xml:space="preserve">
+    <value>Linked items</value>
+    <comment>Heading of the list of items linked to this credential</comment>
+  </data>
+  <data name="CredentialLocalOnly" xml:space="preserve">
+    <value>Asura credentials only</value>
+    <comment>Clarifies which system store entries appear in the library</comment>
+  </data>
+  <data name="CredentialLock" xml:space="preserve">
+    <value>Lock Store</value>
+    <comment>Button to lock the selected credential store</comment>
+  </data>
   <data name="CredentialLockAll" xml:space="preserve">
     <value>Lock All</value>
     <comment>Button to lock all credential stores</comment>
+  </data>
+  <data name="CredentialLocked" xml:space="preserve">
+    <value>Locked</value>
+    <comment>State label for a locked credential store</comment>
+  </data>
+  <data name="CredentialLockedStore" xml:space="preserve">
+    <value>Unlock to see entries.</value>
+    <comment>Hint for a locked credential source</comment>
+  </data>
+  <data name="CredentialLogin" xml:space="preserve">
+    <value>Login</value>
+    <comment>Heading of the selected login in the credential library</comment>
+  </data>
+  <data name="CredentialLoginReview" xml:space="preserve">
+    <value>Fill login?</value>
+    <comment>Confirmation heading before filling the login form on a website</comment>
   </data>
   <data name="CredentialManual" xml:space="preserve">
     <value>Enter Manually</value>
@@ -382,13 +450,41 @@
     <value>Fill this form without saving the login.</value>
     <comment>Hint for manual form completion</comment>
   </data>
+  <data name="CredentialMatchedSite" xml:space="preserve">
+    <value>Matching site</value>
+    <comment>Label for the website matching a saved login</comment>
+  </data>
+  <data name="CredentialMissingHint" xml:space="preserve">
+    <value>Add a username to fill both fields together.</value>
+    <comment>Hint for a password entry without a username</comment>
+  </data>
+  <data name="CredentialMissingUsername" xml:space="preserve">
+    <value>Add Username</value>
+    <comment>Button to add a missing username to a login</comment>
+  </data>
   <data name="CredentialNewLogin" xml:space="preserve">
     <value>New Login</value>
     <comment>Action to add a sign-in entry</comment>
   </data>
+  <data name="CredentialNoAccount" xml:space="preserve">
+    <value>No username</value>
+    <comment>Shown when the login has no username</comment>
+  </data>
+  <data name="CredentialNoConnections" xml:space="preserve">
+    <value>No eligible PostgreSQL connections in this workspace.</value>
+    <comment>Empty state when no saved connections can accept a login</comment>
+  </data>
+  <data name="CredentialNoEntry" xml:space="preserve">
+    <value>No entries in this view.</value>
+    <comment>Empty state for the active filter in the credential library</comment>
+  </data>
   <data name="CredentialNoForm" xml:space="preserve">
     <value>No matching sign-in form. If there’s more than one, select a field and try again.</value>
     <comment>Message when the page has no unambiguous sign-in target</comment>
+  </data>
+  <data name="CredentialNoLink" xml:space="preserve">
+    <value>No linked connections</value>
+    <comment>Empty state when this login has no linked connections</comment>
   </data>
   <data name="CredentialNoMatches" xml:space="preserve">
     <value>No saved logins for this site.</value>
@@ -405,6 +501,14 @@
   <data name="CredentialOnePassword" xml:space="preserve">
     <value>1Password</value>
     <comment>Name of the password manager, keep unchanged</comment>
+  </data>
+  <data name="CredentialOnlyLinked" xml:space="preserve">
+    <value>Only items linked in Asura</value>
+    <comment>Describes an external source whose entries must be linked individually</comment>
+  </data>
+  <data name="CredentialOtpReview" xml:space="preserve">
+    <value>Fill code?</value>
+    <comment>Confirmation heading before filling a one-time code on a website</comment>
   </data>
   <data name="CredentialOtpSecret" xml:space="preserve">
     <value>Setup key (Base32)</value>
@@ -438,9 +542,33 @@
     <value>Remove this store from Asura?</value>
     <comment>Confirmation before removing a credential store</comment>
   </data>
+  <data name="CredentialReviewUse" xml:space="preserve">
+    <value>Review…</value>
+    <comment>Button to review the selected login before using it</comment>
+  </data>
   <data name="CredentialScope" xml:space="preserve">
     <value>Available in</value>
     <comment>Label for choosing the workspaces that can use a saved credential</comment>
+  </data>
+  <data name="CredentialSearch" xml:space="preserve">
+    <value>Search credentials</value>
+    <comment>Placeholder for the search field in the credential library</comment>
+  </data>
+  <data name="CredentialShowAll" xml:space="preserve">
+    <value>Show All Entries</value>
+    <comment>Button that clears the current filter and displays the complete library</comment>
+  </data>
+  <data name="CredentialShowingUnlocked" xml:space="preserve">
+    <value>Showing unlocked sources</value>
+    <comment>Summary when the list excludes locked sources</comment>
+  </data>
+  <data name="CredentialSiteHint" xml:space="preserve">
+    <value>Asura fills this login only on this site. The page can read filled values.</value>
+    <comment>Site restriction and disclosure on the login details page</comment>
+  </data>
+  <data name="CredentialSources" xml:space="preserve">
+    <value>Sources</value>
+    <comment>Heading above the credential stores in the library sidebar</comment>
   </data>
   <data name="CredentialStore" xml:space="preserve">
     <value>Store</value>
@@ -454,6 +582,14 @@
     <value>Install the password manager and its command-line tool to connect this store.</value>
     <comment>Connection guidance when the selected password manager is unavailable</comment>
   </data>
+  <data name="CredentialUnlink" xml:space="preserve">
+    <value>Unlink…</value>
+    <comment>Button to review removal of the link between a credential and a connection</comment>
+  </data>
+  <data name="CredentialUnlinkReview" xml:space="preserve">
+    <value>Unlink this login?</value>
+    <comment>Confirmation heading before disconnecting a login from a connection</comment>
+  </data>
   <data name="CredentialUnlock" xml:space="preserve">
     <value>Unlock</value>
     <comment>Button to unlock a selected credential store</comment>
@@ -461,6 +597,14 @@
   <data name="CredentialUseOnce" xml:space="preserve">
     <value>Field</value>
     <comment>Label for choosing which sign-in field to fill</comment>
+  </data>
+  <data name="CredentialUsedBy" xml:space="preserve">
+    <value>Used by</value>
+    <comment>Heading above the connections using this login</comment>
+  </data>
+  <data name="CredentialWorkspaceOnly" xml:space="preserve">
+    <value>{workspace} only</value>
+    <comment>Scope label for a private store, workspace is the name of its workspace</comment>
   </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Direct. Workspace traffic uses this computer's own network.</value>

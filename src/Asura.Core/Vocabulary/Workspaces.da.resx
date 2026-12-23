@@ -249,6 +249,9 @@
   <data name="CredentialAllEntries" xml:space="preserve">
     <value>Alle poster</value>
   </data>
+  <data name="CredentialAllWorkspaces" xml:space="preserve">
+    <value>Alle arbejdsområder</value>
+  </data>
   <data name="CredentialBitwarden" xml:space="preserve">
     <value>Bitwarden</value>
   </data>
@@ -267,6 +270,12 @@
   <data name="CredentialCode" xml:space="preserve">
     <value>Engangskode</value>
   </data>
+  <data name="CredentialCodeTime" xml:space="preserve">
+    <value>Koden udløber om {seconds} sek.</value>
+  </data>
+  <data name="CredentialConnections" xml:space="preserve">
+    <value>Forbindelser…</value>
+  </data>
   <data name="CredentialDatabase" xml:space="preserve">
     <value>PostgreSQL</value>
   </data>
@@ -275,6 +284,9 @@
   </data>
   <data name="CredentialDeletePrompt" xml:space="preserve">
     <value>Vil du slette dette login fra Asura?</value>
+  </data>
+  <data name="CredentialEntryCount" xml:space="preserve">
+    <value>Poster · {count, number}</value>
   </data>
   <data name="CredentialFailed" xml:space="preserve">
     <value>Dette login kunne ikke bruges. Kontrollér posten, og lås dens boks op.</value>
@@ -288,8 +300,14 @@
   <data name="CredentialFillUsername" xml:space="preserve">
     <value>Udfyld brugernavn</value>
   </data>
+  <data name="CredentialFormHint" xml:space="preserve">
+    <value>Udfyld uden at sende. Siden kan læse disse værdier.</value>
+  </data>
   <data name="CredentialHint" xml:space="preserve">
     <value>Åbn en loginside med HTTPS, eller vælg en gemt PostgreSQL-forbindelse.</value>
+  </data>
+  <data name="CredentialInUse" xml:space="preserve">
+    <value>I brug</value>
   </data>
   <data name="CredentialIncorrectEntry" xml:space="preserve">
     <value>Kontrollér loginoplysningerne og konfigurationsnøglen.</value>
@@ -306,11 +324,44 @@
   <data name="CredentialLibrary" xml:space="preserve">
     <value>Bokse og poster</value>
   </data>
+  <data name="CredentialLink" xml:space="preserve">
+    <value>Knyt til forbindelse…</value>
+  </data>
+  <data name="CredentialLinkHint" xml:space="preserve">
+    <value>Kun dette arbejdsområde kan bruge denne tilknytning.</value>
+  </data>
   <data name="CredentialLinkLogin" xml:space="preserve">
     <value>Tilknyt login</value>
   </data>
+  <data name="CredentialLinkReview" xml:space="preserve">
+    <value>Tilknyt dette login?</value>
+  </data>
+  <data name="CredentialLinkSaved" xml:space="preserve">
+    <value>Login tilknyttet.</value>
+  </data>
+  <data name="CredentialLinkedItems" xml:space="preserve">
+    <value>Tilknyttede elementer</value>
+  </data>
+  <data name="CredentialLocalOnly" xml:space="preserve">
+    <value>Kun legitimationsoplysninger fra Asura</value>
+  </data>
+  <data name="CredentialLock" xml:space="preserve">
+    <value>Lås boks</value>
+  </data>
   <data name="CredentialLockAll" xml:space="preserve">
     <value>Lås alle</value>
+  </data>
+  <data name="CredentialLocked" xml:space="preserve">
+    <value>Låst</value>
+  </data>
+  <data name="CredentialLockedStore" xml:space="preserve">
+    <value>Lås op for at se poster.</value>
+  </data>
+  <data name="CredentialLogin" xml:space="preserve">
+    <value>Login</value>
+  </data>
+  <data name="CredentialLoginReview" xml:space="preserve">
+    <value>Udfyld login?</value>
   </data>
   <data name="CredentialManual" xml:space="preserve">
     <value>Indtast manuelt</value>
@@ -318,11 +369,32 @@
   <data name="CredentialManualHint" xml:space="preserve">
     <value>Udfyld formularen uden at gemme dit login.</value>
   </data>
+  <data name="CredentialMatchedSite" xml:space="preserve">
+    <value>Matchende websted</value>
+  </data>
+  <data name="CredentialMissingHint" xml:space="preserve">
+    <value>Tilføj et brugernavn for at udfylde begge felter på én gang.</value>
+  </data>
+  <data name="CredentialMissingUsername" xml:space="preserve">
+    <value>Tilføj brugernavn</value>
+  </data>
   <data name="CredentialNewLogin" xml:space="preserve">
     <value>Nyt login</value>
   </data>
+  <data name="CredentialNoAccount" xml:space="preserve">
+    <value>Intet brugernavn</value>
+  </data>
+  <data name="CredentialNoConnections" xml:space="preserve">
+    <value>Ingen egnede PostgreSQL-forbindelser i dette arbejdsområde.</value>
+  </data>
+  <data name="CredentialNoEntry" xml:space="preserve">
+    <value>Ingen poster i denne visning.</value>
+  </data>
   <data name="CredentialNoForm" xml:space="preserve">
     <value>Ingen matchende loginformular. Hvis der er flere, skal du vælge et felt og prøve igen.</value>
+  </data>
+  <data name="CredentialNoLink" xml:space="preserve">
+    <value>Ingen tilknyttede forbindelser</value>
   </data>
   <data name="CredentialNoMatches" xml:space="preserve">
     <value>Ingen gemte login til dette websted.</value>
@@ -335,6 +407,12 @@
   </data>
   <data name="CredentialOnePassword" xml:space="preserve">
     <value>1Password</value>
+  </data>
+  <data name="CredentialOnlyLinked" xml:space="preserve">
+    <value>Kun poster tilknyttet i Asura</value>
+  </data>
+  <data name="CredentialOtpReview" xml:space="preserve">
+    <value>Udfyld kode?</value>
   </data>
   <data name="CredentialOtpSecret" xml:space="preserve">
     <value>Konfigurationsnøgle (Base32)</value>
@@ -360,8 +438,26 @@
   <data name="CredentialRemoveStorePrompt" xml:space="preserve">
     <value>Vil du fjerne denne boks fra Asura?</value>
   </data>
+  <data name="CredentialReviewUse" xml:space="preserve">
+    <value>Gennemgå…</value>
+  </data>
   <data name="CredentialScope" xml:space="preserve">
     <value>Tilgængelig i</value>
+  </data>
+  <data name="CredentialSearch" xml:space="preserve">
+    <value>Søg i legitimationsoplysninger</value>
+  </data>
+  <data name="CredentialShowAll" xml:space="preserve">
+    <value>Vis alle poster</value>
+  </data>
+  <data name="CredentialShowingUnlocked" xml:space="preserve">
+    <value>Viser ulåste kilder</value>
+  </data>
+  <data name="CredentialSiteHint" xml:space="preserve">
+    <value>Asura udfylder kun dette login på dette websted. Siden kan læse de udfyldte værdier.</value>
+  </data>
+  <data name="CredentialSources" xml:space="preserve">
+    <value>Kilder</value>
   </data>
   <data name="CredentialStore" xml:space="preserve">
     <value>Boks</value>
@@ -372,11 +468,23 @@
   <data name="CredentialUnavailableManager" xml:space="preserve">
     <value>Installér adgangskodeadministratoren og dens kommandolinjeværktøj for at tilslutte denne boks.</value>
   </data>
+  <data name="CredentialUnlink" xml:space="preserve">
+    <value>Fjern tilknytning…</value>
+  </data>
+  <data name="CredentialUnlinkReview" xml:space="preserve">
+    <value>Fjern tilknytningen til dette login?</value>
+  </data>
   <data name="CredentialUnlock" xml:space="preserve">
     <value>Lås op</value>
   </data>
   <data name="CredentialUseOnce" xml:space="preserve">
     <value>Felt</value>
+  </data>
+  <data name="CredentialUsedBy" xml:space="preserve">
+    <value>Bruges af</value>
+  </data>
+  <data name="CredentialWorkspaceOnly" xml:space="preserve">
+    <value>Kun {workspace}</value>
   </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Direkte. Arbejdsområdets trafik bruger denne computers eget netværk.</value>

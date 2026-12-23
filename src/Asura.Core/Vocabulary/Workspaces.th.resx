@@ -249,6 +249,9 @@
   <data name="CredentialAllEntries" xml:space="preserve">
     <value>รายการทั้งหมด</value>
   </data>
+  <data name="CredentialAllWorkspaces" xml:space="preserve">
+    <value>ทุกพื้นที่ทำงาน</value>
+  </data>
   <data name="CredentialBitwarden" xml:space="preserve">
     <value>Bitwarden</value>
   </data>
@@ -267,6 +270,12 @@
   <data name="CredentialCode" xml:space="preserve">
     <value>รหัสแบบใช้ครั้งเดียว</value>
   </data>
+  <data name="CredentialCodeTime" xml:space="preserve">
+    <value>รหัสจะหมดอายุใน {seconds} วินาที</value>
+  </data>
+  <data name="CredentialConnections" xml:space="preserve">
+    <value>การเชื่อมต่อ…</value>
+  </data>
   <data name="CredentialDatabase" xml:space="preserve">
     <value>PostgreSQL</value>
   </data>
@@ -275,6 +284,9 @@
   </data>
   <data name="CredentialDeletePrompt" xml:space="preserve">
     <value>ลบข้อมูลเข้าสู่ระบบนี้ออกจาก Asura หรือไม่</value>
+  </data>
+  <data name="CredentialEntryCount" xml:space="preserve">
+    <value>รายการ · {count, number}</value>
   </data>
   <data name="CredentialFailed" xml:space="preserve">
     <value>ใช้ข้อมูลเข้าสู่ระบบนี้ไม่ได้ โปรดตรวจสอบรายการและปลดล็อกคลังที่เก็บรายการนี้</value>
@@ -288,8 +300,14 @@
   <data name="CredentialFillUsername" xml:space="preserve">
     <value>กรอกชื่อผู้ใช้</value>
   </data>
+  <data name="CredentialFormHint" xml:space="preserve">
+    <value>กรอกโดยไม่ส่ง หน้าเว็บสามารถอ่านค่าเหล่านี้ได้</value>
+  </data>
   <data name="CredentialHint" xml:space="preserve">
     <value>เปิดหน้าลงชื่อเข้าใช้ผ่าน HTTPS หรือเลือกการเชื่อมต่อ PostgreSQL ที่บันทึกไว้</value>
+  </data>
+  <data name="CredentialInUse" xml:space="preserve">
+    <value>กำลังใช้งาน</value>
   </data>
   <data name="CredentialIncorrectEntry" xml:space="preserve">
     <value>ตรวจสอบข้อมูลเข้าสู่ระบบและคีย์การตั้งค่า</value>
@@ -306,11 +324,44 @@
   <data name="CredentialLibrary" xml:space="preserve">
     <value>คลังและรายการ</value>
   </data>
+  <data name="CredentialLink" xml:space="preserve">
+    <value>เชื่อมโยงกับการเชื่อมต่อ…</value>
+  </data>
+  <data name="CredentialLinkHint" xml:space="preserve">
+    <value>ใช้การเชื่อมโยงนี้ได้เฉพาะในพื้นที่ทำงานนี้เท่านั้น</value>
+  </data>
   <data name="CredentialLinkLogin" xml:space="preserve">
     <value>เชื่อมโยงข้อมูลเข้าสู่ระบบ</value>
   </data>
+  <data name="CredentialLinkReview" xml:space="preserve">
+    <value>เชื่อมโยงข้อมูลเข้าสู่ระบบนี้หรือไม่</value>
+  </data>
+  <data name="CredentialLinkSaved" xml:space="preserve">
+    <value>เชื่อมโยงข้อมูลเข้าสู่ระบบแล้ว</value>
+  </data>
+  <data name="CredentialLinkedItems" xml:space="preserve">
+    <value>รายการที่เชื่อมโยง</value>
+  </data>
+  <data name="CredentialLocalOnly" xml:space="preserve">
+    <value>เฉพาะข้อมูลรับรองของ Asura</value>
+  </data>
+  <data name="CredentialLock" xml:space="preserve">
+    <value>ล็อกคลัง</value>
+  </data>
   <data name="CredentialLockAll" xml:space="preserve">
     <value>ล็อกทั้งหมด</value>
+  </data>
+  <data name="CredentialLocked" xml:space="preserve">
+    <value>ล็อกอยู่</value>
+  </data>
+  <data name="CredentialLockedStore" xml:space="preserve">
+    <value>ปลดล็อกเพื่อดูรายการ</value>
+  </data>
+  <data name="CredentialLogin" xml:space="preserve">
+    <value>ข้อมูลเข้าสู่ระบบ</value>
+  </data>
+  <data name="CredentialLoginReview" xml:space="preserve">
+    <value>กรอกข้อมูลเข้าสู่ระบบหรือไม่</value>
   </data>
   <data name="CredentialManual" xml:space="preserve">
     <value>ป้อนเอง</value>
@@ -318,11 +369,32 @@
   <data name="CredentialManualHint" xml:space="preserve">
     <value>กรอกแบบฟอร์มนี้โดยไม่บันทึกข้อมูลเข้าสู่ระบบ</value>
   </data>
+  <data name="CredentialMatchedSite" xml:space="preserve">
+    <value>เว็บไซต์ที่ตรงกัน</value>
+  </data>
+  <data name="CredentialMissingHint" xml:space="preserve">
+    <value>เพิ่มชื่อผู้ใช้เพื่อกรอกทั้งสองช่องพร้อมกัน</value>
+  </data>
+  <data name="CredentialMissingUsername" xml:space="preserve">
+    <value>เพิ่มชื่อผู้ใช้</value>
+  </data>
   <data name="CredentialNewLogin" xml:space="preserve">
     <value>ข้อมูลเข้าสู่ระบบใหม่</value>
   </data>
+  <data name="CredentialNoAccount" xml:space="preserve">
+    <value>ไม่มีชื่อผู้ใช้</value>
+  </data>
+  <data name="CredentialNoConnections" xml:space="preserve">
+    <value>ไม่มีการเชื่อมต่อ PostgreSQL ที่ใช้ได้ในพื้นที่ทำงานนี้</value>
+  </data>
+  <data name="CredentialNoEntry" xml:space="preserve">
+    <value>ไม่มีรายการในมุมมองนี้</value>
+  </data>
   <data name="CredentialNoForm" xml:space="preserve">
     <value>ไม่พบแบบฟอร์มเข้าสู่ระบบที่ตรงกัน หากมีหลายแบบฟอร์ม ให้เลือกช่องแล้วลองอีกครั้ง</value>
+  </data>
+  <data name="CredentialNoLink" xml:space="preserve">
+    <value>ไม่มีการเชื่อมต่อที่เชื่อมโยงไว้</value>
   </data>
   <data name="CredentialNoMatches" xml:space="preserve">
     <value>ไม่มีข้อมูลเข้าสู่ระบบที่บันทึกไว้สำหรับเว็บไซต์นี้</value>
@@ -335,6 +407,12 @@
   </data>
   <data name="CredentialOnePassword" xml:space="preserve">
     <value>1Password</value>
+  </data>
+  <data name="CredentialOnlyLinked" xml:space="preserve">
+    <value>เฉพาะรายการที่เชื่อมโยงใน Asura</value>
+  </data>
+  <data name="CredentialOtpReview" xml:space="preserve">
+    <value>กรอกรหัสหรือไม่</value>
   </data>
   <data name="CredentialOtpSecret" xml:space="preserve">
     <value>คีย์การตั้งค่า (Base32)</value>
@@ -360,8 +438,26 @@
   <data name="CredentialRemoveStorePrompt" xml:space="preserve">
     <value>นำคลังนี้ออกจาก Asura หรือไม่</value>
   </data>
+  <data name="CredentialReviewUse" xml:space="preserve">
+    <value>ตรวจสอบ…</value>
+  </data>
   <data name="CredentialScope" xml:space="preserve">
     <value>ใช้ได้ใน</value>
+  </data>
+  <data name="CredentialSearch" xml:space="preserve">
+    <value>ค้นหาข้อมูลรับรอง</value>
+  </data>
+  <data name="CredentialShowAll" xml:space="preserve">
+    <value>แสดงรายการทั้งหมด</value>
+  </data>
+  <data name="CredentialShowingUnlocked" xml:space="preserve">
+    <value>แสดงแหล่งที่มาที่ปลดล็อกแล้ว</value>
+  </data>
+  <data name="CredentialSiteHint" xml:space="preserve">
+    <value>Asura จะกรอกข้อมูลเข้าสู่ระบบนี้บนเว็บไซต์นี้เท่านั้น หน้าเว็บสามารถอ่านค่าที่กรอกได้</value>
+  </data>
+  <data name="CredentialSources" xml:space="preserve">
+    <value>แหล่งที่มา</value>
   </data>
   <data name="CredentialStore" xml:space="preserve">
     <value>คลัง</value>
@@ -372,11 +468,23 @@
   <data name="CredentialUnavailableManager" xml:space="preserve">
     <value>ติดตั้งเครื่องมือจัดการรหัสผ่านและเครื่องมือบรรทัดคำสั่งที่มาพร้อมกันเพื่อเชื่อมต่อคลังนี้</value>
   </data>
+  <data name="CredentialUnlink" xml:space="preserve">
+    <value>ยกเลิกการเชื่อมโยง…</value>
+  </data>
+  <data name="CredentialUnlinkReview" xml:space="preserve">
+    <value>ยกเลิกการเชื่อมโยงข้อมูลเข้าสู่ระบบนี้หรือไม่</value>
+  </data>
   <data name="CredentialUnlock" xml:space="preserve">
     <value>ปลดล็อก</value>
   </data>
   <data name="CredentialUseOnce" xml:space="preserve">
     <value>ช่อง</value>
+  </data>
+  <data name="CredentialUsedBy" xml:space="preserve">
+    <value>ใช้โดย</value>
+  </data>
+  <data name="CredentialWorkspaceOnly" xml:space="preserve">
+    <value>เฉพาะ {workspace}</value>
   </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>โดยตรง ทราฟฟิกของพื้นที่ทำงานจะใช้เครือข่ายของเครื่องนี้เอง</value>

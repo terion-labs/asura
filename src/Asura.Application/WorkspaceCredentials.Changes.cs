@@ -192,7 +192,8 @@ public sealed partial class WorkspaceCredentials
 
         try
         {
-            if (!await CurrentAsync(workspace, selected, session.Token).ConfigureAwait(false))
+            if (!await CurrentAsync(workspace, selected, session.Token).ConfigureAwait(false)
+                || !await RemovePreferenceAsync(workspace, selected, session.Token).ConfigureAwait(false))
             {
                 return false;
             }

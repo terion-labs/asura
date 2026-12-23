@@ -249,6 +249,9 @@
   <data name="CredentialAllEntries" xml:space="preserve">
     <value>すべてのエントリ</value>
   </data>
+  <data name="CredentialAllWorkspaces" xml:space="preserve">
+    <value>すべてのワークスペース</value>
+  </data>
   <data name="CredentialBitwarden" xml:space="preserve">
     <value>Bitwarden</value>
   </data>
@@ -267,6 +270,12 @@
   <data name="CredentialCode" xml:space="preserve">
     <value>ワンタイムコード</value>
   </data>
+  <data name="CredentialCodeTime" xml:space="preserve">
+    <value>コードの有効期限まであと {seconds} 秒です。</value>
+  </data>
+  <data name="CredentialConnections" xml:space="preserve">
+    <value>接続…</value>
+  </data>
   <data name="CredentialDatabase" xml:space="preserve">
     <value>PostgreSQL</value>
   </data>
@@ -275,6 +284,9 @@
   </data>
   <data name="CredentialDeletePrompt" xml:space="preserve">
     <value>このログイン情報を Asura から削除しますか？</value>
+  </data>
+  <data name="CredentialEntryCount" xml:space="preserve">
+    <value>エントリ · {count, number}</value>
   </data>
   <data name="CredentialFailed" xml:space="preserve">
     <value>このログイン情報を使用できませんでした。エントリを確認し、保管庫のロックを解除してください。</value>
@@ -288,8 +300,14 @@
   <data name="CredentialFillUsername" xml:space="preserve">
     <value>ユーザー名を入力</value>
   </data>
+  <data name="CredentialFormHint" xml:space="preserve">
+    <value>送信せずに入力します。ページはこれらの値を読み取れます。</value>
+  </data>
   <data name="CredentialHint" xml:space="preserve">
     <value>HTTPS のログインページを開くか、保存済みの PostgreSQL 接続を選択してください。</value>
+  </data>
+  <data name="CredentialInUse" xml:space="preserve">
+    <value>使用中</value>
   </data>
   <data name="CredentialIncorrectEntry" xml:space="preserve">
     <value>ログイン情報とセットアップキーを確認してください。</value>
@@ -306,11 +324,44 @@
   <data name="CredentialLibrary" xml:space="preserve">
     <value>保管庫とエントリ</value>
   </data>
+  <data name="CredentialLink" xml:space="preserve">
+    <value>接続にリンク…</value>
+  </data>
+  <data name="CredentialLinkHint" xml:space="preserve">
+    <value>このリンクを使用できるのは、このワークスペースだけです。</value>
+  </data>
   <data name="CredentialLinkLogin" xml:space="preserve">
     <value>ログイン情報をリンク</value>
   </data>
+  <data name="CredentialLinkReview" xml:space="preserve">
+    <value>このログイン情報をリンクしますか？</value>
+  </data>
+  <data name="CredentialLinkSaved" xml:space="preserve">
+    <value>ログイン情報をリンクしました。</value>
+  </data>
+  <data name="CredentialLinkedItems" xml:space="preserve">
+    <value>リンク済みのアイテム</value>
+  </data>
+  <data name="CredentialLocalOnly" xml:space="preserve">
+    <value>Asura の資格情報のみ</value>
+  </data>
+  <data name="CredentialLock" xml:space="preserve">
+    <value>保管庫をロック</value>
+  </data>
   <data name="CredentialLockAll" xml:space="preserve">
     <value>すべてロック</value>
+  </data>
+  <data name="CredentialLocked" xml:space="preserve">
+    <value>ロック中</value>
+  </data>
+  <data name="CredentialLockedStore" xml:space="preserve">
+    <value>ロックを解除するとエントリが表示されます。</value>
+  </data>
+  <data name="CredentialLogin" xml:space="preserve">
+    <value>ログイン</value>
+  </data>
+  <data name="CredentialLoginReview" xml:space="preserve">
+    <value>ログイン情報を入力しますか？</value>
   </data>
   <data name="CredentialManual" xml:space="preserve">
     <value>手動で入力</value>
@@ -318,11 +369,32 @@
   <data name="CredentialManualHint" xml:space="preserve">
     <value>ログイン情報を保存せずにこのフォームに入力します。</value>
   </data>
+  <data name="CredentialMatchedSite" xml:space="preserve">
+    <value>一致するサイト</value>
+  </data>
+  <data name="CredentialMissingHint" xml:space="preserve">
+    <value>ユーザー名を追加すると、両方の欄にまとめて入力できます。</value>
+  </data>
+  <data name="CredentialMissingUsername" xml:space="preserve">
+    <value>ユーザー名を追加</value>
+  </data>
   <data name="CredentialNewLogin" xml:space="preserve">
     <value>新しいログイン情報</value>
   </data>
+  <data name="CredentialNoAccount" xml:space="preserve">
+    <value>ユーザー名なし</value>
+  </data>
+  <data name="CredentialNoConnections" xml:space="preserve">
+    <value>このワークスペースに対象の PostgreSQL 接続はありません。</value>
+  </data>
+  <data name="CredentialNoEntry" xml:space="preserve">
+    <value>この表示にエントリはありません。</value>
+  </data>
   <data name="CredentialNoForm" xml:space="preserve">
     <value>該当するログインフォームが見つかりません。複数ある場合は、入力欄を選択してもう一度お試しください。</value>
+  </data>
+  <data name="CredentialNoLink" xml:space="preserve">
+    <value>リンク済みの接続はありません</value>
   </data>
   <data name="CredentialNoMatches" xml:space="preserve">
     <value>このサイトのログイン情報は保存されていません。</value>
@@ -335,6 +407,12 @@
   </data>
   <data name="CredentialOnePassword" xml:space="preserve">
     <value>1Password</value>
+  </data>
+  <data name="CredentialOnlyLinked" xml:space="preserve">
+    <value>Asura でリンクしたアイテムのみ</value>
+  </data>
+  <data name="CredentialOtpReview" xml:space="preserve">
+    <value>コードを入力しますか？</value>
   </data>
   <data name="CredentialOtpSecret" xml:space="preserve">
     <value>セットアップキー（Base32）</value>
@@ -360,8 +438,26 @@
   <data name="CredentialRemoveStorePrompt" xml:space="preserve">
     <value>この保管庫を Asura から削除しますか？</value>
   </data>
+  <data name="CredentialReviewUse" xml:space="preserve">
+    <value>確認…</value>
+  </data>
   <data name="CredentialScope" xml:space="preserve">
     <value>利用範囲</value>
+  </data>
+  <data name="CredentialSearch" xml:space="preserve">
+    <value>資格情報を検索</value>
+  </data>
+  <data name="CredentialShowAll" xml:space="preserve">
+    <value>すべてのエントリを表示</value>
+  </data>
+  <data name="CredentialShowingUnlocked" xml:space="preserve">
+    <value>ロック解除済みのソースを表示中</value>
+  </data>
+  <data name="CredentialSiteHint" xml:space="preserve">
+    <value>Asura はこのサイトでのみ、このログイン情報を入力します。ページは入力値を読み取れます。</value>
+  </data>
+  <data name="CredentialSources" xml:space="preserve">
+    <value>ソース</value>
   </data>
   <data name="CredentialStore" xml:space="preserve">
     <value>保管庫</value>
@@ -372,11 +468,23 @@
   <data name="CredentialUnavailableManager" xml:space="preserve">
     <value>この保管庫に接続するには、パスワードマネージャーとそのコマンドラインツールをインストールしてください。</value>
   </data>
+  <data name="CredentialUnlink" xml:space="preserve">
+    <value>リンクを解除…</value>
+  </data>
+  <data name="CredentialUnlinkReview" xml:space="preserve">
+    <value>このログイン情報のリンクを解除しますか？</value>
+  </data>
   <data name="CredentialUnlock" xml:space="preserve">
     <value>ロック解除</value>
   </data>
   <data name="CredentialUseOnce" xml:space="preserve">
     <value>入力欄</value>
+  </data>
+  <data name="CredentialUsedBy" xml:space="preserve">
+    <value>使用先</value>
+  </data>
+  <data name="CredentialWorkspaceOnly" xml:space="preserve">
+    <value>{workspace} のみ</value>
   </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>直接接続。ワークスペースの通信はこのコンピュータ自身のネットワークを使用します。</value>

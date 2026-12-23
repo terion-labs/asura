@@ -35,11 +35,51 @@ public sealed partial class CredentialDrawer
         _manage = true;
         Search.Clear();
         ShowLibrary();
-        if (_wide && Entries.ItemCount > 0)
+    }
+
+    private static string? FolderFor(WorkspaceCredential entry)
+    {
+        var item = entry.Registration;
+        var slash = item.Entry.LastIndexOf('/');
+        return item.Provider == CredentialFieldProvider.KeePassXc && slash > 0 ? item.Entry[..slash] : null;
+    }
+
+    private void SelectEntry(SecretRef? id)
+    {
+        ShowLibrary();
+        if (Entries.Items.OfType<CredentialRow>().FirstOrDefault(row => row.Entry.Id == id) is { } row)
         {
-            Entries.SelectedIndex = 0;
+            Entries.SelectedItem = row;
+            Entries.ScrollIntoView(row);
+            if (!_wide)
+            {
+                StartReview(row.Entry);
+            }
         }
     }
+
+    private void OnPreviewUse(object? sender, RoutedEventArgs args)
+    {
+        if (_selected is { } entry && _request is { IsCurrent: true, CanUse: true } request
+            && entry.Registration.Destination == request.Destination)
+        {
+            _returnToViewer = true;
+            _manage = false;
+            StartReview(entry);
+        }
+    }
+
+    private void OnFolder(object? sender, RoutedEventArgs args)
+    {
+        if (sender is Button { DataContext: CredentialFolder folder })
+        {
+            _folder = folder.Selected ? null : folder.Name;
+            Search.Clear();
+            ShowLibrary();
+        }
+    }
+
+    private void OnInUse(object? sender, RoutedEventArgs args) => ChangeFilter(null, false, true);
 
     private void OnMore(object? sender, RoutedEventArgs args) => OtherActions.IsVisible = !OtherActions.IsVisible;
 
@@ -51,6 +91,10 @@ public sealed partial class CredentialDrawer
         if (SearchBar.IsVisible)
         {
             Search.Focus();
+        }
+        else if (Entries.IsVisible)
+        {
+            Entries.Focus();
         }
         else
         {
@@ -67,15 +111,16 @@ public sealed partial class CredentialDrawer
         }
 
         _entries = result?.Entries ?? [];
+        _links = result?.Links ?? [];
         var counts = _entries.CountBy(WorkspaceCredentials.StoreIdFor).ToDictionary();
         _sources = [.. (result?.Stores ?? []).OrderBy(store => !store.Owner.HasValue)
             .ThenBy(store => store.Name, StringComparer.CurrentCultureIgnoreCase)
             .Select(store => new CredentialStoreRow(store, store.IsImplicit ? ProviderName(store.Provider) : store.Name,
-                ScopeName(store.Owner), counts.GetValueOrDefault(store.Id)))];
+                ScopeName(store.Owner), counts.GetValueOrDefault(store.Id), _stores?.IsStoreLocked(store.Id) == true))];
         _filter = _sources.FirstOrDefault(row => row.Store?.Id == _filter?.Store?.Id);
         _rendering = true;
         StoreList.ItemsSource = _sources;
-        Filter.ItemsSource = new[] { WorkspacesText.CredentialAllEntries, WorkspacesText.IconHeart }
+        Filter.ItemsSource = new[] { WorkspacesText.CredentialAllEntries, WorkspacesText.IconHeart, WorkspacesText.CredentialInUse }
             .Concat(_sources.Select(row => row.ToString())).ToArray();
         _rendering = false;
         RenderRows();
@@ -84,12 +129,8 @@ public sealed partial class CredentialDrawer
 
     private void OnSearch(object? sender, TextChangedEventArgs args)
     {
-        if (!_rendering && _request is not null && !Editor.IsVisible && !StoreEditor.IsVisible)
+        if (!_rendering && _request is not null && !Editor.IsVisible && !StoreEditor.IsVisible && !ConnectionReview.IsVisible && Library.IsVisible && !_returnToViewer)
         {
-            if (_wide && Review.IsVisible)
-            {
-                ClearDetail();
-            }
 
             RenderRows();
         }
@@ -108,7 +149,7 @@ public sealed partial class CredentialDrawer
 
         if (ReferenceEquals(sender, Filter) && Filter.SelectedIndex >= 0)
         {
-            ChangeFilter(Filter.SelectedIndex > 1 ? _sources[Filter.SelectedIndex - 2] : null, Filter.SelectedIndex == 1);
+            ChangeFilter(Filter.SelectedIndex > 2 ? _sources[Filter.SelectedIndex - 3] : null, Filter.SelectedIndex == 1, Filter.SelectedIndex == 2);
         }
         else if (ReferenceEquals(sender, StoreList) && StoreList.SelectedItem is CredentialStoreRow row)
         {
@@ -116,9 +157,12 @@ public sealed partial class CredentialDrawer
         }
     }
 
-    private void ChangeFilter(CredentialStoreRow? filter, bool favorites)
+    private void ChangeFilter(CredentialStoreRow? filter, bool favorites, bool inUse = false)
     {
-        _filter = filter;
+        _filter = _sources.FirstOrDefault(row => row.Store == filter?.Store);
+        _folder = null;
+        _inUse = inUse;
+        ListScroll.ScrollToHome();
         _favorites = favorites;
         Search.Clear();
         ShowLibrary();
@@ -136,10 +180,36 @@ public sealed partial class CredentialDrawer
         {
             var locked = _stores?.IsLocked == true;
             ArrangePanes();
-            StoreList.SelectedItem = _filter;
-            Filter.SelectedIndex = _filter is null ? _favorites ? 1 : 0 : Array.IndexOf(_sources, _filter) + 2;
-            AllEntries.Classes.Set("Accent", _filter is null && !_favorites);
-            Favorites.Classes.Set("Accent", _favorites);
+            var captionTitle = _folder ?? _filter?.Name ?? (_favorites ? WorkspacesText.IconHeart
+                : _inUse ? WorkspacesText.CredentialInUse : WorkspacesText.CredentialAllEntries);
+            ListTitle.Text = captionTitle;
+            var filters = _sources.Select(row => row == _filter && row.File && !row.Locked
+                ? row with
+                {
+                    Folders = [.. _entries.Where(entry => StoreFor(entry) == row)
+                    .Select(FolderFor).OfType<string>().GroupBy(name => name, StringComparer.Ordinal)
+                    .OrderBy(group => group.Key, StringComparer.CurrentCultureIgnoreCase)
+                    .Select(group => new CredentialFolder(group.Key, group.Count(), string.Equals(group.Key, _folder, StringComparison.Ordinal)))]
+                } : row).ToArray();
+            StoreList.ItemsSource = filters;
+            var sourceIndex = Array.IndexOf(_sources, _filter);
+            StoreList.SelectedIndex = sourceIndex;
+            Filter.SelectedIndex = _filter is null ? _favorites ? 1 : _inUse ? 2 : 0 : sourceIndex + 3;
+            AllEntries.Classes.Set("chosen", _filter is null && !_favorites && !_inUse);
+            Favorites.Classes.Set("chosen", _favorites);
+            InUse.Classes.Set("chosen", _inUse);
+            AllEntriesCount.Text = _entries.Count.ToString(System.Globalization.CultureInfo.CurrentCulture);
+            FavoritesCount.Text = _entries.Count(entry => entry.Registration.Favorite).ToString(System.Globalization.CultureInfo.CurrentCulture);
+            InUseCount.Text = _entries.Count(IsLinked).ToString(System.Globalization.CultureInfo.CurrentCulture);
+            SourceNote.Text = _filter switch
+            {
+                { Locked: true } => WorkspacesText.CredentialLocked,
+                { File: true } => FilesText.PrivilegeReadOnly,
+                { Local: true } => WorkspacesText.CredentialLocalOnly,
+                { Cloud: true } => WorkspacesText.CredentialOnlyLinked,
+                _ => WorkspacesText.CredentialShowingUnlocked,
+            };
+            LockedSources.ItemsSource = _manage ? null : _sources.Where(row => row.Locked).ToArray();
             var site = !_manage && request.Destination is { Profile: null };
             TargetCard.IsVisible = !_manage && request.Destination is not null;
             var noForm = _actions is { Password: false, Username: false, OneTimeCode: false };
@@ -157,43 +227,64 @@ public sealed partial class CredentialDrawer
             var eligible = _entries.Where(entry =>
                 (target is null || target == entry.Registration.Destination)
                 && (_filter?.Store is not { } store || store.Id == WorkspaceCredentials.StoreIdFor(entry))
+                && (!_inUse || IsLinked(entry)) && (_folder is null || string.Equals(FolderFor(entry), _folder, StringComparison.Ordinal))
                 && (!_favorites || entry.Registration.Favorite)).ToArray();
             var rows = new List<CredentialRow>();
-            foreach (var entry in eligible.OrderBy(item => !item.Owner.HasValue).ThenByDescending(item => item.Registration.Favorite)
+            foreach (var entry in eligible.OrderBy(item => !item.Owner.HasValue).ThenByDescending(entry => !_manage && LinkFor(entry)?.IsCurrent == true).ThenByDescending(item => item.Registration.Favorite)
                 .ThenBy(item => item.Registration.Label, StringComparer.CurrentCultureIgnoreCase))
             {
                 var item = entry.Registration;
                 var source = StoreFor(entry)?.Name ?? ProviderName(item.Provider);
-                var caption = string.Join(" · ", new[] { item.Username.Length == 0 && _manage ? item.Destination.Authority : item.Username, _filter is null ? source : null }
-                    .Where(part => !string.IsNullOrEmpty(part)));
+                var group = FolderFor(entry) ?? ScopeName(entry.Owner);
+                var username = item.Destination.Username ?? item.Username;
+                var caption = _manage ? source + " · " + group
+                    : string.IsNullOrEmpty(username) ? source : username + " · " + source;
                 if (query.Length > 0 && !item.Label.Contains(query, StringComparison.CurrentCultureIgnoreCase)
                     && !caption.Contains(query, StringComparison.CurrentCultureIgnoreCase)
                     && !source.Contains(query, StringComparison.CurrentCultureIgnoreCase)
+                    && !username.Contains(query, StringComparison.CurrentCultureIgnoreCase)
+                    && !group.Contains(query, StringComparison.CurrentCultureIgnoreCase)
                     && !item.Destination.Authority.Contains(query, StringComparison.OrdinalIgnoreCase)
                     && !ProviderName(item.Provider).Contains(query, StringComparison.CurrentCultureIgnoreCase))
                 {
                     continue;
                 }
 
-                rows.Add(new(entry, caption, ScopeName(entry.Owner),
-                    _filter is null && (rows.Count == 0 || rows[^1].Entry.Owner != entry.Owner), !_wide));
+                var scope = entry.Owner.HasValue ? WorkspacesText.CredentialWorkspaceOnly(_workspace)
+                    : ConnectionsText.CredentialScopeGlobal + " · " + WorkspacesText.CredentialAllWorkspaces;
+                rows.Add(new(entry, caption, scope, !_manage && (rows.Count == 0 || rows[^1].Entry.Owner != entry.Owner), !_wide, IsLinked(entry)));
             }
 
+            ResultCount.Text = _filter?.Locked == true ? string.Empty : WorkspacesText.CredentialEntryCount(rows.Count);
             Entries.ItemsSource = rows;
             Entries.IsVisible = rows.Count > 0;
-            Empty.IsVisible = rows.Count == 0 && !locked;
+            Empty.IsVisible = rows.Count == 0 && !locked && _filter?.Locked != true;
             EmptyText.Text = _sources.Length == 0 ? WorkspacesText.CredentialNoStores
                 : site && query.Length == 0 ? WorkspacesText.CredentialNoMatches
                 : query.Length > 0 || _favorites ? FilesText.NoMatchingItems : SettingsText.SecurityNoStoredCredentialsHeading;
-            SearchBar.IsVisible = !locked && (_manage || eligible.Length > 0 || query.Length > 0);
-            Add.IsVisible = !locked && !SearchBar.IsVisible;
+            var shortList = !_manage && request.Destination is not null && eligible.Length is > 0 and <= 4 && query.Length == 0;
+            PickerAdd.IsVisible = !locked && shortList;
+            SearchBar.IsVisible = !locked && !shortList && (_manage || eligible.Length > 0 || query.Length > 0);
+            SearchBar.IsEnabled = _filter?.Locked != true;
+            Add.IsVisible = !locked && !shortList && !SearchBar.IsVisible;
             Add.IsEnabled = QuickAdd.IsEnabled = _stores is not null;
             Add.Content = QuickAddTag();
             ToolTip.SetTip(QuickAdd, Add.Content);
             Avalonia.Automation.AutomationProperties.SetName(QuickAdd, QuickAddTag());
-            if (StoreInfo.IsVisible)
+            if (_wide && !Editor.IsVisible && !StoreEditor.IsVisible && !ConnectionReview.IsVisible)
             {
-                ShowStoreInfo();
+                if (rows.Count > 0)
+                {
+                    Entries.SelectedItem = rows.FirstOrDefault(row => row.Entry.Id == _selected?.Id) ?? rows[0];
+                    StartReview(((CredentialRow)Entries.SelectedItem!).Entry);
+                }
+                else
+                {
+                    ClearDetail();
+                    ListTitle.Text = captionTitle;
+                    ArrangePanes();
+                    ShowStoreInfo();
+                }
             }
         }
         finally
@@ -213,10 +304,66 @@ public sealed partial class CredentialDrawer
         StoreDescription.Text = store is null ? _sources.Length == 0 ? WorkspacesText.CredentialNoStores : string.Empty
             : string.Join(" · ", ProviderName(store.Provider), ScopeName(store.Owner)) +
                 (store.Source.Length == 0 ? string.Empty : Environment.NewLine + store.Source);
+        Breadcrumb.Text = ListTitle.Text;
+        UnlockSource.IsVisible = _filter?.Locked == true;
+        StoreAdd.IsVisible = !UnlockSource.IsVisible;
+        if (UnlockSource.IsVisible)
+        {
+            StoreDescription.Text = WorkspacesText.CredentialLockedStore;
+        }
+        if (store is null && _sources.Length > 0)
+        {
+            StoreDescription.Text = WorkspacesText.CredentialNoEntry;
+        }
         StoreAdd.Content = QuickAddTag();
-        RemoveStore.IsVisible = store is { IsImplicit: false } && _filter?.Count == 0;
+        RemoveStore.IsVisible = store is { IsImplicit: false } && _filter is { Count: 0, Locked: false };
         RemoveStore.Content = WorkspacesText.CredentialRemoveStore;
     }
+
+    private CredentialConnectionLink? LinkFor(WorkspaceCredential entry) => _links.FirstOrDefault(link => link.EntryId == entry.Id);
+
+    private bool IsLinked(WorkspaceCredential entry) => entry.Registration.Destination.Profile is null || LinkFor(entry)?.IsCurrent == true;
+
+    private async void OnLockSource(object? sender, RoutedEventArgs args) => await RunAsync(async request =>
+    {
+        if (_stores is not { } stores || _selected is not { } entry || StoreFor(entry)?.Store is not { } store)
+        {
+            return;
+        }
+
+        ClearDetail();
+        stores.Locked -= OnLocked;
+        try
+        {
+            stores.LockStore(request.Owner, store);
+        }
+        finally
+        {
+            if (request.IsCurrent)
+            {
+                stores.Locked += OnLocked;
+            }
+        }
+        await RefreshAsync(request);
+        if (request.IsCurrent)
+        {
+            ChangeFilter(_sources.FirstOrDefault(row => row.Store == store), false);
+        }
+    });
+
+    private async void OnUnlockSource(object? sender, RoutedEventArgs args) => await RunAsync(async request =>
+    {
+        var source = (sender as Button)?.DataContext as CredentialStoreRow ?? _filter;
+        if (_stores is { } stores && source?.Store is { } store && await stores.UnlockStoreAsync(request.Owner, store, request.Token)
+            && request.IsCurrent)
+        {
+            await RefreshAsync(request);
+            if (request.IsCurrent)
+            {
+                ShowLibrary();
+            }
+        }
+    });
 
     private void OnEntrySelected(object? sender, SelectionChangedEventArgs args)
     {
@@ -228,7 +375,7 @@ public sealed partial class CredentialDrawer
 
     private void OnEntryTapped(object? sender, TappedEventArgs args)
     {
-        if (args.Source is Control control && control.FindAncestorOfType<ListBoxItem>(includeSelf: true)?.DataContext is CredentialRow row)
+        if (!_wide && args.Source is Control control && control.FindAncestorOfType<ListBoxItem>(includeSelf: true)?.DataContext is CredentialRow row)
         {
             StartReview(row.Entry);
         }

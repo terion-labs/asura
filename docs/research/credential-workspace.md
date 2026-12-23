@@ -1,6 +1,6 @@
 # Credentials in the workspace
 
-See [Workspace credentials](../workspace-credentials.md) for the current native drawer, named stores, browser sign-in, one-time codes and PostgreSQL tests. This earlier prototype also simulates features beyond the current build, including full manager browsing, SSH and file connections, and an embedded passkey prompt.
+The [native credential library](../workspace-credentials.md) follows the [viewer prototype](password-manager-viewer.html) with a source tree, search, **Favorites**, **In Use** and a separate compact approval step. It supports per-store locking, browser sign-in, local code countdowns and workspace-specific links for PostgreSQL tests. The offline study below also simulates full manager browsing, SSH and file connections, and an embedded passkey prompt. Those features remain outside the current build.
 
 [Open the workspace prototype](credential-workspace.html) locally · [Provider research and storage design](password-managers.md) · [Full viewer study](password-manager-viewer.html)
 

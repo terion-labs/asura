@@ -1,5 +1,14 @@
+using System.Reflection;
+using Asura.App;
+using Asura.App.ViewModels;
 using Asura.Application;
 using Asura.Core;
+using Avalonia;
+using Avalonia.Controls;
+using Avalonia.Layout;
+using Avalonia.Media;
+using FluentIcons.Avalonia;
+using FluentIcons.Common;
 
 namespace Asura.DesignQa;
 
@@ -12,31 +21,54 @@ internal sealed class QaCredentialLibrary : ISecretVault, ICredentialFieldReader
 {
     private readonly Dictionary<SecretRef, (SecretMetadata Metadata, SecretMaterial Material)> _records = [];
 
-    public static async Task PopulateAsync(WorkspaceCredentials credentials, WorkspaceId workspace)
-    {
-        var production = await credentials.AddStoreAsync(workspace, false, "Production", null, string.Empty, CancellationToken.None)
-            ?? throw new InvalidOperationException("Could not prepare the Operations store.");
-        var shared = await credentials.AddStoreAsync(workspace, true, "Shared", null, string.Empty, CancellationToken.None)
-            ?? throw new InvalidOperationException("Could not prepare the shared store.");
-        var team = await credentials.AddStoreAsync(workspace, true, "Engineering", CredentialFieldProvider.OnePassword,
-            "demo-account", CancellationToken.None)
-            ?? throw new InvalidOperationException("Could not prepare the team store.");
+    public const string SingleOrigin = "https://the-internet.herokuapp.com";
+    public const string DispatchOrigin = "https://dispatch.demo.test";
 
-        await AddAsync(production, "Build console", new("https://build.example.test"), "alex@example.test",
-            notes: "Release builds and deployment history.", favorite: true);
-        await AddAsync(production, "Monitoring", new("https://metrics.example.test"), "on-call");
-        await AddAsync(production, "Orders database", new("db.example.test:5432", "orders", "orders", "reporter"), "reporter");
-        await AddAsync(production, "Status page", new("https://status.example.test"), "ops@example.test");
-        await AddAsync(shared, "Support portal", new("https://support.example.test"), "support");
-        await AddAsync(team, "Code review", new("https://review.example.test"), "alex");
+    public static async Task PopulateAsync(WorkspaceCredentials credentials, WorkspaceId workspace, bool single)
+    {
+        if (single)
+        {
+            // The first format stored the entry without a username or a named
+            // store. Exercise the compatibility path which derives its source.
+            using var synthetic = SecretMaterial.CopyFrom("synthetic"u8);
+            if (!await credentials.AddAsync(workspace, true,
+                    new CredentialRegistration("test", new(SingleOrigin), null, string.Empty, string.Empty),
+                    synthetic, CancellationToken.None))
+            {
+                throw new InvalidOperationException("Could not prepare the legacy login.");
+            }
+
+            return;
+        }
+
+        var team = await StoreAsync(false, "Team.kdbx", CredentialFieldProvider.KeePassXc, "/Demo/Team.kdbx");
+        var bitwarden = await StoreAsync(false, "Bitwarden", CredentialFieldProvider.Bitwarden);
+        var personal = await StoreAsync(true, "Personal", CredentialFieldProvider.OnePassword, "demo-account");
+        var local = await StoreAsync(true, "Asura");
+        await AddAsync(team, "Orders reader", new("orders-ro.demo.test:5432", "orders", "orders", "orders_reader"),
+            "orders_reader", "Production/Orders reader", favorite: true);
+        await AddAsync(team, "Customer portal", new(DispatchOrigin), "team@example.test", "Web/Customer portal");
+        await AddAsync(team, "Staging database", new("staging.demo.test:5432", "staging", "staging", "staging_app"),
+            "staging_app", "Development/Staging database");
+        await AddAsync(team, "Test account", new("https://accounts.demo.test"), "qa@example.test", "Web/Test account");
+        await AddAsync(bitwarden, "Dispatch operations", new(DispatchOrigin), "ops@demo.test", "11111111-1111-4111-8111-111111111111");
+        await AddAsync(bitwarden, "Support console", new("https://support.demo.test"), "help@example.test", "22222222-2222-4222-8222-222222222222");
+        await AddAsync(personal, "Dispatch", new(DispatchOrigin), "sam@demo.test", "demo-vault/dispatch");
+        await AddAsync(local, "Release account", new("https://files.demo.test"), "deploy", favorite: true);
+        await AddAsync(local, "Package registry", new("https://packages.demo.test"), "ci_bot", withCode: true);
+
+        async Task<CredentialStore> StoreAsync(bool global, string name, CredentialFieldProvider? provider = null, string source = "") =>
+            await credentials.AddStoreAsync(workspace, global, name, provider, source, CancellationToken.None)
+                ?? throw new InvalidOperationException("Could not prepare the sample store.");
 
         async Task AddAsync(CredentialStore store, string label, CredentialDestination target, string username,
-            string notes = "", bool favorite = false)
+            string entry = "", bool favorite = false, bool withCode = false)
         {
-            var registration = new CredentialRegistration(label, target, store.Provider, store.Source,
-                store.Provider is null ? string.Empty : "demo-vault/demo-entry", store.Id, username, notes, Favorite: favorite);
+            var source = store.Provider == CredentialFieldProvider.Bitwarden ? "https://vault.demo.test" : store.Source;
+            var registration = new CredentialRegistration(label, target, store.Provider, source, entry,
+                store.Id, username, Favorite: favorite);
             using var password = store.Provider is null ? SecretMaterial.CopyFrom("synthetic"u8) : null;
-            using var setup = favorite ? SecretMaterial.CopyFrom("JBSWY3DPEHPK3PXP"u8) : null;
+            using var setup = withCode ? SecretMaterial.CopyFrom("JBSWY3DPEHPK3PXP"u8) : null;
             if (!await credentials.AddAsync(workspace, store.Owner is null, registration, password, setup, CancellationToken.None))
             {
                 throw new InvalidOperationException("Could not prepare the sample login.");
@@ -111,4 +143,146 @@ internal sealed class QaCredentialLibrary : ISecretVault, ICredentialFieldReader
     }
 
     public void Dispose() => Reset();
+}
+
+/// <summary>
+/// A presentation-only renderer. The page and its advertised form are fixtures,
+/// never a network navigation. No path to preparing or filling a field exists.
+/// </summary>
+public class QaCredentialBrowser : DispatchProxy, IBrowserCredentialTarget
+{
+    private BrowserSessionState? _state;
+    private bool _verification;
+
+    public static async Task<BrowserRuntimePanelViewModel> CreatePanelAsync(
+        MainWindowViewModel host, RuntimeWorkspaceViewModel workspace, RuntimeTabViewModel tab, bool single, bool verification)
+    {
+        var address = new BrowserAddress(new Uri(single
+            ? QaCredentialLibrary.SingleOrigin + "/login"
+            : QaCredentialLibrary.DispatchOrigin));
+        var renderer = Create<IBrowserRenderer, QaCredentialBrowser>();
+        var fixture = (QaCredentialBrowser)renderer;
+        fixture._state = new BrowserSessionState(address, single ? "The Internet" : "Dispatch",
+            BrowserLoadState.Ready, canGoBack: false, canGoForward: false, documentRevision: 1);
+        fixture._verification = verification;
+        var session = Create<ISessionHostClient, QaCredentialBrowser>();
+        var view = new BrowserRendererView(Page(single, verification), renderer);
+        var id = new PanelInstanceId("qa-credential-browser");
+        var panel = new BrowserRuntimePanelViewModel(id, "Browser",
+            new SessionOwner(HostMode.Desktop, host.WindowId, workspace.Id, tab.Id, id),
+            address, session, host.ClientId, BuiltInConnections.Local, new Factory(view));
+        // The presentation host adopts an existing local attachment when it
+        // mounts, just as it does when returning to an already open tab.
+        view.Attachment = new BrowserRendererAttachment(session, host.ClientId,
+            panel.SessionRequest.SessionId, new AttachmentId("qa-credential-browser-attachment"));
+        await panel.StartInitialization();
+        return panel;
+    }
+
+    public Task<BrowserCredentialActions?> InspectCredentialFormAsync(Uri storedUri, CancellationToken cancellationToken)
+    {
+        cancellationToken.ThrowIfCancellationRequested();
+        return Task.FromResult<BrowserCredentialActions?>(_state is not null &&
+            string.Equals(storedUri.GetLeftPart(UriPartial.Authority),
+                _state.Address.Value.GetLeftPart(UriPartial.Authority), StringComparison.Ordinal)
+                ? new BrowserCredentialActions(!_verification, !_verification, _verification)
+                : null);
+    }
+
+    public Task<IBrowserCredentialField?> PrepareCredentialAsync(
+        Uri storedUri, CredentialFieldKind kind, CancellationToken cancellationToken) =>
+        throw new NotSupportedException("A presentation capture cannot fill a credential.");
+
+    protected override object? Invoke(MethodInfo? targetMethod, object?[]? args) => targetMethod?.Name switch
+    {
+        "get_State" => _state,
+        "add_StateChanged" or "remove_StateChanged" => null,
+        nameof(ISessionHostClient.DetachAsync) => new ValueTask<HostResult<Unit>>(HostResult<Unit>.Succeed(Unit.Value, 1)),
+        _ => throw new NotSupportedException(targetMethod?.Name),
+    };
+
+    private sealed class Factory(BrowserRendererView view) : IBrowserRendererViewFactory
+    {
+        public BrowserRendererView Create() => view;
+        public BrowserRendererView CreateIsolatedHtmlPreview() => throw new NotSupportedException();
+
+        public ValueTask<BrowserRendererView> CreateAsync(ConnectionProfile connection, CancellationToken cancellationToken)
+            => ValueTask.FromResult(view);
+    }
+
+    private static Control Page(bool single, bool verification)
+    {
+        static TextBlock Text(string value, double size, bool heading = false) => new()
+        {
+            Text = value,
+            FontSize = size,
+            FontWeight = heading ? FontWeight.SemiBold : FontWeight.Normal,
+            Foreground = heading ? Brushes.White : SolidColorBrush.Parse("#c3cad5"),
+            HorizontalAlignment = HorizontalAlignment.Center,
+        };
+
+        static Grid Field(string name, string value)
+        {
+            var label = Text(name, 13);
+            label.HorizontalAlignment = HorizontalAlignment.Left;
+            var data = Text(value, 13, heading: true);
+            Grid.SetColumn(data, 1);
+            return new Grid
+            {
+                ColumnDefinitions = new ColumnDefinitions("*,Auto"),
+                Children = { label, data },
+            };
+        }
+
+        var contents = new StackPanel
+        {
+            Width = 300,
+            Spacing = 16,
+            HorizontalAlignment = HorizontalAlignment.Center,
+            VerticalAlignment = VerticalAlignment.Center,
+            Children =
+            {
+                new Border
+                {
+                    Width = 52, Height = 52, CornerRadius = new CornerRadius(14),
+                    Background = SolidColorBrush.Parse("#2e3c50"), HorizontalAlignment = HorizontalAlignment.Center,
+                    Child = new SymbolIcon
+                    {
+                        Symbol = verification ? Symbol.Clock : Symbol.Globe, FontSize = 26,
+                        Foreground = SolidColorBrush.Parse("#a2cbff"),
+                    },
+                },
+                Text(single ? "Login Page" : verification ? "Verification code" : "Sign in to Dispatch", 21, heading: true),
+            },
+        };
+        if (verification)
+        {
+            contents.Children.Add(Text("Dispatch  ·  sam@demo.test", 13));
+        }
+
+        var fields = new StackPanel { Spacing = 13 };
+        if (verification)
+        {
+            fields.Children.Add(Field("Code", "—  —  —  —  —  —"));
+        }
+        else
+        {
+            fields.Children.Add(single ? Field("Username", "Empty") : Field("Account", "sam@demo.test"));
+            fields.Children.Add(new Border { Height = 1, Background = SolidColorBrush.Parse("#2c333d") });
+            fields.Children.Add(Field("Password", "Empty"));
+        }
+
+        contents.Children.Add(new Border
+        {
+            CornerRadius = new CornerRadius(10),
+            Background = SolidColorBrush.Parse("#171b21"),
+            Padding = new Thickness(16),
+            Child = fields,
+        });
+        return new Border
+        {
+            Background = SolidColorBrush.Parse("#20262f"),
+            Child = contents,
+        };
+    }
 }

@@ -33,44 +33,67 @@ public sealed partial class CredentialDrawer
         var match = request.CanUse && (item is null || item.Destination == request.Destination);
         var source = entry is null ? null : StoreFor(entry);
         var db = request.Destination?.Profile is not null;
-        EntryTile.Symbol = item is null ? Symbol.Key : item.Destination.Profile is null ? Symbol.Globe : Symbol.Database;
+        var inspecting = item is not null && (_manage || !match);
+        var link = entry is null ? null : LinkFor(entry);
+        var stale = link is { IsCurrent: false };
+        DetailTitle.IsVisible = inspecting;
+        ReviewTarget.IsVisible = !inspecting;
+        ReviewTile.Symbol = db ? Symbol.Database : Symbol.Globe;
+        ReviewPanel.Text = PanelTitle.Text;
+        ReviewSite.Text = request.Destination is { } destination ? Describe(destination) : string.Empty;
         ReviewLabel.Text = item?.Label ?? (passkey ? WorkspacesText.CredentialPasskey : WorkspacesText.CredentialManual);
-        ReviewDetails.Text = item is null ? string.Empty : ProviderName(item.Provider);
-        ReviewDetails.IsVisible = Metadata.IsVisible = Maintenance.IsVisible = Favorite.IsVisible = item is not null;
-        Edit.IsVisible = true;
+        LoginBlock.IsVisible = item is not null;
+        Maintenance.IsVisible = inspecting || item is { Username.Length: 0, Destination.Profile: null };
+        AccountRow.BorderThickness = inspecting ? default : new Avalonia.Thickness(0, 1, 0, 0);
+        LoginHeading.IsVisible = MaskedRow.IsVisible = Usage.IsVisible = inspecting;
+        SummaryRow.IsVisible = !inspecting;
+        Favorite.IsVisible = LockSource.IsVisible = _wide && item is not null;
+        Edit.IsVisible = Remove.IsVisible = inspecting;
         Remove.Content = CommonText.Delete;
         Star.IsVisible = item?.Favorite != true;
         Starred.IsVisible = !Star.IsVisible;
         ReviewNotes.Text = item?.Notes;
-        NotesSection.IsVisible = !string.IsNullOrEmpty(item?.Notes);
+        NotesSection.IsVisible = inspecting && !string.IsNullOrEmpty(item?.Notes);
         if (entry is not null && item is not null)
         {
-            Account.Text = item.Destination.Username ?? item.Username;
-            AccountRow.IsVisible = !string.IsNullOrEmpty(Account.Text);
+            var web = item.Destination.Profile is null;
+            var sourceName = source?.Name ?? ProviderName(item.Provider);
+            var scopeName = ScopeName(entry.Owner);
+            Breadcrumb.Text = sourceName + "   /   " + (FolderFor(entry) ?? scopeName);
+            EntryTile.Symbol = UsedTile.Symbol = web ? Symbol.Globe : Symbol.Database;
+            ReviewDetails.Text = string.Join(" · ", ProviderName(item.Provider),
+                item.Provider == CredentialFieldProvider.KeePassXc ? FilesText.PrivilegeReadOnly : scopeName);
+            var username = item.Destination.Username ?? item.Username;
+            Account.Text = username.Length == 0 ? WorkspacesText.CredentialNoAccount : username;
+            AddUsername.IsVisible = web && username.Length == 0;
+            SummaryLabel.Text = item.Label;
             Masked.Text = new string('•', 8);
-            SiteRow.IsVisible = item.Destination.Profile is null;
-            Site.Text = item.Destination.Authority;
-            SavedStore.Text = source?.Name ?? ProviderName(item.Provider);
-            SavedScope.Text = ScopeName(entry.Owner);
-            OtpStatusRow.IsVisible = item.HasOneTimeCode;
+            SavedStore.Text = inspecting ? sourceName : sourceName + " · " + scopeName;
+            OtpStatusRow.IsVisible = inspecting && item.HasOneTimeCode;
             OtpStatus.Text = CommonText.Yes;
             ReviewSource.Text = item.Provider is null ? string.Empty : item.Source + Environment.NewLine + item.Entry;
+            PreviewUse.IsVisible = match && !stale;
+            Unlink.IsVisible = link is not null;
+            Link.IsVisible = inspecting && !web && link is null && CandidateFor(entry) is not null;
+            SiteTitle.Text = web ? ShellText.MainBrowserTitle : link?.Name ?? WorkspacesText.CredentialNoLink;
+            Site.Text = Describe(item.Destination);
+            UsageNote.Text = web ? username.Length == 0 ? WorkspacesText.CredentialMissingHint : WorkspacesText.CredentialSiteHint
+                : stale ? WorkspacesText.CredentialFailed : WorkspacesText.CredentialLinkHint;
         }
 
-        ReviewSource.IsVisible = item?.Provider is not null;
-        ReviewSite.IsVisible = item is null || db || item.Destination.Profile is not null;
-        ReviewSite.Text = item is not null ? Describe(item.Destination)
-            : request.Destination is { } destination ? Describe(destination) : string.Empty;
+        ReviewSource.IsVisible = item?.Provider == CredentialFieldProvider.KeePassXc || inspecting && item?.Provider is not null;
+        Heading.Text = inspecting ? WorkspacesText.EditorCredentialsHeading : item is null ? ReviewLabel.Text
+            : db ? WorkspacesText.CredentialDatabase : WorkspacesText.CredentialLoginReview;
         var installed = item?.Provider is not { } provider || _stores?.IsAvailable(provider) == true;
         ReviewHint.Text = passkey ? WorkspacesText.CredentialPasskeyNote
             : !installed ? WorkspacesText.CredentialUnavailableManager
-            : !match ? string.Empty : db ? WorkspacesText.CredentialDatabaseHint
-            : item is null ? WorkspacesText.CredentialManualHint : string.Empty;
+            : stale ? WorkspacesText.CredentialFailed : inspecting ? string.Empty : db ? WorkspacesText.CredentialDatabaseHint
+            : item is null ? WorkspacesText.CredentialManualHint : WorkspacesText.CredentialFormHint;
         ReviewHint.IsVisible = !string.IsNullOrEmpty(ReviewHint.Text);
         Handoff.IsVisible = UnlockRow.IsVisible = ManualAccountRow.IsVisible = Field.IsVisible = false;
-        Use.IsVisible = passkey;
+        Approval.IsVisible = Use.IsVisible = passkey;
         Use.Content = CommonText.Open;
-        if (match && !passkey && installed)
+        if (!inspecting && match && !stale && !passkey && installed)
         {
             var choices = new List<FieldChoice>();
             if (db || _actions?.Password != false)
@@ -95,18 +118,19 @@ public sealed partial class CredentialDrawer
                     : _actions is { OneTimeCode: true } ? CommonText.Edit + " · " + WorkspacesText.CredentialCode
                     : WorkspacesText.CredentialNoForm;
                 ReviewHint.IsVisible = true;
+                Maintenance.IsVisible = Edit.IsVisible = item is not null;
             }
             else
             {
                 Field.ItemsSource = choices;
                 Field.IsVisible = choices.Count > 1;
                 Field.SelectedIndex = 0;
-                Use.IsVisible = true;
+                Approval.IsVisible = Use.IsVisible = true;
                 UpdateField();
             }
         }
 
-        if (!_wide || !Entries.IsKeyboardFocusWithin)
+        if (!_wide)
         {
             FocusReview();
         }
@@ -114,6 +138,11 @@ public sealed partial class CredentialDrawer
 
     private void FocusReview()
     {
+        if (_wide)
+        {
+            return;
+        }
+
         if (ManualAccountRow.IsVisible)
         {
             ManualAccount.Focus();
@@ -165,12 +194,31 @@ public sealed partial class CredentialDrawer
         Unlock.Clear();
         Prompt(Unlock, UnlockLabel, manager == CredentialFieldProvider.KeePassXc
             ? ConnectionsText.CredentialKindPassphrase : choice.Name);
+        _countdown.Stop();
+        TimeLeft.IsVisible = choice.Kind == CredentialFieldKind.OneTimeCode && _selected?.Registration.HasOneTimeCode == true;
+        if (TimeLeft.IsVisible)
+        {
+            UpdateCountdown();
+            _countdown.Start();
+        }
+
+        if (!database && _selected is not null)
+        {
+            Heading.Text = choice.Kind == CredentialFieldKind.OneTimeCode ? WorkspacesText.CredentialOtpReview : WorkspacesText.CredentialLoginReview;
+        }
+
         Use.Content = database ? ConnectionsText.TestButton : choice.Kind switch
         {
             CredentialFieldKind.Username => WorkspacesText.CredentialFillUsername,
             CredentialFieldKind.OneTimeCode => WorkspacesText.CredentialFillCode,
             _ => WorkspacesText.CredentialFill,
         };
+    }
+
+    private void UpdateCountdown()
+    {
+        var remaining = 30 - TimeProvider.System.GetUtcNow().ToUnixTimeSeconds() % 30;
+        TimeLeft.Text = WorkspacesText.CredentialCodeTime(remaining.ToString(System.Globalization.CultureInfo.CurrentCulture));
     }
 
     private async void OnOpenItem(object? sender, RoutedEventArgs args) => await RunAsync(async request =>
@@ -250,7 +298,7 @@ public sealed partial class CredentialDrawer
             {
                 if ((!_favorites || updated.Favorite) && _entries.FirstOrDefault(item => item.Id == entry.Id) is { } saved)
                 {
-                    StartReview(saved);
+                    SelectEntry(saved.Id);
                 }
                 else
                 {
@@ -270,7 +318,10 @@ public sealed partial class CredentialDrawer
         {
             _confirmRemoval = true;
             Unlock.Clear();
-            Handoff.IsVisible = Use.IsVisible = UnlockRow.IsVisible = Field.IsVisible = Favorite.IsVisible = Edit.IsVisible = false;
+            Handoff.IsVisible = Approval.IsVisible = Use.IsVisible = UnlockRow.IsVisible = Field.IsVisible = false;
+            Favorite.IsVisible = Edit.IsVisible = AddUsername.IsVisible = Link.IsVisible = Usage.IsVisible = false;
+            TimeLeft.IsVisible = false;
+            _countdown.Stop();
             Remove.Content = CommonText.Confirm;
             Message(WorkspacesText.CredentialDeletePrompt);
             return;

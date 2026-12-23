@@ -249,6 +249,9 @@
   <data name="CredentialAllEntries" xml:space="preserve">
     <value>Semua entri</value>
   </data>
+  <data name="CredentialAllWorkspaces" xml:space="preserve">
+    <value>Semua ruang kerja</value>
+  </data>
   <data name="CredentialBitwarden" xml:space="preserve">
     <value>Bitwarden</value>
   </data>
@@ -267,6 +270,12 @@
   <data name="CredentialCode" xml:space="preserve">
     <value>Kode sekali pakai</value>
   </data>
+  <data name="CredentialCodeTime" xml:space="preserve">
+    <value>Kode kedaluwarsa dalam {seconds} dtk.</value>
+  </data>
+  <data name="CredentialConnections" xml:space="preserve">
+    <value>Koneksi…</value>
+  </data>
   <data name="CredentialDatabase" xml:space="preserve">
     <value>PostgreSQL</value>
   </data>
@@ -275,6 +284,9 @@
   </data>
   <data name="CredentialDeletePrompt" xml:space="preserve">
     <value>Hapus data login ini dari Asura?</value>
+  </data>
+  <data name="CredentialEntryCount" xml:space="preserve">
+    <value>Entri · {count, number}</value>
   </data>
   <data name="CredentialFailed" xml:space="preserve">
     <value>Data login ini tidak dapat digunakan. Periksa entri dan buka kunci brankasnya.</value>
@@ -288,8 +300,14 @@
   <data name="CredentialFillUsername" xml:space="preserve">
     <value>Isi nama pengguna</value>
   </data>
+  <data name="CredentialFormHint" xml:space="preserve">
+    <value>Isi tanpa mengirim. Halaman dapat membaca nilai ini.</value>
+  </data>
   <data name="CredentialHint" xml:space="preserve">
     <value>Buka halaman login HTTPS atau pilih koneksi PostgreSQL yang tersimpan.</value>
+  </data>
+  <data name="CredentialInUse" xml:space="preserve">
+    <value>Sedang digunakan</value>
   </data>
   <data name="CredentialIncorrectEntry" xml:space="preserve">
     <value>Periksa detail login dan kunci penyiapan.</value>
@@ -306,11 +324,44 @@
   <data name="CredentialLibrary" xml:space="preserve">
     <value>Brankas dan entri</value>
   </data>
+  <data name="CredentialLink" xml:space="preserve">
+    <value>Tautkan ke koneksi…</value>
+  </data>
+  <data name="CredentialLinkHint" xml:space="preserve">
+    <value>Hanya ruang kerja ini yang dapat menggunakan tautan ini.</value>
+  </data>
   <data name="CredentialLinkLogin" xml:space="preserve">
     <value>Tautkan login</value>
   </data>
+  <data name="CredentialLinkReview" xml:space="preserve">
+    <value>Tautkan login ini?</value>
+  </data>
+  <data name="CredentialLinkSaved" xml:space="preserve">
+    <value>Login ditautkan.</value>
+  </data>
+  <data name="CredentialLinkedItems" xml:space="preserve">
+    <value>Item tertaut</value>
+  </data>
+  <data name="CredentialLocalOnly" xml:space="preserve">
+    <value>Hanya kredensial Asura</value>
+  </data>
+  <data name="CredentialLock" xml:space="preserve">
+    <value>Kunci brankas</value>
+  </data>
   <data name="CredentialLockAll" xml:space="preserve">
     <value>Kunci semua</value>
+  </data>
+  <data name="CredentialLocked" xml:space="preserve">
+    <value>Terkunci</value>
+  </data>
+  <data name="CredentialLockedStore" xml:space="preserve">
+    <value>Buka kunci untuk melihat entri.</value>
+  </data>
+  <data name="CredentialLogin" xml:space="preserve">
+    <value>Login</value>
+  </data>
+  <data name="CredentialLoginReview" xml:space="preserve">
+    <value>Isi data login?</value>
   </data>
   <data name="CredentialManual" xml:space="preserve">
     <value>Masukkan secara manual</value>
@@ -318,11 +369,32 @@
   <data name="CredentialManualHint" xml:space="preserve">
     <value>Isi formulir ini tanpa menyimpan data login.</value>
   </data>
+  <data name="CredentialMatchedSite" xml:space="preserve">
+    <value>Situs yang cocok</value>
+  </data>
+  <data name="CredentialMissingHint" xml:space="preserve">
+    <value>Tambahkan nama pengguna untuk mengisi kedua kolom sekaligus.</value>
+  </data>
+  <data name="CredentialMissingUsername" xml:space="preserve">
+    <value>Tambahkan nama pengguna</value>
+  </data>
   <data name="CredentialNewLogin" xml:space="preserve">
     <value>Login baru</value>
   </data>
+  <data name="CredentialNoAccount" xml:space="preserve">
+    <value>Tanpa nama pengguna</value>
+  </data>
+  <data name="CredentialNoConnections" xml:space="preserve">
+    <value>Tidak ada koneksi PostgreSQL yang sesuai di ruang kerja ini.</value>
+  </data>
+  <data name="CredentialNoEntry" xml:space="preserve">
+    <value>Tidak ada entri di tampilan ini.</value>
+  </data>
   <data name="CredentialNoForm" xml:space="preserve">
     <value>Tidak ada formulir login yang cocok. Jika ada lebih dari satu, pilih kolom dan coba lagi.</value>
+  </data>
+  <data name="CredentialNoLink" xml:space="preserve">
+    <value>Tidak ada koneksi tertaut</value>
   </data>
   <data name="CredentialNoMatches" xml:space="preserve">
     <value>Tidak ada data login tersimpan untuk situs ini.</value>
@@ -335,6 +407,12 @@
   </data>
   <data name="CredentialOnePassword" xml:space="preserve">
     <value>1Password</value>
+  </data>
+  <data name="CredentialOnlyLinked" xml:space="preserve">
+    <value>Hanya item yang ditautkan di Asura</value>
+  </data>
+  <data name="CredentialOtpReview" xml:space="preserve">
+    <value>Isi kode?</value>
   </data>
   <data name="CredentialOtpSecret" xml:space="preserve">
     <value>Kunci penyiapan (Base32)</value>
@@ -360,8 +438,26 @@
   <data name="CredentialRemoveStorePrompt" xml:space="preserve">
     <value>Hapus brankas ini dari Asura?</value>
   </data>
+  <data name="CredentialReviewUse" xml:space="preserve">
+    <value>Tinjau…</value>
+  </data>
   <data name="CredentialScope" xml:space="preserve">
     <value>Tersedia di</value>
+  </data>
+  <data name="CredentialSearch" xml:space="preserve">
+    <value>Cari kredensial</value>
+  </data>
+  <data name="CredentialShowAll" xml:space="preserve">
+    <value>Tampilkan semua entri</value>
+  </data>
+  <data name="CredentialShowingUnlocked" xml:space="preserve">
+    <value>Menampilkan sumber yang tidak terkunci</value>
+  </data>
+  <data name="CredentialSiteHint" xml:space="preserve">
+    <value>Asura hanya mengisi data login ini di situs ini. Halaman dapat membaca nilai yang diisi.</value>
+  </data>
+  <data name="CredentialSources" xml:space="preserve">
+    <value>Sumber</value>
   </data>
   <data name="CredentialStore" xml:space="preserve">
     <value>Brankas</value>
@@ -372,11 +468,23 @@
   <data name="CredentialUnavailableManager" xml:space="preserve">
     <value>Instal pengelola kata sandi dan alat baris perintahnya untuk menghubungkan brankas ini.</value>
   </data>
+  <data name="CredentialUnlink" xml:space="preserve">
+    <value>Batalkan tautan…</value>
+  </data>
+  <data name="CredentialUnlinkReview" xml:space="preserve">
+    <value>Batalkan tautan login ini?</value>
+  </data>
   <data name="CredentialUnlock" xml:space="preserve">
     <value>Buka kunci</value>
   </data>
   <data name="CredentialUseOnce" xml:space="preserve">
     <value>Kolom</value>
+  </data>
+  <data name="CredentialUsedBy" xml:space="preserve">
+    <value>Digunakan oleh</value>
+  </data>
+  <data name="CredentialWorkspaceOnly" xml:space="preserve">
+    <value>Hanya {workspace}</value>
   </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Langsung. Lalu lintas ruang kerja menggunakan jaringan komputer ini sendiri.</value>

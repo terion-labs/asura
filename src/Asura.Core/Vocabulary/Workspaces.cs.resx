@@ -249,6 +249,9 @@
   <data name="CredentialAllEntries" xml:space="preserve">
     <value>Všechny záznamy</value>
   </data>
+  <data name="CredentialAllWorkspaces" xml:space="preserve">
+    <value>Všechny pracovní prostory</value>
+  </data>
   <data name="CredentialBitwarden" xml:space="preserve">
     <value>Bitwarden</value>
   </data>
@@ -267,6 +270,12 @@
   <data name="CredentialCode" xml:space="preserve">
     <value>Jednorázový kód</value>
   </data>
+  <data name="CredentialCodeTime" xml:space="preserve">
+    <value>Platnost kódu skončí za {seconds} s.</value>
+  </data>
+  <data name="CredentialConnections" xml:space="preserve">
+    <value>Připojení…</value>
+  </data>
   <data name="CredentialDatabase" xml:space="preserve">
     <value>PostgreSQL</value>
   </data>
@@ -275,6 +284,9 @@
   </data>
   <data name="CredentialDeletePrompt" xml:space="preserve">
     <value>Odstranit tyto přihlašovací údaje z aplikace Asura?</value>
+  </data>
+  <data name="CredentialEntryCount" xml:space="preserve">
+    <value>Záznamy · {count, number}</value>
   </data>
   <data name="CredentialFailed" xml:space="preserve">
     <value>Tyto přihlašovací údaje se nepodařilo použít. Zkontrolujte záznam a odemkněte jeho úložiště.</value>
@@ -288,8 +300,14 @@
   <data name="CredentialFillUsername" xml:space="preserve">
     <value>Vyplnit uživatelské jméno</value>
   </data>
+  <data name="CredentialFormHint" xml:space="preserve">
+    <value>Vyplnit bez odeslání. Stránka může tyto hodnoty přečíst.</value>
+  </data>
   <data name="CredentialHint" xml:space="preserve">
     <value>Otevřete přihlašovací stránku HTTPS nebo vyberte uložené připojení PostgreSQL.</value>
+  </data>
+  <data name="CredentialInUse" xml:space="preserve">
+    <value>Používané</value>
   </data>
   <data name="CredentialIncorrectEntry" xml:space="preserve">
     <value>Zkontrolujte přihlašovací údaje a klíč pro nastavení.</value>
@@ -306,11 +324,44 @@
   <data name="CredentialLibrary" xml:space="preserve">
     <value>Úložiště a záznamy</value>
   </data>
+  <data name="CredentialLink" xml:space="preserve">
+    <value>Propojit s připojením…</value>
+  </data>
+  <data name="CredentialLinkHint" xml:space="preserve">
+    <value>Toto propojení může používat pouze tento pracovní prostor.</value>
+  </data>
   <data name="CredentialLinkLogin" xml:space="preserve">
     <value>Propojit přihlašovací údaje</value>
   </data>
+  <data name="CredentialLinkReview" xml:space="preserve">
+    <value>Propojit tyto přihlašovací údaje?</value>
+  </data>
+  <data name="CredentialLinkSaved" xml:space="preserve">
+    <value>Přihlašovací údaje byly propojeny.</value>
+  </data>
+  <data name="CredentialLinkedItems" xml:space="preserve">
+    <value>Propojené položky</value>
+  </data>
+  <data name="CredentialLocalOnly" xml:space="preserve">
+    <value>Jen přihlašovací údaje aplikace Asura</value>
+  </data>
+  <data name="CredentialLock" xml:space="preserve">
+    <value>Zamknout úložiště</value>
+  </data>
   <data name="CredentialLockAll" xml:space="preserve">
     <value>Zamknout vše</value>
+  </data>
+  <data name="CredentialLocked" xml:space="preserve">
+    <value>Zamčeno</value>
+  </data>
+  <data name="CredentialLockedStore" xml:space="preserve">
+    <value>Záznamy zobrazíte odemknutím.</value>
+  </data>
+  <data name="CredentialLogin" xml:space="preserve">
+    <value>Přihlašovací údaje</value>
+  </data>
+  <data name="CredentialLoginReview" xml:space="preserve">
+    <value>Vyplnit přihlašovací údaje?</value>
   </data>
   <data name="CredentialManual" xml:space="preserve">
     <value>Zadat ručně</value>
@@ -318,11 +369,32 @@
   <data name="CredentialManualHint" xml:space="preserve">
     <value>Vyplňte tento formulář bez uložení přihlašovacích údajů.</value>
   </data>
+  <data name="CredentialMatchedSite" xml:space="preserve">
+    <value>Odpovídající web</value>
+  </data>
+  <data name="CredentialMissingHint" xml:space="preserve">
+    <value>Přidejte uživatelské jméno, aby se obě pole vyplnila současně.</value>
+  </data>
+  <data name="CredentialMissingUsername" xml:space="preserve">
+    <value>Přidat uživatelské jméno</value>
+  </data>
   <data name="CredentialNewLogin" xml:space="preserve">
     <value>Nové přihlašovací údaje</value>
   </data>
+  <data name="CredentialNoAccount" xml:space="preserve">
+    <value>Bez uživatelského jména</value>
+  </data>
+  <data name="CredentialNoConnections" xml:space="preserve">
+    <value>V tomto pracovním prostoru nejsou vhodná připojení PostgreSQL.</value>
+  </data>
+  <data name="CredentialNoEntry" xml:space="preserve">
+    <value>V tomto zobrazení nejsou žádné záznamy.</value>
+  </data>
   <data name="CredentialNoForm" xml:space="preserve">
     <value>Odpovídající přihlašovací formulář nebyl nalezen. Pokud je jich víc, vyberte pole a zkuste to znovu.</value>
+  </data>
+  <data name="CredentialNoLink" xml:space="preserve">
+    <value>Žádná propojená připojení</value>
   </data>
   <data name="CredentialNoMatches" xml:space="preserve">
     <value>Pro tento web nejsou uložené žádné přihlašovací údaje.</value>
@@ -335,6 +407,12 @@
   </data>
   <data name="CredentialOnePassword" xml:space="preserve">
     <value>1Password</value>
+  </data>
+  <data name="CredentialOnlyLinked" xml:space="preserve">
+    <value>Jen položky propojené v aplikaci Asura</value>
+  </data>
+  <data name="CredentialOtpReview" xml:space="preserve">
+    <value>Vyplnit kód?</value>
   </data>
   <data name="CredentialOtpSecret" xml:space="preserve">
     <value>Klíč pro nastavení (Base32)</value>
@@ -360,8 +438,26 @@
   <data name="CredentialRemoveStorePrompt" xml:space="preserve">
     <value>Odebrat toto úložiště z aplikace Asura?</value>
   </data>
+  <data name="CredentialReviewUse" xml:space="preserve">
+    <value>Zkontrolovat…</value>
+  </data>
   <data name="CredentialScope" xml:space="preserve">
     <value>Dostupné v</value>
+  </data>
+  <data name="CredentialSearch" xml:space="preserve">
+    <value>Hledat přihlašovací údaje</value>
+  </data>
+  <data name="CredentialShowAll" xml:space="preserve">
+    <value>Zobrazit všechny záznamy</value>
+  </data>
+  <data name="CredentialShowingUnlocked" xml:space="preserve">
+    <value>Zobrazena odemčená úložiště</value>
+  </data>
+  <data name="CredentialSiteHint" xml:space="preserve">
+    <value>Asura vyplní tyto údaje jen na tomto webu. Stránka může vyplněné hodnoty přečíst.</value>
+  </data>
+  <data name="CredentialSources" xml:space="preserve">
+    <value>Zdroje</value>
   </data>
   <data name="CredentialStore" xml:space="preserve">
     <value>Úložiště</value>
@@ -372,11 +468,23 @@
   <data name="CredentialUnavailableManager" xml:space="preserve">
     <value>Pro připojení tohoto úložiště nainstalujte správce hesel a jeho nástroj pro příkazový řádek.</value>
   </data>
+  <data name="CredentialUnlink" xml:space="preserve">
+    <value>Zrušit propojení…</value>
+  </data>
+  <data name="CredentialUnlinkReview" xml:space="preserve">
+    <value>Zrušit propojení těchto přihlašovacích údajů?</value>
+  </data>
   <data name="CredentialUnlock" xml:space="preserve">
     <value>Odemknout</value>
   </data>
   <data name="CredentialUseOnce" xml:space="preserve">
     <value>Pole</value>
+  </data>
+  <data name="CredentialUsedBy" xml:space="preserve">
+    <value>Používají</value>
+  </data>
+  <data name="CredentialWorkspaceOnly" xml:space="preserve">
+    <value>Pouze {workspace}</value>
   </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Přímá. Provoz pracovního prostoru využívá vlastní síť tohoto počítače.</value>

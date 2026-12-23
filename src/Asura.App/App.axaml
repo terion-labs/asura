@@ -11,6 +11,29 @@
     <ResourceDictionary>
       <ResourceDictionary.ThemeDictionaries>
         <ResourceDictionary x:Key="Dark">
+          <!-- Credentials use the same source and destination colors in the picker and library. -->
+          <SolidColorBrush x:Key="ShellCredentialRailBrush" Color="#262627" />
+          <SolidColorBrush x:Key="ShellCredentialPaneBrush" Color="#202021" />
+          <SolidColorBrush x:Key="ShellCredentialDetailBrush" Color="#1D1D1E" />
+          <SolidColorBrush x:Key="ShellCredentialGroupBrush" Color="#272729" />
+          <SolidColorBrush x:Key="ShellCredentialPickerBrush" Color="#242426" />
+          <SolidColorBrush x:Key="ShellCredentialFieldBrush" Color="#343435" />
+          <SolidColorBrush x:Key="ShellCredentialLineBrush" Color="#17FFFFFF" />
+          <SolidColorBrush x:Key="ShellCredentialNavBrush" Color="#414143" />
+          <SolidColorBrush x:Key="ShellCredentialAccentBrush" Color="#FFA135" />
+          <SolidColorBrush x:Key="ShellCredentialActionBrush" Color="#FFA135" />
+          <SolidColorBrush x:Key="ShellCredentialActionHoverBrush" Color="#FFB762" />
+          <SolidColorBrush x:Key="ShellCredentialOnActionBrush" Color="#241709" />
+          <SolidColorBrush x:Key="ShellCredentialSelectionBrush" Color="#51391F" />
+          <SolidColorBrush x:Key="ShellCredentialSelectionEdgeBrush" Color="#66F79C34" />
+          <SolidColorBrush x:Key="ShellCredentialSelectedTextBrush" Color="#FFC683" />
+          <SolidColorBrush x:Key="ShellCredentialInfoBrush" Color="#8BBAFF" />
+          <SolidColorBrush x:Key="ShellCredentialInfoTileBrush" Color="#303741" />
+          <SolidColorBrush x:Key="ShellCredentialKeyTileBrush" Color="#413629" />
+          <SolidColorBrush x:Key="ShellCredentialFileBrush" Color="#76DCB6" />
+          <SolidColorBrush x:Key="ShellCredentialFileTileBrush" Color="#2E4039" />
+          <SolidColorBrush x:Key="ShellCredentialButtonBrush" Color="#444447" />
+          <SolidColorBrush x:Key="ShellCredentialButtonHoverBrush" Color="#545456" />
           <SolidColorBrush x:Key="ShellBackgroundBrush" Color="#111111" />
           <SolidColorBrush x:Key="ShellSidebarBrush" Color="#181818" />
           <SolidColorBrush x:Key="ShellSidebarOverlayBrush" Color="#CC181818" />
@@ -88,6 +111,29 @@
           <SolidColorBrush x:Key="ComboBoxBorderBrushPressed" Color="#3E3E42" />
         </ResourceDictionary>
         <ResourceDictionary x:Key="Light">
+          <!-- Credentials use the same source and destination colors in the picker and library. -->
+          <SolidColorBrush x:Key="ShellCredentialRailBrush" Color="#EDEDEF" />
+          <SolidColorBrush x:Key="ShellCredentialPaneBrush" Color="#F7F7F8" />
+          <SolidColorBrush x:Key="ShellCredentialDetailBrush" Color="#FFFFFF" />
+          <SolidColorBrush x:Key="ShellCredentialGroupBrush" Color="#F1F1F3" />
+          <SolidColorBrush x:Key="ShellCredentialPickerBrush" Color="#F5F5F7" />
+          <SolidColorBrush x:Key="ShellCredentialFieldBrush" Color="#E6E6E9" />
+          <SolidColorBrush x:Key="ShellCredentialLineBrush" Color="#1C000000" />
+          <SolidColorBrush x:Key="ShellCredentialNavBrush" Color="#DCDCE0" />
+          <SolidColorBrush x:Key="ShellCredentialAccentBrush" Color="#944500" />
+          <SolidColorBrush x:Key="ShellCredentialActionBrush" Color="#FFA135" />
+          <SolidColorBrush x:Key="ShellCredentialActionHoverBrush" Color="#FFB762" />
+          <SolidColorBrush x:Key="ShellCredentialOnActionBrush" Color="#241709" />
+          <SolidColorBrush x:Key="ShellCredentialSelectionBrush" Color="#FFE6C7" />
+          <SolidColorBrush x:Key="ShellCredentialSelectionEdgeBrush" Color="#90B05A00" />
+          <SolidColorBrush x:Key="ShellCredentialSelectedTextBrush" Color="#733700" />
+          <SolidColorBrush x:Key="ShellCredentialInfoBrush" Color="#225A9D" />
+          <SolidColorBrush x:Key="ShellCredentialInfoTileBrush" Color="#DCEBFF" />
+          <SolidColorBrush x:Key="ShellCredentialKeyTileBrush" Color="#FFE6C7" />
+          <SolidColorBrush x:Key="ShellCredentialFileBrush" Color="#116043" />
+          <SolidColorBrush x:Key="ShellCredentialFileTileBrush" Color="#DCF3E9" />
+          <SolidColorBrush x:Key="ShellCredentialButtonBrush" Color="#E1E1E5" />
+          <SolidColorBrush x:Key="ShellCredentialButtonHoverBrush" Color="#D5D5DB" />
           <SolidColorBrush x:Key="ShellBackgroundBrush" Color="#F2F3F0" />
           <SolidColorBrush x:Key="ShellSidebarBrush" Color="#E7E8E5" />
           <SolidColorBrush x:Key="ShellSidebarOverlayBrush" Color="#CCE7E8E5" />

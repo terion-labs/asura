@@ -44,6 +44,8 @@ public sealed record CredentialRegistration(
 
 public sealed record WorkspaceCredential(SecretRef Id, WorkspaceId? Owner, CredentialRegistration Registration)
 {
+    internal CredentialConnectionLink? Preference { get; init; }
+
     public override string ToString() => "[workspace credential]";
 }
 
@@ -53,7 +55,8 @@ public sealed record WorkspaceCredential(SecretRef Id, WorkspaceId? Owner, Crede
 /// change invalidates the previous selection, even a password-only change.
 /// </summary>
 public sealed partial class WorkspaceCredentials(ISecretVault vault, ICredentialFieldReader reader,
-    IBiometricAuthenticator? biometrics = null, ISecretVault? passwords = null, TimeProvider? timeProvider = null) : IDisposable
+    IBiometricAuthenticator? biometrics = null, ISecretVault? passwords = null, TimeProvider? timeProvider = null,
+    IDefinitionCatalog? definitions = null, IPostgresCredentialTest? postgres = null) : IDisposable
 {
     private const string RegistrationLabel = "asura-registration-v1";
     private const string PasswordLabel = "asura-password-v1";
@@ -153,7 +156,7 @@ public sealed partial class WorkspaceCredentials(ISecretVault vault, ICredential
         using var session = Session(cancellationToken);
         var item = selected.Registration;
         return item.Provider == CredentialFieldProvider.Bitwarden
-            && await CurrentAsync(workspace, selected, session.Token).ConfigureAwait(false)
+            && await CurrentForUseAsync(workspace, selected, session.Token).ConfigureAwait(false)
             && !session.IsCancellationRequested ? BitwardenItemLink.Create(item.Source, item.Entry) : null;
     }
 
@@ -168,7 +171,7 @@ public sealed partial class WorkspaceCredentials(ISecretVault vault, ICredential
         if (target != item.Destination || !Enum.IsDefined(field)
             || target.Profile is not null && field != CredentialFieldKind.Password
             || field == CredentialFieldKind.OneTimeCode && item.Provider is null && !item.HasOneTimeCode
-            || !await CurrentAsync(workspace, selected, token).ConfigureAwait(false))
+            || !await CurrentForUseAsync(workspace, selected, token).ConfigureAwait(false))
         {
             return null;
         }
@@ -191,7 +194,7 @@ public sealed partial class WorkspaceCredentials(ISecretVault vault, ICredential
                     .ConfigureAwait(false);
             }
             else if (await ApproveAsync(token).ConfigureAwait(false)
-                && await CurrentAsync(workspace, selected, token).ConfigureAwait(false))
+                && await CurrentForUseAsync(workspace, selected, token).ConfigureAwait(false))
             {
                 var scope = Scope(selected.Owner);
                 var id = field == CredentialFieldKind.Password ? PasswordId(selected) : CodeId(selected);
@@ -210,7 +213,7 @@ public sealed partial class WorkspaceCredentials(ISecretVault vault, ICredential
                 }
             }
 
-            if (result is null || !await CurrentAsync(workspace, selected, token).ConfigureAwait(false))
+            if (result is null || !await CurrentForUseAsync(workspace, selected, token).ConfigureAwait(false))
             {
                 return null;
             }
@@ -271,5 +274,6 @@ public sealed partial class WorkspaceCredentials(ISecretVault vault, ICredential
 
     [JsonSerializable(typeof(CredentialRegistration))]
     [JsonSerializable(typeof(CredentialStore))]
+    [JsonSerializable(typeof(CredentialConnectionLink))]
     private sealed partial class CredentialJsonContext : JsonSerializerContext;
 }

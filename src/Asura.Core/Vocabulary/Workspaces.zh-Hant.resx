@@ -249,6 +249,9 @@
   <data name="CredentialAllEntries" xml:space="preserve">
     <value>所有項目</value>
   </data>
+  <data name="CredentialAllWorkspaces" xml:space="preserve">
+    <value>所有工作區</value>
+  </data>
   <data name="CredentialBitwarden" xml:space="preserve">
     <value>Bitwarden</value>
   </data>
@@ -267,6 +270,12 @@
   <data name="CredentialCode" xml:space="preserve">
     <value>一次性驗證碼</value>
   </data>
+  <data name="CredentialCodeTime" xml:space="preserve">
+    <value>驗證碼將在 {seconds} 秒後到期。</value>
+  </data>
+  <data name="CredentialConnections" xml:space="preserve">
+    <value>連線…</value>
+  </data>
   <data name="CredentialDatabase" xml:space="preserve">
     <value>PostgreSQL</value>
   </data>
@@ -275,6 +284,9 @@
   </data>
   <data name="CredentialDeletePrompt" xml:space="preserve">
     <value>要從 Asura 刪除此登入資訊嗎？</value>
+  </data>
+  <data name="CredentialEntryCount" xml:space="preserve">
+    <value>項目 · {count, number}</value>
   </data>
   <data name="CredentialFailed" xml:space="preserve">
     <value>無法使用此登入資訊。請檢查項目並解鎖其所在的保管庫。</value>
@@ -288,8 +300,14 @@
   <data name="CredentialFillUsername" xml:space="preserve">
     <value>填入使用者名稱</value>
   </data>
+  <data name="CredentialFormHint" xml:space="preserve">
+    <value>僅填入，不送出。網頁可以讀取這些值。</value>
+  </data>
   <data name="CredentialHint" xml:space="preserve">
     <value>開啟 HTTPS 登入頁面或選取已儲存的 PostgreSQL 連線。</value>
+  </data>
+  <data name="CredentialInUse" xml:space="preserve">
+    <value>使用中</value>
   </data>
   <data name="CredentialIncorrectEntry" xml:space="preserve">
     <value>請檢查登入資訊和設定金鑰。</value>
@@ -306,11 +324,44 @@
   <data name="CredentialLibrary" xml:space="preserve">
     <value>保管庫與項目</value>
   </data>
+  <data name="CredentialLink" xml:space="preserve">
+    <value>連結至連線…</value>
+  </data>
+  <data name="CredentialLinkHint" xml:space="preserve">
+    <value>只有此工作區可以使用此連結。</value>
+  </data>
   <data name="CredentialLinkLogin" xml:space="preserve">
     <value>連結登入資訊</value>
   </data>
+  <data name="CredentialLinkReview" xml:space="preserve">
+    <value>連結此登入資訊？</value>
+  </data>
+  <data name="CredentialLinkSaved" xml:space="preserve">
+    <value>已連結登入資訊。</value>
+  </data>
+  <data name="CredentialLinkedItems" xml:space="preserve">
+    <value>已連結的項目</value>
+  </data>
+  <data name="CredentialLocalOnly" xml:space="preserve">
+    <value>僅顯示 Asura 憑證</value>
+  </data>
+  <data name="CredentialLock" xml:space="preserve">
+    <value>鎖定保管庫</value>
+  </data>
   <data name="CredentialLockAll" xml:space="preserve">
     <value>全部鎖定</value>
+  </data>
+  <data name="CredentialLocked" xml:space="preserve">
+    <value>已鎖定</value>
+  </data>
+  <data name="CredentialLockedStore" xml:space="preserve">
+    <value>解鎖後即可查看項目。</value>
+  </data>
+  <data name="CredentialLogin" xml:space="preserve">
+    <value>登入資訊</value>
+  </data>
+  <data name="CredentialLoginReview" xml:space="preserve">
+    <value>填入登入資訊？</value>
   </data>
   <data name="CredentialManual" xml:space="preserve">
     <value>手動輸入</value>
@@ -318,11 +369,32 @@
   <data name="CredentialManualHint" xml:space="preserve">
     <value>填入此表單而不儲存登入資訊。</value>
   </data>
+  <data name="CredentialMatchedSite" xml:space="preserve">
+    <value>相符的網站</value>
+  </data>
+  <data name="CredentialMissingHint" xml:space="preserve">
+    <value>新增使用者名稱即可同時填入兩個欄位。</value>
+  </data>
+  <data name="CredentialMissingUsername" xml:space="preserve">
+    <value>新增使用者名稱</value>
+  </data>
   <data name="CredentialNewLogin" xml:space="preserve">
     <value>新增登入資訊</value>
   </data>
+  <data name="CredentialNoAccount" xml:space="preserve">
+    <value>無使用者名稱</value>
+  </data>
+  <data name="CredentialNoConnections" xml:space="preserve">
+    <value>此工作區沒有符合條件的 PostgreSQL 連線。</value>
+  </data>
+  <data name="CredentialNoEntry" xml:space="preserve">
+    <value>此檢視中沒有項目。</value>
+  </data>
   <data name="CredentialNoForm" xml:space="preserve">
     <value>找不到相符的登入表單。若有多個表單，請選取一個欄位再試一次。</value>
+  </data>
+  <data name="CredentialNoLink" xml:space="preserve">
+    <value>沒有已連結的連線</value>
   </data>
   <data name="CredentialNoMatches" xml:space="preserve">
     <value>沒有為此網站儲存的登入資訊。</value>
@@ -335,6 +407,12 @@
   </data>
   <data name="CredentialOnePassword" xml:space="preserve">
     <value>1Password</value>
+  </data>
+  <data name="CredentialOnlyLinked" xml:space="preserve">
+    <value>僅顯示在 Asura 中連結的項目</value>
+  </data>
+  <data name="CredentialOtpReview" xml:space="preserve">
+    <value>填入驗證碼？</value>
   </data>
   <data name="CredentialOtpSecret" xml:space="preserve">
     <value>設定金鑰（Base32）</value>
@@ -360,8 +438,26 @@
   <data name="CredentialRemoveStorePrompt" xml:space="preserve">
     <value>要從 Asura 移除此保管庫嗎？</value>
   </data>
+  <data name="CredentialReviewUse" xml:space="preserve">
+    <value>檢閱…</value>
+  </data>
   <data name="CredentialScope" xml:space="preserve">
     <value>適用範圍</value>
+  </data>
+  <data name="CredentialSearch" xml:space="preserve">
+    <value>搜尋憑證</value>
+  </data>
+  <data name="CredentialShowAll" xml:space="preserve">
+    <value>顯示所有項目</value>
+  </data>
+  <data name="CredentialShowingUnlocked" xml:space="preserve">
+    <value>正在顯示已解鎖的來源</value>
+  </data>
+  <data name="CredentialSiteHint" xml:space="preserve">
+    <value>Asura 只會在此網站填入這組登入資訊。網頁可以讀取填入的值。</value>
+  </data>
+  <data name="CredentialSources" xml:space="preserve">
+    <value>來源</value>
   </data>
   <data name="CredentialStore" xml:space="preserve">
     <value>保管庫</value>
@@ -372,11 +468,23 @@
   <data name="CredentialUnavailableManager" xml:space="preserve">
     <value>請安裝密碼管理器及其命令列工具，以連接此保管庫。</value>
   </data>
+  <data name="CredentialUnlink" xml:space="preserve">
+    <value>取消連結…</value>
+  </data>
+  <data name="CredentialUnlinkReview" xml:space="preserve">
+    <value>取消連結此登入資訊？</value>
+  </data>
   <data name="CredentialUnlock" xml:space="preserve">
     <value>解鎖</value>
   </data>
   <data name="CredentialUseOnce" xml:space="preserve">
     <value>欄位</value>
+  </data>
+  <data name="CredentialUsedBy" xml:space="preserve">
+    <value>使用此登入資訊的連線</value>
+  </data>
+  <data name="CredentialWorkspaceOnly" xml:space="preserve">
+    <value>僅限 {workspace}</value>
   </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>直連。工作區流量會使用這部電腦本身的網路。</value>

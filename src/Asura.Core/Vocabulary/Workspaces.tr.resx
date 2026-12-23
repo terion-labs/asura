@@ -249,6 +249,9 @@
   <data name="CredentialAllEntries" xml:space="preserve">
     <value>Tüm kayıtlar</value>
   </data>
+  <data name="CredentialAllWorkspaces" xml:space="preserve">
+    <value>Tüm çalışma alanları</value>
+  </data>
   <data name="CredentialBitwarden" xml:space="preserve">
     <value>Bitwarden</value>
   </data>
@@ -267,6 +270,12 @@
   <data name="CredentialCode" xml:space="preserve">
     <value>Tek kullanımlık kod</value>
   </data>
+  <data name="CredentialCodeTime" xml:space="preserve">
+    <value>Kodun süresi {seconds} sn sonra dolacak.</value>
+  </data>
+  <data name="CredentialConnections" xml:space="preserve">
+    <value>Bağlantılar…</value>
+  </data>
   <data name="CredentialDatabase" xml:space="preserve">
     <value>PostgreSQL</value>
   </data>
@@ -275,6 +284,9 @@
   </data>
   <data name="CredentialDeletePrompt" xml:space="preserve">
     <value>Bu giriş kaydı Asura’dan silinsin mi?</value>
+  </data>
+  <data name="CredentialEntryCount" xml:space="preserve">
+    <value>Kayıtlar · {count, number}</value>
   </data>
   <data name="CredentialFailed" xml:space="preserve">
     <value>Bu giriş kaydı kullanılamadı. Kaydı kontrol edin ve kasasının kilidini açın.</value>
@@ -288,8 +300,14 @@
   <data name="CredentialFillUsername" xml:space="preserve">
     <value>Kullanıcı adını doldur</value>
   </data>
+  <data name="CredentialFormHint" xml:space="preserve">
+    <value>Göndermeden doldur. Sayfa bu değerleri okuyabilir.</value>
+  </data>
   <data name="CredentialHint" xml:space="preserve">
     <value>Bir HTTPS giriş sayfası açın veya kayıtlı bir PostgreSQL bağlantısı seçin.</value>
+  </data>
+  <data name="CredentialInUse" xml:space="preserve">
+    <value>Kullanımda</value>
   </data>
   <data name="CredentialIncorrectEntry" xml:space="preserve">
     <value>Giriş bilgilerini ve kurulum anahtarını kontrol edin.</value>
@@ -306,11 +324,44 @@
   <data name="CredentialLibrary" xml:space="preserve">
     <value>Kasalar ve kayıtlar</value>
   </data>
+  <data name="CredentialLink" xml:space="preserve">
+    <value>Bağlantıyla ilişkilendir…</value>
+  </data>
+  <data name="CredentialLinkHint" xml:space="preserve">
+    <value>Bu ilişkilendirme yalnızca bu çalışma alanında kullanılabilir.</value>
+  </data>
   <data name="CredentialLinkLogin" xml:space="preserve">
     <value>Giriş kaydını bağla</value>
   </data>
+  <data name="CredentialLinkReview" xml:space="preserve">
+    <value>Bu giriş kaydı ilişkilendirilsin mi?</value>
+  </data>
+  <data name="CredentialLinkSaved" xml:space="preserve">
+    <value>Giriş kaydı ilişkilendirildi.</value>
+  </data>
+  <data name="CredentialLinkedItems" xml:space="preserve">
+    <value>Bağlı öğeler</value>
+  </data>
+  <data name="CredentialLocalOnly" xml:space="preserve">
+    <value>Yalnızca Asura kimlik bilgileri</value>
+  </data>
+  <data name="CredentialLock" xml:space="preserve">
+    <value>Kasayı kilitle</value>
+  </data>
   <data name="CredentialLockAll" xml:space="preserve">
     <value>Tümünü kilitle</value>
+  </data>
+  <data name="CredentialLocked" xml:space="preserve">
+    <value>Kilitli</value>
+  </data>
+  <data name="CredentialLockedStore" xml:space="preserve">
+    <value>Kayıtları görmek için kilidi açın.</value>
+  </data>
+  <data name="CredentialLogin" xml:space="preserve">
+    <value>Giriş</value>
+  </data>
+  <data name="CredentialLoginReview" xml:space="preserve">
+    <value>Giriş bilgileri doldurulsun mu?</value>
   </data>
   <data name="CredentialManual" xml:space="preserve">
     <value>Elle gir</value>
@@ -318,11 +369,32 @@
   <data name="CredentialManualHint" xml:space="preserve">
     <value>Giriş bilgilerini kaydetmeden bu formu doldurun.</value>
   </data>
+  <data name="CredentialMatchedSite" xml:space="preserve">
+    <value>Eşleşen site</value>
+  </data>
+  <data name="CredentialMissingHint" xml:space="preserve">
+    <value>İki alanı birlikte doldurmak için bir kullanıcı adı ekleyin.</value>
+  </data>
+  <data name="CredentialMissingUsername" xml:space="preserve">
+    <value>Kullanıcı adı ekle</value>
+  </data>
   <data name="CredentialNewLogin" xml:space="preserve">
     <value>Yeni giriş kaydı</value>
   </data>
+  <data name="CredentialNoAccount" xml:space="preserve">
+    <value>Kullanıcı adı yok</value>
+  </data>
+  <data name="CredentialNoConnections" xml:space="preserve">
+    <value>Bu çalışma alanında uygun PostgreSQL bağlantısı yok.</value>
+  </data>
+  <data name="CredentialNoEntry" xml:space="preserve">
+    <value>Bu görünümde kayıt yok.</value>
+  </data>
   <data name="CredentialNoForm" xml:space="preserve">
     <value>Eşleşen giriş formu bulunamadı. Birden fazla form varsa bir alan seçip tekrar deneyin.</value>
+  </data>
+  <data name="CredentialNoLink" xml:space="preserve">
+    <value>İlişkili bağlantı yok</value>
   </data>
   <data name="CredentialNoMatches" xml:space="preserve">
     <value>Bu site için kayıtlı giriş bilgisi yok.</value>
@@ -335,6 +407,12 @@
   </data>
   <data name="CredentialOnePassword" xml:space="preserve">
     <value>1Password</value>
+  </data>
+  <data name="CredentialOnlyLinked" xml:space="preserve">
+    <value>Yalnızca Asura’da ilişkilendirilen öğeler</value>
+  </data>
+  <data name="CredentialOtpReview" xml:space="preserve">
+    <value>Kod doldurulsun mu?</value>
   </data>
   <data name="CredentialOtpSecret" xml:space="preserve">
     <value>Kurulum anahtarı (Base32)</value>
@@ -360,8 +438,26 @@
   <data name="CredentialRemoveStorePrompt" xml:space="preserve">
     <value>Bu kasa Asura’dan kaldırılsın mı?</value>
   </data>
+  <data name="CredentialReviewUse" xml:space="preserve">
+    <value>İncele…</value>
+  </data>
   <data name="CredentialScope" xml:space="preserve">
     <value>Kullanım kapsamı</value>
+  </data>
+  <data name="CredentialSearch" xml:space="preserve">
+    <value>Kimlik bilgisi ara</value>
+  </data>
+  <data name="CredentialShowAll" xml:space="preserve">
+    <value>Tüm kayıtları göster</value>
+  </data>
+  <data name="CredentialShowingUnlocked" xml:space="preserve">
+    <value>Kilidi açık kaynaklar gösteriliyor</value>
+  </data>
+  <data name="CredentialSiteHint" xml:space="preserve">
+    <value>Asura bu giriş bilgilerini yalnızca bu sitede doldurur. Sayfa girilen değerleri okuyabilir.</value>
+  </data>
+  <data name="CredentialSources" xml:space="preserve">
+    <value>Kaynaklar</value>
   </data>
   <data name="CredentialStore" xml:space="preserve">
     <value>Kasa</value>
@@ -372,11 +468,23 @@
   <data name="CredentialUnavailableManager" xml:space="preserve">
     <value>Bu kasayı bağlamak için parola yöneticisini ve komut satırı aracını yükleyin.</value>
   </data>
+  <data name="CredentialUnlink" xml:space="preserve">
+    <value>Bağı kaldır…</value>
+  </data>
+  <data name="CredentialUnlinkReview" xml:space="preserve">
+    <value>Bu giriş kaydının bağı kaldırılsın mı?</value>
+  </data>
   <data name="CredentialUnlock" xml:space="preserve">
     <value>Kilidi aç</value>
   </data>
   <data name="CredentialUseOnce" xml:space="preserve">
     <value>Alan</value>
+  </data>
+  <data name="CredentialUsedBy" xml:space="preserve">
+    <value>Kullananlar</value>
+  </data>
+  <data name="CredentialWorkspaceOnly" xml:space="preserve">
+    <value>Yalnızca {workspace}</value>
   </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Doğrudan. Çalışma alanı trafiği bu bilgisayarın kendi ağını kullanır.</value>
