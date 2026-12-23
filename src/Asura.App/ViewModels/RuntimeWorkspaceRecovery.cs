@@ -3,6 +3,7 @@ using System.Text.Json;
 using System.Text.Json.Serialization;
 using Asura.Application;
 using Asura.Core;
+using Asura.Core.Vocabulary;
 
 namespace Asura.App.ViewModels;
 
@@ -38,7 +39,7 @@ internal static class RuntimeWorkspaceRecoveryCodec
             workspace is null || workspace.Tabs.Count == 0
                 ? null
                 : CaptureWorkspace(workspace, historySource));
-        if (!TryValidate(payload, out var error))
+        if (!TryPrepare(payload, out var error))
         {
             throw new InvalidOperationException(error);
         }
@@ -80,7 +81,7 @@ internal static class RuntimeWorkspaceRecoveryCodec
 
         error = null;
         if (payload is null
-            || !TryValidate(payload, out error))
+            || !TryPrepare(payload, out error))
         {
             payload = null;
             error ??= "Runtime recovery data is incomplete.";
@@ -155,6 +156,33 @@ internal static class RuntimeWorkspaceRecoveryCodec
     };
 
     private static RuntimePanelRecoveryPayload CapturePanel(RuntimePanelViewModel panel)
+    {
+        try
+        {
+            return CapturePanelState(panel);
+        }
+        catch (Exception exception) when (IsPanelStateFailure(exception))
+        {
+            SecretSafeDiagnostics.WriteTraceAndStandardError("recovery.panel-capture.failed", exception);
+            return EmptySlot(panel.Id.Value, panel.LayoutColumn, panel.LayoutRow,
+                panel.LayoutColumnSpan, panel.LayoutRowSpan, panel.LayoutMinimumWidth, panel.LayoutMinimumHeight);
+        }
+    }
+
+    internal static bool IsPanelStateFailure(Exception exception) =>
+        exception is ArgumentException or InvalidDataException or InvalidOperationException
+            or FormatException or JsonException;
+
+    // Keep only the identity referenced by the Dock tree and the slot geometry.
+    // Never carry a rejected address, connection or credentials into the launcher.
+    private static RuntimePanelRecoveryPayload EmptySlot(
+        string key, int column, int row, int columnSpan, int rowSpan, double minimumWidth, double minimumHeight) =>
+        new(key, RuntimePanelRecoveryKind.Placeholder, ShellText.PlaceholderPanelName,
+            KindLabel: null, ConnectionId: null, StartupLocation: null,
+            FileProviderProfileId: null, FileLocation: null, ShowHidden: false, Filter: null,
+            column, row, columnSpan, rowSpan, minimumWidth, minimumHeight);
+
+    private static RuntimePanelRecoveryPayload CapturePanelState(RuntimePanelViewModel panel)
     {
         var kind = panel switch
         {
@@ -231,7 +259,7 @@ internal static class RuntimeWorkspaceRecoveryCodec
             });
     }
 
-    private static bool TryValidate(
+    private static bool TryPrepare(
         RuntimeWindowRecoveryPayload payload,
         out string? error)
     {
@@ -275,7 +303,7 @@ internal static class RuntimeWorkspaceRecoveryCodec
         {
             if (tab is null
                 || !tabKeys.Add(tab.Key)
-                || !TryValidate(
+                || !TryPrepare(
                     tab,
                     workspace.AgentPolicy,
                     out error))
@@ -331,7 +359,7 @@ internal static class RuntimeWorkspaceRecoveryCodec
         }
     }
 
-    private static bool TryValidate(
+    private static bool TryPrepare(
         RuntimeTabRecoveryPayload tab,
         RuntimeAgentPolicyRecoveryPayload? workspacePolicy,
         out string? error)
@@ -399,14 +427,24 @@ internal static class RuntimeWorkspaceRecoveryCodec
 
         error = null;
         var panelKeys = new HashSet<string>(StringComparer.Ordinal);
-        foreach (var panel in tab.Panels)
+        for (var index = 0; index < tab.Panels.Length; index++)
         {
-            if (panel is null
-                || !panelKeys.Add(panel.Key)
-                || !TryValidate(panel, tab.Columns, tab.Rows, out error))
+            var panel = tab.Panels[index];
+            if (panel is null || !panelKeys.Add(panel.Key)
+                || !HasValidSlot(panel, tab.Columns, tab.Rows))
             {
-                error ??= "Runtime panel recovery metadata is invalid.";
+                error = "Runtime panel recovery metadata is invalid.";
                 return false;
+            }
+
+            // Only the detached snapshot is changed. The live panel can still
+            // navigate back to a restorable page before the next save.
+            if (!HasValidPanelState(panel))
+            {
+                SecretSafeDiagnosticProjection.WriteTrace(
+                    "recovery.panel-state.invalid", SecretSafeDiagnosticKind.Unexpected);
+                tab.Panels[index] = EmptySlot(panel.Key, panel.Column, panel.Row,
+                    panel.ColumnSpan, panel.RowSpan, panel.MinimumWidth, panel.MinimumHeight);
             }
         }
 
@@ -433,11 +471,15 @@ internal static class RuntimeWorkspaceRecoveryCodec
         && IsIdentifier(source.SourceValue)
         && IsDisplayText(source.DurableTitle, 256);
 
-    private static bool TryValidate(
-        RuntimePanelRecoveryPayload panel,
-        int columns,
-        int rows,
-        out string? error)
+    private static bool HasValidSlot(RuntimePanelRecoveryPayload panel, int columns, int rows) =>
+        IsIdentifier(panel.Key)
+        && panel.Column >= 0 && panel.Row >= 0
+        && panel.ColumnSpan > 0 && panel.ColumnSpan <= columns - panel.Column
+        && panel.RowSpan > 0 && panel.RowSpan <= rows - panel.Row
+        && panel.MinimumWidth is >= 1 and <= 100_000
+        && panel.MinimumHeight is >= 1 and <= 100_000;
+
+    private static bool HasValidPanelState(RuntimePanelRecoveryPayload panel)
     {
         var validKindData = panel.Kind switch
         {
@@ -531,29 +573,10 @@ internal static class RuntimeWorkspaceRecoveryCodec
                 && panel.Filter is null,
             _ => false,
         };
-        if (!IsIdentifier(panel.Key)
-            || !IsDisplayText(panel.Title, 256)
-            || !validKindData
-            || panel.Kind != RuntimePanelRecoveryKind.Kubernetes && panel.KubernetesTarget is not null
-            || panel.Kind != RuntimePanelRecoveryKind.Browser
-                && (panel.BrowserProfileId is not null
-                    || panel.BrowserProfileKind is not null
-                    || panel.BrowserProfileIdentity is not null)
-            || panel.Column < 0
-            || panel.Row < 0
-            || panel.ColumnSpan <= 0
-            || panel.RowSpan <= 0
-            || panel.Column + panel.ColumnSpan > columns
-            || panel.Row + panel.RowSpan > rows
-            || panel.MinimumWidth is < 1 or > 100_000
-            || panel.MinimumHeight is < 1 or > 100_000)
-        {
-            error = "Runtime panel recovery metadata is invalid.";
-            return false;
-        }
-
-        error = null;
-        return true;
+        return validKindData && IsDisplayText(panel.Title, 256)
+            && (panel.Kind == RuntimePanelRecoveryKind.Kubernetes || panel.KubernetesTarget is null)
+            && (panel.Kind == RuntimePanelRecoveryKind.Browser
+                || panel.BrowserProfileId is null && panel.BrowserProfileKind is null && panel.BrowserProfileIdentity is null);
     }
 
     private static bool IsIdentifier(string? value) =>

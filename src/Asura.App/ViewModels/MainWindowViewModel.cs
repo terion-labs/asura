@@ -10922,7 +10922,17 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
             for (var index = 0; index < recovered.Panels.Length; index++)
             {
                 var recoveredPanel = recovered.Panels[index];
-                var panel = RestorePanel(workspaceId, tab.Id, recoveredPanel);
+                RuntimePanelViewModel panel;
+                try
+                {
+                    panel = RestorePanel(workspaceId, tab.Id, recoveredPanel);
+                }
+                catch (Exception exception) when (RuntimeWorkspaceRecoveryCodec.IsPanelStateFailure(exception))
+                {
+                    SecretSafeDiagnostics.WriteTraceAndStandardError("recovery.panel-restore.failed", exception);
+                    panel = new PanelPlaceholderViewModel(PanelInstanceId.New());
+                }
+
                 try
                 {
                     tab.AddPanel(
