@@ -15,6 +15,9 @@
     <Style Selector="TextBlock.ok">
       <Setter Property="Foreground" Value="{DynamicResource ShellSuccessBrush}" />
     </Style>
+    <Style Selector="TextBlock.cliAccent">
+      <Setter Property="Foreground" Value="#F5A778" />
+    </Style>
   </UserControl.Styles>
   <Grid>
     <controls:PanelChrome
@@ -41,6 +44,7 @@
               <TextBlock
                   Classes.Muted="{Binding IsMuted}"
                   Classes.ok="{Binding IsSuccess}"
+                  Classes.cliAccent="{Binding IsAccent}"
                   FontFamily="{DynamicResource ShellDataFontFamily}"
                   Text="{Binding Text}" />
             </DataTemplate>
