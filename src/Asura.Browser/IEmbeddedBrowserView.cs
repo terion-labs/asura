@@ -83,6 +83,13 @@ internal interface IEmbeddedBrowserView : IDisposable
 
     bool OpenDeveloperTools();
 
+    Task<IBrowserCredentialField?> PrepareCredentialAsync(
+        BrowserAddress address,
+        CredentialFieldKind kind,
+        Func<bool> authorize,
+        CancellationToken cancellationToken) =>
+        Task.FromResult<IBrowserCredentialField?>(null);
+
     bool ExecuteEditCommand(BrowserEditCommand command);
 
     bool StartFind(string searchText);

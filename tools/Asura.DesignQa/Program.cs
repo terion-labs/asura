@@ -500,6 +500,10 @@ internal sealed class QaApplication : Avalonia.Application
             vm.BeginEditLayout(new LayoutId("grid-four"));
         }),
         new("workspace", vm => vm.ShowWorkspace()),
+        new("workspace-credentials", vm => vm.ShowWorkspace(), PrepareCapture: OpenCredentials),
+        new("workspace-credential-editor", vm => vm.ShowWorkspace(), PrepareCapture: OpenCredentialEditor),
+        new("workspace-credentials-minimum", vm => vm.ShowWorkspace(), Width: 640, Height: 480,
+            PrepareCapture: OpenCredentials),
         // The window's own minimum, 640 × 480: the size Split View and tiling
         // can give it, and the one the layout has to hold together at.
         new("workspace-minimum", vm => vm.ShowWorkspace(), Width: 640, Height: 480),
@@ -1292,6 +1296,31 @@ internal sealed class QaApplication : Avalonia.Application
         }
 
         s_undoAfterRoute.Add(() => manager.IsVisible = false);
+    }
+
+    private static void OpenCredentials(MainWindow window)
+    {
+        window.GetVisualDescendants().OfType<Button>().Single(button =>
+            string.Equals(button.Name, "WorkspaceCredentialsButton", StringComparison.Ordinal))
+            .RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+        var drawer = window.GetVisualDescendants().OfType<CredentialDrawer>().Single();
+        if (!drawer.IsVisible)
+        {
+            throw new InvalidOperationException("The credentials drawer did not open.");
+        }
+
+        s_undoAfterRoute.Add(() => drawer.Dismiss(restoreFocus: false));
+    }
+
+    private static void OpenCredentialEditor(MainWindow window)
+    {
+        OpenCredentials(window);
+        var drawer = window.GetVisualDescendants().OfType<CredentialDrawer>().Single();
+        drawer.FindControl<Button>("Add")!.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+        if (!drawer.FindControl<StackPanel>("Editor")!.IsVisible)
+        {
+            throw new InvalidOperationException("The credential editor did not open.");
+        }
     }
 
     private static void OpenAddPanelMenu(MainWindow window)
@@ -3094,7 +3123,9 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
             agentChatRuntime: AgentRuntime,
             databasePanelClient: new QaDatabasePanelClient(),
             dockerEngineClient: Docker,
-            gitRepositoryClient: Git);
+            gitRepositoryClient: Git,
+            workspaceCredentials: new WorkspaceCredentials(
+                new MemoryOnlySecretVault(), DispatchProxy.Create<ICredentialFieldReader, UnusedProxy>()));
         ((UnusedProxy)sessionClient).WorkspaceSnapshot = () =>
         {
             var runtime = viewModel.RuntimeWorkspace

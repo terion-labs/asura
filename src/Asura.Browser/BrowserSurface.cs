@@ -16,6 +16,7 @@ namespace Asura.Browser;
 public sealed partial class BrowserSurface :
     ContentControl,
     IBrowserRenderer,
+    IBrowserCredentialTarget,
     IBrowserNewTabRequestSource,
     IBrowserProductEventSource,
     IBrowserFindController,
@@ -1071,7 +1072,7 @@ public sealed partial class BrowserSurface :
     private ElementStateReadStart BeginElementStateRead(
         BrowserElementReference reference)
     {
-        if (_disposed || _interactionRecoveryFailed)
+        if (_disposed || _containsCredentialInput || _interactionRecoveryFailed)
         {
             return ElementStateReadStart.Failure(
                 BrowserError.Create(
@@ -1108,7 +1109,8 @@ public sealed partial class BrowserSurface :
             ElementStateReadStart start,
             NativeBrowserElementStateResult nativeResult)
     {
-        if (!ReferenceEquals(start.NativeView, _nativeView)
+        if (_containsCredentialInput
+            || !ReferenceEquals(start.NativeView, _nativeView)
             || start.Document is null
             || !start.Document.Matches(State))
         {
@@ -1153,7 +1155,7 @@ public sealed partial class BrowserSurface :
             return Task.FromResult(ClickCancelled());
         }
 
-        if (_interactionRecoveryFailed)
+        if (_containsCredentialInput || _interactionRecoveryFailed)
         {
             return Task.FromResult(
                 BrowserResult<BrowserClickReceipt>.Failure(
@@ -1516,7 +1518,7 @@ public sealed partial class BrowserSurface :
             return Task.FromResult(FillCancelled());
         }
 
-        if (_interactionRecoveryFailed)
+        if (_containsCredentialInput || _interactionRecoveryFailed)
         {
             return Task.FromResult(
                 BrowserResult<BrowserFillReceipt>.Failure(
@@ -1922,7 +1924,7 @@ public sealed partial class BrowserSurface :
             return Task.FromResult(CheckCancelled());
         }
 
-        if (_interactionRecoveryFailed || HasTimedOutDocumentSnapshot)
+        if (_containsCredentialInput || _interactionRecoveryFailed || HasTimedOutDocumentSnapshot)
         {
             return Task.FromResult(
                 BrowserResult<BrowserCheckReceipt>.Failure(
@@ -2373,7 +2375,7 @@ public sealed partial class BrowserSurface :
             return Task.FromResult(SnapshotCancelled());
         }
 
-        if (_interactionRecoveryFailed)
+        if (_containsCredentialInput || _interactionRecoveryFailed)
         {
             return Task.FromResult(
                 BrowserResult<BrowserDocumentSnapshot>.Failure(

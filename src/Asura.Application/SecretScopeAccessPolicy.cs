@@ -34,7 +34,8 @@ public sealed class SecretScopeAccessPolicy : ISecretAccessPolicy
 
         if (purpose.Kind == SecretUseKind.UserManagement)
         {
-            return scope.Kind != SecretScopeKind.WorkspaceChat && operation != SecretVaultOperation.Resolve;
+            return scope.Kind is not (SecretScopeKind.WorkspaceChat or SecretScopeKind.CredentialStore)
+                && operation != SecretVaultOperation.Resolve;
         }
 
         if (purpose.Kind == SecretUseKind.PlatformMaintenance)
@@ -57,6 +58,7 @@ public sealed class SecretScopeAccessPolicy : ISecretAccessPolicy
 
     private static SecretScopeKind? ScopeFor(SecretUseKind purpose) => purpose switch
     {
+        SecretUseKind.CredentialStore => SecretScopeKind.CredentialStore,
         SecretUseKind.ConnectionAuthentication => SecretScopeKind.Connection,
         SecretUseKind.ConnectionEnvironment => SecretScopeKind.Connection,
         SecretUseKind.AiProviderAuthentication => SecretScopeKind.AiProvider,

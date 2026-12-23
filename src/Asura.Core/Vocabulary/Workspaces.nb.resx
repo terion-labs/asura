@@ -237,6 +237,75 @@
   <data name="ConnectionGone" xml:space="preserve">
     <value>Denne tilkoblingen er ikke lenger tilgjengelig. Velg en annen tilkobling.</value>
   </data>
+  <data name="CredentialAccount" xml:space="preserve">
+    <value>Konto-ID</value>
+  </data>
+  <data name="CredentialAddress" xml:space="preserve">
+    <value>HTTPS</value>
+  </data>
+  <data name="CredentialBitwarden" xml:space="preserve">
+    <value>Bitwarden</value>
+  </data>
+  <data name="CredentialBitwardenHint" xml:space="preserve">
+    <value>Åpne elementet i nettleseren, og skriv deretter inn passordet eller koden her. Asura lagrer ikke det du skriver inn.</value>
+  </data>
+  <data name="CredentialBitwardenLink" xml:space="preserve">
+    <value>Lenke til element i Bitwarden</value>
+  </data>
+  <data name="CredentialBitwardenOpen" xml:space="preserve">
+    <value>Åpne element i Bitwarden</value>
+  </data>
+  <data name="CredentialBrowserHint" xml:space="preserve">
+    <value>Fyll ut det valgte feltet én gang. Siden kan lese verdien.</value>
+  </data>
+  <data name="CredentialCode" xml:space="preserve">
+    <value>Engangskode</value>
+  </data>
+  <data name="CredentialDatabase" xml:space="preserve">
+    <value>PostgreSQL</value>
+  </data>
+  <data name="CredentialDatabaseHint" xml:space="preserve">
+    <value>Test én gang med verifisert TLS og SCRAM-SHA-256. Panelet forblir frakoblet.</value>
+  </data>
+  <data name="CredentialFailed" xml:space="preserve">
+    <value>Legitimasjonen kunne ikke brukes. Kontroller målet, feltet og passordbehandleren.</value>
+  </data>
+  <data name="CredentialFill" xml:space="preserve">
+    <value>Fyll ut én gang</value>
+  </data>
+  <data name="CredentialHint" xml:space="preserve">
+    <value>Velg et felt for passord eller engangskode på en HTTPS-side, eller velg en lagret PostgreSQL-tilkobling for å teste den.</value>
+  </data>
+  <data name="CredentialItem" xml:space="preserve">
+    <value>Hvelv-ID / element-ID</value>
+  </data>
+  <data name="CredentialKeePass" xml:space="preserve">
+    <value>KeePassXC</value>
+  </data>
+  <data name="CredentialManual" xml:space="preserve">
+    <value>Bitwarden eller en annen passordbehandler</value>
+  </data>
+  <data name="CredentialOnePassword" xml:space="preserve">
+    <value>1Password</value>
+  </data>
+  <data name="CredentialPasskey" xml:space="preserve">
+    <value>Bruk en passnøkkel i standardnettleseren</value>
+  </data>
+  <data name="CredentialPasskeyNote" xml:space="preserve">
+    <value>Nettstedet åpnes i standardnettleseren. Du forblir bare innlogget der.</value>
+  </data>
+  <data name="CredentialPath" xml:space="preserve">
+    <value>Gruppe / oppføring</value>
+  </data>
+  <data name="CredentialProvider" xml:space="preserve">
+    <value>Passordbehandler</value>
+  </data>
+  <data name="CredentialScope" xml:space="preserve">
+    <value>Tilgjengelig i</value>
+  </data>
+  <data name="CredentialUseOnce" xml:space="preserve">
+    <value>Bruk én gang</value>
+  </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Direkte. Trafikk fra arbeidsområdet bruker denne datamaskinens eget nettverk.</value>
   </data>

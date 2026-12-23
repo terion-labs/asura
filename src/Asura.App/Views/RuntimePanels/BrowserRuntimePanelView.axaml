@@ -56,7 +56,7 @@
       <Grid
           x:Name="BrowserHeader"
           SizeChanged="OnBrowserHeaderSizeChanged"
-          ColumnDefinitions="Auto,Auto,*,Auto,Auto,Auto,Auto,Auto">
+          ColumnDefinitions="Auto,Auto,*,Auto,Auto,Auto,Auto,Auto,Auto">
         <Grid.Styles>
           <!-- While the address field isn't being edited, its text is drawn
                by a label that ends in an ellipsis; a text box can only cut. -->
@@ -206,6 +206,16 @@
         </Button>
         <Button
             Grid.Column="4"
+            x:Name="BrowserCredentialsButton"
+            AutomationProperties.Name="{x:Static v:SettingsText.SecuritySavedCredentialsHeading}"
+            Classes="IconButton"
+            Click="OnCredentialsClick"
+            ToolTip.Tip="{x:Static v:SettingsText.SecuritySavedCredentialsHeading}"
+            controls:PanelChrome.OverflowHeader="{x:Static v:SettingsText.SecuritySavedCredentialsHeading}">
+          <icons:SymbolIcon FontSize="{DynamicResource ShellFontSize13}" Symbol="Key" />
+        </Button>
+        <Button
+            Grid.Column="5"
             x:Name="BrowserFindButton"
             AutomationProperties.Name="{x:Static v:BrowserText.FindInPage}"
             Classes="IconButton"
@@ -216,7 +226,7 @@
           <icons:SymbolIcon FontSize="{DynamicResource ShellFontSize13}" Symbol="Search" />
         </Button>
         <Button
-            Grid.Column="5"
+            Grid.Column="6"
             x:Name="BrowserExternalButton"
             AutomationProperties.Name="{x:Static v:BrowserText.OpenInSystemBrowserName}"
             Classes="IconButton"
@@ -227,7 +237,7 @@
           <icons:SymbolIcon FontSize="{DynamicResource ShellFontSize13}" Symbol="Open" />
         </Button>
         <Button
-            Grid.Column="6"
+            Grid.Column="7"
             x:Name="BrowserToolsButton"
             AutomationProperties.Name="{x:Static v:BrowserText.OpenDevToolsName}"
             Classes="IconButton"
@@ -237,7 +247,7 @@
             controls:PanelChrome.OverflowHeader="{x:Static v:BrowserText.ContextDeveloperTools}">
           <icons:SymbolIcon FontSize="{DynamicResource ShellFontSize13}" Symbol="Code" />
         </Button>
-        <Button x:Name="BrowserOverflowButton" Grid.Column="7"
+        <Button x:Name="BrowserOverflowButton" Grid.Column="8"
             Classes="IconButton" IsVisible="False" Click="OnBrowserOverflowClick"
             AutomationProperties.Name="{x:Static v:BrowserText.ActionsMenu}" ToolTip.Tip="{x:Static v:BrowserText.ActionsMenu}">
           <icons:SymbolIcon FontSize="{DynamicResource ShellFontSize13}" Symbol="MoreHorizontal" />

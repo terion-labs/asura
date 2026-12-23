@@ -233,7 +233,7 @@ public sealed partial class BrowserSurface
             return Task.FromResult(AutomationCancelled());
         }
 
-        if (_disposed || _interactionRecoveryFailed || HasTimedOutDocumentSnapshot)
+        if (_disposed || _containsCredentialInput || _interactionRecoveryFailed || HasTimedOutDocumentSnapshot)
         {
             return Task.FromResult(AutomationUnavailable());
         }

@@ -237,6 +237,75 @@
   <data name="ConnectionGone" xml:space="preserve">
     <value>该连接已不可用。请选择其他连接。</value>
   </data>
+  <data name="CredentialAccount" xml:space="preserve">
+    <value>账户 ID</value>
+  </data>
+  <data name="CredentialAddress" xml:space="preserve">
+    <value>HTTPS</value>
+  </data>
+  <data name="CredentialBitwarden" xml:space="preserve">
+    <value>Bitwarden</value>
+  </data>
+  <data name="CredentialBitwardenHint" xml:space="preserve">
+    <value>在浏览器中打开该项目，然后在此输入密码或验证码。Asura 不会保存你输入的内容。</value>
+  </data>
+  <data name="CredentialBitwardenLink" xml:space="preserve">
+    <value>Bitwarden 项目链接</value>
+  </data>
+  <data name="CredentialBitwardenOpen" xml:space="preserve">
+    <value>在 Bitwarden 中打开项目</value>
+  </data>
+  <data name="CredentialBrowserHint" xml:space="preserve">
+    <value>仅填充一次当前输入框。页面可以读取填入的值。</value>
+  </data>
+  <data name="CredentialCode" xml:space="preserve">
+    <value>一次性验证码</value>
+  </data>
+  <data name="CredentialDatabase" xml:space="preserve">
+    <value>PostgreSQL</value>
+  </data>
+  <data name="CredentialDatabaseHint" xml:space="preserve">
+    <value>使用经过验证的 TLS 和 SCRAM-SHA-256 测试一次。面板将保持断开连接。</value>
+  </data>
+  <data name="CredentialFailed" xml:space="preserve">
+    <value>无法使用此凭据。请检查目标、输入框和密码管理器。</value>
+  </data>
+  <data name="CredentialFill" xml:space="preserve">
+    <value>填充一次</value>
+  </data>
+  <data name="CredentialHint" xml:space="preserve">
+    <value>在 HTTPS 页面上选中密码或一次性验证码输入框，或选择要测试的已保存 PostgreSQL 连接。</value>
+  </data>
+  <data name="CredentialItem" xml:space="preserve">
+    <value>保险库 ID / 项目 ID</value>
+  </data>
+  <data name="CredentialKeePass" xml:space="preserve">
+    <value>KeePassXC</value>
+  </data>
+  <data name="CredentialManual" xml:space="preserve">
+    <value>Bitwarden 或其他管理器</value>
+  </data>
+  <data name="CredentialOnePassword" xml:space="preserve">
+    <value>1Password</value>
+  </data>
+  <data name="CredentialPasskey" xml:space="preserve">
+    <value>在默认浏览器中使用通行密钥</value>
+  </data>
+  <data name="CredentialPasskeyNote" xml:space="preserve">
+    <value>网站将在默认浏览器中打开。你仅会在该浏览器中保持登录状态。</value>
+  </data>
+  <data name="CredentialPath" xml:space="preserve">
+    <value>群组 / 条目</value>
+  </data>
+  <data name="CredentialProvider" xml:space="preserve">
+    <value>密码管理器</value>
+  </data>
+  <data name="CredentialScope" xml:space="preserve">
+    <value>适用范围</value>
+  </data>
+  <data name="CredentialUseOnce" xml:space="preserve">
+    <value>使用一次</value>
+  </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>直连。工作区流量使用本机自身的网络。</value>
   </data>

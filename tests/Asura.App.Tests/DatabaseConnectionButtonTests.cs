@@ -1,5 +1,6 @@
 using Asura.App.Controls;
 using Asura.App.ViewModels;
+using Asura.App.Views;
 using Asura.App.Views.RuntimePanels;
 using Asura.Core;
 using Avalonia.Automation;
@@ -225,6 +226,34 @@ public sealed class DatabaseConnectionButtonTests
             finally
             {
                 window.Close();
+            }
+        });
+
+    [Fact]
+    public Task Credential_action_only_appears_on_eligible_prompts_and_never_returns_a_session_password() =>
+        RunHeadlessAsync(async () =>
+        {
+            var owner = new Window();
+            var unsupported = new DatabasePasswordPromptDialog("Redis");
+            var dialog = new DatabasePasswordPromptDialog("Postgres", canSavePassword: true, canTestCredential: true);
+            try
+            {
+                Assert.False(unsupported.FindControl<Button>("CredentialsButton")!.IsVisible);
+                owner.Show();
+                var result = dialog.ShowDialog<DatabasePasswordPromptResult?>(owner);
+                dialog.FindControl<TextBox>("PasswordInput")!.Text = "fixture";
+                dialog.FindControl<CheckBox>("SavePasswordCheckBox")!.IsChecked = true;
+                var action = dialog.FindControl<Button>("CredentialsButton")!;
+                Assert.True(action.IsVisible);
+                Assert.Equal(Asura.Core.Vocabulary.SettingsText.SecuritySavedCredentialsHeading, AutomationProperties.GetName(action));
+                action.RaiseEvent(new Avalonia.Interactivity.RoutedEventArgs(Button.ClickEvent));
+                Assert.Null(await result);
+                Assert.True(dialog.CredentialsRequested);
+            }
+            finally
+            {
+                unsupported.Close();
+                owner.Close();
             }
         });
 

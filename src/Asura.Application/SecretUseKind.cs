@@ -18,4 +18,5 @@ public enum SecretUseKind
     ChatHistoryPersistence,
     ChatLocalReveal,
     ChatModelDisclosure,
+    CredentialStore,
 }

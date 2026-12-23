@@ -49,8 +49,14 @@ public sealed partial class DatabaseRuntimePanelView : UserControl, IPanelComman
         var dialog = new DatabasePasswordPromptDialog(
             panel.SavedConnectionName ?? DatabaseText.PasswordPromptFallbackName,
             panel.CanStorePassword,
-            panel.PasswordStoreLabel);
+            panel.PasswordStoreLabel,
+            canTestCredential: owner.DataContext is MainWindowViewModel window && window.CanTestCredential(panel));
         var result = await dialog.ShowDialog<DatabasePasswordPromptResult?>(owner);
+        if (dialog.CredentialsRequested && Panel == panel)
+        {
+            WorkspaceView.RequestCredentials(this);
+            return;
+        }
         if (result is not null)
         {
             panel.SetSessionPassword(result.Password);

@@ -260,6 +260,15 @@
             </Button.Flyout>
           </Button>
           <Button
+              x:Name="WorkspaceCredentialsButton"
+              Classes="IconButton"
+              Click="OnCredentialsClick"
+              ToolTip.Tip="{x:Static v:WorkspacesText.EditorCredentialsHeading}"
+              AutomationProperties.Name="{x:Static v:WorkspacesText.EditorCredentialsHeading}">
+            <icons:SymbolIcon Symbol="Key" FontSize="{DynamicResource ShellIconSizeMd}"
+                Foreground="{DynamicResource ShellForegroundBrush}" />
+          </Button>
+          <Button
               x:Name="AgentToggleButton"
               Classes="IconButton"
               Click="OnToggleAgentClick"
@@ -1093,5 +1102,8 @@
         </ScrollViewer>
       </Grid>
     </controls:SurfaceCard>
+    <views:CredentialDrawer x:Name="CredentialsDrawer" Grid.Row="1" Grid.RowSpan="3"
+        HorizontalAlignment="Right" VerticalAlignment="Top" ZIndex="120"
+        MaxWidth="416" MaxHeight="640" Margin="{controls:Inset Sm}" IsVisible="False" />
   </Grid>
 </UserControl>

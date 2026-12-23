@@ -135,6 +135,8 @@ public sealed class BrowserRuntimePanelViewModel : RuntimePanelViewModel
 
     public ConnectionId ConnectionId => _connection.Id;
 
+    internal bool IsLocalCredentialTarget => _connection.Endpoint is ConnectionEndpoint.Local;
+
     public BrowserProfileKey Profile => _profile.Selection.Partition;
 
     public BrowserProfileBinding ProfileBinding => _profile;

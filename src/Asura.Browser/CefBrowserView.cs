@@ -243,6 +243,28 @@ internal sealed partial class CefBrowserView : IEmbeddedBrowserView
         return true;
     }
 
+    public Task<IBrowserCredentialField?> PrepareCredentialAsync(
+        BrowserAddress address,
+        CredentialFieldKind kind,
+        Func<bool> authorize,
+        CancellationToken cancellationToken)
+    {
+        if (_disposed || _isAgentActive || _activeNavigation is not null
+            || _contentPolicy != CefBrowserContentPolicy.Ordinary
+            || _browser is not { IsInitialized: true } browser)
+        {
+            return Task.FromResult<IBrowserCredentialField?>(null);
+        }
+
+        var generation = _lastNavigationGeneration;
+        return CefCredentialField.PrepareAsync(
+            new CefDevToolsTransport(browser), address, kind,
+            () => !_disposed && !_isAgentActive && _activeNavigation is null
+                && generation == _lastNavigationGeneration && ReferenceEquals(_browser, browser)
+                && authorize(),
+            cancellationToken);
+    }
+
     public bool OpenDeveloperTools()
     {
         ThrowIfDisposed();

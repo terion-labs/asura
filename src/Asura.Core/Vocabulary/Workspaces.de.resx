@@ -237,6 +237,75 @@
   <data name="ConnectionGone" xml:space="preserve">
     <value>Diese Verbindung ist nicht mehr verfügbar. Wählen Sie eine andere Verbindung.</value>
   </data>
+  <data name="CredentialAccount" xml:space="preserve">
+    <value>Konto-ID</value>
+  </data>
+  <data name="CredentialAddress" xml:space="preserve">
+    <value>HTTPS</value>
+  </data>
+  <data name="CredentialBitwarden" xml:space="preserve">
+    <value>Bitwarden</value>
+  </data>
+  <data name="CredentialBitwardenHint" xml:space="preserve">
+    <value>Öffne den Eintrag im Browser und gib dann hier das Passwort oder den Code ein. Asura speichert die Eingabe nicht.</value>
+  </data>
+  <data name="CredentialBitwardenLink" xml:space="preserve">
+    <value>Link zum Bitwarden-Eintrag</value>
+  </data>
+  <data name="CredentialBitwardenOpen" xml:space="preserve">
+    <value>Eintrag in Bitwarden öffnen</value>
+  </data>
+  <data name="CredentialBrowserHint" xml:space="preserve">
+    <value>Das ausgewählte Feld wird einmal ausgefüllt. Die Seite kann den Wert lesen.</value>
+  </data>
+  <data name="CredentialCode" xml:space="preserve">
+    <value>Einmalcode</value>
+  </data>
+  <data name="CredentialDatabase" xml:space="preserve">
+    <value>PostgreSQL</value>
+  </data>
+  <data name="CredentialDatabaseHint" xml:space="preserve">
+    <value>Einmal mit geprüftem TLS und SCRAM-SHA-256 testen. Das Panel bleibt getrennt.</value>
+  </data>
+  <data name="CredentialFailed" xml:space="preserve">
+    <value>Die Zugangsdaten konnten nicht verwendet werden. Prüfe das Ziel, das Feld und den Passwortmanager.</value>
+  </data>
+  <data name="CredentialFill" xml:space="preserve">
+    <value>Einmal ausfüllen</value>
+  </data>
+  <data name="CredentialHint" xml:space="preserve">
+    <value>Wähle auf einer HTTPS-Seite ein Feld für ein Passwort oder einen Einmalcode aus oder wähle eine gespeicherte PostgreSQL-Verbindung zum Testen aus.</value>
+  </data>
+  <data name="CredentialItem" xml:space="preserve">
+    <value>Tresor-ID / Eintrags-ID</value>
+  </data>
+  <data name="CredentialKeePass" xml:space="preserve">
+    <value>KeePassXC</value>
+  </data>
+  <data name="CredentialManual" xml:space="preserve">
+    <value>Bitwarden oder ein anderer Passwortmanager</value>
+  </data>
+  <data name="CredentialOnePassword" xml:space="preserve">
+    <value>1Password</value>
+  </data>
+  <data name="CredentialPasskey" xml:space="preserve">
+    <value>Passkey im Standardbrowser verwenden</value>
+  </data>
+  <data name="CredentialPasskeyNote" xml:space="preserve">
+    <value>Die Website wird im Standardbrowser geöffnet. Du bleibst nur dort angemeldet.</value>
+  </data>
+  <data name="CredentialPath" xml:space="preserve">
+    <value>Gruppe / Eintrag</value>
+  </data>
+  <data name="CredentialProvider" xml:space="preserve">
+    <value>Passwortmanager</value>
+  </data>
+  <data name="CredentialScope" xml:space="preserve">
+    <value>Verfügbar in</value>
+  </data>
+  <data name="CredentialUseOnce" xml:space="preserve">
+    <value>Einmal verwenden</value>
+  </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Direkt. Der Datenverkehr des Arbeitsbereichs nutzt das eigene Netzwerk dieses Computers.</value>
   </data>

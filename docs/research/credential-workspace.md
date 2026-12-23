@@ -1,5 +1,7 @@
 # Credentials in the workspace
 
+[Use the native credentials drawer](../workspace-credentials.md) · This study includes simulated flows beyond the current implementation.
+
 [Open the workspace prototype](credential-workspace.html) locally · [Provider research and storage design](password-managers.md) · [Full viewer study](password-manager-viewer.html)
 
 **Put a key in the top-right toolbar.** One click opens a drawer for the active panel. The top shows the destination and requested action. Below it are matches from this workspace, then global stores. **Stores & entries** opens management and search in the same place. A key beside a specific field takes the same route with that field selected.
@@ -82,4 +84,4 @@ Automated offline Chromium checks on the HTML study passed for the following cas
 | Sign in with a passkey, create one, cancel, change workspace during approval or simulate unavailable support | Success, cancellation and unsupported states are distinct. No password fallback. |
 | Arrow keys, Enter, Escape and widths from 320 to 1440 pixels | Keyboard review and dismissal worked. The drawer fit horizontally. Native focus and screen-reader behavior still need qualification. |
 
-Track native scope and panel integration in **asura-7965**, and browser OTP and WebAuthn qualification in **asura-7966**.
+Track native scope and panel integration in **asura-pwm5**, and browser OTP and WebAuthn qualification in **asura-pwm6**.

@@ -237,6 +237,75 @@
   <data name="ConnectionGone" xml:space="preserve">
     <value>Kyseinen yhteys ei ole enää käytettävissä. Valitse toinen yhteys.</value>
   </data>
+  <data name="CredentialAccount" xml:space="preserve">
+    <value>Tilin tunnus</value>
+  </data>
+  <data name="CredentialAddress" xml:space="preserve">
+    <value>HTTPS</value>
+  </data>
+  <data name="CredentialBitwarden" xml:space="preserve">
+    <value>Bitwarden</value>
+  </data>
+  <data name="CredentialBitwardenHint" xml:space="preserve">
+    <value>Avaa kohde selaimessa ja syötä sitten salasana tai koodi tähän. Asura ei tallenna sitä.</value>
+  </data>
+  <data name="CredentialBitwardenLink" xml:space="preserve">
+    <value>Linkki Bitwarden-kohteeseen</value>
+  </data>
+  <data name="CredentialBitwardenOpen" xml:space="preserve">
+    <value>Avaa kohde Bitwardenissa</value>
+  </data>
+  <data name="CredentialBrowserHint" xml:space="preserve">
+    <value>Täytä valittu kenttä kerran. Sivu voi lukea arvon.</value>
+  </data>
+  <data name="CredentialCode" xml:space="preserve">
+    <value>Kertakäyttökoodi</value>
+  </data>
+  <data name="CredentialDatabase" xml:space="preserve">
+    <value>PostgreSQL</value>
+  </data>
+  <data name="CredentialDatabaseHint" xml:space="preserve">
+    <value>Testaa kerran käyttäen varmennettua TLS-yhteyttä ja SCRAM-SHA-256:ta. Paneeli pysyy ilman yhteyttä.</value>
+  </data>
+  <data name="CredentialFailed" xml:space="preserve">
+    <value>Tunnistetietoa ei voitu käyttää. Tarkista kohde, kenttä ja salasanojen hallintaohjelma.</value>
+  </data>
+  <data name="CredentialFill" xml:space="preserve">
+    <value>Täytä kerran</value>
+  </data>
+  <data name="CredentialHint" xml:space="preserve">
+    <value>Valitse HTTPS-sivulta salasanan tai kertakäyttökoodin kenttä tai valitse testattava tallennettu PostgreSQL-yhteys.</value>
+  </data>
+  <data name="CredentialItem" xml:space="preserve">
+    <value>Holvin tunnus / kohteen tunnus</value>
+  </data>
+  <data name="CredentialKeePass" xml:space="preserve">
+    <value>KeePassXC</value>
+  </data>
+  <data name="CredentialManual" xml:space="preserve">
+    <value>Bitwarden tai muu hallintaohjelma</value>
+  </data>
+  <data name="CredentialOnePassword" xml:space="preserve">
+    <value>1Password</value>
+  </data>
+  <data name="CredentialPasskey" xml:space="preserve">
+    <value>Käytä pääsyavainta oletusselaimessa</value>
+  </data>
+  <data name="CredentialPasskeyNote" xml:space="preserve">
+    <value>Sivusto avautuu oletusselaimessa. Pysyt kirjautuneena vain siellä.</value>
+  </data>
+  <data name="CredentialPath" xml:space="preserve">
+    <value>Ryhmä / merkintä</value>
+  </data>
+  <data name="CredentialProvider" xml:space="preserve">
+    <value>Salasanojen hallintaohjelma</value>
+  </data>
+  <data name="CredentialScope" xml:space="preserve">
+    <value>Käytettävissä</value>
+  </data>
+  <data name="CredentialUseOnce" xml:space="preserve">
+    <value>Käytä kerran</value>
+  </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Suora. Työtilan liikenne käyttää tämän tietokoneen omaa verkkoa.</value>
   </data>

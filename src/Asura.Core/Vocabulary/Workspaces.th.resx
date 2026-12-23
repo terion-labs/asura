@@ -237,6 +237,75 @@
   <data name="ConnectionGone" xml:space="preserve">
     <value>การเชื่อมต่อนั้นไม่พร้อมใช้งานอีกต่อไป เลือกการเชื่อมต่ออื่น</value>
   </data>
+  <data name="CredentialAccount" xml:space="preserve">
+    <value>รหัสบัญชี</value>
+  </data>
+  <data name="CredentialAddress" xml:space="preserve">
+    <value>HTTPS</value>
+  </data>
+  <data name="CredentialBitwarden" xml:space="preserve">
+    <value>Bitwarden</value>
+  </data>
+  <data name="CredentialBitwardenHint" xml:space="preserve">
+    <value>เปิดรายการในเบราว์เซอร์ แล้วป้อนรหัสผ่านหรือรหัสที่นี่ Asura จะไม่บันทึกค่าที่คุณป้อน</value>
+  </data>
+  <data name="CredentialBitwardenLink" xml:space="preserve">
+    <value>ลิงก์รายการใน Bitwarden</value>
+  </data>
+  <data name="CredentialBitwardenOpen" xml:space="preserve">
+    <value>เปิดรายการใน Bitwarden</value>
+  </data>
+  <data name="CredentialBrowserHint" xml:space="preserve">
+    <value>กรอกข้อมูลในช่องที่เลือกเพียงครั้งเดียว หน้าเว็บสามารถอ่านค่าที่กรอกได้</value>
+  </data>
+  <data name="CredentialCode" xml:space="preserve">
+    <value>รหัสแบบใช้ครั้งเดียว</value>
+  </data>
+  <data name="CredentialDatabase" xml:space="preserve">
+    <value>PostgreSQL</value>
+  </data>
+  <data name="CredentialDatabaseHint" xml:space="preserve">
+    <value>ทดสอบครั้งเดียวด้วย TLS ที่ผ่านการตรวจสอบและ SCRAM-SHA-256 พาเนลจะยังคงไม่เชื่อมต่อ</value>
+  </data>
+  <data name="CredentialFailed" xml:space="preserve">
+    <value>ใช้ข้อมูลรับรองไม่ได้ โปรดตรวจสอบปลายทาง ช่องกรอกข้อมูล และเครื่องมือจัดการรหัสผ่าน</value>
+  </data>
+  <data name="CredentialFill" xml:space="preserve">
+    <value>กรอกครั้งเดียว</value>
+  </data>
+  <data name="CredentialHint" xml:space="preserve">
+    <value>เลือกช่องรหัสผ่านหรือรหัสแบบใช้ครั้งเดียวในหน้า HTTPS หรือเลือกการเชื่อมต่อ PostgreSQL ที่บันทึกไว้เพื่อทดสอบ</value>
+  </data>
+  <data name="CredentialItem" xml:space="preserve">
+    <value>รหัสคลัง / รหัสรายการ</value>
+  </data>
+  <data name="CredentialKeePass" xml:space="preserve">
+    <value>KeePassXC</value>
+  </data>
+  <data name="CredentialManual" xml:space="preserve">
+    <value>Bitwarden หรือเครื่องมือจัดการอื่น</value>
+  </data>
+  <data name="CredentialOnePassword" xml:space="preserve">
+    <value>1Password</value>
+  </data>
+  <data name="CredentialPasskey" xml:space="preserve">
+    <value>ใช้พาสคีย์ในเบราว์เซอร์เริ่มต้น</value>
+  </data>
+  <data name="CredentialPasskeyNote" xml:space="preserve">
+    <value>เว็บไซต์จะเปิดในเบราว์เซอร์เริ่มต้น คุณจะยังคงลงชื่อเข้าใช้อยู่ในเบราว์เซอร์นั้นเท่านั้น</value>
+  </data>
+  <data name="CredentialPath" xml:space="preserve">
+    <value>กลุ่ม / รายการ</value>
+  </data>
+  <data name="CredentialProvider" xml:space="preserve">
+    <value>เครื่องมือจัดการรหัสผ่าน</value>
+  </data>
+  <data name="CredentialScope" xml:space="preserve">
+    <value>ใช้ได้ใน</value>
+  </data>
+  <data name="CredentialUseOnce" xml:space="preserve">
+    <value>ใช้ครั้งเดียว</value>
+  </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>โดยตรง ทราฟฟิกของพื้นที่ทำงานจะใช้เครือข่ายของเครื่องนี้เอง</value>
   </data>

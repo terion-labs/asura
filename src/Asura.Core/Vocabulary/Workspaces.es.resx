@@ -237,6 +237,75 @@
   <data name="ConnectionGone" xml:space="preserve">
     <value>Esa conexión ya no está disponible. Elige otra conexión.</value>
   </data>
+  <data name="CredentialAccount" xml:space="preserve">
+    <value>ID de cuenta</value>
+  </data>
+  <data name="CredentialAddress" xml:space="preserve">
+    <value>HTTPS</value>
+  </data>
+  <data name="CredentialBitwarden" xml:space="preserve">
+    <value>Bitwarden</value>
+  </data>
+  <data name="CredentialBitwardenHint" xml:space="preserve">
+    <value>Abre el elemento en el navegador y luego introduce aquí la contraseña o el código. Asura no guardará lo que introduzcas.</value>
+  </data>
+  <data name="CredentialBitwardenLink" xml:space="preserve">
+    <value>Enlace al elemento de Bitwarden</value>
+  </data>
+  <data name="CredentialBitwardenOpen" xml:space="preserve">
+    <value>Abrir elemento en Bitwarden</value>
+  </data>
+  <data name="CredentialBrowserHint" xml:space="preserve">
+    <value>Rellena el campo seleccionado una vez. La página puede leer el valor.</value>
+  </data>
+  <data name="CredentialCode" xml:space="preserve">
+    <value>Código de un solo uso</value>
+  </data>
+  <data name="CredentialDatabase" xml:space="preserve">
+    <value>PostgreSQL</value>
+  </data>
+  <data name="CredentialDatabaseHint" xml:space="preserve">
+    <value>Haz una prueba con TLS verificado y SCRAM-SHA-256. El panel seguirá desconectado.</value>
+  </data>
+  <data name="CredentialFailed" xml:space="preserve">
+    <value>No se pudo usar la credencial. Comprueba el destino, el campo y el gestor de contraseñas.</value>
+  </data>
+  <data name="CredentialFill" xml:space="preserve">
+    <value>Rellenar una vez</value>
+  </data>
+  <data name="CredentialHint" xml:space="preserve">
+    <value>Selecciona un campo de contraseña o de código de un solo uso en una página HTTPS, o elige una conexión de PostgreSQL guardada para probarla.</value>
+  </data>
+  <data name="CredentialItem" xml:space="preserve">
+    <value>ID de bóveda / ID de elemento</value>
+  </data>
+  <data name="CredentialKeePass" xml:space="preserve">
+    <value>KeePassXC</value>
+  </data>
+  <data name="CredentialManual" xml:space="preserve">
+    <value>Bitwarden u otro gestor</value>
+  </data>
+  <data name="CredentialOnePassword" xml:space="preserve">
+    <value>1Password</value>
+  </data>
+  <data name="CredentialPasskey" xml:space="preserve">
+    <value>Usar una llave de acceso en el navegador predeterminado</value>
+  </data>
+  <data name="CredentialPasskeyNote" xml:space="preserve">
+    <value>El sitio se abrirá en el navegador predeterminado. La sesión solo seguirá abierta allí.</value>
+  </data>
+  <data name="CredentialPath" xml:space="preserve">
+    <value>Grupo / entrada</value>
+  </data>
+  <data name="CredentialProvider" xml:space="preserve">
+    <value>Gestor de contraseñas</value>
+  </data>
+  <data name="CredentialScope" xml:space="preserve">
+    <value>Disponible en</value>
+  </data>
+  <data name="CredentialUseOnce" xml:space="preserve">
+    <value>Usar una vez</value>
+  </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Directa. El tráfico del espacio de trabajo usa la red de esta computadora.</value>
   </data>

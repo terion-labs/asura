@@ -235,6 +235,75 @@ public static partial class WorkspacesText
     /// <summary>That connection is no longer available. Choose another connection.</summary>
     public static string ConnectionGone => Catalog.Get(nameof(ConnectionGone));
 
+    /// <summary>Account ID</summary>
+    public static string CredentialAccount => Catalog.Get(nameof(CredentialAccount));
+
+    /// <summary>HTTPS</summary>
+    public static string CredentialAddress => Catalog.Get(nameof(CredentialAddress));
+
+    /// <summary>Bitwarden</summary>
+    public static string CredentialBitwarden => Catalog.Get(nameof(CredentialBitwarden));
+
+    /// <summary>Open the item in your browser, then enter the password or code here. Asura won’t save it.</summary>
+    public static string CredentialBitwardenHint => Catalog.Get(nameof(CredentialBitwardenHint));
+
+    /// <summary>Bitwarden item link</summary>
+    public static string CredentialBitwardenLink => Catalog.Get(nameof(CredentialBitwardenLink));
+
+    /// <summary>Open item in Bitwarden</summary>
+    public static string CredentialBitwardenOpen => Catalog.Get(nameof(CredentialBitwardenOpen));
+
+    /// <summary>Fill the focused field once. The page can read the value.</summary>
+    public static string CredentialBrowserHint => Catalog.Get(nameof(CredentialBrowserHint));
+
+    /// <summary>One-time code</summary>
+    public static string CredentialCode => Catalog.Get(nameof(CredentialCode));
+
+    /// <summary>PostgreSQL</summary>
+    public static string CredentialDatabase => Catalog.Get(nameof(CredentialDatabase));
+
+    /// <summary>Test once with verified TLS and SCRAM-SHA-256. The panel stays disconnected.</summary>
+    public static string CredentialDatabaseHint => Catalog.Get(nameof(CredentialDatabaseHint));
+
+    /// <summary>The credential couldn’t be used. Check the destination, field and password manager.</summary>
+    public static string CredentialFailed => Catalog.Get(nameof(CredentialFailed));
+
+    /// <summary>Fill once</summary>
+    public static string CredentialFill => Catalog.Get(nameof(CredentialFill));
+
+    /// <summary>Focus a password or one-time code field on an HTTPS page, or select a saved PostgreSQL connection to test.</summary>
+    public static string CredentialHint => Catalog.Get(nameof(CredentialHint));
+
+    /// <summary>Vault ID / item ID</summary>
+    public static string CredentialItem => Catalog.Get(nameof(CredentialItem));
+
+    /// <summary>KeePassXC</summary>
+    public static string CredentialKeePass => Catalog.Get(nameof(CredentialKeePass));
+
+    /// <summary>Bitwarden or another manager</summary>
+    public static string CredentialManual => Catalog.Get(nameof(CredentialManual));
+
+    /// <summary>1Password</summary>
+    public static string CredentialOnePassword => Catalog.Get(nameof(CredentialOnePassword));
+
+    /// <summary>Use a passkey in your default browser</summary>
+    public static string CredentialPasskey => Catalog.Get(nameof(CredentialPasskey));
+
+    /// <summary>This opens the site in your default browser. You’ll stay signed in there only.</summary>
+    public static string CredentialPasskeyNote => Catalog.Get(nameof(CredentialPasskeyNote));
+
+    /// <summary>Group / entry</summary>
+    public static string CredentialPath => Catalog.Get(nameof(CredentialPath));
+
+    /// <summary>Password manager</summary>
+    public static string CredentialProvider => Catalog.Get(nameof(CredentialProvider));
+
+    /// <summary>Available in</summary>
+    public static string CredentialScope => Catalog.Get(nameof(CredentialScope));
+
+    /// <summary>Use once</summary>
+    public static string CredentialUseOnce => Catalog.Get(nameof(CredentialUseOnce));
+
     /// <summary>Direct. Workspace traffic uses this computer's own network.</summary>
     public static string DefaultRouteDirect => Catalog.Get(nameof(DefaultRouteDirect));
 

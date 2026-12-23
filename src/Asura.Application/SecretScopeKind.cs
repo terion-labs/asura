@@ -13,4 +13,5 @@ public enum SecretScopeKind
     DatabaseRecovery,
     KubernetesConnection,
     WorkspaceChat,
+    CredentialStore,
 }

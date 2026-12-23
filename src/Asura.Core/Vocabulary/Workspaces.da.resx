@@ -237,6 +237,75 @@
   <data name="ConnectionGone" xml:space="preserve">
     <value>Den forbindelse er ikke længere tilgængelig. Vælg en anden forbindelse.</value>
   </data>
+  <data name="CredentialAccount" xml:space="preserve">
+    <value>Konto-id</value>
+  </data>
+  <data name="CredentialAddress" xml:space="preserve">
+    <value>HTTPS</value>
+  </data>
+  <data name="CredentialBitwarden" xml:space="preserve">
+    <value>Bitwarden</value>
+  </data>
+  <data name="CredentialBitwardenHint" xml:space="preserve">
+    <value>Åbn elementet i din browser, og indtast derefter adgangskoden eller koden her. Asura gemmer den ikke.</value>
+  </data>
+  <data name="CredentialBitwardenLink" xml:space="preserve">
+    <value>Link til element i Bitwarden</value>
+  </data>
+  <data name="CredentialBitwardenOpen" xml:space="preserve">
+    <value>Åbn element i Bitwarden</value>
+  </data>
+  <data name="CredentialBrowserHint" xml:space="preserve">
+    <value>Udfyld det valgte felt én gang. Siden kan læse værdien.</value>
+  </data>
+  <data name="CredentialCode" xml:space="preserve">
+    <value>Engangskode</value>
+  </data>
+  <data name="CredentialDatabase" xml:space="preserve">
+    <value>PostgreSQL</value>
+  </data>
+  <data name="CredentialDatabaseHint" xml:space="preserve">
+    <value>Test én gang med verificeret TLS og SCRAM-SHA-256. Panelet forbliver afbrudt.</value>
+  </data>
+  <data name="CredentialFailed" xml:space="preserve">
+    <value>Legitimationsoplysningen kunne ikke bruges. Kontrollér destinationen, feltet og din adgangskodeadministrator.</value>
+  </data>
+  <data name="CredentialFill" xml:space="preserve">
+    <value>Udfyld én gang</value>
+  </data>
+  <data name="CredentialHint" xml:space="preserve">
+    <value>Vælg et felt til en adgangskode eller engangskode på en HTTPS-side, eller vælg en gemt PostgreSQL-forbindelse for at teste den.</value>
+  </data>
+  <data name="CredentialItem" xml:space="preserve">
+    <value>Boks-id / element-id</value>
+  </data>
+  <data name="CredentialKeePass" xml:space="preserve">
+    <value>KeePassXC</value>
+  </data>
+  <data name="CredentialManual" xml:space="preserve">
+    <value>Bitwarden eller en anden administrator</value>
+  </data>
+  <data name="CredentialOnePassword" xml:space="preserve">
+    <value>1Password</value>
+  </data>
+  <data name="CredentialPasskey" xml:space="preserve">
+    <value>Brug en adgangsnøgle i din standardbrowser</value>
+  </data>
+  <data name="CredentialPasskeyNote" xml:space="preserve">
+    <value>Webstedet åbnes i din standardbrowser. Du forbliver kun logget ind dér.</value>
+  </data>
+  <data name="CredentialPath" xml:space="preserve">
+    <value>Gruppe / post</value>
+  </data>
+  <data name="CredentialProvider" xml:space="preserve">
+    <value>Adgangskodeadministrator</value>
+  </data>
+  <data name="CredentialScope" xml:space="preserve">
+    <value>Tilgængelig i</value>
+  </data>
+  <data name="CredentialUseOnce" xml:space="preserve">
+    <value>Brug én gang</value>
+  </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Direkte. Arbejdsområdets trafik bruger denne computers eget netværk.</value>
   </data>

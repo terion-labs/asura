@@ -242,7 +242,78 @@ public sealed class ShellWindowMenusHeadlessTests
             name,
             new NetworkConnectionConfiguration.Proxy(NetworkProxyProtocol.Socks5, "proxy.example.test", 1080));
 
-    private static MainWindowViewModel CreateModel() =>
+    [Fact]
+    public Task Credential_drawer_adds_searches_and_removes_without_opening_a_password() => RunAsync(() =>
+    {
+        using var passwords = new DatabaseRecoveryStateTests.TestVault();
+        using var registrations = new DatabaseRecoveryStateTests.TestVault();
+        using var stores = new WorkspaceCredentials(registrations,
+            DispatchProxy.Create<ICredentialFieldReader, MainWindowTabReorderTests.EmptyDependency>(), passwords: passwords);
+        using var model = CreateModel(stores);
+        model.ShowWorkspace();
+        var view = new WorkspaceView { DataContext = model };
+        var window = new Window { Width = 640, Height = 480, Content = view, DataContext = model };
+        window.Show();
+        try
+        {
+            window.UpdateLayout();
+            var key = view.FindControl<Button>("WorkspaceCredentialsButton")!;
+            var drawer = view.FindControl<CredentialDrawer>("CredentialsDrawer")!;
+            static void Click(Button button)
+            {
+                Assert.True(button.IsEffectivelyEnabled);
+                button.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+                Dispatcher.UIThread.RunJobs();
+            }
+
+            Click(key);
+            Assert.True(drawer.IsVisible);
+            Assert.False(drawer.FindControl<Button>("Manual")!.IsVisible);
+            Click(drawer.FindControl<Button>("Add")!);
+            Assert.Equal(1, drawer.FindControl<ComboBox>("Scope")!.SelectedIndex);
+            var password = drawer.FindControl<TextBox>("NewPassword")!;
+            drawer.FindControl<TextBox>("LabelInput")!.Text = "Demo";
+            drawer.FindControl<TextBox>("Address")!.Text = "https://example.invalid/token?fixture";
+            password.Text = "synthetic";
+            Click(drawer.FindControl<Button>("Save")!);
+            Assert.True(string.IsNullOrEmpty(password.Text));
+            var list = drawer.FindControl<ListBox>("Entries")!;
+            var row = Assert.IsType<CredentialRow>(Assert.Single(list.Items));
+            Assert.Equal("https://example.invalid", row.Entry.Registration.Destination.Authority);
+            Assert.Equal(1, passwords.Creates);
+            Assert.Equal(0, passwords.ResolveCount);
+            var search = drawer.FindControl<TextBox>("Search")!;
+            search.Text = "absent";
+            Dispatcher.UIThread.RunJobs();
+            Assert.Empty(list.Items);
+            search.Text = "demo";
+            Dispatcher.UIThread.RunJobs();
+            Assert.Single(list.Items);
+            search.Focus();
+            window.KeyPress(Key.Enter, RawInputModifiers.None, PhysicalKey.Enter, null);
+            Assert.False(drawer.FindControl<Button>("Use")!.IsVisible);
+            var remove = drawer.FindControl<Button>("Remove")!;
+            Assert.True(remove.IsEffectivelyVisible);
+            Click(remove);
+            Assert.Equal(0, passwords.Deletes);
+            Click(remove);
+            Assert.Equal(1, passwords.Deletes);
+            Assert.Equal(0, passwords.ResolveCount);
+            Assert.Empty(list.Items);
+            Click(drawer.FindControl<Button>("Add")!);
+            password.Text = "discard";
+            model.ShowOverlay(ShellOverlay.CommandPalette);
+            Assert.False(drawer.IsVisible);
+            Assert.True(string.IsNullOrEmpty(password.Text));
+            return Task.CompletedTask;
+        }
+        finally
+        {
+            window.Close();
+        }
+    });
+
+    private static MainWindowViewModel CreateModel(WorkspaceCredentials? credentials = null) =>
         new(
             DispatchProxy.Create<ISessionHostClient, MainWindowTabReorderTests.EmptyDependency>(),
             DispatchProxy.Create<IDefinitionCatalog, WorkspaceOrderHeadlessTests.OrderCatalog>(),
@@ -252,7 +323,7 @@ public sealed class ShellWindowMenusHeadlessTests
             DispatchProxy.Create<IFileTransferQueueClient, MainWindowTabReorderTests.EmptyDependency>(),
             new TerminalStartupCommandDispatcher(
                 DispatchProxy.Create<IAuditStore, MainWindowTabReorderTests.EmptyDependency>(),
-                TimeProvider.System));
+                TimeProvider.System), workspaceCredentials: credentials);
 
     private static async Task RunAsync(Func<Task> action)
     {

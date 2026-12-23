@@ -95,9 +95,9 @@ public sealed partial class BrowserRuntimePanelView : UserControl
     private void OnBrowserHeaderSizeChanged(object? sender, SizeChangedEventArgs e)
     {
         // Move the original controls, keeping their live bindings and handlers.
-        var compact = e.NewSize.Width < 360;
+        var compact = e.NewSize.Width < 392;
         BrowserHeader.Classes.Set("compact", compact);
-        foreach (var button in new[] { BrowserBackButton, BrowserForwardButton, BrowserFindButton, BrowserExternalButton, BrowserToolsButton })
+        foreach (var button in new[] { BrowserBackButton, BrowserForwardButton, BrowserCredentialsButton, BrowserFindButton, BrowserExternalButton, BrowserToolsButton })
         {
             var destination = compact ? (Panel)_overflowActions : BrowserHeader;
             if (button.Parent is Panel current && current != destination)
@@ -257,6 +257,13 @@ public sealed partial class BrowserRuntimePanelView : UserControl
     {
         _ = sender;
         ForwardRequested?.Invoke(RuntimeBrowser, e);
+    }
+
+    private void OnCredentialsClick(object? sender, RoutedEventArgs e)
+    {
+        _ = sender;
+        e.Handled = true;
+        WorkspaceView.RequestCredentials(this);
     }
 
     private void OnDeveloperToolsClick(object? sender, RoutedEventArgs e)

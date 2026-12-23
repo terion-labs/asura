@@ -23,7 +23,8 @@ public sealed partial class DatabasePasswordPromptDialog : DialogWindow
         string connectionName,
         bool canSavePassword = false,
         string? passwordStoreLabel = null,
-        string? description = null)
+        string? description = null,
+        bool canTestCredential = false)
         : this()
     {
         Shell.Title = DatabaseText.PasswordPromptTitleFor(connectionName);
@@ -41,6 +42,7 @@ public sealed partial class DatabasePasswordPromptDialog : DialogWindow
             PromptDescription.Text = description;
         }
 
+        CredentialsButton.IsVisible = canTestCredential;
         Opened += (_, _) => PasswordInput.Focus();
     }
 
@@ -53,6 +55,14 @@ public sealed partial class DatabasePasswordPromptDialog : DialogWindow
         {
             SavePasswordCheckBox.IsChecked = false;
         }
+    }
+
+    public bool CredentialsRequested { get; private set; }
+
+    private void OnCredentialsClick(object? sender, RoutedEventArgs e)
+    {
+        CredentialsRequested = true;
+        Close(null);
     }
 
     private void OnCancelClick(object? sender, RoutedEventArgs e)

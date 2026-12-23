@@ -18,13 +18,13 @@ public sealed class PanelHeaderOverflowHeadlessTests
     private static readonly string[] OverflowButtonNames =
     [
         "PART_Collapse", "PART_Expand", "PART_Float", "PART_SplitLeftRight", "PART_SplitTopBottom",
-        "BrowserBackButton", "BrowserForwardButton", "BrowserFindButton", "BrowserExternalButton", "BrowserToolsButton",
+        "BrowserBackButton", "BrowserForwardButton", "BrowserCredentialsButton", "BrowserFindButton", "BrowserExternalButton", "BrowserToolsButton",
     ];
 
     private static readonly string[] OverflowMenuHeaders =
     [
         "Collapse Panel", "Expand Panel", "Move to Its Own Window", "Split Left and Right", "Split Top and Bottom",
-        "Back", "Forward", "Find in Page…", "Open in System Browser", "Developer Tools",
+        "Back", "Forward", "Saved credentials", "Find in Page…", "Open in System Browser", "Developer Tools",
     ];
 
     [Theory]

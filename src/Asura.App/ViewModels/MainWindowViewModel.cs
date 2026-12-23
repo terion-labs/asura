@@ -195,8 +195,12 @@ public sealed partial class MainWindowViewModel : ObservableObject, IDisposable,
         IAgentDesktopSessionHost? agentDesktopSessionHost = null,
         LocaleSettings? localeSettings = null,
         CliAgentRegistry? cliAgentRegistry = null,
-        ICliAgentChannel? cliAgentChannel = null)
+        ICliAgentChannel? cliAgentChannel = null,
+        WorkspaceCredentials? workspaceCredentials = null,
+        IPostgresCredentialTest? postgresCredentialTest = null)
     {
+        Credentials = workspaceCredentials;
+        PostgresTest = postgresCredentialTest;
         _cliChannel = cliAgentChannel;
         CliRegistry = cliAgentRegistry ?? new CliAgentRegistry();
         SessionClient = sessionClient ?? throw new ArgumentNullException(nameof(sessionClient));

@@ -237,6 +237,75 @@
   <data name="ConnectionGone" xml:space="preserve">
     <value>その接続は利用できなくなりました。別の接続を選択してください。</value>
   </data>
+  <data name="CredentialAccount" xml:space="preserve">
+    <value>アカウント ID</value>
+  </data>
+  <data name="CredentialAddress" xml:space="preserve">
+    <value>HTTPS</value>
+  </data>
+  <data name="CredentialBitwarden" xml:space="preserve">
+    <value>Bitwarden</value>
+  </data>
+  <data name="CredentialBitwardenHint" xml:space="preserve">
+    <value>ブラウザでアイテムを開き、ここにパスワードまたはコードを入力してください。Asura は入力内容を保存しません。</value>
+  </data>
+  <data name="CredentialBitwardenLink" xml:space="preserve">
+    <value>Bitwarden アイテムへのリンク</value>
+  </data>
+  <data name="CredentialBitwardenOpen" xml:space="preserve">
+    <value>Bitwarden でアイテムを開く</value>
+  </data>
+  <data name="CredentialBrowserHint" xml:space="preserve">
+    <value>選択した欄に 1 回だけ入力します。ページは入力値を読み取れます。</value>
+  </data>
+  <data name="CredentialCode" xml:space="preserve">
+    <value>ワンタイムコード</value>
+  </data>
+  <data name="CredentialDatabase" xml:space="preserve">
+    <value>PostgreSQL</value>
+  </data>
+  <data name="CredentialDatabaseHint" xml:space="preserve">
+    <value>検証済みの TLS と SCRAM-SHA-256 で 1 回だけテストします。パネルは未接続のままです。</value>
+  </data>
+  <data name="CredentialFailed" xml:space="preserve">
+    <value>資格情報を使用できませんでした。接続先、入力欄、パスワードマネージャーを確認してください。</value>
+  </data>
+  <data name="CredentialFill" xml:space="preserve">
+    <value>1 回だけ入力</value>
+  </data>
+  <data name="CredentialHint" xml:space="preserve">
+    <value>HTTPS ページでパスワードまたはワンタイムコードの入力欄を選択するか、テストする保存済みの PostgreSQL 接続を選択してください。</value>
+  </data>
+  <data name="CredentialItem" xml:space="preserve">
+    <value>保管庫 ID / アイテム ID</value>
+  </data>
+  <data name="CredentialKeePass" xml:space="preserve">
+    <value>KeePassXC</value>
+  </data>
+  <data name="CredentialManual" xml:space="preserve">
+    <value>Bitwarden などのパスワードマネージャー</value>
+  </data>
+  <data name="CredentialOnePassword" xml:space="preserve">
+    <value>1Password</value>
+  </data>
+  <data name="CredentialPasskey" xml:space="preserve">
+    <value>既定のブラウザでパスキーを使用</value>
+  </data>
+  <data name="CredentialPasskeyNote" xml:space="preserve">
+    <value>既定のブラウザでサイトを開きます。ログイン状態が維持されるのはそのブラウザだけです。</value>
+  </data>
+  <data name="CredentialPath" xml:space="preserve">
+    <value>グループ / エントリ</value>
+  </data>
+  <data name="CredentialProvider" xml:space="preserve">
+    <value>パスワードマネージャー</value>
+  </data>
+  <data name="CredentialScope" xml:space="preserve">
+    <value>利用範囲</value>
+  </data>
+  <data name="CredentialUseOnce" xml:space="preserve">
+    <value>1 回だけ使用</value>
+  </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>直接接続。ワークスペースの通信はこのコンピュータ自身のネットワークを使用します。</value>
   </data>

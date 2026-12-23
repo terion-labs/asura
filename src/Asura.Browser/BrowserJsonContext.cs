@@ -21,6 +21,17 @@ internal sealed record CdpCreateIsolatedWorldParameters(
     string WorldName,
     bool GrantUniveralAccess);
 
+internal sealed record CdpCredentialArgument(string Value);
+
+internal sealed record CdpCredentialGroup(string ObjectGroup);
+
+internal sealed record CdpCredentialProbe(
+    string FunctionDeclaration,
+    int ExecutionContextId,
+    string ObjectGroup,
+    bool Silent,
+    CdpCredentialArgument[] Arguments);
+
 internal sealed record CdpEvaluationParameters(
     string Expression,
     bool AwaitPromise,
@@ -64,6 +75,8 @@ internal sealed record CdpSemanticKeyEventParameters(
 [JsonSerializable(typeof(CdpMouseEventParameters))]
 [JsonSerializable(typeof(CdpCreateIsolatedWorldParameters))]
 [JsonSerializable(typeof(CdpEvaluationParameters))]
+[JsonSerializable(typeof(CdpCredentialProbe))]
+[JsonSerializable(typeof(CdpCredentialGroup))]
 [JsonSerializable(typeof(CdpAutomationKeyEventParameters))]
 [JsonSerializable(typeof(CdpSemanticKeyEventParameters))]
 internal sealed partial class BrowserJsonContext : JsonSerializerContext;

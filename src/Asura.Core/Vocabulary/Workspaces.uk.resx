@@ -237,6 +237,75 @@
   <data name="ConnectionGone" xml:space="preserve">
     <value>Це підключення більше недоступне. Виберіть інше підключення.</value>
   </data>
+  <data name="CredentialAccount" xml:space="preserve">
+    <value>ID облікового запису</value>
+  </data>
+  <data name="CredentialAddress" xml:space="preserve">
+    <value>HTTPS</value>
+  </data>
+  <data name="CredentialBitwarden" xml:space="preserve">
+    <value>Bitwarden</value>
+  </data>
+  <data name="CredentialBitwardenHint" xml:space="preserve">
+    <value>Відкрийте запис у браузері, а потім введіть тут пароль або код. Asura не збереже введене значення.</value>
+  </data>
+  <data name="CredentialBitwardenLink" xml:space="preserve">
+    <value>Посилання на запис у Bitwarden</value>
+  </data>
+  <data name="CredentialBitwardenOpen" xml:space="preserve">
+    <value>Відкрити запис у Bitwarden</value>
+  </data>
+  <data name="CredentialBrowserHint" xml:space="preserve">
+    <value>Вибране поле буде заповнено один раз. Сторінка зможе прочитати значення.</value>
+  </data>
+  <data name="CredentialCode" xml:space="preserve">
+    <value>Одноразовий код</value>
+  </data>
+  <data name="CredentialDatabase" xml:space="preserve">
+    <value>PostgreSQL</value>
+  </data>
+  <data name="CredentialDatabaseHint" xml:space="preserve">
+    <value>Виконайте один тест із перевіркою сертифіката TLS і SCRAM-SHA-256. Панель залишиться відключеною.</value>
+  </data>
+  <data name="CredentialFailed" xml:space="preserve">
+    <value>Не вдалося використати облікові дані. Перевірте адресу призначення, поле й менеджер паролів.</value>
+  </data>
+  <data name="CredentialFill" xml:space="preserve">
+    <value>Заповнити один раз</value>
+  </data>
+  <data name="CredentialHint" xml:space="preserve">
+    <value>Виберіть поле пароля або одноразового коду на сторінці HTTPS чи збережене підключення PostgreSQL для перевірки.</value>
+  </data>
+  <data name="CredentialItem" xml:space="preserve">
+    <value>ID сховища / ID запису</value>
+  </data>
+  <data name="CredentialKeePass" xml:space="preserve">
+    <value>KeePassXC</value>
+  </data>
+  <data name="CredentialManual" xml:space="preserve">
+    <value>Bitwarden або інший менеджер</value>
+  </data>
+  <data name="CredentialOnePassword" xml:space="preserve">
+    <value>1Password</value>
+  </data>
+  <data name="CredentialPasskey" xml:space="preserve">
+    <value>Використати ключ доступу в браузері за замовчуванням</value>
+  </data>
+  <data name="CredentialPasskeyNote" xml:space="preserve">
+    <value>Сайт відкриється в браузері за замовчуванням. Сеанс залишиться активним лише там.</value>
+  </data>
+  <data name="CredentialPath" xml:space="preserve">
+    <value>Група / запис</value>
+  </data>
+  <data name="CredentialProvider" xml:space="preserve">
+    <value>Менеджер паролів</value>
+  </data>
+  <data name="CredentialScope" xml:space="preserve">
+    <value>Доступно в</value>
+  </data>
+  <data name="CredentialUseOnce" xml:space="preserve">
+    <value>Використати один раз</value>
+  </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Прямий. Трафік робочого простору використовує власну мережу цього комп’ютера.</value>
   </data>

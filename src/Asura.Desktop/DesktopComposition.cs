@@ -159,6 +159,24 @@ public static class DesktopComposition
             provider.GetRequiredService<SecretVaultFactoryResult>().Diagnostic);
         services.AddSingleton<ISecretVault>(provider =>
             provider.GetRequiredService<SecretVaultFactoryResult>().Vault);
+        services.AddSingleton<ICredentialFieldReader, CredentialFieldReader>();
+        services.AddSingleton<IPostgresCredentialTest, PostgresCredentialTest>();
+        services.AddSingleton(provider =>
+        {
+            // A local passphrase vault decrypts records to enumerate metadata. Keep
+            // password records out of the searchable registration directory.
+            ISecretVault CreateVault(string segment) => PlatformSecretVaultFactory.Create(new SecretVaultFactoryOptions
+            {
+                DataDirectory = Path.Combine(profile.Data.DataDirectory, "workspace-credentials", segment),
+                ServiceName = profile.SecretServiceName + ".workspace-credentials." + segment,
+                LocalKey = provider.GetService<LocalVaultKey>(),
+                AuditSink = provider.GetRequiredService<ISecretAccessAuditSink>(),
+            }).Vault;
+
+            return new WorkspaceCredentials(CreateVault("entries"),
+                provider.GetRequiredService<ICredentialFieldReader>(),
+                provider.GetService<IBiometricAuthenticator>(), CreateVault("passwords"));
+        });
         services.AddSingleton(new ConnectionCredentialBrokerOptions
         {
             SelfReentry = SelfReentryLaunch.Detect(),

@@ -274,6 +274,98 @@
   <data name="ConnectionGone" xml:space="preserve">
     <value>That connection is no longer available. Choose another connection.</value>
   </data>
+  <data name="CredentialAccount" xml:space="preserve">
+    <value>Account ID</value>
+    <comment>Account identifier used to select a 1Password account</comment>
+  </data>
+  <data name="CredentialAddress" xml:space="preserve">
+    <value>HTTPS</value>
+    <comment>Protocol label for secure web destinations, keep unchanged</comment>
+  </data>
+  <data name="CredentialBitwarden" xml:space="preserve">
+    <value>Bitwarden</value>
+    <comment>Name of the password manager, keep unchanged</comment>
+  </data>
+  <data name="CredentialBitwardenHint" xml:space="preserve">
+    <value>Open the item in your browser, then enter the password or code here. Asura won’t save it.</value>
+    <comment>Instructions before opening a Bitwarden item in the browser and entering a value for one use</comment>
+  </data>
+  <data name="CredentialBitwardenLink" xml:space="preserve">
+    <value>Bitwarden item link</value>
+    <comment>Field for the browser link to an individual Bitwarden vault item</comment>
+  </data>
+  <data name="CredentialBitwardenOpen" xml:space="preserve">
+    <value>Open item in Bitwarden</value>
+    <comment>Button to open the selected item in the Bitwarden web vault</comment>
+  </data>
+  <data name="CredentialBrowserHint" xml:space="preserve">
+    <value>Fill the focused field once. The page can read the value.</value>
+    <comment>Warning before sending a password or one-time code to a web page</comment>
+  </data>
+  <data name="CredentialCode" xml:space="preserve">
+    <value>One-time code</value>
+    <comment>One-time sign-in code supplied by a password manager in the workspace drawer</comment>
+  </data>
+  <data name="CredentialDatabase" xml:space="preserve">
+    <value>PostgreSQL</value>
+    <comment>Name of the supported database engine, keep unchanged</comment>
+  </data>
+  <data name="CredentialDatabaseHint" xml:space="preserve">
+    <value>Test once with verified TLS and SCRAM-SHA-256. The panel stays disconnected.</value>
+    <comment>Explains the PostgreSQL test security requirements and that the panel will not keep a session</comment>
+  </data>
+  <data name="CredentialFailed" xml:space="preserve">
+    <value>The credential couldn’t be used. Check the destination, field and password manager.</value>
+    <comment>Generic credential use failure that keeps private details out of diagnostics</comment>
+  </data>
+  <data name="CredentialFill" xml:space="preserve">
+    <value>Fill once</value>
+    <comment>Action to fill the selected web field once</comment>
+  </data>
+  <data name="CredentialHint" xml:space="preserve">
+    <value>Focus a password or one-time code field on an HTTPS page, or select a saved PostgreSQL connection to test.</value>
+    <comment>Empty state in the credential drawer when no supported destination is active</comment>
+  </data>
+  <data name="CredentialItem" xml:space="preserve">
+    <value>Vault ID / item ID</value>
+    <comment>1Password vault and item identifiers separated by a slash</comment>
+  </data>
+  <data name="CredentialKeePass" xml:space="preserve">
+    <value>KeePassXC</value>
+    <comment>Name of the local password manager, keep unchanged</comment>
+  </data>
+  <data name="CredentialManual" xml:space="preserve">
+    <value>Bitwarden or another manager</value>
+    <comment>Choice to enter a password from Bitwarden or another manager manually</comment>
+  </data>
+  <data name="CredentialOnePassword" xml:space="preserve">
+    <value>1Password</value>
+    <comment>Name of the password manager, keep unchanged</comment>
+  </data>
+  <data name="CredentialPasskey" xml:space="preserve">
+    <value>Use a passkey in your default browser</value>
+    <comment>Button to open the current website in the system browser for a passkey sign-in</comment>
+  </data>
+  <data name="CredentialPasskeyNote" xml:space="preserve">
+    <value>This opens the site in your default browser. You’ll stay signed in there only.</value>
+    <comment>Explains that the passkey sign-in only applies to the external browser</comment>
+  </data>
+  <data name="CredentialPath" xml:space="preserve">
+    <value>Group / entry</value>
+    <comment>KeePassXC group and entry names separated by a slash</comment>
+  </data>
+  <data name="CredentialProvider" xml:space="preserve">
+    <value>Password manager</value>
+    <comment>Label for the source selector in the credential drawer</comment>
+  </data>
+  <data name="CredentialScope" xml:space="preserve">
+    <value>Available in</value>
+    <comment>Label for choosing the workspaces that can use a saved credential</comment>
+  </data>
+  <data name="CredentialUseOnce" xml:space="preserve">
+    <value>Use once</value>
+    <comment>Action to authorize a single use of the selected credential in the workspace drawer</comment>
+  </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Direct. Workspace traffic uses this computer's own network.</value>
   </data>

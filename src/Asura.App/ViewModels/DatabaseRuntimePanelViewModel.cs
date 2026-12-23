@@ -58,6 +58,7 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel, ISqlQ
     private Task _hostInitialization = Task.CompletedTask;
     private long _hostBindingRevision;
     private bool _disposed;
+    private bool _testingCredential;
     private ConnectionProfile? _tunnelConnection;
     private IReadOnlyList<string> _databases = [];
     private string? _selectedDatabase;
@@ -319,6 +320,62 @@ public sealed class DatabaseRuntimePanelViewModel : RuntimePanelViewModel, ISqlQ
             return string.Join(" · ", new[] { SavedConnectionName, _tunnelConnection?.Name, endpoint, CurrentDatabaseLabel }
                 .Where(value => !string.IsNullOrWhiteSpace(value))
                 .Distinct(StringComparer.Ordinal));
+        }
+    }
+
+    /// <summary>Snapshot the actual panel binding, including edits since the saved profile was selected.</summary>
+    public PostgresCredentialTarget? GetCredentialTarget(IPostgresCredentialTest test)
+    {
+        ArgumentNullException.ThrowIfNull(test);
+        return !_disposed && !IsConnected && !IsTransientConnection && !HasPendingChanges
+            && (!IsBusy || _testingCredential) && UsesUnmodifiedSavedTarget && _savedTunnel is null
+            && _savedConnection is { HasTunnel: false, PasswordSecret: null, DriverId: "postgres" } profile
+            ? test.Describe(profile, _hostBindingId, _hostBindingRevision)
+            : null;
+    }
+
+    /// <summary>
+    /// A test grants no continuing access. Keep it separate from ConnectAsync and its
+    /// session, recovery, worker, language-service and hosted-session bindings.
+    /// </summary>
+    public async Task<bool> TestCredentialAsync(
+        IPostgresCredentialTest test,
+        PostgresCredentialTarget target,
+        SecretMaterial password,
+        Func<bool> isCurrent,
+        CancellationToken cancellationToken)
+    {
+        ArgumentNullException.ThrowIfNull(test);
+        ArgumentNullException.ThrowIfNull(target);
+        ArgumentNullException.ThrowIfNull(password);
+        ArgumentNullException.ThrowIfNull(isCurrent);
+        if (IsBusy || _testingCredential || cancellationToken.IsCancellationRequested
+            || GetCredentialTarget(test) != target || !isCurrent())
+        {
+            return false;
+        }
+
+        using var lifetime = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken, _lifetime.Token);
+        _testingCredential = true;
+        IsBusy = true;
+        try
+        {
+            return await test.TestAsync(target, password, CheckBindingAsync, lifetime.Token)
+                && !lifetime.IsCancellationRequested && GetCredentialTarget(test) == target && isCurrent();
+        }
+        finally
+        {
+            _testingCredential = false;
+            IsBusy = false;
+        }
+
+        async ValueTask<bool> CheckBindingAsync(CancellationToken token)
+        {
+            var valid = false;
+            await AvaloniaUiThreadDispatcher.Instance.InvokeAsync(
+                () => valid = _testingCredential && GetCredentialTarget(test) == target && isCurrent(),
+                token);
+            return valid;
         }
     }
 

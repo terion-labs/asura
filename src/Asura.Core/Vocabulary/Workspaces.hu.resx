@@ -237,6 +237,75 @@
   <data name="ConnectionGone" xml:space="preserve">
     <value>Ez a kapcsolat már nem érhető el. Válasszon másik kapcsolatot.</value>
   </data>
+  <data name="CredentialAccount" xml:space="preserve">
+    <value>Fiókazonosító</value>
+  </data>
+  <data name="CredentialAddress" xml:space="preserve">
+    <value>HTTPS</value>
+  </data>
+  <data name="CredentialBitwarden" xml:space="preserve">
+    <value>Bitwarden</value>
+  </data>
+  <data name="CredentialBitwardenHint" xml:space="preserve">
+    <value>Nyissa meg az elemet a böngészőben, majd írja be ide a jelszót vagy a kódot. Az Asura nem menti a megadott értéket.</value>
+  </data>
+  <data name="CredentialBitwardenLink" xml:space="preserve">
+    <value>Bitwarden-elem hivatkozása</value>
+  </data>
+  <data name="CredentialBitwardenOpen" xml:space="preserve">
+    <value>Elem megnyitása a Bitwardenben</value>
+  </data>
+  <data name="CredentialBrowserHint" xml:space="preserve">
+    <value>Töltse ki egyszer a kijelölt mezőt. Az oldal elolvashatja az értéket.</value>
+  </data>
+  <data name="CredentialCode" xml:space="preserve">
+    <value>Egyszeri kód</value>
+  </data>
+  <data name="CredentialDatabase" xml:space="preserve">
+    <value>PostgreSQL</value>
+  </data>
+  <data name="CredentialDatabaseHint" xml:space="preserve">
+    <value>Egyszeri teszt ellenőrzött TLS és SCRAM-SHA-256 használatával. A panel leválasztva marad.</value>
+  </data>
+  <data name="CredentialFailed" xml:space="preserve">
+    <value>A hitelesítő adat nem használható. Ellenőrizze a célt, a mezőt és a jelszókezelőt.</value>
+  </data>
+  <data name="CredentialFill" xml:space="preserve">
+    <value>Egyszeri kitöltés</value>
+  </data>
+  <data name="CredentialHint" xml:space="preserve">
+    <value>Jelöljön ki egy jelszót vagy egyszeri kódot kérő mezőt egy HTTPS-oldalon, vagy válasszon egy mentett PostgreSQL-kapcsolatot a teszteléshez.</value>
+  </data>
+  <data name="CredentialItem" xml:space="preserve">
+    <value>Széfazonosító / elemazonosító</value>
+  </data>
+  <data name="CredentialKeePass" xml:space="preserve">
+    <value>KeePassXC</value>
+  </data>
+  <data name="CredentialManual" xml:space="preserve">
+    <value>Bitwarden vagy más jelszókezelő</value>
+  </data>
+  <data name="CredentialOnePassword" xml:space="preserve">
+    <value>1Password</value>
+  </data>
+  <data name="CredentialPasskey" xml:space="preserve">
+    <value>Jelkulcs használata az alapértelmezett böngészőben</value>
+  </data>
+  <data name="CredentialPasskeyNote" xml:space="preserve">
+    <value>A webhely az alapértelmezett böngészőben nyílik meg. Csak ott marad bejelentkezve.</value>
+  </data>
+  <data name="CredentialPath" xml:space="preserve">
+    <value>Csoport / bejegyzés</value>
+  </data>
+  <data name="CredentialProvider" xml:space="preserve">
+    <value>Jelszókezelő</value>
+  </data>
+  <data name="CredentialScope" xml:space="preserve">
+    <value>Elérhető itt</value>
+  </data>
+  <data name="CredentialUseOnce" xml:space="preserve">
+    <value>Egyszeri használat</value>
+  </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Közvetlen. A munkaterület forgalma a számítógép saját hálózatát használja.</value>
   </data>

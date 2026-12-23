@@ -1,6 +1,8 @@
 # Password managers in Asura
 
-**Design proposal · 22 December 2026 · asura-7960 and asura-7963 · reviewed against main at `0577b998`**
+[Use the native credentials drawer](../workspace-credentials.md) · This study includes simulated flows beyond the current implementation.
+
+**Design proposal · 22 December 2026 · asura-pwm0 and asura-pwm3 · reviewed against main at `0577b998`**
 
 [Try the workspace prototype](credential-workspace.html) · [Workspace scopes, panel actions, one-time codes and passkeys](credential-workspace.md)
 
@@ -196,4 +198,4 @@ Start on signed macOS arm64 and record separate results for Windows x64 and ARM6
 
 **Prototype verification.** An offline Chromium walkthrough exercised both linking directions, all four setup previews, lock and unlock, cancel, stale-host review, per-destination use, unlink, filtering, reset and the KeePassXC flow. Layout checks covered widths from 320 to 1280 pixels. The mockup shows illustrative aliases, approval and failure states. It does not validate native accessibility, password delivery, manager permissions or the isolation controls above.
 
-**Evidence boundary.** This study uses repository source, vendor documentation and upstream code. The HTML is a design aid. No actual vault, signing identity, login, master password or provider account was accessed. Track the local slice in `asura-7961` and provider qualification in `asura-7962`.
+**Evidence boundary.** This study uses repository source, vendor documentation and upstream code. The HTML is a design aid. No actual vault, signing identity, login, master password or provider account was accessed. Track the local slice in `asura-pwm1` and provider qualification in `asura-pwm2`.

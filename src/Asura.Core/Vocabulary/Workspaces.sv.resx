@@ -237,6 +237,75 @@
   <data name="ConnectionGone" xml:space="preserve">
     <value>Den anslutningen är inte längre tillgänglig. Välj en annan anslutning.</value>
   </data>
+  <data name="CredentialAccount" xml:space="preserve">
+    <value>Konto-ID</value>
+  </data>
+  <data name="CredentialAddress" xml:space="preserve">
+    <value>HTTPS</value>
+  </data>
+  <data name="CredentialBitwarden" xml:space="preserve">
+    <value>Bitwarden</value>
+  </data>
+  <data name="CredentialBitwardenHint" xml:space="preserve">
+    <value>Öppna objektet i webbläsaren och ange sedan lösenordet eller koden här. Asura sparar inte det du anger.</value>
+  </data>
+  <data name="CredentialBitwardenLink" xml:space="preserve">
+    <value>Länk till objekt i Bitwarden</value>
+  </data>
+  <data name="CredentialBitwardenOpen" xml:space="preserve">
+    <value>Öppna objekt i Bitwarden</value>
+  </data>
+  <data name="CredentialBrowserHint" xml:space="preserve">
+    <value>Fyll i det valda fältet en gång. Sidan kan läsa värdet.</value>
+  </data>
+  <data name="CredentialCode" xml:space="preserve">
+    <value>Engångskod</value>
+  </data>
+  <data name="CredentialDatabase" xml:space="preserve">
+    <value>PostgreSQL</value>
+  </data>
+  <data name="CredentialDatabaseHint" xml:space="preserve">
+    <value>Testa en gång med verifierad TLS och SCRAM-SHA-256. Panelen förblir frånkopplad.</value>
+  </data>
+  <data name="CredentialFailed" xml:space="preserve">
+    <value>Det gick inte att använda inloggningsuppgiften. Kontrollera målet, fältet och lösenordshanteraren.</value>
+  </data>
+  <data name="CredentialFill" xml:space="preserve">
+    <value>Fyll i en gång</value>
+  </data>
+  <data name="CredentialHint" xml:space="preserve">
+    <value>Välj ett fält för lösenord eller engångskod på en HTTPS-sida eller välj en sparad PostgreSQL-anslutning att testa.</value>
+  </data>
+  <data name="CredentialItem" xml:space="preserve">
+    <value>Valv-ID / objekt-ID</value>
+  </data>
+  <data name="CredentialKeePass" xml:space="preserve">
+    <value>KeePassXC</value>
+  </data>
+  <data name="CredentialManual" xml:space="preserve">
+    <value>Bitwarden eller en annan hanterare</value>
+  </data>
+  <data name="CredentialOnePassword" xml:space="preserve">
+    <value>1Password</value>
+  </data>
+  <data name="CredentialPasskey" xml:space="preserve">
+    <value>Använd en inloggningsnyckel i standardwebbläsaren</value>
+  </data>
+  <data name="CredentialPasskeyNote" xml:space="preserve">
+    <value>Webbplatsen öppnas i standardwebbläsaren. Du förblir bara inloggad där.</value>
+  </data>
+  <data name="CredentialPath" xml:space="preserve">
+    <value>Grupp / post</value>
+  </data>
+  <data name="CredentialProvider" xml:space="preserve">
+    <value>Lösenordshanterare</value>
+  </data>
+  <data name="CredentialScope" xml:space="preserve">
+    <value>Tillgänglig i</value>
+  </data>
+  <data name="CredentialUseOnce" xml:space="preserve">
+    <value>Använd en gång</value>
+  </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Direkt. Arbetsytans trafik använder den här datorns eget nätverk.</value>
   </data>

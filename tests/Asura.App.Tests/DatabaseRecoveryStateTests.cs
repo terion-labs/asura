@@ -190,7 +190,9 @@ public sealed class DatabaseRecoveryStateTests
             Deletes++;
             return ValueTask.FromResult(SecretVaultResult<Unit>.Succeed(Unit.Value));
         }
-        public ValueTask<SecretVaultResult<IReadOnlyList<SecretMetadata>>> ListMetadataAsync(ListSecretMetadataRequest request, CancellationToken cancellationToken) => throw new NotSupportedException();
+        public ValueTask<SecretVaultResult<IReadOnlyList<SecretMetadata>>> ListMetadataAsync(ListSecretMetadataRequest request, CancellationToken cancellationToken) =>
+            ValueTask.FromResult(SecretVaultResult<IReadOnlyList<SecretMetadata>>.Succeed(
+                [.. _entries.Values.Where(entry => entry.Metadata.Scope == request.Scope).Select(entry => entry.Metadata)]));
         public void Dispose()
         {
             foreach (var entry in _entries.Values) { entry.Material.Dispose(); }

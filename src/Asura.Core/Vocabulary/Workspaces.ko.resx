@@ -237,6 +237,75 @@
   <data name="ConnectionGone" xml:space="preserve">
     <value>해당 연결을 더 이상 사용할 수 없습니다. 다른 연결을 선택하세요.</value>
   </data>
+  <data name="CredentialAccount" xml:space="preserve">
+    <value>계정 ID</value>
+  </data>
+  <data name="CredentialAddress" xml:space="preserve">
+    <value>HTTPS</value>
+  </data>
+  <data name="CredentialBitwarden" xml:space="preserve">
+    <value>Bitwarden</value>
+  </data>
+  <data name="CredentialBitwardenHint" xml:space="preserve">
+    <value>브라우저에서 항목을 연 다음 여기에 비밀번호나 코드를 입력하세요. Asura는 입력한 값을 저장하지 않습니다.</value>
+  </data>
+  <data name="CredentialBitwardenLink" xml:space="preserve">
+    <value>Bitwarden 항목 링크</value>
+  </data>
+  <data name="CredentialBitwardenOpen" xml:space="preserve">
+    <value>Bitwarden에서 항목 열기</value>
+  </data>
+  <data name="CredentialBrowserHint" xml:space="preserve">
+    <value>선택한 입력란을 한 번 채웁니다. 페이지에서 입력한 값을 읽을 수 있습니다.</value>
+  </data>
+  <data name="CredentialCode" xml:space="preserve">
+    <value>일회용 코드</value>
+  </data>
+  <data name="CredentialDatabase" xml:space="preserve">
+    <value>PostgreSQL</value>
+  </data>
+  <data name="CredentialDatabaseHint" xml:space="preserve">
+    <value>검증된 TLS와 SCRAM-SHA-256으로 한 번 테스트합니다. 패널은 연결되지 않은 상태로 유지됩니다.</value>
+  </data>
+  <data name="CredentialFailed" xml:space="preserve">
+    <value>자격 증명을 사용할 수 없습니다. 대상, 입력란 및 비밀번호 관리자를 확인하세요.</value>
+  </data>
+  <data name="CredentialFill" xml:space="preserve">
+    <value>한 번 채우기</value>
+  </data>
+  <data name="CredentialHint" xml:space="preserve">
+    <value>HTTPS 페이지에서 비밀번호 또는 일회용 코드 입력란을 선택하거나 테스트할 저장된 PostgreSQL 연결을 선택하세요.</value>
+  </data>
+  <data name="CredentialItem" xml:space="preserve">
+    <value>보관함 ID / 항목 ID</value>
+  </data>
+  <data name="CredentialKeePass" xml:space="preserve">
+    <value>KeePassXC</value>
+  </data>
+  <data name="CredentialManual" xml:space="preserve">
+    <value>Bitwarden 또는 다른 관리자</value>
+  </data>
+  <data name="CredentialOnePassword" xml:space="preserve">
+    <value>1Password</value>
+  </data>
+  <data name="CredentialPasskey" xml:space="preserve">
+    <value>기본 브라우저에서 패스키 사용</value>
+  </data>
+  <data name="CredentialPasskeyNote" xml:space="preserve">
+    <value>기본 브라우저에서 사이트가 열립니다. 해당 브라우저에서만 로그인 상태가 유지됩니다.</value>
+  </data>
+  <data name="CredentialPath" xml:space="preserve">
+    <value>그룹 / 항목</value>
+  </data>
+  <data name="CredentialProvider" xml:space="preserve">
+    <value>비밀번호 관리자</value>
+  </data>
+  <data name="CredentialScope" xml:space="preserve">
+    <value>사용 범위</value>
+  </data>
+  <data name="CredentialUseOnce" xml:space="preserve">
+    <value>한 번 사용</value>
+  </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>직접 연결. 작업 공간 트래픽이 이 컴퓨터의 자체 네트워크를 사용합니다.</value>
   </data>
