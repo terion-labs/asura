@@ -85,7 +85,7 @@
           M12.5,7.5 V10 M10.5,10 H14.5 Q17,10 17,12.5 V14 Q17,16.5 14.5,16.5 H10.5 Q8,16.5 8,14 V12.5 Q8,10 10.5,10 Z
           M11,12.8 V13.8 M14,12.8 V13.8" />
     </Style>
-    <Style Selector="Button.CliAgentsToggle.active">
+    <Style Selector="Button#WorkspaceCredentialsButton.active, Button.CliAgentsToggle.active">
       <Setter Property="Background" Value="{DynamicResource ShellAccentSoftBrush}" />
       <Setter Property="Foreground" Value="{DynamicResource ShellAccentTextBrush}" />
     </Style>
@@ -138,8 +138,9 @@
       <Setter Property="Foreground" Value="{DynamicResource ShellDangerBrush}" />
     </Style>
   </UserControl.Styles>
-  <Grid RowDefinitions="Auto,Auto,*,Auto">
+  <Grid RowDefinitions="Auto,Auto,*,Auto" ColumnDefinitions="*,Auto">
     <Border
+        Grid.ColumnSpan="2"
         Classes="TopChrome"
         VerticalAlignment="Top"
         MinHeight="{Binding $parent[views:MainWindow].TitleBarChromeHeight}"
@@ -265,8 +266,7 @@
               Click="OnCredentialsClick"
               ToolTip.Tip="{x:Static v:WorkspacesText.EditorCredentialsHeading}"
               AutomationProperties.Name="{x:Static v:WorkspacesText.EditorCredentialsHeading}">
-            <icons:SymbolIcon Symbol="Key" FontSize="{DynamicResource ShellIconSizeMd}"
-                Foreground="{DynamicResource ShellForegroundBrush}" />
+            <icons:SymbolIcon Symbol="Key" FontSize="{DynamicResource ShellIconSizeMd}" />
           </Button>
           <Button
               x:Name="AgentToggleButton"
@@ -387,7 +387,7 @@
          window's bottom resize grips keep the points between and below the
          tabs; the tabs and the add button stay theirs. -->
     <Border
-        Grid.Row="3"
+        Grid.Row="3" Grid.ColumnSpan="2"
         MinHeight="{controls:TextScaled 30}"
         Background="Transparent"
         views:MacOsWindowResizeGrip.IsWindowBackdrop="True"
@@ -1102,8 +1102,8 @@
         </ScrollViewer>
       </Grid>
     </controls:SurfaceCard>
-    <views:CredentialDrawer x:Name="CredentialsDrawer" Grid.Row="1" Grid.RowSpan="3"
-        HorizontalAlignment="Right" VerticalAlignment="Top" ZIndex="120"
-        MaxWidth="416" MaxHeight="640" Margin="{controls:Inset Sm}" IsVisible="False" />
+    <views:CredentialDrawer x:Name="CredentialsDrawer" Grid.Row="2" Grid.ColumnSpan="2"
+        HorizontalAlignment="Right" VerticalAlignment="Stretch" ZIndex="120"
+        Margin="{controls:Inset Left=Sm, Right=Sm, Bottom=Sm}" IsVisible="False" />
   </Grid>
 </UserControl>

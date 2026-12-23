@@ -240,8 +240,14 @@
   <data name="CredentialAccount" xml:space="preserve">
     <value>ID cont</value>
   </data>
+  <data name="CredentialAddStore" xml:space="preserve">
+    <value>Adaugă seif</value>
+  </data>
   <data name="CredentialAddress" xml:space="preserve">
     <value>HTTPS</value>
+  </data>
+  <data name="CredentialAllEntries" xml:space="preserve">
+    <value>Toate intrările</value>
   </data>
   <data name="CredentialBitwarden" xml:space="preserve">
     <value>Bitwarden</value>
@@ -256,7 +262,7 @@
     <value>Deschide elementul în Bitwarden</value>
   </data>
   <data name="CredentialBrowserHint" xml:space="preserve">
-    <value>Completează o singură dată câmpul selectat. Pagina poate citi valoarea.</value>
+    <value>Alege datele de autentificare pentru acest site.</value>
   </data>
   <data name="CredentialCode" xml:space="preserve">
     <value>Cod de unică folosință</value>
@@ -265,16 +271,28 @@
     <value>PostgreSQL</value>
   </data>
   <data name="CredentialDatabaseHint" xml:space="preserve">
-    <value>Testează o dată cu TLS verificat și SCRAM-SHA-256. Panoul rămâne deconectat.</value>
+    <value>Testează conexiunea cu TLS verificat. Panoul rămâne deconectat.</value>
+  </data>
+  <data name="CredentialDeletePrompt" xml:space="preserve">
+    <value>Ștergi aceste date de autentificare din Asura?</value>
   </data>
   <data name="CredentialFailed" xml:space="preserve">
-    <value>Acreditarea nu a putut fi folosită. Verifică destinația, câmpul și managerul de parole.</value>
+    <value>Nu s-au putut folosi aceste date de autentificare. Verifică intrarea și deblochează seiful în care se află.</value>
   </data>
   <data name="CredentialFill" xml:space="preserve">
-    <value>Completează o dată</value>
+    <value>Completează</value>
+  </data>
+  <data name="CredentialFillCode" xml:space="preserve">
+    <value>Completează codul</value>
+  </data>
+  <data name="CredentialFillUsername" xml:space="preserve">
+    <value>Completează numele de utilizator</value>
   </data>
   <data name="CredentialHint" xml:space="preserve">
-    <value>Selectează un câmp pentru parolă sau cod de unică folosință pe o pagină HTTPS ori alege o conexiune PostgreSQL salvată pentru a o testa.</value>
+    <value>Deschide o pagină de autentificare HTTPS sau selectează o conexiune PostgreSQL salvată.</value>
+  </data>
+  <data name="CredentialIncorrectEntry" xml:space="preserve">
+    <value>Verifică datele de autentificare și cheia de configurare.</value>
   </data>
   <data name="CredentialItem" xml:space="preserve">
     <value>ID seif / ID element</value>
@@ -282,11 +300,44 @@
   <data name="CredentialKeePass" xml:space="preserve">
     <value>KeePassXC</value>
   </data>
+  <data name="CredentialKeepPassword" xml:space="preserve">
+    <value>Lasă câmpul gol pentru a păstra parola actuală.</value>
+  </data>
+  <data name="CredentialLibrary" xml:space="preserve">
+    <value>Seifuri și intrări</value>
+  </data>
+  <data name="CredentialLinkLogin" xml:space="preserve">
+    <value>Asociază date de autentificare</value>
+  </data>
+  <data name="CredentialLockAll" xml:space="preserve">
+    <value>Blochează tot</value>
+  </data>
   <data name="CredentialManual" xml:space="preserve">
-    <value>Bitwarden sau alt manager</value>
+    <value>Introdu manual</value>
+  </data>
+  <data name="CredentialManualHint" xml:space="preserve">
+    <value>Completează formularul fără a salva datele de autentificare.</value>
+  </data>
+  <data name="CredentialNewLogin" xml:space="preserve">
+    <value>Date de autentificare noi</value>
+  </data>
+  <data name="CredentialNoForm" xml:space="preserve">
+    <value>Nu s-a găsit un formular de autentificare potrivit. Dacă sunt mai multe, selectează un câmp și încearcă din nou.</value>
+  </data>
+  <data name="CredentialNoMatches" xml:space="preserve">
+    <value>Nu există date de autentificare salvate pentru acest site.</value>
+  </data>
+  <data name="CredentialNoStores" xml:space="preserve">
+    <value>Adaugă un seif pentru a salva și organiza datele de autentificare.</value>
+  </data>
+  <data name="CredentialNotes" xml:space="preserve">
+    <value>Note</value>
   </data>
   <data name="CredentialOnePassword" xml:space="preserve">
     <value>1Password</value>
+  </data>
+  <data name="CredentialOtpSecret" xml:space="preserve">
+    <value>Cheie de configurare (Base32)</value>
   </data>
   <data name="CredentialPasskey" xml:space="preserve">
     <value>Folosește o cheie de acces în browserul implicit</value>
@@ -300,11 +351,32 @@
   <data name="CredentialProvider" xml:space="preserve">
     <value>Manager de parole</value>
   </data>
+  <data name="CredentialRemoveCode" xml:space="preserve">
+    <value>Elimină codul de unică folosință</value>
+  </data>
+  <data name="CredentialRemoveStore" xml:space="preserve">
+    <value>Elimină seiful</value>
+  </data>
+  <data name="CredentialRemoveStorePrompt" xml:space="preserve">
+    <value>Elimini acest seif din Asura?</value>
+  </data>
   <data name="CredentialScope" xml:space="preserve">
     <value>Disponibil în</value>
   </data>
+  <data name="CredentialStore" xml:space="preserve">
+    <value>Seif</value>
+  </data>
+  <data name="CredentialStoreError" xml:space="preserve">
+    <value>Verifică numele seifului și detaliile conexiunii.</value>
+  </data>
+  <data name="CredentialUnavailableManager" xml:space="preserve">
+    <value>Instalează managerul de parole și instrumentul său de linie de comandă pentru a conecta acest seif.</value>
+  </data>
+  <data name="CredentialUnlock" xml:space="preserve">
+    <value>Deblochează</value>
+  </data>
   <data name="CredentialUseOnce" xml:space="preserve">
-    <value>Folosește o dată</value>
+    <value>Câmp</value>
   </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Direct. Traficul spațiului de lucru folosește propria rețea a acestui computer.</value>

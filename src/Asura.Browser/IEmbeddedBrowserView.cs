@@ -83,12 +83,12 @@ internal interface IEmbeddedBrowserView : IDisposable
 
     bool OpenDeveloperTools();
 
-    Task<IBrowserCredentialField?> PrepareCredentialAsync(
+    Task<NativeCredentialProbe> ProbeCredentialsAsync(
         BrowserAddress address,
-        CredentialFieldKind kind,
-        Func<bool> authorize,
+        CredentialFieldKind? kind,
+        Func<bool>? authorize,
         CancellationToken cancellationToken) =>
-        Task.FromResult<IBrowserCredentialField?>(null);
+        Task.FromResult(default(NativeCredentialProbe));
 
     bool ExecuteEditCommand(BrowserEditCommand command);
 
@@ -152,6 +152,10 @@ internal interface IEmbeddedBrowserView : IDisposable
     Task<NativeBrowserAutomationResult> ReadSelectedTextAsync() =>
         Task.FromResult(NativeBrowserAutomationResult.Rejected("selection_unavailable"));
 }
+
+internal readonly record struct NativeCredentialProbe(
+    BrowserCredentialActions? Actions = null,
+    IBrowserCredentialField? Field = null);
 
 internal sealed class NativeBrowserAddressChangedEventArgs(
     BrowserAddress address) : EventArgs

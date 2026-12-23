@@ -238,8 +238,14 @@ public static partial class WorkspacesText
     /// <summary>Account ID</summary>
     public static string CredentialAccount => Catalog.Get(nameof(CredentialAccount));
 
+    /// <summary>Add Store</summary>
+    public static string CredentialAddStore => Catalog.Get(nameof(CredentialAddStore));
+
     /// <summary>HTTPS</summary>
     public static string CredentialAddress => Catalog.Get(nameof(CredentialAddress));
+
+    /// <summary>All Entries</summary>
+    public static string CredentialAllEntries => Catalog.Get(nameof(CredentialAllEntries));
 
     /// <summary>Bitwarden</summary>
     public static string CredentialBitwarden => Catalog.Get(nameof(CredentialBitwarden));
@@ -253,7 +259,7 @@ public static partial class WorkspacesText
     /// <summary>Open item in Bitwarden</summary>
     public static string CredentialBitwardenOpen => Catalog.Get(nameof(CredentialBitwardenOpen));
 
-    /// <summary>Fill the focused field once. The page can read the value.</summary>
+    /// <summary>Choose a login for this site.</summary>
     public static string CredentialBrowserHint => Catalog.Get(nameof(CredentialBrowserHint));
 
     /// <summary>One-time code</summary>
@@ -262,17 +268,29 @@ public static partial class WorkspacesText
     /// <summary>PostgreSQL</summary>
     public static string CredentialDatabase => Catalog.Get(nameof(CredentialDatabase));
 
-    /// <summary>Test once with verified TLS and SCRAM-SHA-256. The panel stays disconnected.</summary>
+    /// <summary>Test the connection with verified TLS. The panel stays disconnected.</summary>
     public static string CredentialDatabaseHint => Catalog.Get(nameof(CredentialDatabaseHint));
 
-    /// <summary>The credential couldn’t be used. Check the destination, field and password manager.</summary>
+    /// <summary>Delete this login from Asura?</summary>
+    public static string CredentialDeletePrompt => Catalog.Get(nameof(CredentialDeletePrompt));
+
+    /// <summary>Couldn’t use this login. Check the entry and unlock its store.</summary>
     public static string CredentialFailed => Catalog.Get(nameof(CredentialFailed));
 
-    /// <summary>Fill once</summary>
+    /// <summary>Fill</summary>
     public static string CredentialFill => Catalog.Get(nameof(CredentialFill));
 
-    /// <summary>Focus a password or one-time code field on an HTTPS page, or select a saved PostgreSQL connection to test.</summary>
+    /// <summary>Fill Code</summary>
+    public static string CredentialFillCode => Catalog.Get(nameof(CredentialFillCode));
+
+    /// <summary>Fill Username</summary>
+    public static string CredentialFillUsername => Catalog.Get(nameof(CredentialFillUsername));
+
+    /// <summary>Open an HTTPS sign-in page or select a saved PostgreSQL connection.</summary>
     public static string CredentialHint => Catalog.Get(nameof(CredentialHint));
+
+    /// <summary>Check the login details and the setup key.</summary>
+    public static string CredentialIncorrectEntry => Catalog.Get(nameof(CredentialIncorrectEntry));
 
     /// <summary>Vault ID / item ID</summary>
     public static string CredentialItem => Catalog.Get(nameof(CredentialItem));
@@ -280,11 +298,44 @@ public static partial class WorkspacesText
     /// <summary>KeePassXC</summary>
     public static string CredentialKeePass => Catalog.Get(nameof(CredentialKeePass));
 
-    /// <summary>Bitwarden or another manager</summary>
+    /// <summary>Leave blank to keep the current password.</summary>
+    public static string CredentialKeepPassword => Catalog.Get(nameof(CredentialKeepPassword));
+
+    /// <summary>Stores &amp; Entries</summary>
+    public static string CredentialLibrary => Catalog.Get(nameof(CredentialLibrary));
+
+    /// <summary>Link Login</summary>
+    public static string CredentialLinkLogin => Catalog.Get(nameof(CredentialLinkLogin));
+
+    /// <summary>Lock All</summary>
+    public static string CredentialLockAll => Catalog.Get(nameof(CredentialLockAll));
+
+    /// <summary>Enter Manually</summary>
     public static string CredentialManual => Catalog.Get(nameof(CredentialManual));
+
+    /// <summary>Fill this form without saving the login.</summary>
+    public static string CredentialManualHint => Catalog.Get(nameof(CredentialManualHint));
+
+    /// <summary>New Login</summary>
+    public static string CredentialNewLogin => Catalog.Get(nameof(CredentialNewLogin));
+
+    /// <summary>No matching sign-in form. If there’s more than one, select a field and try again.</summary>
+    public static string CredentialNoForm => Catalog.Get(nameof(CredentialNoForm));
+
+    /// <summary>No saved logins for this site.</summary>
+    public static string CredentialNoMatches => Catalog.Get(nameof(CredentialNoMatches));
+
+    /// <summary>Add a store to save and organize your logins.</summary>
+    public static string CredentialNoStores => Catalog.Get(nameof(CredentialNoStores));
+
+    /// <summary>Notes</summary>
+    public static string CredentialNotes => Catalog.Get(nameof(CredentialNotes));
 
     /// <summary>1Password</summary>
     public static string CredentialOnePassword => Catalog.Get(nameof(CredentialOnePassword));
+
+    /// <summary>Setup key (Base32)</summary>
+    public static string CredentialOtpSecret => Catalog.Get(nameof(CredentialOtpSecret));
 
     /// <summary>Use a passkey in your default browser</summary>
     public static string CredentialPasskey => Catalog.Get(nameof(CredentialPasskey));
@@ -298,10 +349,31 @@ public static partial class WorkspacesText
     /// <summary>Password manager</summary>
     public static string CredentialProvider => Catalog.Get(nameof(CredentialProvider));
 
+    /// <summary>Remove one-time code</summary>
+    public static string CredentialRemoveCode => Catalog.Get(nameof(CredentialRemoveCode));
+
+    /// <summary>Remove Store</summary>
+    public static string CredentialRemoveStore => Catalog.Get(nameof(CredentialRemoveStore));
+
+    /// <summary>Remove this store from Asura?</summary>
+    public static string CredentialRemoveStorePrompt => Catalog.Get(nameof(CredentialRemoveStorePrompt));
+
     /// <summary>Available in</summary>
     public static string CredentialScope => Catalog.Get(nameof(CredentialScope));
 
-    /// <summary>Use once</summary>
+    /// <summary>Store</summary>
+    public static string CredentialStore => Catalog.Get(nameof(CredentialStore));
+
+    /// <summary>Check the store name and connection details.</summary>
+    public static string CredentialStoreError => Catalog.Get(nameof(CredentialStoreError));
+
+    /// <summary>Install the password manager and its command-line tool to connect this store.</summary>
+    public static string CredentialUnavailableManager => Catalog.Get(nameof(CredentialUnavailableManager));
+
+    /// <summary>Unlock</summary>
+    public static string CredentialUnlock => Catalog.Get(nameof(CredentialUnlock));
+
+    /// <summary>Field</summary>
     public static string CredentialUseOnce => Catalog.Get(nameof(CredentialUseOnce));
 
     /// <summary>Direct. Workspace traffic uses this computer's own network.</summary>

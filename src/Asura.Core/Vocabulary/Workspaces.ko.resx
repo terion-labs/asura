@@ -240,8 +240,14 @@
   <data name="CredentialAccount" xml:space="preserve">
     <value>계정 ID</value>
   </data>
+  <data name="CredentialAddStore" xml:space="preserve">
+    <value>보관함 추가</value>
+  </data>
   <data name="CredentialAddress" xml:space="preserve">
     <value>HTTPS</value>
+  </data>
+  <data name="CredentialAllEntries" xml:space="preserve">
+    <value>모든 항목</value>
   </data>
   <data name="CredentialBitwarden" xml:space="preserve">
     <value>Bitwarden</value>
@@ -256,7 +262,7 @@
     <value>Bitwarden에서 항목 열기</value>
   </data>
   <data name="CredentialBrowserHint" xml:space="preserve">
-    <value>선택한 입력란을 한 번 채웁니다. 페이지에서 입력한 값을 읽을 수 있습니다.</value>
+    <value>이 사이트에 사용할 로그인 정보를 선택하세요.</value>
   </data>
   <data name="CredentialCode" xml:space="preserve">
     <value>일회용 코드</value>
@@ -265,16 +271,28 @@
     <value>PostgreSQL</value>
   </data>
   <data name="CredentialDatabaseHint" xml:space="preserve">
-    <value>검증된 TLS와 SCRAM-SHA-256으로 한 번 테스트합니다. 패널은 연결되지 않은 상태로 유지됩니다.</value>
+    <value>TLS 인증서를 검증하여 연결을 테스트합니다. 패널은 연결되지 않은 상태로 유지됩니다.</value>
+  </data>
+  <data name="CredentialDeletePrompt" xml:space="preserve">
+    <value>Asura에서 이 로그인 정보를 삭제하시겠습니까?</value>
   </data>
   <data name="CredentialFailed" xml:space="preserve">
-    <value>자격 증명을 사용할 수 없습니다. 대상, 입력란 및 비밀번호 관리자를 확인하세요.</value>
+    <value>이 로그인 정보를 사용할 수 없습니다. 항목을 확인하고 해당 보관함의 잠금을 해제하세요.</value>
   </data>
   <data name="CredentialFill" xml:space="preserve">
-    <value>한 번 채우기</value>
+    <value>채우기</value>
+  </data>
+  <data name="CredentialFillCode" xml:space="preserve">
+    <value>코드 채우기</value>
+  </data>
+  <data name="CredentialFillUsername" xml:space="preserve">
+    <value>사용자 이름 채우기</value>
   </data>
   <data name="CredentialHint" xml:space="preserve">
-    <value>HTTPS 페이지에서 비밀번호 또는 일회용 코드 입력란을 선택하거나 테스트할 저장된 PostgreSQL 연결을 선택하세요.</value>
+    <value>HTTPS 로그인 페이지를 열거나 저장된 PostgreSQL 연결을 선택하세요.</value>
+  </data>
+  <data name="CredentialIncorrectEntry" xml:space="preserve">
+    <value>로그인 정보와 설정 키를 확인하세요.</value>
   </data>
   <data name="CredentialItem" xml:space="preserve">
     <value>보관함 ID / 항목 ID</value>
@@ -282,11 +300,44 @@
   <data name="CredentialKeePass" xml:space="preserve">
     <value>KeePassXC</value>
   </data>
+  <data name="CredentialKeepPassword" xml:space="preserve">
+    <value>현재 비밀번호를 유지하려면 비워 두세요.</value>
+  </data>
+  <data name="CredentialLibrary" xml:space="preserve">
+    <value>보관함 및 항목</value>
+  </data>
+  <data name="CredentialLinkLogin" xml:space="preserve">
+    <value>로그인 정보 연결</value>
+  </data>
+  <data name="CredentialLockAll" xml:space="preserve">
+    <value>모두 잠그기</value>
+  </data>
   <data name="CredentialManual" xml:space="preserve">
-    <value>Bitwarden 또는 다른 관리자</value>
+    <value>직접 입력</value>
+  </data>
+  <data name="CredentialManualHint" xml:space="preserve">
+    <value>로그인 정보를 저장하지 않고 이 양식을 채웁니다.</value>
+  </data>
+  <data name="CredentialNewLogin" xml:space="preserve">
+    <value>새 로그인 정보</value>
+  </data>
+  <data name="CredentialNoForm" xml:space="preserve">
+    <value>일치하는 로그인 양식이 없습니다. 양식이 여러 개라면 입력란을 선택하고 다시 시도하세요.</value>
+  </data>
+  <data name="CredentialNoMatches" xml:space="preserve">
+    <value>이 사이트에 저장된 로그인 정보가 없습니다.</value>
+  </data>
+  <data name="CredentialNoStores" xml:space="preserve">
+    <value>보관함을 추가하여 로그인 정보를 저장하고 정리하세요.</value>
+  </data>
+  <data name="CredentialNotes" xml:space="preserve">
+    <value>메모</value>
   </data>
   <data name="CredentialOnePassword" xml:space="preserve">
     <value>1Password</value>
+  </data>
+  <data name="CredentialOtpSecret" xml:space="preserve">
+    <value>설정 키(Base32)</value>
   </data>
   <data name="CredentialPasskey" xml:space="preserve">
     <value>기본 브라우저에서 패스키 사용</value>
@@ -300,11 +351,32 @@
   <data name="CredentialProvider" xml:space="preserve">
     <value>비밀번호 관리자</value>
   </data>
+  <data name="CredentialRemoveCode" xml:space="preserve">
+    <value>일회용 코드 삭제</value>
+  </data>
+  <data name="CredentialRemoveStore" xml:space="preserve">
+    <value>보관함 제거</value>
+  </data>
+  <data name="CredentialRemoveStorePrompt" xml:space="preserve">
+    <value>Asura에서 이 보관함을 제거하시겠습니까?</value>
+  </data>
   <data name="CredentialScope" xml:space="preserve">
     <value>사용 범위</value>
   </data>
+  <data name="CredentialStore" xml:space="preserve">
+    <value>보관함</value>
+  </data>
+  <data name="CredentialStoreError" xml:space="preserve">
+    <value>보관함 이름과 연결 정보를 확인하세요.</value>
+  </data>
+  <data name="CredentialUnavailableManager" xml:space="preserve">
+    <value>이 보관함을 연결하려면 비밀번호 관리자와 해당 명령줄 도구를 설치하세요.</value>
+  </data>
+  <data name="CredentialUnlock" xml:space="preserve">
+    <value>잠금 해제</value>
+  </data>
   <data name="CredentialUseOnce" xml:space="preserve">
-    <value>한 번 사용</value>
+    <value>입력란</value>
   </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>직접 연결. 작업 공간 트래픽이 이 컴퓨터의 자체 네트워크를 사용합니다.</value>

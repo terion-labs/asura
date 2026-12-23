@@ -240,8 +240,14 @@
   <data name="CredentialAccount" xml:space="preserve">
     <value>ID účtu</value>
   </data>
+  <data name="CredentialAddStore" xml:space="preserve">
+    <value>Přidat úložiště</value>
+  </data>
   <data name="CredentialAddress" xml:space="preserve">
     <value>HTTPS</value>
+  </data>
+  <data name="CredentialAllEntries" xml:space="preserve">
+    <value>Všechny záznamy</value>
   </data>
   <data name="CredentialBitwarden" xml:space="preserve">
     <value>Bitwarden</value>
@@ -256,7 +262,7 @@
     <value>Otevřít položku v Bitwardenu</value>
   </data>
   <data name="CredentialBrowserHint" xml:space="preserve">
-    <value>Vyplňte vybrané pole jednou. Stránka může hodnotu přečíst.</value>
+    <value>Vyberte přihlašovací údaje pro tento web.</value>
   </data>
   <data name="CredentialCode" xml:space="preserve">
     <value>Jednorázový kód</value>
@@ -265,16 +271,28 @@
     <value>PostgreSQL</value>
   </data>
   <data name="CredentialDatabaseHint" xml:space="preserve">
-    <value>Otestujte připojení jednou s ověřeným TLS a SCRAM-SHA-256. Panel zůstane odpojený.</value>
+    <value>Otestujte připojení s ověřeným TLS. Panel zůstane odpojený.</value>
+  </data>
+  <data name="CredentialDeletePrompt" xml:space="preserve">
+    <value>Odstranit tyto přihlašovací údaje z aplikace Asura?</value>
   </data>
   <data name="CredentialFailed" xml:space="preserve">
-    <value>Přihlašovací údaj se nepodařilo použít. Zkontrolujte cíl, pole a správce hesel.</value>
+    <value>Tyto přihlašovací údaje se nepodařilo použít. Zkontrolujte záznam a odemkněte jeho úložiště.</value>
   </data>
   <data name="CredentialFill" xml:space="preserve">
-    <value>Vyplnit jednou</value>
+    <value>Vyplnit</value>
+  </data>
+  <data name="CredentialFillCode" xml:space="preserve">
+    <value>Vyplnit kód</value>
+  </data>
+  <data name="CredentialFillUsername" xml:space="preserve">
+    <value>Vyplnit uživatelské jméno</value>
   </data>
   <data name="CredentialHint" xml:space="preserve">
-    <value>Na stránce HTTPS vyberte pole pro heslo nebo jednorázový kód, případně vyberte uložené připojení PostgreSQL k otestování.</value>
+    <value>Otevřete přihlašovací stránku HTTPS nebo vyberte uložené připojení PostgreSQL.</value>
+  </data>
+  <data name="CredentialIncorrectEntry" xml:space="preserve">
+    <value>Zkontrolujte přihlašovací údaje a klíč pro nastavení.</value>
   </data>
   <data name="CredentialItem" xml:space="preserve">
     <value>ID trezoru / ID položky</value>
@@ -282,11 +300,44 @@
   <data name="CredentialKeePass" xml:space="preserve">
     <value>KeePassXC</value>
   </data>
+  <data name="CredentialKeepPassword" xml:space="preserve">
+    <value>Chcete-li zachovat stávající heslo, nechte pole prázdné.</value>
+  </data>
+  <data name="CredentialLibrary" xml:space="preserve">
+    <value>Úložiště a záznamy</value>
+  </data>
+  <data name="CredentialLinkLogin" xml:space="preserve">
+    <value>Propojit přihlašovací údaje</value>
+  </data>
+  <data name="CredentialLockAll" xml:space="preserve">
+    <value>Zamknout vše</value>
+  </data>
   <data name="CredentialManual" xml:space="preserve">
-    <value>Bitwarden nebo jiný správce</value>
+    <value>Zadat ručně</value>
+  </data>
+  <data name="CredentialManualHint" xml:space="preserve">
+    <value>Vyplňte tento formulář bez uložení přihlašovacích údajů.</value>
+  </data>
+  <data name="CredentialNewLogin" xml:space="preserve">
+    <value>Nové přihlašovací údaje</value>
+  </data>
+  <data name="CredentialNoForm" xml:space="preserve">
+    <value>Odpovídající přihlašovací formulář nebyl nalezen. Pokud je jich víc, vyberte pole a zkuste to znovu.</value>
+  </data>
+  <data name="CredentialNoMatches" xml:space="preserve">
+    <value>Pro tento web nejsou uložené žádné přihlašovací údaje.</value>
+  </data>
+  <data name="CredentialNoStores" xml:space="preserve">
+    <value>Přidejte úložiště pro ukládání a uspořádání přihlašovacích údajů.</value>
+  </data>
+  <data name="CredentialNotes" xml:space="preserve">
+    <value>Poznámky</value>
   </data>
   <data name="CredentialOnePassword" xml:space="preserve">
     <value>1Password</value>
+  </data>
+  <data name="CredentialOtpSecret" xml:space="preserve">
+    <value>Klíč pro nastavení (Base32)</value>
   </data>
   <data name="CredentialPasskey" xml:space="preserve">
     <value>Použít přístupový klíč ve výchozím prohlížeči</value>
@@ -300,11 +351,32 @@
   <data name="CredentialProvider" xml:space="preserve">
     <value>Správce hesel</value>
   </data>
+  <data name="CredentialRemoveCode" xml:space="preserve">
+    <value>Odebrat jednorázový kód</value>
+  </data>
+  <data name="CredentialRemoveStore" xml:space="preserve">
+    <value>Odebrat úložiště</value>
+  </data>
+  <data name="CredentialRemoveStorePrompt" xml:space="preserve">
+    <value>Odebrat toto úložiště z aplikace Asura?</value>
+  </data>
   <data name="CredentialScope" xml:space="preserve">
     <value>Dostupné v</value>
   </data>
+  <data name="CredentialStore" xml:space="preserve">
+    <value>Úložiště</value>
+  </data>
+  <data name="CredentialStoreError" xml:space="preserve">
+    <value>Zkontrolujte název úložiště a údaje o připojení.</value>
+  </data>
+  <data name="CredentialUnavailableManager" xml:space="preserve">
+    <value>Pro připojení tohoto úložiště nainstalujte správce hesel a jeho nástroj pro příkazový řádek.</value>
+  </data>
+  <data name="CredentialUnlock" xml:space="preserve">
+    <value>Odemknout</value>
+  </data>
   <data name="CredentialUseOnce" xml:space="preserve">
-    <value>Použít jednou</value>
+    <value>Pole</value>
   </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Přímá. Provoz pracovního prostoru využívá vlastní síť tohoto počítače.</value>

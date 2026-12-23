@@ -240,8 +240,14 @@
   <data name="CredentialAccount" xml:space="preserve">
     <value>ID de cuenta</value>
   </data>
+  <data name="CredentialAddStore" xml:space="preserve">
+    <value>Añadir bóveda</value>
+  </data>
   <data name="CredentialAddress" xml:space="preserve">
     <value>HTTPS</value>
+  </data>
+  <data name="CredentialAllEntries" xml:space="preserve">
+    <value>Todas las entradas</value>
   </data>
   <data name="CredentialBitwarden" xml:space="preserve">
     <value>Bitwarden</value>
@@ -256,7 +262,7 @@
     <value>Abrir elemento en Bitwarden</value>
   </data>
   <data name="CredentialBrowserHint" xml:space="preserve">
-    <value>Rellena el campo seleccionado una vez. La página puede leer el valor.</value>
+    <value>Elige un inicio de sesión para este sitio.</value>
   </data>
   <data name="CredentialCode" xml:space="preserve">
     <value>Código de un solo uso</value>
@@ -265,16 +271,28 @@
     <value>PostgreSQL</value>
   </data>
   <data name="CredentialDatabaseHint" xml:space="preserve">
-    <value>Haz una prueba con TLS verificado y SCRAM-SHA-256. El panel seguirá desconectado.</value>
+    <value>Prueba la conexión con TLS verificado. El panel seguirá desconectado.</value>
+  </data>
+  <data name="CredentialDeletePrompt" xml:space="preserve">
+    <value>¿Eliminar este inicio de sesión de Asura?</value>
   </data>
   <data name="CredentialFailed" xml:space="preserve">
-    <value>No se pudo usar la credencial. Comprueba el destino, el campo y el gestor de contraseñas.</value>
+    <value>No se pudo usar este inicio de sesión. Comprueba la entrada y desbloquea su bóveda.</value>
   </data>
   <data name="CredentialFill" xml:space="preserve">
-    <value>Rellenar una vez</value>
+    <value>Rellenar</value>
+  </data>
+  <data name="CredentialFillCode" xml:space="preserve">
+    <value>Rellenar código</value>
+  </data>
+  <data name="CredentialFillUsername" xml:space="preserve">
+    <value>Rellenar nombre de usuario</value>
   </data>
   <data name="CredentialHint" xml:space="preserve">
-    <value>Selecciona un campo de contraseña o de código de un solo uso en una página HTTPS, o elige una conexión de PostgreSQL guardada para probarla.</value>
+    <value>Abre una página de inicio de sesión HTTPS o selecciona una conexión de PostgreSQL guardada.</value>
+  </data>
+  <data name="CredentialIncorrectEntry" xml:space="preserve">
+    <value>Comprueba los datos de inicio de sesión y la clave de configuración.</value>
   </data>
   <data name="CredentialItem" xml:space="preserve">
     <value>ID de bóveda / ID de elemento</value>
@@ -282,11 +300,44 @@
   <data name="CredentialKeePass" xml:space="preserve">
     <value>KeePassXC</value>
   </data>
+  <data name="CredentialKeepPassword" xml:space="preserve">
+    <value>Deja el campo en blanco para conservar la contraseña actual.</value>
+  </data>
+  <data name="CredentialLibrary" xml:space="preserve">
+    <value>Bóvedas y entradas</value>
+  </data>
+  <data name="CredentialLinkLogin" xml:space="preserve">
+    <value>Vincular inicio de sesión</value>
+  </data>
+  <data name="CredentialLockAll" xml:space="preserve">
+    <value>Bloquear todo</value>
+  </data>
   <data name="CredentialManual" xml:space="preserve">
-    <value>Bitwarden u otro gestor</value>
+    <value>Introducir manualmente</value>
+  </data>
+  <data name="CredentialManualHint" xml:space="preserve">
+    <value>Rellena este formulario sin guardar los datos de inicio de sesión.</value>
+  </data>
+  <data name="CredentialNewLogin" xml:space="preserve">
+    <value>Nuevo inicio de sesión</value>
+  </data>
+  <data name="CredentialNoForm" xml:space="preserve">
+    <value>No se encontró un formulario de inicio de sesión adecuado. Si hay varios, selecciona un campo y vuelve a intentarlo.</value>
+  </data>
+  <data name="CredentialNoMatches" xml:space="preserve">
+    <value>No hay inicios de sesión guardados para este sitio.</value>
+  </data>
+  <data name="CredentialNoStores" xml:space="preserve">
+    <value>Añade una bóveda para guardar y organizar tus inicios de sesión.</value>
+  </data>
+  <data name="CredentialNotes" xml:space="preserve">
+    <value>Notas</value>
   </data>
   <data name="CredentialOnePassword" xml:space="preserve">
     <value>1Password</value>
+  </data>
+  <data name="CredentialOtpSecret" xml:space="preserve">
+    <value>Clave de configuración (Base32)</value>
   </data>
   <data name="CredentialPasskey" xml:space="preserve">
     <value>Usar una llave de acceso en el navegador predeterminado</value>
@@ -300,11 +351,32 @@
   <data name="CredentialProvider" xml:space="preserve">
     <value>Gestor de contraseñas</value>
   </data>
+  <data name="CredentialRemoveCode" xml:space="preserve">
+    <value>Quitar código de un solo uso</value>
+  </data>
+  <data name="CredentialRemoveStore" xml:space="preserve">
+    <value>Quitar bóveda</value>
+  </data>
+  <data name="CredentialRemoveStorePrompt" xml:space="preserve">
+    <value>¿Quitar esta bóveda de Asura?</value>
+  </data>
   <data name="CredentialScope" xml:space="preserve">
     <value>Disponible en</value>
   </data>
+  <data name="CredentialStore" xml:space="preserve">
+    <value>Bóveda</value>
+  </data>
+  <data name="CredentialStoreError" xml:space="preserve">
+    <value>Comprueba el nombre de la bóveda y los datos de conexión.</value>
+  </data>
+  <data name="CredentialUnavailableManager" xml:space="preserve">
+    <value>Para conectar esta bóveda, instala el gestor de contraseñas y su herramienta de línea de comandos.</value>
+  </data>
+  <data name="CredentialUnlock" xml:space="preserve">
+    <value>Desbloquear</value>
+  </data>
   <data name="CredentialUseOnce" xml:space="preserve">
-    <value>Usar una vez</value>
+    <value>Campo</value>
   </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Directa. El tráfico del espacio de trabajo usa la red de esta computadora.</value>

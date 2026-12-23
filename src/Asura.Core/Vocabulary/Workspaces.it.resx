@@ -240,8 +240,14 @@
   <data name="CredentialAccount" xml:space="preserve">
     <value>ID account</value>
   </data>
+  <data name="CredentialAddStore" xml:space="preserve">
+    <value>Aggiungi cassaforte</value>
+  </data>
   <data name="CredentialAddress" xml:space="preserve">
     <value>HTTPS</value>
+  </data>
+  <data name="CredentialAllEntries" xml:space="preserve">
+    <value>Tutte le voci</value>
   </data>
   <data name="CredentialBitwarden" xml:space="preserve">
     <value>Bitwarden</value>
@@ -256,7 +262,7 @@
     <value>Apri elemento in Bitwarden</value>
   </data>
   <data name="CredentialBrowserHint" xml:space="preserve">
-    <value>Compila il campo selezionato una sola volta. La pagina può leggere il valore.</value>
+    <value>Scegli i dati di accesso per questo sito.</value>
   </data>
   <data name="CredentialCode" xml:space="preserve">
     <value>Codice monouso</value>
@@ -265,16 +271,28 @@
     <value>PostgreSQL</value>
   </data>
   <data name="CredentialDatabaseHint" xml:space="preserve">
-    <value>Esegui un test con TLS verificato e SCRAM-SHA-256. Il pannello resta disconnesso.</value>
+    <value>Prova la connessione con verifica del certificato TLS. Il pannello resta disconnesso.</value>
+  </data>
+  <data name="CredentialDeletePrompt" xml:space="preserve">
+    <value>Eliminare questi dati di accesso da Asura?</value>
   </data>
   <data name="CredentialFailed" xml:space="preserve">
-    <value>Impossibile usare la credenziale. Controlla la destinazione, il campo e il gestore delle password.</value>
+    <value>Impossibile usare questi dati di accesso. Controlla la voce e sblocca la relativa cassaforte.</value>
   </data>
   <data name="CredentialFill" xml:space="preserve">
-    <value>Compila una volta</value>
+    <value>Compila</value>
+  </data>
+  <data name="CredentialFillCode" xml:space="preserve">
+    <value>Compila codice</value>
+  </data>
+  <data name="CredentialFillUsername" xml:space="preserve">
+    <value>Compila nome utente</value>
   </data>
   <data name="CredentialHint" xml:space="preserve">
-    <value>Seleziona un campo per la password o il codice monouso su una pagina HTTPS oppure una connessione PostgreSQL salvata da testare.</value>
+    <value>Apri una pagina di accesso HTTPS o seleziona una connessione PostgreSQL salvata.</value>
+  </data>
+  <data name="CredentialIncorrectEntry" xml:space="preserve">
+    <value>Controlla i dati di accesso e la chiave di configurazione.</value>
   </data>
   <data name="CredentialItem" xml:space="preserve">
     <value>ID cassaforte / ID elemento</value>
@@ -282,11 +300,44 @@
   <data name="CredentialKeePass" xml:space="preserve">
     <value>KeePassXC</value>
   </data>
+  <data name="CredentialKeepPassword" xml:space="preserve">
+    <value>Lascia vuoto per mantenere la password attuale.</value>
+  </data>
+  <data name="CredentialLibrary" xml:space="preserve">
+    <value>Casseforti e voci</value>
+  </data>
+  <data name="CredentialLinkLogin" xml:space="preserve">
+    <value>Collega accesso</value>
+  </data>
+  <data name="CredentialLockAll" xml:space="preserve">
+    <value>Blocca tutto</value>
+  </data>
   <data name="CredentialManual" xml:space="preserve">
-    <value>Bitwarden o un altro gestore</value>
+    <value>Inserisci manualmente</value>
+  </data>
+  <data name="CredentialManualHint" xml:space="preserve">
+    <value>Compila questo modulo senza salvare i dati di accesso.</value>
+  </data>
+  <data name="CredentialNewLogin" xml:space="preserve">
+    <value>Nuovo accesso</value>
+  </data>
+  <data name="CredentialNoForm" xml:space="preserve">
+    <value>Nessun modulo di accesso corrispondente. Se ce n’è più di uno, seleziona un campo e riprova.</value>
+  </data>
+  <data name="CredentialNoMatches" xml:space="preserve">
+    <value>Nessun dato di accesso salvato per questo sito.</value>
+  </data>
+  <data name="CredentialNoStores" xml:space="preserve">
+    <value>Aggiungi una cassaforte per salvare e organizzare i dati di accesso.</value>
+  </data>
+  <data name="CredentialNotes" xml:space="preserve">
+    <value>Note</value>
   </data>
   <data name="CredentialOnePassword" xml:space="preserve">
     <value>1Password</value>
+  </data>
+  <data name="CredentialOtpSecret" xml:space="preserve">
+    <value>Chiave di configurazione (Base32)</value>
   </data>
   <data name="CredentialPasskey" xml:space="preserve">
     <value>Usa una passkey nel browser predefinito</value>
@@ -300,11 +351,32 @@
   <data name="CredentialProvider" xml:space="preserve">
     <value>Gestore delle password</value>
   </data>
+  <data name="CredentialRemoveCode" xml:space="preserve">
+    <value>Rimuovi codice monouso</value>
+  </data>
+  <data name="CredentialRemoveStore" xml:space="preserve">
+    <value>Rimuovi cassaforte</value>
+  </data>
+  <data name="CredentialRemoveStorePrompt" xml:space="preserve">
+    <value>Rimuovere questa cassaforte da Asura?</value>
+  </data>
   <data name="CredentialScope" xml:space="preserve">
     <value>Disponibile in</value>
   </data>
+  <data name="CredentialStore" xml:space="preserve">
+    <value>Cassaforte</value>
+  </data>
+  <data name="CredentialStoreError" xml:space="preserve">
+    <value>Controlla il nome della cassaforte e i dettagli della connessione.</value>
+  </data>
+  <data name="CredentialUnavailableManager" xml:space="preserve">
+    <value>Installa il gestore delle password e il relativo strumento da riga di comando per collegare questa cassaforte.</value>
+  </data>
+  <data name="CredentialUnlock" xml:space="preserve">
+    <value>Sblocca</value>
+  </data>
   <data name="CredentialUseOnce" xml:space="preserve">
-    <value>Usa una volta</value>
+    <value>Campo</value>
   </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Diretta. Il traffico dell’area di lavoro utilizza la rete di questo computer.</value>

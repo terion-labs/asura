@@ -240,8 +240,14 @@
   <data name="CredentialAccount" xml:space="preserve">
     <value>ID tài khoản</value>
   </data>
+  <data name="CredentialAddStore" xml:space="preserve">
+    <value>Thêm kho</value>
+  </data>
   <data name="CredentialAddress" xml:space="preserve">
     <value>HTTPS</value>
+  </data>
+  <data name="CredentialAllEntries" xml:space="preserve">
+    <value>Tất cả mục</value>
   </data>
   <data name="CredentialBitwarden" xml:space="preserve">
     <value>Bitwarden</value>
@@ -256,7 +262,7 @@
     <value>Mở mục trong Bitwarden</value>
   </data>
   <data name="CredentialBrowserHint" xml:space="preserve">
-    <value>Điền một lần vào trường đã chọn. Trang có thể đọc giá trị này.</value>
+    <value>Chọn thông tin đăng nhập cho trang web này.</value>
   </data>
   <data name="CredentialCode" xml:space="preserve">
     <value>Mã dùng một lần</value>
@@ -265,16 +271,28 @@
     <value>PostgreSQL</value>
   </data>
   <data name="CredentialDatabaseHint" xml:space="preserve">
-    <value>Kiểm tra một lần bằng TLS đã xác minh và SCRAM-SHA-256. Bảng vẫn ở trạng thái ngắt kết nối.</value>
+    <value>Kiểm tra kết nối bằng TLS đã xác minh. Bảng vẫn ở trạng thái ngắt kết nối.</value>
+  </data>
+  <data name="CredentialDeletePrompt" xml:space="preserve">
+    <value>Xóa thông tin đăng nhập này khỏi Asura?</value>
   </data>
   <data name="CredentialFailed" xml:space="preserve">
-    <value>Không thể dùng thông tin xác thực. Hãy kiểm tra đích, trường nhập và trình quản lý mật khẩu.</value>
+    <value>Không thể dùng thông tin đăng nhập này. Hãy kiểm tra mục và mở khóa kho chứa mục đó.</value>
   </data>
   <data name="CredentialFill" xml:space="preserve">
-    <value>Điền một lần</value>
+    <value>Điền</value>
+  </data>
+  <data name="CredentialFillCode" xml:space="preserve">
+    <value>Điền mã</value>
+  </data>
+  <data name="CredentialFillUsername" xml:space="preserve">
+    <value>Điền tên người dùng</value>
   </data>
   <data name="CredentialHint" xml:space="preserve">
-    <value>Chọn trường mật khẩu hoặc mã dùng một lần trên trang HTTPS, hoặc chọn kết nối PostgreSQL đã lưu để kiểm tra.</value>
+    <value>Mở trang đăng nhập HTTPS hoặc chọn kết nối PostgreSQL đã lưu.</value>
+  </data>
+  <data name="CredentialIncorrectEntry" xml:space="preserve">
+    <value>Kiểm tra thông tin đăng nhập và khóa thiết lập.</value>
   </data>
   <data name="CredentialItem" xml:space="preserve">
     <value>ID kho / ID mục</value>
@@ -282,11 +300,44 @@
   <data name="CredentialKeePass" xml:space="preserve">
     <value>KeePassXC</value>
   </data>
+  <data name="CredentialKeepPassword" xml:space="preserve">
+    <value>Để trống để giữ mật khẩu hiện tại.</value>
+  </data>
+  <data name="CredentialLibrary" xml:space="preserve">
+    <value>Kho và mục</value>
+  </data>
+  <data name="CredentialLinkLogin" xml:space="preserve">
+    <value>Liên kết thông tin đăng nhập</value>
+  </data>
+  <data name="CredentialLockAll" xml:space="preserve">
+    <value>Khóa tất cả</value>
+  </data>
   <data name="CredentialManual" xml:space="preserve">
-    <value>Bitwarden hoặc trình quản lý khác</value>
+    <value>Nhập thủ công</value>
+  </data>
+  <data name="CredentialManualHint" xml:space="preserve">
+    <value>Điền biểu mẫu này mà không lưu thông tin đăng nhập.</value>
+  </data>
+  <data name="CredentialNewLogin" xml:space="preserve">
+    <value>Thông tin đăng nhập mới</value>
+  </data>
+  <data name="CredentialNoForm" xml:space="preserve">
+    <value>Không tìm thấy biểu mẫu đăng nhập phù hợp. Nếu có nhiều biểu mẫu, hãy chọn một trường rồi thử lại.</value>
+  </data>
+  <data name="CredentialNoMatches" xml:space="preserve">
+    <value>Không có thông tin đăng nhập đã lưu cho trang web này.</value>
+  </data>
+  <data name="CredentialNoStores" xml:space="preserve">
+    <value>Thêm kho để lưu và sắp xếp thông tin đăng nhập.</value>
+  </data>
+  <data name="CredentialNotes" xml:space="preserve">
+    <value>Ghi chú</value>
   </data>
   <data name="CredentialOnePassword" xml:space="preserve">
     <value>1Password</value>
+  </data>
+  <data name="CredentialOtpSecret" xml:space="preserve">
+    <value>Khóa thiết lập (Base32)</value>
   </data>
   <data name="CredentialPasskey" xml:space="preserve">
     <value>Dùng khóa truy cập trong trình duyệt mặc định</value>
@@ -300,11 +351,32 @@
   <data name="CredentialProvider" xml:space="preserve">
     <value>Trình quản lý mật khẩu</value>
   </data>
+  <data name="CredentialRemoveCode" xml:space="preserve">
+    <value>Xóa mã dùng một lần</value>
+  </data>
+  <data name="CredentialRemoveStore" xml:space="preserve">
+    <value>Gỡ kho</value>
+  </data>
+  <data name="CredentialRemoveStorePrompt" xml:space="preserve">
+    <value>Gỡ kho này khỏi Asura?</value>
+  </data>
   <data name="CredentialScope" xml:space="preserve">
     <value>Có thể dùng trong</value>
   </data>
+  <data name="CredentialStore" xml:space="preserve">
+    <value>Kho</value>
+  </data>
+  <data name="CredentialStoreError" xml:space="preserve">
+    <value>Kiểm tra tên kho và thông tin kết nối.</value>
+  </data>
+  <data name="CredentialUnavailableManager" xml:space="preserve">
+    <value>Cài đặt trình quản lý mật khẩu và công cụ dòng lệnh của trình đó để kết nối kho này.</value>
+  </data>
+  <data name="CredentialUnlock" xml:space="preserve">
+    <value>Mở khóa</value>
+  </data>
   <data name="CredentialUseOnce" xml:space="preserve">
-    <value>Dùng một lần</value>
+    <value>Trường</value>
   </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Trực tiếp. Lưu lượng của không gian làm việc sử dụng mạng riêng của máy tính này.</value>

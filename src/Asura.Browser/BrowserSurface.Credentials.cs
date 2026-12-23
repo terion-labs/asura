@@ -9,20 +9,26 @@ public sealed partial class BrowserSurface
     // dispatch, including when acknowledgement is lost. Closing it retires it.
     private bool _containsCredentialInput;
 
+    public async Task<BrowserCredentialActions?> InspectCredentialFormAsync(
+        Uri storedUri, CancellationToken cancellationToken) =>
+        (await ProbeCredentialsAsync(storedUri, null, cancellationToken).ConfigureAwait(true)).Actions;
+
     public async Task<IBrowserCredentialField?> PrepareCredentialAsync(
-        Uri storedUri,
-        CredentialFieldKind kind,
-        CancellationToken cancellationToken)
+        Uri storedUri, CredentialFieldKind kind, CancellationToken cancellationToken) =>
+        (await ProbeCredentialsAsync(storedUri, kind, cancellationToken).ConfigureAwait(true)).Field;
+
+    private async Task<NativeCredentialProbe> ProbeCredentialsAsync(
+        Uri storedUri, CredentialFieldKind? kind, CancellationToken cancellationToken)
     {
         ArgumentNullException.ThrowIfNull(storedUri);
         if (!_dispatcher.CheckAccess() || cancellationToken.IsCancellationRequested
             || !storedUri.IsAbsoluteUri || !storedUri.Scheme.Equals(Uri.UriSchemeHttps, StringComparison.Ordinal)
             || !BrowserAddress.TryParse(storedUri.OriginalString, out var storedAddress)
             || !BrowserNavigationOrigin.FromAddress(storedAddress).Allows(State.Address)
-            || kind is not (CredentialFieldKind.Password or CredentialFieldKind.OneTimeCode)
+            || kind is not (null or CredentialFieldKind.Password or CredentialFieldKind.Username or CredentialFieldKind.OneTimeCode)
             || Volatile.Read(ref _physicalInputGate) is not { } gate)
         {
-            return null;
+            return default;
         }
 
         var view = _nativeView;
@@ -59,17 +65,21 @@ public sealed partial class BrowserSurface
 
         if (!Current())
         {
-            return null;
+            return default;
         }
 
-        var field = await view.PrepareCredentialAsync(document.Address, kind, Authorize, cancellationToken)
-            .ConfigureAwait(true);
-        if (field is null || Current())
+        var result = await view.ProbeCredentialsAsync(
+            document.Address, kind, kind.HasValue ? Authorize : null, cancellationToken).ConfigureAwait(true);
+        if (Current())
         {
-            return field;
+            return result;
         }
 
-        await field.DisposeAsync().ConfigureAwait(true);
-        return null;
+        if (result.Field is not null)
+        {
+            await result.Field.DisposeAsync().ConfigureAwait(true);
+        }
+
+        return default;
     }
 }

@@ -240,8 +240,14 @@
   <data name="CredentialAccount" xml:space="preserve">
     <value>帳號 ID</value>
   </data>
+  <data name="CredentialAddStore" xml:space="preserve">
+    <value>新增保管庫</value>
+  </data>
   <data name="CredentialAddress" xml:space="preserve">
     <value>HTTPS</value>
+  </data>
+  <data name="CredentialAllEntries" xml:space="preserve">
+    <value>所有項目</value>
   </data>
   <data name="CredentialBitwarden" xml:space="preserve">
     <value>Bitwarden</value>
@@ -256,7 +262,7 @@
     <value>在 Bitwarden 中開啟項目</value>
   </data>
   <data name="CredentialBrowserHint" xml:space="preserve">
-    <value>僅填入目前選取的欄位一次。網頁可以讀取填入的值。</value>
+    <value>請選擇此網站的登入資訊。</value>
   </data>
   <data name="CredentialCode" xml:space="preserve">
     <value>一次性驗證碼</value>
@@ -265,16 +271,28 @@
     <value>PostgreSQL</value>
   </data>
   <data name="CredentialDatabaseHint" xml:space="preserve">
-    <value>使用已驗證的 TLS 和 SCRAM-SHA-256 測試一次。面板會維持中斷連線的狀態。</value>
+    <value>驗證 TLS 憑證並測試連線。面板會維持中斷連線的狀態。</value>
+  </data>
+  <data name="CredentialDeletePrompt" xml:space="preserve">
+    <value>要從 Asura 刪除此登入資訊嗎？</value>
   </data>
   <data name="CredentialFailed" xml:space="preserve">
-    <value>無法使用此憑證。請檢查目的地、欄位和密碼管理器。</value>
+    <value>無法使用此登入資訊。請檢查項目並解鎖其所在的保管庫。</value>
   </data>
   <data name="CredentialFill" xml:space="preserve">
-    <value>填入一次</value>
+    <value>填入</value>
+  </data>
+  <data name="CredentialFillCode" xml:space="preserve">
+    <value>填入驗證碼</value>
+  </data>
+  <data name="CredentialFillUsername" xml:space="preserve">
+    <value>填入使用者名稱</value>
   </data>
   <data name="CredentialHint" xml:space="preserve">
-    <value>在 HTTPS 頁面上選取密碼或一次性驗證碼欄位，或選擇要測試的已儲存 PostgreSQL 連線。</value>
+    <value>開啟 HTTPS 登入頁面或選取已儲存的 PostgreSQL 連線。</value>
+  </data>
+  <data name="CredentialIncorrectEntry" xml:space="preserve">
+    <value>請檢查登入資訊和設定金鑰。</value>
   </data>
   <data name="CredentialItem" xml:space="preserve">
     <value>保管庫 ID / 項目 ID</value>
@@ -282,11 +300,44 @@
   <data name="CredentialKeePass" xml:space="preserve">
     <value>KeePassXC</value>
   </data>
+  <data name="CredentialKeepPassword" xml:space="preserve">
+    <value>留空即可保留目前的密碼。</value>
+  </data>
+  <data name="CredentialLibrary" xml:space="preserve">
+    <value>保管庫與項目</value>
+  </data>
+  <data name="CredentialLinkLogin" xml:space="preserve">
+    <value>連結登入資訊</value>
+  </data>
+  <data name="CredentialLockAll" xml:space="preserve">
+    <value>全部鎖定</value>
+  </data>
   <data name="CredentialManual" xml:space="preserve">
-    <value>Bitwarden 或其他管理器</value>
+    <value>手動輸入</value>
+  </data>
+  <data name="CredentialManualHint" xml:space="preserve">
+    <value>填入此表單而不儲存登入資訊。</value>
+  </data>
+  <data name="CredentialNewLogin" xml:space="preserve">
+    <value>新增登入資訊</value>
+  </data>
+  <data name="CredentialNoForm" xml:space="preserve">
+    <value>找不到相符的登入表單。若有多個表單，請選取一個欄位再試一次。</value>
+  </data>
+  <data name="CredentialNoMatches" xml:space="preserve">
+    <value>沒有為此網站儲存的登入資訊。</value>
+  </data>
+  <data name="CredentialNoStores" xml:space="preserve">
+    <value>新增保管庫以儲存和整理登入資訊。</value>
+  </data>
+  <data name="CredentialNotes" xml:space="preserve">
+    <value>備註</value>
   </data>
   <data name="CredentialOnePassword" xml:space="preserve">
     <value>1Password</value>
+  </data>
+  <data name="CredentialOtpSecret" xml:space="preserve">
+    <value>設定金鑰（Base32）</value>
   </data>
   <data name="CredentialPasskey" xml:space="preserve">
     <value>在預設瀏覽器中使用通行密鑰</value>
@@ -300,11 +351,32 @@
   <data name="CredentialProvider" xml:space="preserve">
     <value>密碼管理器</value>
   </data>
+  <data name="CredentialRemoveCode" xml:space="preserve">
+    <value>移除一次性驗證碼</value>
+  </data>
+  <data name="CredentialRemoveStore" xml:space="preserve">
+    <value>移除保管庫</value>
+  </data>
+  <data name="CredentialRemoveStorePrompt" xml:space="preserve">
+    <value>要從 Asura 移除此保管庫嗎？</value>
+  </data>
   <data name="CredentialScope" xml:space="preserve">
     <value>適用範圍</value>
   </data>
+  <data name="CredentialStore" xml:space="preserve">
+    <value>保管庫</value>
+  </data>
+  <data name="CredentialStoreError" xml:space="preserve">
+    <value>請檢查保管庫名稱和連線資訊。</value>
+  </data>
+  <data name="CredentialUnavailableManager" xml:space="preserve">
+    <value>請安裝密碼管理器及其命令列工具，以連接此保管庫。</value>
+  </data>
+  <data name="CredentialUnlock" xml:space="preserve">
+    <value>解鎖</value>
+  </data>
   <data name="CredentialUseOnce" xml:space="preserve">
-    <value>使用一次</value>
+    <value>欄位</value>
   </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>直連。工作區流量會使用這部電腦本身的網路。</value>

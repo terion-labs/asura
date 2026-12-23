@@ -3,7 +3,7 @@ using Asura.Core;
 
 namespace Asura.Infrastructure.Tests;
 
-public sealed class WorkspaceCredentialsTests
+public sealed partial class WorkspaceCredentialsTests
 {
     private static readonly CredentialDestination Website = new("https://login.example.test");
     private static readonly CredentialRegistration External = new(
@@ -251,10 +251,12 @@ public sealed class WorkspaceCredentialsTests
         private int _creates;
         public int Lookups { get; private set; }
         public bool DenySecondCreate { get; init; }
+        public bool DenyReplace { get; init; }
 
         public bool IsAllowed(SecretVaultOperation operation, SecretScope? scope, SecretUsePurpose purpose)
         {
             if (operation == SecretVaultOperation.Resolve) { Lookups++; }
+            if (DenyReplace && operation == SecretVaultOperation.Replace) { return false; }
             if (DenySecondCreate && operation == SecretVaultOperation.Create && ++_creates == 2) { return false; }
             return SecretScopeAccessPolicy.Default.IsAllowed(operation, scope, purpose);
         }

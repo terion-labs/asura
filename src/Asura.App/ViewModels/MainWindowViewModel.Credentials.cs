@@ -89,8 +89,17 @@ internal sealed class CredentialPanelRequest : IDisposable
         && (Destination is null || _host.HasDirectCredentialRoute
             && _panel is { IsVisibleInLayout: true, IsCollapsed: false } && TargetMatches());
 
-    public async Task<bool> DispatchAsync(WorkspaceCredential? selected, CredentialFieldKind kind, SecretMaterial? input)
+    public bool FormUnavailable { get; private set; }
+
+    public Task<BrowserCredentialActions?> InspectAsync() =>
+        IsCurrent && _browser is not null && Destination is not null
+            ? _browser.InspectCredentialFormAsync(new Uri(Destination.Authority), Token)
+            : Task.FromResult<BrowserCredentialActions?>(null);
+
+    public async Task<bool> DispatchAsync(WorkspaceCredential? selected, CredentialFieldKind kind, SecretMaterial? input,
+        string? manualUsername = null)
     {
+        FormUnavailable = false;
         if (!IsCurrent || Destination is null || !CanUse || selected is not null && selected.Registration.Destination != Destination
             || _database is not null && kind != CredentialFieldKind.Password)
         {
@@ -99,7 +108,8 @@ internal sealed class CredentialPanelRequest : IDisposable
 
         await using var field = _browser is null ? null : await _browser.PrepareCredentialAsync(
             new Uri(Destination.Authority), kind, Token);
-        if (!IsCurrent || _browser is not null && field is null)
+        FormUnavailable = _browser is not null && field is null;
+        if (!IsCurrent || FormUnavailable)
         {
             return false;
         }
@@ -113,7 +123,11 @@ internal sealed class CredentialPanelRequest : IDisposable
 
         if (field is not null)
         {
-            return await field.FillAsync(value, Token);
+            var username = kind != CredentialFieldKind.Password ? null
+                : selected is null ? manualUsername : selected.Registration.Username;
+            return string.IsNullOrEmpty(username)
+                ? await field.FillAsync(value, Token)
+                : await field.FillAsync(value, username, Token);
         }
 
         return _database is not null && _panel is DatabaseRuntimePanelViewModel db && _host.PostgresTest is { } test

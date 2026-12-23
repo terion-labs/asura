@@ -240,8 +240,14 @@
   <data name="CredentialAccount" xml:space="preserve">
     <value>Hesap kimliği</value>
   </data>
+  <data name="CredentialAddStore" xml:space="preserve">
+    <value>Kasa ekle</value>
+  </data>
   <data name="CredentialAddress" xml:space="preserve">
     <value>HTTPS</value>
+  </data>
+  <data name="CredentialAllEntries" xml:space="preserve">
+    <value>Tüm kayıtlar</value>
   </data>
   <data name="CredentialBitwarden" xml:space="preserve">
     <value>Bitwarden</value>
@@ -256,7 +262,7 @@
     <value>Öğeyi Bitwarden’da aç</value>
   </data>
   <data name="CredentialBrowserHint" xml:space="preserve">
-    <value>Seçili alanı bir kez doldurun. Sayfa bu değeri okuyabilir.</value>
+    <value>Bu site için bir giriş kaydı seçin.</value>
   </data>
   <data name="CredentialCode" xml:space="preserve">
     <value>Tek kullanımlık kod</value>
@@ -265,16 +271,28 @@
     <value>PostgreSQL</value>
   </data>
   <data name="CredentialDatabaseHint" xml:space="preserve">
-    <value>Doğrulanmış TLS ve SCRAM-SHA-256 ile bir kez test edin. Panel bağlantısız kalır.</value>
+    <value>Bağlantıyı doğrulanmış TLS ile test edin. Panel bağlantısız kalır.</value>
+  </data>
+  <data name="CredentialDeletePrompt" xml:space="preserve">
+    <value>Bu giriş kaydı Asura’dan silinsin mi?</value>
   </data>
   <data name="CredentialFailed" xml:space="preserve">
-    <value>Kimlik bilgisi kullanılamadı. Hedefi, alanı ve parola yöneticisini kontrol edin.</value>
+    <value>Bu giriş kaydı kullanılamadı. Kaydı kontrol edin ve kasasının kilidini açın.</value>
   </data>
   <data name="CredentialFill" xml:space="preserve">
-    <value>Bir kez doldur</value>
+    <value>Doldur</value>
+  </data>
+  <data name="CredentialFillCode" xml:space="preserve">
+    <value>Kodu doldur</value>
+  </data>
+  <data name="CredentialFillUsername" xml:space="preserve">
+    <value>Kullanıcı adını doldur</value>
   </data>
   <data name="CredentialHint" xml:space="preserve">
-    <value>Bir HTTPS sayfasında parola veya tek kullanımlık kod alanını seçin ya da test etmek istediğiniz kayıtlı PostgreSQL bağlantısını seçin.</value>
+    <value>Bir HTTPS giriş sayfası açın veya kayıtlı bir PostgreSQL bağlantısı seçin.</value>
+  </data>
+  <data name="CredentialIncorrectEntry" xml:space="preserve">
+    <value>Giriş bilgilerini ve kurulum anahtarını kontrol edin.</value>
   </data>
   <data name="CredentialItem" xml:space="preserve">
     <value>Kasa kimliği / öğe kimliği</value>
@@ -282,11 +300,44 @@
   <data name="CredentialKeePass" xml:space="preserve">
     <value>KeePassXC</value>
   </data>
+  <data name="CredentialKeepPassword" xml:space="preserve">
+    <value>Mevcut parolayı korumak için boş bırakın.</value>
+  </data>
+  <data name="CredentialLibrary" xml:space="preserve">
+    <value>Kasalar ve kayıtlar</value>
+  </data>
+  <data name="CredentialLinkLogin" xml:space="preserve">
+    <value>Giriş kaydını bağla</value>
+  </data>
+  <data name="CredentialLockAll" xml:space="preserve">
+    <value>Tümünü kilitle</value>
+  </data>
   <data name="CredentialManual" xml:space="preserve">
-    <value>Bitwarden veya başka bir yönetici</value>
+    <value>Elle gir</value>
+  </data>
+  <data name="CredentialManualHint" xml:space="preserve">
+    <value>Giriş bilgilerini kaydetmeden bu formu doldurun.</value>
+  </data>
+  <data name="CredentialNewLogin" xml:space="preserve">
+    <value>Yeni giriş kaydı</value>
+  </data>
+  <data name="CredentialNoForm" xml:space="preserve">
+    <value>Eşleşen giriş formu bulunamadı. Birden fazla form varsa bir alan seçip tekrar deneyin.</value>
+  </data>
+  <data name="CredentialNoMatches" xml:space="preserve">
+    <value>Bu site için kayıtlı giriş bilgisi yok.</value>
+  </data>
+  <data name="CredentialNoStores" xml:space="preserve">
+    <value>Giriş bilgilerinizi kaydetmek ve düzenlemek için bir kasa ekleyin.</value>
+  </data>
+  <data name="CredentialNotes" xml:space="preserve">
+    <value>Notlar</value>
   </data>
   <data name="CredentialOnePassword" xml:space="preserve">
     <value>1Password</value>
+  </data>
+  <data name="CredentialOtpSecret" xml:space="preserve">
+    <value>Kurulum anahtarı (Base32)</value>
   </data>
   <data name="CredentialPasskey" xml:space="preserve">
     <value>Varsayılan tarayıcıda geçiş anahtarı kullan</value>
@@ -300,11 +351,32 @@
   <data name="CredentialProvider" xml:space="preserve">
     <value>Parola yöneticisi</value>
   </data>
+  <data name="CredentialRemoveCode" xml:space="preserve">
+    <value>Tek kullanımlık kodu kaldır</value>
+  </data>
+  <data name="CredentialRemoveStore" xml:space="preserve">
+    <value>Kasayı kaldır</value>
+  </data>
+  <data name="CredentialRemoveStorePrompt" xml:space="preserve">
+    <value>Bu kasa Asura’dan kaldırılsın mı?</value>
+  </data>
   <data name="CredentialScope" xml:space="preserve">
     <value>Kullanım kapsamı</value>
   </data>
+  <data name="CredentialStore" xml:space="preserve">
+    <value>Kasa</value>
+  </data>
+  <data name="CredentialStoreError" xml:space="preserve">
+    <value>Kasa adını ve bağlantı ayrıntılarını kontrol edin.</value>
+  </data>
+  <data name="CredentialUnavailableManager" xml:space="preserve">
+    <value>Bu kasayı bağlamak için parola yöneticisini ve komut satırı aracını yükleyin.</value>
+  </data>
+  <data name="CredentialUnlock" xml:space="preserve">
+    <value>Kilidi aç</value>
+  </data>
   <data name="CredentialUseOnce" xml:space="preserve">
-    <value>Bir kez kullan</value>
+    <value>Alan</value>
   </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Doğrudan. Çalışma alanı trafiği bu bilgisayarın kendi ağını kullanır.</value>

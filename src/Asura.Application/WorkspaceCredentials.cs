@@ -1,4 +1,5 @@
 using System.Security.Cryptography;
+using System.Text;
 using System.Text.Json;
 using System.Text.Json.Serialization;
 using Asura.Core;
@@ -23,9 +24,21 @@ public sealed record CredentialDestination(string Authority, string? Profile = n
     public override string ToString() => "[credential destination]";
 }
 
-public sealed record CredentialRegistration(
-    string Label, CredentialDestination Destination, CredentialFieldProvider? Provider, string Source, string Entry)
+public sealed record CredentialStore(SecretRef Id, WorkspaceId? Owner, string Name,
+    CredentialFieldProvider? Provider, string Source, bool IsImplicit = false)
 {
+    public override string ToString() => "[credential store]";
+}
+
+public sealed record CredentialRegistration(
+    string Label, CredentialDestination Destination, CredentialFieldProvider? Provider, string Source, string Entry,
+    SecretRef? StoreId = null, string Username = "", string Notes = "", bool HasOneTimeCode = false, bool Favorite = false)
+{
+    // Opaque versions address separately protected values. Empty means the original v1 password ID.
+    [JsonInclude] internal Guid PasswordVersion { get; init; }
+    [JsonInclude] internal Guid CodeVersion { get; init; }
+    [JsonInclude] internal Guid Revision { get; init; }
+
     public override string ToString() => "[credential registration]";
 }
 
@@ -35,125 +48,113 @@ public sealed record WorkspaceCredential(SecretRef Id, WorkspaceId? Owner, Crede
 }
 
 /// <summary>
-/// A dedicated platform vault namespace. An encrypted registration contains an exact destination
-/// and either a manager locator or a link to a separate password. Listing never opens passwords.
-/// IDs are immutable. A replacement is a new enrollment, so old selections cannot follow it.
+/// Registrations and named stores live in their own platform vault. Passwords and
+/// setup keys use a second vault, so listing cannot resolve either field. Every
+/// change invalidates the previous selection, even a password-only change.
 /// </summary>
 public sealed partial class WorkspaceCredentials(ISecretVault vault, ICredentialFieldReader reader,
-    IBiometricAuthenticator? biometrics = null, ISecretVault? passwords = null) : IDisposable
+    IBiometricAuthenticator? biometrics = null, ISecretVault? passwords = null, TimeProvider? timeProvider = null) : IDisposable
 {
-    private static readonly string RegistrationLabel = "asura-registration-v1";
-    private static readonly string PasswordLabel = "asura-password-v1";
+    private const string RegistrationLabel = "asura-registration-v1";
+    private const string PasswordLabel = "asura-password-v1";
+    private const string CodeLabel = "asura-code-v1";
+    private const string StoreLabel = "asura-store-v1";
+    private readonly SemaphoreSlim _changes = new(1, 1);
+    private readonly Lock _state = new();
+    private CancellationTokenSource? _session = new();
+    private long _generation;
+    private bool _disposed;
 
-    public bool IsAvailable(CredentialFieldProvider provider) => reader.IsAvailable(provider);
+    public event EventHandler? Locked;
+
     private ISecretVault Passwords => passwords ?? vault;
     public bool CanPersist => vault.Availability.CanPersist && Passwords.Availability.CanPersist;
+    public bool IsAvailable(CredentialFieldProvider provider) => reader.IsAvailable(provider);
+    public bool IsLocked => Volatile.Read(ref _session) is null;
+
+    public void Lock()
+    {
+        CancellationTokenSource? previous;
+        lock (_state)
+        {
+            _generation++;
+            previous = _session;
+            _session = null;
+        }
+
+        if (previous is not null)
+        {
+            previous.Cancel();
+            previous.Dispose();
+            Locked?.Invoke(this, EventArgs.Empty);
+        }
+    }
+
+    public async Task<bool> UnlockAsync(CancellationToken cancellationToken)
+    {
+        var generation = Volatile.Read(ref _generation);
+        if (!IsLocked)
+        {
+            return !cancellationToken.IsCancellationRequested;
+        }
+
+        if (cancellationToken.IsCancellationRequested || !await ApproveAsync(cancellationToken).ConfigureAwait(false))
+        {
+            return false;
+        }
+
+        lock (_state)
+        {
+            if (_disposed || _generation != generation || cancellationToken.IsCancellationRequested)
+            {
+                return false;
+            }
+
+            _session ??= new CancellationTokenSource();
+            return true;
+        }
+    }
+
+    private CancellationTokenSource Session(CancellationToken token)
+    {
+        lock (_state)
+        {
+            return CancellationTokenSource.CreateLinkedTokenSource(token, _session?.Token ?? new CancellationToken(true));
+        }
+    }
+
+    private async Task<bool> ApproveAsync(CancellationToken token) =>
+        biometrics is not { IsAvailable: true } || await biometrics.AuthenticateAsync(
+            Core.Vocabulary.WorkspacesText.EditorCredentialsHeading, token).ConfigureAwait(false);
 
     public bool IsValid(CredentialRegistration item)
     {
         ArgumentNullException.ThrowIfNull(item);
         return ValidText(item.Label, 120)
+            && (item.Username is { Length: 0 } || ValidText(item.Username, 512))
+            && item.Notes is { Length: <= 4096 } && !item.Notes.Any(c => char.IsControl(c) && c is not ('\r' or '\n' or '\t')
+                || char.GetUnicodeCategory(c) == System.Globalization.UnicodeCategory.Format)
             && item.Destination is { } target && ValidText(target.Authority, 512)
             && (target.Profile is null
                 ? CredentialDestination.Website(target.Authority) == target
-                : ValidText(target.Profile, 256) && ValidText(target.Database, 256) && ValidText(target.Username, 256))
+                : ValidText(target.Profile, 256) && ValidText(target.Database, 256) && ValidText(target.Username, 256)
+                    && (item.Username.Length == 0 || string.Equals(item.Username, target.Username, StringComparison.Ordinal)))
+            && (!item.HasOneTimeCode || item.Provider is null && target.Profile is null)
             && (item.Provider is { } provider
-                ? ValidText(item.Source, 2048) && ValidText(item.Entry, 1024)
+                ? Enum.IsDefined(provider) && ValidText(item.Source, 2048) && ValidText(item.Entry, 1024)
                     && reader.CanRead(new(provider, CredentialFieldKind.Password, item.Source, item.Entry))
                 : item.Source is { Length: 0 } && item.Entry is { Length: 0 });
-    }
-
-    public async Task<IReadOnlyList<WorkspaceCredential>?> ListAsync(WorkspaceId? workspace, CancellationToken cancellationToken)
-    {
-        var entries = new List<WorkspaceCredential>();
-        if (workspace.HasValue && !await AppendAsync(workspace, entries, cancellationToken).ConfigureAwait(false)
-            || !await AppendAsync(null, entries, cancellationToken).ConfigureAwait(false))
-        {
-            return null;
-        }
-
-        return entries;
-    }
-
-    public async Task<bool> AddAsync(WorkspaceId? workspace, bool global, CredentialRegistration item,
-        SecretMaterial? password, CancellationToken cancellationToken)
-    {
-        if (!IsValid(item) || !global && workspace is null || (item.Provider is null) != (password is not null))
-        {
-            return false;
-        }
-
-        var scope = Scope(global ? null : workspace);
-        var id = SecretRef.New();
-        var purpose = Purpose(scope);
-        using var metadata = SecretMaterial.TakeOwnership(JsonSerializer.SerializeToUtf8Bytes(item,
-            CredentialJsonContext.Default.CredentialRegistration));
-        if (password is not null && !await CreateAsync(Passwords,
-            new(PasswordId(id), PasswordLabel, SecretKind.Password, scope, purpose), password, cancellationToken)
-            .ConfigureAwait(false))
-        {
-            return false;
-        }
-
-        var saved = false;
-        try
-        {
-            saved = await CreateAsync(vault, new(id, RegistrationLabel, SecretKind.Other, scope, purpose),
-                metadata, cancellationToken).ConfigureAwait(false);
-            return saved;
-        }
-        finally
-        {
-            if (!saved && password is not null)
-            {
-                _ = await Passwords.DeleteAsync(new(PasswordId(id), scope, purpose), CancellationToken.None).ConfigureAwait(false);
-            }
-        }
-    }
-
-    private static async Task<bool> CreateAsync(ISecretVault store, CreateSecretRequest request, SecretMaterial material,
-        CancellationToken cancellationToken)
-    {
-        var result = await store.CreateAsync(request, material, cancellationToken).ConfigureAwait(false);
-        if (result is SecretVaultResult<SecretMetadata>.Failure { Error.Code: SecretVaultErrorCode.AuditPersistenceFailure })
-        {
-            // The final audit write can fail after the platform accepted the new entry.
-            _ = await store.DeleteAsync(new(request.Reference, request.Scope, request.Purpose), CancellationToken.None)
-                .ConfigureAwait(false);
-        }
-
-        return result is SecretVaultResult<SecretMetadata>.Success;
-    }
-
-    public async Task<bool> RemoveAsync(WorkspaceId? workspace, WorkspaceCredential selected, CancellationToken cancellationToken)
-    {
-        ArgumentNullException.ThrowIfNull(selected);
-        if (!await CurrentAsync(workspace, selected, cancellationToken).ConfigureAwait(false))
-        {
-            return false;
-        }
-
-        var scope = Scope(selected.Owner);
-        var purpose = Purpose(scope);
-        if (selected.Registration.Provider is null && await Passwords.DeleteAsync(
-            new(PasswordId(selected.Id), scope, purpose), cancellationToken).ConfigureAwait(false)
-            is not (SecretVaultResult<Unit>.Success or SecretVaultResult<Unit>.Failure { Error.Code: SecretVaultErrorCode.NotFound }))
-        {
-            return false;
-        }
-
-        return await vault.DeleteAsync(new(selected.Id, scope, purpose), CancellationToken.None)
-            .ConfigureAwait(false) is SecretVaultResult<Unit>.Success;
     }
 
     public async Task<Uri?> BitwardenLinkAsync(WorkspaceId? workspace, WorkspaceCredential selected,
         CancellationToken cancellationToken)
     {
         ArgumentNullException.ThrowIfNull(selected);
+        using var session = Session(cancellationToken);
         var item = selected.Registration;
         return item.Provider == CredentialFieldProvider.Bitwarden
-            && await CurrentAsync(workspace, selected, cancellationToken).ConfigureAwait(false)
-            && !cancellationToken.IsCancellationRequested ? BitwardenItemLink.Create(item.Source, item.Entry) : null;
+            && await CurrentAsync(workspace, selected, session.Token).ConfigureAwait(false)
+            && !session.IsCancellationRequested ? BitwardenItemLink.Create(item.Source, item.Entry) : null;
     }
 
     /// <summary>Call after the user reviews this field and destination. The caller owns the returned buffer.</summary>
@@ -161,43 +162,55 @@ public sealed partial class WorkspaceCredentials(ISecretVault vault, ICredential
         CredentialDestination target, CredentialFieldKind field, SecretMaterial? unlock, CancellationToken cancellationToken)
     {
         ArgumentNullException.ThrowIfNull(selected);
+        using var session = Session(cancellationToken);
+        var token = session.Token;
         var item = selected.Registration;
         if (target != item.Destination || !Enum.IsDefined(field)
-            || field == CredentialFieldKind.OneTimeCode && (target.Profile is not null || item.Provider is null)
-            || !await CurrentAsync(workspace, selected, cancellationToken).ConfigureAwait(false))
+            || target.Profile is not null && field != CredentialFieldKind.Password
+            || field == CredentialFieldKind.OneTimeCode && item.Provider is null && !item.HasOneTimeCode
+            || !await CurrentAsync(workspace, selected, token).ConfigureAwait(false))
         {
             return null;
         }
 
-        SecretMaterial? result;
-        if (item.Provider == CredentialFieldProvider.Bitwarden)
-        {
-            // This input is the single field the person supplied after the handoff.
-            // It never authenticates Asura to the web vault.
-            result = unlock?.Clone();
-        }
-        else if (item.Provider is { } provider)
-        {
-            result = await reader.ReadAsync(new(provider, field, item.Source, item.Entry), unlock, cancellationToken)
-                .ConfigureAwait(false);
-        }
-        else
-        {
-            if (biometrics is { IsAvailable: true } && !await biometrics.AuthenticateAsync(
-                Core.Vocabulary.WorkspacesText.EditorCredentialsHeading, cancellationToken).ConfigureAwait(false))
-            {
-                return null;
-            }
-
-            var scope = Scope(selected.Owner);
-            result = await Passwords.ResolveAsync(new(PasswordId(selected.Id), scope, Purpose(scope)), cancellationToken)
-                .ConfigureAwait(false) is SecretVaultResult<SecretMaterial>.Success value ? value.Value : null;
-        }
-
+        SecretMaterial? result = null;
         try
         {
-            if (result is null || cancellationToken.IsCancellationRequested
-                || !await CurrentAsync(workspace, selected, cancellationToken).ConfigureAwait(false))
+            if (field == CredentialFieldKind.Username)
+            {
+                result = item.Username.Length == 0 ? null : SecretMaterial.TakeOwnership(Encoding.UTF8.GetBytes(item.Username));
+            }
+            else if (item.Provider == CredentialFieldProvider.Bitwarden)
+            {
+                // The user provides one field after the browser handoff.
+                result = unlock?.Clone();
+            }
+            else if (item.Provider is { } provider)
+            {
+                result = await reader.ReadAsync(new(provider, field, item.Source, item.Entry), unlock, token)
+                    .ConfigureAwait(false);
+            }
+            else if (await ApproveAsync(token).ConfigureAwait(false)
+                && await CurrentAsync(workspace, selected, token).ConfigureAwait(false))
+            {
+                var scope = Scope(selected.Owner);
+                var id = field == CredentialFieldKind.Password ? PasswordId(selected) : CodeId(selected);
+                if (await Passwords.ResolveAsync(new(id, scope, Purpose(scope)), token).ConfigureAwait(false)
+                    is SecretVaultResult<SecretMaterial>.Success value)
+                {
+                    if (field == CredentialFieldKind.OneTimeCode)
+                    {
+                        using var seed = value.Value;
+                        result = LocalOneTimeCode.Generate(seed, (timeProvider ?? TimeProvider.System).GetUtcNow());
+                    }
+                    else
+                    {
+                        result = value.Value;
+                    }
+                }
+            }
+
+            if (result is null || !await CurrentAsync(workspace, selected, token).ConfigureAwait(false))
             {
                 return null;
             }
@@ -205,6 +218,10 @@ public sealed partial class WorkspaceCredentials(ISecretVault vault, ICredential
             var owned = result;
             result = null;
             return owned;
+        }
+        catch (OperationCanceledException) when (token.IsCancellationRequested)
+        {
+            return null;
         }
         finally
         {
@@ -214,6 +231,18 @@ public sealed partial class WorkspaceCredentials(ISecretVault vault, ICredential
 
     public void Dispose()
     {
+        lock (_state)
+        {
+            if (_disposed)
+            {
+                return;
+            }
+
+            _disposed = true;
+        }
+
+        Lock();
+        _changes.Dispose();
         if (!ReferenceEquals(vault, passwords))
         {
             passwords?.Dispose();
@@ -232,64 +261,15 @@ public sealed partial class WorkspaceCredentials(ISecretVault vault, ICredential
     private static SecretUsePurpose Purpose(SecretScope scope) =>
         new(SecretUseKind.CredentialStore, scope.OwnerId!);
 
-    private static SecretRef PasswordId(SecretRef id) => new("password-" + id.Value);
+    private static SecretRef PasswordId(WorkspaceCredential item) =>
+        new("password-" + item.Id.Value + Suffix(item.Registration.PasswordVersion));
 
-    private async Task<bool> AppendAsync(WorkspaceId? owner, List<WorkspaceCredential> entries, CancellationToken cancellationToken)
-    {
-        var scope = Scope(owner);
-        if (await vault.ListMetadataAsync(new(scope, Purpose(scope)), cancellationToken).ConfigureAwait(false)
-            is not SecretVaultResult<IReadOnlyList<SecretMetadata>>.Success list)
-        {
-            return false;
-        }
+    private static SecretRef CodeId(WorkspaceCredential item) =>
+        new("code-" + item.Id.Value + Suffix(item.Registration.CodeVersion));
 
-        foreach (var metadata in list.Value)
-        {
-            if (metadata.Scope == scope && metadata.Kind == SecretKind.Other && string.Equals(metadata.Label, RegistrationLabel, StringComparison.Ordinal))
-            {
-                if (await RegistrationAsync(scope, metadata.Reference, cancellationToken).ConfigureAwait(false) is not { } item)
-                {
-                    return false;
-                }
-
-                entries.Add(new(metadata.Reference, owner, item));
-            }
-        }
-
-        return true;
-    }
-
-    private async Task<bool> CurrentAsync(WorkspaceId? workspace, WorkspaceCredential selected, CancellationToken cancellationToken) =>
-        (selected.Owner is null || selected.Owner == workspace)
-        && await RegistrationAsync(Scope(selected.Owner), selected.Id, cancellationToken).ConfigureAwait(false) == selected.Registration;
-
-    private async Task<CredentialRegistration?> RegistrationAsync(SecretScope scope, SecretRef id, CancellationToken cancellationToken)
-    {
-        if (!Guid.TryParseExact(id.Value, "N", out _) ||
-            await vault.ResolveAsync(new(id, scope, Purpose(scope)), cancellationToken).ConfigureAwait(false)
-            is not SecretVaultResult<SecretMaterial>.Success result)
-        {
-            return null;
-        }
-
-        using var material = result.Value;
-        var bytes = new byte[material.Length];
-        try
-        {
-            material.CopyTo(bytes);
-            var item = JsonSerializer.Deserialize(bytes, CredentialJsonContext.Default.CredentialRegistration);
-            return item is not null && IsValid(item) ? item : null;
-        }
-        catch (JsonException)
-        {
-            return null;
-        }
-        finally
-        {
-            CryptographicOperations.ZeroMemory(bytes);
-        }
-    }
+    private static string Suffix(Guid version) => version == Guid.Empty ? string.Empty : "-" + version.ToString("N");
 
     [JsonSerializable(typeof(CredentialRegistration))]
+    [JsonSerializable(typeof(CredentialStore))]
     private sealed partial class CredentialJsonContext : JsonSerializerContext;
 }

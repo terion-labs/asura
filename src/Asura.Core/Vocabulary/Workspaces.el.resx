@@ -240,8 +240,14 @@
   <data name="CredentialAccount" xml:space="preserve">
     <value>Αναγνωριστικό λογαριασμού</value>
   </data>
+  <data name="CredentialAddStore" xml:space="preserve">
+    <value>Προσθήκη θυρίδας</value>
+  </data>
   <data name="CredentialAddress" xml:space="preserve">
     <value>HTTPS</value>
+  </data>
+  <data name="CredentialAllEntries" xml:space="preserve">
+    <value>Όλες οι καταχωρίσεις</value>
   </data>
   <data name="CredentialBitwarden" xml:space="preserve">
     <value>Bitwarden</value>
@@ -256,7 +262,7 @@
     <value>Άνοιγμα στοιχείου στο Bitwarden</value>
   </data>
   <data name="CredentialBrowserHint" xml:space="preserve">
-    <value>Συμπληρώστε το επιλεγμένο πεδίο μία φορά. Η σελίδα μπορεί να διαβάσει την τιμή.</value>
+    <value>Επιλέξτε στοιχεία σύνδεσης για αυτόν τον ιστότοπο.</value>
   </data>
   <data name="CredentialCode" xml:space="preserve">
     <value>Κωδικός μίας χρήσης</value>
@@ -265,16 +271,28 @@
     <value>PostgreSQL</value>
   </data>
   <data name="CredentialDatabaseHint" xml:space="preserve">
-    <value>Κάντε μία δοκιμή με επαληθευμένο TLS και SCRAM-SHA-256. Ο πίνακας παραμένει αποσυνδεδεμένος.</value>
+    <value>Δοκιμάστε τη σύνδεση με επαληθευμένο TLS. Ο πίνακας παραμένει αποσυνδεδεμένος.</value>
+  </data>
+  <data name="CredentialDeletePrompt" xml:space="preserve">
+    <value>Να διαγραφούν αυτά τα στοιχεία σύνδεσης από το Asura;</value>
   </data>
   <data name="CredentialFailed" xml:space="preserve">
-    <value>Δεν ήταν δυνατή η χρήση του διαπιστευτηρίου. Ελέγξτε τον προορισμό, το πεδίο και τη διαχείριση κωδικών πρόσβασης.</value>
+    <value>Δεν ήταν δυνατή η χρήση αυτών των στοιχείων σύνδεσης. Ελέγξτε την καταχώριση και ξεκλειδώστε τη θυρίδα της.</value>
   </data>
   <data name="CredentialFill" xml:space="preserve">
-    <value>Συμπλήρωση μία φορά</value>
+    <value>Συμπλήρωση</value>
+  </data>
+  <data name="CredentialFillCode" xml:space="preserve">
+    <value>Συμπλήρωση κωδικού</value>
+  </data>
+  <data name="CredentialFillUsername" xml:space="preserve">
+    <value>Συμπλήρωση ονόματος χρήστη</value>
   </data>
   <data name="CredentialHint" xml:space="preserve">
-    <value>Επιλέξτε ένα πεδίο κωδικού πρόσβασης ή κωδικού μίας χρήσης σε σελίδα HTTPS ή μια αποθηκευμένη σύνδεση PostgreSQL για δοκιμή.</value>
+    <value>Ανοίξτε μια σελίδα σύνδεσης HTTPS ή επιλέξτε μια αποθηκευμένη σύνδεση PostgreSQL.</value>
+  </data>
+  <data name="CredentialIncorrectEntry" xml:space="preserve">
+    <value>Ελέγξτε τα στοιχεία σύνδεσης και το κλειδί ρύθμισης.</value>
   </data>
   <data name="CredentialItem" xml:space="preserve">
     <value>ID θυρίδας / ID στοιχείου</value>
@@ -282,11 +300,44 @@
   <data name="CredentialKeePass" xml:space="preserve">
     <value>KeePassXC</value>
   </data>
+  <data name="CredentialKeepPassword" xml:space="preserve">
+    <value>Αφήστε το πεδίο κενό για να διατηρήσετε τον τρέχοντα κωδικό πρόσβασης.</value>
+  </data>
+  <data name="CredentialLibrary" xml:space="preserve">
+    <value>Θυρίδες και καταχωρίσεις</value>
+  </data>
+  <data name="CredentialLinkLogin" xml:space="preserve">
+    <value>Συσχέτιση στοιχείων σύνδεσης</value>
+  </data>
+  <data name="CredentialLockAll" xml:space="preserve">
+    <value>Κλείδωμα όλων</value>
+  </data>
   <data name="CredentialManual" xml:space="preserve">
-    <value>Bitwarden ή άλλη εφαρμογή διαχείρισης</value>
+    <value>Χειροκίνητη εισαγωγή</value>
+  </data>
+  <data name="CredentialManualHint" xml:space="preserve">
+    <value>Συμπληρώστε τη φόρμα χωρίς να αποθηκεύσετε τα στοιχεία σύνδεσης.</value>
+  </data>
+  <data name="CredentialNewLogin" xml:space="preserve">
+    <value>Νέα στοιχεία σύνδεσης</value>
+  </data>
+  <data name="CredentialNoForm" xml:space="preserve">
+    <value>Δεν βρέθηκε κατάλληλη φόρμα σύνδεσης. Αν υπάρχουν πολλές, επιλέξτε ένα πεδίο και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="CredentialNoMatches" xml:space="preserve">
+    <value>Δεν υπάρχουν αποθηκευμένα στοιχεία σύνδεσης για αυτόν τον ιστότοπο.</value>
+  </data>
+  <data name="CredentialNoStores" xml:space="preserve">
+    <value>Προσθέστε μια θυρίδα για να αποθηκεύσετε και να οργανώσετε τα στοιχεία σύνδεσής σας.</value>
+  </data>
+  <data name="CredentialNotes" xml:space="preserve">
+    <value>Σημειώσεις</value>
   </data>
   <data name="CredentialOnePassword" xml:space="preserve">
     <value>1Password</value>
+  </data>
+  <data name="CredentialOtpSecret" xml:space="preserve">
+    <value>Κλειδί ρύθμισης (Base32)</value>
   </data>
   <data name="CredentialPasskey" xml:space="preserve">
     <value>Χρήση κλειδιού πρόσβασης στο προεπιλεγμένο πρόγραμμα περιήγησης</value>
@@ -300,11 +351,32 @@
   <data name="CredentialProvider" xml:space="preserve">
     <value>Διαχείριση κωδικών πρόσβασης</value>
   </data>
+  <data name="CredentialRemoveCode" xml:space="preserve">
+    <value>Αφαίρεση κωδικού μίας χρήσης</value>
+  </data>
+  <data name="CredentialRemoveStore" xml:space="preserve">
+    <value>Αφαίρεση θυρίδας</value>
+  </data>
+  <data name="CredentialRemoveStorePrompt" xml:space="preserve">
+    <value>Να αφαιρεθεί αυτή η θυρίδα από το Asura;</value>
+  </data>
   <data name="CredentialScope" xml:space="preserve">
     <value>Διαθέσιμο σε</value>
   </data>
+  <data name="CredentialStore" xml:space="preserve">
+    <value>Θυρίδα</value>
+  </data>
+  <data name="CredentialStoreError" xml:space="preserve">
+    <value>Ελέγξτε το όνομα της θυρίδας και τα στοιχεία σύνδεσης.</value>
+  </data>
+  <data name="CredentialUnavailableManager" xml:space="preserve">
+    <value>Για να συνδέσετε αυτήν τη θυρίδα, εγκαταστήστε την εφαρμογή διαχείρισης κωδικών πρόσβασης και το εργαλείο γραμμής εντολών της.</value>
+  </data>
+  <data name="CredentialUnlock" xml:space="preserve">
+    <value>Ξεκλείδωμα</value>
+  </data>
   <data name="CredentialUseOnce" xml:space="preserve">
-    <value>Χρήση μία φορά</value>
+    <value>Πεδίο</value>
   </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Απευθείας. Η κίνηση του χώρου εργασίας χρησιμοποιεί το δίκτυο αυτού του υπολογιστή.</value>

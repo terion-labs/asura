@@ -378,6 +378,7 @@ internal sealed class QaApplication : Avalonia.Application
 
     private static readonly QaDockerEngineClient Docker = new();
     private static readonly QaGitRepositoryClient Git = new();
+    private static readonly QaCredentialLibrary CredentialLibrary = new();
 
     /// <summary>The Settings window's size when a route does not ask for more.</summary>
     private const int SettingsCaptureWidth = 1100;
@@ -502,6 +503,8 @@ internal sealed class QaApplication : Avalonia.Application
         new("workspace", vm => vm.ShowWorkspace()),
         new("workspace-credentials", vm => vm.ShowWorkspace(), PrepareCapture: OpenCredentials),
         new("workspace-credential-editor", vm => vm.ShowWorkspace(), PrepareCapture: OpenCredentialEditor),
+        new("workspace-credential-library", vm => vm.ShowWorkspace(), PrepareCapture: OpenCredentialLibrary),
+        new("workspace-credential-store", vm => vm.ShowWorkspace(), PrepareCapture: OpenCredentialStore),
         new("workspace-credentials-minimum", vm => vm.ShowWorkspace(), Width: 640, Height: 480,
             PrepareCapture: OpenCredentials),
         // The window's own minimum, 640 × 480: the size Split View and tiling
@@ -1320,6 +1323,47 @@ internal sealed class QaApplication : Avalonia.Application
         if (!drawer.FindControl<StackPanel>("Editor")!.IsVisible)
         {
             throw new InvalidOperationException("The credential editor did not open.");
+        }
+    }
+
+    private static void OpenCredentialLibrary(MainWindow window)
+    {
+        OpenCredentials(window);
+        var drawer = window.GetVisualDescendants().OfType<CredentialDrawer>().Single();
+        drawer.FindControl<Button>("Manage")!.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+        window.UpdateLayout();
+        var stores = drawer.FindControl<ListBox>("StoreList")!;
+        var entries = drawer.FindControl<ListBox>("Entries")!;
+        if (!stores.IsEffectivelyVisible || stores.ItemCount != 3 || entries.ItemCount != 6)
+        {
+            throw new InvalidOperationException("The credential library did not load both scopes.");
+        }
+
+        entries.SelectedIndex = -1;
+        stores.SelectedIndex = 0;
+        // Let the store selection finish clearing the search before selecting a result.
+        Dispatcher.UIThread.RunJobs();
+        entries.SelectedIndex = 0;
+        window.UpdateLayout();
+        if (entries.ItemCount != 4 || !drawer.FindControl<StackPanel>("Review")!.IsEffectivelyVisible
+            || !string.Equals(drawer.FindControl<TextBlock>("ReviewLabel")!.Text, "Build console", StringComparison.Ordinal))
+        {
+            throw new InvalidOperationException("The filtered credential library did not show the selected login.");
+        }
+    }
+
+    private static void OpenCredentialStore(MainWindow window)
+    {
+        OpenCredentialLibrary(window);
+        var drawer = window.GetVisualDescendants().OfType<CredentialDrawer>().Single();
+        drawer.FindControl<Button>("SidebarAddStore")!.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+        drawer.FindControl<ComboBox>("Provider")!.SelectedIndex = 1;
+        drawer.FindControl<TextBox>("StoreName")!.Text = "Staging";
+        window.UpdateLayout();
+        if (!drawer.FindControl<StackPanel>("StoreEditor")!.IsEffectivelyVisible
+            || !drawer.FindControl<TextBox>("SourceInput")!.IsEffectivelyVisible)
+        {
+            throw new InvalidOperationException("The KeePassXC store setup did not open.");
         }
     }
 
@@ -3124,8 +3168,7 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
             databasePanelClient: new QaDatabasePanelClient(),
             dockerEngineClient: Docker,
             gitRepositoryClient: Git,
-            workspaceCredentials: new WorkspaceCredentials(
-                new MemoryOnlySecretVault(), DispatchProxy.Create<ICredentialFieldReader, UnusedProxy>()));
+            workspaceCredentials: new WorkspaceCredentials(CredentialLibrary, CredentialLibrary));
         ((UnusedProxy)sessionClient).WorkspaceSnapshot = () =>
         {
             var runtime = viewModel.RuntimeWorkspace
@@ -5130,6 +5173,7 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
         finally
         {
             viewModel.Dispose();
+            viewModel.Credentials?.Dispose();
             desktop.Shutdown(exitCode);
         }
     }
@@ -5225,6 +5269,11 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
         }
 
         route.Apply(viewModel);
+        if (route.Name is "workspace-credential-library" or "workspace-credential-store")
+        {
+            s_undoAfterRoute.Add(CredentialLibrary.Reset);
+            await QaCredentialLibrary.PopulateAsync(viewModel.Credentials!, QaRuntimeWorkspaceDefinition.Id);
+        }
         MaterializeCurrentPresentation(window, viewModel);
         if (Program.IsWebsiteExport
             && route.Name.StartsWith("workspace-agent", StringComparison.Ordinal)

@@ -20,14 +20,14 @@ internal sealed class RecordingEmbeddedBrowserView : IEmbeddedBrowserView
 
     public ICefDevToolsTransport? CredentialTransport { get; init; }
 
-    public Task<IBrowserCredentialField?> PrepareCredentialAsync(
+    public Task<NativeCredentialProbe> ProbeCredentialsAsync(
         BrowserAddress address,
-        CredentialFieldKind kind,
-        Func<bool> authorize,
+        CredentialFieldKind? kind,
+        Func<bool>? authorize,
         CancellationToken cancellationToken) =>
         CredentialTransport is { } transport
-            ? CefCredentialField.PrepareAsync(transport, address, kind, authorize, cancellationToken)
-            : Task.FromResult<IBrowserCredentialField?>(null);
+            ? CefCredentialField.ProbeAsync(transport, address, kind, authorize, cancellationToken)
+            : Task.FromResult(default(NativeCredentialProbe));
 
     public bool CanGoBack { get; set; }
 

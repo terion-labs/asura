@@ -8,73 +8,45 @@ namespace Asura.Browser;
 
 /// <summary>
 /// Keeps a one-shot closure in a dedicated isolated world on the main frame.
-/// The closure owns the exact input node. Navigation destroys its context and
-/// changes to the field are checked in the same renderer turn as assignment.
+/// The closure owns the exact form and candidate nodes. Navigation destroys its
+/// context. Changes are checked in the same renderer turn as assignment.
 /// No secret appears in an expression, return value, log, or input event data.
 /// </summary>
 internal sealed class CefCredentialField(
     ICefDevToolsTransport transport,
     string group,
     string objectId,
+    CredentialFieldKind kind,
     Func<bool> authorize) : IBrowserCredentialField
 {
-    private const string Capture = """
-        function (origin, kind) {
-          const page = document, url = location.href;
-          const focused = Object.getOwnPropertyDescriptor(Document.prototype, 'activeElement').get;
-          const field = focused.call(page);
-          const valid = () => {
-            if (!isSecureContext || window !== top || page !== document ||
-                location.origin !== origin || location.href !== url ||
-                !(field instanceof HTMLInputElement) || field !== focused.call(page) ||
-                !field.isConnected || field.ownerDocument !== page ||
-                field.matches(':disabled, [readonly]') || field.closest('[inert]') ||
-                !field.checkVisibility({ opacityProperty: true, visibilityProperty: true })) return false;
-            const rect = field.getBoundingClientRect();
-            const x = (Math.max(0, rect.left) + Math.min(innerWidth, rect.right)) / 2;
-            const y = (Math.max(0, rect.top) + Math.min(innerHeight, rect.bottom)) / 2;
-            if (page.elementFromPoint(x, y) !== field) return false;
-            if (field.form) {
-              const formProperty = name =>
-                Object.getOwnPropertyDescriptor(HTMLFormElement.prototype, name).get.call(field.form);
-              if (new URL(formProperty('action')).origin !== origin ||
-                  (field.name && formProperty('method') === 'get')) return false;
-            }
-            const hints = field.autocomplete.toLowerCase().split(/\s+/);
-            if (kind === 'otp') return hints.includes('one-time-code') &&
-              ['text', 'tel', 'number', 'password'].includes(field.type);
-            return kind === 'password' && field.type === 'password' &&
-              !hints.includes('one-time-code') && !hints.includes('new-password');
-          };
-          if (!valid()) return null;
-          return value => {
-            if (!valid() || (field.maxLength >= 0 && value.length > field.maxLength)) return false;
-            field.value = value;
-            if (field.value !== value) return false;
-            field.dispatchEvent(new Event('input', { bubbles: true, composed: true }));
-            return true;
-          };
-        }
-        """;
-
-    private const string Apply = "function (value) { return this(value); }";
+    private static readonly string Capture = LoadCredentialScript();
+    private const string Apply = "function (value, username) { return this(value, username); }";
     private const int MaximumSecretBytes = 16 * 1024;
     private static readonly TimeSpan Timeout = TimeSpan.FromSeconds(4);
     private static readonly UTF8Encoding StrictUtf8 = new(false, true);
     private int _used;
     private int _released;
 
-    internal static async Task<IBrowserCredentialField?> PrepareAsync(
+    private static string LoadCredentialScript()
+    {
+        using var stream = typeof(CefCredentialField).Assembly.GetManifestResourceStream(
+            "Asura.Browser.Assets.CredentialForms.js")
+            ?? throw new InvalidOperationException("Credential form detection is unavailable.");
+        using var reader = new StreamReader(stream);
+        return reader.ReadToEnd();
+    }
+
+    internal static async Task<NativeCredentialProbe> ProbeAsync(
         ICefDevToolsTransport transport,
         BrowserAddress address,
-        CredentialFieldKind kind,
-        Func<bool> authorize,
+        CredentialFieldKind? kind,
+        Func<bool>? authorize,
         CancellationToken cancellationToken)
     {
         if (!address.Value.Scheme.Equals(Uri.UriSchemeHttps, StringComparison.Ordinal) || cancellationToken.IsCancellationRequested
-            || kind is not (CredentialFieldKind.Password or CredentialFieldKind.OneTimeCode))
+            || kind.HasValue != (authorize is not null))
         {
-            return null;
+            return default;
         }
 
         var group = Guid.NewGuid().ToString("N");
@@ -84,7 +56,7 @@ internal sealed class CefCredentialField(
             var frame = await MainFrameAsync(transport, address, cancellationToken).ConfigureAwait(true);
             if (frame is null)
             {
-                return null;
+                return default;
             }
 
             var world = JsonSerializer.Serialize(
@@ -95,12 +67,20 @@ internal sealed class CefCredentialField(
             var contextId = context.RootElement.GetProperty("result").GetProperty("executionContextId").GetInt32();
             if (contextId <= 0)
             {
-                return null;
+                return default;
             }
 
+            var action = kind switch
+            {
+                null => "inspect",
+                CredentialFieldKind.Password => "password",
+                CredentialFieldKind.Username => "username",
+                CredentialFieldKind.OneTimeCode => "otp",
+                _ => throw new ArgumentOutOfRangeException(nameof(kind)),
+            };
             var parameters = JsonSerializer.Serialize(
                 new CdpCredentialProbe(Capture, contextId, group, Silent: true,
-                    [new(frame.Origin), new(kind == CredentialFieldKind.Password ? "password" : "otp")]),
+                    [new(frame.Origin), new(action)]),
                 BrowserJsonContext.Default.CdpCredentialProbe);
             ownsGroup = true;
             using var probe = await SendAsync(transport, "Runtime.callFunctionOn", parameters, cancellationToken)
@@ -108,20 +88,38 @@ internal sealed class CefCredentialField(
             var answer = probe.RootElement.GetProperty("result");
             var remote = answer.GetProperty("result");
             if (answer.TryGetProperty("exceptionDetails", out _)
-                || !remote.GetProperty("type").ValueEquals("function")
-                || remote.GetProperty("objectId").GetString() is not { Length: > 0 and <= 512 } id
                 || frame != await MainFrameAsync(transport, address, cancellationToken).ConfigureAwait(true))
             {
-                return null;
+                return default;
+            }
+
+            if (kind is null)
+            {
+                // A primitive bit mask is the only inspection result. No DOM
+                // handles, field values or form metadata leave the renderer.
+                if (!remote.GetProperty("type").ValueEquals("number")
+                    || !remote.GetProperty("value").TryGetInt32(out var mask) || mask is < 0 or > 7)
+                {
+                    return default;
+                }
+
+                return new NativeCredentialProbe(Actions: new BrowserCredentialActions(
+                    Password: (mask & 1) != 0, Username: (mask & 2) != 0, OneTimeCode: (mask & 4) != 0));
+            }
+
+            if (!remote.GetProperty("type").ValueEquals("function")
+                || remote.GetProperty("objectId").GetString() is not { Length: > 0 and <= 512 } id)
+            {
+                return default;
             }
 
             ownsGroup = false;
-            return new CefCredentialField(transport, group, id, authorize);
+            return new NativeCredentialProbe(Field: new CefCredentialField(transport, group, id, kind.Value, authorize!));
         }
         catch (Exception)
         {
             // Browser protocol errors can include page-controlled strings.
-            return null;
+            return default;
         }
         finally
         {
@@ -132,7 +130,10 @@ internal sealed class CefCredentialField(
         }
     }
 
-    public async Task<bool> FillAsync(SecretMaterial secret, CancellationToken cancellationToken)
+    public Task<bool> FillAsync(SecretMaterial secret, CancellationToken cancellationToken) =>
+        FillAsync(secret, null, cancellationToken);
+
+    public async Task<bool> FillAsync(SecretMaterial secret, string? username, CancellationToken cancellationToken)
     {
         ArgumentNullException.ThrowIfNull(secret);
         if (Interlocked.Exchange(ref _used, 1) != 0 || cancellationToken.IsCancellationRequested)
@@ -142,7 +143,8 @@ internal sealed class CefCredentialField(
 
         try
         {
-            var parameters = EncodeFill(objectId, secret);
+            var parameters = EncodeFill(objectId, secret,
+                kind == CredentialFieldKind.Password && !string.IsNullOrWhiteSpace(username) ? username : null);
             if (parameters is null || cancellationToken.IsCancellationRequested || !authorize())
             {
                 return false;
@@ -191,9 +193,10 @@ internal sealed class CefCredentialField(
         return new MainFrame(id, loader, origin);
     }
 
-    private static string? EncodeFill(string id, SecretMaterial secret)
+    private static string? EncodeFill(string id, SecretMaterial secret, string? username)
     {
-        if (secret.Length > MaximumSecretBytes)
+        if (secret.Length > MaximumSecretBytes || username is { Length: > 1024 }
+            || username is not null && username.AsSpan().IndexOfAny('\0', '\r', '\n') >= 0)
         {
             return null;
         }
@@ -201,7 +204,7 @@ internal sealed class CefCredentialField(
         // The vendor transport accepts a JSON string. Write UTF-8 directly
         // into a single pre-sized buffer, without a separate password string.
         var bytes = new byte[secret.Length];
-        var buffer = new ArrayBufferWriter<byte>(4096 + (6 * bytes.Length));
+        var buffer = new ArrayBufferWriter<byte>(4096 + (6 * (bytes.Length + (username?.Length ?? 0))));
         try
         {
             secret.CopyTo(bytes);
@@ -221,6 +224,13 @@ internal sealed class CefCredentialField(
             writer.WriteStartObject();
             writer.WriteString("value", bytes);
             writer.WriteEndObject();
+            if (username is not null)
+            {
+                writer.WriteStartObject();
+                writer.WriteString("value", username);
+                writer.WriteEndObject();
+            }
+
             writer.WriteEndArray();
             writer.WriteEndObject();
             writer.Flush();

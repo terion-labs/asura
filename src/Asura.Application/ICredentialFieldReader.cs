@@ -11,6 +11,7 @@ public enum CredentialFieldKind
 {
     Password,
     OneTimeCode,
+    Username,
 }
 
 /// <summary>

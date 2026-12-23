@@ -240,8 +240,14 @@
   <data name="CredentialAccount" xml:space="preserve">
     <value>ID konta</value>
   </data>
+  <data name="CredentialAddStore" xml:space="preserve">
+    <value>Dodaj sejf</value>
+  </data>
   <data name="CredentialAddress" xml:space="preserve">
     <value>HTTPS</value>
+  </data>
+  <data name="CredentialAllEntries" xml:space="preserve">
+    <value>Wszystkie wpisy</value>
   </data>
   <data name="CredentialBitwarden" xml:space="preserve">
     <value>Bitwarden</value>
@@ -256,7 +262,7 @@
     <value>Otwórz element w Bitwarden</value>
   </data>
   <data name="CredentialBrowserHint" xml:space="preserve">
-    <value>Wypełnij wybrane pole jeden raz. Strona może odczytać tę wartość.</value>
+    <value>Wybierz dane logowania do tej witryny.</value>
   </data>
   <data name="CredentialCode" xml:space="preserve">
     <value>Kod jednorazowy</value>
@@ -265,16 +271,28 @@
     <value>PostgreSQL</value>
   </data>
   <data name="CredentialDatabaseHint" xml:space="preserve">
-    <value>Wykonaj jeden test ze zweryfikowanym TLS i SCRAM-SHA-256. Panel pozostanie rozłączony.</value>
+    <value>Przetestuj połączenie z weryfikacją TLS. Panel pozostanie rozłączony.</value>
+  </data>
+  <data name="CredentialDeletePrompt" xml:space="preserve">
+    <value>Usunąć te dane logowania z aplikacji Asura?</value>
   </data>
   <data name="CredentialFailed" xml:space="preserve">
-    <value>Nie udało się użyć poświadczenia. Sprawdź miejsce docelowe, pole i menedżer haseł.</value>
+    <value>Nie udało się użyć tych danych logowania. Sprawdź wpis i odblokuj jego sejf.</value>
   </data>
   <data name="CredentialFill" xml:space="preserve">
-    <value>Wypełnij raz</value>
+    <value>Wypełnij</value>
+  </data>
+  <data name="CredentialFillCode" xml:space="preserve">
+    <value>Wypełnij kod</value>
+  </data>
+  <data name="CredentialFillUsername" xml:space="preserve">
+    <value>Wypełnij nazwę użytkownika</value>
   </data>
   <data name="CredentialHint" xml:space="preserve">
-    <value>Na stronie HTTPS wybierz pole hasła lub kodu jednorazowego albo wybierz zapisane połączenie PostgreSQL do przetestowania.</value>
+    <value>Otwórz stronę logowania HTTPS lub wybierz zapisane połączenie PostgreSQL.</value>
+  </data>
+  <data name="CredentialIncorrectEntry" xml:space="preserve">
+    <value>Sprawdź dane logowania i klucz konfiguracji.</value>
   </data>
   <data name="CredentialItem" xml:space="preserve">
     <value>ID sejfu / ID elementu</value>
@@ -282,11 +300,44 @@
   <data name="CredentialKeePass" xml:space="preserve">
     <value>KeePassXC</value>
   </data>
+  <data name="CredentialKeepPassword" xml:space="preserve">
+    <value>Pozostaw pole puste, aby zachować obecne hasło.</value>
+  </data>
+  <data name="CredentialLibrary" xml:space="preserve">
+    <value>Sejfy i wpisy</value>
+  </data>
+  <data name="CredentialLinkLogin" xml:space="preserve">
+    <value>Powiąż dane logowania</value>
+  </data>
+  <data name="CredentialLockAll" xml:space="preserve">
+    <value>Zablokuj wszystko</value>
+  </data>
   <data name="CredentialManual" xml:space="preserve">
-    <value>Bitwarden lub inny menedżer</value>
+    <value>Wprowadź ręcznie</value>
+  </data>
+  <data name="CredentialManualHint" xml:space="preserve">
+    <value>Wypełnij formularz bez zapisywania danych logowania.</value>
+  </data>
+  <data name="CredentialNewLogin" xml:space="preserve">
+    <value>Nowe dane logowania</value>
+  </data>
+  <data name="CredentialNoForm" xml:space="preserve">
+    <value>Nie znaleziono pasującego formularza logowania. Jeśli jest ich kilka, wybierz pole i spróbuj ponownie.</value>
+  </data>
+  <data name="CredentialNoMatches" xml:space="preserve">
+    <value>Brak zapisanych danych logowania do tej witryny.</value>
+  </data>
+  <data name="CredentialNoStores" xml:space="preserve">
+    <value>Dodaj sejf, aby zapisywać i porządkować dane logowania.</value>
+  </data>
+  <data name="CredentialNotes" xml:space="preserve">
+    <value>Notatki</value>
   </data>
   <data name="CredentialOnePassword" xml:space="preserve">
     <value>1Password</value>
+  </data>
+  <data name="CredentialOtpSecret" xml:space="preserve">
+    <value>Klucz konfiguracji (Base32)</value>
   </data>
   <data name="CredentialPasskey" xml:space="preserve">
     <value>Użyj klucza dostępu w domyślnej przeglądarce</value>
@@ -300,11 +351,32 @@
   <data name="CredentialProvider" xml:space="preserve">
     <value>Menedżer haseł</value>
   </data>
+  <data name="CredentialRemoveCode" xml:space="preserve">
+    <value>Usuń kod jednorazowy</value>
+  </data>
+  <data name="CredentialRemoveStore" xml:space="preserve">
+    <value>Usuń sejf</value>
+  </data>
+  <data name="CredentialRemoveStorePrompt" xml:space="preserve">
+    <value>Usunąć ten sejf z aplikacji Asura?</value>
+  </data>
   <data name="CredentialScope" xml:space="preserve">
     <value>Dostępne w</value>
   </data>
+  <data name="CredentialStore" xml:space="preserve">
+    <value>Sejf</value>
+  </data>
+  <data name="CredentialStoreError" xml:space="preserve">
+    <value>Sprawdź nazwę sejfu i szczegóły połączenia.</value>
+  </data>
+  <data name="CredentialUnavailableManager" xml:space="preserve">
+    <value>Zainstaluj menedżer haseł i jego narzędzie wiersza poleceń, aby połączyć ten sejf.</value>
+  </data>
+  <data name="CredentialUnlock" xml:space="preserve">
+    <value>Odblokuj</value>
+  </data>
   <data name="CredentialUseOnce" xml:space="preserve">
-    <value>Użyj raz</value>
+    <value>Pole</value>
   </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Bezpośrednia. Ruch przestrzeni roboczej korzysta z własnej sieci tego komputera.</value>

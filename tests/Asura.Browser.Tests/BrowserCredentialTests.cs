@@ -25,7 +25,63 @@ public sealed class BrowserCredentialTests
             new Uri(website), CredentialFieldKind.Password, CancellationToken.None);
 
         Assert.Null(field);
+        Assert.Null(await surface.InspectCredentialFormAsync(new Uri(website), CancellationToken.None));
         Assert.Empty(transport.Calls);
+    }
+
+    [Theory]
+    [InlineData(0, false, false, false)]
+    [InlineData(2, false, true, false)]
+    [InlineData(3, true, true, false)]
+    [InlineData(4, false, false, true)]
+    [InlineData(7, true, true, true)]
+    public async Task PassiveInspectionReturnsOnlyAvailableActions(
+        int mask, bool password, bool username, bool code)
+    {
+        var transport = new Transport { InspectionMask = mask };
+        using var surface = Open(transport, out _);
+        var gateCalls = 0;
+        surface.BindPhysicalInputGate(_ => ++gateCalls > 0);
+        var before = surface.State;
+
+        var actions = await surface.InspectCredentialFormAsync(Site, CancellationToken.None);
+
+        Assert.Equal(new BrowserCredentialActions(password, username, code), actions);
+        Assert.Equal(0, gateCalls);
+        Assert.Same(before, surface.State);
+        Assert.Equal("Runtime.releaseObjectGroup", transport.Calls[^1].Method);
+        Assert.DoesNotContain(transport.Calls, static call => call.Payload.Contains("objectId", StringComparison.Ordinal));
+    }
+
+    [Fact]
+    public async Task UnavailableInspectionIsDistinctFromNoMatchingForms()
+    {
+        var transport = new Transport { ChangeLoader = true };
+        using var surface = Open(transport, out _);
+        Assert.Null(await surface.InspectCredentialFormAsync(Site, CancellationToken.None));
+        transport.Calls.Clear();
+        surface.SetAgentActivity(true);
+        Assert.Null(await surface.InspectCredentialFormAsync(Site, CancellationToken.None));
+        Assert.Empty(transport.Calls);
+    }
+
+    [Fact]
+    public async Task LoginUsesSeparatePasswordAndUsernameArguments()
+    {
+        var transport = new Transport();
+        using var surface = Open(transport, out _);
+        await using var field = await surface.PrepareCredentialAsync(
+            Site, CredentialFieldKind.Password, CancellationToken.None);
+        Assert.NotNull(field);
+        using var password = SecretMaterial.CopyFrom("synthetic"u8);
+        const string username = "test+\"user@example.test";
+        Assert.True(await field.FillAsync(password, username, CancellationToken.None));
+
+        using var call = JsonDocument.Parse(transport.Calls[^1].Payload);
+        var args = call.RootElement.GetProperty("arguments");
+        Assert.Equal("synthetic", args[0].GetProperty("value").GetString());
+        Assert.Equal(username, args[1].GetProperty("value").GetString());
+        Assert.DoesNotContain(username, call.RootElement.GetProperty("functionDeclaration").GetString(), StringComparison.Ordinal);
     }
 
     [Fact]
@@ -113,6 +169,7 @@ public sealed class BrowserCredentialTests
     [Theory]
     [InlineData(CredentialFieldKind.Password, "password")]
     [InlineData(CredentialFieldKind.OneTimeCode, "otp")]
+    [InlineData(CredentialFieldKind.Username, "username")]
     public async Task OneShotFillUsesAnIsolatedReferenceAndDataArgument(
         CredentialFieldKind kind, string expected)
     {
@@ -139,7 +196,7 @@ public sealed class BrowserCredentialTests
         Assert.Equal(41, probe.RootElement.GetProperty("executionContextId").GetInt32());
         Assert.Equal(expected, probe.RootElement.GetProperty("arguments")[1].GetProperty("value").GetString());
         using var fill = JsonDocument.Parse(transport.Calls[4].Payload);
-        Assert.Equal("focused", fill.RootElement.GetProperty("objectId").GetString());
+        Assert.Equal("formClosure", fill.RootElement.GetProperty("objectId").GetString());
         Assert.Equal("synthetic\"\\🔑", fill.RootElement.GetProperty("arguments")[0].GetProperty("value").GetString());
         Assert.DoesNotContain("synthetic", fill.RootElement.GetProperty("functionDeclaration").GetString(), StringComparison.Ordinal);
         Assert.DoesNotContain("synthetic", surface.State.ToString(), StringComparison.Ordinal);
@@ -175,6 +232,8 @@ public sealed class BrowserCredentialTests
         private int _frameReads;
         public bool ChangeLoader { get; set; }
 
+        public int InspectionMask { get; init; }
+
         public bool HasField { get; set; } = true;
 
         public List<(string Method, string Payload)> Calls { get; } = [];
@@ -186,14 +245,29 @@ public sealed class BrowserCredentialTests
             {
                 "Page.getFrameTree" => FrameReply(),
                 "Page.createIsolatedWorld" => """{"result":{"executionContextId":41}}""",
-                "Runtime.callFunctionOn" when parametersJson!.Contains("objectId", StringComparison.Ordinal) =>
-                    """{"result":{"result":{"type":"boolean","value":true}}}""",
-                "Runtime.callFunctionOn" when HasField =>
-                    """{"result":{"result":{"type":"function","objectId":"focused"}}}""",
-                "Runtime.callFunctionOn" => """{"result":{"result":{"type":"object","value":null}}}""",
+                "Runtime.callFunctionOn" => CallReply(parametersJson!),
                 "Runtime.releaseObjectGroup" => """{"result":{}}""",
                 _ => throw new InvalidOperationException(),
             });
+        }
+
+        private string CallReply(string payload)
+        {
+            using var request = JsonDocument.Parse(payload);
+            if (request.RootElement.TryGetProperty("objectId", out _))
+            {
+                return """{"result":{"result":{"type":"boolean","value":true}}}""";
+            }
+
+            if (request.RootElement.GetProperty("arguments")[1].GetProperty("value").ValueEquals("inspect"))
+            {
+                return """{"result":{"result":{"type":"number","value":0}}}""".Replace(
+                    "0", InspectionMask.ToString(System.Globalization.CultureInfo.InvariantCulture), StringComparison.Ordinal);
+            }
+
+            return HasField
+                ? """{"result":{"result":{"type":"function","objectId":"formClosure"}}}"""
+                : """{"result":{"result":{"type":"object","value":null}}}""";
         }
 
         private string FrameReply()

@@ -313,6 +313,88 @@ public sealed class ShellWindowMenusHeadlessTests
         }
     });
 
+    [Fact]
+    public Task Credential_drawer_enrolls_a_store_and_edits_a_login_without_reading_its_secrets() => RunAsync(() =>
+    {
+        var passwords = new DatabaseRecoveryStateTests.TestVault();
+        using var stores = new WorkspaceCredentials(new DatabaseRecoveryStateTests.TestVault(),
+            DispatchProxy.Create<ICredentialFieldReader, MainWindowTabReorderTests.EmptyDependency>(), passwords: passwords);
+        using var model = CreateModel(stores);
+        model.ShowWorkspace();
+        var view = new WorkspaceView { DataContext = model };
+        var window = new Window { Width = 1200, Height = 860, Content = view, DataContext = model };
+        window.Show();
+        try
+        {
+            window.UpdateLayout();
+            var key = view.FindControl<Button>("WorkspaceCredentialsButton")!;
+            var drawer = view.FindControl<CredentialDrawer>("CredentialsDrawer")!;
+            void Click(string name)
+            {
+                var button = string.Equals(name, "WorkspaceCredentialsButton", StringComparison.Ordinal) ? key : drawer.FindControl<Button>(name)!;
+                Assert.True(button.IsEffectivelyVisible && button.IsEffectivelyEnabled, name);
+                button.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+                Dispatcher.UIThread.RunJobs();
+                window.UpdateLayout();
+            }
+
+            TextBox Input(string name) => drawer.FindControl<TextBox>(name)!;
+            Click("WorkspaceCredentialsButton");
+            var provider = drawer.FindControl<ComboBox>("Provider")!;
+            Assert.False(provider.IsAttachedToVisualTree() && provider.IsEffectivelyVisible);
+            Assert.False(drawer.FindControl<StackPanel>("StoreEditor")!.IsVisible);
+            Click("AddStore");
+            Assert.True(provider.IsAttachedToVisualTree() && provider.IsEffectivelyVisible);
+            Input("StoreName").Text = "Personal";
+            Click("SaveStore");
+            var list = drawer.FindControl<ListBox>("StoreList")!;
+            Assert.Equal("Personal", Assert.IsType<CredentialStoreRow>(Assert.Single(list.Items)).Name);
+            Click("StoreAdd");
+            Assert.False(drawer.FindControl<ComboBox>("Provider")!.IsEffectivelyVisible);
+            Assert.Single(drawer.FindControl<ComboBox>("LoginStore")!.Items);
+            Input("LabelInput").Text = "Account";
+            Input("Username").Text = "alice";
+            Input("Address").Text = "https://accounts.example.test/sign-in";
+            Input("Notes").Text = "Work login";
+            Input("NewPassword").Text = "synthetic";
+            Input("SetupKey").Text = "JBSWY3DPEHPK3PXP";
+            Click("Save");
+            Assert.Equal(2, passwords.Creates);
+            Assert.True(string.IsNullOrEmpty(Input("SetupKey").Text));
+            Assert.True(string.IsNullOrEmpty(Input("NewPassword").Text));
+            var entries = drawer.FindControl<ListBox>("Entries")!;
+            var login = Assert.IsType<CredentialRow>(Assert.Single(entries.Items)).Entry;
+            Assert.True(login.Registration.HasOneTimeCode);
+            Assert.Equal("Work login", login.Registration.Notes);
+            Assert.Equal("alice", login.Registration.Username);
+            Click("Favorite");
+            Click("Edit");
+            Assert.True(string.IsNullOrEmpty(Input("NewPassword").Text));
+            Input("Username").Text = "bob";
+            Click("Save");
+            var updated = Assert.IsType<CredentialRow>(Assert.Single(entries.Items)).Entry;
+            Assert.True(updated.Registration.Favorite);
+            Assert.Equal("bob", updated.Registration.Username);
+            Assert.Equal(login.Id, updated.Id);
+            Assert.Equal(0, passwords.ResolveCount);
+            Assert.Equal(2, passwords.Creates);
+            Click("LockAll");
+            Assert.True(stores.IsLocked);
+            Assert.False(drawer.IsVisible);
+            Assert.Empty(entries.Items);
+            Assert.True(string.IsNullOrEmpty(Input("Username").Text));
+            Click("WorkspaceCredentialsButton");
+            Assert.Empty(entries.Items);
+            Click("UnlockStores");
+            Assert.Single(entries.Items);
+            return Task.CompletedTask;
+        }
+        finally
+        {
+            window.Close();
+        }
+    });
+
     private static MainWindowViewModel CreateModel(WorkspaceCredentials? credentials = null) =>
         new(
             DispatchProxy.Create<ISessionHostClient, MainWindowTabReorderTests.EmptyDependency>(),

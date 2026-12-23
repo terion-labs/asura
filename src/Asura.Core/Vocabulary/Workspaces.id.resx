@@ -240,8 +240,14 @@
   <data name="CredentialAccount" xml:space="preserve">
     <value>ID akun</value>
   </data>
+  <data name="CredentialAddStore" xml:space="preserve">
+    <value>Tambah brankas</value>
+  </data>
   <data name="CredentialAddress" xml:space="preserve">
     <value>HTTPS</value>
+  </data>
+  <data name="CredentialAllEntries" xml:space="preserve">
+    <value>Semua entri</value>
   </data>
   <data name="CredentialBitwarden" xml:space="preserve">
     <value>Bitwarden</value>
@@ -256,7 +262,7 @@
     <value>Buka item di Bitwarden</value>
   </data>
   <data name="CredentialBrowserHint" xml:space="preserve">
-    <value>Isi kolom yang dipilih satu kali. Halaman dapat membaca nilainya.</value>
+    <value>Pilih data login untuk situs ini.</value>
   </data>
   <data name="CredentialCode" xml:space="preserve">
     <value>Kode sekali pakai</value>
@@ -265,16 +271,28 @@
     <value>PostgreSQL</value>
   </data>
   <data name="CredentialDatabaseHint" xml:space="preserve">
-    <value>Uji sekali dengan TLS terverifikasi dan SCRAM-SHA-256. Panel tetap terputus.</value>
+    <value>Uji koneksi dengan TLS terverifikasi. Panel tetap terputus.</value>
+  </data>
+  <data name="CredentialDeletePrompt" xml:space="preserve">
+    <value>Hapus data login ini dari Asura?</value>
   </data>
   <data name="CredentialFailed" xml:space="preserve">
-    <value>Kredensial tidak dapat digunakan. Periksa tujuan, kolom, dan pengelola kata sandi.</value>
+    <value>Data login ini tidak dapat digunakan. Periksa entri dan buka kunci brankasnya.</value>
   </data>
   <data name="CredentialFill" xml:space="preserve">
-    <value>Isi sekali</value>
+    <value>Isi</value>
+  </data>
+  <data name="CredentialFillCode" xml:space="preserve">
+    <value>Isi kode</value>
+  </data>
+  <data name="CredentialFillUsername" xml:space="preserve">
+    <value>Isi nama pengguna</value>
   </data>
   <data name="CredentialHint" xml:space="preserve">
-    <value>Pilih kolom kata sandi atau kode sekali pakai di halaman HTTPS, atau pilih koneksi PostgreSQL tersimpan untuk diuji.</value>
+    <value>Buka halaman login HTTPS atau pilih koneksi PostgreSQL yang tersimpan.</value>
+  </data>
+  <data name="CredentialIncorrectEntry" xml:space="preserve">
+    <value>Periksa detail login dan kunci penyiapan.</value>
   </data>
   <data name="CredentialItem" xml:space="preserve">
     <value>ID brankas / ID item</value>
@@ -282,11 +300,44 @@
   <data name="CredentialKeePass" xml:space="preserve">
     <value>KeePassXC</value>
   </data>
+  <data name="CredentialKeepPassword" xml:space="preserve">
+    <value>Kosongkan untuk mempertahankan kata sandi saat ini.</value>
+  </data>
+  <data name="CredentialLibrary" xml:space="preserve">
+    <value>Brankas dan entri</value>
+  </data>
+  <data name="CredentialLinkLogin" xml:space="preserve">
+    <value>Tautkan login</value>
+  </data>
+  <data name="CredentialLockAll" xml:space="preserve">
+    <value>Kunci semua</value>
+  </data>
   <data name="CredentialManual" xml:space="preserve">
-    <value>Bitwarden atau pengelola lain</value>
+    <value>Masukkan secara manual</value>
+  </data>
+  <data name="CredentialManualHint" xml:space="preserve">
+    <value>Isi formulir ini tanpa menyimpan data login.</value>
+  </data>
+  <data name="CredentialNewLogin" xml:space="preserve">
+    <value>Login baru</value>
+  </data>
+  <data name="CredentialNoForm" xml:space="preserve">
+    <value>Tidak ada formulir login yang cocok. Jika ada lebih dari satu, pilih kolom dan coba lagi.</value>
+  </data>
+  <data name="CredentialNoMatches" xml:space="preserve">
+    <value>Tidak ada data login tersimpan untuk situs ini.</value>
+  </data>
+  <data name="CredentialNoStores" xml:space="preserve">
+    <value>Tambahkan brankas untuk menyimpan dan mengatur data login Anda.</value>
+  </data>
+  <data name="CredentialNotes" xml:space="preserve">
+    <value>Catatan</value>
   </data>
   <data name="CredentialOnePassword" xml:space="preserve">
     <value>1Password</value>
+  </data>
+  <data name="CredentialOtpSecret" xml:space="preserve">
+    <value>Kunci penyiapan (Base32)</value>
   </data>
   <data name="CredentialPasskey" xml:space="preserve">
     <value>Gunakan kunci sandi di browser default</value>
@@ -300,11 +351,32 @@
   <data name="CredentialProvider" xml:space="preserve">
     <value>Pengelola kata sandi</value>
   </data>
+  <data name="CredentialRemoveCode" xml:space="preserve">
+    <value>Hapus kode sekali pakai</value>
+  </data>
+  <data name="CredentialRemoveStore" xml:space="preserve">
+    <value>Hapus brankas</value>
+  </data>
+  <data name="CredentialRemoveStorePrompt" xml:space="preserve">
+    <value>Hapus brankas ini dari Asura?</value>
+  </data>
   <data name="CredentialScope" xml:space="preserve">
     <value>Tersedia di</value>
   </data>
+  <data name="CredentialStore" xml:space="preserve">
+    <value>Brankas</value>
+  </data>
+  <data name="CredentialStoreError" xml:space="preserve">
+    <value>Periksa nama brankas dan detail koneksi.</value>
+  </data>
+  <data name="CredentialUnavailableManager" xml:space="preserve">
+    <value>Instal pengelola kata sandi dan alat baris perintahnya untuk menghubungkan brankas ini.</value>
+  </data>
+  <data name="CredentialUnlock" xml:space="preserve">
+    <value>Buka kunci</value>
+  </data>
   <data name="CredentialUseOnce" xml:space="preserve">
-    <value>Gunakan sekali</value>
+    <value>Kolom</value>
   </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Langsung. Lalu lintas ruang kerja menggunakan jaringan komputer ini sendiri.</value>

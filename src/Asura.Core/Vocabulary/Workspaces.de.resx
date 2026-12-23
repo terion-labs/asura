@@ -240,8 +240,14 @@
   <data name="CredentialAccount" xml:space="preserve">
     <value>Konto-ID</value>
   </data>
+  <data name="CredentialAddStore" xml:space="preserve">
+    <value>Tresor hinzufügen</value>
+  </data>
   <data name="CredentialAddress" xml:space="preserve">
     <value>HTTPS</value>
+  </data>
+  <data name="CredentialAllEntries" xml:space="preserve">
+    <value>Alle Einträge</value>
   </data>
   <data name="CredentialBitwarden" xml:space="preserve">
     <value>Bitwarden</value>
@@ -256,7 +262,7 @@
     <value>Eintrag in Bitwarden öffnen</value>
   </data>
   <data name="CredentialBrowserHint" xml:space="preserve">
-    <value>Das ausgewählte Feld wird einmal ausgefüllt. Die Seite kann den Wert lesen.</value>
+    <value>Wähle einen Login für diese Website.</value>
   </data>
   <data name="CredentialCode" xml:space="preserve">
     <value>Einmalcode</value>
@@ -265,16 +271,28 @@
     <value>PostgreSQL</value>
   </data>
   <data name="CredentialDatabaseHint" xml:space="preserve">
-    <value>Einmal mit geprüftem TLS und SCRAM-SHA-256 testen. Das Panel bleibt getrennt.</value>
+    <value>Teste die Verbindung mit geprüftem TLS. Das Panel bleibt getrennt.</value>
+  </data>
+  <data name="CredentialDeletePrompt" xml:space="preserve">
+    <value>Diesen Login aus Asura löschen?</value>
   </data>
   <data name="CredentialFailed" xml:space="preserve">
-    <value>Die Zugangsdaten konnten nicht verwendet werden. Prüfe das Ziel, das Feld und den Passwortmanager.</value>
+    <value>Dieser Login konnte nicht verwendet werden. Prüfe den Eintrag und entsperre den zugehörigen Tresor.</value>
   </data>
   <data name="CredentialFill" xml:space="preserve">
-    <value>Einmal ausfüllen</value>
+    <value>Ausfüllen</value>
+  </data>
+  <data name="CredentialFillCode" xml:space="preserve">
+    <value>Code ausfüllen</value>
+  </data>
+  <data name="CredentialFillUsername" xml:space="preserve">
+    <value>Benutzernamen ausfüllen</value>
   </data>
   <data name="CredentialHint" xml:space="preserve">
-    <value>Wähle auf einer HTTPS-Seite ein Feld für ein Passwort oder einen Einmalcode aus oder wähle eine gespeicherte PostgreSQL-Verbindung zum Testen aus.</value>
+    <value>Öffne eine HTTPS-Anmeldeseite oder wähle eine gespeicherte PostgreSQL-Verbindung.</value>
+  </data>
+  <data name="CredentialIncorrectEntry" xml:space="preserve">
+    <value>Prüfe die Anmeldedaten und den Einrichtungsschlüssel.</value>
   </data>
   <data name="CredentialItem" xml:space="preserve">
     <value>Tresor-ID / Eintrags-ID</value>
@@ -282,11 +300,44 @@
   <data name="CredentialKeePass" xml:space="preserve">
     <value>KeePassXC</value>
   </data>
+  <data name="CredentialKeepPassword" xml:space="preserve">
+    <value>Leer lassen, um das aktuelle Passwort zu behalten.</value>
+  </data>
+  <data name="CredentialLibrary" xml:space="preserve">
+    <value>Tresore und Einträge</value>
+  </data>
+  <data name="CredentialLinkLogin" xml:space="preserve">
+    <value>Login verknüpfen</value>
+  </data>
+  <data name="CredentialLockAll" xml:space="preserve">
+    <value>Alle sperren</value>
+  </data>
   <data name="CredentialManual" xml:space="preserve">
-    <value>Bitwarden oder ein anderer Passwortmanager</value>
+    <value>Manuell eingeben</value>
+  </data>
+  <data name="CredentialManualHint" xml:space="preserve">
+    <value>Fülle dieses Formular aus, ohne den Login zu speichern.</value>
+  </data>
+  <data name="CredentialNewLogin" xml:space="preserve">
+    <value>Neuer Login</value>
+  </data>
+  <data name="CredentialNoForm" xml:space="preserve">
+    <value>Kein passendes Anmeldeformular gefunden. Wenn es mehrere gibt, wähle ein Feld und versuche es erneut.</value>
+  </data>
+  <data name="CredentialNoMatches" xml:space="preserve">
+    <value>Keine gespeicherten Logins für diese Website.</value>
+  </data>
+  <data name="CredentialNoStores" xml:space="preserve">
+    <value>Füge einen Tresor hinzu, um deine Logins zu speichern und zu verwalten.</value>
+  </data>
+  <data name="CredentialNotes" xml:space="preserve">
+    <value>Notizen</value>
   </data>
   <data name="CredentialOnePassword" xml:space="preserve">
     <value>1Password</value>
+  </data>
+  <data name="CredentialOtpSecret" xml:space="preserve">
+    <value>Einrichtungsschlüssel (Base32)</value>
   </data>
   <data name="CredentialPasskey" xml:space="preserve">
     <value>Passkey im Standardbrowser verwenden</value>
@@ -300,11 +351,32 @@
   <data name="CredentialProvider" xml:space="preserve">
     <value>Passwortmanager</value>
   </data>
+  <data name="CredentialRemoveCode" xml:space="preserve">
+    <value>Einmalcode entfernen</value>
+  </data>
+  <data name="CredentialRemoveStore" xml:space="preserve">
+    <value>Tresor entfernen</value>
+  </data>
+  <data name="CredentialRemoveStorePrompt" xml:space="preserve">
+    <value>Diesen Tresor aus Asura entfernen?</value>
+  </data>
   <data name="CredentialScope" xml:space="preserve">
     <value>Verfügbar in</value>
   </data>
+  <data name="CredentialStore" xml:space="preserve">
+    <value>Tresor</value>
+  </data>
+  <data name="CredentialStoreError" xml:space="preserve">
+    <value>Prüfe den Tresornamen und die Verbindungsdaten.</value>
+  </data>
+  <data name="CredentialUnavailableManager" xml:space="preserve">
+    <value>Installiere den Passwortmanager und das zugehörige Befehlszeilentool, um diesen Tresor zu verbinden.</value>
+  </data>
+  <data name="CredentialUnlock" xml:space="preserve">
+    <value>Entsperren</value>
+  </data>
   <data name="CredentialUseOnce" xml:space="preserve">
-    <value>Einmal verwenden</value>
+    <value>Feld</value>
   </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Direkt. Der Datenverkehr des Arbeitsbereichs nutzt das eigene Netzwerk dieses Computers.</value>

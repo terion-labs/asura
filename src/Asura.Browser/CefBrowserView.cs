@@ -243,23 +243,23 @@ internal sealed partial class CefBrowserView : IEmbeddedBrowserView
         return true;
     }
 
-    public Task<IBrowserCredentialField?> PrepareCredentialAsync(
+    public Task<NativeCredentialProbe> ProbeCredentialsAsync(
         BrowserAddress address,
-        CredentialFieldKind kind,
-        Func<bool> authorize,
+        CredentialFieldKind? kind,
+        Func<bool>? authorize,
         CancellationToken cancellationToken)
     {
         if (_disposed || _isAgentActive || _activeNavigation is not null
             || _contentPolicy != CefBrowserContentPolicy.Ordinary
             || _browser is not { IsInitialized: true } browser)
         {
-            return Task.FromResult<IBrowserCredentialField?>(null);
+            return Task.FromResult(default(NativeCredentialProbe));
         }
 
         var generation = _lastNavigationGeneration;
-        return CefCredentialField.PrepareAsync(
+        return CefCredentialField.ProbeAsync(
             new CefDevToolsTransport(browser), address, kind,
-            () => !_disposed && !_isAgentActive && _activeNavigation is null
+            authorize is null ? null : () => !_disposed && !_isAgentActive && _activeNavigation is null
                 && generation == _lastNavigationGeneration && ReferenceEquals(_browser, browser)
                 && authorize(),
             cancellationToken);

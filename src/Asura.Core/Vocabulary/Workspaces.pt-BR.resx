@@ -240,8 +240,14 @@
   <data name="CredentialAccount" xml:space="preserve">
     <value>ID da conta</value>
   </data>
+  <data name="CredentialAddStore" xml:space="preserve">
+    <value>Adicionar cofre</value>
+  </data>
   <data name="CredentialAddress" xml:space="preserve">
     <value>HTTPS</value>
+  </data>
+  <data name="CredentialAllEntries" xml:space="preserve">
+    <value>Todas as entradas</value>
   </data>
   <data name="CredentialBitwarden" xml:space="preserve">
     <value>Bitwarden</value>
@@ -256,7 +262,7 @@
     <value>Abrir item no Bitwarden</value>
   </data>
   <data name="CredentialBrowserHint" xml:space="preserve">
-    <value>Preencha o campo selecionado uma vez. A página pode ler o valor.</value>
+    <value>Escolha um login para este site.</value>
   </data>
   <data name="CredentialCode" xml:space="preserve">
     <value>Código de uso único</value>
@@ -265,16 +271,28 @@
     <value>PostgreSQL</value>
   </data>
   <data name="CredentialDatabaseHint" xml:space="preserve">
-    <value>Teste uma vez com TLS verificado e SCRAM-SHA-256. O painel continuará desconectado.</value>
+    <value>Teste a conexão com TLS verificado. O painel continuará desconectado.</value>
+  </data>
+  <data name="CredentialDeletePrompt" xml:space="preserve">
+    <value>Excluir este login do Asura?</value>
   </data>
   <data name="CredentialFailed" xml:space="preserve">
-    <value>Não foi possível usar a credencial. Verifique o destino, o campo e o gerenciador de senhas.</value>
+    <value>Não foi possível usar este login. Verifique a entrada e desbloqueie o cofre correspondente.</value>
   </data>
   <data name="CredentialFill" xml:space="preserve">
-    <value>Preencher uma vez</value>
+    <value>Preencher</value>
+  </data>
+  <data name="CredentialFillCode" xml:space="preserve">
+    <value>Preencher código</value>
+  </data>
+  <data name="CredentialFillUsername" xml:space="preserve">
+    <value>Preencher nome de usuário</value>
   </data>
   <data name="CredentialHint" xml:space="preserve">
-    <value>Selecione um campo de senha ou código de uso único em uma página HTTPS ou escolha uma conexão PostgreSQL salva para testar.</value>
+    <value>Abra uma página de login HTTPS ou selecione uma conexão PostgreSQL salva.</value>
+  </data>
+  <data name="CredentialIncorrectEntry" xml:space="preserve">
+    <value>Verifique os dados de login e a chave de configuração.</value>
   </data>
   <data name="CredentialItem" xml:space="preserve">
     <value>ID do cofre / ID do item</value>
@@ -282,11 +300,44 @@
   <data name="CredentialKeePass" xml:space="preserve">
     <value>KeePassXC</value>
   </data>
+  <data name="CredentialKeepPassword" xml:space="preserve">
+    <value>Deixe em branco para manter a senha atual.</value>
+  </data>
+  <data name="CredentialLibrary" xml:space="preserve">
+    <value>Cofres e entradas</value>
+  </data>
+  <data name="CredentialLinkLogin" xml:space="preserve">
+    <value>Vincular login</value>
+  </data>
+  <data name="CredentialLockAll" xml:space="preserve">
+    <value>Bloquear tudo</value>
+  </data>
   <data name="CredentialManual" xml:space="preserve">
-    <value>Bitwarden ou outro gerenciador</value>
+    <value>Inserir manualmente</value>
+  </data>
+  <data name="CredentialManualHint" xml:space="preserve">
+    <value>Preencha este formulário sem salvar o login.</value>
+  </data>
+  <data name="CredentialNewLogin" xml:space="preserve">
+    <value>Novo login</value>
+  </data>
+  <data name="CredentialNoForm" xml:space="preserve">
+    <value>Nenhum formulário de login correspondente. Se houver mais de um, selecione um campo e tente de novo.</value>
+  </data>
+  <data name="CredentialNoMatches" xml:space="preserve">
+    <value>Nenhum login salvo para este site.</value>
+  </data>
+  <data name="CredentialNoStores" xml:space="preserve">
+    <value>Adicione um cofre para salvar e organizar seus logins.</value>
+  </data>
+  <data name="CredentialNotes" xml:space="preserve">
+    <value>Notas</value>
   </data>
   <data name="CredentialOnePassword" xml:space="preserve">
     <value>1Password</value>
+  </data>
+  <data name="CredentialOtpSecret" xml:space="preserve">
+    <value>Chave de configuração (Base32)</value>
   </data>
   <data name="CredentialPasskey" xml:space="preserve">
     <value>Usar uma chave de acesso no navegador padrão</value>
@@ -300,11 +351,32 @@
   <data name="CredentialProvider" xml:space="preserve">
     <value>Gerenciador de senhas</value>
   </data>
+  <data name="CredentialRemoveCode" xml:space="preserve">
+    <value>Remover código de uso único</value>
+  </data>
+  <data name="CredentialRemoveStore" xml:space="preserve">
+    <value>Remover cofre</value>
+  </data>
+  <data name="CredentialRemoveStorePrompt" xml:space="preserve">
+    <value>Remover este cofre do Asura?</value>
+  </data>
   <data name="CredentialScope" xml:space="preserve">
     <value>Disponível em</value>
   </data>
+  <data name="CredentialStore" xml:space="preserve">
+    <value>Cofre</value>
+  </data>
+  <data name="CredentialStoreError" xml:space="preserve">
+    <value>Verifique o nome do cofre e os dados da conexão.</value>
+  </data>
+  <data name="CredentialUnavailableManager" xml:space="preserve">
+    <value>Instale o gerenciador de senhas e a ferramenta de linha de comando dele para conectar este cofre.</value>
+  </data>
+  <data name="CredentialUnlock" xml:space="preserve">
+    <value>Desbloquear</value>
+  </data>
   <data name="CredentialUseOnce" xml:space="preserve">
-    <value>Usar uma vez</value>
+    <value>Campo</value>
   </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Direta. O tráfego do espaço de trabalho usa a própria rede deste computador.</value>
