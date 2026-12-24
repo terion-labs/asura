@@ -540,11 +540,17 @@
   <data name="CredentialUsedBy" xml:space="preserve">
     <value>使用方</value>
   </data>
+  <data name="CredentialVaultEmpty" xml:space="preserve">
+    <value>Bitwarden 中没有可用的登录信息。</value>
+  </data>
+  <data name="CredentialVaultBrowse" xml:space="preserve">
+    <value>解锁以浏览登录信息。Bitwarden 会返回完整的条目。Asura 仅在此面板打开时保留登录摘要。</value>
+  </data>
   <data name="CredentialVerification" xml:space="preserve">
     <value>验证码</value>
   </data>
   <data name="CredentialVerificationHint" xml:space="preserve">
-    <value>输入身份验证器应用或电子邮件中的验证码，然后重试。</value>
+    <value>请输入身份验证器应用或电子邮件中的验证码。</value>
   </data>
   <data name="CredentialWorkspaceOnly" xml:space="preserve">
     <value>仅限 {workspace}</value>

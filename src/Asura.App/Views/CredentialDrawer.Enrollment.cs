@@ -3,6 +3,7 @@ using Asura.Application;
 using Asura.Core;
 using Asura.Core.Vocabulary;
 using Avalonia.Controls;
+using Avalonia.Input;
 using Avalonia.Interactivity;
 using Avalonia.Threading;
 
@@ -13,12 +14,21 @@ public sealed partial class CredentialDrawer
     private CredentialStore? _enrolling;
     private TaskCompletionSource<SecretMaterial?>? _challenge;
     private string? _resetServer;
+    private bool _cancelCode;
 
     private void ClearChallenge()
     {
+        var challengeActive = _challenge is not null;
         _challenge?.TrySetResult(null);
         _challenge = null;
-        EnrollmentFields.IsEnabled = true;
+        _cancelCode = false;
+        EnrollmentFields.IsEnabled = EnrollmentFields.IsVisible = StoreHeading.IsVisible = true;
+        VerificationAccount.Text = VerificationHint.Text = string.Empty;
+        if (challengeActive)
+        {
+            SaveStore.Content = CommonText.Connect;
+            Back.IsVisible = true;
+        }
         VerificationRow.IsVisible = false;
         Verification.Clear();
         ResetAccount.IsVisible = false;
@@ -42,7 +52,12 @@ public sealed partial class CredentialDrawer
             _challenge = pending;
             EnrollmentFields.IsEnabled = MasterRow.IsVisible = SetupHint.IsVisible = ResetAccount.IsVisible = false;
             DetailContent.IsEnabled = VerificationRow.IsVisible = true;
-            Message(WorkspacesText.CredentialVerificationHint);
+            EnrollmentFields.IsVisible = StoreHeading.IsVisible = Back.IsVisible = false;
+            VerificationAccount.Text = LoginEmail.Text;
+            VerificationHint.Text = WorkspacesText.CredentialVerificationHint;
+            SaveStore.Content = CommonText.Continue;
+            Message(string.Empty);
+            DetailScroll.ScrollToHome();
             Verification.Focus();
         });
         using var registration = token.Register(() => pending.TrySetResult(null));
@@ -132,7 +147,7 @@ public sealed partial class CredentialDrawer
             : missing ? WorkspacesText.CredentialToolMissing
             : Manager switch
             {
-                CredentialFieldProvider.Bitwarden => WorkspacesText.CredentialBitwardenSignIn,
+                CredentialFieldProvider.Bitwarden => WorkspacesText.CredentialVaultBrowse,
                 CredentialFieldProvider.OnePassword => WorkspacesText.CredentialAccountHint,
                 CredentialFieldProvider.KeePassXc => WorkspacesText.CredentialKeepassChoose,
                 CredentialFieldProvider.KeePassBrowser => WorkspacesText.CredentialPairHint,
@@ -185,10 +200,26 @@ public sealed partial class CredentialDrawer
         }
     }
 
+    private void OnVerificationKey(object? sender, KeyEventArgs args)
+    {
+        if (args.Key == Key.Enter && _challenge is not null)
+        {
+            args.Handled = true;
+            OnSaveStore(sender, args);
+        }
+    }
+
     private async void OnSaveStore(object? sender, RoutedEventArgs args)
     {
         if (_challenge is { } pending)
         {
+            if (Verification.Text is not { Length: >= 6 and <= 8 } digits || !digits.All(char.IsAsciiDigit))
+            {
+                Message(ConnectionsText.CredentialDraftIncomplete);
+                Verification.Focus();
+                Verification.SelectAll();
+                return;
+            }
             if (TakeSecret(Verification) is { } answer)
             {
                 if (!pending.TrySetResult(answer))
@@ -254,9 +285,15 @@ public sealed partial class CredentialDrawer
             return;
         }
 
+        var canceled = _cancelCode;
         ClearChallenge();
         MasterRow.IsVisible = Manager is CredentialFieldProvider.Bitwarden or CredentialFieldProvider.KeePassXc;
         SetupHint.IsVisible = !string.IsNullOrEmpty(SetupHint.Text);
+        if (canceled)
+        {
+            Message(string.Empty);
+            return;
+        }
         if (result is not null && result.Status != CredentialDiscoveryStatus.Success)
         {
             ResetAccount.IsVisible = result.Status == CredentialDiscoveryStatus.AccountChanged && Manager == CredentialFieldProvider.Bitwarden;
@@ -285,11 +322,14 @@ public sealed partial class CredentialDrawer
         {
             _manage = true;
             ChangeFilter(created, false);
-            if (result is not null)
+            if (created.Bitwarden)
+            {
+                await LoadVaultAsync(request, added);
+            }
+            else if (result is not null)
             {
                 ShowDirectory(created, result.Entries);
             }
-            Message(CommonText.Saved);
         }
     }
 }

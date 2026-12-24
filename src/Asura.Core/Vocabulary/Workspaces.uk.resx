@@ -540,11 +540,17 @@
   <data name="CredentialUsedBy" xml:space="preserve">
     <value>Де використовується</value>
   </data>
+  <data name="CredentialVaultEmpty" xml:space="preserve">
+    <value>У Bitwarden немає доступних даних для входу.</value>
+  </data>
+  <data name="CredentialVaultBrowse" xml:space="preserve">
+    <value>Розблокуйте сховище, щоб переглянути дані для входу. Bitwarden повертає повні записи. Asura зберігає лише короткі відомості, доки ця панель відкрита.</value>
+  </data>
   <data name="CredentialVerification" xml:space="preserve">
     <value>Код підтвердження</value>
   </data>
   <data name="CredentialVerificationHint" xml:space="preserve">
-    <value>Введіть код із застосунку для автентифікації або з електронного листа й повторіть спробу.</value>
+    <value>Введіть код із застосунку для автентифікації або електронного листа.</value>
   </data>
   <data name="CredentialWorkspaceOnly" xml:space="preserve">
     <value>Лише {workspace}</value>

@@ -302,7 +302,7 @@ public sealed partial class CredentialDrawer
                     }
                 }
 
-                Message(CommonText.Saved);
+                Message(string.Empty);
             }
         }
     });

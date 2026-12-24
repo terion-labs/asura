@@ -538,10 +538,16 @@ public static partial class WorkspacesText
     /// <summary>Used by</summary>
     public static string CredentialUsedBy => Catalog.Get(nameof(CredentialUsedBy));
 
+    /// <summary>Unlock to browse logins. Bitwarden returns full items. Asura keeps only login summaries while this drawer is open.</summary>
+    public static string CredentialVaultBrowse => Catalog.Get(nameof(CredentialVaultBrowse));
+
+    /// <summary>No eligible logins in Bitwarden.</summary>
+    public static string CredentialVaultEmpty => Catalog.Get(nameof(CredentialVaultEmpty));
+
     /// <summary>Verification code</summary>
     public static string CredentialVerification => Catalog.Get(nameof(CredentialVerification));
 
-    /// <summary>Enter the code from your authenticator app or email, then try again.</summary>
+    /// <summary>Enter the code from your authenticator app or email.</summary>
     public static string CredentialVerificationHint => Catalog.Get(nameof(CredentialVerificationHint));
 
     /// <summary>{workspace} only</summary>

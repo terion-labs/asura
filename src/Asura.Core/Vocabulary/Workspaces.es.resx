@@ -540,11 +540,17 @@
   <data name="CredentialUsedBy" xml:space="preserve">
     <value>En uso por</value>
   </data>
+  <data name="CredentialVaultEmpty" xml:space="preserve">
+    <value>No hay inicios de sesión disponibles en Bitwarden.</value>
+  </data>
+  <data name="CredentialVaultBrowse" xml:space="preserve">
+    <value>Desbloquea para ver los inicios de sesión. Bitwarden devuelve los elementos completos. Asura solo mantiene los resúmenes mientras este panel está abierto.</value>
+  </data>
   <data name="CredentialVerification" xml:space="preserve">
     <value>Código de verificación</value>
   </data>
   <data name="CredentialVerificationHint" xml:space="preserve">
-    <value>Introduce el código de la aplicación de autenticación o del correo y vuelve a intentarlo.</value>
+    <value>Introduce el código de tu aplicación de autenticación o del correo electrónico.</value>
   </data>
   <data name="CredentialWorkspaceOnly" xml:space="preserve">
     <value>Solo {workspace}</value>

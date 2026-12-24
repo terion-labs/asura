@@ -476,16 +476,40 @@ public sealed class ShellWindowMenusHeadlessTests
             Assert.DoesNotContain((await stores.ListStoresAsync(null, CancellationToken.None))!, store => store.Source.Length > 0);
             Assert.False(Input("Master").IsEffectivelyVisible);
             Assert.False(Input("LoginEmail").IsEffectivelyEnabled);
+            Assert.False(drawer.FindControl<StackPanel>("EnrollmentFields")!.IsEffectivelyVisible);
+            Assert.False(drawer.FindControl<TextBlock>("Status")!.IsEffectivelyVisible);
+            Assert.True(drawer.FindControl<TextBlock>("VerificationHint")!.IsEffectivelyVisible);
+            Input("Verification").Text = "12";
+            Click("SaveStore");
+            Assert.False(reader.Resumed.Task.IsCompleted);
             Input("Verification").Text = "123456";
             Click("SaveStore");
             await reader.Resumed.Task.WaitAsync(TimeSpan.FromSeconds(5));
-            for (var i = 0; i < 100 && !Input("DirectoryQuery").IsEffectivelyVisible; i++)
+            var library = drawer.FindControl<ListBox>("Entries")!;
+            for (var i = 0; i < 100 && library.ItemCount != 2; i++)
             {
                 await Task.Delay(10);
             }
             window.UpdateLayout();
             Assert.True(string.IsNullOrEmpty(Input("Master").Text));
             Assert.True(string.IsNullOrEmpty(Input("Verification").Text));
+            Assert.Equal(2, library.ItemCount);
+            Assert.Equal(2, Assert.IsType<CredentialStoreRow>(Assert.Single(drawer.FindControl<ListBox>("StoreList")!.Items)).VisibleCount);
+            Assert.True(drawer.FindControl<Button>("LinkVaultLogin")!.IsEffectivelyVisible);
+            Assert.True(drawer.FindControl<Border>("OtpStatusRow")!.IsEffectivelyVisible);
+            Assert.False(drawer.FindControl<Button>("Remove")!.IsEffectivelyVisible);
+            Assert.Empty((await stores.ListAsync(null, CancellationToken.None))!);
+            Input("Search").Text = "second.example.test";
+            Dispatcher.UIThread.RunJobs();
+            Assert.Equal("Second", Assert.IsType<VaultLoginRow>(Assert.Single(library.Items)).Login.Label);
+            Input("Search").Clear();
+            Dispatcher.UIThread.RunJobs();
+            Assert.Equal(2, library.ItemCount);
+            Click("AllEntries");
+            Assert.Equal(2, library.ItemCount);
+            drawer.FindControl<ListBox>("StoreList")!.SelectedIndex = 0;
+            Dispatcher.UIThread.RunJobs();
+            Click("VaultFind");
             Assert.True(Input("DirectoryQuery").IsEffectivelyVisible);
             Assert.False(Input("DirectoryPassword").IsEffectivelyVisible);
             Input("DirectoryQuery").Text = "Demo";
@@ -509,6 +533,24 @@ public sealed class ShellWindowMenusHeadlessTests
             Assert.Equal(0, passwords.Creates);
             Assert.Equal(0, passwords.ResolveCount);
             Assert.True(reader.SessionDisposed);
+            Assert.Equal(2, library.ItemCount);
+            Assert.Single(library.Items.OfType<CredentialRow>());
+            Assert.Single(library.Items.OfType<VaultLoginRow>());
+            drawer.Dismiss();
+            Assert.Empty(library.Items);
+            Click("WorkspaceCredentialsButton");
+            Click("Manage");
+            drawer.FindControl<ListBox>("StoreList")!.SelectedIndex = 0;
+            Dispatcher.UIThread.RunJobs();
+            Assert.True(Input("VaultPassword").IsEffectivelyVisible);
+            Assert.Empty(library.Items.OfType<VaultLoginRow>());
+            Input("VaultPassword").Text = "fixture";
+            Click("BrowseVault");
+            Assert.True(string.IsNullOrEmpty(Input("VaultPassword").Text));
+            Assert.Equal(2, library.ItemCount);
+            library.SelectedIndex = 1;
+            Click("LockSource");
+            Assert.Empty(library.Items);
             drawer.Dismiss();
             Assert.False(drawer.IsVisible);
             Assert.Empty(matches.Items);
@@ -529,7 +571,7 @@ public sealed class ShellWindowMenusHeadlessTests
         public bool SessionDisposed => _issued?.IsDisposed == true;
         public bool IsInstalled(CredentialFieldProvider provider) => provider == CredentialFieldProvider.Bitwarden;
         public bool IsAvailable(CredentialFieldProvider provider) => IsInstalled(provider);
-        public bool CanRead(CredentialFieldRequest request) => request.Source is Source && request.Entry is Entry;
+        public bool CanRead(CredentialFieldRequest request) => request.Source is Source && request.Entry is Entry or "33333333-3333-4333-8333-333333333333";
         public Task<IReadOnlyList<CredentialAccount>> ListAccountsAsync(CancellationToken token) => throw new NotSupportedException();
 
         public async Task<CredentialDiscovery> DiscoverAsync(CredentialSearch search, SecretMaterial? unlock, SecretMaterial? code,
@@ -543,6 +585,15 @@ public sealed class ShellWindowMenusHeadlessTests
                 Resumed.TrySetResult();
                 _issued = SecretMaterial.CopyFrom("temporary"u8);
                 return new(CredentialDiscoveryStatus.Success, [], Source, _issued);
+            }
+
+            if (search.Source is Source && search.Browse && (session is { IsDisposed: false } || unlock is { IsDisposed: false }))
+            {
+                Assert.Empty(search.Query);
+                return new(CredentialDiscoveryStatus.Success,
+                    [new(Entry, "Demo", "alice", "https://demo.example.test") { HasCode = true },
+                     new("33333333-3333-4333-8333-333333333333", "Second", "bob", "https://second.example.test")],
+                     Source, SecretMaterial.CopyFrom("temporary"u8));
             }
 
             if (search.Source is Source && session is { IsDisposed: false } && search.Query is "Demo")

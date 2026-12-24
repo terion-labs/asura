@@ -76,6 +76,9 @@ public sealed partial class WorkspaceCredentials
         var browser = search.Provider == CredentialFieldProvider.KeePassBrowser;
         var pairing = browser && store is null;
         if (linked.IsCancellationRequested || (pairing ? search.Source.Length != 0 || search.Query.Length != 0 : !ValidText(search.Source, 2048))
+            || search.Browse && (store?.Provider != CredentialFieldProvider.Bitwarden
+                || !BitwardenAccount.TryParse(store.Source, out _, out _) || search.Query.Length != 0
+                || search.ByUrl || search.Email.Length != 0)
             || browser && !pairing && !search.ByUrl
             || (search.Query.Length != 0 && !ValidText(search.Query, 512))
             || (search.ByUrl && !string.Equals(CredentialDestination.Website(search.Query)?.Authority, search.Query, StringComparison.Ordinal))

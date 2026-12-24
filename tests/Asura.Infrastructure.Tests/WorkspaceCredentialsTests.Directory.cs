@@ -58,6 +58,32 @@ public sealed partial class WorkspaceCredentialsTests
     }
 
     [Fact]
+    public async Task Bitwarden_browsing_requires_the_current_workspace_and_unlocked_pinned_store()
+    {
+        var reader = new SiteReader();
+        using var credentials = new WorkspaceCredentials(new InMemorySecretVault(), reader);
+        var owner = WorkspaceId.New();
+        var provider = CredentialFieldProvider.Bitwarden;
+        var store = await credentials.AddStoreAsync(owner, false, "Work", provider, SiteReader.Account, None);
+        Assert.NotNull(store);
+        var search = new CredentialSearch(provider, store.Source, string.Empty) { Browse = true };
+        using var session = SecretMaterial.CopyFrom("session"u8);
+        using var absent = await credentials.DiscoverAsync(owner, null, search, null, null, session, None);
+        using var outside = await credentials.DiscoverAsync(WorkspaceId.New(), store, search, null, null, session, None);
+        Assert.Equal(CredentialDiscoveryStatus.Unavailable, absent.Status);
+        Assert.Equal(CredentialDiscoveryStatus.Unavailable, outside.Status);
+        Assert.Equal(0, reader.Queries);
+        using var allowed = await credentials.DiscoverAsync(owner, store, search, null, null, session, None);
+        Assert.Equal(CredentialDiscoveryStatus.Success, allowed.Status);
+        Assert.Null(Assert.Single(allowed.Entries).SiteMatch);
+        Assert.Empty((await credentials.ListAsync(owner, None))!);
+        credentials.LockStore(owner, store);
+        using var locked = await credentials.DiscoverAsync(owner, store, search, null, null, session, None);
+        Assert.Equal(CredentialDiscoveryStatus.Unavailable, locked.Status);
+        Assert.Equal(1, reader.Queries);
+    }
+
+    [Fact]
     public async Task Bitwarden_never_forwards_a_session_as_a_password_or_accepts_a_changed_server()
     {
         var reader = new SiteReader();
@@ -102,7 +128,7 @@ public sealed partial class WorkspaceCredentialsTests
             SecretMaterial? session, CancellationToken token)
         {
             var source = search.Provider == CredentialFieldProvider.KeePassBrowser ? new string('a', 64) : Account;
-            if (search.Query.Length == 0)
+            if (search.Query.Length == 0 && !search.Browse)
             {
                 return Task.FromResult(new CredentialDiscovery(CredentialDiscoveryStatus.Success, [], source, SecretMaterial.CopyFrom("session"u8)));
             }

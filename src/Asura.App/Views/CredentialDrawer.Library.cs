@@ -34,6 +34,10 @@ public sealed partial class CredentialDrawer
     private void OnManage(object? sender, RoutedEventArgs args)
     {
         _manage = true;
+        if (_entries.Count == 0 && _sources is [{ Bitwarden: true } only])
+        {
+            _filter = only;
+        }
         Search.Clear();
         ShowLibrary();
     }
@@ -89,7 +93,11 @@ public sealed partial class CredentialDrawer
         ClearDetail();
         ArrangePanes();
         RenderRows();
-        if (SearchBar.IsVisible)
+        if (VaultPassword.IsEffectivelyVisible)
+        {
+            VaultPassword.Focus();
+        }
+        else if (SearchBar.IsVisible)
         {
             Search.Focus();
         }
@@ -160,6 +168,7 @@ public sealed partial class CredentialDrawer
 
     private void ChangeFilter(CredentialStoreRow? filter, bool favorites, bool inUse = false)
     {
+        VaultPassword.Clear();
         _filter = _sources.FirstOrDefault(row => row.Store == filter?.Store);
         _folder = null;
         _inUse = inUse;
@@ -184,7 +193,11 @@ public sealed partial class CredentialDrawer
             var captionTitle = _folder ?? _filter?.Name ?? (_favorites ? WorkspacesText.IconHeart
                 : _inUse ? WorkspacesText.CredentialInUse : WorkspacesText.CredentialAllEntries);
             ListTitle.Text = captionTitle;
-            var filters = _sources.Select(row => row == _filter && row.File && !row.Locked
+            var listed = ListedVault;
+            var unlinked = UnlinkedLogins(listed);
+            SetVaultControls(listed);
+            var filters = _sources.Select(row => row == listed ? row with { VaultCount = row.Count + unlinked.Count }
+                : row == _filter && row.File && !row.Locked
                 ? row with
                 {
                     Folders = [.. _entries.Where(entry => StoreFor(entry) == row)
@@ -199,7 +212,9 @@ public sealed partial class CredentialDrawer
             AllEntries.Classes.Set("chosen", _filter is null && !_favorites && !_inUse);
             Favorites.Classes.Set("chosen", _favorites);
             InUse.Classes.Set("chosen", _inUse);
-            AllEntriesCount.Text = _entries.Count.ToString(System.Globalization.CultureInfo.CurrentCulture);
+            VaultDisconnect.IsVisible = true;
+            AllEntriesCount.IsVisible = _entries.Count > 0 || unlinked.Count > 0 || !filters.Any(row => row.Bitwarden && row.ShowLock);
+            AllEntriesCount.Text = (_entries.Count + unlinked.Count).ToString(System.Globalization.CultureInfo.CurrentCulture);
             FavoritesCount.Text = _entries.Count(entry => entry.Registration.Favorite).ToString(System.Globalization.CultureInfo.CurrentCulture);
             InUseCount.Text = _entries.Count(IsLinked).ToString(System.Globalization.CultureInfo.CurrentCulture);
             SourceNote.Text = _filter switch
@@ -232,7 +247,8 @@ public sealed partial class CredentialDrawer
                 && (_filter?.Store is not { } store || store.Id == WorkspaceCredentials.StoreIdFor(entry))
                 && (!_inUse || IsLinked(entry)) && (_folder is null || string.Equals(FolderFor(entry), _folder, StringComparison.Ordinal))
                 && (!_favorites || entry.Registration.Favorite)).ToArray();
-            var rows = new List<CredentialRow>();
+            var rows = new List<CredentialListItem>();
+            WorkspaceId? previousOwner = null;
             foreach (var entry in eligible.OrderBy(item => !item.Owner.HasValue).ThenByDescending(entry => !_manage && LinkFor(entry)?.IsCurrent == true).ThenByDescending(item => item.Registration.Favorite)
                 .ThenBy(item => item.Registration.Label, StringComparer.CurrentCultureIgnoreCase))
             {
@@ -255,21 +271,42 @@ public sealed partial class CredentialDrawer
 
                 var scope = entry.Owner.HasValue ? WorkspacesText.CredentialWorkspaceOnly(_workspace)
                     : ConnectionsText.CredentialScopeGlobal + " · " + WorkspacesText.CredentialAllWorkspaces;
-                rows.Add(new(entry, caption, scope, !_manage && (rows.Count == 0 || rows[^1].Entry.Owner != entry.Owner), !_wide, IsLinked(entry)));
+                rows.Add(new CredentialRow(entry, caption, scope, !_manage && (rows.Count == 0 || previousOwner != entry.Owner), !_wide, IsLinked(entry)));
+                previousOwner = entry.Owner;
             }
 
-            ResultCount.Text = _filter?.Locked == true ? string.Empty : WorkspacesText.CredentialEntryCount(rows.Count);
+            if (_manage && listed is not null && (_filter is null || _filter == listed) && !_inUse && !_favorites)
+            {
+                var remote = unlinked.Where(login => query.Length == 0 || login.Label.Contains(query, StringComparison.CurrentCultureIgnoreCase)
+                    || login.Username.Contains(query, StringComparison.CurrentCultureIgnoreCase)
+                    || login.Origin.Contains(query, StringComparison.OrdinalIgnoreCase)
+                    || listed.Name.Contains(query, StringComparison.CurrentCultureIgnoreCase));
+                foreach (var login in remote.OrderBy(login => login.Label, StringComparer.CurrentCultureIgnoreCase)
+                    .ThenBy(login => login.Username, StringComparer.CurrentCultureIgnoreCase))
+                {
+                    var caption = string.Join(" · ", new[] { login.Username, login.Origin, _filter is null ? listed.Name : string.Empty }
+                        .Where(part => part.Length > 0));
+                    rows.Add(new VaultLoginRow(login, caption.Length == 0 ? listed.Name : caption, !_wide));
+                }
+            }
+
+            ResultCount.Text = VaultPrompt.IsVisible ? VaultKeyRow.IsVisible ? WorkspacesText.CredentialLocked : string.Empty
+                : _filter?.Locked == true ? string.Empty : WorkspacesText.CredentialEntryCount(rows.Count);
             Entries.ItemsSource = rows;
             Entries.IsVisible = rows.Count > 0;
-            Empty.IsVisible = rows.Count == 0 && !locked && _filter?.Locked != true;
+            Empty.IsVisible = rows.Count == 0 && !locked && _filter?.Locked != true && !VaultPrompt.IsVisible;
             EmptyText.Text = _sources.Length == 0 ? WorkspacesText.CredentialNoStores
                 : site && query.Length == 0 ? WorkspacesText.CredentialNoMatches
-                : query.Length > 0 || _favorites ? FilesText.NoMatchingItems : SettingsText.SecurityNoStoredCredentialsHeading;
+                : query.Length > 0 || _favorites ? FilesText.NoMatchingItems
+                : VaultToOpen is not null ? WorkspacesText.CredentialVaultEmpty
+                : _sources.Any(row => row.Bitwarden) ? WorkspacesText.CredentialLockedStore : SettingsText.SecurityNoStoredCredentialsHeading;
             var shortList = !_manage && request.Destination is not null && eligible.Length is > 0 and <= 4 && query.Length == 0;
             PickerAdd.IsVisible = !locked && shortList;
             SearchBar.IsVisible = !locked && !shortList && (_manage || eligible.Length > 0 || query.Length > 0);
+            SearchBar.IsVisible &= !VaultPrompt.IsVisible || rows.Count > 0 || query.Length > 0;
+            ListCaption.Classes.Set("solo", !SearchBar.IsVisible);
             SearchBar.IsEnabled = _filter?.Locked != true;
-            Add.IsVisible = !locked && !shortList && !SearchBar.IsVisible;
+            Add.IsVisible = !locked && !shortList && !SearchBar.IsVisible && !VaultPrompt.IsVisible;
             Add.IsEnabled = QuickAdd.IsEnabled = _stores is not null;
             Add.Content = QuickAddTag();
             ToolTip.SetTip(QuickAdd, Add.Content);
@@ -278,8 +315,9 @@ public sealed partial class CredentialDrawer
             {
                 if (rows.Count > 0)
                 {
-                    Entries.SelectedItem = rows.FirstOrDefault(row => row.Entry.Id == _selected?.Id) ?? rows[0];
-                    StartReview(((CredentialRow)Entries.SelectedItem!).Entry);
+                    Entries.SelectedItem = rows.FirstOrDefault(row => row is CredentialRow saved && saved.Entry.Id == _selected?.Id
+                        || row is VaultLoginRow remote && remote.Login == _previewLogin) ?? rows[0];
+                    InspectRow((CredentialListItem)Entries.SelectedItem!);
                 }
                 else
                 {
@@ -319,7 +357,7 @@ public sealed partial class CredentialDrawer
         };
         Breadcrumb.Text = ListTitle.Text;
         UnlockSource.IsVisible = _filter?.Locked == true;
-        StoreAdd.IsVisible = !UnlockSource.IsVisible;
+        StoreAdd.IsVisible = !UnlockSource.IsVisible && VaultToOpen is null;
         if (UnlockSource.IsVisible)
         {
             StoreDescription.Text = WorkspacesText.CredentialLockedStore;
@@ -328,8 +366,17 @@ public sealed partial class CredentialDrawer
         {
             StoreDescription.Text = WorkspacesText.CredentialNoEntry;
         }
-        StoreHelper.IsVisible = !UnlockSource.IsVisible && !string.IsNullOrEmpty(StoreHelper.Text);
+        StoreHelper.IsVisible = VaultToOpen is null && !UnlockSource.IsVisible && !string.IsNullOrEmpty(StoreHelper.Text);
         StoreAdd.Content = QuickAddTag();
+        VaultServerRow.IsVisible = StoreDisconnect.IsVisible = VaultToOpen is not null;
+        VaultDisconnect.IsVisible = !StoreDisconnect.IsVisible;
+        if (VaultServerRow.IsVisible && store is not null && BitwardenAccount.TryParse(store.Source, out var server, out _))
+        {
+            StoreDescription.Text = WorkspacesText.CredentialBitwarden;
+            VaultServer.Text = server;
+            VaultWorkspace.Text = ScopeName(store.Owner);
+            Breadcrumb.Text = WorkspacesText.CredentialStore;
+        }
         RemoveStore.IsVisible = store is { IsImplicit: false } && _filter is { Count: 0, Locked: false };
         RemoveStore.Content = WorkspacesText.CredentialRemoveStore;
     }
@@ -340,7 +387,8 @@ public sealed partial class CredentialDrawer
 
     private async void OnLockSource(object? sender, RoutedEventArgs args) => await RunAsync(async request =>
     {
-        if (_stores is not { } stores || _selected is not { } entry || StoreFor(entry)?.Store is not { } store)
+        var source = _selected is { } entry ? StoreFor(entry) : ListedVault;
+        if (_stores is not { } stores || source?.Store is not { } store)
         {
             return;
         }
@@ -382,17 +430,17 @@ public sealed partial class CredentialDrawer
 
     private void OnEntrySelected(object? sender, SelectionChangedEventArgs args)
     {
-        if (!_rendering && _wide && Entries.SelectedItem is CredentialRow row)
+        if (!_rendering && _wide && Entries.SelectedItem is CredentialListItem row)
         {
-            StartReview(row.Entry);
+            InspectRow(row);
         }
     }
 
     private void OnEntryTapped(object? sender, TappedEventArgs args)
     {
-        if (!_wide && args.Source is Control control && control.FindAncestorOfType<ListBoxItem>(includeSelf: true)?.DataContext is CredentialRow row)
+        if (!_wide && args.Source is Control control && control.FindAncestorOfType<ListBoxItem>(includeSelf: true)?.DataContext is CredentialListItem row)
         {
-            StartReview(row.Entry);
+            InspectRow(row);
         }
     }
 }

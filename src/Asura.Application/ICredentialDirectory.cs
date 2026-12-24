@@ -8,6 +8,8 @@ public sealed record CredentialAccount(string Id, string Name)
 
 public sealed record CredentialCandidate(string Entry, string Label, string Username = "", string Origin = "")
 {
+    public bool HasPassword { get; init; } = true;
+    public bool HasCode { get; init; }
     public WorkspaceCredential? SiteMatch { get; internal init; }
     public override string ToString() => Label;
 }
@@ -33,6 +35,10 @@ public sealed record CredentialDiscovery(CredentialDiscoveryStatus Status,
 public sealed record CredentialSearch(CredentialFieldProvider Provider, string Source, string Query,
     string Email = "", string Entry = "", bool ByUrl = false)
 {
+    // A blank query ordinarily only unlocks. Listing a whole vault requires a
+    // separate, explicit request tied to a store in the current workspace.
+    public bool Browse { get; init; }
+    public bool Refresh { get; init; }
     public Func<CancellationToken, Task<SecretMaterial?>>? RequestCode { get; init; }
     public override string ToString() => Provider.ToString();
 }

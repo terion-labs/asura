@@ -27,8 +27,14 @@ internal sealed class QaCredentialLibrary : ISecretVault, ICredentialFieldReader
     public const string SingleOrigin = "https://the-internet.herokuapp.com";
     public const string DispatchOrigin = "https://dispatch.demo.test";
 
-    public static async Task PopulateAsync(WorkspaceCredentials credentials, WorkspaceId workspace, bool single)
+    public static async Task PopulateAsync(WorkspaceCredentials credentials, WorkspaceId workspace, bool single, bool vault = false)
     {
+        if (vault)
+        {
+            await StoreAsync(false, "Dispatch team", CredentialFieldProvider.Bitwarden, BitwardenSource);
+            return;
+        }
+
         if (single)
         {
             // The first format stored the entry without a username or a named
@@ -95,6 +101,21 @@ internal sealed class QaCredentialLibrary : ISecretVault, ICredentialFieldReader
         SecretMaterial? code, SecretMaterial? session, CancellationToken token)
     {
         token.ThrowIfCancellationRequested();
+        if (search is { Provider: CredentialFieldProvider.Bitwarden, Email: "sam@demo.test", RequestCode: { } requestCode })
+        {
+            return PromptAsync(requestCode, token);
+        }
+        if (search is { Browse: true, Source: var account } && string.Equals(account, BitwardenSource, StringComparison.Ordinal)
+            && unlock is not null)
+        {
+            return Task.FromResult(new CredentialDiscovery(CredentialDiscoveryStatus.Success,
+            [
+                new("33333333-3333-4333-8333-333333333333", "Dispatch", "reports@demo.test", DispatchOrigin) { HasCode = true },
+                new("44444444-4444-4444-8444-444444444444", "Dispatch billing", "billing@demo.test", DispatchOrigin),
+                new("55555555-5555-4555-8555-555555555555", "Order dashboard", "orders@demo.test", "https://orders.demo.test"),
+                new("66666666-6666-4666-8666-666666666666", "Release account", "qa@demo.test", "https://packages.demo.test"),
+            ], BitwardenSource, SecretMaterial.CopyFrom("synthetic-session"u8)));
+        }
         if (search is not { Provider: CredentialFieldProvider.Bitwarden, Query: "Dispatch", ByUrl: false }
             || !string.Equals(search.Source, BitwardenSource, StringComparison.Ordinal)
             || unlock is null || code is not null || session is not null)
@@ -107,6 +128,12 @@ internal sealed class QaCredentialLibrary : ISecretVault, ICredentialFieldReader
             new("33333333-3333-4333-8333-333333333333", "Dispatch reports", "reports@demo.test", DispatchOrigin),
             new("44444444-4444-4444-8444-444444444444", "Dispatch billing", "billing@demo.test", DispatchOrigin),
         ], BitwardenSource, SecretMaterial.CopyFrom("synthetic-session"u8)));
+    }
+
+    private static async Task<CredentialDiscovery> PromptAsync(Func<CancellationToken, Task<SecretMaterial?>> requestCode, CancellationToken token)
+    {
+        using var input = await requestCode(token);
+        return new(CredentialDiscoveryStatus.Unavailable, []);
     }
 
     public ValueTask<SecretMaterial?> ReadAsync(CredentialFieldRequest request, SecretMaterial? unlock,

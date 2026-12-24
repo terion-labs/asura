@@ -27,6 +27,8 @@ internal sealed partial class BitwardenCli(string executable, string dataDirecto
         }
 
         if (server is not (BitwardenAccount.UnitedStates or BitwardenAccount.Europe)
+            || search.Refresh && !search.Browse
+            || search.Browse && (!pinned || search.Query.Length != 0 || search.ByUrl || search.Email.Length != 0)
             || !ValidQuery(search) || (session is not null && (!pinned || unlock is not null || code is not null))
             || (search.Email.Length > 0 && !ValidEmail(search.Email)))
         {
@@ -65,9 +67,15 @@ internal sealed partial class BitwardenCli(string executable, string dataDirecto
 
         if (session is not null)
         {
-            return status.State is "unlocked"
-                ? await SearchAsync(directory, search, search.Source, session, token).ConfigureAwait(false)
-                : new(SignInRequired, []);
+            if (status.State is not "unlocked")
+            {
+                return new(SignInRequired, []);
+            }
+            if (search.Refresh && !await RunAsync(directory, ["sync"], session, token).ConfigureAwait(false))
+            {
+                return new(Unavailable, []);
+            }
+            return await SearchAsync(directory, search, search.Source, session, token).ConfigureAwait(false);
         }
 
         var login = status.State is "unauthenticated";
@@ -196,13 +204,16 @@ internal sealed partial class BitwardenCli(string executable, string dataDirecto
     private async Task<CredentialDiscovery> SearchAsync(string directory, CredentialSearch search, string source,
         SecretMaterial session, CancellationToken token)
     {
-        if (search.Query.Length == 0)
+        if (!search.Browse && search.Query.Length == 0)
         {
             return new(Success, [], source, session.Clone());
         }
 
-        var entries = await ExecuteAsync(directory, ["list", "items", search.ByUrl ? "--url" : "--search", search.Query],
-            session, 2 * 1024 * 1024, bytes => ReadCandidates(bytes, search.ByUrl ? search.Query : null), token).ConfigureAwait(false);
+        // The official CLI returns full items even when listing. Keep the output
+        // bounded, decode only login descriptors and clear the buffer on return.
+        string[] args = search.Browse ? ["list", "items"] : ["list", "items", search.ByUrl ? "--url" : "--search", search.Query];
+        var entries = await ExecuteAsync(directory, args, session, (search.Browse ? 32 : 2) * 1024 * 1024,
+            bytes => ReadCandidates(bytes, search.ByUrl ? search.Query : null, search.Browse), token).ConfigureAwait(false);
         return entries is null ? new(Unavailable, []) : new(Success, entries, source, session.Clone());
     }
 

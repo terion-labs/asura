@@ -37,12 +37,16 @@ Asura uses the official CLI to list [accounts](https://www.1password.dev/cli/ref
 ### Bitwarden
 
 1. Use an existing account or [create one with Bitwarden](https://bitwarden.com/help/create-bitwarden-account/). Choose the correct region, `https://vault.bitwarden.com` or `https://vault.bitwarden.eu`.
-2. Enter the account email and master password, then choose **Connect**. If the [Bitwarden CLI](https://bitwarden.com/help/cli/) requests an authenticator or email code, enter the six to eight digits in **Verification code** and choose **Connect** again. This continues the same sign-in. Other challenges, including API keys, security keys and method selection, are unsupported.
-3. Use **Search This Site** or enter a name or website and choose **Search**. The picker shows up to 100 eligible logins. It skips deleted items, items requiring another password prompt and items with restricted password visibility.
+2. Enter the account email and master password, then choose **Connect**. If the [Bitwarden CLI](https://bitwarden.com/help/cli/) requests an authenticator or email code, the form changes to a verification step showing the account. Enter the six to eight digits and press **Continue** or Return. **Cancel** returns to sign-in. Other challenges, including API keys, security keys and method selection, are unsupported.
+3. The store opens with its eligible Bitwarden logins in the middle column. Search by title, username or website. **Refresh** syncs the vault and reloads the list. Asura skips deleted items, items requiring a separate password prompt, items with restricted password visibility and entries without a password or code.
+4. Select a login to see the account, website and whether it has a one-time code. On a matching HTTPS page, **Review…** rechecks the current site before offering a fill. Choose **Link Login** only if you want to keep a shortcut in Asura. A linked item appears once in the list.
+5. After closing the drawer, select the store in **Stores & Entries** and choose **Unlock** with your master password. A lock icon means the list is unavailable until unlock. Saved shortcuts are still available for review.
+
+The official CLI returns full items for listing. Asura reads the summaries, clears the response buffer and keeps the list in memory for the current drawer and unlocked store. The vault listing accepts up to 32 MiB of JSON. If listing fails, use **Find Login** for a narrower search. Quick searches return up to 100 results.
 
 Asura maintains a separate encrypted CLI profile for each hosted region. All workspaces in this Asura profile share **one signed-in account per region**. The drawer retains its temporary unlock only while open. Closing it leaves the regional CLI profile signed in and locked. Unlock again with your master password when prompted.
 
-Each store stays tied to its original region and account. To switch accounts, open **Find Login**, select the Bitwarden store and choose **Disconnect**, then **Confirm**. If a different account is already signed in when connecting, use **Disconnect** on the mismatch message and confirm. This signs out that region for all workspaces in this Asura profile. Saved links remain tied to the original account. Add a separate store for the new account.
+Each store stays tied to its original region and account. To switch accounts, select the Bitwarden store and choose **Disconnect**, then **Confirm**. If a different account is already signed in when connecting, use **Disconnect** on the mismatch message and confirm. This signs out that region for all workspaces in this Asura profile. Saved links remain tied to the original account. Add a separate store for the new account.
 
 Older [web vault item links](https://bitwarden.com/help/link-to-an-item/) still offer **Open item in Bitwarden** and manual entry for one use. For self-hosted vaults or unsupported sign-in methods, use **Enter Manually**.
 
@@ -66,7 +70,7 @@ Asura does not press Submit. A site can read filled values and act on them immed
 
 Choose **Stores & Entries**. In a wide window, the left column shows filters and a **Sources** tree, the middle column lists matching entries, and the right column shows the selected login and where it’s used. In a narrow window, use the filter and **Back** to move between views.
 
-- Choose a source to see its linked or local logins. **All Entries** searches those saved entries across unlocked stores. Use **Find Login** for a fresh lookup in a connected manager. Press **⌘F** on macOS or **Ctrl+F** on Windows and Linux to search by label, username, host, store or manager.
+- Choose a source to see its linked or local logins. **All Entries** searches those saved entries and the current unlocked Bitwarden list. Use **Find Login** for a fresh lookup in a connected manager. Press **⌘F** on macOS or **Ctrl+F** on Windows and Linux to search by label, username, host, store or manager.
 - Star an entry to keep it in **Favorites**. **In Use** includes logins tied to website origins and PostgreSQL logins linked to connections in this workspace. Select a login and check **Used by** to see its destination.
 - When the active panel matches the login, choose **Review…** to return to the compact drawer for approval. You can browse, edit and link logins without filling a form or testing a connection.
 
@@ -74,7 +78,7 @@ Choose **Stores & Entries**. In a wide window, the left column shows filters and
 
 - **Edit** a label, website username or notes. Leave the password blank to keep it. Create a new login to change the destination, store, scope or external item.
 - **One-time code** on a local web login accepts a Base32 setup key. Enter the key itself, without a QR image or `otpauth://` URL. The review shows the time remaining. Asura generates six digits every 30 seconds using the [RFC 6238](https://www.rfc-editor.org/rfc/rfc6238.html) HMAC-SHA-1 profile. Leave the key blank when editing to keep it, enter a replacement or choose **Remove one-time code**. Passwords and setup keys are protected separately from the searchable login details.
-- **Delete** a login and confirm to remove its local password and setup key or its external link. External items remain in their manager. Select an empty named store in **Stores & Entries** and choose **Remove Store**. Removing a paired KeePassXC store also deletes its local pairing key. To sign out of Bitwarden, use **Disconnect** before removing its store.
+- **Delete** a login and confirm to remove its local password and setup key or its external link. External items remain in their manager. To remove a named store, first remove its saved Asura links. For a connected Bitwarden store, close and reopen the drawer to clear its temporary list. Select the store in **Stores & Entries** and choose **Remove Store**. Removing a paired KeePassXC store also deletes its local pairing key. To sign out of Bitwarden, use **Disconnect** before removing its store.
 - **Version 1 logins** keep their original scope, destination and saved password. Asura groups these entries automatically by manager and source. These groups disappear when their last login is removed. For an older web login without a username, choose **Add Username** and save it to fill both fields together.
 
 ## Link a login to a PostgreSQL connection

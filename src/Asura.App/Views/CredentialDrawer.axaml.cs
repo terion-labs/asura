@@ -14,18 +14,22 @@ using FluentIcons.Common;
 
 namespace Asura.App.Views;
 
-internal sealed record CredentialRow(WorkspaceCredential Entry, string Caption, string Scope, bool ShowScope, bool ShowChevron, bool InUse)
+internal abstract record CredentialListItem(string Label, string Caption, string Scope, bool ShowScope, bool ShowChevron,
+    bool Linked, bool Starred, CredentialFieldProvider? Provider, bool Web)
 {
-    public string Label => Entry.Registration.Label;
-    public bool Starred => Entry.Registration.Favorite;
-    public bool Linked => !ShowChevron && InUse;
-    public bool Orange => !ShowChevron && Entry.Registration.Destination.Profile is null;
-    public bool Green => ShowChevron && Entry.Registration.Provider == CredentialFieldProvider.KeePassXc;
+    public bool Orange => !ShowChevron && Web;
+    public bool Green => ShowChevron && Provider == CredentialFieldProvider.KeePassXc;
     public bool Blue => !Green && !Orange;
-    public Symbol Icon => ShowChevron ? CredentialStoreRow.ProviderIcon(Entry.Registration.Provider)
-        : Entry.Registration.Destination.Profile is null ? Symbol.Globe : Symbol.Database;
-    public override string ToString() => Label + " · " + Caption;
+    public Symbol Icon => ShowChevron ? CredentialStoreRow.ProviderIcon(Provider) : Web ? Symbol.Globe : Symbol.Database;
+    public sealed override string ToString() => Label + " · " + Caption;
 }
+
+internal sealed record CredentialRow(WorkspaceCredential Entry, string Caption, string Scope, bool ShowScope, bool ShowChevron, bool InUse)
+    : CredentialListItem(Entry.Registration.Label, Caption, Scope, ShowScope, ShowChevron, !ShowChevron && InUse,
+        Entry.Registration.Favorite, Entry.Registration.Provider, Entry.Registration.Destination.Profile is null);
+
+internal sealed record VaultLoginRow(CredentialCandidate Login, string Caption, bool ShowChevron)
+    : CredentialListItem(Login.Label, Caption, string.Empty, false, ShowChevron, false, false, CredentialFieldProvider.Bitwarden, true);
 
 internal sealed record CredentialFolder(string Name, int Count, bool Selected);
 
@@ -34,6 +38,10 @@ internal sealed record CredentialStoreRow(CredentialStore? Store, string Name, s
     public Symbol Icon => ProviderIcon(Store?.Provider);
     public bool File => Store?.Provider == CredentialFieldProvider.KeePassXc;
     public bool Local => Store?.Provider is null;
+    public bool Bitwarden => Store?.Provider == CredentialFieldProvider.Bitwarden && BitwardenAccount.TryParse(Store.Source, out _, out _);
+    public int? VaultCount { get; init; }
+    public int VisibleCount => VaultCount ?? Count;
+    public bool ShowLock => Locked || Bitwarden && VaultCount is null;
     public bool Cloud => !Local && !File;
     public string Description => Locked ? Scope + " · " + WorkspacesText.CredentialLocked
         : File ? FilesText.PrivilegeReadOnly + " · " + Scope : Scope;
@@ -83,6 +91,7 @@ public sealed partial class CredentialDrawer : UserControl
         Server.ItemsSource = new[] { BitwardenAccount.UnitedStates, BitwardenAccount.Europe };
         SearchShortcut.Text = ShortcutText.Format(new KeyStroke(nameof(Key.F), OperatingSystem.IsMacOS()
             ? Asura.Core.KeyModifiers.Meta : Asura.Core.KeyModifiers.Control), HostPlatform.Current);
+        ListScroll.SizeChanged += (_, _) => SizeVaultList();
         _countdown.Tick += (_, _) => UpdateCountdown();
         AddHandler(KeyDownEvent, OnDrawerKey, RoutingStrategies.Tunnel, handledEventsToo: true);
         AddHandler(PointerPressedEvent, (_, _) => RestartTimer(), RoutingStrategies.Tunnel);
@@ -184,6 +193,9 @@ public sealed partial class CredentialDrawer : UserControl
         LockedSources.ItemsSource = null;
         IsVisible = false;
         _entries = [];
+        VaultPrompt.IsVisible = false;
+        VaultPassword.Clear();
+        VaultServer.Text = VaultWorkspace.Text = string.Empty;
         _sources = [];
         _actions = null;
         _filter = null;
@@ -210,6 +222,9 @@ public sealed partial class CredentialDrawer : UserControl
     private void ClearDetail()
     {
         ClearDirectory();
+        _previewLogin = null;
+        VaultWebsiteRow.IsVisible = VaultLoginActions.IsVisible = false;
+        VaultWebsite.Text = string.Empty;
         _countdown.Stop();
         TimeLeft.IsVisible = false;
         Favorite.IsVisible = LockSource.IsVisible = false;
@@ -240,8 +255,15 @@ public sealed partial class CredentialDrawer : UserControl
 
     private void Message(string text)
     {
-        Status.Text = text;
-        Status.IsVisible = !string.IsNullOrEmpty(text);
+        var target = StoreEditor.IsVisible ? EnrollmentStatus : DirectoryPanel.IsVisible ? DirectoryStatus
+            : StoreInfo.IsVisible && _confirmRemoval ? StoreStatus
+            : VaultPrompt.IsVisible && !Editor.IsVisible && !ConnectionReview.IsVisible && (_wide || !Review.IsVisible)
+                ? VaultStatus : Status;
+        foreach (var label in new[] { Status, EnrollmentStatus, DirectoryStatus, VaultStatus, StoreStatus })
+        {
+            label.IsVisible = ReferenceEquals(label, target) && text.Length > 0;
+            label.Text = label.IsVisible ? text : string.Empty;
+        }
     }
 
     private void OnHostSizeChanged(object? sender, SizeChangedEventArgs args) => ArrangePanes();
@@ -283,7 +305,7 @@ public sealed partial class CredentialDrawer : UserControl
         Body.ColumnDefinitions[1].Width = _wide ? new GridLength(0.84, GridUnitType.Star) : details ? new GridLength(0) : GridLength.Star;
         Body.ColumnDefinitions[2].Width = DetailsPane.IsVisible ? new GridLength(1.25, GridUnitType.Star) : new GridLength(0);
         Heading.Text = _manage ? WorkspacesText.CredentialLibrary : WorkspacesText.EditorCredentialsHeading;
-        Back.IsVisible = _manage || details;
+        Back.IsVisible = _challenge is null && (_manage || details);
         FooterLock.IsVisible = LockAll.IsVisible = !locked && _sources.Length > 0;
         CompactUnlock.IsVisible = _manage && !_wide && _filter?.Locked == true;
         Footer.IsVisible = !_manage && !locked;
@@ -298,9 +320,10 @@ public sealed partial class CredentialDrawer : UserControl
 
     private void OnBack(object? sender, RoutedEventArgs args)
     {
-        if (_challenge is not null)
+        if (_challenge is { } challenge)
         {
-            Dismiss();
+            _cancelCode = challenge.TrySetResult(null);
+            DetailContent.IsEnabled = false;
             return;
         }
 
@@ -369,10 +392,10 @@ public sealed partial class CredentialDrawer : UserControl
             }
 
             if (args.Key == Key.Enter && (Entries.IsKeyboardFocusWithin || Search.IsFocused)
-                && Entries.SelectedItem is CredentialRow row)
+                && Entries.SelectedItem is CredentialListItem row)
             {
                 args.Handled = true;
-                StartReview(row.Entry);
+                InspectRow(row);
             }
         }
     }
@@ -461,7 +484,8 @@ public sealed partial class CredentialDrawer : UserControl
                 }
 
                 SetBusy(false);
-                if (string.Equals(Status.Text, CommonText.LoadingEllipsis, StringComparison.Ordinal))
+                if (new[] { Status, EnrollmentStatus, DirectoryStatus, VaultStatus, StoreStatus }.Any(label =>
+                    string.Equals(label.Text, CommonText.LoadingEllipsis, StringComparison.Ordinal)))
                 {
                     Message(string.Empty);
                 }
@@ -499,6 +523,10 @@ public sealed partial class CredentialDrawer : UserControl
                     {
                         FocusReview();
                     }
+                }
+                else if (VaultPassword.IsEffectivelyVisible)
+                {
+                    VaultPassword.Focus();
                 }
                 else if (SearchBar.IsVisible)
                 {

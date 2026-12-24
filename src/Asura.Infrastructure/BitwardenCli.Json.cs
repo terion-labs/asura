@@ -38,7 +38,7 @@ internal sealed partial class BitwardenCli
     // bw returns expanded items, including secrets, even for a search. Parse
     // the zeroed-on-return UTF-8 buffer in place. Never turn secret fields
     // into strings, log them or return the JSON document to the UI.
-    private static List<CredentialCandidate>? ReadCandidates(ReadOnlyMemory<byte> bytes, string? exactOrigin)
+    private static List<CredentialCandidate>? ReadCandidates(ReadOnlyMemory<byte> bytes, string? exactOrigin, bool browse)
     {
         using var document = JsonDocument.Parse(bytes, Json);
         if (document.RootElement.ValueKind != JsonValueKind.Array)
@@ -61,8 +61,13 @@ internal sealed partial class BitwardenCli
                     continue;
                 }
 
-                entries.Add(new(id, title, username, origin));
-                if (entries.Count == 100)
+                var candidate = new CredentialCandidate(id, title, username, origin);
+                entries.Add(browse ? candidate with
+                {
+                    HasPassword = HasField(login, "password"),
+                    HasCode = HasField(login, "totp"),
+                } : candidate);
+                if (!browse && entries.Count == 100)
                 {
                     break;
                 }

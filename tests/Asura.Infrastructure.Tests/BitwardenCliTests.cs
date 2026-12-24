@@ -155,6 +155,40 @@ public sealed class BitwardenCliTests : IDisposable
     }
 
     [Fact]
+    public async Task Browsing_an_enrolled_account_lists_eligible_logins_beyond_the_quick_search_limit()
+    {
+        if (OperatingSystem.IsWindows()) { return; }
+        var cli = Fixture("""
+            if [ "$*" = sync ]; then : > synced; exit 0; fi
+            [ "$*" = 'list items' ] && [ "$#" = 2 ] || exit 91
+            printf '[%s,' "$item"
+            n=0
+            while [ "$n" -lt 125 ]; do
+                printf '{"type":1,"name":"login","id":"11111111-1111-4111-8111-%012d","reprompt":0,"login":{"password":"fixture"}},' "$n"
+                n=$((n+1))
+            done
+            printf '%s]' '{"type":1,"name":"hidden","id":"33333333-3333-3333-3333-333333333333","reprompt":1,"login":{"password":"fixture"}}'
+            """, authenticated: true);
+        using var session = Session();
+        var search = new CredentialSearch(CredentialFieldProvider.Bitwarden, Account, "") { Browse = true };
+        using var result = await cli.DiscoverAsync(search, null, null, session, CancellationToken.None);
+        Assert.Equal(CredentialDiscoveryStatus.Success, result.Status);
+        Assert.Equal(126, result.Entries.Count);
+        Assert.True(result.Entries[0].HasCode);
+        Assert.True(result.Entries[0].HasPassword);
+        Assert.False(result.Entries[1].HasCode);
+        Assert.Equal(Origin, result.Entries[0].Origin);
+        Assert.Empty(result.Entries[1].Origin);
+        Assert.All(result.Entries, item => Assert.Null(item.SiteMatch));
+        Assert.False(File.Exists(ProfilePath("synced")));
+        using var refreshed = await cli.DiscoverAsync(search with { Refresh = true }, null, null, session, CancellationToken.None);
+        Assert.True(File.Exists(ProfilePath("synced")));
+        Assert.Equal(126, refreshed.Entries.Count);
+        using var unauthorized = await cli.DiscoverAsync(Enroll with { Browse = true }, null, null, null, CancellationToken.None);
+        Assert.Equal(CredentialDiscoveryStatus.Unavailable, unauthorized.Status);
+    }
+
+    [Fact]
     public async Task Reads_only_one_approved_field_from_verified_item()
     {
         if (OperatingSystem.IsWindows()) { return; }

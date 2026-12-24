@@ -678,12 +678,20 @@
     <value>Used by</value>
     <comment>Heading above the connections using this login</comment>
   </data>
+  <data name="CredentialVaultEmpty" xml:space="preserve">
+    <value>No eligible logins in Bitwarden.</value>
+    <comment>Shown only when the connected vault returned no usable logins</comment>
+  </data>
+  <data name="CredentialVaultBrowse" xml:space="preserve">
+    <value>Unlock to browse logins. Bitwarden returns full items. Asura keeps only login summaries while this drawer is open.</value>
+    <comment>Shown before an interactive Bitwarden vault listing</comment>
+  </data>
   <data name="CredentialVerification" xml:space="preserve">
     <value>Verification code</value>
     <comment>Field for the code used to sign in to the password manager</comment>
   </data>
   <data name="CredentialVerificationHint" xml:space="preserve">
-    <value>Enter the code from your authenticator app or email, then try again.</value>
+    <value>Enter the code from your authenticator app or email.</value>
     <comment>Prompt when the password manager asks for a verification code</comment>
   </data>
   <data name="CredentialWorkspaceOnly" xml:space="preserve">

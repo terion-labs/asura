@@ -509,6 +509,9 @@ internal sealed class QaApplication : Avalonia.Application
         new("workspace-credential-picker", vm => vm.ShowWorkspace(), PrepareCapture: OpenCredentialPicker),
         new("workspace-credential-review", vm => vm.ShowWorkspace(), PrepareCapture: OpenCredentialReview),
         new("workspace-credential-bitwarden", vm => vm.ShowWorkspace(), PrepareCapture: OpenBitwardenSetup),
+        new("workspace-credential-code", vm => vm.ShowWorkspace(), PrepareCapture: OpenBitwardenCode),
+        new("workspace-credential-locked", vm => vm.ShowWorkspace(), PrepareCapture: OpenLockedBitwarden),
+        new("workspace-credential-vault", vm => vm.ShowWorkspace(), PrepareCapture: OpenBitwardenVault),
         new("workspace-credential-find", vm => vm.ShowWorkspace(), PrepareCapture: FindBitwardenLogins),
         new("workspace-credentials-minimum", vm => vm.ShowWorkspace(), Width: 640, Height: 480,
             PrepareCapture: OpenCredentials),
@@ -1457,6 +1460,48 @@ internal sealed class QaApplication : Avalonia.Application
             || drawer.FindControl<TextBox>("Master") is not { IsEffectivelyVisible: true, PasswordChar: not '\0' })
         {
             throw new InvalidOperationException("Bitwarden setup did not offer the account and protected password fields.");
+        }
+    }
+
+    private static void OpenBitwardenCode(MainWindow window)
+    {
+        OpenBitwardenSetup(window);
+        var drawer = window.GetVisualDescendants().OfType<CredentialDrawer>().Single();
+        drawer.FindControl<TextBox>("Master")!.Text = "synthetic";
+        drawer.FindControl<Button>("SaveStore")!.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+        Dispatcher.UIThread.RunJobs();
+        window.UpdateLayout();
+        if (!drawer.FindControl<TextBox>("Verification")!.IsEffectivelyVisible
+            || drawer.FindControl<StackPanel>("EnrollmentFields")!.IsEffectivelyVisible
+            || drawer.FindControl<TextBlock>("Status")!.IsEffectivelyVisible)
+        {
+            throw new InvalidOperationException("Expected a dedicated verification step.");
+        }
+    }
+
+    private static void OpenLockedBitwarden(MainWindow window)
+    {
+        var drawer = OpenCredentialManager(window);
+        if (!drawer.FindControl<TextBox>("VaultPassword")!.IsEffectivelyVisible
+            || drawer.FindControl<StackPanel>("Empty")!.IsEffectivelyVisible)
+        {
+            throw new InvalidOperationException("A connected store must prompt for unlock.");
+        }
+    }
+
+    private static void OpenBitwardenVault(MainWindow window)
+    {
+        OpenLockedBitwarden(window);
+        var drawer = window.GetVisualDescendants().OfType<CredentialDrawer>().Single();
+        drawer.FindControl<TextBox>("VaultPassword")!.Text = "synthetic";
+        drawer.FindControl<Button>("BrowseVault")!.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+        Dispatcher.UIThread.RunJobs();
+        window.UpdateLayout();
+        if (drawer.FindControl<ListBox>("Entries") is not { ItemCount: 4, IsEffectivelyVisible: true }
+            || !drawer.FindControl<Button>("LinkVaultLogin")!.IsEffectivelyVisible
+            || drawer.FindControl<Button>("Remove")!.IsEffectivelyVisible)
+        {
+            throw new InvalidOperationException("Expected a browsable vault with an unlinked login preview.");
         }
     }
 
@@ -5418,16 +5463,17 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
         route.Apply(viewModel);
         var single = route.Name is "workspace-credential-single";
         var browser = single || route.Name is "workspace-credential-picker" or "workspace-credential-review" or "workspace-credential-find";
-        if (browser || route.Name is "workspace-credential-bitwarden")
+        var vault = route.Name is "workspace-credential-vault" or "workspace-credential-locked";
+        if (browser || vault || route.Name is "workspace-credential-bitwarden" or "workspace-credential-code")
         {
             await PrepareCredentialBrowserAsync(viewModel, single, route.Name is "workspace-credential-review");
         }
 
-        if (browser || route.Name is "workspace-credential-library" or "workspace-credential-store")
+        if (browser || vault || route.Name is "workspace-credential-library" or "workspace-credential-store")
         {
             s_undoAfterRoute.Add(CredentialLibrary.Reset);
             await QaCredentialLibrary.PopulateAsync(viewModel.Credentials!,
-                viewModel.CredentialWorkspace ?? throw new InvalidOperationException("A saved workspace is required."), single);
+                viewModel.CredentialWorkspace ?? throw new InvalidOperationException("A saved workspace is required."), single, vault);
         }
 
         MaterializeCurrentPresentation(window, viewModel);

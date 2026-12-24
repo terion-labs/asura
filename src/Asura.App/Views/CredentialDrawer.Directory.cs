@@ -45,6 +45,7 @@ public sealed partial class CredentialDrawer
 
     private void ForgetAccess()
     {
+        _vaultLogins = null;
         _access?.Dispose();
         _access = null;
         _unlockedStore = null;
@@ -63,7 +64,11 @@ public sealed partial class CredentialDrawer
         if (access is not null)
         {
             var copy = access.Clone();
-            ForgetAccess();
+            if (_unlockedStore != store)
+            {
+                _vaultLogins = null;
+            }
+            _access?.Dispose();
             _unlockedStore = store;
             _access = copy;
         }
@@ -241,7 +246,17 @@ public sealed partial class CredentialDrawer
 
         var site = ReferenceEquals(sender, FindSite);
         var query = site && request.Destination is { Profile: null } target ? target.Authority : DirectoryQuery.Text?.Trim() ?? string.Empty;
-        if (query.Length == 0 && (site || provider == CredentialFieldProvider.Bitwarden))
+        if (!site && provider == CredentialFieldProvider.Bitwarden && query.Length == 0)
+        {
+            var unlock = DirectoryPassword.Text;
+            _manage = true;
+            ChangeFilter(row, false);
+            VaultPassword.Text = unlock;
+            await LoadVaultAsync(request, store);
+            return;
+        }
+
+        if (query.Length == 0 && site)
         {
             Message(WorkspacesText.CredentialSearchHint);
             return;
