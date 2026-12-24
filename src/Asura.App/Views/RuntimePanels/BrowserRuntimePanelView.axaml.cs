@@ -263,7 +263,7 @@ public sealed partial class BrowserRuntimePanelView : UserControl
     {
         _ = sender;
         e.Handled = true;
-        WorkspaceView.RequestCredentials(this);
+        WorkspaceView.RequestCredentials(this, BrowserCredentialsButton);
     }
 
     private void OnDeveloperToolsClick(object? sender, RoutedEventArgs e)

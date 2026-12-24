@@ -135,6 +135,14 @@ public sealed partial class WorkspaceCredentials(ISecretVault vault, ICredential
         biometrics is not { IsAvailable: true } || await biometrics.AuthenticateAsync(
             Core.Vocabulary.WorkspacesText.EditorCredentialsHeading, token).ConfigureAwait(false);
 
+    /// <summary>Checks a typed setup key before it leaves its field. A failed save would otherwise lose it.</summary>
+    public static bool IsSetupKey(SecretMaterial setup)
+    {
+        ArgumentNullException.ThrowIfNull(setup);
+        using var seed = LocalOneTimeCode.Decode(setup);
+        return seed is not null;
+    }
+
     public bool IsValid(CredentialRegistration item)
     {
         ArgumentNullException.ThrowIfNull(item);

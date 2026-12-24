@@ -38,7 +38,7 @@ public sealed partial class CredentialDrawer
         // ListScroll also hosts the empty state and unlock controls. Give the
         // list a finite viewport so Avalonia recycles rows in a large vault.
         Entries.MaxHeight = _manage && _vaultLogins is not null && ListScroll.Bounds.Height > 0
-            ? ListScroll.Bounds.Height : double.PositiveInfinity;
+            ? Math.Max(0, ListScroll.Bounds.Height - ListContent.Margin.Top - ListContent.Margin.Bottom) : double.PositiveInfinity;
     }
 
     private void SetVaultControls(CredentialStoreRow? listed)
@@ -46,28 +46,34 @@ public sealed partial class CredentialDrawer
         var selected = VaultToOpen;
         var visible = selected is not null && _manage;
         var loaded = visible && selected == listed;
-        VaultPrompt.IsVisible = visible && !loaded;
-        VaultActions.IsVisible = visible;
-        DisableTouch.IsVisible = visible && selected?.Store is { } store && _stores?.SupportsPersistentBiometrics == true
-            && MethodFor(store) == QuickUnlockMethod.Biometric;
-        SourceNote.IsVisible = !visible;
+        _unlocking = visible && !loaded;
+        var signedOut = SignedOut(selected?.Store);
+        VaultActions.IsVisible = visible && !signedOut;
+        SourceNote.IsVisible = !VaultActions.IsVisible;
         RefreshVault.IsVisible = loaded;
         QuickAdd.IsVisible = !visible;
-        VaultKeyRow.IsVisible = AccessFor(selected?.Store) is null;
-        VaultQuick.Configure(VaultPrompt.IsVisible && VaultKeyRow.IsVisible ? _stores : null, _request?.Owner,
-            selected?.Store, VaultPassword, VaultPasswordLabel, separateActions: true);
+        VaultKeyRow.IsVisible = !signedOut && AccessFor(selected?.Store) is null;
+        var name = selected?.Name ?? string.Empty;
+        VaultState.Symbol = selected?.Icon ?? Symbol.Shield;
+        VaultTitle.Text = signedOut ? WorkspacesText.CredentialManagerSignedOut(name)
+            : VaultKeyRow.IsVisible ? WorkspacesText.CredentialManagerLocked(name) : WorkspacesText.CredentialManagerOpen(name);
+        VaultPlace.Text = selected is null ? string.Empty
+            : string.Equals(name, WorkspacesText.CredentialBitwarden, StringComparison.OrdinalIgnoreCase) ? selected.Scope
+            : WorkspacesText.CredentialBitwarden + " · " + selected.Scope;
+        VaultHint.IsVisible = VaultKeyRow.IsVisible;
+        VaultHint.Text = WorkspacesText.CredentialVaultBrowse;
+        VaultQuick.Configure(_unlocking && VaultKeyRow.IsVisible ? _stores : null, _request?.Owner,
+            selected?.Store, VaultPassword, VaultPasswordRow, separateActions: true);
         VaultSensor.IsVisible = VaultQuick.Active == QuickUnlockMethod.Biometric;
-        VaultFallback.IsVisible = VaultQuick.Active != QuickUnlockMethod.Off;
+        VaultFallback.IsVisible = VaultQuick.CanSwitch;
+        VaultFallbackText.Text = VaultQuick.SwitchLabel;
         VaultAction.Text = VaultSensor.IsVisible ? VaultQuick.BiometricLabel
-            : VaultKeyRow.IsVisible ? WorkspacesText.CredentialUnlock : CommonText.Continue;
-        if (!VaultPrompt.IsVisible)
-        {
-            VaultPassword.Clear();
-        }
+            : signedOut ? WorkspacesText.CredentialSignIn : VaultKeyRow.IsVisible ? WorkspacesText.CredentialUnlock : WorkspacesText.CredentialShowLogins;
+        PlaceVaultPrompt();
         SizeVaultList();
     }
 
-    private async void OnDisableTouch(object? sender, RoutedEventArgs args) => await RunAsync(async request =>
+    private Task DisableTouchAsync() => RunAsync(async request =>
     {
         if (_stores is not { } stores || VaultToOpen?.Store is not { } store)
         {
@@ -77,39 +83,29 @@ public sealed partial class CredentialDrawer
         if (request.IsCurrent)
         {
             SetVaultControls(ListedVault);
-            Message(disabled ? CommonText.Saved : WorkspacesText.CredentialQuickSaveFailed);
+            Message(disabled ? WorkspacesText.CredentialTouchOff : WorkspacesText.CredentialQuickSaveFailed, Status);
         }
     });
 
     private void OnVaultFallback(object? sender, RoutedEventArgs args)
     {
-        VaultQuick.UseMasterPassword();
+        VaultQuick.Switch();
         SetVaultControls(ListedVault);
         Message(string.Empty);
     }
 
-    private void OnVaultDisconnect(object? sender, RoutedEventArgs args)
-    {
-        if (VaultToOpen is { } row)
-        {
-            ShowDirectory(row);
-            OnDisconnect(sender, args);
-        }
-    }
-
-    private void OnVaultKey(object? sender, KeyEventArgs args)
-    {
-        if (args.Key == Key.Enter)
-        {
-            args.Handled = true;
-            OnBrowseVault(sender, args);
-        }
-    }
+    private bool SignedOut(CredentialStore? store) => store is not null && _signedOut.Contains(store.Source);
 
     private async void OnBrowseVault(object? sender, RoutedEventArgs args)
     {
         if (VaultToOpen?.Store is { } store)
         {
+            if (SignedOut(store) && _request is { IsCurrent: true } current && !_busy)
+            {
+                StartEnrollment(store, current);
+                return;
+            }
+
             var refresh = ReferenceEquals(sender, RefreshVault);
             await RunAsync(request => LoadVaultAsync(request, store, refresh));
         }
@@ -122,7 +118,6 @@ public sealed partial class CredentialDrawer
             return;
         }
 
-        Message(CommonText.LoadingEllipsis);
         using var result = await UnlockBitwardenAsync(request, store,
             new(CredentialFieldProvider.Bitwarden, store.Source, string.Empty) { Browse = true, Refresh = refresh },
             VaultQuick, VaultPassword);
@@ -141,7 +136,7 @@ public sealed partial class CredentialDrawer
             }
             else
             {
-                Message(DiscoveryError(result.Status));
+                Message(DiscoveryError(result.Status, store.Provider));
             }
             return;
         }
@@ -171,13 +166,14 @@ public sealed partial class CredentialDrawer
         _previewLogin = login;
         Review.IsVisible = true;
         ArrangePanes();
-        LockSource.IsVisible = _wide;
+        LockSource.IsVisible = _wide && CanLock(source);
+        LinkVaultLogin.Content = AddLabel(source, login);
         Breadcrumb.Text = source.Name + "   /   " + source.Scope;
         DetailTitle.IsVisible = LoginHeading.IsVisible = LoginBlock.IsVisible = true;
         ReviewLabel.Text = login.Label;
         ReviewDetails.Text = WorkspacesText.CredentialBitwarden + " · " + source.Scope;
         EntryTile.Symbol = Symbol.Globe;
-        AccountRow.BorderThickness = default;
+        Account.Classes.Set("Muted", login.Username.Length == 0);
         Account.Text = login.Username.Length == 0 ? WorkspacesText.CredentialNoAccount : login.Username;
         MaskedRow.IsVisible = login.HasPassword;
         Masked.Text = new string('•', 8);
@@ -185,16 +181,16 @@ public sealed partial class CredentialDrawer
         VaultWebsiteRow.IsVisible = login.Origin.Length > 0;
         VaultWebsite.Text = login.Origin;
         OtpStatusRow.IsVisible = login.HasCode;
-        OtpStatus.Text = CommonText.Yes;
+        OtpStatus.Text = WorkspacesText.CredentialCodeSet;
         SummaryRow.IsVisible = Approval.IsVisible = Maintenance.IsVisible = ReviewTarget.IsVisible = false;
-        Usage.IsVisible = NotesSection.IsVisible = ReviewSource.IsVisible = ReviewHint.IsVisible = false;
+        Usage.IsVisible = NotesSection.IsVisible = SourceFileRow.IsVisible = SourceEntryRow.IsVisible = ReviewHint.IsVisible = false;
         Handoff.IsVisible = Field.IsVisible = ManualAccountRow.IsVisible = UnlockRow.IsVisible = false;
         VaultLoginActions.IsVisible = true;
         ReviewVaultLogin.IsVisible = _request is { CanUse: true, Destination: { Profile: null } destination }
             && string.Equals(destination.Authority, login.Origin, StringComparison.Ordinal);
         if (!_wide)
         {
-            LinkVaultLogin.Focus();
+            LinkVaultLogin.Focus(_navigation);
         }
     }
 
@@ -202,14 +198,74 @@ public sealed partial class CredentialDrawer
     {
         if (_previewLogin is { } login && ListedVault is { } source)
         {
-            OpenEditor(null, source, login);
+            AddLogin(source, login);
         }
     }
 
-    private async void OnReviewVaultLogin(object? sender, RoutedEventArgs args) => await RunAsync(async request =>
+    // Adding a login takes a form only when something has to be typed.
+    private CredentialRegistration? Complete(CredentialStoreRow source, CredentialCandidate login) =>
+        source.Store is { } store && login.Label.Trim() is { Length: > 0 } label && login.Username.Length > 0
+            && CredentialDestination.Website(login.Origin) is { } site
+            && new CredentialRegistration(label, site, store.Provider, store.Source, login.Entry, store.Id, login.Username) is var item
+            && _stores is { CanPersist: true } stores && stores.IsValid(item) ? item : null;
+
+    private string AddLabel(CredentialStoreRow source, CredentialCandidate login) =>
+        Complete(source, login) is null ? WorkspacesText.CredentialLinkLogin : WorkspacesText.CredentialAddNow;
+
+    private void AddLogin(CredentialStoreRow source, CredentialCandidate login)
     {
-        if (_previewLogin is not { } login || ListedVault?.Store is not { } store || _stores is null
-            || !request.CanUse || request.Destination is not { Profile: null } target
+        if (Complete(source, login) is not { } item)
+        {
+            OpenEditor(null, source, login);
+            return;
+        }
+
+        _ = RunAsync(async request =>
+        {
+            var found = _found;
+            var returning = _returnToViewer;
+            var known = _entries.Select(entry => entry.Id).ToHashSet();
+            if (_stores is null || !await _stores.AddAsync(request.Owner, source.Store?.Owner is null, item, null, null, request.Token))
+            {
+                if (request.IsCurrent)
+                {
+                    Message(WorkspacesText.CredentialSaveFailed);
+                }
+                return;
+            }
+
+            await RefreshAsync(request);
+            if (!request.IsCurrent || _entries.FirstOrDefault(entry => !known.Contains(entry.Id)
+                && string.Equals(entry.Registration.Entry, item.Entry, StringComparison.Ordinal)) is not { } saved)
+            {
+                return;
+            }
+
+            if (_manage)
+            {
+                SelectEntry(saved);
+            }
+            else
+            {
+                StartReview(saved);
+                _found = found;
+                _returnToViewer = returning;
+            }
+            Message(WorkspacesText.CredentialAdded);
+        });
+    }
+
+    private void OnReviewVaultLogin(object? sender, RoutedEventArgs args)
+    {
+        if (_previewLogin is { } login && ListedVault?.Store is { } store)
+        {
+            ReviewSiteLogin(store, login);
+        }
+    }
+
+    private void ReviewSiteLogin(CredentialStore store, CredentialCandidate login, Found? found = null) => _ = RunAsync(async request =>
+    {
+        if (_stores is null || store.Provider is not { } provider || !request.CanUse || request.Destination is not { Profile: null } target
             || !string.Equals(login.Origin, target.Authority, StringComparison.Ordinal))
         {
             return;
@@ -217,10 +273,11 @@ public sealed partial class CredentialDrawer
 
         // A general listing grants no field access. Ask the provider to
         // match the exact active site again before offering a temporary fill.
+        Wait(NameOf(store));
         using var session = AccessFor(store)?.Clone();
         using var result = await _stores.DiscoverAsync(request.Owner, store,
-            new(CredentialFieldProvider.Bitwarden, store.Source, target.Authority, ByUrl: true),
-            null, null, session, request.Token);
+            new(provider, store.Source, target.Authority, ByUrl: true),
+            null, null, session, Work);
         if (!request.IsCurrent)
         {
             return;
@@ -228,12 +285,14 @@ public sealed partial class CredentialDrawer
         var entry = result.Entries.FirstOrDefault(item => string.Equals(item.Entry, login.Entry, StringComparison.Ordinal))?.SiteMatch;
         if (entry is null || entry.Registration.Destination != target)
         {
-            Message(WorkspacesText.CredentialNoMatches);
+            Message(result.Status == CredentialDiscoveryStatus.Success ? WorkspacesText.CredentialNoLongerMatches : DiscoveryError(result.Status, store.Provider));
             return;
         }
 
-        _returnToViewer = true;
+        BeginStep(request);
+        _returnToViewer = _manage;
         _manage = false;
         StartReview(entry);
+        _found = found;
     });
 }

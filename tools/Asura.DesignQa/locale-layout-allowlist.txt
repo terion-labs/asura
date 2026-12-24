@@ -29,3 +29,14 @@ AppearanceSettingsPageView	trimmed	ContentControl#ContentPresenter[0]/ContentPre
 # English too ("New Tab" overflows, "Cancel" is cut); a language only changes
 # which of the two each label is counted as. asura-zltv.
 AppearanceSettingsPageView	overflow	WrapPanel[0]/Border[1]/TextBlock[0]
+
+# The connection in a panel's header shares one line with the panel's own
+# controls. In a panel about 420 px wide (the smallest window, or 200% text
+# beside a drawer) a longer word for "Local" ends in an ellipsis; the menu the
+# button opens and its accessible name have the whole name.
+PanelConnectionSelectorView	trimmed	ContentPresenter#PART_ContentPresenter[0]/Grid[0]/TextBlock[0]
+
+# "Panel unavailable" is a title in a column that two panels and a drawer leave
+# about 150 px at 200% text. Some languages have one word wider than that, and
+# it wraps inside the word rather than being cut.
+UnavailableRuntimePanelView	broken	Grid[0]/StackPanel[0]/TextBlock[0]

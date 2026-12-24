@@ -1070,6 +1070,15 @@
     <Setter Property="Foreground" Value="{DynamicResource ShellMutedBrush}" />
   </Style>
 
+  <!-- A sentence or caption under what it explains, as a settings row's own
+       description is drawn. -->
+  <Style Selector="TextBlock.Secondary">
+    <Setter Property="Foreground" Value="{DynamicResource ShellMutedBrush}" />
+    <Setter Property="FontSize" Value="{DynamicResource ShellSecondaryFontSize}" />
+    <Setter Property="LineHeight" Value="{DynamicResource ShellSecondaryLineHeight}" />
+    <Setter Property="TextWrapping" Value="Wrap" />
+  </Style>
+
   <!-- Text beside an inner control needs a small optical inset: a control's
        stroke carries more visual weight than a bare glyph at the same x origin. -->
   <Style Selector="StackPanel.CardText">

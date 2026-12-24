@@ -1,7 +1,9 @@
 using System.Text.Json;
+using Asura.App.Controls;
 using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Controls.Presenters;
+using Avalonia.Controls.Primitives;
 using Avalonia.Layout;
 using Avalonia.Media.TextFormatting;
 using Avalonia.VisualTree;
@@ -229,7 +231,13 @@ internal static class QaLayoutAudit
     private static void AuditPlacement(string capture, Control control, string path, string view)
     {
         if (control.GetVisualParent() is not Layoutable parent
-            || parent is ScrollContentPresenter or Canvas or Viewbox or LayoutTransformControl)
+            || parent is ScrollContentPresenter or Canvas or Viewbox or LayoutTransformControl
+            // A popup draws nothing in place, and these two overhang by design:
+            // the badge on the Workspaces button, and a rail tile's actions,
+            // which keep their full width while the tile clips them.
+            || control is Popup
+            || control is ActivityIndicator { Name: "WorkspacesMenuBadge", Parent: Panel { Parent: Button { Name: "WorkspacesMenuButton" } } }
+            || control is { Name: "PART_Actions", TemplatedParent: WorkspaceRailTile })
         {
             return;
         }

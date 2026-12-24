@@ -207,11 +207,11 @@
         <Button
             Grid.Column="4"
             x:Name="BrowserCredentialsButton"
-            AutomationProperties.Name="{x:Static v:SettingsText.SecuritySavedCredentialsHeading}"
+            AutomationProperties.Name="{x:Static v:WorkspacesText.CredentialSiteTip}"
             Classes="IconButton"
             Click="OnCredentialsClick"
-            ToolTip.Tip="{x:Static v:SettingsText.SecuritySavedCredentialsHeading}"
-            controls:PanelChrome.OverflowHeader="{x:Static v:SettingsText.SecuritySavedCredentialsHeading}">
+            ToolTip.Tip="{x:Static v:WorkspacesText.CredentialSiteTip}"
+            controls:PanelChrome.OverflowHeader="{x:Static v:WorkspacesText.CredentialSiteMenu}">
           <icons:SymbolIcon FontSize="{DynamicResource ShellFontSize13}" Symbol="Key" />
         </Button>
         <Button
@@ -258,36 +258,52 @@
     <!-- Keep page status in a stable footer so navigation and failure messages
          remain visible without taking width from the address editor. -->
     <controls:PanelChrome.Footer>
-      <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}">
-        <!-- One status at a time. The page's state and its message while the
-             page is up; while the start-up card is showing, the card carries
-             the message and the footer only the state, so "Waiting" isn't
-             said twice; and a browser that couldn't start is "Unavailable",
-             never "Waiting". -->
+      <Panel>
+        <Grid
+            ColumnDefinitions="Auto,*,Auto"
+            ColumnSpacing="{DynamicResource ShellSpaceSm}"
+            IsVisible="{Binding CredentialNotice, Converter={x:Static converters:StringConverters.IsNullOrEmpty}}">
+          <!-- One status at a time. The page's state and its message while the
+               page is up; while the start-up card is showing, the card carries
+               the message and the footer only the state, so "Waiting" isn't
+               said twice; and a browser that couldn't start is "Unavailable",
+               never "Waiting". -->
+          <controls:LiveRegionTextBlock
+              VerticalAlignment="Center"
+              AutomationProperties.LiveSetting="Polite"
+              AutomationProperties.Name="{x:Static v:BrowserText.SessionStatusName}"
+              Classes="Muted"
+              FontSize="{DynamicResource ShellSecondaryFontSize}"
+              Text="{Binding StatusText, ElementName=RuntimeBrowser}" />
+          <TextBlock
+              Grid.Column="1"
+              Margin="{controls:Inset Right=Xl}"
+              VerticalAlignment="Center"
+              Classes="Muted"
+              FontSize="{DynamicResource ShellSecondaryFontSize}"
+              IsVisible="{Binding !ShowFallback, ElementName=RuntimeBrowser}"
+              Text="{Binding StatusMessage, ElementName=RuntimeBrowser}"
+              TextTrimming="CharacterEllipsis" />
+          <TextBlock
+              Grid.Column="2"
+              VerticalAlignment="Center"
+              AutomationProperties.Name="{x:Static v:BrowserText.PinnedProfileName}"
+              Classes="Muted"
+              FontSize="{DynamicResource ShellSecondaryFontSize}"
+              Text="{Binding BrowserProfileDisplayName, Converter={x:Static tc:FilesEtcTextConverters.BrowserPinnedProfile}}" />
+        </Grid>
+        <!-- The logins drawer is gone once it has filled the page. This says that it
+             did, and has the row to itself until the page moves on or fails. -->
         <controls:LiveRegionTextBlock
+            x:Name="CredentialNotice"
             VerticalAlignment="Center"
             AutomationProperties.LiveSetting="Polite"
-            AutomationProperties.Name="{x:Static v:BrowserText.SessionStatusName}"
             Classes="Muted"
             FontSize="{DynamicResource ShellSecondaryFontSize}"
-            Text="{Binding StatusText, ElementName=RuntimeBrowser}" />
-        <TextBlock
-            Grid.Column="1"
-            Margin="{controls:Inset Right=Xl}"
-            VerticalAlignment="Center"
-            Classes="Muted"
-            FontSize="{DynamicResource ShellSecondaryFontSize}"
-            IsVisible="{Binding !ShowFallback, ElementName=RuntimeBrowser}"
-            Text="{Binding StatusMessage, ElementName=RuntimeBrowser}"
-            TextTrimming="CharacterEllipsis" />
-        <TextBlock
-            Grid.Column="2"
-            VerticalAlignment="Center"
-            AutomationProperties.Name="{x:Static v:BrowserText.PinnedProfileName}"
-            Classes="Muted"
-            FontSize="{DynamicResource ShellSecondaryFontSize}"
-            Text="{Binding BrowserProfileDisplayName, Converter={x:Static tc:FilesEtcTextConverters.BrowserPinnedProfile}}" />
-      </Grid>
+            IsVisible="{Binding CredentialNotice, Converter={x:Static converters:StringConverters.IsNotNullOrEmpty}}"
+            Text="{Binding CredentialNotice}"
+            TextWrapping="Wrap" />
+      </Panel>
     </controls:PanelChrome.Footer>
 
     <Grid>

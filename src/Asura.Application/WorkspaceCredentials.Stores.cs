@@ -107,16 +107,20 @@ public sealed partial class WorkspaceCredentials
 
         try
         {
+            // A refused removal must leave the store's unlock method as it was.
             var catalog = new Catalog();
+            if (!await AppendAsync(store.Owner, catalog, session.Token).ConfigureAwait(false)
+                || !catalog.Stores.Contains(store) || catalog.Entries.Any(entry => StoreIdFor(entry) == store.Id))
+            {
+                return false;
+            }
             if (store.Provider == CredentialFieldProvider.Bitwarden && BitwardenAccount.TryParse(store.Source, out var server, out _)
                 && !await ChangeGrantsAsync(server, GrantChange.Remove, store, null, session.Token).ConfigureAwait(false))
             {
                 return false;
             }
             ForgetQuickUnlock(workspace, store);
-            return await AppendAsync(store.Owner, catalog, session.Token).ConfigureAwait(false)
-                && catalog.Stores.Contains(store) && !catalog.Entries.Any(entry => StoreIdFor(entry) == store.Id)
-                && (store.Provider != CredentialFieldProvider.KeePassBrowser || await DeleteAsync(Passwords, PairingId(store.Id),
+            return (store.Provider != CredentialFieldProvider.KeePassBrowser || await DeleteAsync(Passwords, PairingId(store.Id),
                     Scope(store.Owner), session.Token).ConfigureAwait(false))
                 && await DeleteAsync(vault, store.Id, Scope(store.Owner), CancellationToken.None).ConfigureAwait(false);
         }

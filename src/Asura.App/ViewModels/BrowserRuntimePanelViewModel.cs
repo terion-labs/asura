@@ -26,6 +26,8 @@ public sealed class BrowserRuntimePanelViewModel : RuntimePanelViewModel
     private BrowserRendererView? _rendererView;
     private BrowserAddress _currentAddress;
     private string _pageTitle = string.Empty;
+    private string _credentialNotice = string.Empty;
+    private long _documentRevision;
     private Task _initialization = Task.CompletedTask;
     private string? _routeErrorMessage;
     private bool _initializationStarted;
@@ -289,9 +291,25 @@ public sealed class BrowserRuntimePanelViewModel : RuntimePanelViewModel
             : host;
     }
 
+    /// <summary>
+    /// What Asura last filled into the page, without its value. It holds until
+    /// the page moves on or fails, or the logins drawer opens again.
+    /// </summary>
+    public string CredentialNotice
+    {
+        get => _credentialNotice;
+        internal set => SetProperty(ref _credentialNotice, value);
+    }
+
     internal void ApplyBrowserState(BrowserSessionState state)
     {
         ArgumentNullException.ThrowIfNull(state);
+        if (_currentAddress != state.Address || _documentRevision != state.DocumentRevision || state.LoadState == BrowserLoadState.Failed)
+        {
+            CredentialNotice = string.Empty;
+        }
+
+        _documentRevision = state.DocumentRevision;
         CurrentAddress = state.Address;
         PageTitle = PageTitleFor(state.Title, state.Address);
         if (state.LoadState == BrowserLoadState.Ready && state.DocumentRevision > 0

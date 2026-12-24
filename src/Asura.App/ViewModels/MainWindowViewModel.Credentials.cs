@@ -91,15 +91,18 @@ internal sealed class CredentialPanelRequest : IDisposable
 
     public bool FormUnavailable { get; private set; }
 
+    /// <summary>The page already holds another username, so nothing was filled.</summary>
+    public bool AccountMismatch { get; private set; }
+
     public Task<BrowserCredentialActions?> InspectAsync() =>
         IsCurrent && _browser is not null && Destination is not null
             ? _browser.InspectCredentialFormAsync(new Uri(Destination.Authority), Token)
             : Task.FromResult<BrowserCredentialActions?>(null);
 
     public async Task<bool> DispatchAsync(WorkspaceCredential? selected, CredentialFieldKind kind, SecretMaterial? input,
-        string? manualUsername = null)
+        string? manualUsername = null, CancellationToken cancel = default)
     {
-        FormUnavailable = false;
+        FormUnavailable = AccountMismatch = false;
         if (!IsCurrent || Destination is null || !CanUse || selected is not null && selected.Registration.Destination != Destination
             || _database is not null && kind != CredentialFieldKind.Password)
         {
@@ -114,9 +117,11 @@ internal sealed class CredentialPanelRequest : IDisposable
             return false;
         }
 
+        // Canceling stops the wait for the password manager. It never interrupts a fill.
+        using var reading = CancellationTokenSource.CreateLinkedTokenSource(Token, cancel);
         using var value = selected is null ? input?.Clone()
-            : _host.Credentials is { } stores ? await stores.ReadAsync(Owner, selected, Destination, kind, input, Token) : null;
-        if (value is null || !IsCurrent)
+            : _host.Credentials is { } stores ? await stores.ReadAsync(Owner, selected, Destination, kind, input, reading.Token) : null;
+        if (value is null || !IsCurrent || cancel.IsCancellationRequested)
         {
             return false;
         }
@@ -125,9 +130,11 @@ internal sealed class CredentialPanelRequest : IDisposable
         {
             var username = kind != CredentialFieldKind.Password ? null
                 : selected is null ? manualUsername : selected.Registration.Username;
-            return string.IsNullOrEmpty(username)
+            var filled = string.IsNullOrEmpty(username)
                 ? await field.FillAsync(value, Token)
                 : await field.FillAsync(value, username, Token);
+            AccountMismatch = field.AccountMismatch;
+            return filled;
         }
 
         return _database is not null && _panel is DatabaseRuntimePanelViewModel db && _host.PostgresTest is { } test

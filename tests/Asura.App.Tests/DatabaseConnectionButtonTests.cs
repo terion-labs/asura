@@ -245,7 +245,7 @@ public sealed class DatabaseConnectionButtonTests
                 dialog.FindControl<CheckBox>("SavePasswordCheckBox")!.IsChecked = true;
                 var action = dialog.FindControl<Button>("CredentialsButton")!;
                 Assert.True(action.IsVisible);
-                Assert.Equal(Asura.Core.Vocabulary.SettingsText.SecuritySavedCredentialsHeading, AutomationProperties.GetName(action));
+                Assert.Equal(Asura.Core.Vocabulary.WorkspacesText.CredentialChooseSaved, AutomationProperties.GetName(action));
                 action.RaiseEvent(new Avalonia.Interactivity.RoutedEventArgs(Button.ClickEvent));
                 Assert.Null(await result);
                 Assert.True(dialog.CredentialsRequested);

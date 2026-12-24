@@ -215,6 +215,22 @@ public sealed class BrowserCredentialTests
         Assert.Null(view.LastEvaluateRequest);
     }
 
+    [Theory]
+    [InlineData("\"account\"", "string", true)]
+    [InlineData("\"saved@example.test\"", "string", false)]
+    [InlineData("false", "boolean", false)]
+    public async Task AnotherUsernameInThePageIsReportedWithoutItsValue(string value, string type, bool expected)
+    {
+        var transport = new Transport { FillReply = $$"""{"result":{"result":{"type":"{{type}}","value":{{value}} } } }""" };
+        using var surface = Open(transport, out _);
+        await using var field = await surface.PrepareCredentialAsync(Site, CredentialFieldKind.Password, CancellationToken.None);
+        Assert.NotNull(field);
+        using var password = SecretMaterial.CopyFrom("synthetic"u8);
+
+        Assert.False(await field.FillAsync(password, "test@example.test", CancellationToken.None));
+        Assert.Equal(expected, field.AccountMismatch);
+    }
+
     private static BrowserSurface Open(Transport transport, out RecordingEmbeddedBrowserView view)
     {
         view = new RecordingEmbeddedBrowserView { CredentialTransport = transport };
@@ -236,6 +252,8 @@ public sealed class BrowserCredentialTests
 
         public bool HasField { get; set; } = true;
 
+        public string FillReply { get; init; } = """{"result":{"result":{"type":"boolean","value":true}}}""";
+
         public List<(string Method, string Payload)> Calls { get; } = [];
 
         public Task<string> ExecuteAsync(string method, string? parametersJson)
@@ -256,7 +274,7 @@ public sealed class BrowserCredentialTests
             using var request = JsonDocument.Parse(payload);
             if (request.RootElement.TryGetProperty("objectId", out _))
             {
-                return """{"result":{"result":{"type":"boolean","value":true}}}""";
+                return FillReply;
             }
 
             if (request.RootElement.GetProperty("arguments")[1].GetProperty("value").ValueEquals("inspect"))

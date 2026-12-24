@@ -275,492 +275,696 @@
     <value>That connection is no longer available. Choose another connection.</value>
   </data>
   <data name="CredentialAccount" xml:space="preserve">
-    <value>Account ID</value>
-    <comment>Account identifier used to select a 1Password account</comment>
-  </data>
-  <data name="CredentialAccountChanged" xml:space="preserve">
-    <value>This account doesn’t match the saved store.</value>
-    <comment>Warning when the current account differs from the one associated with the saved store</comment>
+    <value>Account</value>
+    <comment>Field label and accessible name in the logins drawer’s “Connect 1Password” form: which 1Password account to use</comment>
   </data>
   <data name="CredentialAccountHint" xml:space="preserve">
-    <value>Enable desktop integration in 1Password, then refresh the account list.</value>
-    <comment>Instructions for listing accounts through the 1Password desktop app</comment>
+    <value>In 1Password, open Settings › Developer and turn on “Integrate with 1Password CLI”.</value>
+    <comment>Hint in the form that connects 1Password. “Settings”, “Developer” and “Integrate with 1Password CLI” are names in the 1Password app: write them the way that app shows them in your language, or in English if it isn’t translated. Keep 1Password as written</comment>
   </data>
   <data name="CredentialAddStore" xml:space="preserve">
-    <value>Add Store</value>
-    <comment>Button to add a named store to the credential library</comment>
+    <value>Connect Password Manager…</value>
+    <comment>Button and menu item. Opens the step that lists the password managers to connect</comment>
   </data>
   <data name="CredentialAddress" xml:space="preserve">
-    <value>HTTPS</value>
-    <comment>Protocol label for secure web destinations, keep unchanged</comment>
+    <value>https://example.com</value>
+    <comment>Placeholder in the empty Website field of the login form. An example address: don’t translate it</comment>
   </data>
   <data name="CredentialAllEntries" xml:space="preserve">
-    <value>All Entries</value>
-    <comment>Filter that includes entries from every visible store</comment>
+    <value>All Logins</value>
+    <comment>Sidebar item, filter choice and list title: every login, from every password manager</comment>
   </data>
   <data name="CredentialAllWorkspaces" xml:space="preserve">
     <value>All workspaces</value>
-    <comment>Availability label for a global credential store</comment>
+    <comment>Status next to a login or password manager that every workspace can use. Compare the menu item CredentialScopeAll</comment>
   </data>
   <data name="CredentialBitwarden" xml:space="preserve">
     <value>Bitwarden</value>
-    <comment>Name of the password manager, keep unchanged</comment>
+    <comment>Product name: don’t translate it</comment>
   </data>
   <data name="CredentialBitwardenHint" xml:space="preserve">
-    <value>Open the item in your browser, then enter the password or code here. Asura won’t save it.</value>
-    <comment>Instructions before opening a Bitwarden item in the browser and entering a value for one use</comment>
-  </data>
-  <data name="CredentialBitwardenLink" xml:space="preserve">
-    <value>Bitwarden item link</value>
-    <comment>Field for the browser link to an individual Bitwarden vault item</comment>
+    <value>Open the login in Bitwarden, then type its password or code here. Asura doesn’t save what you type.</value>
+    <comment>Hint above the “Open in Bitwarden” button on the step that approves a fill, for a login Asura can’t read itself. Keep Asura and Bitwarden as written</comment>
   </data>
   <data name="CredentialBitwardenOpen" xml:space="preserve">
-    <value>Open item in Bitwarden</value>
-    <comment>Button to open the selected item in the Bitwarden web vault</comment>
+    <value>Open in Bitwarden</value>
+    <comment>Button. Opens the login on the Bitwarden website in the default browser. Keep Bitwarden as written</comment>
   </data>
   <data name="CredentialBitwardenSignIn" xml:space="preserve">
-    <value>Sign in with the Bitwarden CLI. Asura keeps the vault unlocked only while this drawer is open.</value>
-    <comment>Explanation of the lifetime of a Bitwarden sign-in in the credentials drawer</comment>
-  </data>
-  <data name="CredentialBrowserHint" xml:space="preserve">
-    <value>Choose a login for this site.</value>
-    <comment>Prompt above the matching saved logins for the active website</comment>
+    <value>Sign in to Bitwarden to use its logins here.</value>
+    <comment>Hint for a Bitwarden connection that isn’t signed in yet. “its” means Bitwarden’s. Keep Bitwarden as written</comment>
   </data>
   <data name="CredentialCode" xml:space="preserve">
     <value>One-time code</value>
-    <comment>One-time sign-in code supplied by a password manager in the workspace drawer</comment>
-  </data>
-  <data name="CredentialCodeTime" xml:space="preserve">
-    <value>Code expires in {seconds} s.</value>
-    <comment>Countdown in the one-time code review, seconds is the remaining time in seconds</comment>
-  </data>
-  <data name="CredentialConnectFailed" xml:space="preserve">
-    <value>Couldn’t connect. Check your network and password manager, then try again.</value>
-    <comment>Error while connecting to a password manager</comment>
+    <comment>Field and row label, and a choice of what to fill: the short code a website asks for after the password (two-factor sign-in)</comment>
   </data>
   <data name="CredentialConnections" xml:space="preserve">
     <value>Connections…</value>
-    <comment>Button to manage the saved connections linked to this login</comment>
+    <comment>Sidebar button and menu item. Opens the step that shows which saved database connections use which logins</comment>
   </data>
   <data name="CredentialDatabase" xml:space="preserve">
     <value>PostgreSQL</value>
-    <comment>Name of the supported database engine, keep unchanged</comment>
+    <comment>Product name of the database engine, before a server address: don’t translate it</comment>
   </data>
   <data name="CredentialDatabaseHint" xml:space="preserve">
-    <value>Test the connection with verified TLS. The panel stays disconnected.</value>
-    <comment>Explains the PostgreSQL test and that it will not keep a session</comment>
-  </data>
-  <data name="CredentialDeletePrompt" xml:space="preserve">
-    <value>Delete this login from Asura?</value>
-    <comment>Confirmation before deleting a saved login</comment>
-  </data>
-  <data name="CredentialDisconnectPrompt" xml:space="preserve">
-    <value>Sign out of Bitwarden for all workspaces in this Asura profile? Saved logins will remain linked.</value>
-    <comment>Confirmation before signing out of the Bitwarden account shared by all workspaces in this Asura profile</comment>
+    <value>Asura signs in once over a verified, encrypted connection, then disconnects.</value>
+    <comment>Hint before testing a login with a PostgreSQL connection. Keep Asura as written</comment>
   </data>
   <data name="CredentialEmail" xml:space="preserve">
     <value>Email address</value>
-    <comment>Field for the email address used to sign in to a password manager</comment>
+    <comment>Field label and accessible name in the form that connects Bitwarden</comment>
   </data>
   <data name="CredentialEntryCount" xml:space="preserve">
-    <value>Entries · {count, number}</value>
-    <comment>Library summary, count is the number of entries in the selected store</comment>
-  </data>
-  <data name="CredentialFailed" xml:space="preserve">
-    <value>Couldn’t use this login. Check the entry and unlock its store.</value>
-    <comment>Error after a login could not be used</comment>
+    <value>{count, plural, one {# login} other {# logins}}</value>
+    <comment>How many logins a list shows. {count} is a whole number</comment>
   </data>
   <data name="CredentialFill" xml:space="preserve">
-    <value>Fill</value>
-    <comment>Action to fill the active sign-in form</comment>
+    <value>Fill Login</value>
+    <comment>Main button on the step that approves a fill. Puts the username and password into the page</comment>
   </data>
   <data name="CredentialFillCode" xml:space="preserve">
     <value>Fill Code</value>
-    <comment>Action to fill the one-time code field on the active page</comment>
+    <comment>Main button on the step that approves a fill. Puts the one-time code into the page</comment>
   </data>
   <data name="CredentialFillUsername" xml:space="preserve">
     <value>Fill Username</value>
-    <comment>Action to fill the username field on the active page</comment>
+    <comment>Main button on the step that approves a fill. Puts only the username into the page</comment>
   </data>
   <data name="CredentialFindHint" xml:space="preserve">
-    <value>Choose a login to link. Its password stays in the password manager.</value>
-    <comment>Prompt when choosing a login from a password manager</comment>
+    <value>Choose a login to add. Its password stays in the password manager.</value>
+    <comment>Hint on the step that searches one password manager</comment>
   </data>
   <data name="CredentialFindLogin" xml:space="preserve">
-    <value>Find Login</value>
-    <comment>Button to search a connected password manager for an existing login</comment>
+    <value>Find Login…</value>
+    <comment>Button. Opens the step that searches one password manager</comment>
   </data>
   <data name="CredentialFormHint" xml:space="preserve">
-    <value>Fill without submitting. The page can read these values.</value>
-    <comment>What happens after approval in the browser fill dialog</comment>
+    <value>Asura fills this form but doesn’t submit it. The page can read what’s filled in. AI agents can’t use this browser panel afterwards.</value>
+    <comment>What happens after the person approves a fill. Shown above the Fill Login button. Keep all three facts: this is a security notice. Keep Asura as written</comment>
   </data>
   <data name="CredentialHint" xml:space="preserve">
-    <value>Open an HTTPS sign-in page or select a saved PostgreSQL connection.</value>
-    <comment>Prompt when the active panel has no supported destination</comment>
+    <value>To use a login, open a sign-in page that starts with https:// or a PostgreSQL connection.</value>
+    <comment>Hint when the open panel is neither a secure web page nor a database connection. Keep PostgreSQL as written</comment>
   </data>
   <data name="CredentialInUse" xml:space="preserve">
     <value>In Use</value>
-    <comment>Section in the credential library for entries currently in use</comment>
+    <comment>Sidebar item, filter choice and list title: logins for websites and logins a connection uses. A screen reader and a tooltip also say it of one such login, so use a form that fits one login and several</comment>
   </data>
   <data name="CredentialIncorrectEntry" xml:space="preserve">
-    <value>Check the login details and the setup key.</value>
-    <comment>Error when the login editor cannot validate the entry</comment>
-  </data>
-  <data name="CredentialItem" xml:space="preserve">
-    <value>Vault ID / item ID</value>
-    <comment>1Password vault and item identifiers separated by a slash</comment>
+    <value>Asura can’t save these details. Check each field, then try again.</value>
+    <comment>Error when a login’s details can’t be saved and no single field is to blame. Keep Asura as written</comment>
   </data>
   <data name="CredentialKeePass" xml:space="preserve">
     <value>KeePassXC</value>
-    <comment>Name of the local password manager, keep unchanged</comment>
+    <comment>Product name: don’t translate it</comment>
   </data>
   <data name="CredentialKeepPassword" xml:space="preserve">
-    <value>Leave blank to keep the current password.</value>
-    <comment>Password field hint while editing an existing login</comment>
+    <value>Leave this empty to keep the current password.</value>
+    <comment>Hint under the Password field while editing a login</comment>
   </data>
   <data name="CredentialKeepassChoose" xml:space="preserve">
-    <value>Choose a database and enter its passphrase to browse logins.</value>
-    <comment>Prompt when opening a KeePass database in the credentials drawer</comment>
+    <value>Choose your KeePassXC database file and enter its passphrase.</value>
+    <comment>Hint in the form that connects a KeePassXC database file. Keep KeePassXC as written</comment>
   </data>
   <data name="CredentialLibrary" xml:space="preserve">
-    <value>Stores &amp; Entries</value>
-    <comment>Navigation label for the list of credential stores and saved entries</comment>
+    <value>Manage Logins</value>
+    <comment>Button at the bottom of the logins drawer. Opens the full list of logins. The message CredentialBrowseHint repeats this text</comment>
   </data>
   <data name="CredentialLink" xml:space="preserve">
-    <value>Link to Connection…</value>
-    <comment>Button to choose a connection to link to the selected login</comment>
+    <value>Use with Connection…</value>
+    <comment>Button. Opens the step that makes a saved database connection use this login</comment>
   </data>
   <data name="CredentialLinkHint" xml:space="preserve">
-    <value>Only this workspace can use this link.</value>
-    <comment>Scope explanation in the connection link editor</comment>
+    <value>This applies only in this workspace.</value>
+    <comment>Hint on the steps that link a login and a database connection: other workspaces don’t change</comment>
   </data>
   <data name="CredentialLinkLogin" xml:space="preserve">
-    <value>Link Login</value>
-    <comment>Action to link a login from an external password manager</comment>
+    <value>Add to Logins…</value>
+    <comment>Button. Opens a form that adds a password manager’s login to Asura’s list. Compare CredentialAddNow, which needs no form</comment>
   </data>
   <data name="CredentialLinkReview" xml:space="preserve">
-    <value>Link this login?</value>
-    <comment>Confirmation heading before linking a saved login to a connection</comment>
+    <value>Use this login with “{connection}”?</value>
+    <comment>Title of the step that confirms linking. {connection} is the name a person gave a database connection</comment>
   </data>
   <data name="CredentialLinkSaved" xml:space="preserve">
-    <value>Login linked.</value>
-    <comment>Confirmation after linking an entry to a saved connection</comment>
-  </data>
-  <data name="CredentialLinkedItems" xml:space="preserve">
-    <value>Linked items</value>
-    <comment>Heading of the list of items linked to this credential</comment>
+    <value>The connection now uses this login.</value>
+    <comment>Status after a database connection was linked to a login</comment>
   </data>
   <data name="CredentialLocalOnly" xml:space="preserve">
-    <value>Asura credentials only</value>
-    <comment>Clarifies which system store entries appear in the library</comment>
-  </data>
-  <data name="CredentialLock" xml:space="preserve">
-    <value>Lock Store</value>
-    <comment>Button to lock the selected credential store</comment>
+    <value>Asura keeps these logins in {store}.</value>
+    <comment>Note under the list of Asura’s own logins. {store} is the system’s secret store, such as Keychain. Keep Asura as written</comment>
   </data>
   <data name="CredentialLockAll" xml:space="preserve">
     <value>Lock All</value>
-    <comment>Button to lock all credential stores</comment>
+    <comment>Button and menu item. Locks every password manager and closes the drawer</comment>
   </data>
   <data name="CredentialLocked" xml:space="preserve">
     <value>Locked</value>
-    <comment>State label for a locked credential store</comment>
+    <comment>Status of a password manager that has to be unlocked before Asura can show or use its logins</comment>
   </data>
   <data name="CredentialLockedStore" xml:space="preserve">
-    <value>Unlock to see entries.</value>
-    <comment>Hint for a locked credential source</comment>
+    <value>Unlock to see its logins.</value>
+    <comment>Hint in the details of a locked password manager. “its” means the password manager’s</comment>
   </data>
   <data name="CredentialLogin" xml:space="preserve">
     <value>Login</value>
-    <comment>Heading of the selected login in the credential library</comment>
-  </data>
-  <data name="CredentialLoginReview" xml:space="preserve">
-    <value>Fill login?</value>
-    <comment>Confirmation heading before filling the login form on a website</comment>
+    <comment>Row label on the step that approves a fill, before the login’s title</comment>
   </data>
   <data name="CredentialManual" xml:space="preserve">
     <value>Enter Manually</value>
-    <comment>Action to enter a login for this form without saving it</comment>
+    <comment>Title of the step where the person types a login that Asura fills once and doesn’t save</comment>
   </data>
   <data name="CredentialManualHint" xml:space="preserve">
-    <value>Fill this form without saving the login.</value>
-    <comment>Hint for manual form completion</comment>
+    <value>Asura fills this form without saving or submitting it. The page can read what’s filled in.</value>
+    <comment>Hint on the Enter Manually step. Keep both sentences: this is a security notice. Keep Asura as written</comment>
   </data>
   <data name="CredentialMasterPassword" xml:space="preserve">
     <value>Master password</value>
-    <comment>Password field for unlocking a Bitwarden vault</comment>
-  </data>
-  <data name="CredentialMatchedSite" xml:space="preserve">
-    <value>Matching site</value>
-    <comment>Label for the website matching a saved login</comment>
+    <comment>Field label and accessible name. Bitwarden calls the password of a Bitwarden account the master password</comment>
   </data>
   <data name="CredentialMissingHint" xml:space="preserve">
     <value>Add a username to fill both fields together.</value>
-    <comment>Hint for a password entry without a username</comment>
+    <comment>Hint in the details of a login that has no username. “both fields” are the username and password fields of a web page</comment>
   </data>
   <data name="CredentialMissingUsername" xml:space="preserve">
-    <value>Add Username</value>
-    <comment>Button to add a missing username to a login</comment>
+    <value>Add Username…</value>
+    <comment>Button in the details of a login that has no username. Opens the login’s form</comment>
   </data>
   <data name="CredentialNewLogin" xml:space="preserve">
-    <value>New Login</value>
-    <comment>Action to add a sign-in entry</comment>
+    <value>New Login…</value>
+    <comment>Button. Opens the form for a login that Asura saves itself. Other messages repeat this text</comment>
   </data>
   <data name="CredentialNoAccount" xml:space="preserve">
     <value>No username</value>
-    <comment>Shown when the login has no username</comment>
+    <comment>Stands in for the username of a login that has none</comment>
   </data>
   <data name="CredentialNoConnections" xml:space="preserve">
-    <value>No eligible PostgreSQL connections in this workspace.</value>
-    <comment>Empty state when no saved connections can accept a login</comment>
-  </data>
-  <data name="CredentialNoEntry" xml:space="preserve">
-    <value>No entries in this view.</value>
-    <comment>Empty state for the active filter in the credential library</comment>
+    <value>No PostgreSQL logins yet. Open a saved PostgreSQL connection, then choose “New Login…”.</value>
+    <comment>Empty state of the Connections step. “New Login…” is a button: use the text of CredentialNewLogin. Keep PostgreSQL as written</comment>
   </data>
   <data name="CredentialNoForm" xml:space="preserve">
-    <value>No matching sign-in form. If there’s more than one, select a field and try again.</value>
-    <comment>Message when the page has no unambiguous sign-in target</comment>
-  </data>
-  <data name="CredentialNoLink" xml:space="preserve">
-    <value>No linked connections</value>
-    <comment>Empty state when this login has no linked connections</comment>
-  </data>
-  <data name="CredentialNoMatches" xml:space="preserve">
-    <value>No saved logins for this site.</value>
-    <comment>Empty state when the current site has no matching logins</comment>
-  </data>
-  <data name="CredentialNoStores" xml:space="preserve">
-    <value>Add a store to save and organize your logins.</value>
-    <comment>Empty state when no credential stores are configured</comment>
+    <value>Asura didn’t find a sign-in form to fill. Click the field on the page, then choose “Check Again”.</value>
+    <comment>Message when the web page has no sign-in form, or more than one. “Check Again” is a button: use the text of CredentialCheckAgain. Keep Asura as written</comment>
   </data>
   <data name="CredentialNotes" xml:space="preserve">
     <value>Notes</value>
-    <comment>Optional notes in the login editor</comment>
+    <comment>Field label in the login form and heading in a login’s details</comment>
   </data>
   <data name="CredentialOnePassword" xml:space="preserve">
     <value>1Password</value>
-    <comment>Name of the password manager, keep unchanged</comment>
+    <comment>Product name: don’t translate it</comment>
   </data>
   <data name="CredentialOnlyLinked" xml:space="preserve">
-    <value>Only items linked in Asura</value>
-    <comment>Describes an external source whose entries must be linked individually</comment>
+    <value>Shows only the logins you added to Asura.</value>
+    <comment>Note under the list of one password manager’s logins. Keep Asura as written</comment>
   </data>
   <data name="CredentialOpenSite" xml:space="preserve">
-    <value>Open an HTTPS site in a browser panel to look up its logins.</value>
-    <comment>Prompt when no secure website is available for a KeePassXC lookup</comment>
-  </data>
-  <data name="CredentialOtpReview" xml:space="preserve">
-    <value>Fill code?</value>
-    <comment>Confirmation heading before filling a one-time code on a website</comment>
+    <value>Open an https:// website in a browser panel, then look for its logins here.</value>
+    <comment>Hint and message when no secure web page is open to find logins for</comment>
   </data>
   <data name="CredentialOtpSecret" xml:space="preserve">
-    <value>Setup key (Base32)</value>
-    <comment>Field for the Base32 setup key used to generate one-time codes</comment>
+    <value>Setup key</value>
+    <comment>Field label and accessible name in the login form: the text key a website shows when a person sets up one-time codes</comment>
   </data>
   <data name="CredentialPairHint" xml:space="preserve">
-    <value>Open your database in KeePassXC, enable browser integration, and approve the connection there.</value>
-    <comment>Instructions for pairing Asura with the KeePassXC desktop app</comment>
+    <value>In KeePassXC, open your database and turn on browser integration. KeePassXC then asks you to approve Asura.</value>
+    <comment>Hint in the form that connects the KeePassXC app. Use KeePassXC’s own name for its browser integration setting in your language. Keep Asura and KeePassXC as written</comment>
   </data>
   <data name="CredentialPasskey" xml:space="preserve">
-    <value>Use a passkey in your default browser</value>
-    <comment>Button to open the current website in the system browser for a passkey sign-in</comment>
+    <value>Use a Passkey in Your Browser…</value>
+    <comment>Menu item. Opens a step that leads to the open website in the default browser, where passkeys work</comment>
   </data>
   <data name="CredentialPasskeyNote" xml:space="preserve">
-    <value>This opens the site in your default browser. You’ll stay signed in there only.</value>
-    <comment>Explains that the passkey sign-in only applies to the external browser</comment>
+    <value>This opens the site in your default browser. You sign in there, not in Asura.</value>
+    <comment>Text on the Use a Passkey step. Keep Asura as written</comment>
   </data>
   <data name="CredentialPath" xml:space="preserve">
-    <value>Group / entry</value>
-    <comment>KeePassXC group and entry names separated by a slash</comment>
-  </data>
-  <data name="CredentialProvider" xml:space="preserve">
-    <value>Password manager</value>
-    <comment>Label for the source selector in the credential drawer</comment>
+    <value>Location in KeePassXC</value>
+    <comment>Label: the group and title of a login inside a KeePassXC database, such as Work/Orders. Keep KeePassXC as written</comment>
   </data>
   <data name="CredentialRemoveCode" xml:space="preserve">
     <value>Remove one-time code</value>
-    <comment>Action to stop generating codes for this login</comment>
-  </data>
-  <data name="CredentialRemoveStore" xml:space="preserve">
-    <value>Remove Store</value>
-    <comment>Action to remove a credential store from Asura</comment>
-  </data>
-  <data name="CredentialRemoveStorePrompt" xml:space="preserve">
-    <value>Remove this store from Asura?</value>
-    <comment>Confirmation before removing a credential store</comment>
+    <comment>Checkbox in the form that edits a login. Saving then deletes the setup key for its one-time codes</comment>
   </data>
   <data name="CredentialReviewUse" xml:space="preserve">
-    <value>Review…</value>
-    <comment>Button to review the selected login before using it</comment>
+    <value>Fill…</value>
+    <comment>Button. Opens the step where the person approves a fill</comment>
   </data>
   <data name="CredentialScope" xml:space="preserve">
     <value>Available in</value>
-    <comment>Label for choosing the workspaces that can use a saved credential</comment>
+    <comment>Row and field label for the workspaces that can use a login or password manager. The value, a workspace’s name or All Workspaces, stands apart from it, so the label must read well alone</comment>
   </data>
   <data name="CredentialSearch" xml:space="preserve">
-    <value>Search credentials</value>
-    <comment>Placeholder for the search field in the credential library</comment>
+    <value>Search logins</value>
+    <comment>Placeholder and accessible name of the search field</comment>
   </data>
   <data name="CredentialSearchHint" xml:space="preserve">
-    <value>Search by name or website. Bitwarden sends each matching item in full. Asura keeps only the login details you choose.</value>
-    <comment>Explains what Bitwarden returns for a search and what Asura retains</comment>
+    <value>Bitwarden sends each match in full. Asura keeps only the details of the login you choose.</value>
+    <comment>Privacy note on the step that searches Bitwarden. Keep Asura and Bitwarden as written</comment>
   </data>
   <data name="CredentialSearchSite" xml:space="preserve">
-    <value>Search This Site</value>
-    <comment>Button to find saved logins for the current website</comment>
+    <value>Find for This Site</value>
+    <comment>Button. Looks in one password manager for logins that belong to the open website</comment>
   </data>
   <data name="CredentialServer" xml:space="preserve">
     <value>Server</value>
-    <comment>Field for the Bitwarden server address</comment>
-  </data>
-  <data name="CredentialShowAll" xml:space="preserve">
-    <value>Show All Entries</value>
-    <comment>Button that clears the current filter and displays the complete library</comment>
+    <comment>Label for the Bitwarden server, such as vault.bitwarden.com</comment>
   </data>
   <data name="CredentialShowingUnlocked" xml:space="preserve">
-    <value>Showing unlocked sources</value>
-    <comment>Summary when the list excludes locked sources</comment>
+    <value>Unlock a password manager to see all its logins.</value>
+    <comment>Note under the All Logins list while a password manager is locked and part of its logins may be missing</comment>
   </data>
   <data name="CredentialSiteHint" xml:space="preserve">
-    <value>Asura fills this login only on this site. The page can read filled values.</value>
-    <comment>Site restriction and disclosure on the login details page</comment>
+    <value>Asura fills this login only on this site.</value>
+    <comment>Hint under the website in a login’s details. Keep Asura as written</comment>
   </data>
   <data name="CredentialSiteLookupHint" xml:space="preserve">
-    <value>Search KeePassXC for the current site. It may return passwords for several matches. Asura discards them and requests the selected password again when you fill.</value>
-    <comment>Explains how the KeePassXC browser integration handles passwords when looking up matching logins</comment>
+    <value>Asura discards the passwords KeePassXC sends with its matches, and asks for the one you choose again when you fill.</value>
+    <comment>Privacy note before Asura asks the KeePassXC app for logins that match the open website. Keep Asura and KeePassXC as written</comment>
   </data>
   <data name="CredentialSources" xml:space="preserve">
-    <value>Sources</value>
-    <comment>Heading above the credential stores in the library sidebar</comment>
+    <value>Password managers</value>
+    <comment>Heading above the connected password managers, and the accessible name of their list</comment>
   </data>
   <data name="CredentialStore" xml:space="preserve">
-    <value>Store</value>
-    <comment>Label for the credential store that holds a login</comment>
-  </data>
-  <data name="CredentialStoreError" xml:space="preserve">
-    <value>Check the store name and connection details.</value>
-    <comment>Error when a credential store cannot be configured</comment>
-  </data>
-  <data name="CredentialToolMissing" xml:space="preserve">
-    <value>Install the password manager’s command-line tool, then try again.</value>
-    <comment>Prompt when Asura cannot find the password manager’s command-line tool</comment>
+    <value>Password manager</value>
+    <comment>Label and accessible name of the menu that chooses a password manager</comment>
   </data>
   <data name="CredentialToolSetup" xml:space="preserve">
-    <value>Set Up CLI…</value>
-    <comment>Button to open setup instructions for the password manager’s command-line tool</comment>
-  </data>
-  <data name="CredentialUnavailableManager" xml:space="preserve">
-    <value>Install the password manager and its command-line tool to connect this store.</value>
-    <comment>Connection guidance when the selected password manager is unavailable</comment>
+    <value>How to Install</value>
+    <comment>Button. Opens the password manager’s own setup page in the default browser</comment>
   </data>
   <data name="CredentialUnlink" xml:space="preserve">
-    <value>Unlink…</value>
-    <comment>Button to review removal of the link between a credential and a connection</comment>
+    <value>Stop Using…</value>
+    <comment>Button. Opens the step where the person confirms that a database connection stops using this login. Other messages repeat this text</comment>
   </data>
   <data name="CredentialUnlinkReview" xml:space="preserve">
-    <value>Unlink this login?</value>
-    <comment>Confirmation heading before disconnecting a login from a connection</comment>
+    <value>Stop using this login with “{connection}”?</value>
+    <comment>Title of the step that confirms unlinking. {connection} is the name a person gave a database connection</comment>
   </data>
   <data name="CredentialPin" xml:space="preserve">
     <value>PIN</value>
-    <comment>Short PIN option in the Bitwarden quick unlock method menu</comment>
-  </data>
-  <data name="CredentialQuickUnlock" xml:space="preserve">
-    <value>Quick unlock for 15 minutes</value>
-    <comment>Label for choosing the temporary unlock method for this Bitwarden store</comment>
-  </data>
-  <data name="CredentialQuickHint" xml:space="preserve">
-    <value>Asura keeps this session in memory. Lock the store to end it early.</value>
-    <comment>Privacy note shown after opting in to quick unlock</comment>
+    <comment>Choice in the Quick unlock menu: unlock with a short number the person makes up for Asura</comment>
   </data>
   <data name="CredentialQuickPin" xml:space="preserve">
-    <value>Create a 6–12 digit PIN for Asura</value>
-    <comment>Label for a new PIN unique to this temporary Asura session</comment>
+    <value>New PIN</value>
+    <comment>Field label and accessible name where the person makes up a PIN for quick unlock</comment>
   </data>
   <data name="CredentialMasterInstead" xml:space="preserve">
-    <value>Use master password</value>
-    <comment>Button to stop quick unlock and return to the master password</comment>
+    <value>Use Master Password</value>
+    <comment>Button under a PIN or Touch ID prompt. Changes to the master password field</comment>
   </data>
   <data name="CredentialUnlockBitwarden" xml:space="preserve">
     <value>unlock Bitwarden in Asura</value>
-    <comment>Reason given in the operating system biometric prompt</comment>
+    <comment>Completes a sentence in the system’s fingerprint or face prompt, such as “Asura is trying to unlock Bitwarden in Asura”. Start with a lower-case letter and leave out the period. Keep Asura and Bitwarden as written</comment>
   </data>
   <data name="CredentialUnlocked" xml:space="preserve">
     <value>Unlocked</value>
-    <comment>State of a store that is open in this drawer</comment>
+    <comment>Status of a password manager that is open in this drawer</comment>
   </data>
   <data name="CredentialLockAction" xml:space="preserve">
     <value>Lock</value>
-    <comment>Short verb on an individual store in the picker</comment>
+    <comment>Button and menu item. Locks one password manager</comment>
   </data>
   <data name="CredentialKeepUnlocked" xml:space="preserve">
-    <value>Keep unlocked</value>
-    <comment>Option to reuse this Bitwarden session without another prompt for the displayed interval</comment>
+    <value>Keep Unlocked</value>
+    <comment>Choice in the Quick unlock menu: Bitwarden opens for a while without asking again</comment>
   </data>
   <data name="CredentialUnlockTogether" xml:space="preserve">
-    <value>Unlock together with {method}</value>
-    <comment>Button to open multiple eligible stores with one biometric check. The method is a name like Touch ID</comment>
-  </data>
-  <data name="CredentialManagedExternally" xml:space="preserve">
-    <value>Managed in app</value>
-    <comment>State of a store whose desktop app must confirm access</comment>
+    <value>Unlock All with {method}</value>
+    <comment>Button. Opens several password managers with one fingerprint or face check. {method} is the system’s name for its sensor, such as Touch ID</comment>
   </data>
   <data name="CredentialNoSiteLogin" xml:space="preserve">
     <value>No match for this site</value>
-    <comment>The store was checked but returned no matches for the current website</comment>
+    <comment>Status of a password manager that has no login for the open website</comment>
   </data>
   <data name="CredentialUnlockMethod" xml:space="preserve">
     <value>Quick unlock</value>
-    <comment>Label for choosing a quick unlock method for this Bitwarden store</comment>
+    <comment>Label of the menu that chooses how to unlock Bitwarden without typing the master password each time. The choices are Off, PIN, the system’s sensor and Keep Unlocked</comment>
   </data>
   <data name="CredentialTouchHint" xml:space="preserve">
-    <value>Use Touch ID on this Mac even after restarting Asura.</value>
-    <comment>Explains persistence when the user selects Touch ID on a supported Mac</comment>
+    <value>Touch ID opens Bitwarden in Asura until you turn it off, even after you quit. Asura keeps the access encrypted on this Mac.</value>
+    <comment>What the Touch ID choice of quick unlock means on a Mac. “it” is Touch ID for Bitwarden in Asura. Keep Asura, Bitwarden and Touch ID as written</comment>
   </data>
   <data name="CredentialDisableTouch" xml:space="preserve">
-    <value>Turn off Touch ID</value>
-    <comment>Store action removing the persistent Touch ID session</comment>
+    <value>Turn Off Touch ID</value>
+    <comment>Menu item. Bitwarden in Asura then asks for the master password again. The system’s own Touch ID settings don’t change. Keep Touch ID as written</comment>
   </data>
   <data name="CredentialQuickSaveFailed" xml:space="preserve">
-    <value>Couldn’t save your quick unlock settings. Try again.</value>
-    <comment>The requested quick unlock preference could not be saved</comment>
+    <value>Couldn’t save your quick unlock choice. Try again.</value>
+    <comment>Error when the choice in the Quick unlock menu couldn’t be saved</comment>
   </data>
   <data name="CredentialUnlock" xml:space="preserve">
     <value>Unlock</value>
-    <comment>Button to unlock a selected credential store</comment>
+    <comment>Button. Unlocks a password manager</comment>
   </data>
-  <data name="CredentialUnlockFailed" xml:space="preserve">
-    <value>Couldn’t unlock the store. Check your sign-in details and try again.</value>
-    <comment>Error when the password manager cannot unlock a store</comment>
+  <data name="CredentialBlockedTitle" xml:space="preserve">
+    <value>Logins aren’t available right now</value>
+    <comment>Heading in the logins drawer while Asura is locked or an agent works</comment>
+  </data>
+  <data name="CredentialBlockedLocked" xml:space="preserve">
+    <value>Unlock Asura to use your logins.</value>
+    <comment>Why the logins drawer can’t open: the app itself is locked. Keep Asura as written</comment>
+  </data>
+  <data name="CredentialBlockedAgent" xml:space="preserve">
+    <value>An agent is running. Your logins open here when it finishes.</value>
+    <comment>Why the logins drawer can’t open: an agent runs in a panel</comment>
+  </data>
+  <data name="CredentialBlockedChat" xml:space="preserve">
+    <value>The agent chat is working. Your logins open here when it’s done.</value>
+    <comment>Why the logins drawer can’t open: the agent chat is replying</comment>
+  </data>
+  <data name="CredentialBlockedCanvas" xml:space="preserve">
+    <value>Return to your workspace to use your logins.</value>
+    <comment>Why the logins drawer can’t open: the workspace isn’t on screen</comment>
+  </data>
+  <data name="CredentialIdleNotice" xml:space="preserve">
+    <value>“Logins” closes soon to protect your passwords.</value>
+    <comment>Warning at the bottom of the logins drawer 30 seconds before it closes from inactivity. “Logins” is the drawer’s title: use the text of CredentialTitle</comment>
+  </data>
+  <data name="CredentialIdleTime" xml:space="preserve">
+    <value>{seconds, plural, one {Closes in # second.} other {Closes in # seconds.}}</value>
+    <comment>Countdown under the warning that the logins drawer closes soon. {seconds} is a whole number from 1 to 30</comment>
+  </data>
+  <data name="CredentialStayOpen" xml:space="preserve">
+    <value>Stay Open</value>
+    <comment>Button in the inactivity warning that keeps the logins drawer open</comment>
+  </data>
+  <data name="CredentialWaiting" xml:space="preserve">
+    <value>Waiting for {name}…</value>
+    <comment>Progress at the bottom of the logins drawer. {name} is a password manager like 1Password, the name a person gave it, or a system sensor like Touch ID</comment>
+  </data>
+  <data name="CredentialDeleteAsk" xml:space="preserve">
+    <value>Delete Login…</value>
+    <comment>Button in a login’s details for a login that Asura itself stores. A confirmation follows</comment>
+  </data>
+  <data name="CredentialDeleteQuestion" xml:space="preserve">
+    <value>Delete “{name}”? Asura removes its password from {place}. You can’t undo this.</value>
+    <comment>Question before deleting a login. {name} is the login’s title and {place} is the system’s secret store, such as Keychain. Keep Asura as written</comment>
+  </data>
+  <data name="CredentialDeleteAction" xml:space="preserve">
+    <value>Delete Login</value>
+    <comment>Destructive button that confirms deleting a login and its password</comment>
+  </data>
+  <data name="CredentialRemoveAsk" xml:space="preserve">
+    <value>Remove from Asura…</value>
+    <comment>Button that removes a linked login or a password manager from Asura. A confirmation follows. Keep Asura as written</comment>
+  </data>
+  <data name="CredentialRemoveQuestion" xml:space="preserve">
+    <value>Remove “{name}” from Asura? The login stays in {manager}.</value>
+    <comment>Question before removing a login that stays in its password manager. {name} is the login’s title and {manager} is a product name such as 1Password. Keep Asura as written</comment>
+  </data>
+  <data name="CredentialRemoveManagerQuestion" xml:space="preserve">
+    <value>Remove “{name}” from Asura? Nothing changes in {manager}.</value>
+    <comment>Question before removing a connected password manager. {name} is the name a person gave the password manager, such as Bitwarden. {manager} is a product name such as 1Password. Keep Asura as written</comment>
+  </data>
+  <data name="CredentialRemoveEmptyQuestion" xml:space="preserve">
+    <value>Remove “{name}” from Asura? It has no logins.</value>
+    <comment>Question before removing an empty group of logins that Asura itself keeps. {name} is the name a person gave the group. Keep Asura as written</comment>
+  </data>
+  <data name="CredentialRemoveAction" xml:space="preserve">
+    <value>Remove from Asura</value>
+    <comment>Destructive button that confirms removing a login or a password manager. Keep Asura as written</comment>
+  </data>
+  <data name="CredentialSignOutAsk" xml:space="preserve">
+    <value>Sign Out of Bitwarden…</value>
+    <comment>Button that signs out of Bitwarden. A confirmation follows. Keep Bitwarden as written</comment>
+  </data>
+  <data name="CredentialSignOutQuestion" xml:space="preserve">
+    <value>Sign out of Bitwarden in every workspace? This also turns off quick unlock. Logins you added stay in Asura.</value>
+    <comment>Confirmation before signing out of Bitwarden. Keep Asura and Bitwarden as written</comment>
+  </data>
+  <data name="CredentialSignOutAction" xml:space="preserve">
+    <value>Sign Out</value>
+    <comment>Destructive button that confirms signing out of Bitwarden</comment>
+  </data>
+  <data name="CredentialDiscardQuestion" xml:space="preserve">
+    <value>Discard what you typed?</value>
+    <comment>Confirmation when a person leaves an unsaved form in the logins drawer</comment>
+  </data>
+  <data name="CredentialDiscard" xml:space="preserve">
+    <value>Discard</value>
+    <comment>Destructive button that discards an unsaved form in the logins drawer</comment>
+  </data>
+  <data name="CredentialKeepEditing" xml:space="preserve">
+    <value>Keep Editing</value>
+    <comment>Button that returns to the unsaved form in the logins drawer</comment>
+  </data>
+  <data name="CredentialNeedTitle" xml:space="preserve">
+    <value>Enter a title.</value>
+    <comment>Error under the Title field of a login</comment>
+  </data>
+  <data name="CredentialNeedAddress" xml:space="preserve">
+    <value>Enter an address that starts with https://.</value>
+    <comment>Error under the Website field of a login</comment>
+  </data>
+  <data name="CredentialNeedUsername" xml:space="preserve">
+    <value>Enter a username.</value>
+    <comment>Error under the Username field when a login is typed by hand</comment>
+  </data>
+  <data name="CredentialNeedPassword" xml:space="preserve">
+    <value>Enter a password.</value>
+    <comment>Error under a Password field in the logins drawer</comment>
+  </data>
+  <data name="CredentialNeedCode" xml:space="preserve">
+    <value>Enter the code.</value>
+    <comment>Error under the one-time code field when a code is typed by hand</comment>
+  </data>
+  <data name="CredentialNeedDigits" xml:space="preserve">
+    <value>Enter the 6 to 8 digit code.</value>
+    <comment>Error under the Bitwarden verification code field</comment>
+  </data>
+  <data name="CredentialNeedMaster" xml:space="preserve">
+    <value>Enter your Bitwarden master password.</value>
+    <comment>Error under the Master password field. Keep Bitwarden as written</comment>
+  </data>
+  <data name="CredentialNeedPassphrase" xml:space="preserve">
+    <value>Enter the passphrase for this database.</value>
+    <comment>Error under the passphrase field of a KeePassXC database</comment>
+  </data>
+  <data name="CredentialNeedEmail" xml:space="preserve">
+    <value>Enter the email address of your Bitwarden account.</value>
+    <comment>Error under the Email address field. Keep Bitwarden as written</comment>
+  </data>
+  <data name="CredentialNeedDatabase" xml:space="preserve">
+    <value>Choose a KeePassXC database file.</value>
+    <comment>Error under the File field when connecting KeePassXC. Keep KeePassXC as written</comment>
+  </data>
+  <data name="CredentialNeedAccount" xml:space="preserve">
+    <value>Choose a 1Password account.</value>
+    <comment>Error under the account list when connecting 1Password. Keep 1Password as written</comment>
+  </data>
+  <data name="CredentialNeedLogin" xml:space="preserve">
+    <value>Choose a login from {manager} before you save.</value>
+    <comment>Explains why Save is unavailable in the new login form. {manager} is a product name or the name a person gave its connection</comment>
+  </data>
+  <data name="CredentialNeedKey" xml:space="preserve">
+    <value>Check the setup key. It has only the letters A to Z and the digits 2 to 7.</value>
+    <comment>Error under the one-time code setup key field. The letters are Latin letters</comment>
+  </data>
+  <data name="CredentialNeedText" xml:space="preserve">
+    <value>Remove line breaks and other hidden characters, then try again.</value>
+    <comment>Error under a login’s text field</comment>
+  </data>
+  <data name="CredentialNameTaken" xml:space="preserve">
+    <value>“{name}” is already in use here. Choose another name.</value>
+    <comment>Error under the Name field in the form that connects a password manager. {name} is what the person typed</comment>
+  </data>
+  <data name="CredentialReenterPassword" xml:space="preserve">
+    <value>Enter the password again. Asura clears the field after each try.</value>
+    <comment>Error under a Password field, or under the Bitwarden master password field when an action failed and the field was cleared. Keep Asura as written</comment>
+  </data>
+  <data name="CredentialReenterPassphrase" xml:space="preserve">
+    <value>Enter the passphrase again. Asura clears the field after each try.</value>
+    <comment>Error under the passphrase field of a KeePassXC database when an action failed and the field was cleared. Keep Asura as written</comment>
+  </data>
+  <data name="CredentialReenterCode" xml:space="preserve">
+    <value>Enter the code again. Asura clears the field after each try.</value>
+    <comment>Error under the one-time code field when an action failed and the field was cleared. Keep Asura as written</comment>
+  </data>
+  <data name="CredentialReenterKey" xml:space="preserve">
+    <value>Enter the setup key again. Asura clears the field after each try.</value>
+    <comment>Error under the field for a one-time code setup key when an action failed and the field was cleared. Keep Asura as written</comment>
+  </data>
+  <data name="CredentialMasterRefused" xml:space="preserve">
+    <value>Couldn’t unlock. Check your master password.</value>
+    <comment>Bitwarden didn’t unlock with the typed password</comment>
+  </data>
+  <data name="CredentialPassphraseRefused" xml:space="preserve">
+    <value>Couldn’t open the database. Check its passphrase and that the file is still there.</value>
+    <comment>KeePassXC didn’t open a database file</comment>
+  </data>
+  <data name="CredentialCodeRefused" xml:space="preserve">
+    <value>Bitwarden didn’t accept the code or password. Enter your password again to get a new code.</value>
+    <comment>Bitwarden sign-in failed after a verification code was entered. Keep Bitwarden as written</comment>
+  </data>
+  <data name="CredentialCodeExpired" xml:space="preserve">
+    <value>Couldn’t finish signing in. The code may have expired. Enter your password again to get a new one.</value>
+    <comment>Bitwarden sign-in stopped after it asked for a verification code</comment>
+  </data>
+  <data name="CredentialAppLocked" xml:space="preserve">
+    <value>KeePassXC is locked or declined the request. Unlock it, then try again.</value>
+    <comment>The KeePassXC app refused a request for logins. Keep KeePassXC as written</comment>
+  </data>
+  <data name="CredentialBitwardenChanged" xml:space="preserve">
+    <value>Bitwarden is signed in with a different account. Sign out, or use the account you connected before.</value>
+    <comment>Error when the signed-in Bitwarden account isn’t the connected one. Keep Bitwarden as written</comment>
+  </data>
+  <data name="CredentialPairingFailed" xml:space="preserve">
+    <value>Couldn’t confirm the connection with KeePassXC. Connect it again.</value>
+    <comment>KeePassXC doesn’t recognize Asura. Keep KeePassXC as written</comment>
+  </data>
+  <data name="CredentialOnePasswordClosed" xml:space="preserve">
+    <value>Couldn’t list your 1Password logins. Unlock 1Password and check that “Integrate with 1Password CLI” is on.</value>
+    <comment>Error when 1Password returned no list of logins. For the 1Password setting, see CredentialAccountHint. Keep 1Password as written</comment>
+  </data>
+  <data name="CredentialNoAnswer" xml:space="preserve">
+    <value>Couldn’t get an answer from {manager}. Check that {manager} is set up and that you’re online, then try again.</value>
+    <comment>A password manager failed for an unknown reason. {manager} is a product name</comment>
+  </data>
+  <data name="CredentialToolFor" xml:space="preserve">
+    <value>Asura didn’t find a {manager} command-line tool it can use. Install it, then try again.</value>
+    <comment>A password manager’s command-line tool is missing. {manager} is a product name. Keep Asura as written</comment>
+  </data>
+  <data name="CredentialToolFolder" xml:space="preserve">
+    <value>Asura didn’t find a Bitwarden command-line tool it can use. Download it from Bitwarden and put it in {folder}.</value>
+    <comment>The Bitwarden command-line tool is missing. {folder} is a file path. Keep Asura and Bitwarden as written</comment>
+  </data>
+  <data name="CredentialProxyMissing" xml:space="preserve">
+    <value>Asura didn’t find the parts of KeePassXC it needs. Install or update KeePassXC, then try again.</value>
+    <comment>The KeePassXC browser connection can’t start because a component is missing. Keep Asura and KeePassXC as written</comment>
+  </data>
+  <data name="CredentialStillMissing" xml:space="preserve">
+    <value>Asura still can’t find the {manager} tool it needs. Finish installing the tool, then try again.</value>
+    <comment>Error after a person installs a password manager’s tool and Asura looks for it again. {manager} is a product name. “it” is Asura. Keep Asura as written</comment>
+  </data>
+  <data name="CredentialNoAccounts" xml:space="preserve">
+    <value>1Password didn’t list any accounts. Turn on “Integrate with 1Password CLI”, then choose “Find Accounts”.</value>
+    <comment>Error in the form that connects 1Password. For the 1Password setting, see CredentialAccountHint. “Find Accounts” is a button: use the text of CredentialFindAccounts. Keep 1Password as written</comment>
+  </data>
+  <data name="CredentialStillLocked" xml:space="preserve">
+    <value>Still locked. Try again.</value>
+    <comment>Local approval such as Touch ID didn’t open a locked password manager</comment>
+  </data>
+  <data name="CredentialSaveFailed" xml:space="preserve">
+    <value>Couldn’t save this login. Try again.</value>
+    <comment>Saving a login in Asura failed</comment>
+  </data>
+  <data name="CredentialConnectSaveFailed" xml:space="preserve">
+    <value>Couldn’t save this password manager. Try again.</value>
+    <comment>Saving a connected password manager in Asura failed</comment>
+  </data>
+  <data name="CredentialDeleteFailed" xml:space="preserve">
+    <value>Couldn’t delete this login. Try again.</value>
+    <comment>Error when Delete Login failed: the login is still in Asura. Compare CredentialRemoveFailed</comment>
+  </data>
+  <data name="CredentialRemoveFailed" xml:space="preserve">
+    <value>Couldn’t remove this login from Asura. Try again.</value>
+    <comment>Error when Remove from Asura failed for a login that stays in its password manager. Compare CredentialDeleteFailed. Keep Asura as written</comment>
+  </data>
+  <data name="CredentialRemoveManagerFailed" xml:space="preserve">
+    <value>Couldn’t remove this password manager. Remove its logins from Asura, then try again.</value>
+    <comment>Error when a connected password manager couldn’t be removed. Keep Asura as written</comment>
+  </data>
+  <data name="CredentialSignOutFailed" xml:space="preserve">
+    <value>Couldn’t sign out of Bitwarden. Check your connection, then try again.</value>
+    <comment>Signing out of Bitwarden failed. Keep Bitwarden as written</comment>
+  </data>
+  <data name="CredentialLinkFailed" xml:space="preserve">
+    <value>Couldn’t update the connection. It may have changed, so check it and try again.</value>
+    <comment>Linking or unlinking a login and a database connection failed</comment>
+  </data>
+  <data name="CredentialLinkStale" xml:space="preserve">
+    <value>This connection changed after you chose this login. Choose “Stop Using…”, then “Use with Connection…”.</value>
+    <comment>A login’s saved database connection no longer matches. “Stop Using…” and “Use with Connection…” are buttons: use the texts of CredentialUnlink and CredentialLink</comment>
+  </data>
+  <data name="CredentialFillFailed" xml:space="preserve">
+    <value>Couldn’t fill the page. It may have changed, or your password manager may be locked. Try again.</value>
+    <comment>Filling a login on a web page failed for an unknown reason</comment>
+  </data>
+  <data name="CredentialTestFailed" xml:space="preserve">
+    <value>Couldn’t connect with this login. Check the login and the connection, then try again.</value>
+    <comment>Testing a login with a database connection failed</comment>
+  </data>
+  <data name="CredentialWrongAccount" xml:space="preserve">
+    <value>The page already has a different username. Clear it there, or choose another login.</value>
+    <comment>A login wasn’t filled because the page’s username field has another value</comment>
+  </data>
+  <data name="CredentialUnexpected" xml:space="preserve">
+    <value>Asura couldn’t finish this. Check what changed, then try again.</value>
+    <comment>Error when an action in the logins drawer stopped for an unknown reason. Keep Asura as written</comment>
+  </data>
+  <data name="CredentialOpenFailed" xml:space="preserve">
+    <value>Couldn’t open your web browser. Try again.</value>
+    <comment>Opening a web page outside Asura failed</comment>
+  </data>
+  <data name="CredentialCodeNext" xml:space="preserve">
+    <value>Login filled. Submit it on the page. When the page asks for a code, choose “Fill Code”.</value>
+    <comment>Shown after filling a login that also has a one-time code. “Fill Code” is a button: use the text of CredentialFillCode</comment>
+  </data>
+  <data name="CredentialKeepPanel" xml:space="preserve">
+    <value>Stay in this panel until you enter the code. Switching panels or tabs in Asura cancels the sign-in.</value>
+    <comment>Hint under the Bitwarden verification code field. Keep Asura as written</comment>
+  </data>
+  <data name="CredentialQuickEnds" xml:space="preserve">
+    <value>Unlocking with your master password turns off quick unlock.</value>
+    <comment>Warning by the Master password field when quick unlock is on</comment>
+  </data>
+  <data name="CredentialQuickInstead" xml:space="preserve">
+    <value>Use Quick Unlock</value>
+    <comment>Button under the master password field. Changes back to the PIN or Touch ID</comment>
+  </data>
+  <data name="CredentialBrowseHint" xml:space="preserve">
+    <value>Unlocked. To see its logins, choose “{library}”.</value>
+    <comment>Shown after unlocking a password manager when no sign-in page is open. {library} is the text of the button at the bottom of the drawer, CredentialLibrary</comment>
+  </data>
+  <data name="CredentialRouteHint" xml:space="preserve">
+    <value>Asura fills logins only when this workspace connects directly, without a VPN, proxy, or isolation.</value>
+    <comment>Hint when the workspace’s network route prevents filling. Isolation is Asura’s workspace isolation feature. Keep Asura as written</comment>
+  </data>
+  <data name="CredentialSignIn" xml:space="preserve">
+    <value>Sign In…</value>
+    <comment>Button that opens the Bitwarden sign-in form</comment>
+  </data>
+  <data name="CredentialNeedsUsername" xml:space="preserve">
+    <value>This login has no username. Choose “Add Username…”.</value>
+    <comment>The page asks for a username but the login has none. “Add Username…” is a button: use the text of CredentialMissingUsername</comment>
+  </data>
+  <data name="CredentialNeedsCode" xml:space="preserve">
+    <value>This login has no one-time code. Choose “Edit…” to add one.</value>
+    <comment>The page asks for a one-time code but the saved login has none. “Edit…” is a button</comment>
+  </data>
+  <data name="CredentialUseConnection" xml:space="preserve">
+    <value>Use with Connection</value>
+    <comment>Button that confirms linking a login to a database connection</comment>
+  </data>
+  <data name="CredentialStopUsing" xml:space="preserve">
+    <value>Stop Using</value>
+    <comment>Button that confirms unlinking a login from a database connection</comment>
   </data>
   <data name="CredentialUseOnce" xml:space="preserve">
-    <value>Field</value>
-    <comment>Label for choosing which sign-in field to fill</comment>
+    <value>What to fill</value>
+    <comment>Label and accessible name of the menu that chooses between password, one-time code and username</comment>
   </data>
   <data name="CredentialUsedBy" xml:space="preserve">
     <value>Used by</value>
-    <comment>Heading above the connections using this login</comment>
+    <comment>Heading above the one database connection that uses this login</comment>
   </data>
   <data name="CredentialVaultEmpty" xml:space="preserve">
-    <value>No eligible logins in Bitwarden.</value>
-    <comment>Shown only when the connected vault returned no usable logins</comment>
+    <value>No Bitwarden logins to show</value>
+    <comment>Heading when Bitwarden has no logins Asura can list. Keep Bitwarden as written</comment>
   </data>
   <data name="CredentialVaultBrowse" xml:space="preserve">
-    <value>Unlock to browse logins. Bitwarden returns full items. Asura keeps only login summaries while this drawer is open.</value>
-    <comment>Shown before an interactive Bitwarden vault listing</comment>
+    <value>Unlock to see all your Bitwarden logins.</value>
+    <comment>Hint under the unlock field of a connected Bitwarden account. Keep Bitwarden as written</comment>
   </data>
   <data name="CredentialVerification" xml:space="preserve">
     <value>Verification code</value>
-    <comment>Field for the code used to sign in to the password manager</comment>
+    <comment>Field label and accessible name: the code Bitwarden asks for when signing in on a new device</comment>
   </data>
   <data name="CredentialVerificationHint" xml:space="preserve">
     <value>Enter the code from your authenticator app or email.</value>
-    <comment>Prompt when the password manager asks for a verification code</comment>
-  </data>
-  <data name="CredentialWorkspaceOnly" xml:space="preserve">
-    <value>{workspace} only</value>
-    <comment>Scope label for a private store, workspace is the name of its workspace</comment>
+    <comment>Hint above the Verification code field</comment>
   </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Direct. Workspace traffic uses this computer's own network.</value>
@@ -4119,5 +4323,533 @@
   <data name="WorkspacesMenuTerminateItem" xml:space="preserve">
     <value>Terminate {name}…</value>
     <comment>Accessible name of a Terminate Workspace submenu item; name is the workspace name</comment>
+  </data>
+  <data name="CredentialTitle" xml:space="preserve">
+    <value>Logins</value>
+    <comment>Title of the drawer that lists saved logins, and of the toolbar button that opens it</comment>
+  </data>
+  <data name="CredentialMore" xml:space="preserve">
+    <value>More</value>
+    <comment>Name of the “…” button that opens a menu with less common actions</comment>
+  </data>
+  <data name="CredentialConnectNamed" xml:space="preserve">
+    <value>Connect {manager}</value>
+    <comment>Title of the form that connects a password manager. {manager} is a product name</comment>
+  </data>
+  <data name="CredentialChooseManager" xml:space="preserve">
+    <value>Where do you keep your logins?</value>
+    <comment>Question above the list of password managers that can be connected</comment>
+  </data>
+  <data name="CredentialInstalled" xml:space="preserve">
+    <value>Installed</value>
+    <comment>Status of a password manager in the list of the ones that can be connected</comment>
+  </data>
+  <data name="CredentialNeedsSetup" xml:space="preserve">
+    <value>Needs setup</value>
+    <comment>Status of a password manager whose tools Asura didn’t find</comment>
+  </data>
+  <data name="CredentialAboutOnePassword" xml:space="preserve">
+    <value>Approve access in the 1Password app.</value>
+    <comment>What connecting 1Password needs, under its name. Keep 1Password as written</comment>
+  </data>
+  <data name="CredentialAboutBitwarden" xml:space="preserve">
+    <value>Sign in with your email address and master password.</value>
+    <comment>What connecting Bitwarden needs, under its name</comment>
+  </data>
+  <data name="CredentialAboutDatabase" xml:space="preserve">
+    <value>Open a database file with its passphrase.</value>
+    <comment>What connecting a KeePassXC database file needs, under its name</comment>
+  </data>
+  <data name="CredentialAboutBrowser" xml:space="preserve">
+    <value>Ask the KeePassXC app for logins for the open site.</value>
+    <comment>What connecting the KeePassXC app does, under its name. Keep KeePassXC as written</comment>
+  </data>
+  <data name="CredentialAboutLocal" xml:space="preserve">
+    <value>Asura saves these logins itself. There’s nothing to set up.</value>
+    <comment>Describes Asura’s own logins in the list of password managers. Keep Asura as written</comment>
+  </data>
+  <data name="CredentialEmptyTitle" xml:space="preserve">
+    <value>No logins yet</value>
+    <comment>Heading when nothing is saved and no password manager is connected</comment>
+  </data>
+  <data name="CredentialEmptyBody" xml:space="preserve">
+    <value>Connect the password manager you already use, or save a login in Asura.</value>
+    <comment>Text under the heading No logins yet. Keep Asura as written</comment>
+  </data>
+  <data name="CredentialEmptySite" xml:space="preserve">
+    <value>No logins for {site}</value>
+    <comment>Heading when no saved login matches the open page. {site} is a host name</comment>
+  </data>
+  <data name="CredentialEmptySiteBody" xml:space="preserve">
+    <value>Save one here, or look in a password manager.</value>
+    <comment>Text under the heading that says there are no logins for a site</comment>
+  </data>
+  <data name="CredentialEmptySearch" xml:space="preserve">
+    <value>No logins match “{query}”</value>
+    <comment>Heading when a search finds nothing. {query} is what the person typed</comment>
+  </data>
+  <data name="CredentialEmptySearchBody" xml:space="preserve">
+    <value>Check the spelling, or unlock the password manager that has it.</value>
+    <comment>Text under the heading for a search that found nothing</comment>
+  </data>
+  <data name="CredentialEmptyFavorites" xml:space="preserve">
+    <value>No favorites yet</value>
+    <comment>Heading of the empty Favorites list</comment>
+  </data>
+  <data name="CredentialEmptyFavoritesBody" xml:space="preserve">
+    <value>Choose the star on a login to keep it here.</value>
+    <comment>Text under the heading No favorites yet</comment>
+  </data>
+  <data name="CredentialEmptyUse" xml:space="preserve">
+    <value>No logins in use</value>
+    <comment>Heading of the empty In Use list</comment>
+  </data>
+  <data name="CredentialEmptyUseBody" xml:space="preserve">
+    <value>Logins for websites and for your connections show up here.</value>
+    <comment>Text under the heading No logins in use</comment>
+  </data>
+  <data name="CredentialEmptyManager" xml:space="preserve">
+    <value>Nothing added from {name} yet</value>
+    <comment>Heading when no login from this password manager is in Asura. {name} is the one the person gave it</comment>
+  </data>
+  <data name="CredentialEmptyManagerBody" xml:space="preserve">
+    <value>Find a login to use it in Asura. Its password stays in {manager}.</value>
+    <comment>Text under the heading that says nothing was added. {manager} is a product name. Keep Asura as written</comment>
+  </data>
+  <data name="CredentialEmptyLocal" xml:space="preserve">
+    <value>No logins in {name} yet</value>
+    <comment>Heading of an empty list of Asura’s own logins. {name} is the name a person gave the list, or the system’s secret store, such as Keychain</comment>
+  </data>
+  <data name="CredentialEmptyLocalBody" xml:space="preserve">
+    <value>Choose “New Login…” to save one.</value>
+    <comment>Text under the heading for an empty list of Asura’s own logins. “New Login…” is a button: use the text of CredentialNewLogin</comment>
+  </data>
+  <data name="CredentialVaultEmptyBody" xml:space="preserve">
+    <value>Asura lists website logins. It leaves out deleted ones and those that ask for your master password again.</value>
+    <comment>Text under the heading that says Bitwarden has no logins to show. Keep Asura as written</comment>
+  </data>
+  <data name="CredentialForSite" xml:space="preserve">
+    <value>For this site</value>
+    <comment>Heading above the logins that match the open website</comment>
+  </data>
+  <data name="CredentialForConnection" xml:space="preserve">
+    <value>For this connection</value>
+    <comment>Heading above the logins that match the open database connection</comment>
+  </data>
+  <data name="CredentialNotChecked" xml:space="preserve">
+    <value>Not checked yet</value>
+    <comment>Status of a password manager app that Asura hasn’t asked for logins for this site</comment>
+  </data>
+  <data name="CredentialCheck" xml:space="preserve">
+    <value>Find Logins</value>
+    <comment>Button beside the name of 1Password or KeePassXC. Asks that app for logins for the open website; the app may ask the person to approve. Keep it to two or three short words: the button shares a narrow row with the app’s name</comment>
+  </data>
+  <data name="CredentialNoFileLogins" xml:space="preserve">
+    <value>This database has no logins.</value>
+    <comment>Shown after a KeePassXC database opened and it is empty</comment>
+  </data>
+  <data name="CredentialManagerLocked" xml:space="preserve">
+    <value>Unlock {name}</value>
+    <comment>Heading above the unlock field. {name} is the name a person gave the password manager, such as Bitwarden</comment>
+  </data>
+  <data name="CredentialManagerOpen" xml:space="preserve">
+    <value>{name} is unlocked</value>
+    <comment>Heading of an open password manager whose logins aren’t listed yet. {name} is the name a person gave the password manager, such as Bitwarden</comment>
+  </data>
+  <data name="CredentialManagerSignedOut" xml:space="preserve">
+    <value>You’re signed out of {name}</value>
+    <comment>Heading above the Sign In button. {name} is the name a person gave the password manager, such as Bitwarden</comment>
+  </data>
+  <data name="CredentialShowLogins" xml:space="preserve">
+    <value>Show Logins</value>
+    <comment>Button that lists the logins of an unlocked password manager</comment>
+  </data>
+  <data name="CredentialDetails" xml:space="preserve">
+    <value>Show Details</value>
+    <comment>Menu item that shows the status, availability and login count of a password manager</comment>
+  </data>
+  <data name="CredentialStatus" xml:space="preserve">
+    <value>Status</value>
+    <comment>Label for whether a password manager is locked or unlocked</comment>
+  </data>
+  <data name="CredentialSavedCount" xml:space="preserve">
+    <value>Logins in Asura</value>
+    <comment>Label for how many logins of this password manager were added to Asura, not logins for signing in to Asura. Keep Asura as written</comment>
+  </data>
+  <data name="CredentialRemoveBlocked" xml:space="preserve">
+    <value>To remove {name}, first remove its logins from Asura.</value>
+    <comment>Why “Remove from Asura…” can’t be chosen: Asura still lists logins from it. {name} is the name a person gave the password manager, such as Bitwarden. Keep Asura as written</comment>
+  </data>
+  <data name="CredentialRemoveLocked" xml:space="preserve">
+    <value>To remove {name}, unlock it first.</value>
+    <comment>Why “Remove from Asura…” can’t be chosen: it is locked. {name} is the name a person gave the password manager, such as Bitwarden</comment>
+  </data>
+  <data name="CredentialQuickOff" xml:space="preserve">
+    <value>Asura asks for your master password each time.</value>
+    <comment>What the Off choice of quick unlock means. Keep Asura as written</comment>
+  </data>
+  <data name="CredentialQuickPinHint" xml:space="preserve">
+    <value>This PIN opens Bitwarden in Asura for 15 minutes. That ends sooner if you lock Bitwarden here or quit Asura.</value>
+    <comment>What the PIN choice of quick unlock means. “here” is Asura’s logins drawer: locking the Bitwarden app changes nothing. Keep Asura and Bitwarden as written</comment>
+  </data>
+  <data name="CredentialQuickSensorHint" xml:space="preserve">
+    <value>{method} opens Bitwarden in Asura for 15 minutes. That ends sooner if you lock Bitwarden here or quit Asura.</value>
+    <comment>What the sensor choice of quick unlock means where it isn’t kept. {method} is the system’s name for its sensor, such as Windows Hello. “here” is Asura’s logins drawer. Keep Asura and Bitwarden as written</comment>
+  </data>
+  <data name="CredentialQuickKeepHint" xml:space="preserve">
+    <value>Anyone who uses this computer can open Bitwarden in Asura for 15 minutes. That ends sooner if you lock Bitwarden here or quit Asura.</value>
+    <comment>What the Keep Unlocked choice of quick unlock means. “here” is Asura’s logins drawer. Keep Asura and Bitwarden as written</comment>
+  </data>
+  <data name="CredentialFillQuestion" xml:space="preserve">
+    <value>Fill this login on {site}?</value>
+    <comment>Title of the step that approves filling a login’s password, with its username when the page asks for both. {site} is a host name. Compare CredentialFillUsernameQuestion and CredentialFillCodeQuestion</comment>
+  </data>
+  <data name="CredentialFillUsernameQuestion" xml:space="preserve">
+    <value>Fill the username on {site}?</value>
+    <comment>Title of the step that approves filling only a username. {site} is a host name</comment>
+  </data>
+  <data name="CredentialFillCodeQuestion" xml:space="preserve">
+    <value>Fill the code on {site}?</value>
+    <comment>Title of the step that approves filling a one-time code. {site} is a host name</comment>
+  </data>
+  <data name="CredentialTestQuestion" xml:space="preserve">
+    <value>Test this login with {site}?</value>
+    <comment>Title of the step that approves testing a database connection. {site} is the database address</comment>
+  </data>
+  <data name="CredentialWillFill" xml:space="preserve">
+    <value>Will fill</value>
+    <comment>Heading above the values that Asura puts into the page after approval</comment>
+  </data>
+  <data name="CredentialFrom" xml:space="preserve">
+    <value>From</value>
+    <comment>Row label before the name of the password manager a login comes from. The name stands at the other end of the row, so the label must read well alone, not run on into it</comment>
+  </data>
+  <data name="CredentialSuggested" xml:space="preserve">
+    <value>KeePassXC picked this login by its own rules, which can include other sites. Check that it’s the one you want.</value>
+    <comment>Caution on the step that approves a fill. Keep KeePassXC as written</comment>
+  </data>
+  <data name="CredentialSiteDiffers" xml:space="preserve">
+    <value>This login is for {saved}. You’re on {current}, so Asura won’t fill it here.</value>
+    <comment>Explains why a login can’t be filled. {saved} is the login’s site and {current} is the open one, both host names. Keep Asura as written</comment>
+  </data>
+  <data name="CredentialUseInvite" xml:space="preserve">
+    <value>Choose “Use with Connection…” to have this connection list this login first. This applies only in this workspace.</value>
+    <comment>Hint under the heading “Can be used with” and the name of a database connection. “Use with Connection…” is a button: use the text of CredentialLink</comment>
+  </data>
+  <data name="CredentialTestUse" xml:space="preserve">
+    <value>Test…</value>
+    <comment>Button that opens the step where the person approves testing a connection</comment>
+  </data>
+  <data name="CredentialAddNow" xml:space="preserve">
+    <value>Add to Logins</value>
+    <comment>Button that adds a password manager’s login to Asura’s list in one step</comment>
+  </data>
+  <data name="CredentialManualAsk" xml:space="preserve">
+    <value>Enter Manually…</value>
+    <comment>Menu item. Opens the step titled Enter Manually</comment>
+  </data>
+  <data name="CredentialConnectTitle" xml:space="preserve">
+    <value>Connect Password Manager</value>
+    <comment>Title of the step where the person chooses which password manager to connect</comment>
+  </data>
+  <data name="CredentialFindTitle" xml:space="preserve">
+    <value>Find Login</value>
+    <comment>Title of the step that searches one password manager</comment>
+  </data>
+  <data name="CredentialFavorites" xml:space="preserve">
+    <value>Favorites</value>
+    <comment>Filter in the logins library that lists starred logins, and the title of that list. For one starred login, see CredentialFavorite</comment>
+  </data>
+  <data name="CredentialFavorite" xml:space="preserve">
+    <value>Favorite</value>
+    <comment>What a screen reader and a tooltip say of one login that has a star, after its title. For the filter, see CredentialFavorites</comment>
+  </data>
+  <data name="CredentialAddFavorite" xml:space="preserve">
+    <value>Add to Favorites</value>
+    <comment>Menu item. Marks a login with a star</comment>
+  </data>
+  <data name="CredentialRemoveFavorite" xml:space="preserve">
+    <value>Remove from Favorites</value>
+    <comment>Menu item. Takes the star off a login</comment>
+  </data>
+  <data name="CredentialLoginTitle" xml:space="preserve">
+    <value>Title</value>
+    <comment>Label of the field for a login’s name in the login form</comment>
+  </data>
+  <data name="CredentialWebsite" xml:space="preserve">
+    <value>Website</value>
+    <comment>Label for the address of the site a login belongs to, in the login form and in a login’s details</comment>
+  </data>
+  <data name="CredentialNoResults" xml:space="preserve">
+    <value>No logins found</value>
+    <comment>Shown when a search in a password manager finds nothing</comment>
+  </data>
+  <data name="CredentialEmptyAdded" xml:space="preserve">
+    <value>Nothing added to Asura yet</value>
+    <comment>Heading of the empty All Logins list when a password manager is connected. Keep Asura as written</comment>
+  </data>
+  <data name="CredentialEmptyAddedBody" xml:space="preserve">
+    <value>Choose a password manager to find its logins, or choose “New Login…”.</value>
+    <comment>Text under the heading Nothing added to Asura yet. “New Login…” is a button: use the text of CredentialNewLogin</comment>
+  </data>
+  <data name="CredentialNeverSaved" xml:space="preserve">
+    <value>Asura never saves your master password.</value>
+    <comment>Hint in the form that connects Bitwarden. Keep Asura as written</comment>
+  </data>
+  <data name="CredentialUsernameNext" xml:space="preserve">
+    <value>Username filled. Continue on the page, then choose “Fill Login”.</value>
+    <comment>Shown after filling only a username. “Fill Login” is a button: use the text of CredentialFill</comment>
+  </data>
+  <data name="CredentialUsernameFilled" xml:space="preserve">
+    <value>Username filled. Continue on the page.</value>
+    <comment>Status under the browser page after the logins drawer filled a username and closed</comment>
+  </data>
+  <data name="CredentialLoginFilled" xml:space="preserve">
+    <value>Login filled. Continue on the page.</value>
+    <comment>Status under the browser page after the logins drawer filled a login and closed</comment>
+  </data>
+  <data name="CredentialCodeFilled" xml:space="preserve">
+    <value>Code filled. Continue on the page.</value>
+    <comment>Status under the browser page after the logins drawer filled a one-time code and closed</comment>
+  </data>
+  <data name="CredentialDeleted" xml:space="preserve">
+    <value>Login deleted.</value>
+    <comment>Confirmation after deleting a login that Asura itself stored</comment>
+  </data>
+  <data name="CredentialRemoved" xml:space="preserve">
+    <value>“{name}” is no longer in Asura.</value>
+    <comment>Confirmation after Remove from Asura. {name} is the title of a login or the name a person gave a password manager, so avoid words that agree with one of them. Keep Asura as written</comment>
+  </data>
+  <data name="CredentialChooseSaved" xml:space="preserve">
+    <value>Choose a saved login</value>
+    <comment>Name of the key button in the database password prompt. It opens the logins drawer</comment>
+  </data>
+  <data name="CredentialConnectTip" xml:space="preserve">
+    <value>Connect a password manager</value>
+    <comment>Tooltip and accessible name of the “+” button beside the “Password managers” heading in the sidebar</comment>
+  </data>
+  <data name="CredentialScopeAll" xml:space="preserve">
+    <value>All Workspaces</value>
+    <comment>Choice in the “Available in” menu: the login or password manager can be used in every workspace. The other choice is the name of one workspace</comment>
+  </data>
+  <data name="CredentialThisWorkspace" xml:space="preserve">
+    <value>This workspace</value>
+    <comment>Stands in for a workspace’s name when it isn’t known, next to a login and in the “Available in” menu</comment>
+  </data>
+  <data name="CredentialKeePassApp" xml:space="preserve">
+    <value>KeePassXC app</value>
+    <comment>Name of one way to connect KeePassXC: through the app while it is open. Shown in the list of password managers and in details. Compare CredentialKeePassFile. Keep KeePassXC as written</comment>
+  </data>
+  <data name="CredentialKeePassFile" xml:space="preserve">
+    <value>KeePassXC file</value>
+    <comment>Name of one way to connect KeePassXC: by opening its database file. Shown in the list of password managers and in details. Compare CredentialKeePassApp. Keep KeePassXC as written</comment>
+  </data>
+  <data name="CredentialCodeSet" xml:space="preserve">
+    <value>Set up</value>
+    <comment>Value of the “One-time code” row in a login’s details: this login can produce one-time codes</comment>
+  </data>
+  <data name="CredentialCodeExpires" xml:space="preserve">
+    <value>{seconds, plural, one {Code expires in # second.} other {Code expires in # seconds.}}</value>
+    <comment>Countdown on the step that approves filling a one-time code. {seconds} is a whole number from 1 to 30</comment>
+  </data>
+  <data name="CredentialConnectionsTitle" xml:space="preserve">
+    <value>Connections</value>
+    <comment>Title of the step that shows which saved database connections use which logins</comment>
+  </data>
+  <data name="CredentialConnection" xml:space="preserve">
+    <value>Connection</value>
+    <comment>Heading above a database connection in a login’s details, and the accessible name of the menu that chooses a connection</comment>
+  </data>
+  <data name="CredentialDatabasePanel" xml:space="preserve">
+    <value>Database</value>
+    <comment>Says that the open panel shows a database. Followed by “ · ” and the workspace’s name</comment>
+  </data>
+  <data name="CredentialBrowserPanel" xml:space="preserve">
+    <value>Browser</value>
+    <comment>Says that the open panel is a browser. Followed by “ · ” and the workspace’s name</comment>
+  </data>
+  <data name="CredentialLibraryTitle" xml:space="preserve">
+    <value>Manage Logins</value>
+    <comment>Title of the full list of logins, opened with the button Manage Logins</comment>
+  </data>
+  <data name="CredentialLinkStopped" xml:space="preserve">
+    <value>The connection no longer uses this login.</value>
+    <comment>Status after a database connection stopped using a login</comment>
+  </data>
+  <data name="CredentialUnlocksOnUse" xml:space="preserve">
+    <value>Unlocks when used</value>
+    <comment>Status of a password manager that isn’t open, while the logins added from it are listed. Asura asks for its password only when one of them is used</comment>
+  </data>
+  <data name="CredentialUnlockFirst" xml:space="preserve">
+    <value>Your logins are locked. Unlock them, then try again.</value>
+    <comment>Error when a person adds a login while everything it could be saved in is locked</comment>
+  </data>
+  <data name="CredentialLoginHeading" xml:space="preserve">
+    <value>Login details</value>
+    <comment>Heading above the username, password and one-time code rows in a login’s details</comment>
+  </data>
+  <data name="CredentialNewLoginTitle" xml:space="preserve">
+    <value>New Login</value>
+    <comment>Title of the form for a login that Asura saves itself</comment>
+  </data>
+  <data name="CredentialNewLoginTip" xml:space="preserve">
+    <value>New login</value>
+    <comment>Tooltip and accessible name of the “+” button that opens the New Login form</comment>
+  </data>
+  <data name="CredentialEditTitle" xml:space="preserve">
+    <value>Edit Login</value>
+    <comment>Title of the form that changes a saved login</comment>
+  </data>
+  <data name="CredentialCheckAgain" xml:space="preserve">
+    <value>Check Again</value>
+    <comment>Button. Looks again for a sign-in form on the page, or for a password manager’s tool that was missing</comment>
+  </data>
+  <data name="CredentialPasskeyTitle" xml:space="preserve">
+    <value>Use a Passkey</value>
+    <comment>Title of the step that opens the website in the default browser</comment>
+  </data>
+  <data name="CredentialOpenBrowser" xml:space="preserve">
+    <value>Open Browser</value>
+    <comment>Main button on the Use a Passkey step. Opens the website in the default browser</comment>
+  </data>
+  <data name="CredentialFile" xml:space="preserve">
+    <value>Database file</value>
+    <comment>Label: the KeePassXC database file on this computer. Used in the form that connects it and in a login’s details</comment>
+  </data>
+  <data name="CredentialChooseFile" xml:space="preserve">
+    <value>Choose a file</value>
+    <comment>Tooltip and accessible name of the folder button beside the Database file field</comment>
+  </data>
+  <data name="CredentialChooseFileTitle" xml:space="preserve">
+    <value>Choose a KeePassXC Database</value>
+    <comment>Title of the system’s window for choosing a file. Keep KeePassXC as written</comment>
+  </data>
+  <data name="CredentialPassphrase" xml:space="preserve">
+    <value>Database passphrase</value>
+    <comment>Field label and accessible name: the passphrase that opens a KeePassXC database file</comment>
+  </data>
+  <data name="CredentialFilter" xml:space="preserve">
+    <value>Logins to show</value>
+    <comment>Accessible name of the menu that filters the list of logins in a small window</comment>
+  </data>
+  <data name="CredentialPinField" xml:space="preserve">
+    <value>Quick unlock PIN</value>
+    <comment>Field label and accessible name: the PIN the person made up for quick unlock. It isn’t the PIN that locks Asura</comment>
+  </data>
+  <data name="CredentialRepeatPin" xml:space="preserve">
+    <value>Repeat the PIN</value>
+    <comment>Placeholder and accessible name of the field under New PIN</comment>
+  </data>
+  <data name="CredentialPinRule" xml:space="preserve">
+    <value>The PIN must have 6 to 12 digits.</value>
+    <comment>Error under the New PIN field</comment>
+  </data>
+  <data name="CredentialPinMismatch" xml:space="preserve">
+    <value>The PINs don’t match. Repeat the PIN again.</value>
+    <comment>Error under the New PIN field when the second one differs</comment>
+  </data>
+  <data name="CredentialPinRefused" xml:space="preserve">
+    <value>Couldn’t unlock with this PIN. Try again.</value>
+    <comment>Error under the Quick unlock PIN field</comment>
+  </data>
+  <data name="CredentialUnlockWith" xml:space="preserve">
+    <value>Unlock with {method}</value>
+    <comment>Main button that unlocks a password manager. {method} is the system’s name for its sensor, such as Touch ID or Windows Hello</comment>
+  </data>
+  <data name="CredentialNoLongerMatches" xml:space="preserve">
+    <value>This login no longer matches the open site. Look for it again.</value>
+    <comment>Error when a password manager no longer returns the chosen login for the open website</comment>
+  </data>
+  <data name="CredentialTouchOff" xml:space="preserve">
+    <value>Touch ID no longer opens Bitwarden in Asura.</value>
+    <comment>Status after the menu item Turn Off Touch ID. Keep Asura, Bitwarden and Touch ID as written</comment>
+  </data>
+  <data name="CredentialWorking" xml:space="preserve">
+    <value>Working…</value>
+    <comment>Progress at the bottom of the logins drawer while Asura reads or saves something itself</comment>
+  </data>
+  <data name="CredentialLoadFailed" xml:space="preserve">
+    <value>Couldn’t open your logins. Close “Logins”, then try again.</value>
+    <comment>Error when Asura can’t read the list of logins. “Logins” in quotation marks is the title of the drawer that shows this message: use the text of CredentialTitle</comment>
+  </data>
+  <data name="CredentialCantSave" xml:space="preserve">
+    <value>Asura can’t save logins right now. Unlock {store}, then try again.</value>
+    <comment>Error when the system’s secret store can’t be used. {store} is its name, such as Keychain. Keep Asura as written</comment>
+  </data>
+  <data name="CredentialSaved" xml:space="preserve">
+    <value>Login saved.</value>
+    <comment>Status after the form of a login was saved</comment>
+  </data>
+  <data name="CredentialAdded" xml:space="preserve">
+    <value>Added to Logins.</value>
+    <comment>Status after one login from a password manager was added to Asura’s list. It always speaks of a login</comment>
+  </data>
+  <data name="CredentialConnect" xml:space="preserve">
+    <value>Connect</value>
+    <comment>Main button of the form that connects a password manager</comment>
+  </data>
+  <data name="CredentialVerify" xml:space="preserve">
+    <value>Sign In</value>
+    <comment>Main button on the step where the person types a verification code. Finishes signing in to Bitwarden</comment>
+  </data>
+  <data name="CredentialVerificationTitle" xml:space="preserve">
+    <value>Verification Code</value>
+    <comment>Title of the step where the person types a verification code</comment>
+  </data>
+  <data name="CredentialFindAccounts" xml:space="preserve">
+    <value>Find Accounts</value>
+    <comment>Button. Asks 1Password for its accounts</comment>
+  </data>
+  <data name="CredentialSignedOut" xml:space="preserve">
+    <value>Signed out</value>
+    <comment>Status of a Bitwarden connection that isn’t signed in</comment>
+  </data>
+  <data name="CredentialSignOutDone" xml:space="preserve">
+    <value>You’re signed out of Bitwarden.</value>
+    <comment>Status after signing out of Bitwarden. Keep Bitwarden as written</comment>
+  </data>
+  <data name="CredentialRefresh" xml:space="preserve">
+    <value>Refresh logins</value>
+    <comment>Tooltip and accessible name of the button that reads a password manager’s logins again</comment>
+  </data>
+  <data name="CredentialReadOnly" xml:space="preserve">
+    <value>Asura never changes this file.</value>
+    <comment>Note under the list of logins from a KeePassXC database file. Keep Asura as written</comment>
+  </data>
+  <data name="CredentialTest" xml:space="preserve">
+    <value>Test Connection</value>
+    <comment>Main button on the step that approves testing a login with a database connection</comment>
+  </data>
+  <data name="CredentialTestPassed" xml:space="preserve">
+    <value>The login works. This panel stays disconnected.</value>
+    <comment>Status after a login was tested with a database connection</comment>
+  </data>
+  <data name="CredentialCanBeUsedWith" xml:space="preserve">
+    <value>Can be used with</value>
+    <comment>Heading above the one database connection that could use this login but doesn’t yet</comment>
+  </data>
+  <data name="CredentialFillsOn" xml:space="preserve">
+    <value>Fills on</value>
+    <comment>Heading above the address of the only website this login can be filled on</comment>
+  </data>
+  <data name="CredentialSiteTip" xml:space="preserve">
+    <value>Logins for this site</value>
+    <comment>Tooltip and accessible name of the key button in a browser panel. Opens the logins drawer</comment>
+  </data>
+  <data name="CredentialSiteMenu" xml:space="preserve">
+    <value>Logins for This Site</value>
+    <comment>Menu item that stands in for the key button when a browser panel is narrow. Opens the logins drawer</comment>
+  </data>
+  <data name="CredentialAddFavoriteTip" xml:space="preserve">
+    <value>Add to favorites</value>
+    <comment>Tooltip and accessible name of the star button on a login without a star</comment>
+  </data>
+  <data name="CredentialRemoveFavoriteTip" xml:space="preserve">
+    <value>Remove from favorites</value>
+    <comment>Tooltip and accessible name of the star button on a login with a star</comment>
+  </data>
+  <data name="CredentialFindTip" xml:space="preserve">
+    <value>Find a login</value>
+    <comment>Tooltip and accessible name of the “+” button while one password manager is chosen. Opens the step that searches it</comment>
   </data>
 </root>

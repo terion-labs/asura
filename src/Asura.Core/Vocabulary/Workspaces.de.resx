@@ -238,22 +238,19 @@
     <value>Diese Verbindung ist nicht mehr verfügbar. Wählen Sie eine andere Verbindung.</value>
   </data>
   <data name="CredentialAccount" xml:space="preserve">
-    <value>Konto-ID</value>
-  </data>
-  <data name="CredentialAccountChanged" xml:space="preserve">
-    <value>Dieses Konto passt nicht zum gespeicherten Tresor.</value>
+    <value>Konto</value>
   </data>
   <data name="CredentialAccountHint" xml:space="preserve">
-    <value>Aktiviere in 1Password die Integration mit der Desktop-App und aktualisiere die Kontoliste.</value>
+    <value>Öffnen Sie in 1Password „Einstellungen“ › „Entwickler“ und aktivieren Sie „Mit 1Password CLI integrieren“.</value>
   </data>
   <data name="CredentialAddStore" xml:space="preserve">
-    <value>Tresor hinzufügen</value>
+    <value>Passwortmanager verbinden…</value>
   </data>
   <data name="CredentialAddress" xml:space="preserve">
-    <value>HTTPS</value>
+    <value>https://example.com</value>
   </data>
   <data name="CredentialAllEntries" xml:space="preserve">
-    <value>Alle Einträge</value>
+    <value>Alle Logins</value>
   </data>
   <data name="CredentialAllWorkspaces" xml:space="preserve">
     <value>Alle Arbeitsbereiche</value>
@@ -262,28 +259,16 @@
     <value>Bitwarden</value>
   </data>
   <data name="CredentialBitwardenHint" xml:space="preserve">
-    <value>Öffne den Eintrag im Browser und gib dann hier das Passwort oder den Code ein. Asura speichert die Eingabe nicht.</value>
-  </data>
-  <data name="CredentialBitwardenLink" xml:space="preserve">
-    <value>Link zum Bitwarden-Eintrag</value>
+    <value>Öffnen Sie den Login in Bitwarden und geben Sie dann hier das Passwort oder den Code ein. Asura speichert Ihre Eingabe nicht.</value>
   </data>
   <data name="CredentialBitwardenOpen" xml:space="preserve">
-    <value>Eintrag in Bitwarden öffnen</value>
+    <value>In Bitwarden öffnen</value>
   </data>
   <data name="CredentialBitwardenSignIn" xml:space="preserve">
-    <value>Melde dich mit der Bitwarden CLI an. Asura lässt den Tresor nur entsperrt, solange dieser Bereich geöffnet ist.</value>
-  </data>
-  <data name="CredentialBrowserHint" xml:space="preserve">
-    <value>Wähle einen Login für diese Website.</value>
+    <value>Melden Sie sich bei Bitwarden an, um die Logins hier zu verwenden.</value>
   </data>
   <data name="CredentialCode" xml:space="preserve">
     <value>Einmalcode</value>
-  </data>
-  <data name="CredentialCodeTime" xml:space="preserve">
-    <value>Code läuft in {seconds} s ab.</value>
-  </data>
-  <data name="CredentialConnectFailed" xml:space="preserve">
-    <value>Verbindung fehlgeschlagen. Prüfe dein Netzwerk und deinen Passwortmanager und versuche es erneut.</value>
   </data>
   <data name="CredentialConnections" xml:space="preserve">
     <value>Verbindungen…</value>
@@ -292,25 +277,16 @@
     <value>PostgreSQL</value>
   </data>
   <data name="CredentialDatabaseHint" xml:space="preserve">
-    <value>Teste die Verbindung mit geprüftem TLS. Das Panel bleibt getrennt.</value>
-  </data>
-  <data name="CredentialDeletePrompt" xml:space="preserve">
-    <value>Diesen Login aus Asura löschen?</value>
-  </data>
-  <data name="CredentialDisconnectPrompt" xml:space="preserve">
-    <value>In allen Arbeitsbereichen dieses Asura-Profils von Bitwarden abmelden? Gespeicherte Logins bleiben verknüpft.</value>
+    <value>Asura meldet sich einmal über eine geprüfte, verschlüsselte Verbindung an und trennt sie dann.</value>
   </data>
   <data name="CredentialEmail" xml:space="preserve">
     <value>E-Mail-Adresse</value>
   </data>
   <data name="CredentialEntryCount" xml:space="preserve">
-    <value>Einträge · {count, number}</value>
-  </data>
-  <data name="CredentialFailed" xml:space="preserve">
-    <value>Dieser Login konnte nicht verwendet werden. Prüfe den Eintrag und entsperre den zugehörigen Tresor.</value>
+    <value>{count, plural, one {# Login} other {# Logins}}</value>
   </data>
   <data name="CredentialFill" xml:space="preserve">
-    <value>Ausfüllen</value>
+    <value>Login ausfüllen</value>
   </data>
   <data name="CredentialFillCode" xml:space="preserve">
     <value>Code ausfüllen</value>
@@ -319,25 +295,22 @@
     <value>Benutzernamen ausfüllen</value>
   </data>
   <data name="CredentialFindHint" xml:space="preserve">
-    <value>Wähle einen Login zum Verknüpfen aus. Das Passwort bleibt im Passwortmanager.</value>
+    <value>Wählen Sie einen Login zum Hinzufügen aus. Das Passwort bleibt im Passwortmanager.</value>
   </data>
   <data name="CredentialFindLogin" xml:space="preserve">
-    <value>Login suchen</value>
+    <value>Login suchen…</value>
   </data>
   <data name="CredentialFormHint" xml:space="preserve">
-    <value>Ausfüllen, ohne abzusenden. Die Seite kann diese Werte lesen.</value>
+    <value>Asura füllt dieses Formular aus, sendet es aber nicht ab. Die Seite kann die ausgefüllten Werte lesen. KI-Agenten können dieses Browser-Panel danach nicht mehr verwenden.</value>
   </data>
   <data name="CredentialHint" xml:space="preserve">
-    <value>Öffne eine HTTPS-Anmeldeseite oder wähle eine gespeicherte PostgreSQL-Verbindung.</value>
+    <value>Um einen Login zu verwenden, öffnen Sie eine PostgreSQL-Verbindung oder eine Anmeldeseite, deren Adresse mit https:// beginnt.</value>
   </data>
   <data name="CredentialInUse" xml:space="preserve">
     <value>In Verwendung</value>
   </data>
   <data name="CredentialIncorrectEntry" xml:space="preserve">
-    <value>Prüfe die Anmeldedaten und den Einrichtungsschlüssel.</value>
-  </data>
-  <data name="CredentialItem" xml:space="preserve">
-    <value>Tresor-ID / Eintrags-ID</value>
+    <value>Asura kann diese Angaben nicht speichern. Prüfen Sie jedes Feld und versuchen Sie es erneut.</value>
   </data>
   <data name="CredentialKeePass" xml:space="preserve">
     <value>KeePassXC</value>
@@ -346,34 +319,28 @@
     <value>Leer lassen, um das aktuelle Passwort zu behalten.</value>
   </data>
   <data name="CredentialKeepassChoose" xml:space="preserve">
-    <value>Wähle eine Datenbank aus und gib ihre Passphrase ein, um die Logins zu durchsuchen.</value>
+    <value>Wählen Sie Ihre KeePassXC-Datenbankdatei aus und geben Sie die Passphrase ein.</value>
   </data>
   <data name="CredentialLibrary" xml:space="preserve">
-    <value>Tresore und Einträge</value>
+    <value>Logins verwalten</value>
   </data>
   <data name="CredentialLink" xml:space="preserve">
-    <value>Mit Verbindung verknüpfen…</value>
+    <value>Mit Verbindung verwenden…</value>
   </data>
   <data name="CredentialLinkHint" xml:space="preserve">
-    <value>Nur dieser Arbeitsbereich kann diese Verknüpfung verwenden.</value>
+    <value>Dies gilt nur in diesem Arbeitsbereich.</value>
   </data>
   <data name="CredentialLinkLogin" xml:space="preserve">
-    <value>Login verknüpfen</value>
+    <value>Zu Logins hinzufügen…</value>
   </data>
   <data name="CredentialLinkReview" xml:space="preserve">
-    <value>Diesen Login verknüpfen?</value>
+    <value>Diesen Login mit „{connection}“ verwenden?</value>
   </data>
   <data name="CredentialLinkSaved" xml:space="preserve">
-    <value>Login verknüpft.</value>
-  </data>
-  <data name="CredentialLinkedItems" xml:space="preserve">
-    <value>Verknüpfte Einträge</value>
+    <value>Die Verbindung verwendet jetzt diesen Login.</value>
   </data>
   <data name="CredentialLocalOnly" xml:space="preserve">
-    <value>Nur Asura-Zugangsdaten</value>
-  </data>
-  <data name="CredentialLock" xml:space="preserve">
-    <value>Tresor sperren</value>
+    <value>Asura bewahrt diese Logins in {store} auf.</value>
   </data>
   <data name="CredentialLockAll" xml:space="preserve">
     <value>Alle sperren</value>
@@ -382,55 +349,37 @@
     <value>Gesperrt</value>
   </data>
   <data name="CredentialLockedStore" xml:space="preserve">
-    <value>Zum Anzeigen der Einträge entsperren.</value>
+    <value>Zum Anzeigen der Logins entsperren.</value>
   </data>
   <data name="CredentialLogin" xml:space="preserve">
     <value>Login</value>
-  </data>
-  <data name="CredentialLoginReview" xml:space="preserve">
-    <value>Login ausfüllen?</value>
   </data>
   <data name="CredentialManual" xml:space="preserve">
     <value>Manuell eingeben</value>
   </data>
   <data name="CredentialManualHint" xml:space="preserve">
-    <value>Fülle dieses Formular aus, ohne den Login zu speichern.</value>
+    <value>Asura füllt dieses Formular aus, ohne es zu speichern oder abzusenden. Die Seite kann die ausgefüllten Werte lesen.</value>
   </data>
   <data name="CredentialMasterPassword" xml:space="preserve">
     <value>Master-Passwort</value>
   </data>
-  <data name="CredentialMatchedSite" xml:space="preserve">
-    <value>Passende Website</value>
-  </data>
   <data name="CredentialMissingHint" xml:space="preserve">
-    <value>Füge einen Benutzernamen hinzu, um beide Felder gemeinsam auszufüllen.</value>
+    <value>Fügen Sie einen Benutzernamen hinzu, um beide Felder gemeinsam auszufüllen.</value>
   </data>
   <data name="CredentialMissingUsername" xml:space="preserve">
-    <value>Benutzernamen hinzufügen</value>
+    <value>Benutzernamen hinzufügen…</value>
   </data>
   <data name="CredentialNewLogin" xml:space="preserve">
-    <value>Neuer Login</value>
+    <value>Neuer Login…</value>
   </data>
   <data name="CredentialNoAccount" xml:space="preserve">
     <value>Kein Benutzername</value>
   </data>
   <data name="CredentialNoConnections" xml:space="preserve">
-    <value>Keine geeigneten PostgreSQL-Verbindungen in diesem Arbeitsbereich.</value>
-  </data>
-  <data name="CredentialNoEntry" xml:space="preserve">
-    <value>Keine Einträge in dieser Ansicht.</value>
+    <value>Noch keine PostgreSQL-Logins. Öffnen Sie eine gespeicherte PostgreSQL-Verbindung und wählen Sie dann „Neuer Login…“.</value>
   </data>
   <data name="CredentialNoForm" xml:space="preserve">
-    <value>Kein passendes Anmeldeformular gefunden. Wenn es mehrere gibt, wähle ein Feld und versuche es erneut.</value>
-  </data>
-  <data name="CredentialNoLink" xml:space="preserve">
-    <value>Keine verknüpften Verbindungen</value>
-  </data>
-  <data name="CredentialNoMatches" xml:space="preserve">
-    <value>Keine gespeicherten Logins für diese Website.</value>
-  </data>
-  <data name="CredentialNoStores" xml:space="preserve">
-    <value>Füge einen Tresor hinzu, um deine Logins zu speichern und zu verwalten.</value>
+    <value>Asura hat kein Anmeldeformular zum Ausfüllen gefunden. Klicken Sie auf der Seite auf das Feld und wählen Sie dann „Erneut prüfen“.</value>
   </data>
   <data name="CredentialNotes" xml:space="preserve">
     <value>Notizen</value>
@@ -439,106 +388,76 @@
     <value>1Password</value>
   </data>
   <data name="CredentialOnlyLinked" xml:space="preserve">
-    <value>Nur in Asura verknüpfte Einträge</value>
+    <value>Zeigt nur die Logins, die Sie zu Asura hinzugefügt haben.</value>
   </data>
   <data name="CredentialOpenSite" xml:space="preserve">
-    <value>Öffne eine HTTPS-Website in einem Browser-Panel, um ihre Logins zu suchen.</value>
-  </data>
-  <data name="CredentialOtpReview" xml:space="preserve">
-    <value>Code ausfüllen?</value>
+    <value>Öffnen Sie eine https://-Website in einem Browser-Panel und suchen Sie dann hier nach ihren Logins.</value>
   </data>
   <data name="CredentialOtpSecret" xml:space="preserve">
-    <value>Einrichtungsschlüssel (Base32)</value>
+    <value>Einrichtungsschlüssel</value>
   </data>
   <data name="CredentialPairHint" xml:space="preserve">
-    <value>Öffne deine Datenbank in KeePassXC, aktiviere die Browser-Integration und bestätige dort die Verbindung.</value>
+    <value>Öffnen Sie Ihre Datenbank in KeePassXC und aktivieren Sie die Browser-Integration. KeePassXC bittet Sie dann, Asura zu genehmigen.</value>
   </data>
   <data name="CredentialPasskey" xml:space="preserve">
-    <value>Passkey im Standardbrowser verwenden</value>
+    <value>Passkey im Browser verwenden…</value>
   </data>
   <data name="CredentialPasskeyNote" xml:space="preserve">
-    <value>Die Website wird im Standardbrowser geöffnet. Du bleibst nur dort angemeldet.</value>
+    <value>Die Website wird in Ihrem Standardbrowser geöffnet. Sie melden sich dort an, nicht in Asura.</value>
   </data>
   <data name="CredentialPath" xml:space="preserve">
-    <value>Gruppe / Eintrag</value>
-  </data>
-  <data name="CredentialProvider" xml:space="preserve">
-    <value>Passwortmanager</value>
+    <value>Ort in KeePassXC</value>
   </data>
   <data name="CredentialRemoveCode" xml:space="preserve">
     <value>Einmalcode entfernen</value>
   </data>
-  <data name="CredentialRemoveStore" xml:space="preserve">
-    <value>Tresor entfernen</value>
-  </data>
-  <data name="CredentialRemoveStorePrompt" xml:space="preserve">
-    <value>Diesen Tresor aus Asura entfernen?</value>
-  </data>
   <data name="CredentialReviewUse" xml:space="preserve">
-    <value>Prüfen…</value>
+    <value>Ausfüllen…</value>
   </data>
   <data name="CredentialScope" xml:space="preserve">
     <value>Verfügbar in</value>
   </data>
   <data name="CredentialSearch" xml:space="preserve">
-    <value>Zugangsdaten suchen</value>
+    <value>Logins suchen</value>
   </data>
   <data name="CredentialSearchHint" xml:space="preserve">
-    <value>Suche nach Name oder Website. Bitwarden sendet jeden Treffer vollständig. Asura speichert nur die ausgewählten Anmeldedaten.</value>
+    <value>Bitwarden sendet jeden Treffer vollständig. Asura behält nur die Angaben des Logins, den Sie auswählen.</value>
   </data>
   <data name="CredentialSearchSite" xml:space="preserve">
-    <value>Nach dieser Website suchen</value>
+    <value>Für diese Website suchen</value>
   </data>
   <data name="CredentialServer" xml:space="preserve">
     <value>Server</value>
   </data>
-  <data name="CredentialShowAll" xml:space="preserve">
-    <value>Alle Einträge anzeigen</value>
-  </data>
   <data name="CredentialShowingUnlocked" xml:space="preserve">
-    <value>Entsperrte Quellen werden angezeigt</value>
+    <value>Entsperren Sie einen Passwortmanager, um alle seine Logins zu sehen.</value>
   </data>
   <data name="CredentialSiteHint" xml:space="preserve">
-    <value>Asura füllt diesen Login nur auf dieser Website aus. Die Seite kann die eingetragenen Werte lesen.</value>
+    <value>Asura füllt diesen Login nur auf dieser Website aus.</value>
   </data>
   <data name="CredentialSiteLookupHint" xml:space="preserve">
-    <value>Suche in KeePassXC nach der aktuellen Website. KeePassXC kann Passwörter für mehrere Treffer zurückgeben. Asura verwirft sie und fordert beim Ausfüllen das ausgewählte Passwort erneut an.</value>
+    <value>Asura verwirft die Passwörter, die KeePassXC mit den Treffern sendet, und fragt das ausgewählte beim Ausfüllen erneut ab.</value>
   </data>
   <data name="CredentialSources" xml:space="preserve">
-    <value>Quellen</value>
+    <value>Passwortmanager</value>
   </data>
   <data name="CredentialStore" xml:space="preserve">
-    <value>Tresor</value>
-  </data>
-  <data name="CredentialStoreError" xml:space="preserve">
-    <value>Prüfe den Tresornamen und die Verbindungsdaten.</value>
-  </data>
-  <data name="CredentialToolMissing" xml:space="preserve">
-    <value>Installiere das Befehlszeilen-Tool deines Passwortmanagers und versuche es erneut.</value>
+    <value>Passwortmanager</value>
   </data>
   <data name="CredentialToolSetup" xml:space="preserve">
-    <value>CLI einrichten…</value>
-  </data>
-  <data name="CredentialUnavailableManager" xml:space="preserve">
-    <value>Installiere den Passwortmanager und das zugehörige Befehlszeilentool, um diesen Tresor zu verbinden.</value>
+    <value>Installationshilfe</value>
   </data>
   <data name="CredentialUnlink" xml:space="preserve">
-    <value>Verknüpfung aufheben…</value>
+    <value>Nicht mehr verwenden…</value>
   </data>
   <data name="CredentialUnlinkReview" xml:space="preserve">
-    <value>Verknüpfung dieses Logins aufheben?</value>
+    <value>Diesen Login nicht mehr mit „{connection}“ verwenden?</value>
   </data>
   <data name="CredentialPin" xml:space="preserve">
     <value>PIN</value>
   </data>
-  <data name="CredentialQuickUnlock" xml:space="preserve">
-    <value>Schnellentsperrung für 15 Minuten</value>
-  </data>
-  <data name="CredentialQuickHint" xml:space="preserve">
-    <value>Asura hält diese Sitzung im Arbeitsspeicher. Sperre den Speicher, um sie vorzeitig zu beenden.</value>
-  </data>
   <data name="CredentialQuickPin" xml:space="preserve">
-    <value>Erstelle eine PIN mit 6–12 Ziffern für Asura</value>
+    <value>Neue PIN</value>
   </data>
   <data name="CredentialMasterInstead" xml:space="preserve">
     <value>Master-Passwort verwenden</value>
@@ -553,13 +472,10 @@
     <value>Sperren</value>
   </data>
   <data name="CredentialKeepUnlocked" xml:space="preserve">
-    <value>Offen lassen</value>
+    <value>Entsperrt lassen</value>
   </data>
   <data name="CredentialUnlockTogether" xml:space="preserve">
-    <value>Gemeinsam mit {method} entsperren</value>
-  </data>
-  <data name="CredentialManagedExternally" xml:space="preserve">
-    <value>Von der App verwaltet</value>
+    <value>Alle mit {method} entsperren</value>
   </data>
   <data name="CredentialNoSiteLogin" xml:space="preserve">
     <value>Kein Treffer für diese Website</value>
@@ -568,40 +484,277 @@
     <value>Schnellentsperrung</value>
   </data>
   <data name="CredentialTouchHint" xml:space="preserve">
-    <value>Auf diesem Mac kannst du Touch ID auch nach einem Neustart von Asura verwenden.</value>
+    <value>Touch ID öffnet Bitwarden in Asura, bis Sie es deaktivieren, auch nachdem Sie Asura beendet haben. Asura bewahrt den Zugriff verschlüsselt auf diesem Mac auf.</value>
   </data>
   <data name="CredentialDisableTouch" xml:space="preserve">
     <value>Touch ID deaktivieren</value>
   </data>
   <data name="CredentialQuickSaveFailed" xml:space="preserve">
-    <value>Die Einstellungen für die Schnellentsperrung konnten nicht gespeichert werden. Versuche es erneut.</value>
+    <value>Ihre Auswahl für die Schnellentsperrung konnte nicht gespeichert werden. Versuchen Sie es erneut.</value>
   </data>
   <data name="CredentialUnlock" xml:space="preserve">
     <value>Entsperren</value>
   </data>
-  <data name="CredentialUnlockFailed" xml:space="preserve">
-    <value>Der Tresor konnte nicht entsperrt werden. Prüfe deine Anmeldedaten und versuche es erneut.</value>
+  <data name="CredentialBlockedTitle" xml:space="preserve">
+    <value>Logins sind gerade nicht verfügbar</value>
+  </data>
+  <data name="CredentialBlockedLocked" xml:space="preserve">
+    <value>Entsperren Sie Asura, um Ihre Logins zu verwenden.</value>
+  </data>
+  <data name="CredentialBlockedAgent" xml:space="preserve">
+    <value>Ein Agent wird ausgeführt. Ihre Logins werden hier geöffnet, sobald er fertig ist.</value>
+  </data>
+  <data name="CredentialBlockedChat" xml:space="preserve">
+    <value>Der Agent-Chat arbeitet noch. Ihre Logins werden hier geöffnet, sobald er fertig ist.</value>
+  </data>
+  <data name="CredentialBlockedCanvas" xml:space="preserve">
+    <value>Kehren Sie zu Ihrem Arbeitsbereich zurück, um Ihre Logins zu verwenden.</value>
+  </data>
+  <data name="CredentialIdleNotice" xml:space="preserve">
+    <value>„Logins“ wird bald geschlossen, um Ihre Passwörter zu schützen.</value>
+  </data>
+  <data name="CredentialIdleTime" xml:space="preserve">
+    <value>{seconds, plural, one {Schließt sich in # Sekunde.} other {Schließt sich in # Sekunden.}}</value>
+  </data>
+  <data name="CredentialStayOpen" xml:space="preserve">
+    <value>Offen lassen</value>
+  </data>
+  <data name="CredentialWaiting" xml:space="preserve">
+    <value>Warten auf {name}…</value>
+  </data>
+  <data name="CredentialDeleteAsk" xml:space="preserve">
+    <value>Login löschen…</value>
+  </data>
+  <data name="CredentialDeleteQuestion" xml:space="preserve">
+    <value>„{name}“ löschen? Asura entfernt das Passwort aus {place}. Sie können dies nicht rückgängig machen.</value>
+  </data>
+  <data name="CredentialDeleteAction" xml:space="preserve">
+    <value>Login löschen</value>
+  </data>
+  <data name="CredentialRemoveAsk" xml:space="preserve">
+    <value>Aus Asura entfernen…</value>
+  </data>
+  <data name="CredentialRemoveQuestion" xml:space="preserve">
+    <value>„{name}“ aus Asura entfernen? Der Login bleibt in {manager}.</value>
+  </data>
+  <data name="CredentialRemoveManagerQuestion" xml:space="preserve">
+    <value>„{name}“ aus Asura entfernen? In {manager} ändert sich nichts.</value>
+  </data>
+  <data name="CredentialRemoveEmptyQuestion" xml:space="preserve">
+    <value>„{name}“ aus Asura entfernen? Es sind keine Logins darin.</value>
+  </data>
+  <data name="CredentialRemoveAction" xml:space="preserve">
+    <value>Aus Asura entfernen</value>
+  </data>
+  <data name="CredentialSignOutAsk" xml:space="preserve">
+    <value>Von Bitwarden abmelden…</value>
+  </data>
+  <data name="CredentialSignOutQuestion" xml:space="preserve">
+    <value>Von Bitwarden in allen Arbeitsbereichen abmelden? Dadurch wird auch die Schnellentsperrung deaktiviert. Hinzugefügte Logins bleiben in Asura.</value>
+  </data>
+  <data name="CredentialSignOutAction" xml:space="preserve">
+    <value>Abmelden</value>
+  </data>
+  <data name="CredentialDiscardQuestion" xml:space="preserve">
+    <value>Eingaben verwerfen?</value>
+  </data>
+  <data name="CredentialDiscard" xml:space="preserve">
+    <value>Verwerfen</value>
+  </data>
+  <data name="CredentialKeepEditing" xml:space="preserve">
+    <value>Weiter bearbeiten</value>
+  </data>
+  <data name="CredentialNeedTitle" xml:space="preserve">
+    <value>Geben Sie einen Titel ein.</value>
+  </data>
+  <data name="CredentialNeedAddress" xml:space="preserve">
+    <value>Geben Sie eine Adresse ein, die mit https:// beginnt.</value>
+  </data>
+  <data name="CredentialNeedUsername" xml:space="preserve">
+    <value>Geben Sie einen Benutzernamen ein.</value>
+  </data>
+  <data name="CredentialNeedPassword" xml:space="preserve">
+    <value>Geben Sie ein Passwort ein.</value>
+  </data>
+  <data name="CredentialNeedCode" xml:space="preserve">
+    <value>Geben Sie den Code ein.</value>
+  </data>
+  <data name="CredentialNeedDigits" xml:space="preserve">
+    <value>Geben Sie den 6- bis 8-stelligen Code ein.</value>
+  </data>
+  <data name="CredentialNeedMaster" xml:space="preserve">
+    <value>Geben Sie Ihr Bitwarden-Master-Passwort ein.</value>
+  </data>
+  <data name="CredentialNeedPassphrase" xml:space="preserve">
+    <value>Geben Sie die Passphrase für diese Datenbank ein.</value>
+  </data>
+  <data name="CredentialNeedEmail" xml:space="preserve">
+    <value>Geben Sie die E-Mail-Adresse Ihres Bitwarden-Kontos ein.</value>
+  </data>
+  <data name="CredentialNeedDatabase" xml:space="preserve">
+    <value>Wählen Sie eine KeePassXC-Datenbankdatei aus.</value>
+  </data>
+  <data name="CredentialNeedAccount" xml:space="preserve">
+    <value>Wählen Sie ein 1Password-Konto aus.</value>
+  </data>
+  <data name="CredentialNeedLogin" xml:space="preserve">
+    <value>Wählen Sie vor dem Speichern einen Login aus {manager} aus.</value>
+  </data>
+  <data name="CredentialNeedKey" xml:space="preserve">
+    <value>Prüfen Sie den Einrichtungsschlüssel. Er enthält nur die Buchstaben A bis Z und die Ziffern 2 bis 7.</value>
+  </data>
+  <data name="CredentialNeedText" xml:space="preserve">
+    <value>Entfernen Sie Zeilenumbrüche und andere unsichtbare Zeichen und versuchen Sie es erneut.</value>
+  </data>
+  <data name="CredentialNameTaken" xml:space="preserve">
+    <value>„{name}“ wird hier bereits verwendet. Wählen Sie einen anderen Namen.</value>
+  </data>
+  <data name="CredentialReenterPassword" xml:space="preserve">
+    <value>Geben Sie das Passwort erneut ein. Asura leert das Feld nach jedem Versuch.</value>
+  </data>
+  <data name="CredentialReenterPassphrase" xml:space="preserve">
+    <value>Geben Sie die Passphrase erneut ein. Asura leert das Feld nach jedem Versuch.</value>
+  </data>
+  <data name="CredentialReenterCode" xml:space="preserve">
+    <value>Geben Sie den Code erneut ein. Asura leert das Feld nach jedem Versuch.</value>
+  </data>
+  <data name="CredentialReenterKey" xml:space="preserve">
+    <value>Geben Sie den Einrichtungsschlüssel erneut ein. Asura leert das Feld nach jedem Versuch.</value>
+  </data>
+  <data name="CredentialMasterRefused" xml:space="preserve">
+    <value>Entsperren nicht möglich. Prüfen Sie Ihr Master-Passwort.</value>
+  </data>
+  <data name="CredentialPassphraseRefused" xml:space="preserve">
+    <value>Die Datenbank konnte nicht geöffnet werden. Prüfen Sie die Passphrase und ob die Datei noch vorhanden ist.</value>
+  </data>
+  <data name="CredentialCodeRefused" xml:space="preserve">
+    <value>Bitwarden hat den Code oder das Passwort nicht akzeptiert. Geben Sie Ihr Passwort erneut ein, um einen neuen Code zu erhalten.</value>
+  </data>
+  <data name="CredentialCodeExpired" xml:space="preserve">
+    <value>Die Anmeldung konnte nicht abgeschlossen werden. Möglicherweise ist der Code abgelaufen. Geben Sie Ihr Passwort erneut ein, um einen neuen zu erhalten.</value>
+  </data>
+  <data name="CredentialAppLocked" xml:space="preserve">
+    <value>KeePassXC ist gesperrt oder hat die Anfrage abgelehnt. Entsperren Sie KeePassXC und versuchen Sie es erneut.</value>
+  </data>
+  <data name="CredentialBitwardenChanged" xml:space="preserve">
+    <value>Bitwarden ist mit einem anderen Konto angemeldet. Melden Sie sich ab oder verwenden Sie das zuvor verbundene Konto.</value>
+  </data>
+  <data name="CredentialPairingFailed" xml:space="preserve">
+    <value>Die Verbindung mit KeePassXC konnte nicht bestätigt werden. Verbinden Sie KeePassXC erneut.</value>
+  </data>
+  <data name="CredentialOnePasswordClosed" xml:space="preserve">
+    <value>Ihre 1Password-Logins konnten nicht aufgelistet werden. Entsperren Sie 1Password und prüfen Sie, ob „Mit 1Password CLI integrieren“ aktiviert ist.</value>
+  </data>
+  <data name="CredentialNoAnswer" xml:space="preserve">
+    <value>{manager} hat nicht geantwortet. Prüfen Sie, ob {manager} eingerichtet ist und Sie online sind, und versuchen Sie es erneut.</value>
+  </data>
+  <data name="CredentialToolFor" xml:space="preserve">
+    <value>Asura hat kein verwendbares {manager}-Befehlszeilentool gefunden. Installieren Sie es und versuchen Sie es erneut.</value>
+  </data>
+  <data name="CredentialToolFolder" xml:space="preserve">
+    <value>Asura hat kein verwendbares Bitwarden-Befehlszeilentool gefunden. Laden Sie es von Bitwarden herunter und legen Sie es in {folder} ab.</value>
+  </data>
+  <data name="CredentialProxyMissing" xml:space="preserve">
+    <value>Asura hat die benötigten Teile von KeePassXC nicht gefunden. Installieren oder aktualisieren Sie KeePassXC und versuchen Sie es erneut.</value>
+  </data>
+  <data name="CredentialStillMissing" xml:space="preserve">
+    <value>Asura kann das benötigte {manager}-Tool immer noch nicht finden. Schließen Sie die Installation des Tools ab und versuchen Sie es erneut.</value>
+  </data>
+  <data name="CredentialNoAccounts" xml:space="preserve">
+    <value>1Password hat keine Konten aufgelistet. Aktivieren Sie „Mit 1Password CLI integrieren“ und wählen Sie dann „Konten suchen“.</value>
+  </data>
+  <data name="CredentialStillLocked" xml:space="preserve">
+    <value>Noch gesperrt. Versuchen Sie es erneut.</value>
+  </data>
+  <data name="CredentialSaveFailed" xml:space="preserve">
+    <value>Dieser Login konnte nicht gespeichert werden. Versuchen Sie es erneut.</value>
+  </data>
+  <data name="CredentialConnectSaveFailed" xml:space="preserve">
+    <value>Dieser Passwortmanager konnte nicht gespeichert werden. Versuchen Sie es erneut.</value>
+  </data>
+  <data name="CredentialDeleteFailed" xml:space="preserve">
+    <value>Dieser Login konnte nicht gelöscht werden. Versuchen Sie es erneut.</value>
+  </data>
+  <data name="CredentialRemoveFailed" xml:space="preserve">
+    <value>Dieser Login konnte nicht aus Asura entfernt werden. Versuchen Sie es erneut.</value>
+  </data>
+  <data name="CredentialRemoveManagerFailed" xml:space="preserve">
+    <value>Dieser Passwortmanager konnte nicht entfernt werden. Entfernen Sie seine Logins aus Asura und versuchen Sie es erneut.</value>
+  </data>
+  <data name="CredentialSignOutFailed" xml:space="preserve">
+    <value>Die Abmeldung von Bitwarden ist fehlgeschlagen. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut.</value>
+  </data>
+  <data name="CredentialLinkFailed" xml:space="preserve">
+    <value>Die Verbindung konnte nicht aktualisiert werden. Möglicherweise wurde sie geändert. Prüfen Sie die Verbindung und versuchen Sie es erneut.</value>
+  </data>
+  <data name="CredentialLinkStale" xml:space="preserve">
+    <value>Diese Verbindung wurde geändert, nachdem Sie diesen Login ausgewählt haben. Wählen Sie „Nicht mehr verwenden…“ und dann „Mit Verbindung verwenden…“.</value>
+  </data>
+  <data name="CredentialFillFailed" xml:space="preserve">
+    <value>Die Seite konnte nicht ausgefüllt werden. Möglicherweise hat sie sich geändert oder Ihr Passwortmanager ist gesperrt. Versuchen Sie es erneut.</value>
+  </data>
+  <data name="CredentialTestFailed" xml:space="preserve">
+    <value>Mit diesem Login konnte keine Verbindung hergestellt werden. Prüfen Sie den Login und die Verbindung und versuchen Sie es erneut.</value>
+  </data>
+  <data name="CredentialWrongAccount" xml:space="preserve">
+    <value>Auf der Seite steht bereits ein anderer Benutzername. Löschen Sie ihn dort oder wählen Sie einen anderen Login.</value>
+  </data>
+  <data name="CredentialUnexpected" xml:space="preserve">
+    <value>Asura konnte dies nicht abschließen. Prüfen Sie, was sich geändert hat, und versuchen Sie es erneut.</value>
+  </data>
+  <data name="CredentialOpenFailed" xml:space="preserve">
+    <value>Ihr Webbrowser konnte nicht geöffnet werden. Versuchen Sie es erneut.</value>
+  </data>
+  <data name="CredentialCodeNext" xml:space="preserve">
+    <value>Login ausgefüllt. Senden Sie das Formular auf der Seite ab. Wenn die Seite nach einem Code fragt, wählen Sie „Code ausfüllen“.</value>
+  </data>
+  <data name="CredentialKeepPanel" xml:space="preserve">
+    <value>Bleiben Sie in diesem Panel, bis Sie den Code eingegeben haben. Wenn Sie in Asura das Panel oder den Tab wechseln, wird die Anmeldung abgebrochen.</value>
+  </data>
+  <data name="CredentialQuickEnds" xml:space="preserve">
+    <value>Wenn Sie mit Ihrem Master-Passwort entsperren, wird die Schnellentsperrung deaktiviert.</value>
+  </data>
+  <data name="CredentialQuickInstead" xml:space="preserve">
+    <value>Schnellentsperrung verwenden</value>
+  </data>
+  <data name="CredentialBrowseHint" xml:space="preserve">
+    <value>Entsperrt. Um die Logins zu sehen, wählen Sie „{library}“.</value>
+  </data>
+  <data name="CredentialRouteHint" xml:space="preserve">
+    <value>Asura füllt Logins nur aus, wenn dieser Arbeitsbereich direkt verbunden ist, also ohne VPN, Proxy oder Isolation.</value>
+  </data>
+  <data name="CredentialSignIn" xml:space="preserve">
+    <value>Anmelden…</value>
+  </data>
+  <data name="CredentialNeedsUsername" xml:space="preserve">
+    <value>Dieser Login hat keinen Benutzernamen. Wählen Sie „Benutzernamen hinzufügen…“.</value>
+  </data>
+  <data name="CredentialNeedsCode" xml:space="preserve">
+    <value>Dieser Login hat keinen Einmalcode. Wählen Sie „Bearbeiten…“, um einen hinzuzufügen.</value>
+  </data>
+  <data name="CredentialUseConnection" xml:space="preserve">
+    <value>Mit Verbindung verwenden</value>
+  </data>
+  <data name="CredentialStopUsing" xml:space="preserve">
+    <value>Nicht mehr verwenden</value>
   </data>
   <data name="CredentialUseOnce" xml:space="preserve">
-    <value>Feld</value>
+    <value>Was ausgefüllt wird</value>
   </data>
   <data name="CredentialUsedBy" xml:space="preserve">
     <value>Verwendet von</value>
   </data>
   <data name="CredentialVaultEmpty" xml:space="preserve">
-    <value>Keine verfügbaren Anmeldedaten in Bitwarden.</value>
+    <value>Keine Bitwarden-Logins zum Anzeigen</value>
   </data>
   <data name="CredentialVaultBrowse" xml:space="preserve">
-    <value>Entsperre den Tresor, um Anmeldedaten zu sehen. Bitwarden liefert vollständige Einträge. Asura behält nur die Übersicht, solange dieser Bereich geöffnet ist.</value>
+    <value>Entsperren Sie Bitwarden, um alle Ihre Logins zu sehen.</value>
   </data>
   <data name="CredentialVerification" xml:space="preserve">
     <value>Bestätigungscode</value>
   </data>
   <data name="CredentialVerificationHint" xml:space="preserve">
-    <value>Gib den Code aus deiner Authentifizierungs-App oder E-Mail ein.</value>
-  </data>
-  <data name="CredentialWorkspaceOnly" xml:space="preserve">
-    <value>Nur {workspace}</value>
+    <value>Geben Sie den Code aus Ihrer Authentifizierungs-App oder E-Mail ein.</value>
   </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Direkt. Der Datenverkehr des Arbeitsbereichs nutzt das eigene Netzwerk dieses Computers.</value>
@@ -3542,5 +3695,401 @@
   </data>
   <data name="WorkspacesMenuTerminateItem" xml:space="preserve">
     <value>{name} beenden…</value>
+  </data>
+  <data name="CredentialTitle" xml:space="preserve">
+    <value>Logins</value>
+  </data>
+  <data name="CredentialMore" xml:space="preserve">
+    <value>Mehr</value>
+  </data>
+  <data name="CredentialConnectNamed" xml:space="preserve">
+    <value>{manager} verbinden</value>
+  </data>
+  <data name="CredentialChooseManager" xml:space="preserve">
+    <value>Wo bewahren Sie Ihre Logins auf?</value>
+  </data>
+  <data name="CredentialInstalled" xml:space="preserve">
+    <value>Installiert</value>
+  </data>
+  <data name="CredentialNeedsSetup" xml:space="preserve">
+    <value>Einrichtung erforderlich</value>
+  </data>
+  <data name="CredentialAboutOnePassword" xml:space="preserve">
+    <value>Genehmigen Sie den Zugriff in der 1Password-App.</value>
+  </data>
+  <data name="CredentialAboutBitwarden" xml:space="preserve">
+    <value>Melden Sie sich mit E-Mail-Adresse und Master-Passwort an.</value>
+  </data>
+  <data name="CredentialAboutDatabase" xml:space="preserve">
+    <value>Öffnen Sie eine Datenbankdatei mit ihrer Passphrase.</value>
+  </data>
+  <data name="CredentialAboutBrowser" xml:space="preserve">
+    <value>Fragen Sie die KeePassXC-App nach Logins für die geöffnete Website.</value>
+  </data>
+  <data name="CredentialAboutLocal" xml:space="preserve">
+    <value>Asura speichert diese Logins selbst. Sie müssen nichts einrichten.</value>
+  </data>
+  <data name="CredentialEmptyTitle" xml:space="preserve">
+    <value>Noch keine Logins</value>
+  </data>
+  <data name="CredentialEmptyBody" xml:space="preserve">
+    <value>Verbinden Sie den Passwortmanager, den Sie bereits verwenden, oder speichern Sie einen Login in Asura.</value>
+  </data>
+  <data name="CredentialEmptySite" xml:space="preserve">
+    <value>Keine Logins für {site}</value>
+  </data>
+  <data name="CredentialEmptySiteBody" xml:space="preserve">
+    <value>Speichern Sie hier einen oder suchen Sie in einem Passwortmanager.</value>
+  </data>
+  <data name="CredentialEmptySearch" xml:space="preserve">
+    <value>Keine Logins für „{query}“ gefunden</value>
+  </data>
+  <data name="CredentialEmptySearchBody" xml:space="preserve">
+    <value>Prüfen Sie die Schreibweise oder entsperren Sie den Passwortmanager, der den Login enthält.</value>
+  </data>
+  <data name="CredentialEmptyFavorites" xml:space="preserve">
+    <value>Noch keine Favoriten</value>
+  </data>
+  <data name="CredentialEmptyFavoritesBody" xml:space="preserve">
+    <value>Wählen Sie den Stern bei einem Login, um ihn hier abzulegen.</value>
+  </data>
+  <data name="CredentialEmptyUse" xml:space="preserve">
+    <value>Keine Logins in Verwendung</value>
+  </data>
+  <data name="CredentialEmptyUseBody" xml:space="preserve">
+    <value>Logins für Websites und für Ihre Verbindungen erscheinen hier.</value>
+  </data>
+  <data name="CredentialEmptyManager" xml:space="preserve">
+    <value>Noch nichts aus {name} hinzugefügt</value>
+  </data>
+  <data name="CredentialEmptyManagerBody" xml:space="preserve">
+    <value>Suchen Sie einen Login, um ihn in Asura zu verwenden. Das Passwort bleibt in {manager}.</value>
+  </data>
+  <data name="CredentialEmptyLocal" xml:space="preserve">
+    <value>Noch keine Logins in {name}</value>
+  </data>
+  <data name="CredentialEmptyLocalBody" xml:space="preserve">
+    <value>Wählen Sie „Neuer Login…“, um einen zu speichern.</value>
+  </data>
+  <data name="CredentialVaultEmptyBody" xml:space="preserve">
+    <value>Asura listet Website-Logins auf. Ausgelassen werden gelöschte und solche, die erneut nach Ihrem Master-Passwort fragen.</value>
+  </data>
+  <data name="CredentialForSite" xml:space="preserve">
+    <value>Für diese Website</value>
+  </data>
+  <data name="CredentialForConnection" xml:space="preserve">
+    <value>Für diese Verbindung</value>
+  </data>
+  <data name="CredentialNotChecked" xml:space="preserve">
+    <value>Noch nicht geprüft</value>
+  </data>
+  <data name="CredentialCheck" xml:space="preserve">
+    <value>Logins suchen</value>
+  </data>
+  <data name="CredentialNoFileLogins" xml:space="preserve">
+    <value>Diese Datenbank enthält keine Logins.</value>
+  </data>
+  <data name="CredentialManagerLocked" xml:space="preserve">
+    <value>{name} entsperren</value>
+  </data>
+  <data name="CredentialManagerOpen" xml:space="preserve">
+    <value>{name} ist entsperrt</value>
+  </data>
+  <data name="CredentialManagerSignedOut" xml:space="preserve">
+    <value>Sie sind von {name} abgemeldet</value>
+  </data>
+  <data name="CredentialShowLogins" xml:space="preserve">
+    <value>Logins anzeigen</value>
+  </data>
+  <data name="CredentialDetails" xml:space="preserve">
+    <value>Details anzeigen</value>
+  </data>
+  <data name="CredentialStatus" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="CredentialSavedCount" xml:space="preserve">
+    <value>Logins in Asura</value>
+  </data>
+  <data name="CredentialRemoveBlocked" xml:space="preserve">
+    <value>Um {name} zu entfernen, entfernen Sie zuerst die zugehörigen Logins aus Asura.</value>
+  </data>
+  <data name="CredentialRemoveLocked" xml:space="preserve">
+    <value>Um {name} zu entfernen, entsperren Sie {name} zuerst.</value>
+  </data>
+  <data name="CredentialQuickOff" xml:space="preserve">
+    <value>Asura fragt jedes Mal nach Ihrem Master-Passwort.</value>
+  </data>
+  <data name="CredentialQuickPinHint" xml:space="preserve">
+    <value>Diese PIN öffnet Bitwarden in Asura 15 Minuten lang. Der Zugriff endet früher, wenn Sie Bitwarden hier sperren oder Asura beenden.</value>
+  </data>
+  <data name="CredentialQuickSensorHint" xml:space="preserve">
+    <value>{method} öffnet Bitwarden in Asura 15 Minuten lang. Der Zugriff endet früher, wenn Sie Bitwarden hier sperren oder Asura beenden.</value>
+  </data>
+  <data name="CredentialQuickKeepHint" xml:space="preserve">
+    <value>Alle, die diesen Computer verwenden, können Bitwarden in Asura 15 Minuten lang öffnen. Der Zugriff endet früher, wenn Sie Bitwarden hier sperren oder Asura beenden.</value>
+  </data>
+  <data name="CredentialFillQuestion" xml:space="preserve">
+    <value>Diesen Login auf {site} ausfüllen?</value>
+  </data>
+  <data name="CredentialFillUsernameQuestion" xml:space="preserve">
+    <value>Benutzernamen auf {site} ausfüllen?</value>
+  </data>
+  <data name="CredentialFillCodeQuestion" xml:space="preserve">
+    <value>Code auf {site} ausfüllen?</value>
+  </data>
+  <data name="CredentialTestQuestion" xml:space="preserve">
+    <value>Diesen Login mit {site} testen?</value>
+  </data>
+  <data name="CredentialWillFill" xml:space="preserve">
+    <value>Wird ausgefüllt</value>
+  </data>
+  <data name="CredentialFrom" xml:space="preserve">
+    <value>Stammt aus</value>
+  </data>
+  <data name="CredentialSuggested" xml:space="preserve">
+    <value>KeePassXC hat diesen Login nach eigenen Regeln ausgewählt, die auch andere Websites einschließen können. Prüfen Sie, ob es der gewünschte ist.</value>
+  </data>
+  <data name="CredentialSiteDiffers" xml:space="preserve">
+    <value>Dieser Login ist für {saved}. Sie sind auf {current}, daher füllt Asura ihn hier nicht aus.</value>
+  </data>
+  <data name="CredentialUseInvite" xml:space="preserve">
+    <value>Wählen Sie „Mit Verbindung verwenden…“, damit diese Verbindung diesen Login als ersten anzeigt. Das gilt nur in diesem Arbeitsbereich.</value>
+  </data>
+  <data name="CredentialTestUse" xml:space="preserve">
+    <value>Testen…</value>
+  </data>
+  <data name="CredentialAddNow" xml:space="preserve">
+    <value>Zu Logins hinzufügen</value>
+  </data>
+  <data name="CredentialManualAsk" xml:space="preserve">
+    <value>Manuell eingeben…</value>
+  </data>
+  <data name="CredentialConnectTitle" xml:space="preserve">
+    <value>Passwortmanager verbinden</value>
+  </data>
+  <data name="CredentialFindTitle" xml:space="preserve">
+    <value>Login suchen</value>
+  </data>
+  <data name="CredentialFavorites" xml:space="preserve">
+    <value>Favoriten</value>
+  </data>
+  <data name="CredentialFavorite" xml:space="preserve">
+    <value>Favorit</value>
+  </data>
+  <data name="CredentialAddFavorite" xml:space="preserve">
+    <value>Zu Favoriten hinzufügen</value>
+  </data>
+  <data name="CredentialRemoveFavorite" xml:space="preserve">
+    <value>Aus Favoriten entfernen</value>
+  </data>
+  <data name="CredentialLoginTitle" xml:space="preserve">
+    <value>Titel</value>
+  </data>
+  <data name="CredentialWebsite" xml:space="preserve">
+    <value>Website</value>
+  </data>
+  <data name="CredentialNoResults" xml:space="preserve">
+    <value>Keine Logins gefunden</value>
+  </data>
+  <data name="CredentialEmptyAdded" xml:space="preserve">
+    <value>Noch nichts zu Asura hinzugefügt</value>
+  </data>
+  <data name="CredentialEmptyAddedBody" xml:space="preserve">
+    <value>Wählen Sie einen Passwortmanager, um dessen Logins zu suchen, oder wählen Sie „Neuer Login…“.</value>
+  </data>
+  <data name="CredentialNeverSaved" xml:space="preserve">
+    <value>Asura speichert Ihr Master-Passwort nie.</value>
+  </data>
+  <data name="CredentialUsernameNext" xml:space="preserve">
+    <value>Benutzername ausgefüllt. Fahren Sie auf der Seite fort und wählen Sie dann „Login ausfüllen“.</value>
+  </data>
+  <data name="CredentialUsernameFilled" xml:space="preserve">
+    <value>Benutzername ausgefüllt. Fahren Sie auf der Seite fort.</value>
+  </data>
+  <data name="CredentialLoginFilled" xml:space="preserve">
+    <value>Login ausgefüllt. Fahren Sie auf der Seite fort.</value>
+  </data>
+  <data name="CredentialCodeFilled" xml:space="preserve">
+    <value>Code ausgefüllt. Fahren Sie auf der Seite fort.</value>
+  </data>
+  <data name="CredentialDeleted" xml:space="preserve">
+    <value>Login gelöscht.</value>
+  </data>
+  <data name="CredentialRemoved" xml:space="preserve">
+    <value>„{name}“ ist nicht mehr in Asura.</value>
+  </data>
+  <data name="CredentialChooseSaved" xml:space="preserve">
+    <value>Gespeicherten Login auswählen</value>
+  </data>
+  <data name="CredentialConnectTip" xml:space="preserve">
+    <value>Passwortmanager verbinden</value>
+  </data>
+  <data name="CredentialScopeAll" xml:space="preserve">
+    <value>Alle Arbeitsbereiche</value>
+  </data>
+  <data name="CredentialThisWorkspace" xml:space="preserve">
+    <value>Dieser Arbeitsbereich</value>
+  </data>
+  <data name="CredentialKeePassApp" xml:space="preserve">
+    <value>KeePassXC-App</value>
+  </data>
+  <data name="CredentialKeePassFile" xml:space="preserve">
+    <value>KeePassXC-Datei</value>
+  </data>
+  <data name="CredentialCodeSet" xml:space="preserve">
+    <value>Eingerichtet</value>
+  </data>
+  <data name="CredentialCodeExpires" xml:space="preserve">
+    <value>{seconds, plural, one {Code läuft in # Sekunde ab.} other {Code läuft in # Sekunden ab.}}</value>
+  </data>
+  <data name="CredentialConnectionsTitle" xml:space="preserve">
+    <value>Verbindungen</value>
+  </data>
+  <data name="CredentialConnection" xml:space="preserve">
+    <value>Verbindung</value>
+  </data>
+  <data name="CredentialDatabasePanel" xml:space="preserve">
+    <value>Datenbank</value>
+  </data>
+  <data name="CredentialBrowserPanel" xml:space="preserve">
+    <value>Browser</value>
+  </data>
+  <data name="CredentialLibraryTitle" xml:space="preserve">
+    <value>Logins verwalten</value>
+  </data>
+  <data name="CredentialLinkStopped" xml:space="preserve">
+    <value>Die Verbindung verwendet diesen Login nicht mehr.</value>
+  </data>
+  <data name="CredentialUnlocksOnUse" xml:space="preserve">
+    <value>Wird bei Verwendung entsperrt</value>
+  </data>
+  <data name="CredentialUnlockFirst" xml:space="preserve">
+    <value>Ihre Logins sind gesperrt. Entsperren Sie sie und versuchen Sie es erneut.</value>
+  </data>
+  <data name="CredentialLoginHeading" xml:space="preserve">
+    <value>Login-Details</value>
+  </data>
+  <data name="CredentialNewLoginTitle" xml:space="preserve">
+    <value>Neuer Login</value>
+  </data>
+  <data name="CredentialNewLoginTip" xml:space="preserve">
+    <value>Neuer Login</value>
+  </data>
+  <data name="CredentialEditTitle" xml:space="preserve">
+    <value>Login bearbeiten</value>
+  </data>
+  <data name="CredentialCheckAgain" xml:space="preserve">
+    <value>Erneut prüfen</value>
+  </data>
+  <data name="CredentialPasskeyTitle" xml:space="preserve">
+    <value>Passkey verwenden</value>
+  </data>
+  <data name="CredentialOpenBrowser" xml:space="preserve">
+    <value>Browser öffnen</value>
+  </data>
+  <data name="CredentialFile" xml:space="preserve">
+    <value>Datenbankdatei</value>
+  </data>
+  <data name="CredentialChooseFile" xml:space="preserve">
+    <value>Datei auswählen</value>
+  </data>
+  <data name="CredentialChooseFileTitle" xml:space="preserve">
+    <value>KeePassXC-Datenbank auswählen</value>
+  </data>
+  <data name="CredentialPassphrase" xml:space="preserve">
+    <value>Datenbank-Passphrase</value>
+  </data>
+  <data name="CredentialFilter" xml:space="preserve">
+    <value>Anzuzeigende Logins</value>
+  </data>
+  <data name="CredentialPinField" xml:space="preserve">
+    <value>PIN für Schnellentsperrung</value>
+  </data>
+  <data name="CredentialRepeatPin" xml:space="preserve">
+    <value>PIN wiederholen</value>
+  </data>
+  <data name="CredentialPinRule" xml:space="preserve">
+    <value>Die PIN muss 6 bis 12 Ziffern haben.</value>
+  </data>
+  <data name="CredentialPinMismatch" xml:space="preserve">
+    <value>Die PINs stimmen nicht überein. Wiederholen Sie die PIN noch einmal.</value>
+  </data>
+  <data name="CredentialPinRefused" xml:space="preserve">
+    <value>Mit dieser PIN konnte nicht entsperrt werden. Versuchen Sie es erneut.</value>
+  </data>
+  <data name="CredentialUnlockWith" xml:space="preserve">
+    <value>Mit {method} entsperren</value>
+  </data>
+  <data name="CredentialNoLongerMatches" xml:space="preserve">
+    <value>Dieser Login passt nicht mehr zur geöffneten Website. Suchen Sie ihn erneut.</value>
+  </data>
+  <data name="CredentialTouchOff" xml:space="preserve">
+    <value>Touch ID öffnet Bitwarden in Asura nicht mehr.</value>
+  </data>
+  <data name="CredentialWorking" xml:space="preserve">
+    <value>Wird ausgeführt…</value>
+  </data>
+  <data name="CredentialLoadFailed" xml:space="preserve">
+    <value>Ihre Logins konnten nicht geöffnet werden. Schließen Sie „Logins“ und versuchen Sie es erneut.</value>
+  </data>
+  <data name="CredentialCantSave" xml:space="preserve">
+    <value>Asura kann derzeit keine Logins speichern. Entsperren Sie {store} und versuchen Sie es erneut.</value>
+  </data>
+  <data name="CredentialSaved" xml:space="preserve">
+    <value>Login gespeichert.</value>
+  </data>
+  <data name="CredentialAdded" xml:space="preserve">
+    <value>Zu Logins hinzugefügt.</value>
+  </data>
+  <data name="CredentialConnect" xml:space="preserve">
+    <value>Verbinden</value>
+  </data>
+  <data name="CredentialVerify" xml:space="preserve">
+    <value>Anmelden</value>
+  </data>
+  <data name="CredentialVerificationTitle" xml:space="preserve">
+    <value>Bestätigungscode</value>
+  </data>
+  <data name="CredentialFindAccounts" xml:space="preserve">
+    <value>Konten suchen</value>
+  </data>
+  <data name="CredentialSignedOut" xml:space="preserve">
+    <value>Abgemeldet</value>
+  </data>
+  <data name="CredentialSignOutDone" xml:space="preserve">
+    <value>Sie sind von Bitwarden abgemeldet.</value>
+  </data>
+  <data name="CredentialRefresh" xml:space="preserve">
+    <value>Logins aktualisieren</value>
+  </data>
+  <data name="CredentialReadOnly" xml:space="preserve">
+    <value>Asura ändert diese Datei nie.</value>
+  </data>
+  <data name="CredentialTest" xml:space="preserve">
+    <value>Verbindung testen</value>
+  </data>
+  <data name="CredentialTestPassed" xml:space="preserve">
+    <value>Der Login funktioniert. Dieses Panel bleibt getrennt.</value>
+  </data>
+  <data name="CredentialCanBeUsedWith" xml:space="preserve">
+    <value>Verwendbar mit</value>
+  </data>
+  <data name="CredentialFillsOn" xml:space="preserve">
+    <value>Wird ausgefüllt auf</value>
+  </data>
+  <data name="CredentialSiteTip" xml:space="preserve">
+    <value>Logins für diese Website</value>
+  </data>
+  <data name="CredentialSiteMenu" xml:space="preserve">
+    <value>Logins für diese Website</value>
+  </data>
+  <data name="CredentialAddFavoriteTip" xml:space="preserve">
+    <value>Zu Favoriten hinzufügen</value>
+  </data>
+  <data name="CredentialRemoveFavoriteTip" xml:space="preserve">
+    <value>Aus Favoriten entfernen</value>
+  </data>
+  <data name="CredentialFindTip" xml:space="preserve">
+    <value>Login suchen</value>
   </data>
 </root>

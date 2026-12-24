@@ -55,7 +55,7 @@ public sealed partial class DesignSystemConventionTests
     /// name column with an offsetting right margin, which no single inset
     /// expresses.
     /// </remarks>
-    private const int LiteralLayoutBudget = 41;
+    private const int LiteralLayoutBudget = 39;
 
     /// <summary>
     /// The design system defines what a value means, so it cannot contain one. A

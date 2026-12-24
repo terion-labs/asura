@@ -238,22 +238,19 @@
     <value>Kyseinen yhteys ei ole enää käytettävissä. Valitse toinen yhteys.</value>
   </data>
   <data name="CredentialAccount" xml:space="preserve">
-    <value>Tilin tunnus</value>
-  </data>
-  <data name="CredentialAccountChanged" xml:space="preserve">
-    <value>Tämä tili ei vastaa tallennettua holvia.</value>
+    <value>Tili</value>
   </data>
   <data name="CredentialAccountHint" xml:space="preserve">
-    <value>Ota työpöytäsovelluksen integraatio käyttöön 1Passwordissa ja päivitä tililuettelo.</value>
+    <value>Avaa 1Passwordissa Settings › Developer ja ota ”Integrate with 1Password CLI” käyttöön.</value>
   </data>
   <data name="CredentialAddStore" xml:space="preserve">
-    <value>Lisää holvi</value>
+    <value>Yhdistä salasanojen hallintaohjelma…</value>
   </data>
   <data name="CredentialAddress" xml:space="preserve">
-    <value>HTTPS</value>
+    <value>https://example.com</value>
   </data>
   <data name="CredentialAllEntries" xml:space="preserve">
-    <value>Kaikki merkinnät</value>
+    <value>Kaikki kirjautumistiedot</value>
   </data>
   <data name="CredentialAllWorkspaces" xml:space="preserve">
     <value>Kaikki työtilat</value>
@@ -262,28 +259,16 @@
     <value>Bitwarden</value>
   </data>
   <data name="CredentialBitwardenHint" xml:space="preserve">
-    <value>Avaa kohde selaimessa ja syötä sitten salasana tai koodi tähän. Asura ei tallenna sitä.</value>
-  </data>
-  <data name="CredentialBitwardenLink" xml:space="preserve">
-    <value>Linkki Bitwarden-kohteeseen</value>
+    <value>Avaa kirjautumistiedot Bitwardenissa ja kirjoita niiden salasana tai koodi tähän. Asura ei tallenna kirjoittamaasi.</value>
   </data>
   <data name="CredentialBitwardenOpen" xml:space="preserve">
-    <value>Avaa kohde Bitwardenissa</value>
+    <value>Avaa Bitwardenissa</value>
   </data>
   <data name="CredentialBitwardenSignIn" xml:space="preserve">
-    <value>Kirjaudu sisään Bitwarden CLI:n avulla. Asura pitää holvin lukituksen avattuna vain tämän paneelin ollessa auki.</value>
-  </data>
-  <data name="CredentialBrowserHint" xml:space="preserve">
-    <value>Valitse tämän sivuston kirjautumistiedot.</value>
+    <value>Kirjaudu Bitwardeniin, niin voit käyttää sen kirjautumistietoja täällä.</value>
   </data>
   <data name="CredentialCode" xml:space="preserve">
     <value>Kertakäyttökoodi</value>
-  </data>
-  <data name="CredentialCodeTime" xml:space="preserve">
-    <value>Koodi vanhenee {seconds} s kuluttua.</value>
-  </data>
-  <data name="CredentialConnectFailed" xml:space="preserve">
-    <value>Yhteyden muodostaminen epäonnistui. Tarkista verkko ja salasananhallinta ja yritä uudelleen.</value>
   </data>
   <data name="CredentialConnections" xml:space="preserve">
     <value>Yhteydet…</value>
@@ -292,52 +277,40 @@
     <value>PostgreSQL</value>
   </data>
   <data name="CredentialDatabaseHint" xml:space="preserve">
-    <value>Testaa yhteys varmennetulla TLS-salauksella. Paneeli pysyy ilman yhteyttä.</value>
-  </data>
-  <data name="CredentialDeletePrompt" xml:space="preserve">
-    <value>Poistetaanko nämä kirjautumistiedot Asura-sovelluksesta?</value>
-  </data>
-  <data name="CredentialDisconnectPrompt" xml:space="preserve">
-    <value>Kirjaudutaanko ulos Bitwardenista kaikissa tämän Asura-profiilin työtiloissa? Tallennettujen kirjautumistietojen linkitykset säilyvät.</value>
+    <value>Asura kirjautuu sisään kerran vahvistetulla, salatulla yhteydellä ja katkaisee sitten yhteyden.</value>
   </data>
   <data name="CredentialEmail" xml:space="preserve">
     <value>Sähköpostiosoite</value>
   </data>
   <data name="CredentialEntryCount" xml:space="preserve">
-    <value>Merkinnät · {count, number}</value>
-  </data>
-  <data name="CredentialFailed" xml:space="preserve">
-    <value>Kirjautumistietoja ei voitu käyttää. Tarkista merkintä ja avaa sen holvin lukitus.</value>
+    <value>{count, plural, one {# kirjautumistieto} other {# kirjautumistietoa}}</value>
   </data>
   <data name="CredentialFill" xml:space="preserve">
-    <value>Täytä</value>
+    <value>Täytä kirjautumistiedot</value>
   </data>
   <data name="CredentialFillCode" xml:space="preserve">
     <value>Täytä koodi</value>
   </data>
   <data name="CredentialFillUsername" xml:space="preserve">
-    <value>Täytä käyttäjätunnus</value>
+    <value>Täytä käyttäjänimi</value>
   </data>
   <data name="CredentialFindHint" xml:space="preserve">
-    <value>Valitse linkitettävät kirjautumistiedot. Salasana jää salasananhallintaan.</value>
+    <value>Valitse lisättävät kirjautumistiedot. Salasana säilyy salasanojen hallintaohjelmassa.</value>
   </data>
   <data name="CredentialFindLogin" xml:space="preserve">
-    <value>Etsi kirjautumistietoja</value>
+    <value>Etsi kirjautumistietoja…</value>
   </data>
   <data name="CredentialFormHint" xml:space="preserve">
-    <value>Täytä lähettämättä. Sivu voi lukea nämä arvot.</value>
+    <value>Asura täyttää tämän lomakkeen mutta ei lähetä sitä. Sivu voi lukea täytetyt tiedot. Tekoälyagentit eivät voi käyttää tätä selainpaneelia sen jälkeen.</value>
   </data>
   <data name="CredentialHint" xml:space="preserve">
-    <value>Avaa HTTPS-kirjautumissivu tai valitse tallennettu PostgreSQL-yhteys.</value>
+    <value>Jos haluat käyttää kirjautumistietoja, avaa kirjautumissivu, jonka osoitteen alussa on https://, tai PostgreSQL-yhteys.</value>
   </data>
   <data name="CredentialInUse" xml:space="preserve">
     <value>Käytössä</value>
   </data>
   <data name="CredentialIncorrectEntry" xml:space="preserve">
-    <value>Tarkista kirjautumistiedot ja määritysavain.</value>
-  </data>
-  <data name="CredentialItem" xml:space="preserve">
-    <value>Holvin tunnus / kohteen tunnus</value>
+    <value>Asura ei voi tallentaa näitä tietoja. Tarkista jokainen kenttä ja yritä uudelleen.</value>
   </data>
   <data name="CredentialKeePass" xml:space="preserve">
     <value>KeePassXC</value>
@@ -346,34 +319,28 @@
     <value>Jätä tyhjäksi, jos haluat säilyttää nykyisen salasanan.</value>
   </data>
   <data name="CredentialKeepassChoose" xml:space="preserve">
-    <value>Valitse tietokanta ja anna sen salalause, niin voit selata kirjautumistietoja.</value>
+    <value>Valitse KeePassXC-tietokantatiedostosi ja syötä sen tunnuslause.</value>
   </data>
   <data name="CredentialLibrary" xml:space="preserve">
-    <value>Holvit ja merkinnät</value>
+    <value>Hallitse kirjautumistietoja</value>
   </data>
   <data name="CredentialLink" xml:space="preserve">
-    <value>Linkitä yhteyteen…</value>
+    <value>Käytä yhteyden kanssa…</value>
   </data>
   <data name="CredentialLinkHint" xml:space="preserve">
-    <value>Vain tämä työtila voi käyttää tätä linkitystä.</value>
+    <value>Tämä koskee vain tätä työtilaa.</value>
   </data>
   <data name="CredentialLinkLogin" xml:space="preserve">
-    <value>Linkitä kirjautumistiedot</value>
+    <value>Lisää kirjautumistietoihin…</value>
   </data>
   <data name="CredentialLinkReview" xml:space="preserve">
-    <value>Linkitetäänkö kirjautumistiedot?</value>
+    <value>Käytetäänkö näitä kirjautumistietoja yhteyden ”{connection}” kanssa?</value>
   </data>
   <data name="CredentialLinkSaved" xml:space="preserve">
-    <value>Kirjautumistiedot linkitetty.</value>
-  </data>
-  <data name="CredentialLinkedItems" xml:space="preserve">
-    <value>Linkitetyt kohteet</value>
+    <value>Yhteys käyttää nyt näitä kirjautumistietoja.</value>
   </data>
   <data name="CredentialLocalOnly" xml:space="preserve">
-    <value>Vain Asura-sovelluksen tunnistetiedot</value>
-  </data>
-  <data name="CredentialLock" xml:space="preserve">
-    <value>Lukitse holvi</value>
+    <value>Asura säilyttää nämä kirjautumistiedot kohteessa {store}.</value>
   </data>
   <data name="CredentialLockAll" xml:space="preserve">
     <value>Lukitse kaikki</value>
@@ -382,55 +349,37 @@
     <value>Lukittu</value>
   </data>
   <data name="CredentialLockedStore" xml:space="preserve">
-    <value>Näet merkinnät avaamalla lukituksen.</value>
+    <value>Avaa lukitus, niin näet kirjautumistiedot.</value>
   </data>
   <data name="CredentialLogin" xml:space="preserve">
     <value>Kirjautumistiedot</value>
-  </data>
-  <data name="CredentialLoginReview" xml:space="preserve">
-    <value>Täytetäänkö kirjautumistiedot?</value>
   </data>
   <data name="CredentialManual" xml:space="preserve">
     <value>Syötä käsin</value>
   </data>
   <data name="CredentialManualHint" xml:space="preserve">
-    <value>Täytä lomake tallentamatta kirjautumistietoja.</value>
+    <value>Asura täyttää tämän lomakkeen tallentamatta tai lähettämättä sitä. Sivu voi lukea täytetyt tiedot.</value>
   </data>
   <data name="CredentialMasterPassword" xml:space="preserve">
     <value>Pääsalasana</value>
   </data>
-  <data name="CredentialMatchedSite" xml:space="preserve">
-    <value>Vastaava sivusto</value>
-  </data>
   <data name="CredentialMissingHint" xml:space="preserve">
-    <value>Lisää käyttäjätunnus, niin voit täyttää molemmat kentät kerralla.</value>
+    <value>Lisää käyttäjänimi, niin voit täyttää molemmat kentät kerralla.</value>
   </data>
   <data name="CredentialMissingUsername" xml:space="preserve">
-    <value>Lisää käyttäjätunnus</value>
+    <value>Lisää käyttäjänimi…</value>
   </data>
   <data name="CredentialNewLogin" xml:space="preserve">
-    <value>Uudet kirjautumistiedot</value>
+    <value>Uudet kirjautumistiedot…</value>
   </data>
   <data name="CredentialNoAccount" xml:space="preserve">
-    <value>Ei käyttäjätunnusta</value>
+    <value>Ei käyttäjänimeä</value>
   </data>
   <data name="CredentialNoConnections" xml:space="preserve">
-    <value>Tässä työtilassa ei ole sopivia PostgreSQL-yhteyksiä.</value>
-  </data>
-  <data name="CredentialNoEntry" xml:space="preserve">
-    <value>Tässä näkymässä ei ole merkintöjä.</value>
+    <value>Ei vielä PostgreSQL-kirjautumistietoja. Avaa tallennettu PostgreSQL-yhteys ja valitse sitten ”Uudet kirjautumistiedot…”.</value>
   </data>
   <data name="CredentialNoForm" xml:space="preserve">
-    <value>Sopivaa kirjautumislomaketta ei löytynyt. Jos lomakkeita on useita, valitse kenttä ja yritä uudelleen.</value>
-  </data>
-  <data name="CredentialNoLink" xml:space="preserve">
-    <value>Ei linkitettyjä yhteyksiä</value>
-  </data>
-  <data name="CredentialNoMatches" xml:space="preserve">
-    <value>Tälle sivustolle ei ole tallennettu kirjautumistietoja.</value>
-  </data>
-  <data name="CredentialNoStores" xml:space="preserve">
-    <value>Lisää holvi, jotta voit tallentaa ja järjestää kirjautumistietosi.</value>
+    <value>Asura ei löytänyt täytettävää kirjautumislomaketta. Napsauta sivulla olevaa kenttää ja valitse sitten ”Tarkista uudelleen”.</value>
   </data>
   <data name="CredentialNotes" xml:space="preserve">
     <value>Muistiinpanot</value>
@@ -439,106 +388,76 @@
     <value>1Password</value>
   </data>
   <data name="CredentialOnlyLinked" xml:space="preserve">
-    <value>Vain Asura-sovelluksessa linkitetyt kohteet</value>
+    <value>Näyttää vain Asuraan lisäämäsi kirjautumistiedot.</value>
   </data>
   <data name="CredentialOpenSite" xml:space="preserve">
-    <value>Avaa HTTPS-sivusto selainpaneelissa, niin voit hakea sen kirjautumistietoja.</value>
-  </data>
-  <data name="CredentialOtpReview" xml:space="preserve">
-    <value>Täytetäänkö koodi?</value>
+    <value>Avaa https://-sivusto selainpaneelissa ja etsi sitten sen kirjautumistietoja täältä.</value>
   </data>
   <data name="CredentialOtpSecret" xml:space="preserve">
-    <value>Määritysavain (Base32)</value>
+    <value>Määritysavain</value>
   </data>
   <data name="CredentialPairHint" xml:space="preserve">
-    <value>Avaa tietokanta KeePassXC:ssä, ota selainintegraatio käyttöön ja hyväksy yhteys siellä.</value>
+    <value>Avaa tietokantasi KeePassXC:ssä ja ota selainintegraatio käyttöön. KeePassXC pyytää sitten hyväksymään Asuran.</value>
   </data>
   <data name="CredentialPasskey" xml:space="preserve">
-    <value>Käytä pääsyavainta oletusselaimessa</value>
+    <value>Käytä pääsyavainta selaimessasi…</value>
   </data>
   <data name="CredentialPasskeyNote" xml:space="preserve">
-    <value>Sivusto avautuu oletusselaimessa. Pysyt kirjautuneena vain siellä.</value>
+    <value>Tämä avaa sivuston oletusselaimessasi. Kirjaudut sisään siellä, et Asurassa.</value>
   </data>
   <data name="CredentialPath" xml:space="preserve">
-    <value>Ryhmä / merkintä</value>
-  </data>
-  <data name="CredentialProvider" xml:space="preserve">
-    <value>Salasanojen hallintaohjelma</value>
+    <value>Sijainti KeePassXC:ssä</value>
   </data>
   <data name="CredentialRemoveCode" xml:space="preserve">
     <value>Poista kertakäyttökoodi</value>
   </data>
-  <data name="CredentialRemoveStore" xml:space="preserve">
-    <value>Poista holvi</value>
-  </data>
-  <data name="CredentialRemoveStorePrompt" xml:space="preserve">
-    <value>Poistetaanko tämä holvi Asura-sovelluksesta?</value>
-  </data>
   <data name="CredentialReviewUse" xml:space="preserve">
-    <value>Tarkista…</value>
+    <value>Täytä…</value>
   </data>
   <data name="CredentialScope" xml:space="preserve">
     <value>Käytettävissä</value>
   </data>
   <data name="CredentialSearch" xml:space="preserve">
-    <value>Hae tunnistetietoja</value>
+    <value>Hae kirjautumistiedoista</value>
   </data>
   <data name="CredentialSearchHint" xml:space="preserve">
-    <value>Hae nimellä tai verkkosivustolla. Bitwarden lähettää jokaisen osuman kokonaisuudessaan. Asura säilyttää vain valitsemasi kirjautumistiedot.</value>
+    <value>Bitwarden lähettää jokaisen osuman kokonaisuudessaan. Asura säilyttää vain valitsemasi kirjautumistiedot.</value>
   </data>
   <data name="CredentialSearchSite" xml:space="preserve">
-    <value>Hae tätä sivustoa</value>
+    <value>Etsi tälle sivustolle</value>
   </data>
   <data name="CredentialServer" xml:space="preserve">
     <value>Palvelin</value>
   </data>
-  <data name="CredentialShowAll" xml:space="preserve">
-    <value>Näytä kaikki merkinnät</value>
-  </data>
   <data name="CredentialShowingUnlocked" xml:space="preserve">
-    <value>Näytetään avatut lähteet</value>
+    <value>Avaa salasanojen hallintaohjelman lukitus, niin näet kaikki sen kirjautumistiedot.</value>
   </data>
   <data name="CredentialSiteHint" xml:space="preserve">
-    <value>Asura täyttää nämä kirjautumistiedot vain tällä sivustolla. Sivu voi lukea täytetyt arvot.</value>
+    <value>Asura täyttää nämä kirjautumistiedot vain tällä sivustolla.</value>
   </data>
   <data name="CredentialSiteLookupHint" xml:space="preserve">
-    <value>Hae nykyistä sivustoa KeePassXC:stä. Se voi palauttaa usean osuman salasanat. Asura hylkää ne ja pyytää valitun salasanan uudelleen, kun täytät lomakkeen.</value>
+    <value>Asura hylkää salasanat, jotka KeePassXC lähettää osumien mukana, ja pyytää valitsemasi salasanan uudelleen täytön yhteydessä.</value>
   </data>
   <data name="CredentialSources" xml:space="preserve">
-    <value>Lähteet</value>
+    <value>Salasanojen hallintaohjelmat</value>
   </data>
   <data name="CredentialStore" xml:space="preserve">
-    <value>Holvi</value>
-  </data>
-  <data name="CredentialStoreError" xml:space="preserve">
-    <value>Tarkista holvin nimi ja yhteystiedot.</value>
-  </data>
-  <data name="CredentialToolMissing" xml:space="preserve">
-    <value>Asenna salasananhallinnan komentorivityökalu ja yritä uudelleen.</value>
+    <value>Salasanojen hallintaohjelma</value>
   </data>
   <data name="CredentialToolSetup" xml:space="preserve">
-    <value>Ota CLI käyttöön…</value>
-  </data>
-  <data name="CredentialUnavailableManager" xml:space="preserve">
-    <value>Yhdistä holvi asentamalla salasanojen hallintaohjelma ja sen komentorivityökalu.</value>
+    <value>Asennusohje</value>
   </data>
   <data name="CredentialUnlink" xml:space="preserve">
-    <value>Poista linkitys…</value>
+    <value>Lopeta käyttö…</value>
   </data>
   <data name="CredentialUnlinkReview" xml:space="preserve">
-    <value>Poistetaanko kirjautumistietojen linkitys?</value>
+    <value>Lopetetaanko näiden kirjautumistietojen käyttö yhteyden ”{connection}” kanssa?</value>
   </data>
   <data name="CredentialPin" xml:space="preserve">
     <value>PIN-koodi</value>
   </data>
-  <data name="CredentialQuickUnlock" xml:space="preserve">
-    <value>Pikalukituksen avaus 15 minuutiksi</value>
-  </data>
-  <data name="CredentialQuickHint" xml:space="preserve">
-    <value>Asura säilyttää istunnon muistissa. Voit lopettaa sen aiemmin lukitsemalla säilön.</value>
-  </data>
   <data name="CredentialQuickPin" xml:space="preserve">
-    <value>Luo Asuralle 6–12-numeroinen PIN-koodi</value>
+    <value>Uusi PIN-koodi</value>
   </data>
   <data name="CredentialMasterInstead" xml:space="preserve">
     <value>Käytä pääsalasanaa</value>
@@ -553,13 +472,10 @@
     <value>Lukitse</value>
   </data>
   <data name="CredentialKeepUnlocked" xml:space="preserve">
-    <value>Pidä avoinna</value>
+    <value>Pidä avattuna</value>
   </data>
   <data name="CredentialUnlockTogether" xml:space="preserve">
-    <value>Avaa yhdessä käyttäen menetelmää {method}</value>
-  </data>
-  <data name="CredentialManagedExternally" xml:space="preserve">
-    <value>Sovellus hallitsee</value>
+    <value>Avaa kaikki: {method}</value>
   </data>
   <data name="CredentialNoSiteLogin" xml:space="preserve">
     <value>Ei osumia tälle sivustolle</value>
@@ -568,40 +484,277 @@
     <value>Pika-avaus</value>
   </data>
   <data name="CredentialTouchHint" xml:space="preserve">
-    <value>Voit käyttää Touch ID:tä tällä Macilla myös Asura-sovelluksen uudelleenkäynnistyksen jälkeen.</value>
+    <value>Touch ID avaa Bitwardenin Asurassa myös Asuran lopettamisen jälkeen, kunnes poistat sen käytöstä. Asura säilyttää käyttöoikeuden salattuna tällä Macilla.</value>
   </data>
   <data name="CredentialDisableTouch" xml:space="preserve">
     <value>Poista Touch ID käytöstä</value>
   </data>
   <data name="CredentialQuickSaveFailed" xml:space="preserve">
-    <value>Pika-avauksen asetuksia ei voitu tallentaa. Yritä uudelleen.</value>
+    <value>Pika-avauksen valintaa ei voitu tallentaa. Yritä uudelleen.</value>
   </data>
   <data name="CredentialUnlock" xml:space="preserve">
     <value>Avaa lukitus</value>
   </data>
-  <data name="CredentialUnlockFailed" xml:space="preserve">
-    <value>Holvin lukitusta ei voitu avata. Tarkista kirjautumistietosi ja yritä uudelleen.</value>
+  <data name="CredentialBlockedTitle" xml:space="preserve">
+    <value>Kirjautumistiedot eivät ole nyt käytettävissä</value>
+  </data>
+  <data name="CredentialBlockedLocked" xml:space="preserve">
+    <value>Avaa Asuran lukitus, niin voit käyttää kirjautumistietojasi.</value>
+  </data>
+  <data name="CredentialBlockedAgent" xml:space="preserve">
+    <value>Agentti on käynnissä. Kirjautumistietosi avautuvat tähän, kun se on valmis.</value>
+  </data>
+  <data name="CredentialBlockedChat" xml:space="preserve">
+    <value>Agenttikeskustelu on kesken. Kirjautumistietosi avautuvat tähän, kun se on valmis.</value>
+  </data>
+  <data name="CredentialBlockedCanvas" xml:space="preserve">
+    <value>Palaa työtilaasi, niin voit käyttää kirjautumistietojasi.</value>
+  </data>
+  <data name="CredentialIdleNotice" xml:space="preserve">
+    <value>”Kirjautumistiedot” suljetaan pian salasanojesi suojaamiseksi.</value>
+  </data>
+  <data name="CredentialIdleTime" xml:space="preserve">
+    <value>{seconds, plural, one {Suljetaan # sekunnin kuluttua.} other {Suljetaan # sekunnin kuluttua.}}</value>
+  </data>
+  <data name="CredentialStayOpen" xml:space="preserve">
+    <value>Pidä auki</value>
+  </data>
+  <data name="CredentialWaiting" xml:space="preserve">
+    <value>Odotetaan: {name}…</value>
+  </data>
+  <data name="CredentialDeleteAsk" xml:space="preserve">
+    <value>Poista kirjautumistiedot…</value>
+  </data>
+  <data name="CredentialDeleteQuestion" xml:space="preserve">
+    <value>Poistetaanko ”{name}”? Asura poistaa sen salasanan kohteesta {place}. Et voi kumota tätä.</value>
+  </data>
+  <data name="CredentialDeleteAction" xml:space="preserve">
+    <value>Poista kirjautumistiedot</value>
+  </data>
+  <data name="CredentialRemoveAsk" xml:space="preserve">
+    <value>Poista Asurasta…</value>
+  </data>
+  <data name="CredentialRemoveQuestion" xml:space="preserve">
+    <value>Poistetaanko ”{name}” Asurasta? Kirjautumistiedot säilyvät sovelluksessa {manager}.</value>
+  </data>
+  <data name="CredentialRemoveManagerQuestion" xml:space="preserve">
+    <value>Poistetaanko ”{name}” Asurasta? Mikään ei muutu sovelluksessa {manager}.</value>
+  </data>
+  <data name="CredentialRemoveEmptyQuestion" xml:space="preserve">
+    <value>Poistetaanko ”{name}” Asurasta? Siinä ei ole kirjautumistietoja.</value>
+  </data>
+  <data name="CredentialRemoveAction" xml:space="preserve">
+    <value>Poista Asurasta</value>
+  </data>
+  <data name="CredentialSignOutAsk" xml:space="preserve">
+    <value>Kirjaudu ulos Bitwardenista…</value>
+  </data>
+  <data name="CredentialSignOutQuestion" xml:space="preserve">
+    <value>Kirjaudutaanko ulos Bitwardenista kaikissa työtiloissa? Tämä poistaa myös pika-avauksen käytöstä. Lisäämäsi kirjautumistiedot säilyvät Asurassa.</value>
+  </data>
+  <data name="CredentialSignOutAction" xml:space="preserve">
+    <value>Kirjaudu ulos</value>
+  </data>
+  <data name="CredentialDiscardQuestion" xml:space="preserve">
+    <value>Hylätäänkö kirjoittamasi tiedot?</value>
+  </data>
+  <data name="CredentialDiscard" xml:space="preserve">
+    <value>Hylkää</value>
+  </data>
+  <data name="CredentialKeepEditing" xml:space="preserve">
+    <value>Jatka muokkaamista</value>
+  </data>
+  <data name="CredentialNeedTitle" xml:space="preserve">
+    <value>Syötä otsikko.</value>
+  </data>
+  <data name="CredentialNeedAddress" xml:space="preserve">
+    <value>Syötä osoite, jonka alussa on https://.</value>
+  </data>
+  <data name="CredentialNeedUsername" xml:space="preserve">
+    <value>Syötä käyttäjänimi.</value>
+  </data>
+  <data name="CredentialNeedPassword" xml:space="preserve">
+    <value>Syötä salasana.</value>
+  </data>
+  <data name="CredentialNeedCode" xml:space="preserve">
+    <value>Syötä koodi.</value>
+  </data>
+  <data name="CredentialNeedDigits" xml:space="preserve">
+    <value>Syötä 6–8-numeroinen koodi.</value>
+  </data>
+  <data name="CredentialNeedMaster" xml:space="preserve">
+    <value>Syötä Bitwardenin pääsalasanasi.</value>
+  </data>
+  <data name="CredentialNeedPassphrase" xml:space="preserve">
+    <value>Syötä tämän tietokannan tunnuslause.</value>
+  </data>
+  <data name="CredentialNeedEmail" xml:space="preserve">
+    <value>Syötä Bitwarden-tilisi sähköpostiosoite.</value>
+  </data>
+  <data name="CredentialNeedDatabase" xml:space="preserve">
+    <value>Valitse KeePassXC-tietokantatiedosto.</value>
+  </data>
+  <data name="CredentialNeedAccount" xml:space="preserve">
+    <value>Valitse 1Password-tili.</value>
+  </data>
+  <data name="CredentialNeedLogin" xml:space="preserve">
+    <value>Valitse kirjautumistiedot kohteesta {manager} ennen tallentamista.</value>
+  </data>
+  <data name="CredentialNeedKey" xml:space="preserve">
+    <value>Tarkista määritysavain. Siinä on vain kirjaimia A–Z ja numeroita 2–7.</value>
+  </data>
+  <data name="CredentialNeedText" xml:space="preserve">
+    <value>Poista rivinvaihdot ja muut piilomerkit ja yritä uudelleen.</value>
+  </data>
+  <data name="CredentialNameTaken" xml:space="preserve">
+    <value>”{name}” on jo käytössä täällä. Valitse toinen nimi.</value>
+  </data>
+  <data name="CredentialReenterPassword" xml:space="preserve">
+    <value>Syötä salasana uudelleen. Asura tyhjentää kentän jokaisen yrityksen jälkeen.</value>
+  </data>
+  <data name="CredentialReenterPassphrase" xml:space="preserve">
+    <value>Syötä tunnuslause uudelleen. Asura tyhjentää kentän jokaisen yrityksen jälkeen.</value>
+  </data>
+  <data name="CredentialReenterCode" xml:space="preserve">
+    <value>Syötä koodi uudelleen. Asura tyhjentää kentän jokaisen yrityksen jälkeen.</value>
+  </data>
+  <data name="CredentialReenterKey" xml:space="preserve">
+    <value>Syötä määritysavain uudelleen. Asura tyhjentää kentän jokaisen yrityksen jälkeen.</value>
+  </data>
+  <data name="CredentialMasterRefused" xml:space="preserve">
+    <value>Lukitusta ei voitu avata. Tarkista pääsalasanasi.</value>
+  </data>
+  <data name="CredentialPassphraseRefused" xml:space="preserve">
+    <value>Tietokantaa ei voitu avata. Tarkista sen tunnuslause ja se, että tiedosto on yhä paikallaan.</value>
+  </data>
+  <data name="CredentialCodeRefused" xml:space="preserve">
+    <value>Bitwarden ei hyväksynyt koodia tai salasanaa. Pyydä uusi koodi syöttämällä salasanasi uudelleen.</value>
+  </data>
+  <data name="CredentialCodeExpired" xml:space="preserve">
+    <value>Kirjautumista ei voitu viimeistellä. Koodi on ehkä vanhentunut. Pyydä uusi koodi syöttämällä salasanasi uudelleen.</value>
+  </data>
+  <data name="CredentialAppLocked" xml:space="preserve">
+    <value>KeePassXC on lukittu tai hylkäsi pyynnön. Avaa sen lukitus ja yritä uudelleen.</value>
+  </data>
+  <data name="CredentialBitwardenChanged" xml:space="preserve">
+    <value>Bitwardeniin on kirjauduttu toisella tilillä. Kirjaudu ulos tai käytä aiemmin yhdistämääsi tiliä.</value>
+  </data>
+  <data name="CredentialPairingFailed" xml:space="preserve">
+    <value>Yhteyttä KeePassXC:hen ei voitu vahvistaa. Yhdistä se uudelleen.</value>
+  </data>
+  <data name="CredentialOnePasswordClosed" xml:space="preserve">
+    <value>1Passwordin kirjautumistietoja ei voitu hakea. Avaa 1Passwordin lukitus ja tarkista, että ”Integrate with 1Password CLI” on käytössä.</value>
+  </data>
+  <data name="CredentialNoAnswer" xml:space="preserve">
+    <value>{manager} ei vastannut. Tarkista, että {manager} on otettu käyttöön ja että olet verkossa, ja yritä uudelleen.</value>
+  </data>
+  <data name="CredentialToolFor" xml:space="preserve">
+    <value>Asura ei löytänyt sopivaa {manager}-komentorivityökalua. Asenna se ja yritä uudelleen.</value>
+  </data>
+  <data name="CredentialToolFolder" xml:space="preserve">
+    <value>Asura ei löytänyt sopivaa Bitwardenin komentorivityökalua. Lataa se Bitwardenilta ja siirrä se kansioon {folder}.</value>
+  </data>
+  <data name="CredentialProxyMissing" xml:space="preserve">
+    <value>Asura ei löytänyt tarvitsemiaan KeePassXC:n osia. Asenna tai päivitä KeePassXC ja yritä uudelleen.</value>
+  </data>
+  <data name="CredentialStillMissing" xml:space="preserve">
+    <value>Asura ei vieläkään löydä tarvitsemaansa {manager}-työkalua. Viimeistele työkalun asennus ja yritä uudelleen.</value>
+  </data>
+  <data name="CredentialNoAccounts" xml:space="preserve">
+    <value>1Password ei luetellut yhtään tiliä. Ota ”Integrate with 1Password CLI” käyttöön ja valitse sitten ”Etsi tilit”.</value>
+  </data>
+  <data name="CredentialStillLocked" xml:space="preserve">
+    <value>Edelleen lukittu. Yritä uudelleen.</value>
+  </data>
+  <data name="CredentialSaveFailed" xml:space="preserve">
+    <value>Kirjautumistietoja ei voitu tallentaa. Yritä uudelleen.</value>
+  </data>
+  <data name="CredentialConnectSaveFailed" xml:space="preserve">
+    <value>Salasanojen hallintaohjelmaa ei voitu tallentaa. Yritä uudelleen.</value>
+  </data>
+  <data name="CredentialDeleteFailed" xml:space="preserve">
+    <value>Kirjautumistietoja ei voitu poistaa. Yritä uudelleen.</value>
+  </data>
+  <data name="CredentialRemoveFailed" xml:space="preserve">
+    <value>Kirjautumistietoja ei voitu poistaa Asurasta. Yritä uudelleen.</value>
+  </data>
+  <data name="CredentialRemoveManagerFailed" xml:space="preserve">
+    <value>Salasanojen hallintaohjelmaa ei voitu poistaa. Poista sen kirjautumistiedot Asurasta ja yritä uudelleen.</value>
+  </data>
+  <data name="CredentialSignOutFailed" xml:space="preserve">
+    <value>Bitwardenista ei voitu kirjautua ulos. Tarkista yhteytesi ja yritä uudelleen.</value>
+  </data>
+  <data name="CredentialLinkFailed" xml:space="preserve">
+    <value>Yhteyttä ei voitu päivittää. Se on ehkä muuttunut, joten tarkista se ja yritä uudelleen.</value>
+  </data>
+  <data name="CredentialLinkStale" xml:space="preserve">
+    <value>Yhteys on muuttunut sen jälkeen, kun valitsit nämä kirjautumistiedot. Valitse ”Lopeta käyttö…” ja sitten ”Käytä yhteyden kanssa…”.</value>
+  </data>
+  <data name="CredentialFillFailed" xml:space="preserve">
+    <value>Sivua ei voitu täyttää. Se on ehkä muuttunut, tai salasanojen hallintaohjelma voi olla lukittu. Yritä uudelleen.</value>
+  </data>
+  <data name="CredentialTestFailed" xml:space="preserve">
+    <value>Yhteyttä ei voitu muodostaa näillä kirjautumistiedoilla. Tarkista kirjautumistiedot ja yhteys ja yritä uudelleen.</value>
+  </data>
+  <data name="CredentialWrongAccount" xml:space="preserve">
+    <value>Sivulla on jo toinen käyttäjänimi. Tyhjennä se siellä tai valitse toiset kirjautumistiedot.</value>
+  </data>
+  <data name="CredentialUnexpected" xml:space="preserve">
+    <value>Asura ei voinut viimeistellä tätä. Tarkista, mikä muuttui, ja yritä uudelleen.</value>
+  </data>
+  <data name="CredentialOpenFailed" xml:space="preserve">
+    <value>Selainta ei voitu avata. Yritä uudelleen.</value>
+  </data>
+  <data name="CredentialCodeNext" xml:space="preserve">
+    <value>Kirjautumistiedot täytetty. Lähetä ne sivulla. Kun sivu pyytää koodia, valitse ”Täytä koodi”.</value>
+  </data>
+  <data name="CredentialKeepPanel" xml:space="preserve">
+    <value>Pysy tässä paneelissa, kunnes olet syöttänyt koodin. Paneelin tai välilehden vaihtaminen Asurassa peruuttaa kirjautumisen.</value>
+  </data>
+  <data name="CredentialQuickEnds" xml:space="preserve">
+    <value>Lukituksen avaaminen pääsalasanalla poistaa pika-avauksen käytöstä.</value>
+  </data>
+  <data name="CredentialQuickInstead" xml:space="preserve">
+    <value>Käytä pika-avausta</value>
+  </data>
+  <data name="CredentialBrowseHint" xml:space="preserve">
+    <value>Avattu. Näet kirjautumistiedot valitsemalla ”{library}”.</value>
+  </data>
+  <data name="CredentialRouteHint" xml:space="preserve">
+    <value>Asura täyttää kirjautumistiedot vain, kun tämä työtila muodostaa yhteyden suoraan ilman VPN:ää, välityspalvelinta tai eristystä.</value>
+  </data>
+  <data name="CredentialSignIn" xml:space="preserve">
+    <value>Kirjaudu sisään…</value>
+  </data>
+  <data name="CredentialNeedsUsername" xml:space="preserve">
+    <value>Näissä kirjautumistiedoissa ei ole käyttäjänimeä. Valitse ”Lisää käyttäjänimi…”.</value>
+  </data>
+  <data name="CredentialNeedsCode" xml:space="preserve">
+    <value>Näissä kirjautumistiedoissa ei ole kertakäyttökoodia. Lisää se valitsemalla ”Muokkaa…”.</value>
+  </data>
+  <data name="CredentialUseConnection" xml:space="preserve">
+    <value>Käytä yhteyden kanssa</value>
+  </data>
+  <data name="CredentialStopUsing" xml:space="preserve">
+    <value>Lopeta käyttö</value>
   </data>
   <data name="CredentialUseOnce" xml:space="preserve">
-    <value>Kenttä</value>
+    <value>Täytettävä tieto</value>
   </data>
   <data name="CredentialUsedBy" xml:space="preserve">
-    <value>Käytössä yhteyksissä</value>
+    <value>Käytössä yhteydessä</value>
   </data>
   <data name="CredentialVaultEmpty" xml:space="preserve">
-    <value>Bitwardenissa ei ole käytettävissä olevia kirjautumistietoja.</value>
+    <value>Ei näytettäviä Bitwarden-kirjautumistietoja</value>
   </data>
   <data name="CredentialVaultBrowse" xml:space="preserve">
-    <value>Avaa lukitus nähdäksesi kirjautumistiedot. Bitwarden palauttaa kokonaiset kohteet. Asura säilyttää vain yhteenvedot tämän paneelin ollessa auki.</value>
+    <value>Avaa Bitwardenin lukitus, niin näet kaikki kirjautumistietosi.</value>
   </data>
   <data name="CredentialVerification" xml:space="preserve">
     <value>Vahvistuskoodi</value>
   </data>
   <data name="CredentialVerificationHint" xml:space="preserve">
-    <value>Anna todennussovelluksen tai sähköpostin koodi.</value>
-  </data>
-  <data name="CredentialWorkspaceOnly" xml:space="preserve">
-    <value>Vain {workspace}</value>
+    <value>Syötä todennussovelluksesta tai sähköpostista saamasi koodi.</value>
   </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Suora. Työtilan liikenne käyttää tämän tietokoneen omaa verkkoa.</value>
@@ -3542,5 +3695,401 @@
   </data>
   <data name="WorkspacesMenuTerminateItem" xml:space="preserve">
     <value>Lopeta {name}…</value>
+  </data>
+  <data name="CredentialTitle" xml:space="preserve">
+    <value>Kirjautumistiedot</value>
+  </data>
+  <data name="CredentialMore" xml:space="preserve">
+    <value>Muut toiminnot</value>
+  </data>
+  <data name="CredentialConnectNamed" xml:space="preserve">
+    <value>Yhdistä {manager}</value>
+  </data>
+  <data name="CredentialChooseManager" xml:space="preserve">
+    <value>Missä säilytät kirjautumistietojasi?</value>
+  </data>
+  <data name="CredentialInstalled" xml:space="preserve">
+    <value>Asennettu</value>
+  </data>
+  <data name="CredentialNeedsSetup" xml:space="preserve">
+    <value>Vaatii käyttöönoton</value>
+  </data>
+  <data name="CredentialAboutOnePassword" xml:space="preserve">
+    <value>Hyväksy käyttö 1Password-sovelluksessa.</value>
+  </data>
+  <data name="CredentialAboutBitwarden" xml:space="preserve">
+    <value>Kirjaudu sisään sähköpostiosoitteella ja pääsalasanalla.</value>
+  </data>
+  <data name="CredentialAboutDatabase" xml:space="preserve">
+    <value>Avaa tietokantatiedosto sen tunnuslauseella.</value>
+  </data>
+  <data name="CredentialAboutBrowser" xml:space="preserve">
+    <value>Pyydä KeePassXC-sovellukselta avoimen sivuston kirjautumistietoja.</value>
+  </data>
+  <data name="CredentialAboutLocal" xml:space="preserve">
+    <value>Asura tallentaa nämä kirjautumistiedot itse. Käyttöönottoa ei tarvita.</value>
+  </data>
+  <data name="CredentialEmptyTitle" xml:space="preserve">
+    <value>Ei vielä kirjautumistietoja</value>
+  </data>
+  <data name="CredentialEmptyBody" xml:space="preserve">
+    <value>Yhdistä jo käyttämäsi salasanojen hallintaohjelma tai tallenna kirjautumistiedot Asuraan.</value>
+  </data>
+  <data name="CredentialEmptySite" xml:space="preserve">
+    <value>Ei kirjautumistietoja: {site}</value>
+  </data>
+  <data name="CredentialEmptySiteBody" xml:space="preserve">
+    <value>Tallenna tiedot tähän tai etsi niitä salasanojen hallintaohjelmasta.</value>
+  </data>
+  <data name="CredentialEmptySearch" xml:space="preserve">
+    <value>Ei kirjautumistietoja haulla ”{query}”</value>
+  </data>
+  <data name="CredentialEmptySearchBody" xml:space="preserve">
+    <value>Tarkista kirjoitusasu tai avaa sen salasanojen hallintaohjelman lukitus, jossa tiedot ovat.</value>
+  </data>
+  <data name="CredentialEmptyFavorites" xml:space="preserve">
+    <value>Ei vielä suosikkeja</value>
+  </data>
+  <data name="CredentialEmptyFavoritesBody" xml:space="preserve">
+    <value>Pidä kirjautumistiedot täällä valitsemalla niiden tähti.</value>
+  </data>
+  <data name="CredentialEmptyUse" xml:space="preserve">
+    <value>Ei käytössä olevia kirjautumistietoja</value>
+  </data>
+  <data name="CredentialEmptyUseBody" xml:space="preserve">
+    <value>Sivustojen ja yhteyksiesi kirjautumistiedot näkyvät täällä.</value>
+  </data>
+  <data name="CredentialEmptyManager" xml:space="preserve">
+    <value>Ei vielä lisättyjä: {name}</value>
+  </data>
+  <data name="CredentialEmptyManagerBody" xml:space="preserve">
+    <value>Etsi kirjautumistiedot, joita haluat käyttää Asurassa. Salasana säilyy sovelluksessa {manager}.</value>
+  </data>
+  <data name="CredentialEmptyLocal" xml:space="preserve">
+    <value>Ei vielä kirjautumistietoja: {name}</value>
+  </data>
+  <data name="CredentialEmptyLocalBody" xml:space="preserve">
+    <value>Tallenna ensimmäiset valitsemalla ”Uudet kirjautumistiedot…”.</value>
+  </data>
+  <data name="CredentialVaultEmptyBody" xml:space="preserve">
+    <value>Asura näyttää sivustojen kirjautumistiedot. Poistettuja ja pääsalasanaa uudelleen pyytäviä kirjautumistietoja ei näytetä.</value>
+  </data>
+  <data name="CredentialForSite" xml:space="preserve">
+    <value>Tälle sivustolle</value>
+  </data>
+  <data name="CredentialForConnection" xml:space="preserve">
+    <value>Tälle yhteydelle</value>
+  </data>
+  <data name="CredentialNotChecked" xml:space="preserve">
+    <value>Ei vielä tarkistettu</value>
+  </data>
+  <data name="CredentialCheck" xml:space="preserve">
+    <value>Etsi kirjautumistiedot</value>
+  </data>
+  <data name="CredentialNoFileLogins" xml:space="preserve">
+    <value>Tässä tietokannassa ei ole kirjautumistietoja.</value>
+  </data>
+  <data name="CredentialManagerLocked" xml:space="preserve">
+    <value>Avaa lukitus: {name}</value>
+  </data>
+  <data name="CredentialManagerOpen" xml:space="preserve">
+    <value>{name} on avattu</value>
+  </data>
+  <data name="CredentialManagerSignedOut" xml:space="preserve">
+    <value>Olet kirjautunut ulos: {name}</value>
+  </data>
+  <data name="CredentialShowLogins" xml:space="preserve">
+    <value>Näytä kirjautumistiedot</value>
+  </data>
+  <data name="CredentialDetails" xml:space="preserve">
+    <value>Näytä lisätiedot</value>
+  </data>
+  <data name="CredentialStatus" xml:space="preserve">
+    <value>Tila</value>
+  </data>
+  <data name="CredentialSavedCount" xml:space="preserve">
+    <value>Kirjautumistietoja Asurassa</value>
+  </data>
+  <data name="CredentialRemoveBlocked" xml:space="preserve">
+    <value>Ennen kuin voit poistaa kohteen {name}, poista sen kirjautumistiedot Asurasta.</value>
+  </data>
+  <data name="CredentialRemoveLocked" xml:space="preserve">
+    <value>Ennen kuin voit poistaa kohteen {name}, avaa sen lukitus.</value>
+  </data>
+  <data name="CredentialQuickOff" xml:space="preserve">
+    <value>Asura pyytää pääsalasanaa joka kerta.</value>
+  </data>
+  <data name="CredentialQuickPinHint" xml:space="preserve">
+    <value>Tämä PIN-koodi avaa Bitwardenin Asurassa 15 minuutin ajan. Aika päättyy aiemmin, jos lukitset Bitwardenin täällä tai lopetat Asuran.</value>
+  </data>
+  <data name="CredentialQuickSensorHint" xml:space="preserve">
+    <value>{method} avaa Bitwardenin Asurassa 15 minuutin ajan. Aika päättyy aiemmin, jos lukitset Bitwardenin täällä tai lopetat Asuran.</value>
+  </data>
+  <data name="CredentialQuickKeepHint" xml:space="preserve">
+    <value>Kuka tahansa tämän tietokoneen käyttäjä voi avata Bitwardenin Asurassa 15 minuutin ajan. Aika päättyy aiemmin, jos lukitset Bitwardenin täällä tai lopetat Asuran.</value>
+  </data>
+  <data name="CredentialFillQuestion" xml:space="preserve">
+    <value>Täytetäänkö nämä kirjautumistiedot sivustolla {site}?</value>
+  </data>
+  <data name="CredentialFillUsernameQuestion" xml:space="preserve">
+    <value>Täytetäänkö käyttäjänimi sivustolla {site}?</value>
+  </data>
+  <data name="CredentialFillCodeQuestion" xml:space="preserve">
+    <value>Täytetäänkö koodi sivustolla {site}?</value>
+  </data>
+  <data name="CredentialTestQuestion" xml:space="preserve">
+    <value>Testataanko nämä kirjautumistiedot osoitteessa {site}?</value>
+  </data>
+  <data name="CredentialWillFill" xml:space="preserve">
+    <value>Täytetään</value>
+  </data>
+  <data name="CredentialFrom" xml:space="preserve">
+    <value>Lähde</value>
+  </data>
+  <data name="CredentialSuggested" xml:space="preserve">
+    <value>KeePassXC valitsi nämä kirjautumistiedot omilla säännöillään, jotka voivat kattaa muitakin sivustoja. Tarkista, että ne ovat haluamasi.</value>
+  </data>
+  <data name="CredentialSiteDiffers" xml:space="preserve">
+    <value>Nämä kirjautumistiedot ovat sivustolle {saved}. Olet sivustolla {current}, joten Asura ei täytä niitä täällä.</value>
+  </data>
+  <data name="CredentialUseInvite" xml:space="preserve">
+    <value>Valitse ”Käytä yhteyden kanssa…”, niin tämä yhteys näyttää nämä kirjautumistiedot ensimmäisenä. Tämä koskee vain tätä työtilaa.</value>
+  </data>
+  <data name="CredentialTestUse" xml:space="preserve">
+    <value>Testaa…</value>
+  </data>
+  <data name="CredentialAddNow" xml:space="preserve">
+    <value>Lisää kirjautumistietoihin</value>
+  </data>
+  <data name="CredentialManualAsk" xml:space="preserve">
+    <value>Syötä käsin…</value>
+  </data>
+  <data name="CredentialConnectTitle" xml:space="preserve">
+    <value>Yhdistä salasanojen hallintaohjelma</value>
+  </data>
+  <data name="CredentialFindTitle" xml:space="preserve">
+    <value>Etsi kirjautumistietoja</value>
+  </data>
+  <data name="CredentialFavorites" xml:space="preserve">
+    <value>Suosikit</value>
+  </data>
+  <data name="CredentialFavorite" xml:space="preserve">
+    <value>Suosikki</value>
+  </data>
+  <data name="CredentialAddFavorite" xml:space="preserve">
+    <value>Lisää suosikkeihin</value>
+  </data>
+  <data name="CredentialRemoveFavorite" xml:space="preserve">
+    <value>Poista suosikeista</value>
+  </data>
+  <data name="CredentialLoginTitle" xml:space="preserve">
+    <value>Otsikko</value>
+  </data>
+  <data name="CredentialWebsite" xml:space="preserve">
+    <value>Sivusto</value>
+  </data>
+  <data name="CredentialNoResults" xml:space="preserve">
+    <value>Kirjautumistietoja ei löytynyt</value>
+  </data>
+  <data name="CredentialEmptyAdded" xml:space="preserve">
+    <value>Asuraan ei ole vielä lisätty mitään</value>
+  </data>
+  <data name="CredentialEmptyAddedBody" xml:space="preserve">
+    <value>Etsi kirjautumistietoja valitsemalla salasanojen hallintaohjelma tai valitse ”Uudet kirjautumistiedot…”.</value>
+  </data>
+  <data name="CredentialNeverSaved" xml:space="preserve">
+    <value>Asura ei koskaan tallenna pääsalasanaasi.</value>
+  </data>
+  <data name="CredentialUsernameNext" xml:space="preserve">
+    <value>Käyttäjänimi täytetty. Jatka sivulla ja valitse sitten ”Täytä kirjautumistiedot”.</value>
+  </data>
+  <data name="CredentialUsernameFilled" xml:space="preserve">
+    <value>Käyttäjänimi täytetty. Jatka sivulla.</value>
+  </data>
+  <data name="CredentialLoginFilled" xml:space="preserve">
+    <value>Kirjautumistiedot täytetty. Jatka sivulla.</value>
+  </data>
+  <data name="CredentialCodeFilled" xml:space="preserve">
+    <value>Koodi täytetty. Jatka sivulla.</value>
+  </data>
+  <data name="CredentialDeleted" xml:space="preserve">
+    <value>Kirjautumistiedot poistettu.</value>
+  </data>
+  <data name="CredentialRemoved" xml:space="preserve">
+    <value>”{name}” ei ole enää Asurassa.</value>
+  </data>
+  <data name="CredentialChooseSaved" xml:space="preserve">
+    <value>Valitse tallennetut kirjautumistiedot</value>
+  </data>
+  <data name="CredentialConnectTip" xml:space="preserve">
+    <value>Yhdistä salasanojen hallintaohjelma</value>
+  </data>
+  <data name="CredentialScopeAll" xml:space="preserve">
+    <value>Kaikki työtilat</value>
+  </data>
+  <data name="CredentialThisWorkspace" xml:space="preserve">
+    <value>Tämä työtila</value>
+  </data>
+  <data name="CredentialKeePassApp" xml:space="preserve">
+    <value>KeePassXC-sovellus</value>
+  </data>
+  <data name="CredentialKeePassFile" xml:space="preserve">
+    <value>KeePassXC-tiedosto</value>
+  </data>
+  <data name="CredentialCodeSet" xml:space="preserve">
+    <value>Otettu käyttöön</value>
+  </data>
+  <data name="CredentialCodeExpires" xml:space="preserve">
+    <value>{seconds, plural, one {Koodi vanhenee # sekunnin kuluttua.} other {Koodi vanhenee # sekunnin kuluttua.}}</value>
+  </data>
+  <data name="CredentialConnectionsTitle" xml:space="preserve">
+    <value>Yhteydet</value>
+  </data>
+  <data name="CredentialConnection" xml:space="preserve">
+    <value>Yhteys</value>
+  </data>
+  <data name="CredentialDatabasePanel" xml:space="preserve">
+    <value>Tietokanta</value>
+  </data>
+  <data name="CredentialBrowserPanel" xml:space="preserve">
+    <value>Selain</value>
+  </data>
+  <data name="CredentialLibraryTitle" xml:space="preserve">
+    <value>Hallitse kirjautumistietoja</value>
+  </data>
+  <data name="CredentialLinkStopped" xml:space="preserve">
+    <value>Yhteys ei enää käytä näitä kirjautumistietoja.</value>
+  </data>
+  <data name="CredentialUnlocksOnUse" xml:space="preserve">
+    <value>Avataan käytettäessä</value>
+  </data>
+  <data name="CredentialUnlockFirst" xml:space="preserve">
+    <value>Kirjautumistietosi on lukittu. Avaa niiden lukitus ja yritä uudelleen.</value>
+  </data>
+  <data name="CredentialLoginHeading" xml:space="preserve">
+    <value>Kirjautumistiedot</value>
+  </data>
+  <data name="CredentialNewLoginTitle" xml:space="preserve">
+    <value>Uudet kirjautumistiedot</value>
+  </data>
+  <data name="CredentialNewLoginTip" xml:space="preserve">
+    <value>Uudet kirjautumistiedot</value>
+  </data>
+  <data name="CredentialEditTitle" xml:space="preserve">
+    <value>Muokkaa kirjautumistietoja</value>
+  </data>
+  <data name="CredentialCheckAgain" xml:space="preserve">
+    <value>Tarkista uudelleen</value>
+  </data>
+  <data name="CredentialPasskeyTitle" xml:space="preserve">
+    <value>Käytä pääsyavainta</value>
+  </data>
+  <data name="CredentialOpenBrowser" xml:space="preserve">
+    <value>Avaa selain</value>
+  </data>
+  <data name="CredentialFile" xml:space="preserve">
+    <value>Tietokantatiedosto</value>
+  </data>
+  <data name="CredentialChooseFile" xml:space="preserve">
+    <value>Valitse tiedosto</value>
+  </data>
+  <data name="CredentialChooseFileTitle" xml:space="preserve">
+    <value>Valitse KeePassXC-tietokanta</value>
+  </data>
+  <data name="CredentialPassphrase" xml:space="preserve">
+    <value>Tietokannan tunnuslause</value>
+  </data>
+  <data name="CredentialFilter" xml:space="preserve">
+    <value>Näytettävät kirjautumistiedot</value>
+  </data>
+  <data name="CredentialPinField" xml:space="preserve">
+    <value>Pika-avauksen PIN-koodi</value>
+  </data>
+  <data name="CredentialRepeatPin" xml:space="preserve">
+    <value>Toista PIN-koodi</value>
+  </data>
+  <data name="CredentialPinRule" xml:space="preserve">
+    <value>PIN-koodissa on oltava 6–12 numeroa.</value>
+  </data>
+  <data name="CredentialPinMismatch" xml:space="preserve">
+    <value>PIN-koodit eivät täsmää. Toista PIN-koodi uudelleen.</value>
+  </data>
+  <data name="CredentialPinRefused" xml:space="preserve">
+    <value>Lukitusta ei voitu avata tällä PIN-koodilla. Yritä uudelleen.</value>
+  </data>
+  <data name="CredentialUnlockWith" xml:space="preserve">
+    <value>Avaa lukitus: {method}</value>
+  </data>
+  <data name="CredentialNoLongerMatches" xml:space="preserve">
+    <value>Nämä kirjautumistiedot eivät enää vastaa avointa sivustoa. Etsi ne uudelleen.</value>
+  </data>
+  <data name="CredentialTouchOff" xml:space="preserve">
+    <value>Touch ID ei enää avaa Bitwardenia Asurassa.</value>
+  </data>
+  <data name="CredentialWorking" xml:space="preserve">
+    <value>Käsitellään…</value>
+  </data>
+  <data name="CredentialLoadFailed" xml:space="preserve">
+    <value>Kirjautumistietojasi ei voitu avata. Sulje ”Kirjautumistiedot” ja yritä uudelleen.</value>
+  </data>
+  <data name="CredentialCantSave" xml:space="preserve">
+    <value>Asura ei voi nyt tallentaa kirjautumistietoja. Avaa kohteen {store} lukitus ja yritä uudelleen.</value>
+  </data>
+  <data name="CredentialSaved" xml:space="preserve">
+    <value>Kirjautumistiedot tallennettu.</value>
+  </data>
+  <data name="CredentialAdded" xml:space="preserve">
+    <value>Lisätty kirjautumistietoihin.</value>
+  </data>
+  <data name="CredentialConnect" xml:space="preserve">
+    <value>Yhdistä</value>
+  </data>
+  <data name="CredentialVerify" xml:space="preserve">
+    <value>Kirjaudu sisään</value>
+  </data>
+  <data name="CredentialVerificationTitle" xml:space="preserve">
+    <value>Vahvistuskoodi</value>
+  </data>
+  <data name="CredentialFindAccounts" xml:space="preserve">
+    <value>Etsi tilit</value>
+  </data>
+  <data name="CredentialSignedOut" xml:space="preserve">
+    <value>Kirjauduttu ulos</value>
+  </data>
+  <data name="CredentialSignOutDone" xml:space="preserve">
+    <value>Olet kirjautunut ulos Bitwardenista.</value>
+  </data>
+  <data name="CredentialRefresh" xml:space="preserve">
+    <value>Päivitä kirjautumistiedot</value>
+  </data>
+  <data name="CredentialReadOnly" xml:space="preserve">
+    <value>Asura ei koskaan muuta tätä tiedostoa.</value>
+  </data>
+  <data name="CredentialTest" xml:space="preserve">
+    <value>Testaa yhteys</value>
+  </data>
+  <data name="CredentialTestPassed" xml:space="preserve">
+    <value>Kirjautumistiedot toimivat. Tämä paneeli pysyy ilman yhteyttä.</value>
+  </data>
+  <data name="CredentialCanBeUsedWith" xml:space="preserve">
+    <value>Käytettävissä yhteydessä</value>
+  </data>
+  <data name="CredentialFillsOn" xml:space="preserve">
+    <value>Täytetään sivustolla</value>
+  </data>
+  <data name="CredentialSiteTip" xml:space="preserve">
+    <value>Tämän sivuston kirjautumistiedot</value>
+  </data>
+  <data name="CredentialSiteMenu" xml:space="preserve">
+    <value>Tämän sivuston kirjautumistiedot</value>
+  </data>
+  <data name="CredentialAddFavoriteTip" xml:space="preserve">
+    <value>Lisää suosikkeihin</value>
+  </data>
+  <data name="CredentialRemoveFavoriteTip" xml:space="preserve">
+    <value>Poista suosikeista</value>
+  </data>
+  <data name="CredentialFindTip" xml:space="preserve">
+    <value>Etsi kirjautumistietoja</value>
   </data>
 </root>

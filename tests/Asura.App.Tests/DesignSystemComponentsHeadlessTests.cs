@@ -575,6 +575,38 @@ public sealed class DesignSystemComponentsHeadlessTests
             Assert.Equal(heading.DesiredSize.Height + 4 + links.DesiredSize.Height, row.Bounds.Height, 3);
         });
 
+    /// <summary>
+    /// Text that may wrap keeps its button beside it while it has the room it
+    /// asked for, and gives up the line only below that.
+    /// </summary>
+    [Fact]
+    public Task Text_with_room_to_wrap_keeps_its_button_beside_it() =>
+        RunHeadlessAsync(window =>
+        {
+            var text = new TextBlock { Text = "KeePassXC file, unlocks when used", TextWrapping = TextWrapping.Wrap };
+            var button = new Border { Width = 80, Height = 20 };
+            var row = new SplitRow { Spacing = 10, LineSpacing = 4, LeadingRoom = 100, Children = { text, button } };
+            var host = new Border
+            {
+                Width = 190,
+                HorizontalAlignment = Avalonia.Layout.HorizontalAlignment.Left,
+                VerticalAlignment = Avalonia.Layout.VerticalAlignment.Top,
+                Child = row,
+            };
+            Show(window, host);
+            window.UpdateLayout();
+
+            Assert.Equal(new Rect(0, 0, 100, row.Bounds.Height), text.Bounds);
+            Assert.Equal(190, button.Bounds.Right, 3);
+            Assert.True(text.DesiredSize.Height > text.FontSize * 2, "The text wraps beside the button.");
+
+            host.Width = 189;
+            window.UpdateLayout();
+
+            Assert.Equal(0, button.Bounds.X);
+            Assert.Equal(text.Bounds.Bottom + 4, button.Bounds.Y, 3);
+        });
+
     [Fact]
     public Task Arrow_keys_move_the_segment_and_skip_disabled_ones() =>
         RunHeadlessAsync(window =>

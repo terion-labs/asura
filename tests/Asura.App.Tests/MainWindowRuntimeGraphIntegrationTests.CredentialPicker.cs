@@ -2,6 +2,8 @@ using Asura.App.Views;
 using Asura.Application;
 using Asura.Core;
 using Avalonia.Controls;
+using Avalonia.Headless;
+using Avalonia.Input;
 using Avalonia.Interactivity;
 using Avalonia.Threading;
 
@@ -73,7 +75,10 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
                 Assert.False(drawer.FindControl<TextBox>("DirectoryPassword")!.IsEffectivelyVisible);
                 var matches = drawer.FindControl<ListBox>("Matches")!;
                 Assert.Single(matches.Items);
-                matches.SelectedIndex = 0;
+                window.UpdateLayout();
+                Assert.True(matches.ContainerFromIndex(0)!.Focus());
+                window.KeyPress(Key.Enter, RawInputModifiers.None, PhysicalKey.Enter, null);
+                window.KeyRelease(Key.Enter, RawInputModifiers.None, PhysicalKey.Enter, null);
                 Dispatcher.UIThread.RunJobs();
                 window.UpdateLayout();
                 Assert.True(drawer.FindControl<Button>("KeepLink")!.IsEffectivelyVisible);

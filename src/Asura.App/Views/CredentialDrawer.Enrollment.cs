@@ -6,15 +6,32 @@ using Avalonia.Controls;
 using Avalonia.Input;
 using Avalonia.Interactivity;
 using Avalonia.Threading;
+using Avalonia.VisualTree;
+using FluentIcons.Common;
 
 namespace Asura.App.Views;
 
+internal sealed record CredentialManagerChoice(int Index, Symbol Icon, string Name, string Description, string Status)
+{
+    public string Summary => string.Join(" · ", new[] { Description, Status }.Where(part => part.Length > 0));
+}
+
 public sealed partial class CredentialDrawer
 {
+    private string _suggested = string.Empty;
+
     private CredentialStore? _enrolling;
     private TaskCompletionSource<SecretMaterial?>? _challenge;
-    private string? _resetServer;
     private bool _cancelCode;
+    private bool _codeSent;
+    private bool CodePending => _challenge is { Task.IsCompleted: false };
+    private WorkspaceCredential? _enrollFor;
+
+    // No choice yet: the step lists the password managers instead of a form.
+    private bool Choosing => StoreEditor.IsVisible && _enrolling is null && Provider.SelectedIndex < 0;
+
+    private string EnrollmentTitle => Choosing ? WorkspacesText.CredentialConnectTitle
+        : Manager is null ? PlatformTerms.SecretStore : WorkspacesText.CredentialConnectNamed(ManagerName(Manager));
 
     private void ClearChallenge()
     {
@@ -22,18 +39,18 @@ public sealed partial class CredentialDrawer
         _challenge?.TrySetResult(null);
         _challenge = null;
         _cancelCode = false;
-        EnrollmentFields.IsEnabled = EnrollmentFields.IsVisible = StoreHeading.IsVisible = true;
+        EnrollmentFields.IsEnabled = EnrollmentFields.IsVisible = true;
         VerificationAccount.Text = VerificationHint.Text = string.Empty;
         if (challengeActive)
         {
-            SaveStore.Content = CommonText.Connect;
+            SaveStore.Content = WorkspacesText.CredentialConnect;
+            CancelStore.Content = _enrolling is null ? CommonText.Back : CommonText.Cancel;
             Back.IsVisible = true;
+            SetTitle(EnrollmentTitle);
         }
         VerificationRow.IsVisible = false;
         Verification.Clear();
         ResetAccount.IsVisible = false;
-        _resetServer = null;
-        ResetAccount.Content = CommonText.Disconnect;
     }
 
     private async Task<SecretMaterial?> RequestCodeAsync(CredentialPanelRequest request, CancellationToken token)
@@ -52,46 +69,42 @@ public sealed partial class CredentialDrawer
             _challenge = pending;
             EnrollmentFields.IsEnabled = MasterRow.IsVisible = SetupHint.IsVisible = ResetAccount.IsVisible = false;
             DetailContent.IsEnabled = VerificationRow.IsVisible = true;
-            EnrollmentFields.IsVisible = StoreHeading.IsVisible = Back.IsVisible = false;
+            EnrollmentFields.IsVisible = Back.IsVisible = false;
+            UpdateWaiting();
+            SetTitle(WorkspacesText.CredentialVerificationTitle);
             VerificationAccount.Text = LoginEmail.Text;
-            VerificationHint.Text = WorkspacesText.CredentialVerificationHint;
-            SaveStore.Content = CommonText.Continue;
+            VerificationHint.Text = WorkspacesText.CredentialVerificationHint + Environment.NewLine + WorkspacesText.CredentialKeepPanel;
+            SaveStore.Content = WorkspacesText.CredentialVerify;
+            CancelStore.Content = CommonText.Cancel;
             Message(string.Empty);
             DetailScroll.ScrollToHome();
-            Verification.Focus();
+            Verification.Focus(_navigation);
         });
         using var registration = token.Register(() => pending.TrySetResult(null));
         return await pending.Task.ConfigureAwait(false);
     }
 
-    private async void OnResetAccount(object? sender, RoutedEventArgs args)
+    private void OnResetAccount(object? sender, RoutedEventArgs args)
     {
         if (Manager != CredentialFieldProvider.Bitwarden || Server.SelectedItem is not string server)
         {
             return;
         }
 
-        if (!string.Equals(_resetServer, server, StringComparison.Ordinal))
+        Ask(ResetAccount, WorkspacesText.CredentialSignOutQuestion, WorkspacesText.CredentialSignOutAction, () => _ = RunAsync(async request =>
         {
-            _resetServer = server;
-            ResetAccount.Content = CommonText.Confirm;
-            Message(WorkspacesText.CredentialDisconnectPrompt);
-            return;
-        }
-
-        await RunAsync(async request =>
-        {
-            if (_stores is not null && await _stores.DisconnectRegionAsync(server, request.Token) && request.IsCurrent)
+            Wait(WorkspacesText.CredentialBitwarden);
+            if (_stores is not null && await _stores.DisconnectRegionAsync(server, Work) && request.IsCurrent)
             {
                 ForgetRegionAccess(server);
                 ClearChallenge();
-                Message(CommonText.NotConnected);
+                Message(WorkspacesText.CredentialSignOutDone);
             }
             else if (request.IsCurrent)
             {
-                Message(WorkspacesText.CredentialConnectFailed);
+                Message(WorkspacesText.CredentialSignOutFailed);
             }
-        });
+        }));
     }
 
     private void StartEnrollment(CredentialStore? existing, CredentialPanelRequest request)
@@ -99,21 +112,23 @@ public sealed partial class CredentialDrawer
         ClearDetail();
         _enrolling = existing;
         StoreEditor.IsVisible = true;
-        StoreHeading.Text = existing is null ? WorkspacesText.CredentialAddStore : CommonText.Connect;
-        Breadcrumb.Text = existing?.Name ?? WorkspacesText.CredentialAddStore;
         Provider.IsEnabled = StoreName.IsEnabled = StoreScope.IsEnabled = existing is null;
         StoreScope.SelectedIndex = (existing is null ? request.Owner.HasValue : existing.Owner.HasValue) ? 0 : 1;
-        Provider.SelectedIndex = existing is null ? 0 : 3;
+        Provider.SelectedIndex = existing is null ? -1 : 3;
         StoreName.Text = existing?.Name;
+        _suggested = string.Empty;
         ConfigureSource();
         ArrangePanes();
-        if (existing is null)
+        FocusEnrollment();
+    }
+
+    private void OnChooseManager(object? sender, RoutedEventArgs args)
+    {
+        if (sender is Button { DataContext: CredentialManagerChoice choice } && Choosing)
         {
-            StoreName.Focus();
-        }
-        else
-        {
-            LoginEmail.Focus();
+            Provider.SelectedIndex = choice.Index;
+            UpdateLayout();
+            FocusEnrollment();
         }
     }
 
@@ -125,9 +140,58 @@ public sealed partial class CredentialDrawer
         }
     }
 
+    // What Asura already knows. Nothing here asks a password manager.
+    private CredentialManagerChoice[] ManagerChoices()
+    {
+        CredentialManagerChoice Choice(int index, CredentialFieldProvider provider, string description) =>
+            new(index, CredentialStoreRow.ProviderIcon(provider), ProviderName(provider), description,
+                _stores?.IsInstalled(provider) == true ? WorkspacesText.CredentialInstalled : WorkspacesText.CredentialNeedsSetup);
+        return
+        [
+            Choice(2, CredentialFieldProvider.OnePassword, WorkspacesText.CredentialAboutOnePassword),
+            Choice(3, CredentialFieldProvider.Bitwarden, WorkspacesText.CredentialAboutBitwarden),
+            Choice(4, CredentialFieldProvider.KeePassBrowser, WorkspacesText.CredentialAboutBrowser),
+            Choice(1, CredentialFieldProvider.KeePassXc, WorkspacesText.CredentialAboutDatabase),
+            new(0, CredentialStoreRow.ProviderIcon(null), PlatformTerms.SecretStore, WorkspacesText.CredentialAboutLocal, string.Empty),
+        ];
+    }
+
+    // The name only has to tell two of the same kind apart, so it starts filled in.
+    private void SuggestName()
+    {
+        if (_enrolling is not null || !string.IsNullOrWhiteSpace(StoreName.Text) && !string.Equals(StoreName.Text, _suggested, StringComparison.Ordinal))
+        {
+            return;
+        }
+
+        var name = ManagerName(Manager);
+        _suggested = Choosing ? string.Empty : Enumerable.Range(1, _sources.Length + 1)
+            .Select(number => number == 1 ? name : name + " " + number.ToString(System.Globalization.CultureInfo.CurrentCulture))
+            .First(candidate => !_sources.Any(row => string.Equals(row.Name, candidate, StringComparison.OrdinalIgnoreCase)));
+        StoreName.Text = _suggested;
+    }
+
+    private void FocusEnrollment()
+    {
+        Control target = Choosing ? Managers.GetVisualDescendants().OfType<Button>().FirstOrDefault() ?? (Control)CancelStore
+            : MasterRow.IsVisible && !string.IsNullOrEmpty((BitwardenAccountRow.IsVisible ? LoginEmail : SourceInput).Text) ? Master
+            : BitwardenAccountRow.IsVisible ? LoginEmail : SourceRow.IsVisible ? Browse : OneAccountRow.IsVisible ? LoadAccounts
+            : SetupTool.IsEffectivelyVisible ? SetupTool : SaveStore;
+        target.Focus(_navigation);
+    }
+
     private void ConfigureSource()
     {
         ClearChallenge();
+        var choosing = Choosing;
+        Chooser.IsVisible = choosing;
+        Managers.ItemsSource = choosing ? ManagerChoices() : null;
+        Chooser.IsEnabled = _stores?.CanPersist == true;
+        EnrollmentFields.IsVisible = SaveStore.IsVisible = !choosing;
+        CancelStore.Content = _enrolling is null && !choosing ? CommonText.Back : CommonText.Cancel;
+        SetTitle(EnrollmentTitle);
+        ArrangePanes();
+        SuggestName();
         Master.Clear();
         LoginEmail.Clear();
         SourceInput.Clear();
@@ -141,31 +205,43 @@ public sealed partial class CredentialDrawer
         OneAccountRow.IsVisible = !missing && Manager == CredentialFieldProvider.OnePassword;
         BitwardenAccountRow.IsVisible = !missing && Manager == CredentialFieldProvider.Bitwarden;
         MasterRow.IsVisible = SourceRow.IsVisible || BitwardenAccountRow.IsVisible;
-        EnrollmentQuick.Configure(BitwardenAccountRow.IsVisible ? _stores : null, _request?.Owner, null, Master, MasterLabel);
-        Prompt(Master, MasterLabel, SourceRow.IsVisible ? ConnectionsText.CredentialKindPassphrase : WorkspacesText.CredentialMasterPassword);
-        Prompt(SourceInput, SourceLabel, CommonText.File);
-        SetupHint.Text = _stores?.CanPersist != true ? ConnectionsText.CredentialStorageUnavailable
-            : missing ? WorkspacesText.CredentialToolMissing
+        EnrollmentQuick.Configure(BitwardenAccountRow.IsVisible ? _stores : null, _request?.Owner, _enrolling is { Source.Length: > 0 } ? _enrolling : null, Master, MasterField, master: true);
+        Prompt(Master, MasterField, SourceRow.IsVisible ? WorkspacesText.CredentialPassphrase : WorkspacesText.CredentialMasterPassword);
+        Prompt(SourceInput, SourceRow, WorkspacesText.CredentialFile);
+        SetupHint.Text = _stores?.CanPersist != true ? WorkspacesText.CredentialCantSave(PlatformTerms.SecretStore)
+            : missing ? MissingTool(Manager)
             : Manager switch
             {
-                CredentialFieldProvider.Bitwarden => WorkspacesText.CredentialVaultBrowse,
+                CredentialFieldProvider.Bitwarden => WorkspacesText.CredentialNeverSaved,
                 CredentialFieldProvider.OnePassword => WorkspacesText.CredentialAccountHint,
                 CredentialFieldProvider.KeePassXc => WorkspacesText.CredentialKeepassChoose,
                 CredentialFieldProvider.KeePassBrowser => WorkspacesText.CredentialPairHint,
-                _ => string.Empty,
+                _ when choosing => string.Empty,
+                _ => WorkspacesText.CredentialAboutLocal,
             };
         SetupHint.IsVisible = !string.IsNullOrEmpty(SetupHint.Text);
         ToolsRow.IsVisible = missing;
         SaveStore.IsEnabled = _stores?.CanPersist == true && !missing;
-        SaveStore.Content = Manager is null ? CommonText.Save : CommonText.Connect;
+        SaveStore.Content = Manager is null ? CommonText.Save : WorkspacesText.CredentialConnect;
         Message(string.Empty);
+        _draft = Draft;
     }
 
-    private void OnRetryTool(object? sender, RoutedEventArgs args) => ConfigureSource();
+    private string ReenterMaster => Manager == CredentialFieldProvider.KeePassXc
+        ? WorkspacesText.CredentialReenterPassphrase : WorkspacesText.CredentialReenterPassword;
+
+    private void OnRetryTool(object? sender, RoutedEventArgs args)
+    {
+        ConfigureSource();
+        if (ToolsRow.IsVisible)
+        {
+            Message(WorkspacesText.CredentialStillMissing(ManagerName(Manager)));
+        }
+    }
 
     private async void OnSetupTool(object? sender, RoutedEventArgs args) => await RunAsync(async request =>
     {
-        var destination = Manager switch
+        var destination = (StoreEditor.IsVisible ? Manager : _missing) switch
         {
             CredentialFieldProvider.Bitwarden => "https://bitwarden.com/help/cli/",
             CredentialFieldProvider.OnePassword => "https://www.1password.dev/cli/app-integration",
@@ -173,7 +249,7 @@ public sealed partial class CredentialDrawer
         };
         if (!await PlatformLauncher.OpenAsync(new Uri(destination), TopLevel.GetTopLevel(this)) && request.IsCurrent)
         {
-            Message(CommonText.Unavailable);
+            Message(WorkspacesText.CredentialOpenFailed);
         }
     });
 
@@ -181,7 +257,8 @@ public sealed partial class CredentialDrawer
 
     private async Task LoadAccountsAsync(CredentialPanelRequest request)
     {
-        var accounts = _stores is null ? [] : await _stores.AccountsAsync(request.Token);
+        Wait(WorkspacesText.CredentialOnePassword);
+        var accounts = _stores is null ? [] : await _stores.AccountsAsync(Work);
         if (!request.IsCurrent)
         {
             return;
@@ -192,21 +269,15 @@ public sealed partial class CredentialDrawer
         if (accounts.Count == 0)
         {
             ToolsRow.IsVisible = true;
-            Message(WorkspacesText.CredentialAccountHint);
+            Message(WorkspacesText.CredentialNoAccounts);
         }
         else
         {
             ToolsRow.IsVisible = false;
-            OneAccount.Focus();
-        }
-    }
-
-    private void OnVerificationKey(object? sender, KeyEventArgs args)
-    {
-        if (args.Key == Key.Enter && _challenge is not null)
-        {
-            args.Handled = true;
-            OnSaveStore(sender, args);
+            if (accounts.Count > 1)
+            {
+                Refuse(OneAccount, WorkspacesText.CredentialNeedAccount);
+            }
         }
     }
 
@@ -216,8 +287,8 @@ public sealed partial class CredentialDrawer
         {
             if (Verification.Text is not { Length: >= 6 and <= 8 } digits || !digits.All(char.IsAsciiDigit))
             {
-                Message(ConnectionsText.CredentialDraftIncomplete);
-                Verification.Focus();
+                Refuse(Verification, WorkspacesText.CredentialNeedDigits);
+                Verification.Focus(_navigation);
                 Verification.SelectAll();
                 return;
             }
@@ -227,8 +298,9 @@ public sealed partial class CredentialDrawer
                 {
                     answer.Dispose();
                 }
+                _codeSent = true;
                 DetailContent.IsEnabled = false;
-                Message(CommonText.LoadingEllipsis);
+                UpdateWaiting();
             }
 
             return;
@@ -241,10 +313,15 @@ public sealed partial class CredentialDrawer
     {
         var name = string.IsNullOrWhiteSpace(StoreName.Text) ? ProviderName(Manager) : StoreName.Text.Trim();
         var global = StoreScope.SelectedIndex == 1;
-        if (_stores is not { CanPersist: true } stores || StoreScope.SelectedIndex < 0
-            || _enrolling is null && _sources.Any(row => row.Store?.Owner.HasValue == !global && string.Equals(row.Name, name, StringComparison.OrdinalIgnoreCase)))
+        if (_stores is not { CanPersist: true } stores || StoreScope.SelectedIndex < 0)
         {
-            Message(WorkspacesText.CredentialStoreError);
+            Message(WorkspacesText.CredentialCantSave(PlatformTerms.SecretStore));
+            return;
+        }
+
+        if (_enrolling is null && _sources.Any(row => row.Store?.Owner.HasValue == !global && string.Equals(row.Name, name, StringComparison.OrdinalIgnoreCase)))
+        {
+            Refuse(StoreName, WorkspacesText.CredentialNameTaken(name));
             return;
         }
 
@@ -266,33 +343,49 @@ public sealed partial class CredentialDrawer
             _ => string.Empty,
         };
         var email = LoginEmail.Text?.Trim() ?? string.Empty;
-        if (Manager is not null && Manager != CredentialFieldProvider.KeePassBrowser && source.Length == 0
-            || BitwardenAccountRow.IsVisible && !email.Contains('@', StringComparison.Ordinal)
-            || MasterRow.IsVisible && string.IsNullOrEmpty(Master.Text))
+        if (SourceRow.IsVisible && source.Length == 0)
         {
-            Message(ConnectionsText.CredentialDraftIncomplete);
+            Refuse(SourceInput, WorkspacesText.CredentialNeedDatabase);
+            return;
+        }
+        if (OneAccountRow.IsVisible && source.Length == 0)
+        {
+            Refuse(OneAccount, WorkspacesText.CredentialNeedAccount);
+            return;
+        }
+        if (BitwardenAccountRow.IsVisible && !email.Contains('@', StringComparison.Ordinal))
+        {
+            Refuse(LoginEmail, WorkspacesText.CredentialNeedEmail);
+            return;
+        }
+        if (MasterRow.IsVisible && string.IsNullOrEmpty(Master.Text))
+        {
+            Refuse(Master, BitwardenAccountRow.IsVisible ? WorkspacesText.CredentialNeedMaster : WorkspacesText.CredentialNeedPassphrase);
             return;
         }
 
         var method = EnrollmentQuick.Selection;
-        if (!EnrollmentQuick.TryTakePin(Message, out var digits))
+        if (!EnrollmentQuick.TryTakePin(out var digits))
         {
             return;
         }
         using var pin = digits;
         using var password = TakeSecret(Master);
         ClearChallenge();
+        _codeSent = _usedQuick = false;
+        Wait(Manager is null ? null : ManagerName(Manager));
         using var result = Manager is { } provider
             ? await stores.DiscoverAsync(request.Owner, _enrolling, new(provider, source, string.Empty, email)
             {
                 RequestCode = ct => RequestCodeAsync(request, ct),
-            }, password, null, null, request.Token) : null;
+            }, password, null, null, Work) : null;
         if (!request.IsCurrent)
         {
             return;
         }
 
         var canceled = _cancelCode;
+        var asked = _challenge is not null;
         ClearChallenge();
         MasterRow.IsVisible = Manager is CredentialFieldProvider.Bitwarden or CredentialFieldProvider.KeePassXc;
         SetupHint.IsVisible = !string.IsNullOrEmpty(SetupHint.Text);
@@ -304,7 +397,21 @@ public sealed partial class CredentialDrawer
         if (result is not null && result.Status != CredentialDiscoveryStatus.Success)
         {
             ResetAccount.IsVisible = result.Status == CredentialDiscoveryStatus.AccountChanged && Manager == CredentialFieldProvider.Bitwarden;
-            Message(DiscoveryError(result.Status));
+            // The password left its field when the sign-in began.
+            var problem = result.Status == CredentialDiscoveryStatus.UnlockFailed && _codeSent ? WorkspacesText.CredentialCodeRefused
+                : result.Status == CredentialDiscoveryStatus.Unavailable && asked ? WorkspacesText.CredentialCodeExpired
+                : DiscoveryError(result.Status, Manager);
+            if (result.Status == CredentialDiscoveryStatus.UnlockFailed && MasterRow.IsVisible)
+            {
+                Refuse(Master, problem);
+                return;
+            }
+
+            Message(problem);
+            if (MasterRow.IsVisible && !Work.IsCancellationRequested)
+            {
+                Refuse(Master, ReenterMaster);
+            }
             return;
         }
 
@@ -319,37 +426,60 @@ public sealed partial class CredentialDrawer
 
         if (added is null)
         {
-            Message(WorkspacesText.CredentialStoreError);
+            Message(WorkspacesText.CredentialConnectSaveFailed);
+            if (MasterRow.IsVisible)
+            {
+                Refuse(Master, ReenterMaster);
+            }
             return;
         }
 
         var quickSaved = true;
         if (method != QuickUnlockMethod.Off && result is not null)
         {
-            quickSaved = await stores.EnableQuickUnlockAsync(request.Owner, added, result, method, pin, request.Token);
+            quickSaved = await stores.EnableQuickUnlockAsync(request.Owner, added, result, method, pin, Work);
             if (!request.IsCurrent)
             {
                 return;
             }
         }
+        var reviewed = _enrollFor;
+        var picking = !_manage && PickerOrigin(request) is not null;
         RememberAccess(added, result?.Session, password);
         await RefreshAsync(request);
-        if (request.IsCurrent && _sources.FirstOrDefault(row => row.Store == added) is { } created)
+        if (!request.IsCurrent || _sources.FirstOrDefault(row => row.Store == added) is not { } created)
         {
-            _manage = true;
-            ChangeFilter(created, false);
+            return;
+        }
+
+        if (reviewed is not null)
+        {
+            // Signing in was a detour from this login. The fill still needs its own approval.
+            StartReview(reviewed);
+        }
+        else if (picking && created.Store?.Provider != CredentialFieldProvider.KeePassXc)
+        {
+            ShowLibrary();
+            await LoadOpenStoresAsync(request);
+        }
+        else
+        {
+            _returnToViewer = false;
+            _manage |= !picking;
+            ChangeFilter(_manage ? created : null, false);
             if (created.Bitwarden)
             {
                 await LoadVaultAsync(request, added);
-                if (!quickSaved && request.IsCurrent)
-                {
-                    Message(WorkspacesText.CredentialQuickSaveFailed);
-                }
             }
             else if (result is not null)
             {
                 ShowDirectory(created, result.Entries);
             }
+        }
+
+        if (!quickSaved && request.IsCurrent)
+        {
+            Message(WorkspacesText.CredentialQuickSaveFailed);
         }
     }
 }

@@ -11,7 +11,7 @@ namespace Asura.App.Views;
 internal sealed record CredentialMatch(CredentialCandidate Candidate)
 {
     public string Label => Candidate.Label;
-    public string Caption => string.Join(" · ", new[] { Candidate.Username, Candidate.Origin }
+    public string Caption => string.Join(" · ", new[] { Candidate.Username, Candidate.Origin.Length == 0 ? string.Empty : CredentialDrawer.SiteName(Candidate.Origin) }
         .Where(value => value.Length != 0).DefaultIfEmpty(Candidate.Entry));
     public override string ToString() => Label;
 }
@@ -19,7 +19,7 @@ internal sealed record CredentialMatch(CredentialCandidate Candidate)
 public sealed partial class CredentialDrawer
 {
     private CredentialCandidate? _candidate;
-    private CredentialStore? _disconnecting;
+    private CredentialFieldProvider? _missing;
     private readonly Dictionary<CredentialStore, SecretMaterial> _access = [];
     private readonly HashSet<CredentialStore> _delegated = [];
 
@@ -27,8 +27,8 @@ public sealed partial class CredentialDrawer
     {
         ClearChallenge();
         _candidate = null;
-        _disconnecting = null;
         _enrolling = null;
+        _enrollFor = null;
         DirectoryPanel.IsVisible = false;
         DirectoryStore.ItemsSource = Matches.ItemsSource = OneAccount.ItemsSource = null;
         DirectoryPassword.Clear();
@@ -121,13 +121,51 @@ public sealed partial class CredentialDrawer
         }
     }
 
-    private static string DiscoveryError(CredentialDiscoveryStatus status) => status switch
+    // KeePassXC is one product with two ways in. The name in a sentence is the product's.
+    private static string ManagerName(CredentialFieldProvider? provider) =>
+        provider is CredentialFieldProvider.KeePassXc or CredentialFieldProvider.KeePassBrowser ? WorkspacesText.CredentialKeePass : ProviderName(provider);
+
+    private static string MissingTool(CredentialFieldProvider? provider) => provider switch
     {
-        CredentialDiscoveryStatus.CodeRequired => WorkspacesText.CredentialVerificationHint,
-        CredentialDiscoveryStatus.AccountChanged => WorkspacesText.CredentialAccountChanged,
-        CredentialDiscoveryStatus.UnlockFailed => WorkspacesText.CredentialUnlockFailed,
-        CredentialDiscoveryStatus.MissingTool => WorkspacesText.CredentialToolMissing,
-        _ => WorkspacesText.CredentialConnectFailed,
+        // Asura runs only a tool it finds in a fixed place, so the message names one.
+        CredentialFieldProvider.Bitwarden => WorkspacesText.CredentialToolFolder(OperatingSystem.IsWindows()
+            ? Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ProgramFiles), ProviderName(provider))
+            : OperatingSystem.IsMacOS() ? "~/Library/Application Support/Asura/Tools" : "/usr/local/bin"),
+        CredentialFieldProvider.KeePassBrowser => WorkspacesText.CredentialProxyMissing,
+        _ => WorkspacesText.CredentialToolFor(ManagerName(provider)),
+    };
+
+    // A provider reports only these states. Say no more than the state proves.
+    private string DiscoveryError(CredentialDiscoveryStatus status, CredentialFieldProvider? provider)
+    {
+        if (status == CredentialDiscoveryStatus.MissingTool)
+        {
+            ShowTool(provider);
+        }
+
+        return Explain(status, provider);
+    }
+
+    /// <summary>Offers the setup page wherever a missing tool stops the person, not only while connecting.</summary>
+    private void ShowTool(CredentialFieldProvider? provider)
+    {
+        _missing = provider;
+        ToolRow.IsVisible = provider is not null && !StoreEditor.IsVisible;
+        ToolName.Text = provider is null ? string.Empty : ManagerName(provider);
+    }
+
+    private string Explain(CredentialDiscoveryStatus status, CredentialFieldProvider? provider) => (status, provider) switch
+    {
+        (CredentialDiscoveryStatus.MissingTool, _) => MissingTool(provider),
+        (CredentialDiscoveryStatus.CodeRequired, _) => WorkspacesText.CredentialVerificationHint,
+        (CredentialDiscoveryStatus.UnlockFailed, _) when _usedQuick => WorkspacesText.CredentialStillLocked,
+        (CredentialDiscoveryStatus.UnlockFailed, CredentialFieldProvider.KeePassXc) => WorkspacesText.CredentialPassphraseRefused,
+        (CredentialDiscoveryStatus.UnlockFailed, CredentialFieldProvider.KeePassBrowser) => WorkspacesText.CredentialAppLocked,
+        (CredentialDiscoveryStatus.UnlockFailed, _) => WorkspacesText.CredentialMasterRefused,
+        (CredentialDiscoveryStatus.AccountChanged, CredentialFieldProvider.KeePassBrowser) => WorkspacesText.CredentialPairingFailed,
+        (CredentialDiscoveryStatus.AccountChanged, _) => WorkspacesText.CredentialBitwardenChanged,
+        (CredentialDiscoveryStatus.SignInRequired, CredentialFieldProvider.OnePassword) => WorkspacesText.CredentialOnePasswordClosed,
+        _ => WorkspacesText.CredentialNoAnswer(ManagerName(provider)),
     };
 
     private void OnChooseRemote(object? sender, RoutedEventArgs args)
@@ -162,6 +200,7 @@ public sealed partial class CredentialDrawer
 
         ClearDetail();
         DirectoryPanel.IsVisible = true;
+        SetTitle(WorkspacesText.CredentialFindTitle);
         DirectoryStore.ItemsSource = _sources.Where(IsSearchable).ToArray();
         DirectoryStore.SelectedItem = row;
         ConfigureDirectory(row);
@@ -187,11 +226,7 @@ public sealed partial class CredentialDrawer
         var provider = row.Store!.Provider;
         var browser = provider == CredentialFieldProvider.KeePassBrowser;
         var connect = provider == CredentialFieldProvider.Bitwarden && row.Store.Source.Length == 0;
-        _disconnecting = null;
-        Disconnect.IsVisible = provider == CredentialFieldProvider.Bitwarden && !connect;
-        Disconnect.Content = CommonText.Disconnect;
         var site = _request?.Destination is { Profile: null } target ? target.Authority : null;
-        Breadcrumb.Text = string.Join("   /   ", row.Name, row.Scope);
         DirectoryQuery.Clear();
         DirectoryPassword.Clear();
         Matches.ItemsSource = null;
@@ -200,12 +235,13 @@ public sealed partial class CredentialDrawer
             && provider is CredentialFieldProvider.Bitwarden or CredentialFieldProvider.KeePassXc;
         DirectoryQuick.Reset();
         DirectoryQuick.Configure(DirectoryUnlockRow.IsVisible && row.Bitwarden ? _stores : null, _request?.Owner,
-            row.Store, DirectoryPassword, DirectoryPasswordLabel);
-        Prompt(DirectoryPassword, DirectoryPasswordLabel, provider == CredentialFieldProvider.Bitwarden
-            ? WorkspacesText.CredentialMasterPassword : ConnectionsText.CredentialKindPassphrase);
+            row.Store, DirectoryPassword, DirectoryPasswordRow);
+        Prompt(DirectoryPassword, DirectoryPasswordRow, provider == CredentialFieldProvider.Bitwarden
+            ? WorkspacesText.CredentialMasterPassword : WorkspacesText.CredentialPassphrase);
         DirectoryQuery.IsVisible = !browser && !connect;
         FindItems.IsVisible = !browser;
-        FindItems.Content = connect ? CommonText.Connect : CommonText.Search;
+        Emphasize(FindSite, browser);
+        FindItems.Content = connect ? WorkspacesText.CredentialSignIn : CommonText.Search;
         DirectorySite.Text = site;
         DirectorySite.IsVisible = FindSite.IsVisible = site is not null && provider != CredentialFieldProvider.KeePassXc && !connect;
         DirectoryHint.Text = provider switch
@@ -217,69 +253,46 @@ public sealed partial class CredentialDrawer
         Message(string.Empty);
     }
 
-    private async void OnDisconnect(object? sender, RoutedEventArgs args)
-    {
-        if (DirectoryStore.SelectedItem is not CredentialStoreRow { Store: { Provider: CredentialFieldProvider.Bitwarden } store } row)
+    private void AskSignOut(Control asker, CredentialStore store) =>
+        Ask(asker, WorkspacesText.CredentialSignOutQuestion, WorkspacesText.CredentialSignOutAction, () => _ = RunAsync(async request =>
         {
-            return;
-        }
-
-        if (_disconnecting != store)
-        {
-            ConfigureDirectory(row);
-            _disconnecting = store;
-            DirectoryQuery.IsVisible = DirectoryUnlockRow.IsVisible = FindSite.IsVisible = FindItems.IsVisible = false;
-            DirectorySite.IsVisible = false;
-            DirectoryHint.Text = WorkspacesText.CredentialDisconnectPrompt;
-            Disconnect.Content = CommonText.Confirm;
-            return;
-        }
-
-        await RunAsync(async request =>
-        {
-            if (_stores is { } stores && await stores.DisconnectAsync(request.Owner, store, request.Token) && request.IsCurrent)
+            Wait(NameOf(store));
+            if (_stores is { } stores && await stores.DisconnectAsync(request.Owner, store, Work) && request.IsCurrent)
             {
                 ForgetRegionAccess(store.Source);
                 ShowLibrary();
-                Message(CommonText.NotConnected);
+                if (!_unlocking)
+                {
+                    Message(WorkspacesText.CredentialSignOutDone);
+                }
             }
             else if (request.IsCurrent)
             {
-                Message(WorkspacesText.CredentialConnectFailed);
+                Message(WorkspacesText.CredentialSignOutFailed);
             }
-        });
-    }
+        }));
 
     private void FocusDirectory()
     {
         if (DirectoryUnlockRow.IsVisible && DirectoryQuick.Active != QuickUnlockMethod.Off)
         {
-            DirectoryQuick.FocusUnlock(DirectoryQuery);
+            DirectoryQuick.FocusUnlock(DirectoryQuery, _navigation);
         }
         else if (DirectoryUnlockRow.IsVisible)
         {
-            DirectoryPassword.Focus();
+            DirectoryPassword.Focus(_navigation);
         }
         else if (Matches.IsVisible)
         {
-            Matches.Focus();
+            FocusRow(Matches);
         }
         else if (DirectoryQuery.IsVisible)
         {
-            DirectoryQuery.Focus();
+            DirectoryQuery.Focus(_navigation);
         }
         else if (FindSite.IsVisible)
         {
-            FindSite.Focus();
-        }
-    }
-
-    private void OnDirectoryKey(object? sender, KeyEventArgs args)
-    {
-        if (args.Key == Key.Enter)
-        {
-            args.Handled = true;
-            OnLookup(FindItems, args);
+            FindSite.Focus(_navigation);
         }
     }
 
@@ -303,18 +316,26 @@ public sealed partial class CredentialDrawer
 
         if (query.Length == 0 && site)
         {
-            Message(WorkspacesText.CredentialSearchHint);
+            Message(WorkspacesText.CredentialOpenSite);
+            return;
+        }
+
+        if (provider == CredentialFieldProvider.KeePassXc && AccessFor(store) is null && string.IsNullOrEmpty(DirectoryPassword.Text))
+        {
+            Refuse(DirectoryPassword, WorkspacesText.CredentialNeedPassphrase);
             return;
         }
 
         Matches.ItemsSource = null;
         Matches.IsVisible = FoundHint.IsVisible = false;
+        Wait(NameOf(store));
+        _usedQuick = false;
         using var password = provider == CredentialFieldProvider.KeePassXc
             ? AccessFor(store)?.Clone() ?? TakeSecret(DirectoryPassword) : null;
         var search = new CredentialSearch(provider, store.Source, query, ByUrl: site) { Browse = browse };
         using var result = provider == CredentialFieldProvider.Bitwarden
             ? await UnlockBitwardenAsync(request, store, search, DirectoryQuick, DirectoryPassword)
-            : await _stores.DiscoverAsync(request.Owner, store, search, password, null, null, request.Token);
+            : await _stores.DiscoverAsync(request.Owner, store, search, password, null, null, Work);
         if (result is null || !request.IsCurrent)
         {
             return;
@@ -329,7 +350,7 @@ public sealed partial class CredentialDrawer
                 StartEnrollment(store, request);
                 return;
             }
-            Message(DiscoveryError(result.Status));
+            Message(DiscoveryError(result.Status, provider));
             return;
         }
 
@@ -357,14 +378,23 @@ public sealed partial class CredentialDrawer
         Matches.ItemsSource = matches;
         Matches.IsVisible = matches.Length > 0;
         FoundHint.IsVisible = true;
-        FoundHint.Text = matches.Length == 0 ? FilesText.NoMatchingItems : WorkspacesText.CredentialEntryCount(matches.Length);
+        FoundHint.Text = matches.Length == 0 ? WorkspacesText.CredentialNoResults : WorkspacesText.CredentialEntryCount(matches.Length);
     }
 
-    private void OnMatch(object? sender, SelectionChangedEventArgs args)
+    private void OnMatchTapped(object? sender, TappedEventArgs args)
     {
+        if (RowAt(args.Source) is CredentialMatch match)
+        {
+            OpenMatch(match);
+        }
+    }
+
+    private void OpenMatch(CredentialMatch match)
+    {
+        var found = new Found((DirectoryStore.SelectedItem as CredentialStoreRow)!, DirectoryQuery.Text ?? string.Empty,
+            [.. Matches.Items.OfType<CredentialMatch>().Select(item => item.Candidate)], _manage);
         if (!_busy && _request is { IsCurrent: true } request && DirectoryPanel.IsVisible
-            && DirectoryStore.SelectedItem is CredentialStoreRow { Store: { } store } source
-            && Matches.SelectedItem is CredentialMatch match && IsSearchable(source))
+            && DirectoryStore.SelectedItem is CredentialStoreRow { Store: { } store } source && IsSearchable(source))
         {
             var item = match.Candidate;
             if (store.Provider == CredentialFieldProvider.KeePassBrowser)
@@ -385,11 +415,12 @@ public sealed partial class CredentialDrawer
                 if (_manage)
                 {
                     ChangeFilter(source, false);
-                    SelectEntry(saved.Id);
+                    SelectEntry(saved);
                 }
                 else
                 {
                     StartReview(saved);
+                    _found = found;
                 }
                 return;
             }
@@ -399,10 +430,20 @@ public sealed partial class CredentialDrawer
                 _returnToViewer = _manage;
                 _manage = false;
                 StartReview(transient);
+                _found = found;
+                return;
+            }
+
+            if (request is { CanUse: true, Destination: { Profile: null } page } && string.Equals(page.Authority, item.Origin, StringComparison.Ordinal)
+                && store.Provider is CredentialFieldProvider.Bitwarden or CredentialFieldProvider.OnePassword)
+            {
+                // It belongs to the open page, so using it comes before keeping it.
+                ReviewSiteLogin(store, item, found);
                 return;
             }
 
             OpenEditor(null, source, item);
+            _found = found;
         }
     }
 }

@@ -1,6 +1,9 @@
+using Asura.App.Controls;
 using Asura.Application;
 using Asura.Core.Vocabulary;
+using Avalonia.Automation;
 using Avalonia.Controls;
+using Avalonia.Input;
 using Avalonia.Interactivity;
 
 namespace Asura.App.Views;
@@ -29,15 +32,15 @@ public sealed partial class CredentialDrawer
             .Select(link => new ConnectionChoice(link)).ToArray();
         ClearDetail();
         ConnectionReview.IsVisible = true;
-        ConnectionHeading.Text = WorkspacesText.CredentialDatabase;
-        Breadcrumb.Text = WorkspacesText.CredentialConnections;
+        SetTitle(WorkspacesText.CredentialConnectionsTitle);
         ConnectionHint.Text = choices.Length == 0 ? WorkspacesText.CredentialNoConnections : WorkspacesText.CredentialLinkHint;
         ConfirmLink.IsVisible = false;
+        CancelLink.Content = CommonText.Back;
         ConnectionTarget.IsVisible = Profiles.IsVisible = choices.Length > 0;
         Profiles.ItemsSource = choices;
         Profiles.SelectedIndex = choices.Length > 0 ? 0 : -1;
         ArrangePanes();
-        Profiles.Focus();
+        FocusConnection();
     }
 
     private void OnChooseProfile(object? sender, SelectionChangedEventArgs args)
@@ -49,8 +52,8 @@ public sealed partial class CredentialDrawer
 
         var destination = choice.Profile.Destination;
         Endpoint.Text = Describe(destination);
-        LinkTitle.Text = WorkspacesText.EditorCredentialsHeading;
-        LinkChoices.Children.Clear();
+        LinkTitle.Text = WorkspacesText.CredentialTitle;
+        LinkChoices.Items.Clear();
         foreach (var entry in _entries.Where(entry => entry.Registration.Destination == destination))
         {
             var linked = LinkFor(entry) is not null;
@@ -59,13 +62,12 @@ public sealed partial class CredentialDrawer
                 continue;
             }
 
-            var label = string.Join(" · ", entry.Registration.Label, StoreFor(entry)?.Name, linked
-                ? WorkspacesText.CredentialUnlink : WorkspacesText.CredentialLink);
-            var button = new Button { Content = new TextBlock { Text = label, TextWrapping = Avalonia.Media.TextWrapping.Wrap } };
-            button.Classes.Add("SecondaryButton");
-            button.Classes.Add("action");
+            var action = linked ? WorkspacesText.CredentialUnlink : WorkspacesText.CredentialLink;
+            var source = StoreFor(entry)?.Name;
+            var button = new Button { Content = action, Classes = { "SecondaryButton" } };
+            AutomationProperties.SetName(button, string.Join(" · ", entry.Registration.Label, source, action));
             button.Click += (_, _) => ReviewLink(entry, linked);
-            LinkChoices.Children.Add(button);
+            LinkChoices.Items.Add(new SettingRow { Label = entry.Registration.Label, Description = source, Content = button });
         }
     }
 
@@ -76,7 +78,7 @@ public sealed partial class CredentialDrawer
     {
         if (entry is null || (unlink ? LinkFor(entry) : CandidateFor(entry)) is not { } link)
         {
-            Message(WorkspacesText.CredentialFailed);
+            Message(WorkspacesText.CredentialLinkFailed);
             return;
         }
 
@@ -85,16 +87,19 @@ public sealed partial class CredentialDrawer
         _pendingLink = link;
         _unlinking = unlink;
         Profiles.IsVisible = false;
-        Breadcrumb.Text = link.Name;
-        ConnectionHeading.Text = unlink ? WorkspacesText.CredentialUnlinkReview : WorkspacesText.CredentialLinkReview;
+        SetTitle(unlink ? WorkspacesText.CredentialUnlinkReview(link.Name) : WorkspacesText.CredentialLinkReview(link.Name));
         ConnectionHint.Text = _workspace + " · " + WorkspacesText.CredentialLinkHint;
         Endpoint.Text = link.Name + Environment.NewLine + Describe(link.Destination);
         LinkTitle.Text = entry.Registration.Label + " · " + StoreFor(entry)?.Name;
-        ConfirmLink.Content = CommonText.Confirm;
+        CancelLink.Content = CommonText.Cancel;
+        ConfirmLink.Content = unlink ? WorkspacesText.CredentialStopUsing : WorkspacesText.CredentialUseConnection;
         ConnectionReview.IsVisible = ConnectionTarget.IsVisible = ConfirmLink.IsVisible = true;
         ArrangePanes();
-        ConfirmLink.Focus();
+        FocusConnection();
     }
+
+    private void FocusConnection() =>
+        (ConfirmLink.IsVisible ? ConfirmLink : Profiles.IsVisible ? Profiles : (Control)CancelLink).Focus(_navigation);
 
     private async void OnConfirmLink(object? sender, RoutedEventArgs args) => await RunAsync(async request =>
     {
@@ -111,13 +116,13 @@ public sealed partial class CredentialDrawer
             await RefreshAsync(request);
             if (request.IsCurrent)
             {
-                SelectEntry(entry.Id);
-                Message(_unlinking ? CommonText.Saved : WorkspacesText.CredentialLinkSaved);
+                SelectEntry(entry);
+                Message(_unlinking ? WorkspacesText.CredentialLinkStopped : WorkspacesText.CredentialLinkSaved);
             }
         }
         else if (request.IsCurrent)
         {
-            Message(WorkspacesText.CredentialFailed);
+            Message(WorkspacesText.CredentialLinkFailed);
         }
     });
 }

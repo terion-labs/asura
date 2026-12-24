@@ -238,22 +238,19 @@
     <value>Ez a kapcsolat már nem érhető el. Válasszon másik kapcsolatot.</value>
   </data>
   <data name="CredentialAccount" xml:space="preserve">
-    <value>Fiókazonosító</value>
-  </data>
-  <data name="CredentialAccountChanged" xml:space="preserve">
-    <value>Ez a fiók nem egyezik a mentett széfhez tartozó fiókkal.</value>
+    <value>Fiók</value>
   </data>
   <data name="CredentialAccountHint" xml:space="preserve">
-    <value>Engedélyezze az asztali alkalmazással való integrációt az 1Passwordban, majd frissítse a fiókok listáját.</value>
+    <value>Az 1Password alkalmazásban nyissa meg a Settings › Developer lapot, és kapcsolja be az „Integrate with 1Password CLI” beállítást.</value>
   </data>
   <data name="CredentialAddStore" xml:space="preserve">
-    <value>Széf hozzáadása</value>
+    <value>Jelszókezelő csatlakoztatása…</value>
   </data>
   <data name="CredentialAddress" xml:space="preserve">
-    <value>HTTPS</value>
+    <value>https://example.com</value>
   </data>
   <data name="CredentialAllEntries" xml:space="preserve">
-    <value>Összes bejegyzés</value>
+    <value>Minden bejelentkezés</value>
   </data>
   <data name="CredentialAllWorkspaces" xml:space="preserve">
     <value>Minden munkaterület</value>
@@ -262,28 +259,16 @@
     <value>Bitwarden</value>
   </data>
   <data name="CredentialBitwardenHint" xml:space="preserve">
-    <value>Nyissa meg az elemet a böngészőben, majd írja be ide a jelszót vagy a kódot. Az Asura nem menti a megadott értéket.</value>
-  </data>
-  <data name="CredentialBitwardenLink" xml:space="preserve">
-    <value>Bitwarden-elem hivatkozása</value>
+    <value>Nyissa meg a bejelentkezést a Bitwardenben, majd írja be ide a jelszavát vagy a kódját. Az Asura nem menti, amit beír.</value>
   </data>
   <data name="CredentialBitwardenOpen" xml:space="preserve">
-    <value>Elem megnyitása a Bitwardenben</value>
+    <value>Megnyitás a Bitwardenben</value>
   </data>
   <data name="CredentialBitwardenSignIn" xml:space="preserve">
-    <value>Jelentkezzen be a Bitwarden CLI használatával. Az Asura csak addig tartja feloldva a széfet, amíg ez a panel nyitva van.</value>
-  </data>
-  <data name="CredentialBrowserHint" xml:space="preserve">
-    <value>Válasszon bejelentkezési adatokat ehhez a webhelyhez.</value>
+    <value>Jelentkezzen be a Bitwardenbe, hogy itt használhassa az ott tárolt bejelentkezéseket.</value>
   </data>
   <data name="CredentialCode" xml:space="preserve">
     <value>Egyszeri kód</value>
-  </data>
-  <data name="CredentialCodeTime" xml:space="preserve">
-    <value>A kód {seconds} mp múlva lejár.</value>
-  </data>
-  <data name="CredentialConnectFailed" xml:space="preserve">
-    <value>Nem sikerült csatlakozni. Ellenőrizze a hálózatot és a jelszókezelőt, majd próbálja újra.</value>
   </data>
   <data name="CredentialConnections" xml:space="preserve">
     <value>Kapcsolatok…</value>
@@ -292,25 +277,16 @@
     <value>PostgreSQL</value>
   </data>
   <data name="CredentialDatabaseHint" xml:space="preserve">
-    <value>Tesztelje a kapcsolatot ellenőrzött TLS használatával. A panel leválasztva marad.</value>
-  </data>
-  <data name="CredentialDeletePrompt" xml:space="preserve">
-    <value>Törli ezeket a bejelentkezési adatokat az Asura alkalmazásból?</value>
-  </data>
-  <data name="CredentialDisconnectPrompt" xml:space="preserve">
-    <value>Kijelentkezik a Bitwardenből ennek az Asura-profilnak az összes munkaterületén? A mentett bejelentkezések társításai megmaradnak.</value>
+    <value>Az Asura egyszer bejelentkezik egy ellenőrzött, titkosított kapcsolaton, majd bontja azt.</value>
   </data>
   <data name="CredentialEmail" xml:space="preserve">
     <value>E-mail-cím</value>
   </data>
   <data name="CredentialEntryCount" xml:space="preserve">
-    <value>Bejegyzések · {count, number}</value>
-  </data>
-  <data name="CredentialFailed" xml:space="preserve">
-    <value>A bejelentkezési adatok nem használhatók. Ellenőrizze a bejegyzést, és oldja fel a széf zárolását.</value>
+    <value>{count, plural, one {# bejelentkezés} other {# bejelentkezés}}</value>
   </data>
   <data name="CredentialFill" xml:space="preserve">
-    <value>Kitöltés</value>
+    <value>Bejelentkezés kitöltése</value>
   </data>
   <data name="CredentialFillCode" xml:space="preserve">
     <value>Kód kitöltése</value>
@@ -319,61 +295,52 @@
     <value>Felhasználónév kitöltése</value>
   </data>
   <data name="CredentialFindHint" xml:space="preserve">
-    <value>Válassza ki a társítandó bejelentkezést. A jelszó a jelszókezelőben marad.</value>
+    <value>Válassza ki a hozzáadni kívánt bejelentkezést. A jelszava a jelszókezelőben marad.</value>
   </data>
   <data name="CredentialFindLogin" xml:space="preserve">
-    <value>Bejelentkezés keresése</value>
+    <value>Bejelentkezés keresése…</value>
   </data>
   <data name="CredentialFormHint" xml:space="preserve">
-    <value>Kitöltés elküldés nélkül. Az oldal elolvashatja ezeket az értékeket.</value>
+    <value>Az Asura kitölti ezt az űrlapot, de nem küldi el. Az oldal el tudja olvasni a kitöltött adatokat. Az AI-ügynökök ezután nem használhatják ezt a böngészőpanelt.</value>
   </data>
   <data name="CredentialHint" xml:space="preserve">
-    <value>Nyisson meg egy HTTPS-bejelentkezési oldalt, vagy válasszon egy mentett PostgreSQL-kapcsolatot.</value>
+    <value>Bejelentkezés használatához nyisson meg egy https:// kezdetű bejelentkezési oldalt vagy egy PostgreSQL-kapcsolatot.</value>
   </data>
   <data name="CredentialInUse" xml:space="preserve">
     <value>Használatban</value>
   </data>
   <data name="CredentialIncorrectEntry" xml:space="preserve">
-    <value>Ellenőrizze a bejelentkezési adatokat és a beállítási kulcsot.</value>
-  </data>
-  <data name="CredentialItem" xml:space="preserve">
-    <value>Széfazonosító / elemazonosító</value>
+    <value>Az Asura nem tudja menteni ezeket az adatokat. Ellenőrizze az összes mezőt, majd próbálja újra.</value>
   </data>
   <data name="CredentialKeePass" xml:space="preserve">
     <value>KeePassXC</value>
   </data>
   <data name="CredentialKeepPassword" xml:space="preserve">
-    <value>A jelenlegi jelszó megtartásához hagyja üresen.</value>
+    <value>Hagyja üresen a jelenlegi jelszó megtartásához.</value>
   </data>
   <data name="CredentialKeepassChoose" xml:space="preserve">
-    <value>Válasszon egy adatbázist, és adja meg a jelmondatát a bejelentkezések böngészéséhez.</value>
+    <value>Válassza ki a KeePassXC-adatbázisfájlt, és adja meg a jelmondatát.</value>
   </data>
   <data name="CredentialLibrary" xml:space="preserve">
-    <value>Széfek és bejegyzések</value>
+    <value>Bejelentkezések kezelése</value>
   </data>
   <data name="CredentialLink" xml:space="preserve">
-    <value>Társítás kapcsolathoz…</value>
+    <value>Használat kapcsolattal…</value>
   </data>
   <data name="CredentialLinkHint" xml:space="preserve">
-    <value>Ezt a társítást csak ez a munkaterület használhatja.</value>
+    <value>Ez csak ezen a munkaterületen érvényes.</value>
   </data>
   <data name="CredentialLinkLogin" xml:space="preserve">
-    <value>Bejelentkezés társítása</value>
+    <value>Hozzáadás az Asurához…</value>
   </data>
   <data name="CredentialLinkReview" xml:space="preserve">
-    <value>Társítja ezeket a bejelentkezési adatokat?</value>
+    <value>Használja ezt a bejelentkezést a következővel: „{connection}”?</value>
   </data>
   <data name="CredentialLinkSaved" xml:space="preserve">
-    <value>Bejelentkezési adatok társítva.</value>
-  </data>
-  <data name="CredentialLinkedItems" xml:space="preserve">
-    <value>Társított elemek</value>
+    <value>A kapcsolat mostantól ezt a bejelentkezést használja.</value>
   </data>
   <data name="CredentialLocalOnly" xml:space="preserve">
-    <value>Csak Asura-hitelesítő adatok</value>
-  </data>
-  <data name="CredentialLock" xml:space="preserve">
-    <value>Széf zárolása</value>
+    <value>Az Asura itt tárolja ezeket a bejelentkezéseket: {store}.</value>
   </data>
   <data name="CredentialLockAll" xml:space="preserve">
     <value>Összes zárolása</value>
@@ -382,55 +349,37 @@
     <value>Zárolva</value>
   </data>
   <data name="CredentialLockedStore" xml:space="preserve">
-    <value>A bejegyzésekhez oldja fel a zárolást.</value>
+    <value>Oldja fel a bejelentkezések megtekintéséhez.</value>
   </data>
   <data name="CredentialLogin" xml:space="preserve">
     <value>Bejelentkezés</value>
-  </data>
-  <data name="CredentialLoginReview" xml:space="preserve">
-    <value>Kitölti a bejelentkezési adatokat?</value>
   </data>
   <data name="CredentialManual" xml:space="preserve">
     <value>Kézi megadás</value>
   </data>
   <data name="CredentialManualHint" xml:space="preserve">
-    <value>Töltse ki az űrlapot a bejelentkezési adatok mentése nélkül.</value>
+    <value>Az Asura kitölti ezt az űrlapot, de nem menti és nem küldi el. Az oldal el tudja olvasni a kitöltött adatokat.</value>
   </data>
   <data name="CredentialMasterPassword" xml:space="preserve">
     <value>Mesterjelszó</value>
-  </data>
-  <data name="CredentialMatchedSite" xml:space="preserve">
-    <value>Egyező webhely</value>
   </data>
   <data name="CredentialMissingHint" xml:space="preserve">
     <value>Adjon meg egy felhasználónevet mindkét mező együttes kitöltéséhez.</value>
   </data>
   <data name="CredentialMissingUsername" xml:space="preserve">
-    <value>Felhasználónév hozzáadása</value>
+    <value>Felhasználónév hozzáadása…</value>
   </data>
   <data name="CredentialNewLogin" xml:space="preserve">
-    <value>Új bejelentkezés</value>
+    <value>Új bejelentkezés…</value>
   </data>
   <data name="CredentialNoAccount" xml:space="preserve">
     <value>Nincs felhasználónév</value>
   </data>
   <data name="CredentialNoConnections" xml:space="preserve">
-    <value>Nincs megfelelő PostgreSQL-kapcsolat ezen a munkaterületen.</value>
-  </data>
-  <data name="CredentialNoEntry" xml:space="preserve">
-    <value>Ebben a nézetben nincsenek bejegyzések.</value>
+    <value>Még nincsenek PostgreSQL-bejelentkezések. Nyisson meg egy mentett PostgreSQL-kapcsolatot, majd válassza az „Új bejelentkezés…” lehetőséget.</value>
   </data>
   <data name="CredentialNoForm" xml:space="preserve">
-    <value>Nem található megfelelő bejelentkezési űrlap. Ha több is van, válasszon egy mezőt, és próbálja újra.</value>
-  </data>
-  <data name="CredentialNoLink" xml:space="preserve">
-    <value>Nincsenek társított kapcsolatok</value>
-  </data>
-  <data name="CredentialNoMatches" xml:space="preserve">
-    <value>Nincsenek mentett bejelentkezési adatok ehhez a webhelyhez.</value>
-  </data>
-  <data name="CredentialNoStores" xml:space="preserve">
-    <value>Adjon hozzá egy széfet a bejelentkezési adatok mentéséhez és rendszerezéséhez.</value>
+    <value>Az Asura nem talált kitölthető bejelentkezési űrlapot. Kattintson a mezőre az oldalon, majd válassza az „Újbóli ellenőrzés” lehetőséget.</value>
   </data>
   <data name="CredentialNotes" xml:space="preserve">
     <value>Jegyzetek</value>
@@ -439,112 +388,82 @@
     <value>1Password</value>
   </data>
   <data name="CredentialOnlyLinked" xml:space="preserve">
-    <value>Csak az Asura alkalmazásban társított elemek</value>
+    <value>Csak az Asurához hozzáadott bejelentkezéseket mutatja.</value>
   </data>
   <data name="CredentialOpenSite" xml:space="preserve">
-    <value>A bejelentkezések kereséséhez nyisson meg egy HTTPS-webhelyet egy böngészőpanelen.</value>
-  </data>
-  <data name="CredentialOtpReview" xml:space="preserve">
-    <value>Kitölti a kódot?</value>
+    <value>Nyisson meg egy https:// kezdetű webhelyet egy böngészőpanelen, majd keresse itt a hozzá tartozó bejelentkezéseket.</value>
   </data>
   <data name="CredentialOtpSecret" xml:space="preserve">
-    <value>Beállítási kulcs (Base32)</value>
+    <value>Beállítási kulcs</value>
   </data>
   <data name="CredentialPairHint" xml:space="preserve">
-    <value>Nyissa meg az adatbázist a KeePassXC-ben, engedélyezze a böngészőintegrációt, és hagyja jóvá ott a kapcsolatot.</value>
+    <value>A KeePassXC-ben nyissa meg az adatbázist, és engedélyezze a böngészőintegrációt. A KeePassXC ezután kéri az Asura jóváhagyását.</value>
   </data>
   <data name="CredentialPasskey" xml:space="preserve">
-    <value>Jelkulcs használata az alapértelmezett böngészőben</value>
+    <value>Jelkulcs használata a böngészőben…</value>
   </data>
   <data name="CredentialPasskeyNote" xml:space="preserve">
-    <value>A webhely az alapértelmezett böngészőben nyílik meg. Csak ott marad bejelentkezve.</value>
+    <value>Ez az alapértelmezett böngészőben nyitja meg a webhelyet. Ott jelentkezik be, nem az Asurában.</value>
   </data>
   <data name="CredentialPath" xml:space="preserve">
-    <value>Csoport / bejegyzés</value>
-  </data>
-  <data name="CredentialProvider" xml:space="preserve">
-    <value>Jelszókezelő</value>
+    <value>Hely a KeePassXC-ben</value>
   </data>
   <data name="CredentialRemoveCode" xml:space="preserve">
     <value>Egyszeri kód eltávolítása</value>
   </data>
-  <data name="CredentialRemoveStore" xml:space="preserve">
-    <value>Széf eltávolítása</value>
-  </data>
-  <data name="CredentialRemoveStorePrompt" xml:space="preserve">
-    <value>Eltávolítja ezt a széfet az Asura alkalmazásból?</value>
-  </data>
   <data name="CredentialReviewUse" xml:space="preserve">
-    <value>Áttekintés…</value>
+    <value>Kitöltés…</value>
   </data>
   <data name="CredentialScope" xml:space="preserve">
-    <value>Elérhető itt</value>
+    <value>Elérhetőség</value>
   </data>
   <data name="CredentialSearch" xml:space="preserve">
-    <value>Hitelesítő adatok keresése</value>
+    <value>Bejelentkezések keresése</value>
   </data>
   <data name="CredentialSearchHint" xml:space="preserve">
-    <value>Keressen név vagy webhely alapján. A Bitwarden minden találatot teljes egészében elküld. Az Asura csak a kiválasztott bejelentkezési adatokat őrzi meg.</value>
+    <value>A Bitwarden minden találatot teljes egészében elküld. Az Asura csak a kiválasztott bejelentkezés adatait őrzi meg.</value>
   </data>
   <data name="CredentialSearchSite" xml:space="preserve">
-    <value>Webhely keresése</value>
+    <value>Keresés ehhez a webhelyhez</value>
   </data>
   <data name="CredentialServer" xml:space="preserve">
     <value>Kiszolgáló</value>
   </data>
-  <data name="CredentialShowAll" xml:space="preserve">
-    <value>Összes bejegyzés megjelenítése</value>
-  </data>
   <data name="CredentialShowingUnlocked" xml:space="preserve">
-    <value>Feloldott források láthatók</value>
+    <value>Oldjon fel egy jelszókezelőt az összes bejelentkezése megtekintéséhez.</value>
   </data>
   <data name="CredentialSiteHint" xml:space="preserve">
-    <value>Az Asura csak ezen a webhelyen tölti ki ezeket a bejelentkezési adatokat. Az oldal elolvashatja a kitöltött értékeket.</value>
+    <value>Az Asura csak ezen a webhelyen tölti ki ezt a bejelentkezést.</value>
   </data>
   <data name="CredentialSiteLookupHint" xml:space="preserve">
-    <value>Keressen rá az aktuális webhelyre a KeePassXC-ben. A program több találat jelszavát is visszaadhatja. Az Asura ezeket elveti, és kitöltéskor újra lekéri a kiválasztott jelszót.</value>
+    <value>Az Asura eldobja a KeePassXC által a találatokkal küldött jelszavakat, és kitöltéskor újra elkéri a kiválasztott jelszót.</value>
   </data>
   <data name="CredentialSources" xml:space="preserve">
-    <value>Források</value>
+    <value>Jelszókezelők</value>
   </data>
   <data name="CredentialStore" xml:space="preserve">
-    <value>Széf</value>
-  </data>
-  <data name="CredentialStoreError" xml:space="preserve">
-    <value>Ellenőrizze a széf nevét és a kapcsolat adatait.</value>
-  </data>
-  <data name="CredentialToolMissing" xml:space="preserve">
-    <value>Telepítse a jelszókezelő parancssori eszközét, majd próbálja újra.</value>
+    <value>Jelszókezelő</value>
   </data>
   <data name="CredentialToolSetup" xml:space="preserve">
-    <value>CLI beállítása…</value>
-  </data>
-  <data name="CredentialUnavailableManager" xml:space="preserve">
-    <value>A széf csatlakoztatásához telepítse a jelszókezelőt és annak parancssori eszközét.</value>
+    <value>Telepítési útmutató</value>
   </data>
   <data name="CredentialUnlink" xml:space="preserve">
-    <value>Társítás megszüntetése…</value>
+    <value>Használat leállítása…</value>
   </data>
   <data name="CredentialUnlinkReview" xml:space="preserve">
-    <value>Megszünteti a bejelentkezési adatok társítását?</value>
+    <value>Leállítja a bejelentkezés használatát a következővel: „{connection}”?</value>
   </data>
   <data name="CredentialPin" xml:space="preserve">
     <value>PIN-kód</value>
   </data>
-  <data name="CredentialQuickUnlock" xml:space="preserve">
-    <value>Gyors feloldás 15 percig</value>
-  </data>
-  <data name="CredentialQuickHint" xml:space="preserve">
-    <value>Az Asura a memóriában tartja a munkamenetet. A korábbi befejezéshez zárolja a tárolót.</value>
-  </data>
   <data name="CredentialQuickPin" xml:space="preserve">
-    <value>Hozzon létre egy 6–12 számjegyű PIN-kódot az Asura számára</value>
+    <value>Új PIN-kód</value>
   </data>
   <data name="CredentialMasterInstead" xml:space="preserve">
     <value>Mesterjelszó használata</value>
   </data>
   <data name="CredentialUnlockBitwarden" xml:space="preserve">
-    <value>a Bitwarden feloldása az Asura alkalmazásban</value>
+    <value>a Bitwarden feloldása az Asurában</value>
   </data>
   <data name="CredentialUnlocked" xml:space="preserve">
     <value>Feloldva</value>
@@ -553,13 +472,10 @@
     <value>Zárolás</value>
   </data>
   <data name="CredentialKeepUnlocked" xml:space="preserve">
-    <value>Nyitva tartás</value>
+    <value>Feloldva tartás</value>
   </data>
   <data name="CredentialUnlockTogether" xml:space="preserve">
-    <value>Együttes feloldás ezzel: {method}</value>
-  </data>
-  <data name="CredentialManagedExternally" xml:space="preserve">
-    <value>Az alkalmazás kezeli</value>
+    <value>Összes feloldása ezzel: {method}</value>
   </data>
   <data name="CredentialNoSiteLogin" xml:space="preserve">
     <value>Nincs találat erre a webhelyre</value>
@@ -568,40 +484,277 @@
     <value>Gyors feloldás</value>
   </data>
   <data name="CredentialTouchHint" xml:space="preserve">
-    <value>A Touch ID az Asura újraindítása után is használható ezen a Macen.</value>
+    <value>A Touch ID kikapcsolásig megnyitja a Bitwardent az Asurában, még kilépés után is. Az Asura titkosítva tárolja a hozzáférést ezen a Macen.</value>
   </data>
   <data name="CredentialDisableTouch" xml:space="preserve">
     <value>Touch ID kikapcsolása</value>
   </data>
   <data name="CredentialQuickSaveFailed" xml:space="preserve">
-    <value>Nem sikerült menteni a gyors feloldás beállításait. Próbálja újra.</value>
+    <value>Nem sikerült menteni a gyors feloldás beállítását. Próbálja újra.</value>
   </data>
   <data name="CredentialUnlock" xml:space="preserve">
     <value>Feloldás</value>
   </data>
-  <data name="CredentialUnlockFailed" xml:space="preserve">
-    <value>Nem sikerült feloldani a széfet. Ellenőrizze bejelentkezési adatait, majd próbálja újra.</value>
+  <data name="CredentialBlockedTitle" xml:space="preserve">
+    <value>A bejelentkezések most nem érhetők el</value>
+  </data>
+  <data name="CredentialBlockedLocked" xml:space="preserve">
+    <value>A bejelentkezések használatához oldja fel az Asurát.</value>
+  </data>
+  <data name="CredentialBlockedAgent" xml:space="preserve">
+    <value>Egy ügynök fut. A bejelentkezések itt nyílnak meg, amint végzett.</value>
+  </data>
+  <data name="CredentialBlockedChat" xml:space="preserve">
+    <value>Az ügynök csevegése dolgozik. A bejelentkezések itt nyílnak meg, amint végzett.</value>
+  </data>
+  <data name="CredentialBlockedCanvas" xml:space="preserve">
+    <value>A bejelentkezések használatához térjen vissza a munkaterületre.</value>
+  </data>
+  <data name="CredentialIdleNotice" xml:space="preserve">
+    <value>A „Bejelentkezések” a jelszavai védelmében hamarosan bezárul.</value>
+  </data>
+  <data name="CredentialIdleTime" xml:space="preserve">
+    <value>{seconds, plural, one {# másodperc múlva bezárul.} other {# másodperc múlva bezárul.}}</value>
+  </data>
+  <data name="CredentialStayOpen" xml:space="preserve">
+    <value>Maradjon nyitva</value>
+  </data>
+  <data name="CredentialWaiting" xml:space="preserve">
+    <value>Várakozás erre: {name}…</value>
+  </data>
+  <data name="CredentialDeleteAsk" xml:space="preserve">
+    <value>Bejelentkezés törlése…</value>
+  </data>
+  <data name="CredentialDeleteQuestion" xml:space="preserve">
+    <value>Törli a következőt: „{name}”? Az Asura eltávolítja a jelszavát innen: {place}. Ez nem vonható vissza.</value>
+  </data>
+  <data name="CredentialDeleteAction" xml:space="preserve">
+    <value>Bejelentkezés törlése</value>
+  </data>
+  <data name="CredentialRemoveAsk" xml:space="preserve">
+    <value>Eltávolítás az Asurából…</value>
+  </data>
+  <data name="CredentialRemoveQuestion" xml:space="preserve">
+    <value>Eltávolítja az Asurából a következőt: „{name}”? A bejelentkezés itt megmarad: {manager}.</value>
+  </data>
+  <data name="CredentialRemoveManagerQuestion" xml:space="preserve">
+    <value>Eltávolítja az Asurából a következőt: „{name}”? Itt semmi sem változik: {manager}.</value>
+  </data>
+  <data name="CredentialRemoveEmptyQuestion" xml:space="preserve">
+    <value>Eltávolítja az Asurából a következőt: „{name}”? Nincsenek benne bejelentkezések.</value>
+  </data>
+  <data name="CredentialRemoveAction" xml:space="preserve">
+    <value>Eltávolítás az Asurából</value>
+  </data>
+  <data name="CredentialSignOutAsk" xml:space="preserve">
+    <value>Kijelentkezés a Bitwardenből…</value>
+  </data>
+  <data name="CredentialSignOutQuestion" xml:space="preserve">
+    <value>Kijelentkezik a Bitwardenből minden munkaterületen? Ez a gyors feloldást is kikapcsolja. A hozzáadott bejelentkezések megmaradnak az Asurában.</value>
+  </data>
+  <data name="CredentialSignOutAction" xml:space="preserve">
+    <value>Kijelentkezés</value>
+  </data>
+  <data name="CredentialDiscardQuestion" xml:space="preserve">
+    <value>Elveti, amit beírt?</value>
+  </data>
+  <data name="CredentialDiscard" xml:space="preserve">
+    <value>Elvetés</value>
+  </data>
+  <data name="CredentialKeepEditing" xml:space="preserve">
+    <value>Szerkesztés folytatása</value>
+  </data>
+  <data name="CredentialNeedTitle" xml:space="preserve">
+    <value>Adjon meg egy címet.</value>
+  </data>
+  <data name="CredentialNeedAddress" xml:space="preserve">
+    <value>Adjon meg egy https:// kezdetű címet.</value>
+  </data>
+  <data name="CredentialNeedUsername" xml:space="preserve">
+    <value>Adjon meg egy felhasználónevet.</value>
+  </data>
+  <data name="CredentialNeedPassword" xml:space="preserve">
+    <value>Adjon meg egy jelszót.</value>
+  </data>
+  <data name="CredentialNeedCode" xml:space="preserve">
+    <value>Adja meg a kódot.</value>
+  </data>
+  <data name="CredentialNeedDigits" xml:space="preserve">
+    <value>Adja meg a 6–8 számjegyű kódot.</value>
+  </data>
+  <data name="CredentialNeedMaster" xml:space="preserve">
+    <value>Adja meg a Bitwarden-mesterjelszavát.</value>
+  </data>
+  <data name="CredentialNeedPassphrase" xml:space="preserve">
+    <value>Adja meg az adatbázis jelmondatát.</value>
+  </data>
+  <data name="CredentialNeedEmail" xml:space="preserve">
+    <value>Adja meg a Bitwarden-fiókja e-mail-címét.</value>
+  </data>
+  <data name="CredentialNeedDatabase" xml:space="preserve">
+    <value>Válasszon egy KeePassXC-adatbázisfájlt.</value>
+  </data>
+  <data name="CredentialNeedAccount" xml:space="preserve">
+    <value>Válasszon egy 1Password-fiókot.</value>
+  </data>
+  <data name="CredentialNeedLogin" xml:space="preserve">
+    <value>Mentés előtt válasszon egy bejelentkezést innen: {manager}.</value>
+  </data>
+  <data name="CredentialNeedKey" xml:space="preserve">
+    <value>Ellenőrizze a beállítási kulcsot. Csak A–Z betűk és 2–7 számjegyek lehetnek benne.</value>
+  </data>
+  <data name="CredentialNeedText" xml:space="preserve">
+    <value>Távolítsa el a sortöréseket és más rejtett karaktereket, majd próbálja újra.</value>
+  </data>
+  <data name="CredentialNameTaken" xml:space="preserve">
+    <value>A(z) „{name}” név itt már használatban van. Válasszon másikat.</value>
+  </data>
+  <data name="CredentialReenterPassword" xml:space="preserve">
+    <value>Adja meg újra a jelszót. Az Asura minden próbálkozás után kiüríti a mezőt.</value>
+  </data>
+  <data name="CredentialReenterPassphrase" xml:space="preserve">
+    <value>Adja meg újra a jelmondatot. Az Asura minden próbálkozás után kiüríti a mezőt.</value>
+  </data>
+  <data name="CredentialReenterCode" xml:space="preserve">
+    <value>Adja meg újra a kódot. Az Asura minden próbálkozás után kiüríti a mezőt.</value>
+  </data>
+  <data name="CredentialReenterKey" xml:space="preserve">
+    <value>Adja meg újra a beállítási kulcsot. Az Asura minden próbálkozás után kiüríti a mezőt.</value>
+  </data>
+  <data name="CredentialMasterRefused" xml:space="preserve">
+    <value>Nem sikerült a feloldás. Ellenőrizze a mesterjelszavát.</value>
+  </data>
+  <data name="CredentialPassphraseRefused" xml:space="preserve">
+    <value>Nem sikerült megnyitni az adatbázist. Ellenőrizze a jelmondatát, és hogy a fájl még a helyén van-e.</value>
+  </data>
+  <data name="CredentialCodeRefused" xml:space="preserve">
+    <value>A Bitwarden nem fogadta el a kódot vagy a jelszót. Adja meg újra a jelszavát, hogy új kódot kapjon.</value>
+  </data>
+  <data name="CredentialCodeExpired" xml:space="preserve">
+    <value>Nem sikerült befejezni a bejelentkezést. Lehet, hogy a kód lejárt. Adja meg újra a jelszavát, hogy új kódot kapjon.</value>
+  </data>
+  <data name="CredentialAppLocked" xml:space="preserve">
+    <value>A KeePassXC zárolva van, vagy elutasította a kérést. Oldja fel, majd próbálja újra.</value>
+  </data>
+  <data name="CredentialBitwardenChanged" xml:space="preserve">
+    <value>A Bitwardenbe másik fiókkal van bejelentkezve. Jelentkezzen ki, vagy használja a korábban csatlakoztatott fiókot.</value>
+  </data>
+  <data name="CredentialPairingFailed" xml:space="preserve">
+    <value>Nem sikerült megerősíteni a kapcsolatot a KeePassXC-vel. Csatlakoztassa újra.</value>
+  </data>
+  <data name="CredentialOnePasswordClosed" xml:space="preserve">
+    <value>Nem sikerült listázni az 1Password-bejelentkezéseket. Oldja fel az 1Password alkalmazást, és ellenőrizze, hogy be van-e kapcsolva az „Integrate with 1Password CLI” beállítás.</value>
+  </data>
+  <data name="CredentialNoAnswer" xml:space="preserve">
+    <value>Nem érkezett válasz innen: {manager}. Ellenőrizze, hogy a(z) {manager} be van-e állítva, és hogy van-e internetkapcsolat, majd próbálja újra.</value>
+  </data>
+  <data name="CredentialToolFor" xml:space="preserve">
+    <value>Az Asura nem talált használható {manager} parancssori eszközt. Telepítse, majd próbálja újra.</value>
+  </data>
+  <data name="CredentialToolFolder" xml:space="preserve">
+    <value>Az Asura nem talált használható Bitwarden parancssori eszközt. Töltse le a Bitwarden webhelyéről, és helyezze ide: {folder}.</value>
+  </data>
+  <data name="CredentialProxyMissing" xml:space="preserve">
+    <value>Az Asura nem találta a KeePassXC szükséges összetevőit. Telepítse vagy frissítse a KeePassXC-t, majd próbálja újra.</value>
+  </data>
+  <data name="CredentialStillMissing" xml:space="preserve">
+    <value>Az Asura még mindig nem találja a szükséges {manager} eszközt. Fejezze be az eszköz telepítését, majd próbálja újra.</value>
+  </data>
+  <data name="CredentialNoAccounts" xml:space="preserve">
+    <value>Az 1Password nem adott vissza fiókokat. Kapcsolja be az „Integrate with 1Password CLI” beállítást, majd válassza a „Fiókok keresése” lehetőséget.</value>
+  </data>
+  <data name="CredentialStillLocked" xml:space="preserve">
+    <value>Még mindig zárolva. Próbálja újra.</value>
+  </data>
+  <data name="CredentialSaveFailed" xml:space="preserve">
+    <value>Nem sikerült menteni ezt a bejelentkezést. Próbálja újra.</value>
+  </data>
+  <data name="CredentialConnectSaveFailed" xml:space="preserve">
+    <value>Nem sikerült menteni ezt a jelszókezelőt. Próbálja újra.</value>
+  </data>
+  <data name="CredentialDeleteFailed" xml:space="preserve">
+    <value>Nem sikerült törölni ezt a bejelentkezést. Próbálja újra.</value>
+  </data>
+  <data name="CredentialRemoveFailed" xml:space="preserve">
+    <value>Nem sikerült eltávolítani ezt a bejelentkezést az Asurából. Próbálja újra.</value>
+  </data>
+  <data name="CredentialRemoveManagerFailed" xml:space="preserve">
+    <value>Nem sikerült eltávolítani ezt a jelszókezelőt. Távolítsa el a bejelentkezéseit az Asurából, majd próbálja újra.</value>
+  </data>
+  <data name="CredentialSignOutFailed" xml:space="preserve">
+    <value>Nem sikerült kijelentkezni a Bitwardenből. Ellenőrizze az internetkapcsolatot, majd próbálja újra.</value>
+  </data>
+  <data name="CredentialLinkFailed" xml:space="preserve">
+    <value>Nem sikerült frissíteni a kapcsolatot. Lehet, hogy megváltozott. Ellenőrizze, majd próbálja újra.</value>
+  </data>
+  <data name="CredentialLinkStale" xml:space="preserve">
+    <value>Ez a kapcsolat megváltozott a bejelentkezés kiválasztása óta. Válassza a „Használat leállítása…”, majd a „Használat kapcsolattal…” lehetőséget.</value>
+  </data>
+  <data name="CredentialFillFailed" xml:space="preserve">
+    <value>Nem sikerült kitölteni az oldalt. Lehet, hogy megváltozott, vagy zárolva van a jelszókezelő. Próbálja újra.</value>
+  </data>
+  <data name="CredentialTestFailed" xml:space="preserve">
+    <value>Ezzel a bejelentkezéssel nem sikerült csatlakozni. Ellenőrizze a bejelentkezést és a kapcsolatot, majd próbálja újra.</value>
+  </data>
+  <data name="CredentialWrongAccount" xml:space="preserve">
+    <value>Az oldalon már másik felhasználónév szerepel. Törölje ott, vagy válasszon másik bejelentkezést.</value>
+  </data>
+  <data name="CredentialUnexpected" xml:space="preserve">
+    <value>Az Asura nem tudta ezt befejezni. Ellenőrizze, mi változott, majd próbálja újra.</value>
+  </data>
+  <data name="CredentialOpenFailed" xml:space="preserve">
+    <value>Nem sikerült megnyitni a webböngészőt. Próbálja újra.</value>
+  </data>
+  <data name="CredentialCodeNext" xml:space="preserve">
+    <value>A bejelentkezés kitöltve. Küldje el az oldalon. Amikor az oldal kódot kér, válassza a „Kód kitöltése” lehetőséget.</value>
+  </data>
+  <data name="CredentialKeepPanel" xml:space="preserve">
+    <value>Maradjon ezen a panelen, amíg meg nem adja a kódot. Ha az Asurában másik panelre vagy lapra vált, a bejelentkezés megszakad.</value>
+  </data>
+  <data name="CredentialQuickEnds" xml:space="preserve">
+    <value>A mesterjelszóval történő feloldás kikapcsolja a gyors feloldást.</value>
+  </data>
+  <data name="CredentialQuickInstead" xml:space="preserve">
+    <value>Gyors feloldás használata</value>
+  </data>
+  <data name="CredentialBrowseHint" xml:space="preserve">
+    <value>Feloldva. A bejelentkezések megtekintéséhez válassza a „{library}” lehetőséget.</value>
+  </data>
+  <data name="CredentialRouteHint" xml:space="preserve">
+    <value>Az Asura csak akkor tölt ki bejelentkezéseket, ha ez a munkaterület közvetlenül, VPN, proxy és elkülönítés nélkül kapcsolódik.</value>
+  </data>
+  <data name="CredentialSignIn" xml:space="preserve">
+    <value>Bejelentkezés…</value>
+  </data>
+  <data name="CredentialNeedsUsername" xml:space="preserve">
+    <value>Ehhez a bejelentkezéshez nincs felhasználónév. Válassza a „Felhasználónév hozzáadása…” lehetőséget.</value>
+  </data>
+  <data name="CredentialNeedsCode" xml:space="preserve">
+    <value>Ehhez a bejelentkezéshez nincs egyszeri kód. A hozzáadásához válassza a „Szerkesztés…” lehetőséget.</value>
+  </data>
+  <data name="CredentialUseConnection" xml:space="preserve">
+    <value>Használat kapcsolattal</value>
+  </data>
+  <data name="CredentialStopUsing" xml:space="preserve">
+    <value>Használat leállítása</value>
   </data>
   <data name="CredentialUseOnce" xml:space="preserve">
-    <value>Mező</value>
+    <value>Kitöltendő adat</value>
   </data>
   <data name="CredentialUsedBy" xml:space="preserve">
     <value>Használja</value>
   </data>
   <data name="CredentialVaultEmpty" xml:space="preserve">
-    <value>Nincs elérhető bejelentkezési adat a Bitwardenben.</value>
+    <value>Nincs megjeleníthető Bitwarden-bejelentkezés</value>
   </data>
   <data name="CredentialVaultBrowse" xml:space="preserve">
-    <value>A bejelentkezési adatokhoz oldd fel a zárolást. A Bitwarden teljes elemeket ad vissza. Az Asura csak az összefoglalókat tartja meg, amíg a panel nyitva van.</value>
+    <value>Oldja fel az összes Bitwarden-bejelentkezése megtekintéséhez.</value>
   </data>
   <data name="CredentialVerification" xml:space="preserve">
     <value>Ellenőrző kód</value>
   </data>
   <data name="CredentialVerificationHint" xml:space="preserve">
-    <value>Add meg a hitelesítő alkalmazásban vagy e-mailben kapott kódot.</value>
-  </data>
-  <data name="CredentialWorkspaceOnly" xml:space="preserve">
-    <value>Csak {workspace}</value>
+    <value>Adja meg a hitelesítő alkalmazásban vagy e-mailben kapott kódot.</value>
   </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Közvetlen. A munkaterület forgalma a számítógép saját hálózatát használja.</value>
@@ -3542,5 +3695,401 @@
   </data>
   <data name="WorkspacesMenuTerminateItem" xml:space="preserve">
     <value>{name} leállítása…</value>
+  </data>
+  <data name="CredentialTitle" xml:space="preserve">
+    <value>Bejelentkezések</value>
+  </data>
+  <data name="CredentialMore" xml:space="preserve">
+    <value>Továbbiak</value>
+  </data>
+  <data name="CredentialConnectNamed" xml:space="preserve">
+    <value>{manager} csatlakoztatása</value>
+  </data>
+  <data name="CredentialChooseManager" xml:space="preserve">
+    <value>Hol tárolja a bejelentkezéseit?</value>
+  </data>
+  <data name="CredentialInstalled" xml:space="preserve">
+    <value>Telepítve</value>
+  </data>
+  <data name="CredentialNeedsSetup" xml:space="preserve">
+    <value>Beállítást igényel</value>
+  </data>
+  <data name="CredentialAboutOnePassword" xml:space="preserve">
+    <value>Hagyja jóvá a hozzáférést az 1Password alkalmazásban.</value>
+  </data>
+  <data name="CredentialAboutBitwarden" xml:space="preserve">
+    <value>Jelentkezzen be az e-mail-címével és a mesterjelszavával.</value>
+  </data>
+  <data name="CredentialAboutDatabase" xml:space="preserve">
+    <value>Nyisson meg egy adatbázisfájlt a jelmondatával.</value>
+  </data>
+  <data name="CredentialAboutBrowser" xml:space="preserve">
+    <value>Kérje el a KeePassXC alkalmazástól a megnyitott webhelyhez tartozó bejelentkezéseket.</value>
+  </data>
+  <data name="CredentialAboutLocal" xml:space="preserve">
+    <value>Ezeket a bejelentkezéseket maga az Asura menti. Nincs mit beállítani.</value>
+  </data>
+  <data name="CredentialEmptyTitle" xml:space="preserve">
+    <value>Még nincsenek bejelentkezések</value>
+  </data>
+  <data name="CredentialEmptyBody" xml:space="preserve">
+    <value>Csatlakoztassa a már használt jelszókezelőjét, vagy mentsen egy bejelentkezést az Asurában.</value>
+  </data>
+  <data name="CredentialEmptySite" xml:space="preserve">
+    <value>Nincs bejelentkezés ehhez: {site}</value>
+  </data>
+  <data name="CredentialEmptySiteBody" xml:space="preserve">
+    <value>Mentsen egyet itt, vagy keressen egy jelszókezelőben.</value>
+  </data>
+  <data name="CredentialEmptySearch" xml:space="preserve">
+    <value>Nincs a(z) „{query}” kifejezésnek megfelelő bejelentkezés</value>
+  </data>
+  <data name="CredentialEmptySearchBody" xml:space="preserve">
+    <value>Ellenőrizze a helyesírást, vagy oldja fel azt a jelszókezelőt, amelyik tartalmazza.</value>
+  </data>
+  <data name="CredentialEmptyFavorites" xml:space="preserve">
+    <value>Még nincsenek kedvencek</value>
+  </data>
+  <data name="CredentialEmptyFavoritesBody" xml:space="preserve">
+    <value>Ha itt szeretne látni egy bejelentkezést, válassza a mellette lévő csillagot.</value>
+  </data>
+  <data name="CredentialEmptyUse" xml:space="preserve">
+    <value>Nincs használatban lévő bejelentkezés</value>
+  </data>
+  <data name="CredentialEmptyUseBody" xml:space="preserve">
+    <value>Itt jelennek meg a webhelyekhez és a kapcsolataihoz tartozó bejelentkezések.</value>
+  </data>
+  <data name="CredentialEmptyManager" xml:space="preserve">
+    <value>{name}: még semmi sincs hozzáadva</value>
+  </data>
+  <data name="CredentialEmptyManagerBody" xml:space="preserve">
+    <value>Keressen egy bejelentkezést, hogy az Asurában használja. A jelszava itt marad: {manager}.</value>
+  </data>
+  <data name="CredentialEmptyLocal" xml:space="preserve">
+    <value>{name}: még nincs bejelentkezés</value>
+  </data>
+  <data name="CredentialEmptyLocalBody" xml:space="preserve">
+    <value>A mentéshez válassza az „Új bejelentkezés…” lehetőséget.</value>
+  </data>
+  <data name="CredentialVaultEmptyBody" xml:space="preserve">
+    <value>Az Asura a webhelyekhez tartozó bejelentkezéseket sorolja fel. Kihagyja a törölteket és azokat, amelyek újra kérik a mesterjelszót.</value>
+  </data>
+  <data name="CredentialForSite" xml:space="preserve">
+    <value>Ehhez a webhelyhez</value>
+  </data>
+  <data name="CredentialForConnection" xml:space="preserve">
+    <value>Ehhez a kapcsolathoz</value>
+  </data>
+  <data name="CredentialNotChecked" xml:space="preserve">
+    <value>Még nincs ellenőrizve</value>
+  </data>
+  <data name="CredentialCheck" xml:space="preserve">
+    <value>Keresés itt</value>
+  </data>
+  <data name="CredentialNoFileLogins" xml:space="preserve">
+    <value>Ebben az adatbázisban nincsenek bejelentkezések.</value>
+  </data>
+  <data name="CredentialManagerLocked" xml:space="preserve">
+    <value>{name} feloldása</value>
+  </data>
+  <data name="CredentialManagerOpen" xml:space="preserve">
+    <value>{name}: feloldva</value>
+  </data>
+  <data name="CredentialManagerSignedOut" xml:space="preserve">
+    <value>{name}: kijelentkezve</value>
+  </data>
+  <data name="CredentialShowLogins" xml:space="preserve">
+    <value>Bejelentkezések megjelenítése</value>
+  </data>
+  <data name="CredentialDetails" xml:space="preserve">
+    <value>Részletek megjelenítése</value>
+  </data>
+  <data name="CredentialStatus" xml:space="preserve">
+    <value>Állapot</value>
+  </data>
+  <data name="CredentialSavedCount" xml:space="preserve">
+    <value>Bejelentkezések az Asurában</value>
+  </data>
+  <data name="CredentialRemoveBlocked" xml:space="preserve">
+    <value>A(z) {name} eltávolításához először távolítsa el a bejelentkezéseit az Asurából.</value>
+  </data>
+  <data name="CredentialRemoveLocked" xml:space="preserve">
+    <value>A(z) {name} eltávolításához először oldja fel.</value>
+  </data>
+  <data name="CredentialQuickOff" xml:space="preserve">
+    <value>Az Asura minden alkalommal kéri a mesterjelszavát.</value>
+  </data>
+  <data name="CredentialQuickPinHint" xml:space="preserve">
+    <value>Ez a PIN-kód 15 percig megnyitja a Bitwardent az Asurában. A hozzáférés hamarabb véget ér, ha itt zárolja a Bitwardent, vagy kilép az Asurából.</value>
+  </data>
+  <data name="CredentialQuickSensorHint" xml:space="preserve">
+    <value>A(z) {method} 15 percig megnyitja a Bitwardent az Asurában. A hozzáférés hamarabb véget ér, ha itt zárolja a Bitwardent, vagy kilép az Asurából.</value>
+  </data>
+  <data name="CredentialQuickKeepHint" xml:space="preserve">
+    <value>Bárki, aki ezt a számítógépet használja, 15 percig megnyithatja a Bitwardent az Asurában. A hozzáférés hamarabb véget ér, ha itt zárolja a Bitwardent, vagy kilép az Asurából.</value>
+  </data>
+  <data name="CredentialFillQuestion" xml:space="preserve">
+    <value>Kitölti ezt a bejelentkezést itt: {site}?</value>
+  </data>
+  <data name="CredentialFillUsernameQuestion" xml:space="preserve">
+    <value>Kitölti a felhasználónevet itt: {site}?</value>
+  </data>
+  <data name="CredentialFillCodeQuestion" xml:space="preserve">
+    <value>Kitölti a kódot itt: {site}?</value>
+  </data>
+  <data name="CredentialTestQuestion" xml:space="preserve">
+    <value>Teszteli ezt a bejelentkezést ezzel: {site}?</value>
+  </data>
+  <data name="CredentialWillFill" xml:space="preserve">
+    <value>Ez lesz kitöltve</value>
+  </data>
+  <data name="CredentialFrom" xml:space="preserve">
+    <value>Forrás</value>
+  </data>
+  <data name="CredentialSuggested" xml:space="preserve">
+    <value>A KeePassXC a saját szabályai szerint választotta ezt a bejelentkezést, és ezek más webhelyekre is kiterjedhetnek. Ellenőrizze, hogy ezt szeretné-e használni.</value>
+  </data>
+  <data name="CredentialSiteDiffers" xml:space="preserve">
+    <value>Ez a bejelentkezés ehhez tartozik: {saved}. A megnyitott webhely: {current}, ezért az Asura itt nem tölti ki.</value>
+  </data>
+  <data name="CredentialUseInvite" xml:space="preserve">
+    <value>Válassza a „Használat kapcsolattal…” lehetőséget, hogy ez a kapcsolat ezt a bejelentkezést sorolja fel elsőként. Ez csak ezen a munkaterületen érvényes.</value>
+  </data>
+  <data name="CredentialTestUse" xml:space="preserve">
+    <value>Tesztelés…</value>
+  </data>
+  <data name="CredentialAddNow" xml:space="preserve">
+    <value>Hozzáadás az Asurához</value>
+  </data>
+  <data name="CredentialManualAsk" xml:space="preserve">
+    <value>Kézi megadás…</value>
+  </data>
+  <data name="CredentialConnectTitle" xml:space="preserve">
+    <value>Jelszókezelő csatlakoztatása</value>
+  </data>
+  <data name="CredentialFindTitle" xml:space="preserve">
+    <value>Bejelentkezés keresése</value>
+  </data>
+  <data name="CredentialFavorites" xml:space="preserve">
+    <value>Kedvencek</value>
+  </data>
+  <data name="CredentialFavorite" xml:space="preserve">
+    <value>Kedvenc</value>
+  </data>
+  <data name="CredentialAddFavorite" xml:space="preserve">
+    <value>Hozzáadás a kedvencekhez</value>
+  </data>
+  <data name="CredentialRemoveFavorite" xml:space="preserve">
+    <value>Eltávolítás a kedvencekből</value>
+  </data>
+  <data name="CredentialLoginTitle" xml:space="preserve">
+    <value>Cím</value>
+  </data>
+  <data name="CredentialWebsite" xml:space="preserve">
+    <value>Webhely</value>
+  </data>
+  <data name="CredentialNoResults" xml:space="preserve">
+    <value>Nem található bejelentkezés</value>
+  </data>
+  <data name="CredentialEmptyAdded" xml:space="preserve">
+    <value>Még semmi sincs hozzáadva az Asurához</value>
+  </data>
+  <data name="CredentialEmptyAddedBody" xml:space="preserve">
+    <value>Válasszon egy jelszókezelőt a bejelentkezései megkereséséhez, vagy válassza az „Új bejelentkezés…” lehetőséget.</value>
+  </data>
+  <data name="CredentialNeverSaved" xml:space="preserve">
+    <value>Az Asura soha nem menti a mesterjelszavát.</value>
+  </data>
+  <data name="CredentialUsernameNext" xml:space="preserve">
+    <value>A felhasználónév kitöltve. Folytassa az oldalon, majd válassza a „Bejelentkezés kitöltése” lehetőséget.</value>
+  </data>
+  <data name="CredentialUsernameFilled" xml:space="preserve">
+    <value>A felhasználónév kitöltve. Folytassa az oldalon.</value>
+  </data>
+  <data name="CredentialLoginFilled" xml:space="preserve">
+    <value>A bejelentkezés kitöltve. Folytassa az oldalon.</value>
+  </data>
+  <data name="CredentialCodeFilled" xml:space="preserve">
+    <value>A kód kitöltve. Folytassa az oldalon.</value>
+  </data>
+  <data name="CredentialDeleted" xml:space="preserve">
+    <value>Bejelentkezés törölve.</value>
+  </data>
+  <data name="CredentialRemoved" xml:space="preserve">
+    <value>„{name}” már nincs az Asurában.</value>
+  </data>
+  <data name="CredentialChooseSaved" xml:space="preserve">
+    <value>Mentett bejelentkezés kiválasztása</value>
+  </data>
+  <data name="CredentialConnectTip" xml:space="preserve">
+    <value>Jelszókezelő csatlakoztatása</value>
+  </data>
+  <data name="CredentialScopeAll" xml:space="preserve">
+    <value>Minden munkaterület</value>
+  </data>
+  <data name="CredentialThisWorkspace" xml:space="preserve">
+    <value>Ez a munkaterület</value>
+  </data>
+  <data name="CredentialKeePassApp" xml:space="preserve">
+    <value>KeePassXC alkalmazás</value>
+  </data>
+  <data name="CredentialKeePassFile" xml:space="preserve">
+    <value>KeePassXC-fájl</value>
+  </data>
+  <data name="CredentialCodeSet" xml:space="preserve">
+    <value>Beállítva</value>
+  </data>
+  <data name="CredentialCodeExpires" xml:space="preserve">
+    <value>{seconds, plural, one {A kód # másodperc múlva lejár.} other {A kód # másodperc múlva lejár.}}</value>
+  </data>
+  <data name="CredentialConnectionsTitle" xml:space="preserve">
+    <value>Kapcsolatok</value>
+  </data>
+  <data name="CredentialConnection" xml:space="preserve">
+    <value>Kapcsolat</value>
+  </data>
+  <data name="CredentialDatabasePanel" xml:space="preserve">
+    <value>Adatbázis</value>
+  </data>
+  <data name="CredentialBrowserPanel" xml:space="preserve">
+    <value>Böngésző</value>
+  </data>
+  <data name="CredentialLibraryTitle" xml:space="preserve">
+    <value>Bejelentkezések kezelése</value>
+  </data>
+  <data name="CredentialLinkStopped" xml:space="preserve">
+    <value>A kapcsolat már nem használja ezt a bejelentkezést.</value>
+  </data>
+  <data name="CredentialUnlocksOnUse" xml:space="preserve">
+    <value>Használatkor oldódik fel</value>
+  </data>
+  <data name="CredentialUnlockFirst" xml:space="preserve">
+    <value>A bejelentkezések zárolva vannak. Oldja fel őket, majd próbálja újra.</value>
+  </data>
+  <data name="CredentialLoginHeading" xml:space="preserve">
+    <value>Bejelentkezés adatai</value>
+  </data>
+  <data name="CredentialNewLoginTitle" xml:space="preserve">
+    <value>Új bejelentkezés</value>
+  </data>
+  <data name="CredentialNewLoginTip" xml:space="preserve">
+    <value>Új bejelentkezés</value>
+  </data>
+  <data name="CredentialEditTitle" xml:space="preserve">
+    <value>Bejelentkezés szerkesztése</value>
+  </data>
+  <data name="CredentialCheckAgain" xml:space="preserve">
+    <value>Újbóli ellenőrzés</value>
+  </data>
+  <data name="CredentialPasskeyTitle" xml:space="preserve">
+    <value>Jelkulcs használata</value>
+  </data>
+  <data name="CredentialOpenBrowser" xml:space="preserve">
+    <value>Böngésző megnyitása</value>
+  </data>
+  <data name="CredentialFile" xml:space="preserve">
+    <value>Adatbázisfájl</value>
+  </data>
+  <data name="CredentialChooseFile" xml:space="preserve">
+    <value>Fájl kiválasztása</value>
+  </data>
+  <data name="CredentialChooseFileTitle" xml:space="preserve">
+    <value>KeePassXC-adatbázis kiválasztása</value>
+  </data>
+  <data name="CredentialPassphrase" xml:space="preserve">
+    <value>Adatbázis jelmondata</value>
+  </data>
+  <data name="CredentialFilter" xml:space="preserve">
+    <value>Megjelenítendő bejelentkezések</value>
+  </data>
+  <data name="CredentialPinField" xml:space="preserve">
+    <value>Gyors feloldás PIN-kódja</value>
+  </data>
+  <data name="CredentialRepeatPin" xml:space="preserve">
+    <value>PIN-kód ismétlése</value>
+  </data>
+  <data name="CredentialPinRule" xml:space="preserve">
+    <value>A PIN-kódnak 6–12 számjegyűnek kell lennie.</value>
+  </data>
+  <data name="CredentialPinMismatch" xml:space="preserve">
+    <value>A PIN-kódok nem egyeznek. Ismételje meg a PIN-kódot.</value>
+  </data>
+  <data name="CredentialPinRefused" xml:space="preserve">
+    <value>Ezzel a PIN-kóddal nem sikerült a feloldás. Próbálja újra.</value>
+  </data>
+  <data name="CredentialUnlockWith" xml:space="preserve">
+    <value>Feloldás ezzel: {method}</value>
+  </data>
+  <data name="CredentialNoLongerMatches" xml:space="preserve">
+    <value>Ez a bejelentkezés már nem illik a megnyitott webhelyhez. Keresse meg újra.</value>
+  </data>
+  <data name="CredentialTouchOff" xml:space="preserve">
+    <value>A Touch ID már nem nyitja meg a Bitwardent az Asurában.</value>
+  </data>
+  <data name="CredentialWorking" xml:space="preserve">
+    <value>Feldolgozás…</value>
+  </data>
+  <data name="CredentialLoadFailed" xml:space="preserve">
+    <value>Nem sikerült megnyitni a bejelentkezéseket. Zárja be a „Bejelentkezések” panelt, majd próbálja újra.</value>
+  </data>
+  <data name="CredentialCantSave" xml:space="preserve">
+    <value>Az Asura most nem tud bejelentkezéseket menteni. Oldja fel a következőt: {store}, majd próbálja újra.</value>
+  </data>
+  <data name="CredentialSaved" xml:space="preserve">
+    <value>Bejelentkezés mentve.</value>
+  </data>
+  <data name="CredentialAdded" xml:space="preserve">
+    <value>Bejelentkezés hozzáadva az Asurához.</value>
+  </data>
+  <data name="CredentialConnect" xml:space="preserve">
+    <value>Csatlakoztatás</value>
+  </data>
+  <data name="CredentialVerify" xml:space="preserve">
+    <value>Bejelentkezés</value>
+  </data>
+  <data name="CredentialVerificationTitle" xml:space="preserve">
+    <value>Ellenőrző kód</value>
+  </data>
+  <data name="CredentialFindAccounts" xml:space="preserve">
+    <value>Fiókok keresése</value>
+  </data>
+  <data name="CredentialSignedOut" xml:space="preserve">
+    <value>Kijelentkezve</value>
+  </data>
+  <data name="CredentialSignOutDone" xml:space="preserve">
+    <value>Kijelentkezett a Bitwardenből.</value>
+  </data>
+  <data name="CredentialRefresh" xml:space="preserve">
+    <value>Bejelentkezések frissítése</value>
+  </data>
+  <data name="CredentialReadOnly" xml:space="preserve">
+    <value>Az Asura soha nem módosítja ezt a fájlt.</value>
+  </data>
+  <data name="CredentialTest" xml:space="preserve">
+    <value>Kapcsolat tesztelése</value>
+  </data>
+  <data name="CredentialTestPassed" xml:space="preserve">
+    <value>A bejelentkezés működik. Ez a panel leválasztva marad.</value>
+  </data>
+  <data name="CredentialCanBeUsedWith" xml:space="preserve">
+    <value>Ezzel használható</value>
+  </data>
+  <data name="CredentialFillsOn" xml:space="preserve">
+    <value>Itt tölthető ki</value>
+  </data>
+  <data name="CredentialSiteTip" xml:space="preserve">
+    <value>Bejelentkezések ehhez a webhelyhez</value>
+  </data>
+  <data name="CredentialSiteMenu" xml:space="preserve">
+    <value>Bejelentkezések ehhez a webhelyhez</value>
+  </data>
+  <data name="CredentialAddFavoriteTip" xml:space="preserve">
+    <value>Hozzáadás a kedvencekhez</value>
+  </data>
+  <data name="CredentialRemoveFavoriteTip" xml:space="preserve">
+    <value>Eltávolítás a kedvencekből</value>
+  </data>
+  <data name="CredentialFindTip" xml:space="preserve">
+    <value>Bejelentkezés keresése</value>
   </data>
 </root>

@@ -268,7 +268,11 @@ public sealed class ShellWindowMenusHeadlessTests
 
             Click(key);
             Assert.True(drawer.IsVisible);
-            Assert.False(drawer.FindControl<Button>("Manual")!.IsVisible);
+            var more = drawer.FindControl<Button>("More")!;
+            more.Flyout!.ShowAt(more);
+            Assert.DoesNotContain(((MenuFlyout)more.Flyout).Items.OfType<MenuItem>(), item =>
+                string.Equals(item.Header as string, Core.Vocabulary.WorkspacesText.CredentialManualAsk, StringComparison.Ordinal));
+            more.Flyout.Hide();
             Click(drawer.FindControl<Button>("Add")!);
             Assert.Equal(1, drawer.FindControl<ComboBox>("Scope")!.SelectedIndex);
             var password = drawer.FindControl<TextBox>("NewPassword")!;
@@ -296,7 +300,14 @@ public sealed class ShellWindowMenusHeadlessTests
             Assert.True(remove.IsEffectivelyVisible);
             Click(remove);
             Assert.Equal(0, passwords.Deletes);
+            Assert.False(remove.IsEffectivelyVisible);
+            Assert.Contains("Demo", drawer.FindControl<TextBlock>("ConfirmText")!.Text, StringComparison.Ordinal);
+            Click(drawer.FindControl<Button>("ConfirmCancel")!);
+            Assert.True(remove.IsEffectivelyVisible);
+            Assert.Equal(0, passwords.Deletes);
             Click(remove);
+            Assert.Equal(0, passwords.Deletes);
+            Click(drawer.FindControl<Button>("ConfirmAction")!);
             Assert.Equal(1, passwords.Deletes);
             Assert.Equal(0, passwords.ResolveCount);
             Assert.Empty(list.Items);
@@ -344,7 +355,20 @@ public sealed class ShellWindowMenusHeadlessTests
             Assert.False(provider.IsAttachedToVisualTree() && provider.IsEffectivelyVisible);
             Assert.False(drawer.FindControl<StackPanel>("StoreEditor")!.IsVisible);
             Click("AddStore");
-            Assert.True(provider.IsAttachedToVisualTree() && provider.IsEffectivelyVisible);
+            // Nothing is chosen for the person, not even Asura's own logins.
+            Assert.False(provider.IsEffectivelyVisible);
+            Assert.False(Input("StoreName").IsEffectivelyVisible);
+            Assert.False(drawer.FindControl<Button>("SaveStore")!.IsEffectivelyVisible);
+            var managers = drawer.FindControl<ItemsControl>("Managers")!;
+            Assert.Equal(5, managers.ItemCount);
+            managers.GetVisualDescendants().OfType<Button>().Single(button => button.DataContext is CredentialManagerChoice { Index: 0 })
+                .RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+            window.UpdateLayout();
+            // The choice was made in the list. The form names it in its title and doesn't ask again.
+            Assert.False(provider.IsEffectivelyVisible);
+            Assert.Equal(0, provider.SelectedIndex);
+            Assert.Equal(Core.PlatformTerms.SecretStore, drawer.FindControl<TextBlock>("Breadcrumb")!.Text);
+            Assert.False(string.IsNullOrEmpty(Input("StoreName").Text));
             Input("StoreName").Text = "Personal";
             Click("SaveStore");
             var list = drawer.FindControl<ListBox>("StoreList")!;
@@ -518,6 +542,12 @@ public sealed class ShellWindowMenusHeadlessTests
             Assert.Single(matches.Items);
             matches.SelectedIndex = 0;
             Dispatcher.UIThread.RunJobs();
+            Assert.True(matches.IsEffectivelyVisible, "Walking the results must not open one.");
+            window.UpdateLayout();
+            Assert.True(matches.ContainerFromIndex(0)!.Focus());
+            window.KeyPress(Key.Enter, RawInputModifiers.None, PhysicalKey.Enter, null);
+            window.KeyRelease(Key.Enter, RawInputModifiers.None, PhysicalKey.Enter, null);
+            Dispatcher.UIThread.RunJobs();
             window.UpdateLayout();
             Assert.Equal("Demo", Input("LabelInput").Text);
             Assert.Equal("alice", Input("Username").Text);
@@ -640,7 +670,16 @@ public sealed class ShellWindowMenusHeadlessTests
             Click("Manage");
             Click("VaultFallback");
             Assert.True(master.IsEffectivelyVisible);
+            // The PIN ends here, and not only once a master password was accepted.
+            Assert.Equal(QuickUnlockMethod.Off, stores.QuickMethod(null, store));
             Assert.False(pin.IsEffectivelyVisible);
+            Assert.False(drawer.FindControl<Button>("VaultFallback")!.IsEffectivelyVisible);
+            // Quick unlock never starts again without a choice.
+            Assert.Equal(0, method.SelectedIndex);
+            Assert.True(options.FindControl<TextBlock>("Hint")!.IsEffectivelyVisible);
+            master.Text = "synthetic";
+            await UnlockAsync();
+            Assert.Equal(2, list.ItemCount);
             Assert.Equal(QuickUnlockMethod.Off, stores.QuickMethod(null, store));
         }
         finally
@@ -648,6 +687,70 @@ public sealed class ShellWindowMenusHeadlessTests
             window.Close();
         }
     });
+
+    [Theory]
+    [InlineData(QuickUnlockMethod.KeepUnlocked, false)]
+    [InlineData(QuickUnlockMethod.Biometric, false)]
+    [InlineData(QuickUnlockMethod.Biometric, true)]
+    public Task Use_Master_Password_ends_temporary_access_and_keeps_only_a_lasting_Touch_ID(QuickUnlockMethod method, bool lasting) => RunAsync(async () =>
+    {
+        var sensor = new Sensor(lasting);
+        using var stores = new WorkspaceCredentials(new DatabaseRecoveryStateTests.TestVault(), new LinkedProvider(), sensor);
+        var store = await EnrollAsync(stores, method);
+        var (options, password, field) = (new BitwardenUnlockOptions(), new TextBox(), new LabeledField());
+        options.Configure(stores, null, store, password, field);
+        Assert.Equal(method, options.Active);
+        Assert.False(password.IsVisible);
+
+        options.Switch();
+        Assert.True(password.IsVisible);
+        Assert.Equal(lasting ? method : QuickUnlockMethod.Off, stores.QuickMethod(null, store));
+        Assert.Equal(lasting, options.CanSwitch);
+        // A new 15 minutes takes a new choice.
+        Assert.Equal(lasting ? method : QuickUnlockMethod.Off, options.Selection);
+        options.Switch();
+        Assert.Equal(lasting ? method : QuickUnlockMethod.Off, options.Active);
+    });
+
+    [Theory]
+    [InlineData(false)]
+    [InlineData(true)]
+    public Task A_missing_sensor_ends_temporary_access_and_keeps_only_a_lasting_Touch_ID(bool lasting) => RunAsync(async () =>
+    {
+        var sensor = new Sensor(lasting);
+        using var stores = new WorkspaceCredentials(new DatabaseRecoveryStateTests.TestVault(), new LinkedProvider(), sensor);
+        var store = await EnrollAsync(stores, QuickUnlockMethod.Biometric);
+        sensor.IsAvailable = false;
+        var (options, password) = (new BitwardenUnlockOptions(), new TextBox());
+        options.Configure(stores, null, store, password, new LabeledField());
+        Assert.True(password.IsVisible);
+        Assert.False(options.CanSwitch);
+        Assert.Equal(QuickUnlockMethod.Off, options.Active);
+        Assert.Equal(QuickUnlockMethod.Off, options.Selection);
+        Assert.Equal(lasting ? QuickUnlockMethod.Biometric : QuickUnlockMethod.Off, stores.QuickMethod(null, store));
+    });
+
+    private static async Task<CredentialStore> EnrollAsync(WorkspaceCredentials stores, QuickUnlockMethod method)
+    {
+        var store = await stores.AddStoreAsync(null, true, "Work", CredentialFieldProvider.Bitwarden, LinkedProvider.Source, CancellationToken.None);
+        Assert.NotNull(store);
+        using var master = SecretMaterial.CopyFrom("synthetic"u8);
+        using var proof = await stores.DiscoverAsync(null, store, new(CredentialFieldProvider.Bitwarden, LinkedProvider.Source, string.Empty) { Browse = true },
+            master, null, null, CancellationToken.None);
+        Assert.True(await stores.EnableQuickUnlockAsync(null, store, proof, method, null, CancellationToken.None));
+        Assert.Equal(method, stores.QuickMethod(null, store));
+        return store;
+    }
+
+    private sealed class Sensor(bool lasting) : IBiometricAuthenticator, IBiometricSessionProtector
+    {
+        public bool IsAvailable { get; set; } = true;
+        public bool CanProtectSessions => lasting;
+        public string MethodName => "Touch ID";
+        public byte[] Seal(SecretMaterial session, string binding) => [1];
+        public Task<bool> AuthenticateAsync(string reason, CancellationToken cancellationToken) => throw new NotSupportedException();
+        public Task<IBiometricApproval?> RequestApprovalAsync(string reason, CancellationToken token) => throw new NotSupportedException();
+    }
 
     private sealed class LinkedProvider : ICredentialDirectory, ICredentialFieldReader
     {

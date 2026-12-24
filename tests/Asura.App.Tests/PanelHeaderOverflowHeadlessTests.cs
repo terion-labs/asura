@@ -24,7 +24,7 @@ public sealed class PanelHeaderOverflowHeadlessTests
     private static readonly string[] OverflowMenuHeaders =
     [
         "Collapse Panel", "Expand Panel", "Move to Its Own Window", "Split Left and Right", "Split Top and Bottom",
-        "Back", "Forward", "Saved credentials", "Find in Page…", "Open in System Browser", "Developer Tools",
+        "Back", "Forward", "Logins for This Site", "Find in Page…", "Open in System Browser", "Developer Tools",
     ];
 
     [Theory]

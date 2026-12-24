@@ -34,6 +34,12 @@ public interface IBrowserCredentialTarget
 /// </summary>
 public interface IBrowserCredentialField : IAsyncDisposable
 {
+    /// <summary>
+    /// The last fill changed nothing because the page already holds another
+    /// username. The page's own value never leaves the renderer.
+    /// </summary>
+    bool AccountMismatch => false;
+
     Task<bool> FillAsync(SecretMaterial secret, CancellationToken cancellationToken);
 
     /// <summary>

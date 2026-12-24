@@ -238,22 +238,19 @@
     <value>Toto připojení již není k dispozici. Vyberte jiné připojení.</value>
   </data>
   <data name="CredentialAccount" xml:space="preserve">
-    <value>ID účtu</value>
-  </data>
-  <data name="CredentialAccountChanged" xml:space="preserve">
-    <value>Tento účet neodpovídá uloženému úložišti.</value>
+    <value>Účet</value>
   </data>
   <data name="CredentialAccountHint" xml:space="preserve">
-    <value>V aplikaci 1Password povolte integraci s desktopovou aplikací a aktualizujte seznam účtů.</value>
+    <value>V aplikaci 1Password otevřete Settings › Developer a zapněte volbu „Integrate with 1Password CLI“.</value>
   </data>
   <data name="CredentialAddStore" xml:space="preserve">
-    <value>Přidat úložiště</value>
+    <value>Připojit správce hesel…</value>
   </data>
   <data name="CredentialAddress" xml:space="preserve">
-    <value>HTTPS</value>
+    <value>https://example.com</value>
   </data>
   <data name="CredentialAllEntries" xml:space="preserve">
-    <value>Všechny záznamy</value>
+    <value>Všechny přihlašovací údaje</value>
   </data>
   <data name="CredentialAllWorkspaces" xml:space="preserve">
     <value>Všechny pracovní prostory</value>
@@ -262,28 +259,16 @@
     <value>Bitwarden</value>
   </data>
   <data name="CredentialBitwardenHint" xml:space="preserve">
-    <value>Otevřete položku v prohlížeči a potom sem zadejte heslo nebo kód. Asura zadanou hodnotu neuloží.</value>
-  </data>
-  <data name="CredentialBitwardenLink" xml:space="preserve">
-    <value>Odkaz na položku v Bitwardenu</value>
+    <value>Otevřete přihlašovací údaje v Bitwardenu a pak sem zadejte heslo nebo kód. Asura zadané hodnoty neukládá.</value>
   </data>
   <data name="CredentialBitwardenOpen" xml:space="preserve">
-    <value>Otevřít položku v Bitwardenu</value>
+    <value>Otevřít v Bitwardenu</value>
   </data>
   <data name="CredentialBitwardenSignIn" xml:space="preserve">
-    <value>Přihlaste se přes Bitwarden CLI. Asura ponechá trezor odemčený jen po dobu, kdy je tento panel otevřený.</value>
-  </data>
-  <data name="CredentialBrowserHint" xml:space="preserve">
-    <value>Vyberte přihlašovací údaje pro tento web.</value>
+    <value>Přihlaste se do Bitwardenu a používejte tu jeho přihlašovací údaje.</value>
   </data>
   <data name="CredentialCode" xml:space="preserve">
     <value>Jednorázový kód</value>
-  </data>
-  <data name="CredentialCodeTime" xml:space="preserve">
-    <value>Platnost kódu skončí za {seconds} s.</value>
-  </data>
-  <data name="CredentialConnectFailed" xml:space="preserve">
-    <value>Připojení se nezdařilo. Zkontrolujte síť a správce hesel a zkuste to znovu.</value>
   </data>
   <data name="CredentialConnections" xml:space="preserve">
     <value>Připojení…</value>
@@ -292,25 +277,16 @@
     <value>PostgreSQL</value>
   </data>
   <data name="CredentialDatabaseHint" xml:space="preserve">
-    <value>Otestujte připojení s ověřeným TLS. Panel zůstane odpojený.</value>
-  </data>
-  <data name="CredentialDeletePrompt" xml:space="preserve">
-    <value>Odstranit tyto přihlašovací údaje z aplikace Asura?</value>
-  </data>
-  <data name="CredentialDisconnectPrompt" xml:space="preserve">
-    <value>Odhlásit se z Bitwardenu ve všech pracovních prostorech v tomto profilu Asury? Uložené přihlašovací údaje zůstanou propojené.</value>
+    <value>Asura se jednou přihlásí přes ověřené šifrované připojení a pak se odpojí.</value>
   </data>
   <data name="CredentialEmail" xml:space="preserve">
     <value>E-mailová adresa</value>
   </data>
   <data name="CredentialEntryCount" xml:space="preserve">
-    <value>Záznamy · {count, number}</value>
-  </data>
-  <data name="CredentialFailed" xml:space="preserve">
-    <value>Tyto přihlašovací údaje se nepodařilo použít. Zkontrolujte záznam a odemkněte jeho úložiště.</value>
+    <value>{count, plural, one {Přihlašovací údaje: #} few {Přihlašovací údaje: #} other {Přihlašovací údaje: #}}</value>
   </data>
   <data name="CredentialFill" xml:space="preserve">
-    <value>Vyplnit</value>
+    <value>Vyplnit přihlašovací údaje</value>
   </data>
   <data name="CredentialFillCode" xml:space="preserve">
     <value>Vyplnit kód</value>
@@ -319,61 +295,52 @@
     <value>Vyplnit uživatelské jméno</value>
   </data>
   <data name="CredentialFindHint" xml:space="preserve">
-    <value>Vyberte přihlašovací údaje k propojení. Heslo zůstane ve správci hesel.</value>
+    <value>Vyberte přihlašovací údaje, které chcete přidat. Heslo zůstane ve správci hesel.</value>
   </data>
   <data name="CredentialFindLogin" xml:space="preserve">
-    <value>Najít přihlašovací údaje</value>
+    <value>Najít přihlašovací údaje…</value>
   </data>
   <data name="CredentialFormHint" xml:space="preserve">
-    <value>Vyplnit bez odeslání. Stránka může tyto hodnoty přečíst.</value>
+    <value>Asura tento formulář vyplní, ale neodešle. Stránka může vyplněné údaje přečíst. Agenti AI pak nebudou moci tento panel prohlížeče používat.</value>
   </data>
   <data name="CredentialHint" xml:space="preserve">
-    <value>Otevřete přihlašovací stránku HTTPS nebo vyberte uložené připojení PostgreSQL.</value>
+    <value>Chcete-li použít přihlašovací údaje, otevřete přihlašovací stránku začínající na https:// nebo připojení PostgreSQL.</value>
   </data>
   <data name="CredentialInUse" xml:space="preserve">
     <value>Používané</value>
   </data>
   <data name="CredentialIncorrectEntry" xml:space="preserve">
-    <value>Zkontrolujte přihlašovací údaje a klíč pro nastavení.</value>
-  </data>
-  <data name="CredentialItem" xml:space="preserve">
-    <value>ID trezoru / ID položky</value>
+    <value>Asura tyto údaje nemůže uložit. Zkontrolujte všechna pole a zkuste to znovu.</value>
   </data>
   <data name="CredentialKeePass" xml:space="preserve">
     <value>KeePassXC</value>
   </data>
   <data name="CredentialKeepPassword" xml:space="preserve">
-    <value>Chcete-li zachovat stávající heslo, nechte pole prázdné.</value>
+    <value>Chcete-li zachovat současné heslo, nechte pole prázdné.</value>
   </data>
   <data name="CredentialKeepassChoose" xml:space="preserve">
-    <value>Vyberte databázi a zadejte její přístupovou frázi, abyste mohli procházet přihlašovací údaje.</value>
+    <value>Vyberte soubor databáze KeePassXC a zadejte přístupovou frázi.</value>
   </data>
   <data name="CredentialLibrary" xml:space="preserve">
-    <value>Úložiště a záznamy</value>
+    <value>Správa přihlašovacích údajů</value>
   </data>
   <data name="CredentialLink" xml:space="preserve">
-    <value>Propojit s připojením…</value>
+    <value>Použít s připojením…</value>
   </data>
   <data name="CredentialLinkHint" xml:space="preserve">
-    <value>Toto propojení může používat pouze tento pracovní prostor.</value>
+    <value>Platí to jen v tomto pracovním prostoru.</value>
   </data>
   <data name="CredentialLinkLogin" xml:space="preserve">
-    <value>Propojit přihlašovací údaje</value>
+    <value>Přidat do Asury…</value>
   </data>
   <data name="CredentialLinkReview" xml:space="preserve">
-    <value>Propojit tyto přihlašovací údaje?</value>
+    <value>Použít tyto přihlašovací údaje s připojením „{connection}“?</value>
   </data>
   <data name="CredentialLinkSaved" xml:space="preserve">
-    <value>Přihlašovací údaje byly propojeny.</value>
-  </data>
-  <data name="CredentialLinkedItems" xml:space="preserve">
-    <value>Propojené položky</value>
+    <value>Připojení teď používá tyto přihlašovací údaje.</value>
   </data>
   <data name="CredentialLocalOnly" xml:space="preserve">
-    <value>Jen přihlašovací údaje aplikace Asura</value>
-  </data>
-  <data name="CredentialLock" xml:space="preserve">
-    <value>Zamknout úložiště</value>
+    <value>Asura uchovává tyto přihlašovací údaje v úložišti {store}.</value>
   </data>
   <data name="CredentialLockAll" xml:space="preserve">
     <value>Zamknout vše</value>
@@ -382,55 +349,37 @@
     <value>Zamčeno</value>
   </data>
   <data name="CredentialLockedStore" xml:space="preserve">
-    <value>Záznamy zobrazíte odemknutím.</value>
+    <value>Po odemknutí uvidíte přihlašovací údaje.</value>
   </data>
   <data name="CredentialLogin" xml:space="preserve">
     <value>Přihlašovací údaje</value>
-  </data>
-  <data name="CredentialLoginReview" xml:space="preserve">
-    <value>Vyplnit přihlašovací údaje?</value>
   </data>
   <data name="CredentialManual" xml:space="preserve">
     <value>Zadat ručně</value>
   </data>
   <data name="CredentialManualHint" xml:space="preserve">
-    <value>Vyplňte tento formulář bez uložení přihlašovacích údajů.</value>
+    <value>Asura tento formulář vyplní, ale neuloží ho ani neodešle. Stránka může vyplněné údaje přečíst.</value>
   </data>
   <data name="CredentialMasterPassword" xml:space="preserve">
     <value>Hlavní heslo</value>
-  </data>
-  <data name="CredentialMatchedSite" xml:space="preserve">
-    <value>Odpovídající web</value>
   </data>
   <data name="CredentialMissingHint" xml:space="preserve">
     <value>Přidejte uživatelské jméno, aby se obě pole vyplnila současně.</value>
   </data>
   <data name="CredentialMissingUsername" xml:space="preserve">
-    <value>Přidat uživatelské jméno</value>
+    <value>Přidat uživatelské jméno…</value>
   </data>
   <data name="CredentialNewLogin" xml:space="preserve">
-    <value>Nové přihlašovací údaje</value>
+    <value>Nové přihlašovací údaje…</value>
   </data>
   <data name="CredentialNoAccount" xml:space="preserve">
     <value>Bez uživatelského jména</value>
   </data>
   <data name="CredentialNoConnections" xml:space="preserve">
-    <value>V tomto pracovním prostoru nejsou vhodná připojení PostgreSQL.</value>
-  </data>
-  <data name="CredentialNoEntry" xml:space="preserve">
-    <value>V tomto zobrazení nejsou žádné záznamy.</value>
+    <value>Zatím žádné přihlašovací údaje PostgreSQL. Otevřete uložené připojení PostgreSQL a vyberte „Nové přihlašovací údaje…“.</value>
   </data>
   <data name="CredentialNoForm" xml:space="preserve">
-    <value>Odpovídající přihlašovací formulář nebyl nalezen. Pokud je jich víc, vyberte pole a zkuste to znovu.</value>
-  </data>
-  <data name="CredentialNoLink" xml:space="preserve">
-    <value>Žádná propojená připojení</value>
-  </data>
-  <data name="CredentialNoMatches" xml:space="preserve">
-    <value>Pro tento web nejsou uložené žádné přihlašovací údaje.</value>
-  </data>
-  <data name="CredentialNoStores" xml:space="preserve">
-    <value>Přidejte úložiště pro ukládání a uspořádání přihlašovacích údajů.</value>
+    <value>Asura nenašla přihlašovací formulář k vyplnění. Klikněte na pole na stránce a pak vyberte „Zkontrolovat znovu“.</value>
   </data>
   <data name="CredentialNotes" xml:space="preserve">
     <value>Poznámky</value>
@@ -439,112 +388,82 @@
     <value>1Password</value>
   </data>
   <data name="CredentialOnlyLinked" xml:space="preserve">
-    <value>Jen položky propojené v aplikaci Asura</value>
+    <value>Zobrazuje jen přihlašovací údaje přidané do Asury.</value>
   </data>
   <data name="CredentialOpenSite" xml:space="preserve">
-    <value>Chcete-li vyhledat přihlašovací údaje pro web, otevřete jej v panelu prohlížeče přes HTTPS.</value>
-  </data>
-  <data name="CredentialOtpReview" xml:space="preserve">
-    <value>Vyplnit kód?</value>
+    <value>Otevřete v panelu prohlížeče web s https:// a pak tu vyhledejte jeho přihlašovací údaje.</value>
   </data>
   <data name="CredentialOtpSecret" xml:space="preserve">
-    <value>Klíč pro nastavení (Base32)</value>
+    <value>Klíč pro nastavení</value>
   </data>
   <data name="CredentialPairHint" xml:space="preserve">
-    <value>Otevřete databázi v KeePassXC, povolte integraci s prohlížečem a schvalte tam připojení.</value>
+    <value>V aplikaci KeePassXC otevřete databázi a zapněte napojení na webový prohlížeč. KeePassXC vás pak požádá o schválení Asury.</value>
   </data>
   <data name="CredentialPasskey" xml:space="preserve">
-    <value>Použít přístupový klíč ve výchozím prohlížeči</value>
+    <value>Použít přístupový klíč v prohlížeči…</value>
   </data>
   <data name="CredentialPasskeyNote" xml:space="preserve">
-    <value>Web se otevře ve výchozím prohlížeči. Přihlášení zůstane platné jen v něm.</value>
+    <value>Web se otevře ve výchozím prohlížeči. Přihlásíte se tam, ne v Asuře.</value>
   </data>
   <data name="CredentialPath" xml:space="preserve">
-    <value>Skupina / záznam</value>
-  </data>
-  <data name="CredentialProvider" xml:space="preserve">
-    <value>Správce hesel</value>
+    <value>Umístění v KeePassXC</value>
   </data>
   <data name="CredentialRemoveCode" xml:space="preserve">
     <value>Odebrat jednorázový kód</value>
   </data>
-  <data name="CredentialRemoveStore" xml:space="preserve">
-    <value>Odebrat úložiště</value>
-  </data>
-  <data name="CredentialRemoveStorePrompt" xml:space="preserve">
-    <value>Odebrat toto úložiště z aplikace Asura?</value>
-  </data>
   <data name="CredentialReviewUse" xml:space="preserve">
-    <value>Zkontrolovat…</value>
+    <value>Vyplnit…</value>
   </data>
   <data name="CredentialScope" xml:space="preserve">
-    <value>Dostupné v</value>
+    <value>Dostupnost</value>
   </data>
   <data name="CredentialSearch" xml:space="preserve">
     <value>Hledat přihlašovací údaje</value>
   </data>
   <data name="CredentialSearchHint" xml:space="preserve">
-    <value>Hledejte podle názvu nebo webu. Bitwarden odesílá celé odpovídající položky. Asura uchová jen vybrané přihlašovací údaje.</value>
+    <value>Bitwarden posílá každou shodu celou. Asura si ponechá jen podrobnosti vybraných přihlašovacích údajů.</value>
   </data>
   <data name="CredentialSearchSite" xml:space="preserve">
-    <value>Hledat pro tento web</value>
+    <value>Najít pro tento web</value>
   </data>
   <data name="CredentialServer" xml:space="preserve">
     <value>Server</value>
   </data>
-  <data name="CredentialShowAll" xml:space="preserve">
-    <value>Zobrazit všechny záznamy</value>
-  </data>
   <data name="CredentialShowingUnlocked" xml:space="preserve">
-    <value>Zobrazena odemčená úložiště</value>
+    <value>Chcete-li vidět všechny přihlašovací údaje, odemkněte správce hesel.</value>
   </data>
   <data name="CredentialSiteHint" xml:space="preserve">
-    <value>Asura vyplní tyto údaje jen na tomto webu. Stránka může vyplněné hodnoty přečíst.</value>
+    <value>Asura vyplňuje tyto přihlašovací údaje jen na tomto webu.</value>
   </data>
   <data name="CredentialSiteLookupHint" xml:space="preserve">
-    <value>Vyhledejte v KeePassXC aktuální web. KeePassXC může vrátit hesla pro více shod. Asura je zahodí a při vyplňování si znovu vyžádá vybrané heslo.</value>
+    <value>Asura zahodí hesla, která KeePassXC posílá s nalezenými údaji, a o heslo k vybraným údajům požádá znovu až při vyplňování.</value>
   </data>
   <data name="CredentialSources" xml:space="preserve">
-    <value>Zdroje</value>
+    <value>Správci hesel</value>
   </data>
   <data name="CredentialStore" xml:space="preserve">
-    <value>Úložiště</value>
-  </data>
-  <data name="CredentialStoreError" xml:space="preserve">
-    <value>Zkontrolujte název úložiště a údaje o připojení.</value>
-  </data>
-  <data name="CredentialToolMissing" xml:space="preserve">
-    <value>Nainstalujte nástroj správce hesel pro příkazový řádek a zkuste to znovu.</value>
+    <value>Správce hesel</value>
   </data>
   <data name="CredentialToolSetup" xml:space="preserve">
-    <value>Nastavit CLI…</value>
-  </data>
-  <data name="CredentialUnavailableManager" xml:space="preserve">
-    <value>Pro připojení tohoto úložiště nainstalujte správce hesel a jeho nástroj pro příkazový řádek.</value>
+    <value>Jak nainstalovat</value>
   </data>
   <data name="CredentialUnlink" xml:space="preserve">
-    <value>Zrušit propojení…</value>
+    <value>Přestat používat…</value>
   </data>
   <data name="CredentialUnlinkReview" xml:space="preserve">
-    <value>Zrušit propojení těchto přihlašovacích údajů?</value>
+    <value>Přestat používat tyto přihlašovací údaje s připojením „{connection}“?</value>
   </data>
   <data name="CredentialPin" xml:space="preserve">
     <value>PIN</value>
   </data>
-  <data name="CredentialQuickUnlock" xml:space="preserve">
-    <value>Rychlé odemykání na 15 minut</value>
-  </data>
-  <data name="CredentialQuickHint" xml:space="preserve">
-    <value>Asura ponechá relaci v paměti. Pro dřívější ukončení zamkněte úložiště.</value>
-  </data>
   <data name="CredentialQuickPin" xml:space="preserve">
-    <value>Vytvořte pro aplikaci Asura PIN o 6–12 číslicích</value>
+    <value>Nový PIN</value>
   </data>
   <data name="CredentialMasterInstead" xml:space="preserve">
     <value>Použít hlavní heslo</value>
   </data>
   <data name="CredentialUnlockBitwarden" xml:space="preserve">
-    <value>odemknout Bitwarden v aplikaci Asura</value>
+    <value>odemknout Bitwarden v Asuře</value>
   </data>
   <data name="CredentialUnlocked" xml:space="preserve">
     <value>Odemčeno</value>
@@ -556,10 +475,7 @@
     <value>Nechat odemčené</value>
   </data>
   <data name="CredentialUnlockTogether" xml:space="preserve">
-    <value>Odemknout společně pomocí {method}</value>
-  </data>
-  <data name="CredentialManagedExternally" xml:space="preserve">
-    <value>Spravuje aplikace</value>
+    <value>Odemknout vše pomocí {method}</value>
   </data>
   <data name="CredentialNoSiteLogin" xml:space="preserve">
     <value>Žádná shoda pro tento web</value>
@@ -568,40 +484,277 @@
     <value>Rychlé odemknutí</value>
   </data>
   <data name="CredentialTouchHint" xml:space="preserve">
-    <value>Touch ID na tomto Macu funguje i po restartování aplikace Asura.</value>
+    <value>Touch ID otevírá v Asuře Bitwarden, dokud ho nevypnete, a to i po ukončení aplikace. Asura uchovává přístup na tomto Macu zašifrovaný.</value>
   </data>
   <data name="CredentialDisableTouch" xml:space="preserve">
     <value>Vypnout Touch ID</value>
   </data>
   <data name="CredentialQuickSaveFailed" xml:space="preserve">
-    <value>Nastavení rychlého odemknutí se nepodařilo uložit. Zkuste to znovu.</value>
+    <value>Volbu pro rychlé odemknutí se nepodařilo uložit. Zkuste to znovu.</value>
   </data>
   <data name="CredentialUnlock" xml:space="preserve">
     <value>Odemknout</value>
   </data>
-  <data name="CredentialUnlockFailed" xml:space="preserve">
-    <value>Úložiště se nepodařilo odemknout. Zkontrolujte přihlašovací údaje a zkuste to znovu.</value>
+  <data name="CredentialBlockedTitle" xml:space="preserve">
+    <value>Přihlašovací údaje teď nejsou dostupné</value>
+  </data>
+  <data name="CredentialBlockedLocked" xml:space="preserve">
+    <value>Chcete-li použít přihlašovací údaje, odemkněte Asuru.</value>
+  </data>
+  <data name="CredentialBlockedAgent" xml:space="preserve">
+    <value>Běží agent. Až skončí, přihlašovací údaje se tu otevřou.</value>
+  </data>
+  <data name="CredentialBlockedChat" xml:space="preserve">
+    <value>Chat agenta pracuje. Až skončí, přihlašovací údaje se tu otevřou.</value>
+  </data>
+  <data name="CredentialBlockedCanvas" xml:space="preserve">
+    <value>Chcete-li použít přihlašovací údaje, vraťte se do pracovního prostoru.</value>
+  </data>
+  <data name="CredentialIdleNotice" xml:space="preserve">
+    <value>„Přihlašovací údaje“ se kvůli ochraně vašich hesel brzy zavřou.</value>
+  </data>
+  <data name="CredentialIdleTime" xml:space="preserve">
+    <value>{seconds, plural, one {Zavře se za # sekundu.} few {Zavře se za # sekundy.} other {Zavře se za # sekund.}}</value>
+  </data>
+  <data name="CredentialStayOpen" xml:space="preserve">
+    <value>Nechat otevřené</value>
+  </data>
+  <data name="CredentialWaiting" xml:space="preserve">
+    <value>Čeká se na {name}…</value>
+  </data>
+  <data name="CredentialDeleteAsk" xml:space="preserve">
+    <value>Smazat přihlašovací údaje…</value>
+  </data>
+  <data name="CredentialDeleteQuestion" xml:space="preserve">
+    <value>Smazat „{name}“? Asura odebere heslo z úložiště {place}. Tuto akci nelze vrátit zpět.</value>
+  </data>
+  <data name="CredentialDeleteAction" xml:space="preserve">
+    <value>Smazat přihlašovací údaje</value>
+  </data>
+  <data name="CredentialRemoveAsk" xml:space="preserve">
+    <value>Odebrat z Asury…</value>
+  </data>
+  <data name="CredentialRemoveQuestion" xml:space="preserve">
+    <value>Odebrat „{name}“ z Asury? Přihlašovací údaje zůstanou v aplikaci {manager}.</value>
+  </data>
+  <data name="CredentialRemoveManagerQuestion" xml:space="preserve">
+    <value>Odebrat „{name}“ z Asury? V aplikaci {manager} se nic nezmění.</value>
+  </data>
+  <data name="CredentialRemoveEmptyQuestion" xml:space="preserve">
+    <value>Odebrat „{name}“ z Asury? Neobsahuje žádné přihlašovací údaje.</value>
+  </data>
+  <data name="CredentialRemoveAction" xml:space="preserve">
+    <value>Odebrat z Asury</value>
+  </data>
+  <data name="CredentialSignOutAsk" xml:space="preserve">
+    <value>Odhlásit se z Bitwardenu…</value>
+  </data>
+  <data name="CredentialSignOutQuestion" xml:space="preserve">
+    <value>Odhlásit se z Bitwardenu ve všech pracovních prostorech? Vypne se tím i rychlé odemknutí. Přidané přihlašovací údaje zůstanou v Asuře.</value>
+  </data>
+  <data name="CredentialSignOutAction" xml:space="preserve">
+    <value>Odhlásit se</value>
+  </data>
+  <data name="CredentialDiscardQuestion" xml:space="preserve">
+    <value>Zahodit, co jste zadali?</value>
+  </data>
+  <data name="CredentialDiscard" xml:space="preserve">
+    <value>Zahodit</value>
+  </data>
+  <data name="CredentialKeepEditing" xml:space="preserve">
+    <value>Pokračovat v úpravách</value>
+  </data>
+  <data name="CredentialNeedTitle" xml:space="preserve">
+    <value>Zadejte název.</value>
+  </data>
+  <data name="CredentialNeedAddress" xml:space="preserve">
+    <value>Zadejte adresu, která začíná na https://.</value>
+  </data>
+  <data name="CredentialNeedUsername" xml:space="preserve">
+    <value>Zadejte uživatelské jméno.</value>
+  </data>
+  <data name="CredentialNeedPassword" xml:space="preserve">
+    <value>Zadejte heslo.</value>
+  </data>
+  <data name="CredentialNeedCode" xml:space="preserve">
+    <value>Zadejte kód.</value>
+  </data>
+  <data name="CredentialNeedDigits" xml:space="preserve">
+    <value>Zadejte kód o 6 až 8 číslicích.</value>
+  </data>
+  <data name="CredentialNeedMaster" xml:space="preserve">
+    <value>Zadejte hlavní heslo Bitwardenu.</value>
+  </data>
+  <data name="CredentialNeedPassphrase" xml:space="preserve">
+    <value>Zadejte přístupovou frázi k této databázi.</value>
+  </data>
+  <data name="CredentialNeedEmail" xml:space="preserve">
+    <value>Zadejte e-mailovou adresu svého účtu Bitwarden.</value>
+  </data>
+  <data name="CredentialNeedDatabase" xml:space="preserve">
+    <value>Vyberte soubor databáze KeePassXC.</value>
+  </data>
+  <data name="CredentialNeedAccount" xml:space="preserve">
+    <value>Vyberte účet 1Password.</value>
+  </data>
+  <data name="CredentialNeedLogin" xml:space="preserve">
+    <value>Před uložením vyberte přihlašovací údaje z aplikace {manager}.</value>
+  </data>
+  <data name="CredentialNeedKey" xml:space="preserve">
+    <value>Zkontrolujte klíč pro nastavení. Obsahuje jen písmena A až Z a číslice 2 až 7.</value>
+  </data>
+  <data name="CredentialNeedText" xml:space="preserve">
+    <value>Odeberte konce řádků a další skryté znaky a zkuste to znovu.</value>
+  </data>
+  <data name="CredentialNameTaken" xml:space="preserve">
+    <value>Název „{name}“ se tu už používá. Zvolte jiný.</value>
+  </data>
+  <data name="CredentialReenterPassword" xml:space="preserve">
+    <value>Zadejte heslo znovu. Asura pole po každém pokusu vymaže.</value>
+  </data>
+  <data name="CredentialReenterPassphrase" xml:space="preserve">
+    <value>Zadejte přístupovou frázi znovu. Asura pole po každém pokusu vymaže.</value>
+  </data>
+  <data name="CredentialReenterCode" xml:space="preserve">
+    <value>Zadejte kód znovu. Asura pole po každém pokusu vymaže.</value>
+  </data>
+  <data name="CredentialReenterKey" xml:space="preserve">
+    <value>Zadejte klíč pro nastavení znovu. Asura pole po každém pokusu vymaže.</value>
+  </data>
+  <data name="CredentialMasterRefused" xml:space="preserve">
+    <value>Odemknutí se nepodařilo. Zkontrolujte hlavní heslo.</value>
+  </data>
+  <data name="CredentialPassphraseRefused" xml:space="preserve">
+    <value>Databázi se nepodařilo otevřít. Zkontrolujte přístupovou frázi a zda soubor stále existuje.</value>
+  </data>
+  <data name="CredentialCodeRefused" xml:space="preserve">
+    <value>Bitwarden nepřijal kód nebo heslo. Zadejte znovu heslo a dostanete nový kód.</value>
+  </data>
+  <data name="CredentialCodeExpired" xml:space="preserve">
+    <value>Přihlášení se nepodařilo dokončit. Platnost kódu možná vypršela. Zadejte znovu heslo a dostanete nový.</value>
+  </data>
+  <data name="CredentialAppLocked" xml:space="preserve">
+    <value>Aplikace KeePassXC je zamčená nebo žádost odmítla. Odemkněte ji a zkuste to znovu.</value>
+  </data>
+  <data name="CredentialBitwardenChanged" xml:space="preserve">
+    <value>V Bitwardenu je přihlášený jiný účet. Odhlaste se, nebo použijte dříve připojený účet.</value>
+  </data>
+  <data name="CredentialPairingFailed" xml:space="preserve">
+    <value>Připojení k aplikaci KeePassXC se nepodařilo ověřit. Připojte ji znovu.</value>
+  </data>
+  <data name="CredentialOnePasswordClosed" xml:space="preserve">
+    <value>Přihlašovací údaje z aplikace 1Password se nepodařilo načíst. Odemkněte ji a zkontrolujte, zda je zapnutá volba „Integrate with 1Password CLI“.</value>
+  </data>
+  <data name="CredentialNoAnswer" xml:space="preserve">
+    <value>Aplikace {manager} neodpověděla. Zkontrolujte, zda je aplikace {manager} nastavená a zda jste online, a zkuste to znovu.</value>
+  </data>
+  <data name="CredentialToolFor" xml:space="preserve">
+    <value>Asura nenašla použitelný nástroj příkazového řádku {manager}. Nainstalujte ho a zkuste to znovu.</value>
+  </data>
+  <data name="CredentialToolFolder" xml:space="preserve">
+    <value>Asura nenašla použitelný nástroj příkazového řádku Bitwarden. Stáhněte ho z webu Bitwardenu a vložte do složky {folder}.</value>
+  </data>
+  <data name="CredentialProxyMissing" xml:space="preserve">
+    <value>Asura nenašla potřebné součásti aplikace KeePassXC. Nainstalujte nebo aktualizujte KeePassXC a zkuste to znovu.</value>
+  </data>
+  <data name="CredentialStillMissing" xml:space="preserve">
+    <value>Asura stále nemůže najít nástroj {manager}, který potřebuje. Dokončete jeho instalaci a zkuste to znovu.</value>
+  </data>
+  <data name="CredentialNoAccounts" xml:space="preserve">
+    <value>Aplikace 1Password nevrátila žádné účty. Zapněte volbu „Integrate with 1Password CLI“ a pak vyberte „Najít účty“.</value>
+  </data>
+  <data name="CredentialStillLocked" xml:space="preserve">
+    <value>Stále zamčeno. Zkuste to znovu.</value>
+  </data>
+  <data name="CredentialSaveFailed" xml:space="preserve">
+    <value>Tyto přihlašovací údaje se nepodařilo uložit. Zkuste to znovu.</value>
+  </data>
+  <data name="CredentialConnectSaveFailed" xml:space="preserve">
+    <value>Tohoto správce hesel se nepodařilo uložit. Zkuste to znovu.</value>
+  </data>
+  <data name="CredentialDeleteFailed" xml:space="preserve">
+    <value>Tyto přihlašovací údaje se nepodařilo smazat. Zkuste to znovu.</value>
+  </data>
+  <data name="CredentialRemoveFailed" xml:space="preserve">
+    <value>Tyto přihlašovací údaje se nepodařilo odebrat z Asury. Zkuste to znovu.</value>
+  </data>
+  <data name="CredentialRemoveManagerFailed" xml:space="preserve">
+    <value>Tohoto správce hesel se nepodařilo odebrat. Odeberte z Asury jeho přihlašovací údaje a zkuste to znovu.</value>
+  </data>
+  <data name="CredentialSignOutFailed" xml:space="preserve">
+    <value>Odhlášení z Bitwardenu se nepodařilo. Zkontrolujte připojení k internetu a zkuste to znovu.</value>
+  </data>
+  <data name="CredentialLinkFailed" xml:space="preserve">
+    <value>Připojení se nepodařilo aktualizovat. Možná se změnilo, zkontrolujte ho a zkuste to znovu.</value>
+  </data>
+  <data name="CredentialLinkStale" xml:space="preserve">
+    <value>Toto připojení se od výběru přihlašovacích údajů změnilo. Vyberte „Přestat používat…“ a pak „Použít s připojením…“.</value>
+  </data>
+  <data name="CredentialFillFailed" xml:space="preserve">
+    <value>Stránku se nepodařilo vyplnit. Možná se změnila, nebo je zamčený správce hesel. Zkuste to znovu.</value>
+  </data>
+  <data name="CredentialTestFailed" xml:space="preserve">
+    <value>S těmito přihlašovacími údaji se nepodařilo připojit. Zkontrolujte údaje i připojení a zkuste to znovu.</value>
+  </data>
+  <data name="CredentialWrongAccount" xml:space="preserve">
+    <value>Na stránce už je jiné uživatelské jméno. Vymažte ho tam, nebo vyberte jiné přihlašovací údaje.</value>
+  </data>
+  <data name="CredentialUnexpected" xml:space="preserve">
+    <value>Asura to nemohla dokončit. Zkontrolujte, co se změnilo, a zkuste to znovu.</value>
+  </data>
+  <data name="CredentialOpenFailed" xml:space="preserve">
+    <value>Webový prohlížeč se nepodařilo otevřít. Zkuste to znovu.</value>
+  </data>
+  <data name="CredentialCodeNext" xml:space="preserve">
+    <value>Přihlašovací údaje jsou vyplněné. Odešlete je na stránce. Až si stránka vyžádá kód, vyberte „Vyplnit kód“.</value>
+  </data>
+  <data name="CredentialKeepPanel" xml:space="preserve">
+    <value>Zůstaňte v tomto panelu, dokud nezadáte kód. Přepnutí panelu nebo karty v Asuře přihlášení zruší.</value>
+  </data>
+  <data name="CredentialQuickEnds" xml:space="preserve">
+    <value>Odemknutím pomocí hlavního hesla se vypne rychlé odemknutí.</value>
+  </data>
+  <data name="CredentialQuickInstead" xml:space="preserve">
+    <value>Použít rychlé odemknutí</value>
+  </data>
+  <data name="CredentialBrowseHint" xml:space="preserve">
+    <value>Odemčeno. Chcete-li zobrazit uložené přihlašovací údaje, vyberte „{library}“.</value>
+  </data>
+  <data name="CredentialRouteHint" xml:space="preserve">
+    <value>Asura vyplňuje přihlašovací údaje, jen když se tento pracovní prostor připojuje přímo, bez VPN, proxy nebo izolace.</value>
+  </data>
+  <data name="CredentialSignIn" xml:space="preserve">
+    <value>Přihlásit se…</value>
+  </data>
+  <data name="CredentialNeedsUsername" xml:space="preserve">
+    <value>Tyto přihlašovací údaje nemají uživatelské jméno. Vyberte „Přidat uživatelské jméno…“.</value>
+  </data>
+  <data name="CredentialNeedsCode" xml:space="preserve">
+    <value>Tyto přihlašovací údaje nemají jednorázový kód. Chcete-li ho přidat, vyberte „Upravit…“.</value>
+  </data>
+  <data name="CredentialUseConnection" xml:space="preserve">
+    <value>Použít s připojením</value>
+  </data>
+  <data name="CredentialStopUsing" xml:space="preserve">
+    <value>Přestat používat</value>
   </data>
   <data name="CredentialUseOnce" xml:space="preserve">
-    <value>Pole</value>
+    <value>Co vyplnit</value>
   </data>
   <data name="CredentialUsedBy" xml:space="preserve">
-    <value>Používají</value>
+    <value>Kde se používají</value>
   </data>
   <data name="CredentialVaultEmpty" xml:space="preserve">
-    <value>V Bitwarden nejsou žádné dostupné přihlašovací údaje.</value>
+    <value>Žádné přihlašovací údaje z Bitwardenu k zobrazení</value>
   </data>
   <data name="CredentialVaultBrowse" xml:space="preserve">
-    <value>Odemkněte pro zobrazení přihlašovacích údajů. Bitwarden vrací celé položky. Asura uchovává jen přehled údajů, dokud je tento panel otevřený.</value>
+    <value>Po odemknutí uvidíte všechny přihlašovací údaje z Bitwardenu.</value>
   </data>
   <data name="CredentialVerification" xml:space="preserve">
     <value>Ověřovací kód</value>
   </data>
   <data name="CredentialVerificationHint" xml:space="preserve">
     <value>Zadejte kód z ověřovací aplikace nebo e-mailu.</value>
-  </data>
-  <data name="CredentialWorkspaceOnly" xml:space="preserve">
-    <value>Pouze {workspace}</value>
   </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Přímá. Provoz pracovního prostoru využívá vlastní síť tohoto počítače.</value>
@@ -3542,5 +3695,401 @@
   </data>
   <data name="WorkspacesMenuTerminateItem" xml:space="preserve">
     <value>Ukončit {name}…</value>
+  </data>
+  <data name="CredentialTitle" xml:space="preserve">
+    <value>Přihlašovací údaje</value>
+  </data>
+  <data name="CredentialMore" xml:space="preserve">
+    <value>Více</value>
+  </data>
+  <data name="CredentialConnectNamed" xml:space="preserve">
+    <value>Připojit {manager}</value>
+  </data>
+  <data name="CredentialChooseManager" xml:space="preserve">
+    <value>Kde máte uložené přihlašovací údaje?</value>
+  </data>
+  <data name="CredentialInstalled" xml:space="preserve">
+    <value>Nainstalováno</value>
+  </data>
+  <data name="CredentialNeedsSetup" xml:space="preserve">
+    <value>Vyžaduje nastavení</value>
+  </data>
+  <data name="CredentialAboutOnePassword" xml:space="preserve">
+    <value>Schvalte přístup v aplikaci 1Password.</value>
+  </data>
+  <data name="CredentialAboutBitwarden" xml:space="preserve">
+    <value>Přihlaste se e-mailovou adresou a hlavním heslem.</value>
+  </data>
+  <data name="CredentialAboutDatabase" xml:space="preserve">
+    <value>Otevřete soubor databáze pomocí přístupové fráze.</value>
+  </data>
+  <data name="CredentialAboutBrowser" xml:space="preserve">
+    <value>Vyžádejte si od aplikace KeePassXC přihlašovací údaje pro otevřený web.</value>
+  </data>
+  <data name="CredentialAboutLocal" xml:space="preserve">
+    <value>Tyto přihlašovací údaje ukládá sama Asura. Není třeba nic nastavovat.</value>
+  </data>
+  <data name="CredentialEmptyTitle" xml:space="preserve">
+    <value>Zatím žádné přihlašovací údaje</value>
+  </data>
+  <data name="CredentialEmptyBody" xml:space="preserve">
+    <value>Připojte správce hesel, kterého už používáte, nebo uložte přihlašovací údaje v Asuře.</value>
+  </data>
+  <data name="CredentialEmptySite" xml:space="preserve">
+    <value>Žádné přihlašovací údaje pro {site}</value>
+  </data>
+  <data name="CredentialEmptySiteBody" xml:space="preserve">
+    <value>Uložte je tady, nebo se podívejte do správce hesel.</value>
+  </data>
+  <data name="CredentialEmptySearch" xml:space="preserve">
+    <value>Dotazu „{query}“ neodpovídají žádné přihlašovací údaje</value>
+  </data>
+  <data name="CredentialEmptySearchBody" xml:space="preserve">
+    <value>Zkontrolujte pravopis, nebo odemkněte správce hesel, ve kterém údaje jsou.</value>
+  </data>
+  <data name="CredentialEmptyFavorites" xml:space="preserve">
+    <value>Zatím nic oblíbeného</value>
+  </data>
+  <data name="CredentialEmptyFavoritesBody" xml:space="preserve">
+    <value>Vyberte hvězdičku u přihlašovacích údajů a budete je mít tady.</value>
+  </data>
+  <data name="CredentialEmptyUse" xml:space="preserve">
+    <value>Žádné přihlašovací údaje se nepoužívají</value>
+  </data>
+  <data name="CredentialEmptyUseBody" xml:space="preserve">
+    <value>Tady se zobrazí přihlašovací údaje pro weby a vaše připojení.</value>
+  </data>
+  <data name="CredentialEmptyManager" xml:space="preserve">
+    <value>{name}: zatím nic přidaného</value>
+  </data>
+  <data name="CredentialEmptyManagerBody" xml:space="preserve">
+    <value>Najděte přihlašovací údaje, které chcete v Asuře používat. Heslo zůstane v aplikaci {manager}.</value>
+  </data>
+  <data name="CredentialEmptyLocal" xml:space="preserve">
+    <value>{name}: zatím žádné přihlašovací údaje</value>
+  </data>
+  <data name="CredentialEmptyLocalBody" xml:space="preserve">
+    <value>Chcete-li nějaké uložit, vyberte „Nové přihlašovací údaje…“.</value>
+  </data>
+  <data name="CredentialVaultEmptyBody" xml:space="preserve">
+    <value>Asura zobrazuje přihlašovací údaje k webům. Vynechává smazané a ty, které znovu vyžadují hlavní heslo.</value>
+  </data>
+  <data name="CredentialForSite" xml:space="preserve">
+    <value>Pro tento web</value>
+  </data>
+  <data name="CredentialForConnection" xml:space="preserve">
+    <value>Pro toto připojení</value>
+  </data>
+  <data name="CredentialNotChecked" xml:space="preserve">
+    <value>Zatím nezkontrolováno</value>
+  </data>
+  <data name="CredentialCheck" xml:space="preserve">
+    <value>Najít údaje</value>
+  </data>
+  <data name="CredentialNoFileLogins" xml:space="preserve">
+    <value>Tato databáze neobsahuje žádné přihlašovací údaje.</value>
+  </data>
+  <data name="CredentialManagerLocked" xml:space="preserve">
+    <value>Odemknout {name}</value>
+  </data>
+  <data name="CredentialManagerOpen" xml:space="preserve">
+    <value>{name}: odemčeno</value>
+  </data>
+  <data name="CredentialManagerSignedOut" xml:space="preserve">
+    <value>{name}: odhlášeno</value>
+  </data>
+  <data name="CredentialShowLogins" xml:space="preserve">
+    <value>Zobrazit přihlašovací údaje</value>
+  </data>
+  <data name="CredentialDetails" xml:space="preserve">
+    <value>Zobrazit podrobnosti</value>
+  </data>
+  <data name="CredentialStatus" xml:space="preserve">
+    <value>Stav</value>
+  </data>
+  <data name="CredentialSavedCount" xml:space="preserve">
+    <value>Přihlašovací údaje v Asuře</value>
+  </data>
+  <data name="CredentialRemoveBlocked" xml:space="preserve">
+    <value>Chcete-li odebrat {name}, nejdřív z Asury odeberte příslušné přihlašovací údaje.</value>
+  </data>
+  <data name="CredentialRemoveLocked" xml:space="preserve">
+    <value>Chcete-li odebrat {name}, nejdřív tohoto správce hesel odemkněte.</value>
+  </data>
+  <data name="CredentialQuickOff" xml:space="preserve">
+    <value>Asura si pokaždé vyžádá hlavní heslo.</value>
+  </data>
+  <data name="CredentialQuickPinHint" xml:space="preserve">
+    <value>Tento PIN otevírá v Asuře Bitwarden po dobu 15 minut. Když Bitwarden tady zamknete nebo ukončíte Asuru, skončí to dřív.</value>
+  </data>
+  <data name="CredentialQuickSensorHint" xml:space="preserve">
+    <value>{method} otevírá v Asuře Bitwarden po dobu 15 minut. Když Bitwarden tady zamknete nebo ukončíte Asuru, skončí to dřív.</value>
+  </data>
+  <data name="CredentialQuickKeepHint" xml:space="preserve">
+    <value>Kdokoli u tohoto počítače může v Asuře otevřít Bitwarden po dobu 15 minut. Když Bitwarden tady zamknete nebo ukončíte Asuru, skončí to dřív.</value>
+  </data>
+  <data name="CredentialFillQuestion" xml:space="preserve">
+    <value>Vyplnit tyto přihlašovací údaje na {site}?</value>
+  </data>
+  <data name="CredentialFillUsernameQuestion" xml:space="preserve">
+    <value>Vyplnit uživatelské jméno na {site}?</value>
+  </data>
+  <data name="CredentialFillCodeQuestion" xml:space="preserve">
+    <value>Vyplnit kód na {site}?</value>
+  </data>
+  <data name="CredentialTestQuestion" xml:space="preserve">
+    <value>Otestovat tyto přihlašovací údaje s {site}?</value>
+  </data>
+  <data name="CredentialWillFill" xml:space="preserve">
+    <value>Vyplní se</value>
+  </data>
+  <data name="CredentialFrom" xml:space="preserve">
+    <value>Pochází z</value>
+  </data>
+  <data name="CredentialSuggested" xml:space="preserve">
+    <value>Aplikace KeePassXC vybrala tyto přihlašovací údaje podle vlastních pravidel, která mohou zahrnovat i jiné weby. Zkontrolujte, zda jsou to ty správné.</value>
+  </data>
+  <data name="CredentialSiteDiffers" xml:space="preserve">
+    <value>Tyto přihlašovací údaje patří k webu {saved}. Otevřený je web {current}, proto je tu Asura nevyplní.</value>
+  </data>
+  <data name="CredentialUseInvite" xml:space="preserve">
+    <value>Vyberte „Použít s připojením…“, aby toto připojení nabízelo tyto přihlašovací údaje jako první. Platí jen v tomto pracovním prostoru.</value>
+  </data>
+  <data name="CredentialTestUse" xml:space="preserve">
+    <value>Otestovat…</value>
+  </data>
+  <data name="CredentialAddNow" xml:space="preserve">
+    <value>Přidat do Asury</value>
+  </data>
+  <data name="CredentialManualAsk" xml:space="preserve">
+    <value>Zadat ručně…</value>
+  </data>
+  <data name="CredentialConnectTitle" xml:space="preserve">
+    <value>Připojit správce hesel</value>
+  </data>
+  <data name="CredentialFindTitle" xml:space="preserve">
+    <value>Najít přihlašovací údaje</value>
+  </data>
+  <data name="CredentialFavorites" xml:space="preserve">
+    <value>Oblíbené</value>
+  </data>
+  <data name="CredentialFavorite" xml:space="preserve">
+    <value>V oblíbených</value>
+  </data>
+  <data name="CredentialAddFavorite" xml:space="preserve">
+    <value>Přidat mezi oblíbené</value>
+  </data>
+  <data name="CredentialRemoveFavorite" xml:space="preserve">
+    <value>Odebrat z oblíbených</value>
+  </data>
+  <data name="CredentialLoginTitle" xml:space="preserve">
+    <value>Název</value>
+  </data>
+  <data name="CredentialWebsite" xml:space="preserve">
+    <value>Web</value>
+  </data>
+  <data name="CredentialNoResults" xml:space="preserve">
+    <value>Nenalezeny žádné přihlašovací údaje</value>
+  </data>
+  <data name="CredentialEmptyAdded" xml:space="preserve">
+    <value>Do Asury zatím nebylo nic přidáno</value>
+  </data>
+  <data name="CredentialEmptyAddedBody" xml:space="preserve">
+    <value>Vyberte správce hesel a najděte v něm přihlašovací údaje, nebo vyberte „Nové přihlašovací údaje…“.</value>
+  </data>
+  <data name="CredentialNeverSaved" xml:space="preserve">
+    <value>Asura vaše hlavní heslo nikdy neukládá.</value>
+  </data>
+  <data name="CredentialUsernameNext" xml:space="preserve">
+    <value>Uživatelské jméno je vyplněné. Pokračujte na stránce a pak vyberte „Vyplnit přihlašovací údaje“.</value>
+  </data>
+  <data name="CredentialUsernameFilled" xml:space="preserve">
+    <value>Uživatelské jméno je vyplněné. Pokračujte na stránce.</value>
+  </data>
+  <data name="CredentialLoginFilled" xml:space="preserve">
+    <value>Přihlašovací údaje jsou vyplněné. Pokračujte na stránce.</value>
+  </data>
+  <data name="CredentialCodeFilled" xml:space="preserve">
+    <value>Kód je vyplněný. Pokračujte na stránce.</value>
+  </data>
+  <data name="CredentialDeleted" xml:space="preserve">
+    <value>Přihlašovací údaje byly smazány.</value>
+  </data>
+  <data name="CredentialRemoved" xml:space="preserve">
+    <value>„{name}“ už v Asuře není.</value>
+  </data>
+  <data name="CredentialChooseSaved" xml:space="preserve">
+    <value>Vybrat uložené přihlašovací údaje</value>
+  </data>
+  <data name="CredentialConnectTip" xml:space="preserve">
+    <value>Připojit správce hesel</value>
+  </data>
+  <data name="CredentialScopeAll" xml:space="preserve">
+    <value>Všechny pracovní prostory</value>
+  </data>
+  <data name="CredentialThisWorkspace" xml:space="preserve">
+    <value>Tento pracovní prostor</value>
+  </data>
+  <data name="CredentialKeePassApp" xml:space="preserve">
+    <value>Aplikace KeePassXC</value>
+  </data>
+  <data name="CredentialKeePassFile" xml:space="preserve">
+    <value>Soubor KeePassXC</value>
+  </data>
+  <data name="CredentialCodeSet" xml:space="preserve">
+    <value>Nastaveno</value>
+  </data>
+  <data name="CredentialCodeExpires" xml:space="preserve">
+    <value>{seconds, plural, one {Platnost kódu vyprší za # sekundu.} few {Platnost kódu vyprší za # sekundy.} other {Platnost kódu vyprší za # sekund.}}</value>
+  </data>
+  <data name="CredentialConnectionsTitle" xml:space="preserve">
+    <value>Připojení</value>
+  </data>
+  <data name="CredentialConnection" xml:space="preserve">
+    <value>Připojení</value>
+  </data>
+  <data name="CredentialDatabasePanel" xml:space="preserve">
+    <value>Databáze</value>
+  </data>
+  <data name="CredentialBrowserPanel" xml:space="preserve">
+    <value>Prohlížeč</value>
+  </data>
+  <data name="CredentialLibraryTitle" xml:space="preserve">
+    <value>Správa přihlašovacích údajů</value>
+  </data>
+  <data name="CredentialLinkStopped" xml:space="preserve">
+    <value>Připojení už tyto přihlašovací údaje nepoužívá.</value>
+  </data>
+  <data name="CredentialUnlocksOnUse" xml:space="preserve">
+    <value>Odemkne se při použití</value>
+  </data>
+  <data name="CredentialUnlockFirst" xml:space="preserve">
+    <value>Přihlašovací údaje jsou zamčené. Odemkněte je a zkuste to znovu.</value>
+  </data>
+  <data name="CredentialLoginHeading" xml:space="preserve">
+    <value>Přihlašovací údaje</value>
+  </data>
+  <data name="CredentialNewLoginTitle" xml:space="preserve">
+    <value>Nové přihlašovací údaje</value>
+  </data>
+  <data name="CredentialNewLoginTip" xml:space="preserve">
+    <value>Nové přihlašovací údaje</value>
+  </data>
+  <data name="CredentialEditTitle" xml:space="preserve">
+    <value>Upravit přihlašovací údaje</value>
+  </data>
+  <data name="CredentialCheckAgain" xml:space="preserve">
+    <value>Zkontrolovat znovu</value>
+  </data>
+  <data name="CredentialPasskeyTitle" xml:space="preserve">
+    <value>Použít přístupový klíč</value>
+  </data>
+  <data name="CredentialOpenBrowser" xml:space="preserve">
+    <value>Otevřít prohlížeč</value>
+  </data>
+  <data name="CredentialFile" xml:space="preserve">
+    <value>Soubor databáze</value>
+  </data>
+  <data name="CredentialChooseFile" xml:space="preserve">
+    <value>Vybrat soubor</value>
+  </data>
+  <data name="CredentialChooseFileTitle" xml:space="preserve">
+    <value>Vyberte databázi KeePassXC</value>
+  </data>
+  <data name="CredentialPassphrase" xml:space="preserve">
+    <value>Přístupová fráze databáze</value>
+  </data>
+  <data name="CredentialFilter" xml:space="preserve">
+    <value>Zobrazené přihlašovací údaje</value>
+  </data>
+  <data name="CredentialPinField" xml:space="preserve">
+    <value>PIN pro rychlé odemknutí</value>
+  </data>
+  <data name="CredentialRepeatPin" xml:space="preserve">
+    <value>Zopakujte PIN</value>
+  </data>
+  <data name="CredentialPinRule" xml:space="preserve">
+    <value>PIN musí mít 6 až 12 číslic.</value>
+  </data>
+  <data name="CredentialPinMismatch" xml:space="preserve">
+    <value>Kódy PIN se neshodují. Zopakujte PIN.</value>
+  </data>
+  <data name="CredentialPinRefused" xml:space="preserve">
+    <value>Tímto kódem PIN se odemknutí nepodařilo. Zkuste to znovu.</value>
+  </data>
+  <data name="CredentialUnlockWith" xml:space="preserve">
+    <value>Odemknout pomocí {method}</value>
+  </data>
+  <data name="CredentialNoLongerMatches" xml:space="preserve">
+    <value>Tyto přihlašovací údaje už neodpovídají otevřenému webu. Vyhledejte je znovu.</value>
+  </data>
+  <data name="CredentialTouchOff" xml:space="preserve">
+    <value>Touch ID už v Asuře neotevírá Bitwarden.</value>
+  </data>
+  <data name="CredentialWorking" xml:space="preserve">
+    <value>Zpracovává se…</value>
+  </data>
+  <data name="CredentialLoadFailed" xml:space="preserve">
+    <value>Přihlašovací údaje se nepodařilo otevřít. Zavřete „Přihlašovací údaje“ a zkuste to znovu.</value>
+  </data>
+  <data name="CredentialCantSave" xml:space="preserve">
+    <value>Asura teď nemůže ukládat přihlašovací údaje. Odemkněte úložiště {store} a zkuste to znovu.</value>
+  </data>
+  <data name="CredentialSaved" xml:space="preserve">
+    <value>Přihlašovací údaje byly uloženy.</value>
+  </data>
+  <data name="CredentialAdded" xml:space="preserve">
+    <value>Přihlašovací údaje byly přidány do Asury.</value>
+  </data>
+  <data name="CredentialConnect" xml:space="preserve">
+    <value>Připojit</value>
+  </data>
+  <data name="CredentialVerify" xml:space="preserve">
+    <value>Přihlásit se</value>
+  </data>
+  <data name="CredentialVerificationTitle" xml:space="preserve">
+    <value>Ověřovací kód</value>
+  </data>
+  <data name="CredentialFindAccounts" xml:space="preserve">
+    <value>Najít účty</value>
+  </data>
+  <data name="CredentialSignedOut" xml:space="preserve">
+    <value>Odhlášeno</value>
+  </data>
+  <data name="CredentialSignOutDone" xml:space="preserve">
+    <value>Jste odhlášeni z Bitwardenu.</value>
+  </data>
+  <data name="CredentialRefresh" xml:space="preserve">
+    <value>Aktualizovat přihlašovací údaje</value>
+  </data>
+  <data name="CredentialReadOnly" xml:space="preserve">
+    <value>Asura tento soubor nikdy nemění.</value>
+  </data>
+  <data name="CredentialTest" xml:space="preserve">
+    <value>Otestovat připojení</value>
+  </data>
+  <data name="CredentialTestPassed" xml:space="preserve">
+    <value>Přihlašovací údaje fungují. Tento panel zůstává odpojený.</value>
+  </data>
+  <data name="CredentialCanBeUsedWith" xml:space="preserve">
+    <value>Lze použít s připojením</value>
+  </data>
+  <data name="CredentialFillsOn" xml:space="preserve">
+    <value>Vyplňují se na</value>
+  </data>
+  <data name="CredentialSiteTip" xml:space="preserve">
+    <value>Přihlašovací údaje pro tento web</value>
+  </data>
+  <data name="CredentialSiteMenu" xml:space="preserve">
+    <value>Přihlašovací údaje pro tento web</value>
+  </data>
+  <data name="CredentialAddFavoriteTip" xml:space="preserve">
+    <value>Přidat mezi oblíbené</value>
+  </data>
+  <data name="CredentialRemoveFavoriteTip" xml:space="preserve">
+    <value>Odebrat z oblíbených</value>
+  </data>
+  <data name="CredentialFindTip" xml:space="preserve">
+    <value>Najít přihlašovací údaje</value>
   </data>
 </root>

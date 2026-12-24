@@ -7,11 +7,11 @@ namespace Asura.App.Views;
 
 public sealed partial class WorkspaceView
 {
-    internal static void RequestCredentials(Control source)
+    internal static void RequestCredentials(Control source, Control? invoker = null)
     {
         if (source.DataContext is RuntimePanelViewModel panel)
         {
-            source.FindAncestorOfType<WorkspaceView>()?.CredentialsDrawer.Show(source, panel);
+            source.FindAncestorOfType<WorkspaceView>()?.CredentialsDrawer.Show(invoker is { IsEffectivelyVisible: true } ? invoker : source, panel);
         }
     }
 

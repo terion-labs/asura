@@ -137,8 +137,9 @@ try {
     check(await values(), ["", password]);
     await render(login);
     await evaluate('u.value="different@example.test"');
-    check(await fill(await prepare(), password, user), false);
+    check(await fill(await prepare(), password, user), "account");
     check(await values(), ["different@example.test", ""]);
+    check(await evaluate("events"), []);
     await evaluate('u.value="synthetic@example.test";u.readOnly=true');
     check(await inspect(), 1);
     check(await fill(await prepare(), password, user), true);
@@ -148,6 +149,11 @@ try {
     check(await inspect(), 2);
     check(await fill(await prepare("username"), user), true);
     check(await values(), [user]);
+    await render("<input autocomplete=username id=u><button>Next</button>");
+    await evaluate('u.value="different@example.test"');
+    check(await fill(await prepare("username"), user), "account");
+    check(await values(), ["different@example.test"]);
+    check(await evaluate("events"), []);
     await render("<input type=password>");
     check(await inspect(), 1);
     check(await fill(await prepare(), password, user), true);
@@ -214,7 +220,10 @@ try {
         await render(login);
         const selected = await prepare();
         await evaluate(mutation);
+        const before = await values();
+        // "account" is only for a username that was there first. A page that changed is a plain refusal.
         check(await fill(selected, password, user), false, mutation);
+        check(await values(), before, mutation);
         check(await evaluate("events"), [], mutation);
     }
     console.log("Passed", checks, "assertions on synthetic HTTPS sign-in forms.");

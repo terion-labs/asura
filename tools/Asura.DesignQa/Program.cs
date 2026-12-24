@@ -385,6 +385,14 @@ internal sealed class QaApplication : Avalonia.Application
     private const int SettingsCaptureHeight = 820;
     private const int DefaultCaptureHeight = 900;
 
+    private static readonly ThemePreference s_light = new(
+        ThemePreference.Default.Id, ThemePreference.Default.Name, AppearanceMode.Light,
+        PlatformProfile.Automatic, AccentPreference.FollowHost);
+
+    private static readonly ThemePreference s_largeText = new(
+        ThemePreference.Default.Id, ThemePreference.Default.Name, AppearanceMode.Dark,
+        PlatformProfile.Automatic, AccentPreference.FollowHost, 2);
+
     private static readonly RouteCapture[] Routes =
     [
         new("settings-security", vm => vm.ShowSettings(SettingsPage.Secrets)),
@@ -520,8 +528,38 @@ internal sealed class QaApplication : Avalonia.Application
         new("workspace-credential-touch", vm => vm.ShowWorkspace(), PrepareCapture: window => OpenQuickBitwarden(window, "VaultSensor")),
         new("workspace-credential-vault", vm => vm.ShowWorkspace(), PrepareCapture: OpenBitwardenVault),
         new("workspace-credential-find", vm => vm.ShowWorkspace(), PrepareCapture: FindBitwardenLogins),
+        new("workspace-credential-delete", vm => vm.ShowWorkspace(), PrepareCapture: ConfirmCredentialDelete),
+        new("workspace-credential-discard", vm => vm.ShowWorkspace(), PrepareCapture: DiscardCredentialForm),
+        new("workspace-credential-invalid", vm => vm.ShowWorkspace(), PrepareCapture: RefuseCredentialForm),
+        new("workspace-credential-idle", vm => vm.ShowWorkspace(), PrepareCapture: WarnBeforeCredentialsClose),
+        new("workspace-credential-blocked", vm => vm.ShowWorkspace(), PrepareCapture: OpenBlockedCredentials),
         new("workspace-credentials-minimum", vm => vm.ShowWorkspace(), Width: 640, Height: 480,
             PrepareCapture: OpenCredentials),
+        new("workspace-credential-first", vm => vm.ShowWorkspace(), PrepareCapture: OpenCredentials),
+        new("workspace-credential-chooser", vm => vm.ShowWorkspace(), PrepareCapture: OpenManagerChooser),
+        new("workspace-credential-details", vm => vm.ShowWorkspace(), PrepareCapture: OpenManagerDetails),
+        new("workspace-credentials-light", vm => vm.ShowWorkspace(), Theme: s_light, PrepareCapture: OpenCredentials),
+        new("workspace-credential-chooser-light", vm => vm.ShowWorkspace(), Theme: s_light, PrepareCapture: OpenManagerChooser),
+        new("workspace-credential-chooser-minimum", vm => vm.ShowWorkspace(), Width: 640, Height: 480, PrepareCapture: OpenManagerChooser),
+        new("workspace-credential-chooser-large", vm => vm.ShowWorkspace(), Theme: s_largeText, PrepareCapture: OpenManagerChooser),
+        new("workspace-credential-details-minimum", vm => vm.ShowWorkspace(), Width: 640, Height: 480, PrepareCapture: OpenManagerDetails),
+        new("workspace-credential-connections", vm => vm.ShowWorkspace(), PrepareCapture: OpenCredentialConnections),
+        new("workspace-credential-menu-minimum", vm => vm.ShowWorkspace(), Width: 640, Height: 480, PrepareCapture: OpenCredentialMenu),
+        new("workspace-credential-filled", vm => vm.ShowWorkspace(), PrepareCapture: ShowCredentialFilled),
+        new("workspace-credential-filled-minimum", vm => vm.ShowWorkspace(), Width: 640, Height: 480, PrepareCapture: ShowCredentialFilled),
+        new("workspace-credential-locked-minimum", vm => vm.ShowWorkspace(), Width: 640, Height: 480, PrepareCapture: OpenLockedBitwarden),
+        new("workspace-credential-picker-light", vm => vm.ShowWorkspace(), Theme: s_light, PrepareCapture: OpenCredentialPicker),
+        new("workspace-credential-inline-light", vm => vm.ShowWorkspace(), Theme: s_light, PrepareCapture: window => OpenSourcePicker(window, "inline")),
+        new("workspace-credential-review-light", vm => vm.ShowWorkspace(), Theme: s_light, PrepareCapture: OpenCredentialReview),
+        new("workspace-credential-library-light", vm => vm.ShowWorkspace(), Theme: s_light, PrepareCapture: OpenCredentialLibrary),
+        new("workspace-credential-locked-light", vm => vm.ShowWorkspace(), Theme: s_light, PrepareCapture: OpenLockedBitwarden),
+        new("workspace-credential-library-contrast", vm => vm.ShowWorkspace(), PrepareCapture: OpenCredentialLibrary, HighContrast: true),
+        new("workspace-credential-picker-minimum", vm => vm.ShowWorkspace(), Width: 640, Height: 480, PrepareCapture: OpenCredentialPicker),
+        new("workspace-credential-review-minimum", vm => vm.ShowWorkspace(), Width: 640, Height: 480, PrepareCapture: OpenCredentialReview),
+        new("workspace-credential-picker-large", vm => vm.ShowWorkspace(), Theme: s_largeText, PrepareCapture: OpenCredentialPicker),
+        new("workspace-credential-inline-large", vm => vm.ShowWorkspace(), Theme: s_largeText, PrepareCapture: window => OpenSourcePicker(window, "inline")),
+        new("workspace-credential-review-large", vm => vm.ShowWorkspace(), Theme: s_largeText, PrepareCapture: OpenCredentialReview),
+        new("workspace-credential-library-large", vm => vm.ShowWorkspace(), Width: 1960, Height: 1100, Theme: s_largeText, PrepareCapture: OpenCredentialLibrary),
         // The window's own minimum, 640 × 480: the size Split View and tiling
         // can give it, and the one the layout has to hold together at.
         new("workspace-minimum", vm => vm.ShowWorkspace(), Width: 640, Height: 480),
@@ -1316,8 +1354,16 @@ internal sealed class QaApplication : Avalonia.Application
         s_undoAfterRoute.Add(() => manager.IsVisible = false);
     }
 
+    /// <summary>Takes the pointer off the window, so no capture shows a hover fill nothing asked for.</summary>
+    private static void ParkPointer(MainWindow window)
+    {
+        window.MouseMove(new Point(-1, -1));
+        Dispatcher.UIThread.RunJobs();
+    }
+
     private static void OpenCredentials(MainWindow window)
     {
+        ParkPointer(window);
         window.GetVisualDescendants().OfType<Button>().Single(button =>
             string.Equals(button.Name, "WorkspaceCredentialsButton", StringComparison.Ordinal))
             .RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
@@ -1433,11 +1479,14 @@ internal sealed class QaApplication : Avalonia.Application
         var drawer = window.GetVisualDescendants().OfType<CredentialDrawer>().Single();
         var row = drawer.FindControl<ListBox>("Entries")!.GetVisualDescendants().OfType<ListBoxItem>()
             .Single(item => item.DataContext is CredentialRow { Entry.Owner: null });
+        // Large text can put the row below the fold.
+        row.BringIntoView();
+        window.UpdateLayout();
         var point = CenterInWindow(row, window);
         window.MouseMove(point);
         window.MouseDown(point, MouseButton.Left);
         window.MouseUp(point, MouseButton.Left);
-        Dispatcher.UIThread.RunJobs();
+        ParkPointer(window);
         window.UpdateLayout();
         var use = drawer.FindControl<Button>("Use")!;
         if (!use.IsEffectivelyVisible || !string.Equals(use.Content as string, WorkspacesText.CredentialFillCode, StringComparison.Ordinal)
@@ -1445,6 +1494,49 @@ internal sealed class QaApplication : Avalonia.Application
         {
             throw new InvalidOperationException("The code-only browser form did not offer a code review.");
         }
+    }
+
+    private static void OpenCredentialConnections(MainWindow window)
+    {
+        var drawer = OpenCredentialManager(window);
+        Click(window, drawer, "Connections");
+        if (drawer.FindControl<Button>("CancelLink") is not { IsEffectivelyVisible: true })
+        {
+            throw new InvalidOperationException("Connections did not open with a way back.");
+        }
+    }
+
+    /// <summary>A narrow window has no sidebar, so an open login's menu carries what the sidebar would.</summary>
+    private static void OpenCredentialMenu(MainWindow window)
+    {
+        var drawer = OpenCredentialManager(window);
+        var entries = drawer.FindControl<ListBox>("Entries")!;
+        entries.ContainerFromIndex(0)!.Focus();
+        window.KeyPress(Key.Enter, RawInputModifiers.None, PhysicalKey.Enter, null);
+        window.KeyRelease(Key.Enter, RawInputModifiers.None, PhysicalKey.Enter, null);
+        Dispatcher.UIThread.RunJobs();
+        window.UpdateLayout();
+        RequireVisible(drawer, "Review");
+        RequireVisible(drawer, "CompactMore");
+        var more = drawer.FindControl<Button>("CompactMore")!;
+        more.Flyout!.ShowAt(more);
+        Dispatcher.UIThread.RunJobs();
+        if (((MenuFlyout)more.Flyout).Items.OfType<MenuItem>().Count() != 3)
+        {
+            throw new InvalidOperationException("The menu of an open login lacks the star, Connections or Lock All.");
+        }
+
+        s_undoAfterRoute.Add(more.Flyout.Hide);
+    }
+
+    private static void ShowCredentialFilled(MainWindow window)
+    {
+        ParkPointer(window);
+        var panel = (window.DataContext as MainWindowViewModel)?.ActivePanel as BrowserRuntimePanelViewModel
+            ?? throw new InvalidOperationException("The active panel isn't a browser.");
+        panel.CredentialNotice = WorkspacesText.CredentialLoginFilled;
+        s_undoAfterRoute.Add(() => panel.CredentialNotice = string.Empty);
+        window.UpdateLayout();
     }
 
     private static void OpenCredentialLibrary(MainWindow window)
@@ -1483,6 +1575,116 @@ internal sealed class QaApplication : Avalonia.Application
         {
             throw new InvalidOperationException("The KeePassXC store setup did not open.");
         }
+    }
+
+    private static void Click(MainWindow window, CredentialDrawer drawer, string button)
+    {
+        drawer.FindControl<Button>(button)!.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+        Dispatcher.UIThread.RunJobs();
+        window.UpdateLayout();
+    }
+
+    private static void RequireVisible(CredentialDrawer drawer, string control)
+    {
+        if (!drawer.FindControl<Control>(control)!.IsEffectivelyVisible)
+        {
+            throw new InvalidOperationException($"The credentials drawer did not show {control}.");
+        }
+    }
+
+    private static void OpenManagerChooser(MainWindow window)
+    {
+        OpenCredentials(window);
+        var drawer = window.GetVisualDescendants().OfType<CredentialDrawer>().Single();
+        RequireVisible(drawer, "AddStore");
+        Click(window, drawer, "AddStore");
+        if (drawer.FindControl<ItemsControl>("Managers") is not { IsEffectivelyVisible: true, ItemCount: 5 }
+            || drawer.FindControl<StackPanel>("EnrollmentFields")!.IsEffectivelyVisible)
+        {
+            throw new InvalidOperationException("Connecting a password manager did not start with the list of them.");
+        }
+    }
+
+    private static void OpenManagerDetails(MainWindow window)
+    {
+        var drawer = OpenCredentialManager(window);
+        drawer.FindControl<ComboBox>("Filter")!.SelectedIndex = -1;
+        var row = drawer.FindControl<ListBox>("StoreList")!.Items.OfType<CredentialStoreRow>()
+            .Single(item => item.Store?.Provider == CredentialFieldProvider.OnePassword);
+        drawer.FindControl<ListBox>("StoreList")!.SelectedItem = row;
+        Dispatcher.UIThread.RunJobs();
+        window.UpdateLayout();
+        var more = new[] { "ViewerMore", "CompactMore" }.Select(name => drawer.FindControl<Button>(name)!).Single(button => button.IsEffectivelyVisible);
+        more.Flyout!.ShowAt(more);
+        Dispatcher.UIThread.RunJobs();
+        var items = ((MenuFlyout)more.Flyout).Items.OfType<MenuItem>().ToArray();
+        // A password manager with logins in Asura says why it can't be removed.
+        if (items is not [{ } details, ..] || ToolTip.GetTip(items.Single(item => !item.IsEnabled)) is null)
+        {
+            throw new InvalidOperationException("The password manager menu did not explain what it can't do yet.");
+        }
+
+        details.RaiseEvent(new RoutedEventArgs(MenuItem.ClickEvent));
+        more.Flyout.Hide();
+        Dispatcher.UIThread.RunJobs();
+        window.UpdateLayout();
+        RequireVisible(drawer, "RemoveReason");
+    }
+
+    private static void ConfirmCredentialDelete(MainWindow window)
+    {
+        OpenCredentialLibrary(window);
+        var drawer = window.GetVisualDescendants().OfType<CredentialDrawer>().Single();
+        Click(window, drawer, "Remove");
+        RequireVisible(drawer, "ConfirmAction");
+    }
+
+    private static void DiscardCredentialForm(MainWindow window)
+    {
+        OpenCredentialEditor(window);
+        var drawer = window.GetVisualDescendants().OfType<CredentialDrawer>().Single();
+        drawer.FindControl<TextBox>("LabelInput")!.Text = "Dispatch operations";
+        Click(window, drawer, "Back");
+        RequireVisible(drawer, "ConfirmAction");
+    }
+
+    private static void RefuseCredentialForm(MainWindow window)
+    {
+        OpenCredentialEditor(window);
+        var drawer = window.GetVisualDescendants().OfType<CredentialDrawer>().Single();
+        drawer.FindControl<TextBox>("LabelInput")!.Text = "Dispatch operations";
+        drawer.FindControl<TextBox>("Address")!.Text = "dispatch.demo.test";
+        Click(window, drawer, "Save");
+        if (!drawer.FindControl<LabeledField>("AddressRow")!.HasError)
+        {
+            throw new InvalidOperationException("The credential editor accepted an address without HTTPS.");
+        }
+    }
+
+    private static void WarnBeforeCredentialsClose(MainWindow window)
+    {
+        OpenCredentialPicker(window);
+        var drawer = window.GetVisualDescendants().OfType<CredentialDrawer>().Single();
+        drawer.Time = new LaterTime(TimeSpan.FromSeconds(155));
+        s_undoAfterRoute.Add(() => drawer.Time = TimeProvider.System);
+        drawer.CheckIdle();
+        window.UpdateLayout();
+        RequireVisible(drawer, "IdleStay");
+    }
+
+    private static void OpenBlockedCredentials(MainWindow window)
+    {
+        var panel = (window.DataContext as MainWindowViewModel)!.ActivePanel!;
+        panel.SetAgentActivity("Working");
+        s_undoAfterRoute.Add(() => panel.SetAgentActivity(string.Empty));
+        OpenCredentials(window);
+        window.UpdateLayout();
+        RequireVisible(window.GetVisualDescendants().OfType<CredentialDrawer>().Single(), "Blocked");
+    }
+
+    private sealed class LaterTime(TimeSpan offset) : TimeProvider
+    {
+        public override long GetTimestamp() => System.GetTimestamp() + (long)(offset.TotalSeconds * TimestampFrequency);
     }
 
     private static void OpenBitwardenSetup(MainWindow window)
@@ -5538,17 +5740,24 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
         }
 
         route.Apply(viewModel);
-        var single = route.Name is "workspace-credential-single";
-        var browser = single || route.Name is "workspace-credential-picker" or "workspace-credential-review" or "workspace-credential-find";
-        var quick = route.Name is "workspace-credential-pin" or "workspace-credential-touch" or "workspace-credential-group";
-        var vault = quick || route.Name is "workspace-credential-vault" or "workspace-credential-locked" or "workspace-credential-quick"
-            or "workspace-credential-sources" or "workspace-credential-inline" or "workspace-credential-matched";
-        if (browser || vault || route.Name is "workspace-credential-bitwarden" or "workspace-credential-code")
+        // A light, large, minimum or high-contrast variant shows the same data as the route it varies.
+        var credentials = route.Name;
+        foreach (var variant in new[] { "-light", "-large", "-minimum", "-contrast" })
         {
-            await PrepareCredentialBrowserAsync(viewModel, single, route.Name is "workspace-credential-review");
+            credentials = credentials.Replace(variant, string.Empty, StringComparison.Ordinal);
         }
 
-        if (browser || vault || route.Name is "workspace-credential-library" or "workspace-credential-store")
+        var single = credentials is "workspace-credential-single";
+        var browser = single || credentials is "workspace-credential-picker" or "workspace-credential-review" or "workspace-credential-find" or "workspace-credential-idle";
+        var quick = credentials is "workspace-credential-pin" or "workspace-credential-touch" or "workspace-credential-group";
+        var vault = quick || credentials is "workspace-credential-vault" or "workspace-credential-locked" or "workspace-credential-quick"
+            or "workspace-credential-sources" or "workspace-credential-inline" or "workspace-credential-matched";
+        if (browser || vault || credentials is "workspace-credential-bitwarden" or "workspace-credential-code" or "workspace-credential-first" or "workspace-credential-filled")
+        {
+            await PrepareCredentialBrowserAsync(viewModel, single, credentials is "workspace-credential-review");
+        }
+
+        if (browser || vault || credentials is "workspace-credential-library" or "workspace-credential-store" or "workspace-credential-delete" or "workspace-credential-details" or "workspace-credential-menu")
         {
             s_undoAfterRoute.Add(CredentialLibrary.Reset);
             await QaCredentialLibrary.PopulateAsync(viewModel.Credentials!,
@@ -5557,7 +5766,7 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
             {
                 var stores = viewModel.Credentials!;
                 var workspace = viewModel.CredentialWorkspace;
-                if (route.Name is "workspace-credential-group")
+                if (credentials is "workspace-credential-group")
                 {
                     var team = (await stores.ListStoresAsync(workspace, CancellationToken.None))!.Single();
                     _ = await stores.AddStoreAsync(workspace, true, "Personal", team.Provider, team.Source, CancellationToken.None);
@@ -5568,7 +5777,7 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
                     using var authentication = await stores.DiscoverAsync(workspace, store,
                         new(CredentialFieldProvider.Bitwarden, store.Source, string.Empty) { Browse = true },
                         password, null, null, CancellationToken.None);
-                    using var pin = route.Name is "workspace-credential-pin" ? SecretMaterial.CopyFrom("183976"u8) : null;
+                    using var pin = credentials is "workspace-credential-pin" ? SecretMaterial.CopyFrom("183976"u8) : null;
                     var method = pin is null ? QuickUnlockMethod.Biometric : QuickUnlockMethod.Pin;
                     if (!await stores.EnableQuickUnlockAsync(workspace, store, authentication, method, pin, CancellationToken.None))
                     {

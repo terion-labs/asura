@@ -1,6 +1,7 @@
 using Asura.App.ViewModels;
 using Asura.Application;
 using Asura.Core.Vocabulary;
+using Avalonia.Input;
 using Avalonia.Interactivity;
 
 namespace Asura.App.Views;
@@ -41,6 +42,8 @@ public sealed partial class CredentialDrawer
             _siteLogins[store] = [.. result.Entries.Where(candidate =>
                 candidate.SiteMatch is { } entry && entry.Registration.Destination == request.Destination)
                 .DistinctBy(candidate => candidate.Entry, StringComparer.Ordinal)];
+            // These logins stay usable while the drawer is open. Cancel ends only what comes next.
+            BeginStep(request);
         }
     }
 
@@ -66,12 +69,13 @@ public sealed partial class CredentialDrawer
         {
             ForgetAccess(store);
         }
-        foreach (var row in _sources.Where(row => !row.Local && row.Store is { Source.Length: > 0 }))
+        foreach (var row in _sources.Where(row => row.Local ? row.Locked : row.Store is { Source.Length: > 0 }))
         {
             var card = new CredentialPickerSource();
-            card.Configure(row, ProviderName(row.Store?.Provider));
+            card.Configure(row, ProviderName(row.Store?.Provider), first: SourceCards.Children.Count == 0);
             card.Requested += OnPickerSource;
             card.Canceled += (_, _) => RenderPickerSources();
+            card.Options.Switched += (_, _) => RenderPickerSources();
             SourceCards.Children.Add(card);
         }
     }
@@ -80,11 +84,11 @@ public sealed partial class CredentialDrawer
     {
         if (UnlockTogether.IsVisible)
         {
-            UnlockTogether.Focus();
+            UnlockTogether.Focus(_navigation);
         }
         else
         {
-            Cards.FirstOrDefault()?.FocusAction();
+            Cards.FirstOrDefault()?.FocusAction(_navigation);
         }
     }
 
@@ -114,7 +118,7 @@ public sealed partial class CredentialDrawer
                 count++;
             }
             card.ShowState(open, managed, method, sensor, _siteLogins.GetValueOrDefault(store) is { Length: 0 },
-                _signedOut.Contains(store.Source), SourceCards.Children.Count == 1);
+                SignedOut(store), SourceCards.Children.Count == 1 && !PickerEntries().Any(entry => entry.Registration.Destination == _request?.Destination));
         }
         UnlockTogether.IsVisible = count > 1 && availableSensor is not null;
         if (UnlockTogether.IsVisible)
@@ -168,7 +172,10 @@ public sealed partial class CredentialDrawer
         {
             if (!await stores.UnlockStoreAsync(request.Owner, store, request.Token) || !request.IsCurrent)
             {
-                card.Report(WorkspacesText.CredentialUnlockFailed);
+                if (request.IsCurrent)
+                {
+                    card.Report(WorkspacesText.CredentialStillLocked);
+                }
                 return;
             }
             await RefreshAsync(request);
@@ -215,21 +222,48 @@ public sealed partial class CredentialDrawer
             return;
         }
 
+        if (provider == CredentialFieldProvider.KeePassXc && string.IsNullOrEmpty(card.Secret.Text))
+        {
+            Refuse(card.Secret, WorkspacesText.CredentialNeedPassphrase);
+            return;
+        }
+
         var search = new CredentialSearch(provider, store.Source, site ?? string.Empty, ByUrl: site is not null);
         Message(string.Empty);
-        card.Report(CommonText.LoadingEllipsis);
+        card.Report(string.Empty);
+        Wait(NameOf(store));
+        _usedQuick = false;
         using var password = provider == CredentialFieldProvider.KeePassXc ? TakeSecret(card.Secret) : null;
         using var result = provider != CredentialFieldProvider.Bitwarden
-            ? await stores.DiscoverAsync(request.Owner, store, search, password, null, null, request.Token)
+            ? await stores.DiscoverAsync(request.Owner, store, search, password, null, null, Work)
             : !IsOpen(store) && MethodFor(store) == QuickUnlockMethod.KeepUnlocked
-                ? await stores.ResumeBitwardenAsync(request.Owner, store, search, QuickUnlockMethod.KeepUnlocked, null, request.Token)
+                ? await stores.ResumeBitwardenAsync(request.Owner, store, search, QuickUnlockMethod.KeepUnlocked, null, Work)
                 : await UnlockBitwardenAsync(request, store, search, card.Options, card.Secret, card.Report);
         if (request.IsCurrent && result is not null)
         {
-            ApplyLookup(request, card, result, password);
+            var note = ApplyLookup(request, card, result, password);
             await RefreshUnlockedRowsAsync(request);
+            if (request.IsCurrent && provider == CredentialFieldProvider.KeePassXc && result.Status == CredentialDiscoveryStatus.Success)
+            {
+                // A database file names its logins but not their sites, so none is offered as a match.
+                var known = _entries.Any(entry => WorkspaceCredentials.StoreIdFor(entry) == store.Id
+                    && entry.Registration.Destination == request.Destination);
+                if (!known && result.Entries.Count > 0 && _sources.FirstOrDefault(row => row.Store == store) is { } opened)
+                {
+                    ShowDirectory(opened, result.Entries);
+                    return;
+                }
+                note = known ? string.Empty : WorkspacesText.CredentialNoFileLogins;
+            }
+            Report(store, note);
         }
     }
+
+    // Refreshing can replace the cards, so a note goes to the one on screen.
+    private void Report(CredentialStore store, string note) => Cards.FirstOrDefault(card => card.Store == store)?.Report(note);
+
+    private string NameOf(CredentialStore store) =>
+        _sources.FirstOrDefault(row => row.Store?.Id == store.Id)?.Name ?? ProviderName(store.Provider);
 
     private async Task RefreshUnlockedRowsAsync(CredentialPanelRequest request)
     {
@@ -243,7 +277,7 @@ public sealed partial class CredentialDrawer
         }
     }
 
-    private void ApplyLookup(CredentialPanelRequest request, CredentialPickerSource card, CredentialDiscovery result,
+    private string ApplyLookup(CredentialPanelRequest request, CredentialPickerSource card, CredentialDiscovery result,
         SecretMaterial? password = null)
     {
         var store = card.Store;
@@ -255,7 +289,8 @@ public sealed partial class CredentialDrawer
             {
                 CaptureSite(store, request, result);
             }
-            return;
+            return PickerOrigin(request) is null
+                ? WorkspacesText.CredentialBrowseHint(WorkspacesText.CredentialLibrary) : string.Empty;
         }
 
         ForgetAccess(store);
@@ -264,12 +299,12 @@ public sealed partial class CredentialDrawer
             card.Reset();
             _signedOut.Add(store.Source);
         }
-        else if (card.Expanded && card.Options.Active != MethodFor(store))
+        else if (card.Expanded && card.Options.Configured != MethodFor(store))
         {
             card.Reset();
             card.BeginUnlock(_stores!, request.Owner);
         }
-        card.Report(DiscoveryError(result.Status));
+        return DiscoveryError(result.Status, store.Provider);
     }
 
     private async void OnUnlockTogether(object? sender, RoutedEventArgs args) => await RunAsync(async request =>
@@ -281,24 +316,21 @@ public sealed partial class CredentialDrawer
         var targets = Cards.Where(card => !IsOpen(card.Store) && MethodFor(card.Store) == QuickUnlockMethod.Biometric).ToArray();
         CollapsePickerForms();
         RenderPickerSources();
+        Wait(stores.BiometricMethod);
+        _usedQuick = true;
         var results = await stores.UnlockBiometricStoresAsync(request.Owner, [.. targets.Select(card => card.Store)],
-            PickerOrigin(request), request.Token);
+            PickerOrigin(request), Work);
         try
         {
             if (request.IsCurrent)
             {
-                foreach (var card in targets)
-                {
-                    if (results.TryGetValue(card.Store, out var result))
-                    {
-                        ApplyLookup(request, card, result);
-                    }
-                    else
-                    {
-                        card.Report(WorkspacesText.CredentialUnlockFailed);
-                    }
-                }
+                var notes = targets.ToDictionary(card => card.Store, card => results.TryGetValue(card.Store, out var result)
+                    ? ApplyLookup(request, card, result) : WorkspacesText.CredentialStillLocked);
                 await RefreshUnlockedRowsAsync(request);
+                foreach (var (store, note) in notes)
+                {
+                    Report(store, note);
+                }
             }
         }
         finally

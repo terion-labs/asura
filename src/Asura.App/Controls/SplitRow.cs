@@ -21,11 +21,14 @@ internal sealed class SplitRow : Panel
     public static readonly StyledProperty<double> LineSpacingProperty =
         AvaloniaProperty.Register<SplitRow, double>(nameof(LineSpacing));
 
+    public static readonly StyledProperty<double> LeadingRoomProperty =
+        AvaloniaProperty.Register<SplitRow, double>(nameof(LeadingRoom), double.PositiveInfinity);
+
     private bool _fits = true;
 
     static SplitRow()
     {
-        AffectsMeasure<SplitRow>(SpacingProperty, LineSpacingProperty);
+        AffectsMeasure<SplitRow>(SpacingProperty, LineSpacingProperty, LeadingRoomProperty);
     }
 
     /// <summary>The room between the two on one line.</summary>
@@ -40,6 +43,17 @@ internal sealed class SplitRow : Panel
     {
         get => GetValue(LineSpacingProperty);
         set => SetValue(LineSpacingProperty, value);
+    }
+
+    /// <summary>
+    /// The width at which the leading one still reads well wrapped. While it can
+    /// have that much, the trailing one stays beside it. Without a value the
+    /// leading one never wraps to keep the two on one line.
+    /// </summary>
+    public double LeadingRoom
+    {
+        get => GetValue(LeadingRoomProperty);
+        set => SetValue(LeadingRoomProperty, value);
     }
 
     protected override Size MeasureOverride(Size availableSize)
@@ -63,6 +77,14 @@ internal sealed class SplitRow : Panel
         trailing.Measure(line);
         var width = leading.DesiredSize.Width + Spacing + trailing.DesiredSize.Width;
         _fits = width <= availableSize.Width;
+        var rest = availableSize.Width - Spacing - trailing.DesiredSize.Width;
+        if (!_fits && rest >= LeadingRoom)
+        {
+            _fits = true;
+            leading.Measure(line.WithWidth(rest));
+            width = availableSize.Width;
+        }
+
         return _fits
             ? new Size(width, Math.Max(leading.DesiredSize.Height, trailing.DesiredSize.Height))
             : new Size(

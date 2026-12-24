@@ -1,35 +1,41 @@
 using System.Text;
+using Asura.App.Controls;
 using Asura.App.ViewModels;
 using Asura.Application;
 using Asura.Core;
 using Asura.Core.Vocabulary;
 using Avalonia;
 using Avalonia.Controls;
+using Avalonia.Controls.Presenters;
 using Avalonia.Input;
 using Avalonia.Interactivity;
 using Avalonia.Layout;
+using Avalonia.LogicalTree;
 using Avalonia.Threading;
 using Avalonia.VisualTree;
 using FluentIcons.Common;
 
 namespace Asura.App.Views;
 
-internal abstract record CredentialListItem(string Label, string Caption, string Scope, bool ShowScope, bool ShowChevron,
+internal abstract record CredentialListItem(string Label, string Caption, bool ShowChevron,
     bool Linked, bool Starred, CredentialFieldProvider? Provider, bool Web)
 {
-    public bool Orange => !ShowChevron && Web;
-    public bool Green => ShowChevron && Provider == CredentialFieldProvider.KeePassXc;
-    public bool Blue => !Green && !Orange;
     public Symbol Icon => ShowChevron ? CredentialStoreRow.ProviderIcon(Provider) : Web ? Symbol.Globe : Symbol.Database;
-    public sealed override string ToString() => Label + " · " + Caption;
+    /// <summary>The password manager it comes from, for the tooltip and a screen reader. The picker shows only its icon.</summary>
+    public string Source { get; init; } = string.Empty;
+    public string Summary => ToString();
+    public sealed override string ToString() => string.Join(" · ", new[]
+    {
+        Label, Caption, Caption.Contains(Source, StringComparison.CurrentCulture) ? string.Empty : Source, Starred ? WorkspacesText.CredentialFavorite : string.Empty, Linked ? WorkspacesText.CredentialInUse : string.Empty,
+    }.Where(part => part.Length > 0));
 }
 
-internal sealed record CredentialRow(WorkspaceCredential Entry, string Caption, string Scope, bool ShowScope, bool ShowChevron, bool InUse)
-    : CredentialListItem(Entry.Registration.Label, Caption, Scope, ShowScope, ShowChevron, !ShowChevron && InUse,
+internal sealed record CredentialRow(WorkspaceCredential Entry, string Caption, bool ShowChevron, bool InUse)
+    : CredentialListItem(Entry.Registration.Label, Caption, ShowChevron, !ShowChevron && InUse,
         Entry.Registration.Favorite, Entry.Registration.Provider, Entry.Registration.Destination.Profile is null);
 
 internal sealed record VaultLoginRow(CredentialCandidate Login, string Caption, bool ShowChevron)
-    : CredentialListItem(Login.Label, Caption, string.Empty, false, ShowChevron, false, false, CredentialFieldProvider.Bitwarden, true);
+    : CredentialListItem(Login.Label, Caption, ShowChevron, false, false, CredentialFieldProvider.Bitwarden, true);
 
 internal sealed record CredentialFolder(string Name, int Count, bool Selected);
 
@@ -42,15 +48,24 @@ internal sealed record CredentialStoreRow(CredentialStore? Store, string Name, s
     public int? VaultCount { get; init; }
     public int VisibleCount => VaultCount ?? Count;
     public bool HasAccess { get; init; }
-    public bool ShowLock => Locked || Bitwarden && VaultCount is null && !HasAccess;
+    // The same rule as the picker's cards: a password that opens this one is still needed.
+    public bool ShowLock => Locked || (Bitwarden || File) && VaultCount is null && !HasAccess;
+    public bool ShowCount => !ShowLock || Count > 0;
     public bool Cloud => !Local && !File;
-    public string Description => Locked ? Scope + " · " + WorkspacesText.CredentialLocked
-        : File ? FilesText.PrivilegeReadOnly + " · " + Scope : Scope;
+    /// <summary>
+    /// Locked, when nothing of it can be seen. Logins that were added from it
+    /// stay listed, and then only using one asks for its password.
+    /// </summary>
+    public string LockState => Locked || Count == 0 ? WorkspacesText.CredentialLocked : WorkspacesText.CredentialUnlocksOnUse;
+    public string State => ShowLock ? LockState : string.Empty;
     public CredentialFolder[] Folders { get; init; } = [];
     public bool Expanded => Folders.Length > 0;
+    public string Summary => Name + " · " + Scope + (ShowLock ? " · " + LockState : string.Empty);
     public static Symbol ProviderIcon(CredentialFieldProvider? provider) => provider switch
     {
-        CredentialFieldProvider.KeePassXc or CredentialFieldProvider.KeePassBrowser => Symbol.Database,
+        CredentialFieldProvider.KeePassXc => Symbol.DocumentKey,
+        CredentialFieldProvider.KeePassBrowser => Symbol.PuzzlePiece,
+        CredentialFieldProvider.OnePassword => Symbol.Vault,
         null => Symbol.Key,
         _ => Symbol.Shield,
     };
@@ -60,7 +75,6 @@ internal sealed record CredentialStoreRow(CredentialStore? Store, string Name, s
 
 public sealed partial class CredentialDrawer : UserControl
 {
-    private readonly DispatcherTimer _timeout = new() { Interval = TimeSpan.FromMinutes(3) };
     private CredentialPanelRequest? _request;
     private WorkspaceCredentials? _stores;
     private IReadOnlyList<WorkspaceCredential> _entries = [];
@@ -78,11 +92,17 @@ public sealed partial class CredentialDrawer : UserControl
     private bool _favorites;
     private bool _manage;
     private bool _wide;
+    private string _searched = string.Empty;
     private bool _passkey;
-    private bool _confirmRemoval;
     private bool _busy;
     private bool _rendering;
     private bool _editing;
+    private bool _indirect;
+    private bool _about;
+    private bool _unlocking;
+    private int _listed;
+    private string? _title;
+    private NavigationMethod _navigation;
 
     public CredentialDrawer()
     {
@@ -99,19 +119,39 @@ public sealed partial class CredentialDrawer : UserControl
         ListScroll.SizeChanged += (_, _) => SizeVaultList();
         _countdown.Tick += (_, _) => UpdateCountdown();
         AddHandler(KeyDownEvent, OnDrawerKey, RoutingStrategies.Tunnel, handledEventsToo: true);
-        AddHandler(PointerPressedEvent, (_, _) => RestartTimer(), RoutingStrategies.Tunnel);
-        DetachedFromVisualTree += (_, _) => Dismiss(restoreFocus: false);
-        _timeout.Tick += (_, _) => Dismiss();
-        DataContextChanged += (_, _) => Dismiss(restoreFocus: false);
-    }
-
-    private void RestartTimer()
-    {
-        _timeout.Stop();
-        if (IsVisible)
+        AddHandler(KeyDownEvent, OnSubmitKey);
+        AddHandler(PointerWheelChangedEvent, (_, _) => RestartTimer(), RoutingStrategies.Tunnel, handledEventsToo: true);
+        // Return can go down anywhere in the window while a password manager
+        // answers, and up after its control was disabled or left the drawer.
+        AttachedToVisualTree += (_, _) =>
         {
-            _timeout.Start();
-        }
+            var window = TopLevel.GetTopLevel(this);
+            // After the drawer's own handler, which has to see the first press as the first.
+            window?.AddHandler(KeyDownEvent, OnWindowKey, RoutingStrategies.Bubble, handledEventsToo: true);
+            window?.AddHandler(KeyUpEvent, OnKeyReleased, RoutingStrategies.Tunnel | RoutingStrategies.Bubble, handledEventsToo: true);
+        };
+        AddHandler(PointerPressedEvent, (_, args) =>
+        {
+            _navigation = NavigationMethod.Pointer;
+            _enterDown = false;
+            RestartTimer();
+            // The second half of a double-click is never an approval of its own.
+            args.Handled |= args.ClickCount > 1 && args.Source is Visual pressed && (ReferenceEquals(pressed, Use) || Use.IsVisualAncestorOf(pressed));
+        }, RoutingStrategies.Tunnel);
+        DetachedFromVisualTree += (_, args) =>
+        {
+            var window = args.RootVisual as Interactive;
+            window?.RemoveHandler(KeyDownEvent, OnWindowKey);
+            window?.RemoveHandler(KeyUpEvent, OnKeyReleased);
+            Dismiss(restoreFocus: false);
+        };
+        _timeout.Tick += (_, _) => CheckIdle();
+        _waitingDelay.Tick += (_, _) =>
+        {
+            _waitingDelay.Stop();
+            UpdateWaiting();
+        };
+        DataContextChanged += (_, _) => Dismiss(restoreFocus: false);
     }
 
     internal void Show(Control invoker, RuntimePanelViewModel? source = null)
@@ -121,11 +161,31 @@ public sealed partial class CredentialDrawer : UserControl
             return;
         }
 
+        // A second press on the key must not cancel a sign-in that waits for its code.
+        if (_challenge is not null && _request is { IsCurrent: true })
+        {
+            FocusView();
+            return;
+        }
+
         Dismiss(restoreFocus: false);
+        (host.ActivePanel as BrowserRuntimePanelViewModel)?.CredentialNotice = string.Empty;
         _invoker = invoker;
+        _navigation = invoker.Classes.Contains(":focus-visible") ? NavigationMethod.Tab : NavigationMethod.Unspecified;
         _stores = host.Credentials;
-        _workspace = host.RuntimeWorkspace?.Name ?? CommonText.Workspace;
+        _workspace = host.RuntimeWorkspace?.Name ?? WorkspacesText.CredentialThisWorkspace;
         IsVisible = true;
+        Body.IsVisible = host.CanShowCredentials;
+        // The first opening builds the view. Nothing in it can take focus before
+        // that, and Escape and Return would do nothing until a click.
+        UpdateLayout();
+        // A field joins its row when the row is first measured. Until then a
+        // password field in a row not shown yet would count as visible.
+        foreach (var field in this.GetLogicalDescendants().OfType<LabeledField>())
+        {
+            field.ApplyTemplate();
+            field.GetVisualDescendants().OfType<ContentPresenter>().First().UpdateChild();
+        }
         RestartTimer();
         if (Parent is Grid parent)
         {
@@ -134,13 +194,12 @@ public sealed partial class CredentialDrawer : UserControl
 
         this.FindAncestorOfType<WorkspaceView>()?.FindControl<Button>("WorkspaceCredentialsButton")?.Classes.Set("active", true);
         SetBusy(false);
-        Body.IsVisible = host.CanShowCredentials;
         if (!host.CanShowCredentials)
         {
-            Heading.Text = WorkspacesText.EditorCredentialsHeading;
             Back.IsVisible = LockAll.IsVisible = false;
             ArrangePanes();
-            Message(CommonText.Unavailable);
+            ShowBlocked(host);
+            CloseDrawer.Focus(_navigation);
             return;
         }
 
@@ -149,11 +208,13 @@ public sealed partial class CredentialDrawer : UserControl
         var request = new CredentialPanelRequest(host);
         _request = request;
         request.Invalidated += (_, _) => Dismiss(restoreFocus: false);
+        _indirect = request.Destination is null && !host.HasDirectCredentialRoute
+            && host.ActivePanel is BrowserRuntimePanelViewModel or DatabaseRuntimePanelViewModel;
         ScopeWorkspace.Content = StoreScopeWorkspace.Content = _workspace;
         ScopeWorkspace.IsEnabled = StoreScopeWorkspace.IsEnabled = request.Owner.HasValue;
         var database = request.Destination?.Profile is not null;
         TargetTile.Symbol = database ? Symbol.Database : Symbol.Globe;
-        PanelTitle.Text = string.Join(" · ", database ? ShellText.MainDatabaseTitle : ShellText.MainBrowserTitle, _workspace);
+        PanelTitle.Text = string.Join(" · ", database ? WorkspacesText.CredentialDatabasePanel : WorkspacesText.CredentialBrowserPanel, _workspace);
         Target.Text = request.Destination is { } target ? Describe(target) : string.Empty;
         ShowLibrary();
         if (_stores?.IsLocked != true)
@@ -180,6 +241,10 @@ public sealed partial class CredentialDrawer : UserControl
     internal void Dismiss(bool restoreFocus = true)
     {
         _timeout.Stop();
+        _waitingDelay.Stop();
+        StopWatching();
+        Blocked.IsVisible = false;
+        ShowIdleNotice(null);
         ForgetAccess();
         if (Parent is Grid parent)
         {
@@ -192,8 +257,11 @@ public sealed partial class CredentialDrawer : UserControl
         _request?.Dispose();
         _request = null;
         _stores = null;
-        _busy = _manage = _favorites = _inUse = _returnToViewer = false;
+        _busy = _manage = _favorites = _inUse = _returnToViewer = _indirect = _unlocking = false;
+        Wait(null);
         SetVeil(false);
+        _filledAt = null;
+        _focusNext = null;
         _folder = null;
         _links = [];
         ClearPickerSources();
@@ -216,11 +284,11 @@ public sealed partial class CredentialDrawer : UserControl
         Target.Text = Hint.Text = PanelTitle.Text = string.Empty;
         // ComboBox keeps its displayed selection until the index changes.
         Scope.SelectedIndex = StoreScope.SelectedIndex = -1;
-        ScopeWorkspace.Content = StoreScopeWorkspace.Content = CommonText.Workspace;
+        ScopeWorkspace.Content = StoreScopeWorkspace.Content = null;
         Message(string.Empty);
         if (restoreFocus)
         {
-            _invoker?.Focus();
+            _invoker?.Focus(_navigation);
         }
 
         _invoker = null;
@@ -228,8 +296,14 @@ public sealed partial class CredentialDrawer : UserControl
 
     private void ClearDetail()
     {
+        CloseConfirmation();
+        FieldValidation.Clear(this);
+        _found = null;
+        _draft = [];
         CollapsePickerForms();
         ClearDirectory();
+        ShowTool(null);
+        _about = false;
         EnrollmentQuick.Reset();
         DirectoryQuick.Reset();
         ReviewQuick.Reset();
@@ -243,12 +317,14 @@ public sealed partial class CredentialDrawer : UserControl
         ConnectionReview.IsVisible = false;
         Profiles.ItemsSource = null;
         _pendingLink = null;
-        LinkChoices.Children.Clear();
+        LinkChoices.Items.Clear();
         LinkTitle.Text = Endpoint.Text = ConnectionHint.Text = string.Empty;
         Breadcrumb.Text = SummaryLabel.Text = ReviewPanel.Text = SiteTitle.Text = string.Empty;
-        _editing = _passkey = _confirmRemoval = false;
+        _title = null;
+        _editing = _passkey = false;
+        TryForm.IsVisible = false;
         Editor.IsVisible = StoreEditor.IsVisible = StoreInfo.IsVisible = Review.IsVisible = false;
-        OtherActions.IsVisible = false;
+        FillBlock.IsVisible = ReviewCaution.IsVisible = Approval.IsVisible = false;
         foreach (var field in new[] { LabelInput, Username, Notes, Address, SourceInput, ItemInput, StoreName,
             NewPassword, SetupKey, ManualAccount, Unlock })
         {
@@ -258,19 +334,21 @@ public sealed partial class CredentialDrawer : UserControl
         LoginStore.ItemsSource = Field.ItemsSource = null;
         RemoveCode.IsChecked = false;
         CodeOptions.IsExpanded = false;
-        ReviewLabel.Text = ReviewDetails.Text = ReviewSource.Text = ReviewNotes.Text = ReviewSite.Text = string.Empty;
-        OnlyStore.Text = StoreTitle.Text = StoreDescription.Text = SavedStore.Text = Account.Text = Site.Text = string.Empty;
+        ReviewLabel.Text = ReviewDetails.Text = SourceFile.Text = SourceEntry.Text = ReviewNotes.Text = ReviewSite.Text = string.Empty;
+        OnlyStore.Text = StoreTitle.Text = StoreDescription.Text = SavedStore.Text = FillAccount.Text = Account.Text = Site.Text = string.Empty;
         DetailScroll.ScrollToHome();
         Message(string.Empty);
     }
 
-    private void Message(string text)
+    // A message shows beside the control that caused it, so one opened form or
+    // review never answers for another.
+    private void Message(string text, TextBlock? beside = null)
     {
-        var target = StoreEditor.IsVisible ? EnrollmentStatus : DirectoryPanel.IsVisible ? DirectoryStatus
-            : StoreInfo.IsVisible && _confirmRemoval ? StoreStatus
-            : VaultPrompt.IsVisible && !Editor.IsVisible && !ConnectionReview.IsVisible && (_wide || !Review.IsVisible)
-                ? VaultStatus : Status;
-        foreach (var label in new[] { Status, EnrollmentStatus, DirectoryStatus, VaultStatus, StoreStatus })
+        var target = beside ?? (StoreEditor.IsVisible ? EnrollmentStatus : DirectoryPanel.IsVisible ? DirectoryStatus
+            : Editor.IsVisible ? EditorStatus : ConnectionReview.IsVisible ? LinkStatus
+            : Review.IsVisible ? ReviewStatus : _about ? StoreStatus : VaultPrompt.IsVisible ? VaultStatus
+            : StoreInfo.IsVisible ? StoreStatus : Status);
+        foreach (var label in new[] { Status, EnrollmentStatus, DirectoryStatus, VaultStatus, StoreStatus, EditorStatus, LinkStatus, ReviewStatus })
         {
             label.IsVisible = ReferenceEquals(label, target) && text.Length > 0;
             label.Text = label.IsVisible ? text : string.Empty;
@@ -290,129 +368,96 @@ public sealed partial class CredentialDrawer : UserControl
     private void ArrangePanes()
     {
         var width = (Parent as Grid)?.Bounds.Width ?? 0;
-        var docked = !_manage && width >= 1040;
-        _wide = _manage && width >= 960;
+        // The widths hold text, so they grow with it. The picker stops at half
+        // again its width: the page being signed in to has to stay in view.
+        var picker = Math.Min(Scaled(373), 560);
+        _wide = _manage && width >= Scaled(960);
         SetVeil(_manage);
         PickerHeader.IsVisible = !_wide;
         Body.Classes.Set("wide", _wide);
-        ViewerBar.IsVisible = SourceFooter.IsVisible = ListCaption.IsVisible = _wide;
-        SearchShortcut.IsVisible = _wide;
-        Grid.SetColumn(this, docked ? 1 : 0);
-        Grid.SetColumnSpan(this, docked ? 1 : 2);
+        ViewerBar.IsVisible = ListCaption.IsVisible = _wide;
+        SourceFooter.IsVisible = _wide && (VaultActions.IsVisible || !string.IsNullOrEmpty(SourceNote.Text));
+        SearchShortcut.IsVisible = _wide && string.IsNullOrEmpty(Search.Text);
+        // The picker drops down from the toolbar over the canvas, as the
+        // unpinned agent panel does: as tall as what it shows, and the page
+        // keeps its width.
+        var room = (Parent as Grid)?.Bounds.Height ?? 0;
         HorizontalAlignment = _manage ? HorizontalAlignment.Center : HorizontalAlignment.Right;
-        VerticalAlignment = _manage ? VerticalAlignment.Center : VerticalAlignment.Stretch;
-        Width = Math.Min(_manage ? 1240 : 373, Math.Max(0, width - (_wide ? 64 : Margin.Left + Margin.Right)));
-        Height = _manage && Parent is Grid host ? Math.Max(0, Math.Min(Math.Min(830, host.Bounds.Height * 0.86), host.Bounds.Height - 32)) : double.NaN;
-        var details = Review.IsVisible || Editor.IsVisible || StoreEditor.IsVisible || ConnectionReview.IsVisible || DirectoryPanel.IsVisible;
+        VerticalAlignment = _manage ? VerticalAlignment.Center : VerticalAlignment.Top;
+        Width = Math.Min(_manage ? Scaled(1180) : picker, Math.Max(0, width - (_wide ? 64 : Margin.Left + Margin.Right)));
+        Height = _manage ? Math.Max(0, Math.Min(Math.Min(830, room * 0.86), room - 32)) : double.NaN;
+        MaxHeight = _manage ? double.PositiveInfinity : Scaled(680);
+        Classes.Set("dropdown", !_manage);
+        MinHeight = _manage ? 0 : Math.Min(Scaled(280), Math.Max(0, room - 160));
         var locked = _stores?.IsLocked == true;
-        var editing = Editor.IsVisible || StoreEditor.IsVisible || ConnectionReview.IsVisible || DirectoryPanel.IsVisible;
+        var editing = IsEditing;
+        var details = Review.IsVisible || editing || _about;
+        PlaceVaultPrompt();
+        // With nothing listed yet, the unlock step stands alone beside the sidebar.
+        var solo = _wide && VaultPrompt.IsVisible && _listed == 0;
+        DetailContent.VerticalAlignment = solo ? VerticalAlignment.Center : VerticalAlignment.Top;
         Sidebar.IsVisible = _wide;
         Sidebar.IsEnabled = !_busy && !editing;
-        Library.IsVisible = _wide || !details;
+        Sidebar.Classes.Set("inactive", editing);
+        Library.Classes.Set("inactive", editing);
+        Library.IsVisible = _wide ? !solo : !details;
         PickerAdd.IsVisible = !_manage && !details && PickerAdd.IsVisible;
         Library.IsEnabled = !_busy && !editing;
         DetailsPane.IsVisible = _wide || details;
-        Body.ColumnDefinitions[1].Width = _wide ? new GridLength(0.84, GridUnitType.Star) : details ? new GridLength(0) : GridLength.Star;
-        Body.ColumnDefinitions[2].Width = DetailsPane.IsVisible ? new GridLength(1.25, GridUnitType.Star) : new GridLength(0);
-        Heading.Text = _manage ? WorkspacesText.CredentialLibrary : WorkspacesText.EditorCredentialsHeading;
+        Body.ColumnDefinitions[1].Width = solo ? new GridLength(0) : _wide ? new GridLength(Math.Clamp(Width * 0.29, Scaled(300), Scaled(340))) : details ? new GridLength(0) : GridLength.Star;
+        Body.ColumnDefinitions[2].Width = DetailsPane.IsVisible ? GridLength.Star : new GridLength(0);
+        Heading.Text = _title ?? (_manage ? WorkspacesText.CredentialLibraryTitle : WorkspacesText.CredentialTitle);
+        Breadcrumb.Classes.Set("title", editing);
+        if (editing)
+        {
+            Breadcrumb.Text = Heading.Text;
+        }
         Back.IsVisible = _challenge is null && (_manage || details);
         FooterLock.IsVisible = LockAll.IsVisible = !locked && _sources.Length > 0;
         CompactUnlock.IsVisible = _manage && !_wide && _filter?.Locked == true;
         Footer.IsVisible = !_manage && !locked;
         Filter.IsVisible = _manage && !_wide;
-        AddStore.IsVisible = !_wide && !locked && (_manage || _sources.Length == 0);
-        CompactRemoveStore.IsVisible = _manage && !_wide && _filter is { Count: 0, Store.IsImplicit: false, Locked: false };
-        CompactRemoveStore.Content = WorkspacesText.CredentialRemoveStore;
-        StoreInfo.IsVisible = !details && _wide;
+        ViewerMore.IsVisible = _wide && !editing && _filter?.Store is not null;
+        CompactMore.IsVisible = _manage && !_wide && !editing && !locked;
+        StoreInfo.IsVisible = _about || !details && _wide && !VaultPrompt.IsVisible && _filter?.Store is not null;
+    }
+
+    private bool IsEditing => Editor.IsVisible || StoreEditor.IsVisible || ConnectionReview.IsVisible || DirectoryPanel.IsVisible;
+
+    // The unlock step belongs to the list in a narrow window and to the detail column in a wide one.
+    private void PlaceVaultPrompt()
+    {
+        Panel home = _wide ? DetailContent : ListContent;
+        if (!ReferenceEquals(VaultPrompt.Parent, home))
+        {
+            (VaultPrompt.Parent as Panel)?.Children.Remove(VaultPrompt);
+            home.Children.Insert(0, VaultPrompt);
+        }
+
+        // In a narrow window the whole list makes way instead, and the step goes with it.
+        var covered = Review.IsVisible || IsEditing || _about;
+        VaultPrompt.IsVisible = _unlocking && !(_wide && covered);
+        if (!VaultPrompt.IsVisible || covered)
+        {
+            VaultPassword.Clear();
+            VaultQuick.ClearInput();
+        }
+    }
+
+    private double Scaled(double length) =>
+        TextScaledExtension.Scale(length, this.TryFindResource("ShellTextScaleReferenceSize", out var size) ? size : null);
+
+    /// <summary>Names the open form or review, in whichever bar the current layout shows.</summary>
+    private void SetTitle(string? text)
+    {
+        _title = Heading.Text = text;
+        if (!Review.IsVisible)
+        {
+            Breadcrumb.Text = text;
+        }
     }
 
     private void OnClose(object? sender, RoutedEventArgs args) => Dismiss();
-
-    private void OnBack(object? sender, RoutedEventArgs args)
-    {
-        if (_challenge is { } challenge)
-        {
-            _cancelCode = challenge.TrySetResult(null);
-            DetailContent.IsEnabled = false;
-            return;
-        }
-
-        if (_returnToViewer && Review.IsVisible)
-        {
-            _returnToViewer = false;
-            _manage = true;
-            SelectEntry(_selected?.Id);
-            return;
-        }
-
-        if (DirectoryPanel.IsVisible || StoreEditor.IsVisible)
-        {
-            ShowLibrary();
-            return;
-        }
-
-        if (ConnectionReview.IsVisible)
-        {
-            SelectEntry(_selected?.Id);
-            return;
-        }
-
-        if ((_editing || _confirmRemoval) && _selected is { } selected)
-        {
-            StartReview(selected);
-            return;
-        }
-
-        if (!Editor.IsVisible && !StoreEditor.IsVisible && (!Review.IsVisible || _wide))
-        {
-            _manage = false;
-            _filter = null;
-            _folder = null;
-            _favorites = _inUse = false;
-            Search.Clear();
-        }
-
-        ShowLibrary();
-        if (!_manage && NeedsLookup)
-        {
-            _ = RunAsync(LoadOpenStoresAsync);
-        }
-    }
-
-    private void OnDrawerKey(object? sender, KeyEventArgs args)
-    {
-        RestartTimer();
-        if (args.Key == Key.Escape)
-        {
-            args.Handled = true;
-            Dismiss();
-        }
-        else if (!_busy && Library.IsEffectivelyVisible && Library.IsEffectivelyEnabled)
-        {
-            if (args.Key == Key.F && args.KeyModifiers == (OperatingSystem.IsMacOS()
-                ? Avalonia.Input.KeyModifiers.Meta : Avalonia.Input.KeyModifiers.Control) && SearchBar.IsVisible)
-            {
-                args.Handled = true;
-                Search.Focus();
-                Search.SelectAll();
-                return;
-            }
-
-            if (Search.IsFocused && args.Key is Key.Down or Key.Enter && Entries.ItemCount > 0)
-            {
-                args.Handled = true;
-                Entries.SelectedIndex = 0;
-                Entries.Focus();
-            }
-
-            if (args.Key == Key.Enter && (Entries.IsKeyboardFocusWithin || Search.IsFocused)
-                && Entries.SelectedItem is CredentialListItem row)
-            {
-                args.Handled = true;
-                InspectRow(row);
-            }
-        }
-    }
 
     private void OnLock(object? sender, RoutedEventArgs args) => _stores?.Lock();
 
@@ -426,7 +471,7 @@ public sealed partial class CredentialDrawer : UserControl
 
         if (ReferenceEquals(_stores, sender))
         {
-            Dismiss();
+            Dismiss(restoreFocus: !FocusIsElsewhere);
         }
     }
 
@@ -442,7 +487,7 @@ public sealed partial class CredentialDrawer : UserControl
         }
         else if (request.IsCurrent)
         {
-            Message(CommonText.Unavailable);
+            Message(WorkspacesText.CredentialStillLocked);
         }
     });
 
@@ -458,9 +503,14 @@ public sealed partial class CredentialDrawer : UserControl
         // Leave the dismiss button in either header operable during a slow
         // provider request. Closing the drawer also cancels the child process.
         _busy = busy;
-        DetailContent.IsEnabled = Back.IsEnabled = Favorite.IsEnabled = LockSource.IsEnabled = !busy;
+        DetailContent.IsEnabled = Approval.IsEnabled = Back.IsEnabled = CompactMore.IsEnabled = Favorite.IsEnabled = LockSource.IsEnabled = !busy;
         Sidebar.IsEnabled = Library.IsEnabled = !busy && !Editor.IsVisible && !StoreEditor.IsVisible
             && !ConnectionReview.IsVisible && !DirectoryPanel.IsVisible;
+        if (!busy)
+        {
+            _waitingDelay.Stop();
+            Wait(null);
+        }
     }
 
     private async Task RunAsync(Func<CredentialPanelRequest, Task> action)
@@ -470,13 +520,20 @@ public sealed partial class CredentialDrawer : UserControl
             return;
         }
 
+        var view = CurrentView;
+        var focused = FocusIsElsewhere ? null : FocusedControl;
         SetBusy(true);
-        Message(CommonText.LoadingEllipsis);
+        BeginStep(request);
+        _waiting = null;
+        _waitingDelay.Start();
+        Message(string.Empty);
+        ShowTool(null);
+        FieldValidation.Clear(this);
         try
         {
             await action(request);
         }
-        catch (OperationCanceledException) when (request.Token.IsCancellationRequested)
+        catch (OperationCanceledException) when (request.Token.IsCancellationRequested || Work.IsCancellationRequested)
         {
         }
         catch (Exception)
@@ -484,7 +541,7 @@ public sealed partial class CredentialDrawer : UserControl
             // Provider errors may contain paths, selectors or returned material.
             if (request.IsCurrent)
             {
-                Message(WorkspacesText.CredentialFailed);
+                Message(WorkspacesText.CredentialUnexpected);
             }
         }
         finally
@@ -497,78 +554,24 @@ public sealed partial class CredentialDrawer : UserControl
                     MasterRow.IsVisible = SetupHint.IsVisible = true;
                 }
 
+                var canceled = Work.IsCancellationRequested;
                 SetBusy(false);
-                if (new[] { Status, EnrollmentStatus, DirectoryStatus, VaultStatus, StoreStatus }.Any(label =>
-                    string.Equals(label.Text, CommonText.LoadingEllipsis, StringComparison.Ordinal)))
+                if (canceled)
                 {
+                    // Whatever the stopped work said about itself is not news to who stopped it.
                     Message(string.Empty);
+                    foreach (var card in Cards)
+                    {
+                        card.Report(string.Empty);
+                    }
                 }
 
-                if (Editor.IsVisible)
+                var next = _focusNext;
+                _focusNext = null;
+                if (!FocusIsElsewhere && next?.Focus(_navigation) != true && !LabeledField.FocusFirstError(this)
+                    && !(view == CurrentView && focused is { IsEffectivelyVisible: true, IsEffectivelyEnabled: true } && focused.Focus(_navigation)))
                 {
-                    LabelInput.Focus();
-                }
-                else if (StoreEditor.IsVisible)
-                {
-                    if (VerificationRow.IsVisible)
-                    {
-                        Verification.Focus();
-                    }
-                    else if (MasterRow.IsVisible)
-                    {
-                        Master.Focus();
-                    }
-                    else
-                    {
-                        StoreName.Focus();
-                    }
-                }
-                else if (DirectoryPanel.IsVisible)
-                {
-                    FocusDirectory();
-                }
-                else if (Review.IsVisible)
-                {
-                    if (_wide)
-                    {
-                        Search.Focus();
-                    }
-                    else
-                    {
-                        FocusReview();
-                    }
-                }
-                else if (!_manage && Cards.FirstOrDefault(card => card.Expanded) is { } expanded)
-                {
-                    expanded.FocusInput();
-                }
-                else if (VaultQuick.IsEffectivelyVisible && VaultQuick.Active != QuickUnlockMethod.Off)
-                {
-                    VaultQuick.FocusUnlock(BrowseVault);
-                }
-                else if (VaultPassword.IsEffectivelyVisible)
-                {
-                    VaultPassword.Focus();
-                }
-                else if (SearchBar.IsVisible)
-                {
-                    Search.Focus();
-                }
-                else if (Entries.IsVisible)
-                {
-                    Entries.Focus();
-                }
-                else if (PickerSources.IsVisible)
-                {
-                    FocusPickerAction();
-                }
-                else if (UnlockStores.IsVisible)
-                {
-                    UnlockStores.Focus();
-                }
-                else
-                {
-                    Add.Focus();
+                    FocusView();
                 }
             }
         }

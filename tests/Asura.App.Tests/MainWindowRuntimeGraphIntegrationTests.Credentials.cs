@@ -207,6 +207,16 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
         public CredentialFieldKind? PreparedKind { get; private set; }
         public bool Filled { get; private set; }
         public bool Released { get; private set; }
+        public bool AccountMismatch { get; set; }
+        public List<CredentialFieldKind> Fills { get; } = [];
+
+        /// <summary>The page took what it got and shows its next step. Without this a second fill fails the test.</summary>
+        public void ShowNextStep(BrowserCredentialActions actions)
+        {
+            Assert.True(Filled && Released);
+            Filled = Released = false;
+            Actions = actions;
+        }
 
         public Task<BrowserCredentialActions?> InspectCredentialFormAsync(Uri storedUri, CancellationToken cancellationToken)
         {
@@ -237,6 +247,10 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
         public Task<bool> FillAsync(SecretMaterial secret, string? username, CancellationToken cancellationToken)
         {
             cancellationToken.ThrowIfCancellationRequested();
+            if (AccountMismatch)
+            {
+                return Task.FromResult(false);
+            }
             Assert.False(Filled);
             Assert.False(Released);
             Span<byte> bytes = stackalloc byte[secret.Length];
@@ -251,6 +265,7 @@ public sealed partial class MainWindowRuntimeGraphIntegrationTests
             });
             PairedUsername = username;
             Filled = true;
+            Fills.Add(PreparedKind!.Value);
             return Task.FromResult(true);
         }
 

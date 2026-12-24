@@ -1,9 +1,12 @@
+using System.Text;
+using Asura.App.Controls;
 using Asura.App.ViewModels;
 using Asura.Application;
 using Asura.Core;
 using Asura.Core.Vocabulary;
 using Avalonia.Automation;
 using Avalonia.Controls;
+using Avalonia.Input;
 using Avalonia.Interactivity;
 using Avalonia.Platform.Storage;
 
@@ -20,10 +23,10 @@ public sealed partial class CredentialDrawer
         _ => null,
     };
 
-    private static void Prompt(TextBox field, TextBlock label, string text)
+    private static void Prompt(TextBox field, LabeledField row, string text)
     {
         AutomationProperties.SetName(field, text);
-        label.Text = text;
+        row.Label = text;
     }
 
     private void OnAddStore(object? sender, RoutedEventArgs args)
@@ -45,46 +48,46 @@ public sealed partial class CredentialDrawer
 
         var files = await storage.OpenFilePickerAsync(new FilePickerOpenOptions
         {
-            Title = WorkspacesText.CredentialKeePass,
+            Title = WorkspacesText.CredentialChooseFileTitle,
             FileTypeFilter = [new(WorkspacesText.CredentialKeePass) { Patterns = ["*.kdbx"] }],
         });
         if (request.IsCurrent && files.Count == 1)
         {
             SourceInput.Text = files[0].TryGetLocalPath();
-            if (string.IsNullOrWhiteSpace(StoreName.Text))
+            if (string.IsNullOrWhiteSpace(StoreName.Text) || string.Equals(StoreName.Text, _suggested, StringComparison.Ordinal))
             {
                 StoreName.Text = files[0].Name;
             }
         }
     });
 
-    private async void OnRemoveStore(object? sender, RoutedEventArgs args)
+    private void OnRemoveStore(object? sender, RoutedEventArgs args) => AskRemoveStore(RemoveStore);
+
+    private void AskRemoveStore(Control asker)
     {
-        if (!_confirmRemoval)
+        if (_filter is not { Store: { } store } row || !CanRemove(row))
         {
-            _confirmRemoval = true;
-            RemoveStore.Content = CompactRemoveStore.Content = CommonText.Confirm;
-            Message(WorkspacesText.CredentialRemoveStorePrompt);
             return;
         }
 
-        await RunAsync(async request =>
-        {
-            if (_stores is not null && _filter?.Store is { } store
-                && await _stores.RemoveStoreAsync(request.Owner, store, request.Token) && request.IsCurrent)
+        Ask(asker, store.Provider is { } provider ? WorkspacesText.CredentialRemoveManagerQuestion(row.Name, ManagerName(provider))
+            : WorkspacesText.CredentialRemoveEmptyQuestion(row.Name), WorkspacesText.CredentialRemoveAction, () => _ = RunAsync(async request =>
             {
-                ForgetAccess(store);
-                await RefreshAsync(request);
-                if (request.IsCurrent)
+                if (_stores is not null && await _stores.RemoveStoreAsync(request.Owner, store, request.Token) && request.IsCurrent)
                 {
-                    ChangeFilter(null, false);
+                    ForgetAccess(store);
+                    await RefreshAsync(request);
+                    if (request.IsCurrent)
+                    {
+                        ChangeFilter(null, false);
+                        Message(WorkspacesText.CredentialRemoved(row.Name), Status);
+                    }
                 }
-            }
-            else if (request.IsCurrent)
-            {
-                Message(WorkspacesText.CredentialStoreError);
-            }
-        });
+                else if (request.IsCurrent)
+                {
+                    Message(WorkspacesText.CredentialRemoveManagerFailed);
+                }
+            }));
     }
 
     private void OnAdd(object? sender, RoutedEventArgs args)
@@ -114,7 +117,7 @@ public sealed partial class CredentialDrawer
 
         if (ReferenceEquals(sender, AddUsername))
         {
-            Username.Focus();
+            Username.Focus(_navigation);
         }
     }
 
@@ -146,7 +149,7 @@ public sealed partial class CredentialDrawer
         if (choices.Count == 0)
         {
             ShowLibrary();
-            Message(WorkspacesText.CredentialLockedStore);
+            Message(WorkspacesText.CredentialUnlockFirst);
             return;
         }
 
@@ -167,8 +170,9 @@ public sealed partial class CredentialDrawer
         Notes.Text = item?.Notes;
         RemoveCode.IsVisible = item?.HasOneTimeCode == true;
         KeepPassword.IsVisible = _editing;
+        _draft = Draft;
         ArrangePanes();
-        LabelInput.Focus();
+        LabelInput.Focus(_navigation);
         LabelInput.SelectAll();
     }
 
@@ -181,25 +185,16 @@ public sealed partial class CredentialDrawer
 
         var provider = row.Store?.Provider;
         var destination = _selected?.Registration.Destination ?? _request.Destination;
-        EditorHeading.Text = _editing ? CommonText.Edit
-            : provider is null ? WorkspacesText.CredentialNewLogin : WorkspacesText.CredentialLinkLogin;
-        NewPassword.Clear();
-        SetupKey.Clear();
-        ItemInput.Clear();
-        CodeOptions.IsExpanded = false;
+        SetTitle(_editing ? WorkspacesText.CredentialEditTitle
+            : provider is null ? WorkspacesText.CredentialNewLoginTitle : WorkspacesText.CredentialAddNow);
         ScopeRow.IsVisible = row.Store is null;
         NewPasswordRow.IsVisible = provider is null;
         CodeOptions.IsVisible = provider is null && destination?.Profile is null;
         EntryLink.IsVisible = provider == CredentialFieldProvider.KeePassXc && (_editing || _candidate is not null);
         BrowseLogins.IsVisible = !_editing && provider is not null && _candidate is null;
-        Prompt(ItemInput, EntryLabel, provider switch
-        {
-            CredentialFieldProvider.KeePassXc => WorkspacesText.CredentialPath,
-            CredentialFieldProvider.Bitwarden => WorkspacesText.CredentialBitwardenLink,
-            _ => WorkspacesText.CredentialItem,
-        });
-        Unavailable.IsVisible = _stores?.CanPersist != true;
-        Unavailable.Text = ConnectionsText.CredentialStorageUnavailable;
+        Unavailable.IsVisible = _stores?.CanPersist != true || BrowseLogins.IsVisible;
+        Unavailable.Text = _stores?.CanPersist != true ? WorkspacesText.CredentialCantSave(PlatformTerms.SecretStore)
+            : WorkspacesText.CredentialNeedLogin(row.Name);
         Save.IsEnabled = _stores?.CanPersist == true && !BrowseLogins.IsVisible;
     }
 
@@ -208,9 +203,21 @@ public sealed partial class CredentialDrawer
         var selected = _selected;
         var destination = selected?.Registration.Destination ??
             (request.Destination?.Profile is null ? CredentialDestination.Website(Address.Text) : request.Destination);
-        if (destination is null || _stores is not { CanPersist: true } stores || LoginStore.SelectedItem is not CredentialStoreRow row)
+        if (_stores is not { CanPersist: true } stores || LoginStore.SelectedItem is not CredentialStoreRow row)
         {
-            Message(WorkspacesText.CredentialAddress + " · " + BrowserText.AddressName);
+            Message(WorkspacesText.CredentialCantSave(PlatformTerms.SecretStore));
+            return;
+        }
+
+        if (string.IsNullOrWhiteSpace(LabelInput.Text))
+        {
+            Refuse(LabelInput, WorkspacesText.CredentialNeedTitle);
+            return;
+        }
+
+        if (destination is null)
+        {
+            Refuse(Address, WorkspacesText.CredentialNeedAddress);
             return;
         }
 
@@ -218,43 +225,84 @@ public sealed partial class CredentialDrawer
         var path = selected?.Registration.Entry ?? _candidate?.Entry ?? string.Empty;
         if (row.Store?.Provider is not null && path.Length == 0)
         {
-            Message(WorkspacesText.CredentialFindHint);
+            Message(WorkspacesText.CredentialNeedLogin(row.Name));
             return;
         }
 
         var item = new CredentialRegistration(LabelInput.Text?.Trim() ?? string.Empty, destination,
             row.Store?.Provider, source, path, row.Store?.Id, Username.Text?.Trim() ?? string.Empty,
             Notes.Text ?? string.Empty, Favorite: selected?.Registration.Favorite ?? false);
-        if (!stores.IsValid(item) || selected is null && item.Provider is null && string.IsNullOrEmpty(NewPassword.Text))
+        // Check everything first. A secret that left its field has to be typed again.
+        var local = item.Provider is null;
+        if (selected is null && local && string.IsNullOrEmpty(NewPassword.Text))
         {
-            Message(WorkspacesText.CredentialIncorrectEntry);
+            Refuse(NewPassword, WorkspacesText.CredentialNeedPassword);
             return;
         }
 
-        using var password = TakeSecret(NewPassword);
-        using var code = TakeSecret(SetupKey);
+        if (local && CodeOptions.IsVisible && !string.IsNullOrEmpty(SetupKey.Text))
+        {
+            using var typed = SecretMaterial.TakeOwnership(Encoding.UTF8.GetBytes(SetupKey.Text));
+            if (!WorkspaceCredentials.IsSetupKey(typed))
+            {
+                CodeOptions.IsExpanded = true;
+                UpdateLayout();
+                Refuse(SetupKey, WorkspacesText.CredentialNeedKey);
+                return;
+            }
+        }
+
+        if (!stores.IsValid(item))
+        {
+            var field = new[] { LabelInput, Username }.FirstOrDefault(input => input.Text?.Any(char.IsControl) == true);
+            if (field is not null)
+            {
+                Refuse(field, WorkspacesText.CredentialNeedText);
+            }
+            else
+            {
+                Message(WorkspacesText.CredentialIncorrectEntry);
+            }
+            return;
+        }
+
+        using var password = local ? TakeSecret(NewPassword) : null;
+        using var code = local && CodeOptions.IsVisible ? TakeSecret(SetupKey) : null;
+        void Failed()
+        {
+            Message(WorkspacesText.CredentialSaveFailed);
+            if (code is not null)
+            {
+                Refuse(SetupKey, WorkspacesText.CredentialReenterKey);
+            }
+            if (password is not null)
+            {
+                Refuse(NewPassword, WorkspacesText.CredentialReenterPassword);
+            }
+        }
+
         var global = row.Store is null ? Scope.SelectedIndex == 1 : !row.Store.Owner.HasValue;
         if (row.Store is null)
         {
-            var local = await stores.AddStoreAsync(request.Owner, global, PlatformTerms.SecretStore, null, string.Empty, request.Token);
-            if (local is null || !request.IsCurrent)
+            var created = await stores.AddStoreAsync(request.Owner, global, PlatformTerms.SecretStore, null, string.Empty, request.Token);
+            if (created is null || !request.IsCurrent)
             {
                 if (request.IsCurrent)
                 {
-                    Message(WorkspacesText.CredentialStoreError);
+                    Failed();
                 }
 
                 return;
             }
 
-            item = item with { StoreId = local.Id };
+            item = item with { StoreId = created.Id };
             var saved = await stores.AddAsync(request.Owner, global, item, password, code, request.Token);
             if (!saved)
             {
-                _ = await stores.RemoveStoreAsync(request.Owner, local, request.Token);
+                _ = await stores.RemoveStoreAsync(request.Owner, created, request.Token);
                 if (request.IsCurrent)
                 {
-                    Message(WorkspacesText.CredentialIncorrectEntry);
+                    Failed();
                 }
 
                 return;
@@ -266,7 +314,7 @@ public sealed partial class CredentialDrawer
         {
             if (request.IsCurrent)
             {
-                Message(WorkspacesText.CredentialIncorrectEntry);
+                Failed();
             }
 
             return;
@@ -294,7 +342,7 @@ public sealed partial class CredentialDrawer
                 {
                     if (_wide)
                     {
-                        SelectEntry(changed.Id);
+                        SelectEntry(changed);
                     }
                     else
                     {
@@ -302,7 +350,7 @@ public sealed partial class CredentialDrawer
                     }
                 }
 
-                Message(string.Empty);
+                Message(WorkspacesText.CredentialSaved);
             }
         }
     });

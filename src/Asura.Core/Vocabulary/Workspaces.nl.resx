@@ -238,22 +238,19 @@
     <value>Die verbinding is niet meer beschikbaar. Kies een andere verbinding.</value>
   </data>
   <data name="CredentialAccount" xml:space="preserve">
-    <value>Account-ID</value>
-  </data>
-  <data name="CredentialAccountChanged" xml:space="preserve">
-    <value>Dit account komt niet overeen met de opgeslagen kluis.</value>
+    <value>Account</value>
   </data>
   <data name="CredentialAccountHint" xml:space="preserve">
-    <value>Schakel in 1Password de integratie met de desktopapp in en vernieuw de lijst met accounts.</value>
+    <value>Open in 1Password “Settings” › “Developer” en schakel “Integrate with 1Password CLI” in.</value>
   </data>
   <data name="CredentialAddStore" xml:space="preserve">
-    <value>Kluis toevoegen</value>
+    <value>Wachtwoordmanager koppelen…</value>
   </data>
   <data name="CredentialAddress" xml:space="preserve">
-    <value>HTTPS</value>
+    <value>https://example.com</value>
   </data>
   <data name="CredentialAllEntries" xml:space="preserve">
-    <value>Alle vermeldingen</value>
+    <value>Alle inloggegevens</value>
   </data>
   <data name="CredentialAllWorkspaces" xml:space="preserve">
     <value>Alle werkruimten</value>
@@ -262,28 +259,16 @@
     <value>Bitwarden</value>
   </data>
   <data name="CredentialBitwardenHint" xml:space="preserve">
-    <value>Open het item in je browser en voer hier het wachtwoord of de code in. Asura slaat je invoer niet op.</value>
-  </data>
-  <data name="CredentialBitwardenLink" xml:space="preserve">
-    <value>Link naar Bitwarden-item</value>
+    <value>Open de inloggegevens in Bitwarden en typ het wachtwoord of de code daarna hier. Asura slaat niet op wat je typt.</value>
   </data>
   <data name="CredentialBitwardenOpen" xml:space="preserve">
-    <value>Item openen in Bitwarden</value>
+    <value>Openen in Bitwarden</value>
   </data>
   <data name="CredentialBitwardenSignIn" xml:space="preserve">
-    <value>Meld je aan met de Bitwarden CLI. Asura houdt de kluis alleen ontgrendeld zolang dit paneel open is.</value>
-  </data>
-  <data name="CredentialBrowserHint" xml:space="preserve">
-    <value>Kies inloggegevens voor deze site.</value>
+    <value>Log in bij Bitwarden om de inloggegevens hier te gebruiken.</value>
   </data>
   <data name="CredentialCode" xml:space="preserve">
     <value>Eenmalige code</value>
-  </data>
-  <data name="CredentialCodeTime" xml:space="preserve">
-    <value>Code verloopt over {seconds} s.</value>
-  </data>
-  <data name="CredentialConnectFailed" xml:space="preserve">
-    <value>Kan geen verbinding maken. Controleer je netwerk en wachtwoordbeheerder en probeer het opnieuw.</value>
   </data>
   <data name="CredentialConnections" xml:space="preserve">
     <value>Verbindingen…</value>
@@ -292,25 +277,16 @@
     <value>PostgreSQL</value>
   </data>
   <data name="CredentialDatabaseHint" xml:space="preserve">
-    <value>Test de verbinding met geverifieerde TLS. Het paneel blijft losgekoppeld.</value>
-  </data>
-  <data name="CredentialDeletePrompt" xml:space="preserve">
-    <value>Deze inloggegevens uit Asura verwijderen?</value>
-  </data>
-  <data name="CredentialDisconnectPrompt" xml:space="preserve">
-    <value>Wil je je in alle werkruimten van dit Asura-profiel afmelden bij Bitwarden? Opgeslagen inloggegevens blijven gekoppeld.</value>
+    <value>Asura logt één keer in via een geverifieerde, versleutelde verbinding en verbreekt die daarna.</value>
   </data>
   <data name="CredentialEmail" xml:space="preserve">
     <value>E-mailadres</value>
   </data>
   <data name="CredentialEntryCount" xml:space="preserve">
-    <value>Vermeldingen · {count, number}</value>
-  </data>
-  <data name="CredentialFailed" xml:space="preserve">
-    <value>Deze inloggegevens konden niet worden gebruikt. Controleer de vermelding en ontgrendel de bijbehorende kluis.</value>
+    <value>{count, plural, one {# set inloggegevens} other {# sets inloggegevens}}</value>
   </data>
   <data name="CredentialFill" xml:space="preserve">
-    <value>Invullen</value>
+    <value>Inloggegevens invullen</value>
   </data>
   <data name="CredentialFillCode" xml:space="preserve">
     <value>Code invullen</value>
@@ -319,61 +295,52 @@
     <value>Gebruikersnaam invullen</value>
   </data>
   <data name="CredentialFindHint" xml:space="preserve">
-    <value>Kies de inloggegevens die je wilt koppelen. Het wachtwoord blijft in de wachtwoordbeheerder.</value>
+    <value>Kies de inloggegevens die je wilt toevoegen. Het wachtwoord blijft in de wachtwoordmanager.</value>
   </data>
   <data name="CredentialFindLogin" xml:space="preserve">
-    <value>Inloggegevens zoeken</value>
+    <value>Inloggegevens zoeken…</value>
   </data>
   <data name="CredentialFormHint" xml:space="preserve">
-    <value>Invullen zonder te verzenden. De pagina kan deze waarden lezen.</value>
+    <value>Asura vult dit formulier in, maar verzendt het niet. De pagina kan lezen wat is ingevuld. AI-agents kunnen dit browserpaneel daarna niet meer gebruiken.</value>
   </data>
   <data name="CredentialHint" xml:space="preserve">
-    <value>Open een HTTPS-inlogpagina of selecteer een opgeslagen PostgreSQL-verbinding.</value>
+    <value>Als je inloggegevens wilt gebruiken, open dan een PostgreSQL-verbinding of een inlogpagina waarvan het adres met https:// begint.</value>
   </data>
   <data name="CredentialInUse" xml:space="preserve">
     <value>In gebruik</value>
   </data>
   <data name="CredentialIncorrectEntry" xml:space="preserve">
-    <value>Controleer de inloggegevens en de instelsleutel.</value>
-  </data>
-  <data name="CredentialItem" xml:space="preserve">
-    <value>Kluis-ID / item-ID</value>
+    <value>Asura kan deze gegevens niet opslaan. Controleer elk veld en probeer het opnieuw.</value>
   </data>
   <data name="CredentialKeePass" xml:space="preserve">
     <value>KeePassXC</value>
   </data>
   <data name="CredentialKeepPassword" xml:space="preserve">
-    <value>Laat dit veld leeg om het huidige wachtwoord te behouden.</value>
+    <value>Laat dit leeg om het huidige wachtwoord te behouden.</value>
   </data>
   <data name="CredentialKeepassChoose" xml:space="preserve">
-    <value>Kies een database en voer de wachtwoordzin in om de inloggegevens te bekijken.</value>
+    <value>Kies je KeePassXC-databasebestand en voer de wachtwoordzin in.</value>
   </data>
   <data name="CredentialLibrary" xml:space="preserve">
-    <value>Kluizen en vermeldingen</value>
+    <value>Inloggegevens beheren</value>
   </data>
   <data name="CredentialLink" xml:space="preserve">
-    <value>Koppelen aan verbinding…</value>
+    <value>Gebruiken met verbinding…</value>
   </data>
   <data name="CredentialLinkHint" xml:space="preserve">
-    <value>Alleen deze werkruimte kan deze koppeling gebruiken.</value>
+    <value>Dit geldt alleen in deze werkruimte.</value>
   </data>
   <data name="CredentialLinkLogin" xml:space="preserve">
-    <value>Inloggegevens koppelen</value>
+    <value>Toevoegen aan Asura…</value>
   </data>
   <data name="CredentialLinkReview" xml:space="preserve">
-    <value>Deze inloggegevens koppelen?</value>
+    <value>Deze inloggegevens gebruiken met “{connection}”?</value>
   </data>
   <data name="CredentialLinkSaved" xml:space="preserve">
-    <value>Inloggegevens gekoppeld.</value>
-  </data>
-  <data name="CredentialLinkedItems" xml:space="preserve">
-    <value>Gekoppelde items</value>
+    <value>De verbinding gebruikt nu deze inloggegevens.</value>
   </data>
   <data name="CredentialLocalOnly" xml:space="preserve">
-    <value>Alleen Asura-inloggegevens</value>
-  </data>
-  <data name="CredentialLock" xml:space="preserve">
-    <value>Kluis vergrendelen</value>
+    <value>Asura bewaart deze inloggegevens in {store}.</value>
   </data>
   <data name="CredentialLockAll" xml:space="preserve">
     <value>Alles vergrendelen</value>
@@ -382,55 +349,37 @@
     <value>Vergrendeld</value>
   </data>
   <data name="CredentialLockedStore" xml:space="preserve">
-    <value>Ontgrendel om vermeldingen te zien.</value>
+    <value>Ontgrendel om de inloggegevens te zien.</value>
   </data>
   <data name="CredentialLogin" xml:space="preserve">
     <value>Inloggegevens</value>
-  </data>
-  <data name="CredentialLoginReview" xml:space="preserve">
-    <value>Inloggegevens invullen?</value>
   </data>
   <data name="CredentialManual" xml:space="preserve">
     <value>Handmatig invoeren</value>
   </data>
   <data name="CredentialManualHint" xml:space="preserve">
-    <value>Vul dit formulier in zonder de inloggegevens op te slaan.</value>
+    <value>Asura vult dit formulier in zonder het op te slaan of te verzenden. De pagina kan lezen wat is ingevuld.</value>
   </data>
   <data name="CredentialMasterPassword" xml:space="preserve">
     <value>Hoofdwachtwoord</value>
-  </data>
-  <data name="CredentialMatchedSite" xml:space="preserve">
-    <value>Overeenkomende site</value>
   </data>
   <data name="CredentialMissingHint" xml:space="preserve">
     <value>Voeg een gebruikersnaam toe om beide velden tegelijk in te vullen.</value>
   </data>
   <data name="CredentialMissingUsername" xml:space="preserve">
-    <value>Gebruikersnaam toevoegen</value>
+    <value>Gebruikersnaam toevoegen…</value>
   </data>
   <data name="CredentialNewLogin" xml:space="preserve">
-    <value>Nieuwe inloggegevens</value>
+    <value>Nieuwe inloggegevens…</value>
   </data>
   <data name="CredentialNoAccount" xml:space="preserve">
     <value>Geen gebruikersnaam</value>
   </data>
   <data name="CredentialNoConnections" xml:space="preserve">
-    <value>Geen geschikte PostgreSQL-verbindingen in deze werkruimte.</value>
-  </data>
-  <data name="CredentialNoEntry" xml:space="preserve">
-    <value>Geen vermeldingen in deze weergave.</value>
+    <value>Nog geen PostgreSQL-inloggegevens. Open een opgeslagen PostgreSQL-verbinding en kies daarna “Nieuwe inloggegevens…”.</value>
   </data>
   <data name="CredentialNoForm" xml:space="preserve">
-    <value>Geen passend inlogformulier gevonden. Als er meerdere zijn, selecteer dan een veld en probeer het opnieuw.</value>
-  </data>
-  <data name="CredentialNoLink" xml:space="preserve">
-    <value>Geen gekoppelde verbindingen</value>
-  </data>
-  <data name="CredentialNoMatches" xml:space="preserve">
-    <value>Geen opgeslagen inloggegevens voor deze site.</value>
-  </data>
-  <data name="CredentialNoStores" xml:space="preserve">
-    <value>Voeg een kluis toe om je inloggegevens op te slaan en te ordenen.</value>
+    <value>Asura heeft geen inlogformulier gevonden om in te vullen. Klik op het veld op de pagina en kies daarna “Opnieuw controleren”.</value>
   </data>
   <data name="CredentialNotes" xml:space="preserve">
     <value>Notities</value>
@@ -439,43 +388,31 @@
     <value>1Password</value>
   </data>
   <data name="CredentialOnlyLinked" xml:space="preserve">
-    <value>Alleen items die in Asura zijn gekoppeld</value>
+    <value>Toont alleen de inloggegevens die je aan Asura hebt toegevoegd.</value>
   </data>
   <data name="CredentialOpenSite" xml:space="preserve">
-    <value>Open een HTTPS-website in een browserpaneel om de inloggegevens te zoeken.</value>
-  </data>
-  <data name="CredentialOtpReview" xml:space="preserve">
-    <value>Code invullen?</value>
+    <value>Open een https://-website in een browserpaneel en zoek daarna hier naar de inloggegevens.</value>
   </data>
   <data name="CredentialOtpSecret" xml:space="preserve">
-    <value>Instelsleutel (Base32)</value>
+    <value>Instelsleutel</value>
   </data>
   <data name="CredentialPairHint" xml:space="preserve">
-    <value>Open je database in KeePassXC, schakel browserintegratie in en keur de verbinding daar goed.</value>
+    <value>Open je database in KeePassXC en schakel browserintegratie in. KeePassXC vraagt je daarna om Asura goed te keuren.</value>
   </data>
   <data name="CredentialPasskey" xml:space="preserve">
-    <value>Een passkey gebruiken in je standaardbrowser</value>
+    <value>Passkey in je browser gebruiken…</value>
   </data>
   <data name="CredentialPasskeyNote" xml:space="preserve">
-    <value>De site opent in je standaardbrowser. Je blijft alleen daar ingelogd.</value>
+    <value>De site wordt geopend in je standaardbrowser. Je logt daar in, niet in Asura.</value>
   </data>
   <data name="CredentialPath" xml:space="preserve">
-    <value>Groep / vermelding</value>
-  </data>
-  <data name="CredentialProvider" xml:space="preserve">
-    <value>Wachtwoordmanager</value>
+    <value>Locatie in KeePassXC</value>
   </data>
   <data name="CredentialRemoveCode" xml:space="preserve">
     <value>Eenmalige code verwijderen</value>
   </data>
-  <data name="CredentialRemoveStore" xml:space="preserve">
-    <value>Kluis verwijderen</value>
-  </data>
-  <data name="CredentialRemoveStorePrompt" xml:space="preserve">
-    <value>Deze kluis uit Asura verwijderen?</value>
-  </data>
   <data name="CredentialReviewUse" xml:space="preserve">
-    <value>Controleren…</value>
+    <value>Invullen…</value>
   </data>
   <data name="CredentialScope" xml:space="preserve">
     <value>Beschikbaar in</value>
@@ -484,61 +421,43 @@
     <value>Inloggegevens zoeken</value>
   </data>
   <data name="CredentialSearchHint" xml:space="preserve">
-    <value>Zoek op naam of website. Bitwarden stuurt elk resultaat in zijn geheel. Asura bewaart alleen de inloggegevens die je kiest.</value>
+    <value>Bitwarden stuurt elk resultaat volledig. Asura bewaart alleen de details van de inloggegevens die je kiest.</value>
   </data>
   <data name="CredentialSearchSite" xml:space="preserve">
-    <value>Deze website zoeken</value>
+    <value>Zoeken voor deze site</value>
   </data>
   <data name="CredentialServer" xml:space="preserve">
     <value>Server</value>
   </data>
-  <data name="CredentialShowAll" xml:space="preserve">
-    <value>Alle vermeldingen tonen</value>
-  </data>
   <data name="CredentialShowingUnlocked" xml:space="preserve">
-    <value>Ontgrendelde bronnen worden getoond</value>
+    <value>Ontgrendel een wachtwoordmanager om alle inloggegevens daarin te zien.</value>
   </data>
   <data name="CredentialSiteHint" xml:space="preserve">
-    <value>Asura vult deze inloggegevens alleen op deze site in. De pagina kan de ingevulde waarden lezen.</value>
+    <value>Asura vult deze inloggegevens alleen op deze site in.</value>
   </data>
   <data name="CredentialSiteLookupHint" xml:space="preserve">
-    <value>Zoek in KeePassXC naar de huidige website. KeePassXC kan wachtwoorden voor meerdere resultaten teruggeven. Asura gooit ze weg en vraagt het gekozen wachtwoord opnieuw op wanneer je het formulier invult.</value>
+    <value>Asura gooit de wachtwoorden weg die KeePassXC met de resultaten meestuurt en vraagt het gekozen wachtwoord opnieuw op bij het invullen.</value>
   </data>
   <data name="CredentialSources" xml:space="preserve">
-    <value>Bronnen</value>
+    <value>Wachtwoordmanagers</value>
   </data>
   <data name="CredentialStore" xml:space="preserve">
-    <value>Kluis</value>
-  </data>
-  <data name="CredentialStoreError" xml:space="preserve">
-    <value>Controleer de naam van de kluis en de verbindingsgegevens.</value>
-  </data>
-  <data name="CredentialToolMissing" xml:space="preserve">
-    <value>Installeer de opdrachtregeltool van de wachtwoordbeheerder en probeer het opnieuw.</value>
+    <value>Wachtwoordmanager</value>
   </data>
   <data name="CredentialToolSetup" xml:space="preserve">
-    <value>CLI instellen…</value>
-  </data>
-  <data name="CredentialUnavailableManager" xml:space="preserve">
-    <value>Installeer de wachtwoordmanager en het bijbehorende opdrachtregelprogramma om deze kluis te koppelen.</value>
+    <value>Installatiehulp</value>
   </data>
   <data name="CredentialUnlink" xml:space="preserve">
-    <value>Ontkoppelen…</value>
+    <value>Niet meer gebruiken…</value>
   </data>
   <data name="CredentialUnlinkReview" xml:space="preserve">
-    <value>Deze inloggegevens ontkoppelen?</value>
+    <value>Deze inloggegevens niet meer gebruiken met “{connection}”?</value>
   </data>
   <data name="CredentialPin" xml:space="preserve">
     <value>Pincode</value>
   </data>
-  <data name="CredentialQuickUnlock" xml:space="preserve">
-    <value>Snel ontgrendelen gedurende 15 minuten</value>
-  </data>
-  <data name="CredentialQuickHint" xml:space="preserve">
-    <value>Asura houdt deze sessie in het geheugen. Vergrendel de kluis om de sessie eerder te beëindigen.</value>
-  </data>
   <data name="CredentialQuickPin" xml:space="preserve">
-    <value>Maak een pincode van 6–12 cijfers voor Asura</value>
+    <value>Nieuwe pincode</value>
   </data>
   <data name="CredentialMasterInstead" xml:space="preserve">
     <value>Hoofdwachtwoord gebruiken</value>
@@ -550,16 +469,13 @@
     <value>Ontgrendeld</value>
   </data>
   <data name="CredentialLockAction" xml:space="preserve">
-    <value>Vergrendel</value>
+    <value>Vergrendelen</value>
   </data>
   <data name="CredentialKeepUnlocked" xml:space="preserve">
-    <value>Open houden</value>
+    <value>Ontgrendeld houden</value>
   </data>
   <data name="CredentialUnlockTogether" xml:space="preserve">
-    <value>Samen ontgrendelen met {method}</value>
-  </data>
-  <data name="CredentialManagedExternally" xml:space="preserve">
-    <value>Beheerd door de app</value>
+    <value>Alles ontgrendelen met {method}</value>
   </data>
   <data name="CredentialNoSiteLogin" xml:space="preserve">
     <value>Geen resultaat voor deze site</value>
@@ -568,40 +484,277 @@
     <value>Snel ontgrendelen</value>
   </data>
   <data name="CredentialTouchHint" xml:space="preserve">
-    <value>Gebruik Touch ID op deze Mac, ook nadat je Asura opnieuw hebt gestart.</value>
+    <value>Touch ID opent Bitwarden in Asura totdat je dit uitschakelt, ook nadat je Asura hebt afgesloten. Asura bewaart de toegang versleuteld op deze Mac.</value>
   </data>
   <data name="CredentialDisableTouch" xml:space="preserve">
     <value>Touch ID uitschakelen</value>
   </data>
   <data name="CredentialQuickSaveFailed" xml:space="preserve">
-    <value>De instellingen voor snel ontgrendelen konden niet worden opgeslagen. Probeer het opnieuw.</value>
+    <value>Je keuze voor snel ontgrendelen kon niet worden opgeslagen. Probeer het opnieuw.</value>
   </data>
   <data name="CredentialUnlock" xml:space="preserve">
     <value>Ontgrendelen</value>
   </data>
-  <data name="CredentialUnlockFailed" xml:space="preserve">
-    <value>De kluis kon niet worden ontgrendeld. Controleer je inloggegevens en probeer het opnieuw.</value>
+  <data name="CredentialBlockedTitle" xml:space="preserve">
+    <value>Inloggegevens zijn nu niet beschikbaar</value>
+  </data>
+  <data name="CredentialBlockedLocked" xml:space="preserve">
+    <value>Ontgrendel Asura om je inloggegevens te gebruiken.</value>
+  </data>
+  <data name="CredentialBlockedAgent" xml:space="preserve">
+    <value>Er is een agent actief. Je inloggegevens worden hier geopend zodra die klaar is.</value>
+  </data>
+  <data name="CredentialBlockedChat" xml:space="preserve">
+    <value>De agentchat is bezig. Je inloggegevens worden hier geopend zodra die klaar is.</value>
+  </data>
+  <data name="CredentialBlockedCanvas" xml:space="preserve">
+    <value>Ga terug naar je werkruimte om je inloggegevens te gebruiken.</value>
+  </data>
+  <data name="CredentialIdleNotice" xml:space="preserve">
+    <value>“Inloggegevens” wordt binnenkort gesloten om je wachtwoorden te beschermen.</value>
+  </data>
+  <data name="CredentialIdleTime" xml:space="preserve">
+    <value>{seconds, plural, one {Sluit over # seconde.} other {Sluit over # seconden.}}</value>
+  </data>
+  <data name="CredentialStayOpen" xml:space="preserve">
+    <value>Open houden</value>
+  </data>
+  <data name="CredentialWaiting" xml:space="preserve">
+    <value>Wachten op {name}…</value>
+  </data>
+  <data name="CredentialDeleteAsk" xml:space="preserve">
+    <value>Inloggegevens verwijderen…</value>
+  </data>
+  <data name="CredentialDeleteQuestion" xml:space="preserve">
+    <value>“{name}” verwijderen? Asura verwijdert het wachtwoord uit {place}. Je kunt dit niet ongedaan maken.</value>
+  </data>
+  <data name="CredentialDeleteAction" xml:space="preserve">
+    <value>Inloggegevens verwijderen</value>
+  </data>
+  <data name="CredentialRemoveAsk" xml:space="preserve">
+    <value>Verwijderen uit Asura…</value>
+  </data>
+  <data name="CredentialRemoveQuestion" xml:space="preserve">
+    <value>“{name}” verwijderen uit Asura? De inloggegevens blijven in {manager}.</value>
+  </data>
+  <data name="CredentialRemoveManagerQuestion" xml:space="preserve">
+    <value>“{name}” verwijderen uit Asura? Er verandert niets in {manager}.</value>
+  </data>
+  <data name="CredentialRemoveEmptyQuestion" xml:space="preserve">
+    <value>“{name}” verwijderen uit Asura? Er staan geen inloggegevens in.</value>
+  </data>
+  <data name="CredentialRemoveAction" xml:space="preserve">
+    <value>Verwijderen uit Asura</value>
+  </data>
+  <data name="CredentialSignOutAsk" xml:space="preserve">
+    <value>Uitloggen bij Bitwarden…</value>
+  </data>
+  <data name="CredentialSignOutQuestion" xml:space="preserve">
+    <value>Uitloggen bij Bitwarden in alle werkruimten? Hiermee wordt ook snel ontgrendelen uitgeschakeld. Inloggegevens die je hebt toegevoegd, blijven in Asura.</value>
+  </data>
+  <data name="CredentialSignOutAction" xml:space="preserve">
+    <value>Uitloggen</value>
+  </data>
+  <data name="CredentialDiscardQuestion" xml:space="preserve">
+    <value>Invoer verwerpen?</value>
+  </data>
+  <data name="CredentialDiscard" xml:space="preserve">
+    <value>Verwerpen</value>
+  </data>
+  <data name="CredentialKeepEditing" xml:space="preserve">
+    <value>Verder bewerken</value>
+  </data>
+  <data name="CredentialNeedTitle" xml:space="preserve">
+    <value>Voer een titel in.</value>
+  </data>
+  <data name="CredentialNeedAddress" xml:space="preserve">
+    <value>Voer een adres in dat begint met https://.</value>
+  </data>
+  <data name="CredentialNeedUsername" xml:space="preserve">
+    <value>Voer een gebruikersnaam in.</value>
+  </data>
+  <data name="CredentialNeedPassword" xml:space="preserve">
+    <value>Voer een wachtwoord in.</value>
+  </data>
+  <data name="CredentialNeedCode" xml:space="preserve">
+    <value>Voer de code in.</value>
+  </data>
+  <data name="CredentialNeedDigits" xml:space="preserve">
+    <value>Voer de code van 6 tot 8 cijfers in.</value>
+  </data>
+  <data name="CredentialNeedMaster" xml:space="preserve">
+    <value>Voer je Bitwarden-hoofdwachtwoord in.</value>
+  </data>
+  <data name="CredentialNeedPassphrase" xml:space="preserve">
+    <value>Voer de wachtwoordzin voor deze database in.</value>
+  </data>
+  <data name="CredentialNeedEmail" xml:space="preserve">
+    <value>Voer het e-mailadres van je Bitwarden-account in.</value>
+  </data>
+  <data name="CredentialNeedDatabase" xml:space="preserve">
+    <value>Kies een KeePassXC-databasebestand.</value>
+  </data>
+  <data name="CredentialNeedAccount" xml:space="preserve">
+    <value>Kies een 1Password-account.</value>
+  </data>
+  <data name="CredentialNeedLogin" xml:space="preserve">
+    <value>Kies inloggegevens uit {manager} voordat je opslaat.</value>
+  </data>
+  <data name="CredentialNeedKey" xml:space="preserve">
+    <value>Controleer de instelsleutel. Die bevat alleen de letters A tot en met Z en de cijfers 2 tot en met 7.</value>
+  </data>
+  <data name="CredentialNeedText" xml:space="preserve">
+    <value>Verwijder regeleinden en andere verborgen tekens en probeer het opnieuw.</value>
+  </data>
+  <data name="CredentialNameTaken" xml:space="preserve">
+    <value>“{name}” is hier al in gebruik. Kies een andere naam.</value>
+  </data>
+  <data name="CredentialReenterPassword" xml:space="preserve">
+    <value>Voer het wachtwoord opnieuw in. Asura maakt het veld na elke poging leeg.</value>
+  </data>
+  <data name="CredentialReenterPassphrase" xml:space="preserve">
+    <value>Voer de wachtwoordzin opnieuw in. Asura maakt het veld na elke poging leeg.</value>
+  </data>
+  <data name="CredentialReenterCode" xml:space="preserve">
+    <value>Voer de code opnieuw in. Asura maakt het veld na elke poging leeg.</value>
+  </data>
+  <data name="CredentialReenterKey" xml:space="preserve">
+    <value>Voer de instelsleutel opnieuw in. Asura maakt het veld na elke poging leeg.</value>
+  </data>
+  <data name="CredentialMasterRefused" xml:space="preserve">
+    <value>Ontgrendelen is niet gelukt. Controleer je hoofdwachtwoord.</value>
+  </data>
+  <data name="CredentialPassphraseRefused" xml:space="preserve">
+    <value>De database kon niet worden geopend. Controleer de wachtwoordzin en of het bestand er nog is.</value>
+  </data>
+  <data name="CredentialCodeRefused" xml:space="preserve">
+    <value>Bitwarden heeft de code of het wachtwoord niet geaccepteerd. Voer je wachtwoord opnieuw in om een nieuwe code te krijgen.</value>
+  </data>
+  <data name="CredentialCodeExpired" xml:space="preserve">
+    <value>Het inloggen kon niet worden voltooid. Mogelijk is de code verlopen. Voer je wachtwoord opnieuw in om een nieuwe te krijgen.</value>
+  </data>
+  <data name="CredentialAppLocked" xml:space="preserve">
+    <value>KeePassXC is vergrendeld of heeft het verzoek geweigerd. Ontgrendel KeePassXC en probeer het opnieuw.</value>
+  </data>
+  <data name="CredentialBitwardenChanged" xml:space="preserve">
+    <value>Bitwarden is ingelogd met een ander account. Log uit of gebruik het account dat je eerder hebt gekoppeld.</value>
+  </data>
+  <data name="CredentialPairingFailed" xml:space="preserve">
+    <value>De verbinding met KeePassXC kon niet worden bevestigd. Koppel KeePassXC opnieuw.</value>
+  </data>
+  <data name="CredentialOnePasswordClosed" xml:space="preserve">
+    <value>Je 1Password-inloggegevens konden niet worden opgehaald. Ontgrendel 1Password en controleer of “Integrate with 1Password CLI” is ingeschakeld.</value>
+  </data>
+  <data name="CredentialNoAnswer" xml:space="preserve">
+    <value>{manager} gaf geen antwoord. Controleer of {manager} is ingesteld en of je online bent, en probeer het opnieuw.</value>
+  </data>
+  <data name="CredentialToolFor" xml:space="preserve">
+    <value>Asura heeft geen bruikbare opdrachtregeltool van {manager} gevonden. Installeer de tool en probeer het opnieuw.</value>
+  </data>
+  <data name="CredentialToolFolder" xml:space="preserve">
+    <value>Asura heeft geen bruikbare opdrachtregeltool van Bitwarden gevonden. Download de tool van Bitwarden en zet die in {folder}.</value>
+  </data>
+  <data name="CredentialProxyMissing" xml:space="preserve">
+    <value>Asura heeft de benodigde onderdelen van KeePassXC niet gevonden. Installeer KeePassXC of werk het bij en probeer het opnieuw.</value>
+  </data>
+  <data name="CredentialStillMissing" xml:space="preserve">
+    <value>Asura kan de benodigde tool van {manager} nog steeds niet vinden. Voltooi de installatie van de tool en probeer het opnieuw.</value>
+  </data>
+  <data name="CredentialNoAccounts" xml:space="preserve">
+    <value>1Password gaf geen accounts door. Schakel “Integrate with 1Password CLI” in en kies daarna “Accounts zoeken”.</value>
+  </data>
+  <data name="CredentialStillLocked" xml:space="preserve">
+    <value>Nog steeds vergrendeld. Probeer het opnieuw.</value>
+  </data>
+  <data name="CredentialSaveFailed" xml:space="preserve">
+    <value>Deze inloggegevens konden niet worden opgeslagen. Probeer het opnieuw.</value>
+  </data>
+  <data name="CredentialConnectSaveFailed" xml:space="preserve">
+    <value>Deze wachtwoordmanager kon niet worden opgeslagen. Probeer het opnieuw.</value>
+  </data>
+  <data name="CredentialDeleteFailed" xml:space="preserve">
+    <value>Deze inloggegevens konden niet worden verwijderd. Probeer het opnieuw.</value>
+  </data>
+  <data name="CredentialRemoveFailed" xml:space="preserve">
+    <value>Deze inloggegevens konden niet uit Asura worden verwijderd. Probeer het opnieuw.</value>
+  </data>
+  <data name="CredentialRemoveManagerFailed" xml:space="preserve">
+    <value>Deze wachtwoordmanager kon niet worden verwijderd. Verwijder de bijbehorende inloggegevens uit Asura en probeer het opnieuw.</value>
+  </data>
+  <data name="CredentialSignOutFailed" xml:space="preserve">
+    <value>Uitloggen bij Bitwarden is niet gelukt. Controleer je verbinding en probeer het opnieuw.</value>
+  </data>
+  <data name="CredentialLinkFailed" xml:space="preserve">
+    <value>De verbinding kon niet worden bijgewerkt. Mogelijk is deze gewijzigd. Controleer de verbinding en probeer het opnieuw.</value>
+  </data>
+  <data name="CredentialLinkStale" xml:space="preserve">
+    <value>Deze verbinding is gewijzigd nadat je deze inloggegevens hebt gekozen. Kies “Niet meer gebruiken…” en daarna “Gebruiken met verbinding…”.</value>
+  </data>
+  <data name="CredentialFillFailed" xml:space="preserve">
+    <value>De pagina kon niet worden ingevuld. Mogelijk is de pagina gewijzigd of is je wachtwoordmanager vergrendeld. Probeer het opnieuw.</value>
+  </data>
+  <data name="CredentialTestFailed" xml:space="preserve">
+    <value>Verbinding maken met deze inloggegevens is niet gelukt. Controleer de inloggegevens en de verbinding en probeer het opnieuw.</value>
+  </data>
+  <data name="CredentialWrongAccount" xml:space="preserve">
+    <value>Op de pagina staat al een andere gebruikersnaam. Wis die daar of kies andere inloggegevens.</value>
+  </data>
+  <data name="CredentialUnexpected" xml:space="preserve">
+    <value>Asura kon dit niet voltooien. Controleer wat er is gewijzigd en probeer het opnieuw.</value>
+  </data>
+  <data name="CredentialOpenFailed" xml:space="preserve">
+    <value>Je webbrowser kon niet worden geopend. Probeer het opnieuw.</value>
+  </data>
+  <data name="CredentialCodeNext" xml:space="preserve">
+    <value>Inloggegevens ingevuld. Verzend ze op de pagina. Kies “Code invullen” als de pagina om een code vraagt.</value>
+  </data>
+  <data name="CredentialKeepPanel" xml:space="preserve">
+    <value>Blijf in dit paneel tot je de code hebt ingevoerd. Als je in Asura van paneel of tabblad wisselt, wordt het inloggen geannuleerd.</value>
+  </data>
+  <data name="CredentialQuickEnds" xml:space="preserve">
+    <value>Als je ontgrendelt met je hoofdwachtwoord, wordt snel ontgrendelen uitgeschakeld.</value>
+  </data>
+  <data name="CredentialQuickInstead" xml:space="preserve">
+    <value>Snel ontgrendelen gebruiken</value>
+  </data>
+  <data name="CredentialBrowseHint" xml:space="preserve">
+    <value>Ontgrendeld. Kies “{library}” om de inloggegevens te zien.</value>
+  </data>
+  <data name="CredentialRouteHint" xml:space="preserve">
+    <value>Asura vult inloggegevens alleen in als deze werkruimte rechtstreeks verbinding maakt, zonder VPN, proxy of isolatie.</value>
+  </data>
+  <data name="CredentialSignIn" xml:space="preserve">
+    <value>Inloggen…</value>
+  </data>
+  <data name="CredentialNeedsUsername" xml:space="preserve">
+    <value>Deze inloggegevens hebben geen gebruikersnaam. Kies “Gebruikersnaam toevoegen…”.</value>
+  </data>
+  <data name="CredentialNeedsCode" xml:space="preserve">
+    <value>Deze inloggegevens hebben geen eenmalige code. Kies “Bewerken…” om er een toe te voegen.</value>
+  </data>
+  <data name="CredentialUseConnection" xml:space="preserve">
+    <value>Gebruiken met verbinding</value>
+  </data>
+  <data name="CredentialStopUsing" xml:space="preserve">
+    <value>Niet meer gebruiken</value>
   </data>
   <data name="CredentialUseOnce" xml:space="preserve">
-    <value>Veld</value>
+    <value>Wat wordt ingevuld</value>
   </data>
   <data name="CredentialUsedBy" xml:space="preserve">
     <value>Gebruikt door</value>
   </data>
   <data name="CredentialVaultEmpty" xml:space="preserve">
-    <value>Geen beschikbare aanmeldingen in Bitwarden.</value>
+    <value>Geen Bitwarden-inloggegevens om te tonen</value>
   </data>
   <data name="CredentialVaultBrowse" xml:space="preserve">
-    <value>Ontgrendel om aanmeldingen te bekijken. Bitwarden geeft volledige items terug. Asura bewaart alleen samenvattingen zolang dit paneel open is.</value>
+    <value>Ontgrendel Bitwarden om al je inloggegevens te zien.</value>
   </data>
   <data name="CredentialVerification" xml:space="preserve">
     <value>Verificatiecode</value>
   </data>
   <data name="CredentialVerificationHint" xml:space="preserve">
     <value>Voer de code uit je verificatie-app of e-mail in.</value>
-  </data>
-  <data name="CredentialWorkspaceOnly" xml:space="preserve">
-    <value>Alleen {workspace}</value>
   </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Direct. Werkruimteverkeer gebruikt het eigen netwerk van deze computer.</value>
@@ -3542,5 +3695,401 @@
   </data>
   <data name="WorkspacesMenuTerminateItem" xml:space="preserve">
     <value>{name} beëindigen…</value>
+  </data>
+  <data name="CredentialTitle" xml:space="preserve">
+    <value>Inloggegevens</value>
+  </data>
+  <data name="CredentialMore" xml:space="preserve">
+    <value>Meer</value>
+  </data>
+  <data name="CredentialConnectNamed" xml:space="preserve">
+    <value>{manager} koppelen</value>
+  </data>
+  <data name="CredentialChooseManager" xml:space="preserve">
+    <value>Waar bewaar je je inloggegevens?</value>
+  </data>
+  <data name="CredentialInstalled" xml:space="preserve">
+    <value>Geïnstalleerd</value>
+  </data>
+  <data name="CredentialNeedsSetup" xml:space="preserve">
+    <value>Configuratie vereist</value>
+  </data>
+  <data name="CredentialAboutOnePassword" xml:space="preserve">
+    <value>Keur de toegang goed in de 1Password-app.</value>
+  </data>
+  <data name="CredentialAboutBitwarden" xml:space="preserve">
+    <value>Log in met je e-mailadres en hoofdwachtwoord.</value>
+  </data>
+  <data name="CredentialAboutDatabase" xml:space="preserve">
+    <value>Open een databasebestand met de wachtwoordzin.</value>
+  </data>
+  <data name="CredentialAboutBrowser" xml:space="preserve">
+    <value>Vraag de KeePassXC-app om inloggegevens voor de geopende site.</value>
+  </data>
+  <data name="CredentialAboutLocal" xml:space="preserve">
+    <value>Asura bewaart deze inloggegevens zelf. Je hoeft niets in te stellen.</value>
+  </data>
+  <data name="CredentialEmptyTitle" xml:space="preserve">
+    <value>Nog geen inloggegevens</value>
+  </data>
+  <data name="CredentialEmptyBody" xml:space="preserve">
+    <value>Koppel de wachtwoordmanager die je al gebruikt of sla inloggegevens op in Asura.</value>
+  </data>
+  <data name="CredentialEmptySite" xml:space="preserve">
+    <value>Geen inloggegevens voor {site}</value>
+  </data>
+  <data name="CredentialEmptySiteBody" xml:space="preserve">
+    <value>Sla ze hier op of zoek in een wachtwoordmanager.</value>
+  </data>
+  <data name="CredentialEmptySearch" xml:space="preserve">
+    <value>Geen inloggegevens gevonden voor “{query}”</value>
+  </data>
+  <data name="CredentialEmptySearchBody" xml:space="preserve">
+    <value>Controleer de spelling of ontgrendel de wachtwoordmanager waarin ze staan.</value>
+  </data>
+  <data name="CredentialEmptyFavorites" xml:space="preserve">
+    <value>Nog geen favorieten</value>
+  </data>
+  <data name="CredentialEmptyFavoritesBody" xml:space="preserve">
+    <value>Kies de ster bij inloggegevens om ze hier te bewaren.</value>
+  </data>
+  <data name="CredentialEmptyUse" xml:space="preserve">
+    <value>Geen inloggegevens in gebruik</value>
+  </data>
+  <data name="CredentialEmptyUseBody" xml:space="preserve">
+    <value>Inloggegevens voor websites en voor je verbindingen verschijnen hier.</value>
+  </data>
+  <data name="CredentialEmptyManager" xml:space="preserve">
+    <value>Nog niets toegevoegd uit {name}</value>
+  </data>
+  <data name="CredentialEmptyManagerBody" xml:space="preserve">
+    <value>Zoek inloggegevens om ze in Asura te gebruiken. Het wachtwoord blijft in {manager}.</value>
+  </data>
+  <data name="CredentialEmptyLocal" xml:space="preserve">
+    <value>Nog geen inloggegevens in {name}</value>
+  </data>
+  <data name="CredentialEmptyLocalBody" xml:space="preserve">
+    <value>Kies “Nieuwe inloggegevens…” om ze op te slaan.</value>
+  </data>
+  <data name="CredentialVaultEmptyBody" xml:space="preserve">
+    <value>Asura toont inloggegevens voor websites, behalve verwijderde en die waarvoor je hoofdwachtwoord opnieuw nodig is.</value>
+  </data>
+  <data name="CredentialForSite" xml:space="preserve">
+    <value>Voor deze site</value>
+  </data>
+  <data name="CredentialForConnection" xml:space="preserve">
+    <value>Voor deze verbinding</value>
+  </data>
+  <data name="CredentialNotChecked" xml:space="preserve">
+    <value>Nog niet gecontroleerd</value>
+  </data>
+  <data name="CredentialCheck" xml:space="preserve">
+    <value>Inloggegevens zoeken</value>
+  </data>
+  <data name="CredentialNoFileLogins" xml:space="preserve">
+    <value>Deze database bevat geen inloggegevens.</value>
+  </data>
+  <data name="CredentialManagerLocked" xml:space="preserve">
+    <value>{name} ontgrendelen</value>
+  </data>
+  <data name="CredentialManagerOpen" xml:space="preserve">
+    <value>{name} is ontgrendeld</value>
+  </data>
+  <data name="CredentialManagerSignedOut" xml:space="preserve">
+    <value>Je bent uitgelogd bij {name}</value>
+  </data>
+  <data name="CredentialShowLogins" xml:space="preserve">
+    <value>Inloggegevens tonen</value>
+  </data>
+  <data name="CredentialDetails" xml:space="preserve">
+    <value>Details tonen</value>
+  </data>
+  <data name="CredentialStatus" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="CredentialSavedCount" xml:space="preserve">
+    <value>Inloggegevens in Asura</value>
+  </data>
+  <data name="CredentialRemoveBlocked" xml:space="preserve">
+    <value>Als je {name} wilt verwijderen, verwijder dan eerst de bijbehorende inloggegevens uit Asura.</value>
+  </data>
+  <data name="CredentialRemoveLocked" xml:space="preserve">
+    <value>Als je {name} wilt verwijderen, ontgrendel {name} dan eerst.</value>
+  </data>
+  <data name="CredentialQuickOff" xml:space="preserve">
+    <value>Asura vraagt elke keer om je hoofdwachtwoord.</value>
+  </data>
+  <data name="CredentialQuickPinHint" xml:space="preserve">
+    <value>Deze pincode opent Bitwarden in Asura 15 minuten lang. De toegang eindigt eerder als je Bitwarden hier vergrendelt of Asura afsluit.</value>
+  </data>
+  <data name="CredentialQuickSensorHint" xml:space="preserve">
+    <value>{method} opent Bitwarden in Asura 15 minuten lang. De toegang eindigt eerder als je Bitwarden hier vergrendelt of Asura afsluit.</value>
+  </data>
+  <data name="CredentialQuickKeepHint" xml:space="preserve">
+    <value>Iedereen die deze computer gebruikt, kan Bitwarden in Asura 15 minuten lang openen. De toegang eindigt eerder als je Bitwarden hier vergrendelt of Asura afsluit.</value>
+  </data>
+  <data name="CredentialFillQuestion" xml:space="preserve">
+    <value>Deze inloggegevens invullen op {site}?</value>
+  </data>
+  <data name="CredentialFillUsernameQuestion" xml:space="preserve">
+    <value>De gebruikersnaam invullen op {site}?</value>
+  </data>
+  <data name="CredentialFillCodeQuestion" xml:space="preserve">
+    <value>De code invullen op {site}?</value>
+  </data>
+  <data name="CredentialTestQuestion" xml:space="preserve">
+    <value>Deze inloggegevens testen met {site}?</value>
+  </data>
+  <data name="CredentialWillFill" xml:space="preserve">
+    <value>Wordt ingevuld</value>
+  </data>
+  <data name="CredentialFrom" xml:space="preserve">
+    <value>Afkomstig uit</value>
+  </data>
+  <data name="CredentialSuggested" xml:space="preserve">
+    <value>KeePassXC heeft deze inloggegevens gekozen volgens eigen regels, die ook andere sites kunnen omvatten. Controleer of dit de juiste zijn.</value>
+  </data>
+  <data name="CredentialSiteDiffers" xml:space="preserve">
+    <value>Deze inloggegevens zijn voor {saved}. Je bent op {current}, dus Asura vult ze hier niet in.</value>
+  </data>
+  <data name="CredentialUseInvite" xml:space="preserve">
+    <value>Kies “Gebruiken met verbinding…” om deze inloggegevens als eerste bij deze verbinding te tonen. Dit geldt alleen in deze werkruimte.</value>
+  </data>
+  <data name="CredentialTestUse" xml:space="preserve">
+    <value>Testen…</value>
+  </data>
+  <data name="CredentialAddNow" xml:space="preserve">
+    <value>Toevoegen aan Asura</value>
+  </data>
+  <data name="CredentialManualAsk" xml:space="preserve">
+    <value>Handmatig invoeren…</value>
+  </data>
+  <data name="CredentialConnectTitle" xml:space="preserve">
+    <value>Wachtwoordmanager koppelen</value>
+  </data>
+  <data name="CredentialFindTitle" xml:space="preserve">
+    <value>Inloggegevens zoeken</value>
+  </data>
+  <data name="CredentialFavorites" xml:space="preserve">
+    <value>Favorieten</value>
+  </data>
+  <data name="CredentialFavorite" xml:space="preserve">
+    <value>Favoriet</value>
+  </data>
+  <data name="CredentialAddFavorite" xml:space="preserve">
+    <value>Toevoegen aan favorieten</value>
+  </data>
+  <data name="CredentialRemoveFavorite" xml:space="preserve">
+    <value>Verwijderen uit favorieten</value>
+  </data>
+  <data name="CredentialLoginTitle" xml:space="preserve">
+    <value>Titel</value>
+  </data>
+  <data name="CredentialWebsite" xml:space="preserve">
+    <value>Website</value>
+  </data>
+  <data name="CredentialNoResults" xml:space="preserve">
+    <value>Geen inloggegevens gevonden</value>
+  </data>
+  <data name="CredentialEmptyAdded" xml:space="preserve">
+    <value>Nog niets toegevoegd aan Asura</value>
+  </data>
+  <data name="CredentialEmptyAddedBody" xml:space="preserve">
+    <value>Kies een wachtwoordmanager om de inloggegevens daarin te zoeken, of kies “Nieuwe inloggegevens…”.</value>
+  </data>
+  <data name="CredentialNeverSaved" xml:space="preserve">
+    <value>Asura slaat je hoofdwachtwoord nooit op.</value>
+  </data>
+  <data name="CredentialUsernameNext" xml:space="preserve">
+    <value>Gebruikersnaam ingevuld. Ga verder op de pagina en kies daarna “Inloggegevens invullen”.</value>
+  </data>
+  <data name="CredentialUsernameFilled" xml:space="preserve">
+    <value>Gebruikersnaam ingevuld. Ga verder op de pagina.</value>
+  </data>
+  <data name="CredentialLoginFilled" xml:space="preserve">
+    <value>Inloggegevens ingevuld. Ga verder op de pagina.</value>
+  </data>
+  <data name="CredentialCodeFilled" xml:space="preserve">
+    <value>Code ingevuld. Ga verder op de pagina.</value>
+  </data>
+  <data name="CredentialDeleted" xml:space="preserve">
+    <value>Inloggegevens verwijderd.</value>
+  </data>
+  <data name="CredentialRemoved" xml:space="preserve">
+    <value>“{name}” staat niet meer in Asura.</value>
+  </data>
+  <data name="CredentialChooseSaved" xml:space="preserve">
+    <value>Opgeslagen inloggegevens kiezen</value>
+  </data>
+  <data name="CredentialConnectTip" xml:space="preserve">
+    <value>Een wachtwoordmanager koppelen</value>
+  </data>
+  <data name="CredentialScopeAll" xml:space="preserve">
+    <value>Alle werkruimten</value>
+  </data>
+  <data name="CredentialThisWorkspace" xml:space="preserve">
+    <value>Deze werkruimte</value>
+  </data>
+  <data name="CredentialKeePassApp" xml:space="preserve">
+    <value>KeePassXC-app</value>
+  </data>
+  <data name="CredentialKeePassFile" xml:space="preserve">
+    <value>KeePassXC-bestand</value>
+  </data>
+  <data name="CredentialCodeSet" xml:space="preserve">
+    <value>Ingesteld</value>
+  </data>
+  <data name="CredentialCodeExpires" xml:space="preserve">
+    <value>{seconds, plural, one {Code verloopt over # seconde.} other {Code verloopt over # seconden.}}</value>
+  </data>
+  <data name="CredentialConnectionsTitle" xml:space="preserve">
+    <value>Verbindingen</value>
+  </data>
+  <data name="CredentialConnection" xml:space="preserve">
+    <value>Verbinding</value>
+  </data>
+  <data name="CredentialDatabasePanel" xml:space="preserve">
+    <value>Database</value>
+  </data>
+  <data name="CredentialBrowserPanel" xml:space="preserve">
+    <value>Browser</value>
+  </data>
+  <data name="CredentialLibraryTitle" xml:space="preserve">
+    <value>Inloggegevens beheren</value>
+  </data>
+  <data name="CredentialLinkStopped" xml:space="preserve">
+    <value>De verbinding gebruikt deze inloggegevens niet meer.</value>
+  </data>
+  <data name="CredentialUnlocksOnUse" xml:space="preserve">
+    <value>Wordt bij gebruik ontgrendeld</value>
+  </data>
+  <data name="CredentialUnlockFirst" xml:space="preserve">
+    <value>Je inloggegevens zijn vergrendeld. Ontgrendel ze en probeer het opnieuw.</value>
+  </data>
+  <data name="CredentialLoginHeading" xml:space="preserve">
+    <value>Inloggegevens</value>
+  </data>
+  <data name="CredentialNewLoginTitle" xml:space="preserve">
+    <value>Nieuwe inloggegevens</value>
+  </data>
+  <data name="CredentialNewLoginTip" xml:space="preserve">
+    <value>Nieuwe inloggegevens</value>
+  </data>
+  <data name="CredentialEditTitle" xml:space="preserve">
+    <value>Inloggegevens bewerken</value>
+  </data>
+  <data name="CredentialCheckAgain" xml:space="preserve">
+    <value>Opnieuw controleren</value>
+  </data>
+  <data name="CredentialPasskeyTitle" xml:space="preserve">
+    <value>Passkey gebruiken</value>
+  </data>
+  <data name="CredentialOpenBrowser" xml:space="preserve">
+    <value>Browser openen</value>
+  </data>
+  <data name="CredentialFile" xml:space="preserve">
+    <value>Databasebestand</value>
+  </data>
+  <data name="CredentialChooseFile" xml:space="preserve">
+    <value>Een bestand kiezen</value>
+  </data>
+  <data name="CredentialChooseFileTitle" xml:space="preserve">
+    <value>KeePassXC-database kiezen</value>
+  </data>
+  <data name="CredentialPassphrase" xml:space="preserve">
+    <value>Wachtwoordzin van database</value>
+  </data>
+  <data name="CredentialFilter" xml:space="preserve">
+    <value>Te tonen inloggegevens</value>
+  </data>
+  <data name="CredentialPinField" xml:space="preserve">
+    <value>Pincode voor snel ontgrendelen</value>
+  </data>
+  <data name="CredentialRepeatPin" xml:space="preserve">
+    <value>Pincode herhalen</value>
+  </data>
+  <data name="CredentialPinRule" xml:space="preserve">
+    <value>De pincode moet 6 tot 12 cijfers hebben.</value>
+  </data>
+  <data name="CredentialPinMismatch" xml:space="preserve">
+    <value>De pincodes komen niet overeen. Herhaal de pincode nog eens.</value>
+  </data>
+  <data name="CredentialPinRefused" xml:space="preserve">
+    <value>Ontgrendelen met deze pincode is niet gelukt. Probeer het opnieuw.</value>
+  </data>
+  <data name="CredentialUnlockWith" xml:space="preserve">
+    <value>Ontgrendelen met {method}</value>
+  </data>
+  <data name="CredentialNoLongerMatches" xml:space="preserve">
+    <value>Deze inloggegevens horen niet meer bij de geopende site. Zoek ze opnieuw.</value>
+  </data>
+  <data name="CredentialTouchOff" xml:space="preserve">
+    <value>Touch ID opent Bitwarden in Asura niet meer.</value>
+  </data>
+  <data name="CredentialWorking" xml:space="preserve">
+    <value>Bezig…</value>
+  </data>
+  <data name="CredentialLoadFailed" xml:space="preserve">
+    <value>Je inloggegevens konden niet worden geopend. Sluit “Inloggegevens” en probeer het opnieuw.</value>
+  </data>
+  <data name="CredentialCantSave" xml:space="preserve">
+    <value>Asura kan nu geen inloggegevens opslaan. Ontgrendel {store} en probeer het opnieuw.</value>
+  </data>
+  <data name="CredentialSaved" xml:space="preserve">
+    <value>Inloggegevens opgeslagen.</value>
+  </data>
+  <data name="CredentialAdded" xml:space="preserve">
+    <value>Toegevoegd aan Asura.</value>
+  </data>
+  <data name="CredentialConnect" xml:space="preserve">
+    <value>Koppelen</value>
+  </data>
+  <data name="CredentialVerify" xml:space="preserve">
+    <value>Inloggen</value>
+  </data>
+  <data name="CredentialVerificationTitle" xml:space="preserve">
+    <value>Verificatiecode</value>
+  </data>
+  <data name="CredentialFindAccounts" xml:space="preserve">
+    <value>Accounts zoeken</value>
+  </data>
+  <data name="CredentialSignedOut" xml:space="preserve">
+    <value>Uitgelogd</value>
+  </data>
+  <data name="CredentialSignOutDone" xml:space="preserve">
+    <value>Je bent uitgelogd bij Bitwarden.</value>
+  </data>
+  <data name="CredentialRefresh" xml:space="preserve">
+    <value>Inloggegevens vernieuwen</value>
+  </data>
+  <data name="CredentialReadOnly" xml:space="preserve">
+    <value>Asura wijzigt dit bestand nooit.</value>
+  </data>
+  <data name="CredentialTest" xml:space="preserve">
+    <value>Verbinding testen</value>
+  </data>
+  <data name="CredentialTestPassed" xml:space="preserve">
+    <value>De inloggegevens werken. Dit paneel blijft zonder verbinding.</value>
+  </data>
+  <data name="CredentialCanBeUsedWith" xml:space="preserve">
+    <value>Te gebruiken met</value>
+  </data>
+  <data name="CredentialFillsOn" xml:space="preserve">
+    <value>Wordt ingevuld op</value>
+  </data>
+  <data name="CredentialSiteTip" xml:space="preserve">
+    <value>Inloggegevens voor deze site</value>
+  </data>
+  <data name="CredentialSiteMenu" xml:space="preserve">
+    <value>Inloggegevens voor deze site</value>
+  </data>
+  <data name="CredentialAddFavoriteTip" xml:space="preserve">
+    <value>Toevoegen aan favorieten</value>
+  </data>
+  <data name="CredentialRemoveFavoriteTip" xml:space="preserve">
+    <value>Verwijderen uit favorieten</value>
+  </data>
+  <data name="CredentialFindTip" xml:space="preserve">
+    <value>Inloggegevens zoeken</value>
   </data>
 </root>

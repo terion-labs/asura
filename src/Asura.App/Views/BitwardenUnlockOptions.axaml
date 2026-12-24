@@ -6,27 +6,29 @@
     xmlns:icons="using:FluentIcons.Avalonia"
     xmlns:controls="using:Asura.App.Controls"
     HorizontalContentAlignment="Stretch" IsVisible="False">
-  <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
-    <Grid x:Name="Setup" ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}" Margin="{controls:Inset Top=Sm}">
-      <TextBlock x:Name="MethodLabel" Classes="detail" TextWrapping="Wrap" Text="{x:Static v:WorkspacesText.CredentialUnlockMethod}" VerticalAlignment="Center" />
-      <ComboBox Grid.Column="1" x:Name="Method" SelectionChanged="OnMethod" MaxWidth="{controls:TextScaled 190}"
-          AutomationProperties.Name="{Binding #MethodLabel.Text}" />
-    </Grid>
-    <TextBlock x:Name="Hint" Classes="detail" TextWrapping="Wrap" IsVisible="False" Text="{x:Static v:WorkspacesText.CredentialQuickHint}" />
-    <StackPanel x:Name="Digits" Spacing="{DynamicResource ShellSpaceXs}" IsVisible="False">
-      <TextBlock x:Name="PinLabel" Classes="detail" />
-      <TextBox x:Name="Pin" PasswordChar="●" IsUndoEnabled="False" MaxLength="12" KeyDown="OnPinKey"
-          AutomationProperties.Name="{x:Static v:ShellText.LockPinLabel}" />
+  <StackPanel Spacing="{DynamicResource ShellSpaceMd}">
+    <StackPanel x:Name="Setup" Spacing="{DynamicResource ShellSpaceSm}">
+      <controls:LabeledField x:Name="MethodField" Label="{x:Static v:WorkspacesText.CredentialUnlockMethod}">
+        <ComboBox x:Name="Method" HorizontalAlignment="Stretch" SelectionChanged="OnMethod"
+            AutomationProperties.Name="{Binding #MethodField.Label}" />
+      </controls:LabeledField>
+      <TextBlock x:Name="Hint" Classes="Secondary" IsVisible="False" />
+    </StackPanel>
+    <StackPanel x:Name="Digits" Spacing="{DynamicResource ShellSpaceMd}" IsVisible="False">
+      <controls:LabeledField x:Name="PinField" controls:FieldValidation.For="Pin">
+        <TextBox x:Name="Pin" PasswordChar="●" IsUndoEnabled="False" MaxLength="12" KeyDown="OnPinKey"
+            AutomationProperties.Name="{x:Static v:WorkspacesText.CredentialPinField}" />
+      </controls:LabeledField>
       <TextBox x:Name="Repeat" PasswordChar="●" IsUndoEnabled="False" MaxLength="12" KeyDown="OnPinKey"
-          PlaceholderText="{x:Static v:SettingsText.SecurityRepeatPINWatermark}"
-          AutomationProperties.Name="{x:Static v:SettingsText.SecurityRepeatPINWatermark}" />
+          PlaceholderText="{x:Static v:WorkspacesText.CredentialRepeatPin}"
+          AutomationProperties.Name="{x:Static v:WorkspacesText.CredentialRepeatPin}" />
     </StackPanel>
     <Grid x:Name="Sensor" IsVisible="False" ColumnDefinitions="Auto,*" ColumnSpacing="{DynamicResource ShellSpaceSm}">
-      <icons:SymbolIcon Symbol="Fingerprint" FontSize="{controls:TextScaled 22}" Foreground="{DynamicResource ShellCredentialInfoBrush}" />
+      <icons:SymbolIcon Symbol="Fingerprint" FontSize="{DynamicResource ShellIconSizeMd}" />
       <TextBlock Grid.Column="1" x:Name="SensorLabel" TextWrapping="Wrap" VerticalAlignment="Center" />
     </Grid>
     <Button x:Name="Fallback" IsVisible="False" Classes="TextButton" HorizontalAlignment="Left" Click="OnFallback">
-      <TextBlock TextWrapping="Wrap" Text="{x:Static v:WorkspacesText.CredentialMasterInstead}" />
+      <TextBlock x:Name="FallbackText" TextWrapping="Wrap" />
     </Button>
   </StackPanel>
 </UserControl>

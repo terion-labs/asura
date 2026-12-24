@@ -1,5 +1,6 @@
 // Called only in the main frame's isolated world. Inspection returns three bits.
 // Preparation returns a closure over the chosen DOM nodes, never their values.
+// The closure answers true, false, or "account" when the page has another username.
 function credentialForms(origin, kind) {
     const page = document, url = location.href;
     const focused = Object.getOwnPropertyDescriptor(Document.prototype, "activeElement").get;
@@ -170,13 +171,13 @@ function credentialForms(origin, kind) {
             if (!/^\d+$/.test(value) || value.length !== target.fields.length) return false;
             edits = target.fields.map((field, index) => [field, value[index]]);
         } else if (kind === "password" && username && account) {
-            if (account.value && account.value !== username) return false;
+            if (account.value && account.value !== username) return "account";
             if (!account.value) {
                 if (!describe(account).writable) return false;
                 edits.unshift([account, username]);
             }
         } else if (kind === "username" && primary.value && primary.value !== value) {
-            return false;
+            return "account";
         }
         // Validate every value before changing any control. Notify the site only
         // once both halves of a login have been written. Never focus or submit.

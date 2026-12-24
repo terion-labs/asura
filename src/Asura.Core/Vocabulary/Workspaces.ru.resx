@@ -238,22 +238,19 @@
     <value>Это подключение больше недоступно. Выберите другое подключение.</value>
   </data>
   <data name="CredentialAccount" xml:space="preserve">
-    <value>ID учётной записи</value>
-  </data>
-  <data name="CredentialAccountChanged" xml:space="preserve">
-    <value>Эта учётная запись не соответствует сохранённому хранилищу.</value>
+    <value>Учётная запись</value>
   </data>
   <data name="CredentialAccountHint" xml:space="preserve">
-    <value>Включите интеграцию с настольным приложением в 1Password, затем обновите список учётных записей.</value>
+    <value>В 1Password откройте «Настройки» › «Разработчик» и включите функцию «Интеграция с 1Password CLI».</value>
   </data>
   <data name="CredentialAddStore" xml:space="preserve">
-    <value>Добавить хранилище</value>
+    <value>Подключить менеджер паролей…</value>
   </data>
   <data name="CredentialAddress" xml:space="preserve">
-    <value>HTTPS</value>
+    <value>https://example.com</value>
   </data>
   <data name="CredentialAllEntries" xml:space="preserve">
-    <value>Все записи</value>
+    <value>Все данные для входа</value>
   </data>
   <data name="CredentialAllWorkspaces" xml:space="preserve">
     <value>Все рабочие пространства</value>
@@ -262,28 +259,16 @@
     <value>Bitwarden</value>
   </data>
   <data name="CredentialBitwardenHint" xml:space="preserve">
-    <value>Откройте запись в браузере, затем введите здесь пароль или код. Asura не сохранит введённое значение.</value>
-  </data>
-  <data name="CredentialBitwardenLink" xml:space="preserve">
-    <value>Ссылка на запись Bitwarden</value>
+    <value>Откройте данные для входа в Bitwarden, затем введите здесь пароль или код. Asura не сохраняет то, что вы вводите.</value>
   </data>
   <data name="CredentialBitwardenOpen" xml:space="preserve">
-    <value>Открыть запись в Bitwarden</value>
+    <value>Открыть в Bitwarden</value>
   </data>
   <data name="CredentialBitwardenSignIn" xml:space="preserve">
-    <value>Войдите через Bitwarden CLI. Asura оставляет хранилище разблокированным, только пока открыта эта панель.</value>
-  </data>
-  <data name="CredentialBrowserHint" xml:space="preserve">
-    <value>Выберите данные для входа на этот сайт.</value>
+    <value>Войдите в Bitwarden, чтобы использовать здесь его данные для входа.</value>
   </data>
   <data name="CredentialCode" xml:space="preserve">
     <value>Одноразовый код</value>
-  </data>
-  <data name="CredentialCodeTime" xml:space="preserve">
-    <value>Срок действия кода истекает через {seconds} с.</value>
-  </data>
-  <data name="CredentialConnectFailed" xml:space="preserve">
-    <value>Не удалось подключиться. Проверьте сеть и менеджер паролей и повторите попытку.</value>
   </data>
   <data name="CredentialConnections" xml:space="preserve">
     <value>Подключения…</value>
@@ -292,25 +277,16 @@
     <value>PostgreSQL</value>
   </data>
   <data name="CredentialDatabaseHint" xml:space="preserve">
-    <value>Протестируйте подключение с проверкой сертификата TLS. Панель останется отключённой.</value>
-  </data>
-  <data name="CredentialDeletePrompt" xml:space="preserve">
-    <value>Удалить эти данные для входа из Asura?</value>
-  </data>
-  <data name="CredentialDisconnectPrompt" xml:space="preserve">
-    <value>Выйти из Bitwarden во всех рабочих пространствах этого профиля Asura? Сохранённые данные для входа останутся связанными.</value>
+    <value>Asura один раз войдёт через проверенное зашифрованное подключение, а затем отключится.</value>
   </data>
   <data name="CredentialEmail" xml:space="preserve">
     <value>Адрес электронной почты</value>
   </data>
   <data name="CredentialEntryCount" xml:space="preserve">
-    <value>Записи · {count, number}</value>
-  </data>
-  <data name="CredentialFailed" xml:space="preserve">
-    <value>Не удалось использовать эти данные для входа. Проверьте запись и разблокируйте её хранилище.</value>
+    <value>Данные для входа: {count, number}</value>
   </data>
   <data name="CredentialFill" xml:space="preserve">
-    <value>Заполнить</value>
+    <value>Подставить данные</value>
   </data>
   <data name="CredentialFillCode" xml:space="preserve">
     <value>Подставить код</value>
@@ -319,25 +295,22 @@
     <value>Подставить имя пользователя</value>
   </data>
   <data name="CredentialFindHint" xml:space="preserve">
-    <value>Выберите данные для входа, которые хотите связать. Пароль останется в менеджере паролей.</value>
+    <value>Выберите данные для входа, которые хотите добавить. Пароль останется в менеджере паролей.</value>
   </data>
   <data name="CredentialFindLogin" xml:space="preserve">
-    <value>Найти данные для входа</value>
+    <value>Найти данные для входа…</value>
   </data>
   <data name="CredentialFormHint" xml:space="preserve">
-    <value>Заполнить без отправки. Страница может прочитать эти значения.</value>
+    <value>Asura заполнит эту форму, но не отправит её. Страница сможет прочитать подставленные данные. После этого ИИ-агенты не смогут использовать эту панель браузера.</value>
   </data>
   <data name="CredentialHint" xml:space="preserve">
-    <value>Откройте страницу входа по HTTPS или выберите сохранённое подключение PostgreSQL.</value>
+    <value>Чтобы использовать данные для входа, откройте страницу входа с адресом https:// или подключение PostgreSQL.</value>
   </data>
   <data name="CredentialInUse" xml:space="preserve">
     <value>Используются</value>
   </data>
   <data name="CredentialIncorrectEntry" xml:space="preserve">
-    <value>Проверьте данные для входа и ключ настройки.</value>
-  </data>
-  <data name="CredentialItem" xml:space="preserve">
-    <value>ID хранилища / ID записи</value>
+    <value>Asura не может сохранить эти сведения. Проверьте каждое поле и повторите попытку.</value>
   </data>
   <data name="CredentialKeePass" xml:space="preserve">
     <value>KeePassXC</value>
@@ -346,34 +319,28 @@
     <value>Оставьте поле пустым, чтобы сохранить текущий пароль.</value>
   </data>
   <data name="CredentialKeepassChoose" xml:space="preserve">
-    <value>Выберите базу данных и введите её парольную фразу, чтобы просмотреть данные для входа.</value>
+    <value>Выберите файл базы данных KeePassXC и введите её кодовую фразу.</value>
   </data>
   <data name="CredentialLibrary" xml:space="preserve">
-    <value>Хранилища и записи</value>
+    <value>Управлять данными для входа</value>
   </data>
   <data name="CredentialLink" xml:space="preserve">
-    <value>Привязать к подключению…</value>
+    <value>Использовать с подключением…</value>
   </data>
   <data name="CredentialLinkHint" xml:space="preserve">
-    <value>Эта привязка доступна только в этом рабочем пространстве.</value>
+    <value>Действует только в этом рабочем пространстве.</value>
   </data>
   <data name="CredentialLinkLogin" xml:space="preserve">
-    <value>Связать данные для входа</value>
+    <value>Добавить в Asura…</value>
   </data>
   <data name="CredentialLinkReview" xml:space="preserve">
-    <value>Привязать эти данные для входа?</value>
+    <value>Использовать эти данные для входа с «{connection}»?</value>
   </data>
   <data name="CredentialLinkSaved" xml:space="preserve">
-    <value>Данные для входа привязаны.</value>
-  </data>
-  <data name="CredentialLinkedItems" xml:space="preserve">
-    <value>Связанные элементы</value>
+    <value>Подключение теперь использует эти данные для входа.</value>
   </data>
   <data name="CredentialLocalOnly" xml:space="preserve">
-    <value>Только учётные данные Asura</value>
-  </data>
-  <data name="CredentialLock" xml:space="preserve">
-    <value>Заблокировать хранилище</value>
+    <value>Asura хранит эти данные для входа в {store}.</value>
   </data>
   <data name="CredentialLockAll" xml:space="preserve">
     <value>Заблокировать все</value>
@@ -382,55 +349,37 @@
     <value>Заблокировано</value>
   </data>
   <data name="CredentialLockedStore" xml:space="preserve">
-    <value>Разблокируйте, чтобы увидеть записи.</value>
+    <value>Разблокируйте, чтобы увидеть данные для входа.</value>
   </data>
   <data name="CredentialLogin" xml:space="preserve">
     <value>Данные для входа</value>
-  </data>
-  <data name="CredentialLoginReview" xml:space="preserve">
-    <value>Заполнить данные для входа?</value>
   </data>
   <data name="CredentialManual" xml:space="preserve">
     <value>Ввести вручную</value>
   </data>
   <data name="CredentialManualHint" xml:space="preserve">
-    <value>Заполните форму, не сохраняя данные для входа.</value>
+    <value>Asura заполнит эту форму, но не сохранит и не отправит её. Страница сможет прочитать подставленные данные.</value>
   </data>
   <data name="CredentialMasterPassword" xml:space="preserve">
     <value>Мастер-пароль</value>
-  </data>
-  <data name="CredentialMatchedSite" xml:space="preserve">
-    <value>Подходящий сайт</value>
   </data>
   <data name="CredentialMissingHint" xml:space="preserve">
     <value>Добавьте имя пользователя, чтобы заполнять оба поля сразу.</value>
   </data>
   <data name="CredentialMissingUsername" xml:space="preserve">
-    <value>Добавить имя пользователя</value>
+    <value>Добавить имя пользователя…</value>
   </data>
   <data name="CredentialNewLogin" xml:space="preserve">
-    <value>Новые данные для входа</value>
+    <value>Новые данные для входа…</value>
   </data>
   <data name="CredentialNoAccount" xml:space="preserve">
     <value>Без имени пользователя</value>
   </data>
   <data name="CredentialNoConnections" xml:space="preserve">
-    <value>В этом рабочем пространстве нет подходящих подключений PostgreSQL.</value>
-  </data>
-  <data name="CredentialNoEntry" xml:space="preserve">
-    <value>В этом разделе нет записей.</value>
+    <value>Данных для входа в PostgreSQL пока нет. Откройте сохранённое подключение PostgreSQL и нажмите «Новые данные для входа…».</value>
   </data>
   <data name="CredentialNoForm" xml:space="preserve">
-    <value>Не удалось найти подходящую форму входа. Если форм несколько, выберите поле и повторите попытку.</value>
-  </data>
-  <data name="CredentialNoLink" xml:space="preserve">
-    <value>Нет связанных подключений</value>
-  </data>
-  <data name="CredentialNoMatches" xml:space="preserve">
-    <value>Для этого сайта нет сохранённых данных для входа.</value>
-  </data>
-  <data name="CredentialNoStores" xml:space="preserve">
-    <value>Добавьте хранилище, чтобы сохранять и упорядочивать данные для входа.</value>
+    <value>Asura не удалось найти форму входа для заполнения. Щёлкните поле на странице и нажмите «Проверить ещё раз».</value>
   </data>
   <data name="CredentialNotes" xml:space="preserve">
     <value>Заметки</value>
@@ -439,106 +388,76 @@
     <value>1Password</value>
   </data>
   <data name="CredentialOnlyLinked" xml:space="preserve">
-    <value>Только записи, связанные в Asura</value>
+    <value>Показаны только данные для входа, добавленные в Asura.</value>
   </data>
   <data name="CredentialOpenSite" xml:space="preserve">
-    <value>Откройте сайт по HTTPS в панели браузера, чтобы найти данные для входа на него.</value>
-  </data>
-  <data name="CredentialOtpReview" xml:space="preserve">
-    <value>Подставить код?</value>
+    <value>Откройте сайт с адресом https:// в панели браузера, затем найдите здесь данные для входа на него.</value>
   </data>
   <data name="CredentialOtpSecret" xml:space="preserve">
-    <value>Ключ настройки (Base32)</value>
+    <value>Ключ настройки</value>
   </data>
   <data name="CredentialPairHint" xml:space="preserve">
-    <value>Откройте базу данных в KeePassXC, включите интеграцию с браузером и подтвердите подключение в KeePassXC.</value>
+    <value>В KeePassXC откройте базу данных и включите интеграцию с браузерами. Затем KeePassXC попросит вас одобрить подключение Asura.</value>
   </data>
   <data name="CredentialPasskey" xml:space="preserve">
-    <value>Использовать ключ доступа в браузере по умолчанию</value>
+    <value>Использовать ключ доступа в браузере…</value>
   </data>
   <data name="CredentialPasskeyNote" xml:space="preserve">
-    <value>Сайт откроется в браузере по умолчанию. Вы останетесь в системе только в этом браузере.</value>
+    <value>Сайт откроется в браузере по умолчанию. Вы войдёте на него там, а не в Asura.</value>
   </data>
   <data name="CredentialPath" xml:space="preserve">
-    <value>Группа / запись</value>
-  </data>
-  <data name="CredentialProvider" xml:space="preserve">
-    <value>Менеджер паролей</value>
+    <value>Расположение в KeePassXC</value>
   </data>
   <data name="CredentialRemoveCode" xml:space="preserve">
     <value>Удалить одноразовый код</value>
   </data>
-  <data name="CredentialRemoveStore" xml:space="preserve">
-    <value>Удалить хранилище</value>
-  </data>
-  <data name="CredentialRemoveStorePrompt" xml:space="preserve">
-    <value>Удалить это хранилище из Asura?</value>
-  </data>
   <data name="CredentialReviewUse" xml:space="preserve">
-    <value>Проверить…</value>
+    <value>Подставить…</value>
   </data>
   <data name="CredentialScope" xml:space="preserve">
     <value>Где доступно</value>
   </data>
   <data name="CredentialSearch" xml:space="preserve">
-    <value>Поиск учётных данных</value>
+    <value>Поиск данных для входа</value>
   </data>
   <data name="CredentialSearchHint" xml:space="preserve">
-    <value>Ищите по названию или сайту. Bitwarden отправляет каждую найденную запись целиком. Asura сохраняет только выбранные данные для входа.</value>
+    <value>Bitwarden присылает каждое совпадение целиком. Asura сохраняет сведения только о тех данных для входа, которые вы выберете.</value>
   </data>
   <data name="CredentialSearchSite" xml:space="preserve">
-    <value>Найти этот сайт</value>
+    <value>Найти для этого сайта</value>
   </data>
   <data name="CredentialServer" xml:space="preserve">
     <value>Сервер</value>
   </data>
-  <data name="CredentialShowAll" xml:space="preserve">
-    <value>Показать все записи</value>
-  </data>
   <data name="CredentialShowingUnlocked" xml:space="preserve">
-    <value>Показаны разблокированные источники</value>
+    <value>Разблокируйте менеджер паролей, чтобы увидеть все его данные для входа.</value>
   </data>
   <data name="CredentialSiteHint" xml:space="preserve">
-    <value>Asura подставляет эти данные только на этом сайте. Страница может прочитать введённые значения.</value>
+    <value>Asura подставляет эти данные для входа только на этом сайте.</value>
   </data>
   <data name="CredentialSiteLookupHint" xml:space="preserve">
-    <value>Найдите текущий сайт в KeePassXC. Программа может вернуть пароли для нескольких записей. Asura отбрасывает их и при заполнении формы снова запрашивает выбранный пароль.</value>
+    <value>KeePassXC присылает совпадения вместе с паролями. Asura отбрасывает эти пароли и снова запрашивает выбранный вами, когда подставляет данные.</value>
   </data>
   <data name="CredentialSources" xml:space="preserve">
-    <value>Источники</value>
+    <value>Менеджеры паролей</value>
   </data>
   <data name="CredentialStore" xml:space="preserve">
-    <value>Хранилище</value>
-  </data>
-  <data name="CredentialStoreError" xml:space="preserve">
-    <value>Проверьте название хранилища и параметры подключения.</value>
-  </data>
-  <data name="CredentialToolMissing" xml:space="preserve">
-    <value>Установите инструмент командной строки менеджера паролей и повторите попытку.</value>
+    <value>Менеджер паролей</value>
   </data>
   <data name="CredentialToolSetup" xml:space="preserve">
-    <value>Настроить CLI…</value>
-  </data>
-  <data name="CredentialUnavailableManager" xml:space="preserve">
-    <value>Чтобы подключить это хранилище, установите менеджер паролей и его утилиту командной строки.</value>
+    <value>Как установить</value>
   </data>
   <data name="CredentialUnlink" xml:space="preserve">
-    <value>Отвязать…</value>
+    <value>Больше не использовать…</value>
   </data>
   <data name="CredentialUnlinkReview" xml:space="preserve">
-    <value>Отвязать эти данные для входа?</value>
+    <value>Больше не использовать эти данные для входа с «{connection}»?</value>
   </data>
   <data name="CredentialPin" xml:space="preserve">
-    <value>ПИН-код</value>
-  </data>
-  <data name="CredentialQuickUnlock" xml:space="preserve">
-    <value>Быстрая разблокировка на 15 минут</value>
-  </data>
-  <data name="CredentialQuickHint" xml:space="preserve">
-    <value>Asura держит сеанс в памяти. Чтобы завершить его раньше, заблокируйте хранилище.</value>
+    <value>PIN-код</value>
   </data>
   <data name="CredentialQuickPin" xml:space="preserve">
-    <value>Задайте ПИН-код для Asura из 6–12 цифр</value>
+    <value>Новый PIN-код</value>
   </data>
   <data name="CredentialMasterInstead" xml:space="preserve">
     <value>Использовать мастер-пароль</value>
@@ -553,13 +472,10 @@
     <value>Заблокировать</value>
   </data>
   <data name="CredentialKeepUnlocked" xml:space="preserve">
-    <value>Оставить открытым</value>
+    <value>Не блокировать</value>
   </data>
   <data name="CredentialUnlockTogether" xml:space="preserve">
-    <value>Разблокировать вместе через {method}</value>
-  </data>
-  <data name="CredentialManagedExternally" xml:space="preserve">
-    <value>Управляется приложением</value>
+    <value>Разблокировать все через {method}</value>
   </data>
   <data name="CredentialNoSiteLogin" xml:space="preserve">
     <value>Нет совпадений для этого сайта</value>
@@ -568,40 +484,277 @@
     <value>Быстрая разблокировка</value>
   </data>
   <data name="CredentialTouchHint" xml:space="preserve">
-    <value>Используйте Touch ID на этом Mac даже после перезапуска Asura.</value>
+    <value>Touch ID открывает Bitwarden в Asura, пока вы его не отключите, даже после завершения работы приложения. Asura хранит доступ на этом Mac в зашифрованном виде.</value>
   </data>
   <data name="CredentialDisableTouch" xml:space="preserve">
     <value>Отключить Touch ID</value>
   </data>
   <data name="CredentialQuickSaveFailed" xml:space="preserve">
-    <value>Не удалось сохранить настройки быстрой разблокировки. Повторите попытку.</value>
+    <value>Не удалось сохранить выбранный способ быстрой разблокировки. Повторите попытку.</value>
   </data>
   <data name="CredentialUnlock" xml:space="preserve">
     <value>Разблокировать</value>
   </data>
-  <data name="CredentialUnlockFailed" xml:space="preserve">
-    <value>Не удалось разблокировать хранилище. Проверьте данные для входа и повторите попытку.</value>
+  <data name="CredentialBlockedTitle" xml:space="preserve">
+    <value>Данные для входа сейчас недоступны</value>
+  </data>
+  <data name="CredentialBlockedLocked" xml:space="preserve">
+    <value>Разблокируйте Asura, чтобы использовать данные для входа.</value>
+  </data>
+  <data name="CredentialBlockedAgent" xml:space="preserve">
+    <value>Агент работает. Данные для входа откроются здесь, когда он закончит.</value>
+  </data>
+  <data name="CredentialBlockedChat" xml:space="preserve">
+    <value>Чат с агентом работает. Данные для входа откроются здесь, когда он закончит.</value>
+  </data>
+  <data name="CredentialBlockedCanvas" xml:space="preserve">
+    <value>Вернитесь в рабочее пространство, чтобы использовать данные для входа.</value>
+  </data>
+  <data name="CredentialIdleNotice" xml:space="preserve">
+    <value>Окно «Данные для входа» скоро закроется, чтобы защитить ваши пароли.</value>
+  </data>
+  <data name="CredentialIdleTime" xml:space="preserve">
+    <value>{seconds, plural, one {Закроется через # секунду.} few {Закроется через # секунды.} many {Закроется через # секунд.} other {Закроется через # секунды.}}</value>
+  </data>
+  <data name="CredentialStayOpen" xml:space="preserve">
+    <value>Не закрывать</value>
+  </data>
+  <data name="CredentialWaiting" xml:space="preserve">
+    <value>Ожидание {name}…</value>
+  </data>
+  <data name="CredentialDeleteAsk" xml:space="preserve">
+    <value>Удалить данные для входа…</value>
+  </data>
+  <data name="CredentialDeleteQuestion" xml:space="preserve">
+    <value>Удалить «{name}»? Asura удалит пароль из {place}. Это действие нельзя отменить.</value>
+  </data>
+  <data name="CredentialDeleteAction" xml:space="preserve">
+    <value>Удалить данные для входа</value>
+  </data>
+  <data name="CredentialRemoveAsk" xml:space="preserve">
+    <value>Убрать из Asura…</value>
+  </data>
+  <data name="CredentialRemoveQuestion" xml:space="preserve">
+    <value>Убрать «{name}» из Asura? Данные для входа останутся в {manager}.</value>
+  </data>
+  <data name="CredentialRemoveManagerQuestion" xml:space="preserve">
+    <value>Убрать «{name}» из Asura? В {manager} ничего не изменится.</value>
+  </data>
+  <data name="CredentialRemoveEmptyQuestion" xml:space="preserve">
+    <value>Убрать «{name}» из Asura? В этом списке нет данных для входа.</value>
+  </data>
+  <data name="CredentialRemoveAction" xml:space="preserve">
+    <value>Убрать из Asura</value>
+  </data>
+  <data name="CredentialSignOutAsk" xml:space="preserve">
+    <value>Выйти из Bitwarden…</value>
+  </data>
+  <data name="CredentialSignOutQuestion" xml:space="preserve">
+    <value>Выйти из Bitwarden во всех рабочих пространствах? Быстрая разблокировка тоже отключится. Добавленные данные для входа останутся в Asura.</value>
+  </data>
+  <data name="CredentialSignOutAction" xml:space="preserve">
+    <value>Выйти</value>
+  </data>
+  <data name="CredentialDiscardQuestion" xml:space="preserve">
+    <value>Сбросить введённые данные?</value>
+  </data>
+  <data name="CredentialDiscard" xml:space="preserve">
+    <value>Сбросить</value>
+  </data>
+  <data name="CredentialKeepEditing" xml:space="preserve">
+    <value>Продолжить правку</value>
+  </data>
+  <data name="CredentialNeedTitle" xml:space="preserve">
+    <value>Введите название.</value>
+  </data>
+  <data name="CredentialNeedAddress" xml:space="preserve">
+    <value>Введите адрес, который начинается с https://.</value>
+  </data>
+  <data name="CredentialNeedUsername" xml:space="preserve">
+    <value>Введите имя пользователя.</value>
+  </data>
+  <data name="CredentialNeedPassword" xml:space="preserve">
+    <value>Введите пароль.</value>
+  </data>
+  <data name="CredentialNeedCode" xml:space="preserve">
+    <value>Введите код.</value>
+  </data>
+  <data name="CredentialNeedDigits" xml:space="preserve">
+    <value>Введите код из 6–8 цифр.</value>
+  </data>
+  <data name="CredentialNeedMaster" xml:space="preserve">
+    <value>Введите мастер-пароль Bitwarden.</value>
+  </data>
+  <data name="CredentialNeedPassphrase" xml:space="preserve">
+    <value>Введите кодовую фразу этой базы данных.</value>
+  </data>
+  <data name="CredentialNeedEmail" xml:space="preserve">
+    <value>Введите адрес электронной почты учётной записи Bitwarden.</value>
+  </data>
+  <data name="CredentialNeedDatabase" xml:space="preserve">
+    <value>Выберите файл базы данных KeePassXC.</value>
+  </data>
+  <data name="CredentialNeedAccount" xml:space="preserve">
+    <value>Выберите учётную запись 1Password.</value>
+  </data>
+  <data name="CredentialNeedLogin" xml:space="preserve">
+    <value>Перед сохранением выберите данные для входа из {manager}.</value>
+  </data>
+  <data name="CredentialNeedKey" xml:space="preserve">
+    <value>Проверьте ключ настройки. В нём только латинские буквы от A до Z и цифры от 2 до 7.</value>
+  </data>
+  <data name="CredentialNeedText" xml:space="preserve">
+    <value>Удалите переносы строк и другие скрытые символы, затем повторите попытку.</value>
+  </data>
+  <data name="CredentialNameTaken" xml:space="preserve">
+    <value>Имя «{name}» здесь уже используется. Выберите другое.</value>
+  </data>
+  <data name="CredentialReenterPassword" xml:space="preserve">
+    <value>Введите пароль ещё раз. Asura очищает это поле после каждой попытки.</value>
+  </data>
+  <data name="CredentialReenterPassphrase" xml:space="preserve">
+    <value>Введите кодовую фразу ещё раз. Asura очищает это поле после каждой попытки.</value>
+  </data>
+  <data name="CredentialReenterCode" xml:space="preserve">
+    <value>Введите код ещё раз. Asura очищает это поле после каждой попытки.</value>
+  </data>
+  <data name="CredentialReenterKey" xml:space="preserve">
+    <value>Введите ключ настройки ещё раз. Asura очищает это поле после каждой попытки.</value>
+  </data>
+  <data name="CredentialMasterRefused" xml:space="preserve">
+    <value>Не удалось разблокировать. Проверьте мастер-пароль.</value>
+  </data>
+  <data name="CredentialPassphraseRefused" xml:space="preserve">
+    <value>Не удалось открыть базу данных. Проверьте кодовую фразу и убедитесь, что файл на месте.</value>
+  </data>
+  <data name="CredentialCodeRefused" xml:space="preserve">
+    <value>Bitwarden не принял код или пароль. Введите пароль ещё раз, чтобы получить новый код.</value>
+  </data>
+  <data name="CredentialCodeExpired" xml:space="preserve">
+    <value>Не удалось завершить вход. Возможно, срок действия кода истёк. Введите пароль ещё раз, чтобы получить новый.</value>
+  </data>
+  <data name="CredentialAppLocked" xml:space="preserve">
+    <value>Приложение KeePassXC заблокировано или отклонило запрос. Разблокируйте его и повторите попытку.</value>
+  </data>
+  <data name="CredentialBitwardenChanged" xml:space="preserve">
+    <value>В Bitwarden выполнен вход с другой учётной записью. Выйдите из неё или используйте ту, которую подключили раньше.</value>
+  </data>
+  <data name="CredentialPairingFailed" xml:space="preserve">
+    <value>Не удалось подтвердить подключение к KeePassXC. Подключите его ещё раз.</value>
+  </data>
+  <data name="CredentialOnePasswordClosed" xml:space="preserve">
+    <value>Не удалось получить список данных для входа из 1Password. Разблокируйте 1Password и проверьте, что функция «Интеграция с 1Password CLI» включена.</value>
+  </data>
+  <data name="CredentialNoAnswer" xml:space="preserve">
+    <value>Не удалось получить ответ от {manager}. Проверьте, что {manager} настроен и есть подключение к интернету, затем повторите попытку.</value>
+  </data>
+  <data name="CredentialToolFor" xml:space="preserve">
+    <value>Asura не удалось найти подходящий инструмент командной строки {manager}. Установите его и повторите попытку.</value>
+  </data>
+  <data name="CredentialToolFolder" xml:space="preserve">
+    <value>Asura не удалось найти подходящий инструмент командной строки Bitwarden. Скачайте его с сайта Bitwarden и поместите в {folder}.</value>
+  </data>
+  <data name="CredentialProxyMissing" xml:space="preserve">
+    <value>Asura не удалось найти нужные компоненты KeePassXC. Установите или обновите KeePassXC и повторите попытку.</value>
+  </data>
+  <data name="CredentialStillMissing" xml:space="preserve">
+    <value>Asura по-прежнему не может найти нужный инструмент {manager}. Завершите установку инструмента и повторите попытку.</value>
+  </data>
+  <data name="CredentialNoAccounts" xml:space="preserve">
+    <value>1Password не показал ни одной учётной записи. Включите функцию «Интеграция с 1Password CLI», затем нажмите «Найти учётные записи».</value>
+  </data>
+  <data name="CredentialStillLocked" xml:space="preserve">
+    <value>По-прежнему заблокировано. Повторите попытку.</value>
+  </data>
+  <data name="CredentialSaveFailed" xml:space="preserve">
+    <value>Не удалось сохранить эти данные для входа. Повторите попытку.</value>
+  </data>
+  <data name="CredentialConnectSaveFailed" xml:space="preserve">
+    <value>Не удалось сохранить этот менеджер паролей. Повторите попытку.</value>
+  </data>
+  <data name="CredentialDeleteFailed" xml:space="preserve">
+    <value>Не удалось удалить эти данные для входа. Повторите попытку.</value>
+  </data>
+  <data name="CredentialRemoveFailed" xml:space="preserve">
+    <value>Не удалось убрать эти данные для входа из Asura. Повторите попытку.</value>
+  </data>
+  <data name="CredentialRemoveManagerFailed" xml:space="preserve">
+    <value>Не удалось убрать этот менеджер паролей. Уберите его данные для входа из Asura и повторите попытку.</value>
+  </data>
+  <data name="CredentialSignOutFailed" xml:space="preserve">
+    <value>Не удалось выйти из Bitwarden. Проверьте подключение к интернету и повторите попытку.</value>
+  </data>
+  <data name="CredentialLinkFailed" xml:space="preserve">
+    <value>Не удалось обновить подключение. Возможно, оно изменилось. Проверьте его и повторите попытку.</value>
+  </data>
+  <data name="CredentialLinkStale" xml:space="preserve">
+    <value>Это подключение изменилось после того, как вы выбрали эти данные для входа. Нажмите «Больше не использовать…», а затем «Использовать с подключением…».</value>
+  </data>
+  <data name="CredentialFillFailed" xml:space="preserve">
+    <value>Не удалось заполнить страницу. Возможно, она изменилась или менеджер паролей заблокирован. Повторите попытку.</value>
+  </data>
+  <data name="CredentialTestFailed" xml:space="preserve">
+    <value>Не удалось подключиться с этими данными для входа. Проверьте их и подключение, затем повторите попытку.</value>
+  </data>
+  <data name="CredentialWrongAccount" xml:space="preserve">
+    <value>На странице уже указано другое имя пользователя. Удалите его там или выберите другие данные для входа.</value>
+  </data>
+  <data name="CredentialUnexpected" xml:space="preserve">
+    <value>Asura не удалось завершить действие. Посмотрите, что изменилось, и повторите попытку.</value>
+  </data>
+  <data name="CredentialOpenFailed" xml:space="preserve">
+    <value>Не удалось открыть веб-браузер. Повторите попытку.</value>
+  </data>
+  <data name="CredentialCodeNext" xml:space="preserve">
+    <value>Данные для входа подставлены. Отправьте форму на странице. Когда страница запросит код, нажмите «Подставить код».</value>
+  </data>
+  <data name="CredentialKeepPanel" xml:space="preserve">
+    <value>Оставайтесь в этой панели, пока не введёте код. Переход на другую панель или вкладку в Asura отменит вход.</value>
+  </data>
+  <data name="CredentialQuickEnds" xml:space="preserve">
+    <value>Разблокировка мастер-паролем отключает быструю разблокировку.</value>
+  </data>
+  <data name="CredentialQuickInstead" xml:space="preserve">
+    <value>Быстрая разблокировка</value>
+  </data>
+  <data name="CredentialBrowseHint" xml:space="preserve">
+    <value>Разблокировано. Чтобы увидеть данные для входа, нажмите «{library}».</value>
+  </data>
+  <data name="CredentialRouteHint" xml:space="preserve">
+    <value>Asura подставляет данные для входа, только когда это рабочее пространство подключается напрямую: без VPN, прокси и изоляции.</value>
+  </data>
+  <data name="CredentialSignIn" xml:space="preserve">
+    <value>Войти…</value>
+  </data>
+  <data name="CredentialNeedsUsername" xml:space="preserve">
+    <value>В этих данных для входа нет имени пользователя. Нажмите «Добавить имя пользователя…».</value>
+  </data>
+  <data name="CredentialNeedsCode" xml:space="preserve">
+    <value>В этих данных для входа нет одноразового кода. Чтобы добавить его, нажмите «Изменить…».</value>
+  </data>
+  <data name="CredentialUseConnection" xml:space="preserve">
+    <value>Использовать с подключением</value>
+  </data>
+  <data name="CredentialStopUsing" xml:space="preserve">
+    <value>Больше не использовать</value>
   </data>
   <data name="CredentialUseOnce" xml:space="preserve">
-    <value>Поле</value>
+    <value>Что подставить</value>
   </data>
   <data name="CredentialUsedBy" xml:space="preserve">
-    <value>Где используется</value>
+    <value>Где используются</value>
   </data>
   <data name="CredentialVaultEmpty" xml:space="preserve">
-    <value>В Bitwarden нет доступных логинов.</value>
+    <value>В Bitwarden нет данных для входа, которые можно показать</value>
   </data>
   <data name="CredentialVaultBrowse" xml:space="preserve">
-    <value>Разблокируйте хранилище, чтобы увидеть логины. Bitwarden возвращает записи целиком. Пока эта панель открыта, Asura хранит только краткие сведения.</value>
+    <value>Разблокируйте, чтобы увидеть все данные для входа из Bitwarden.</value>
   </data>
   <data name="CredentialVerification" xml:space="preserve">
     <value>Код подтверждения</value>
   </data>
   <data name="CredentialVerificationHint" xml:space="preserve">
     <value>Введите код из приложения для аутентификации или из письма.</value>
-  </data>
-  <data name="CredentialWorkspaceOnly" xml:space="preserve">
-    <value>Только {workspace}</value>
   </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Напрямую. Трафик рабочего пространства использует собственную сеть этого компьютера.</value>
@@ -3542,5 +3695,401 @@
   </data>
   <data name="WorkspacesMenuTerminateItem" xml:space="preserve">
     <value>Завершить {name}…</value>
+  </data>
+  <data name="CredentialTitle" xml:space="preserve">
+    <value>Данные для входа</value>
+  </data>
+  <data name="CredentialMore" xml:space="preserve">
+    <value>Ещё</value>
+  </data>
+  <data name="CredentialConnectNamed" xml:space="preserve">
+    <value>Подключить {manager}</value>
+  </data>
+  <data name="CredentialChooseManager" xml:space="preserve">
+    <value>Где вы храните данные для входа?</value>
+  </data>
+  <data name="CredentialInstalled" xml:space="preserve">
+    <value>Установлено</value>
+  </data>
+  <data name="CredentialNeedsSetup" xml:space="preserve">
+    <value>Требуется настройка</value>
+  </data>
+  <data name="CredentialAboutOnePassword" xml:space="preserve">
+    <value>Подтвердите доступ в приложении 1Password.</value>
+  </data>
+  <data name="CredentialAboutBitwarden" xml:space="preserve">
+    <value>Войдите с адресом электронной почты и мастер-паролем.</value>
+  </data>
+  <data name="CredentialAboutDatabase" xml:space="preserve">
+    <value>Откройте файл базы данных с помощью кодовой фразы.</value>
+  </data>
+  <data name="CredentialAboutBrowser" xml:space="preserve">
+    <value>Запросите у приложения KeePassXC данные для входа на открытый сайт.</value>
+  </data>
+  <data name="CredentialAboutLocal" xml:space="preserve">
+    <value>Asura сама хранит эти данные для входа. Настраивать ничего не нужно.</value>
+  </data>
+  <data name="CredentialEmptyTitle" xml:space="preserve">
+    <value>Данных для входа пока нет</value>
+  </data>
+  <data name="CredentialEmptyBody" xml:space="preserve">
+    <value>Подключите менеджер паролей, которым уже пользуетесь, или сохраните данные для входа в Asura.</value>
+  </data>
+  <data name="CredentialEmptySite" xml:space="preserve">
+    <value>Нет данных для входа на {site}</value>
+  </data>
+  <data name="CredentialEmptySiteBody" xml:space="preserve">
+    <value>Сохраните их здесь или поищите в менеджере паролей.</value>
+  </data>
+  <data name="CredentialEmptySearch" xml:space="preserve">
+    <value>По запросу «{query}» нет данных для входа</value>
+  </data>
+  <data name="CredentialEmptySearchBody" xml:space="preserve">
+    <value>Проверьте написание или разблокируйте менеджер паролей, где они хранятся.</value>
+  </data>
+  <data name="CredentialEmptyFavorites" xml:space="preserve">
+    <value>В избранном пока ничего нет</value>
+  </data>
+  <data name="CredentialEmptyFavoritesBody" xml:space="preserve">
+    <value>Нажмите звёздочку рядом с данными для входа, чтобы они всегда были здесь.</value>
+  </data>
+  <data name="CredentialEmptyUse" xml:space="preserve">
+    <value>Нет используемых данных для входа</value>
+  </data>
+  <data name="CredentialEmptyUseBody" xml:space="preserve">
+    <value>Здесь появятся данные для входа на сайты и для ваших подключений.</value>
+  </data>
+  <data name="CredentialEmptyManager" xml:space="preserve">
+    <value>Из {name} пока ничего не добавлено</value>
+  </data>
+  <data name="CredentialEmptyManagerBody" xml:space="preserve">
+    <value>Найдите данные для входа, чтобы использовать их в Asura. Пароль останется в {manager}.</value>
+  </data>
+  <data name="CredentialEmptyLocal" xml:space="preserve">
+    <value>В {name} пока нет данных для входа</value>
+  </data>
+  <data name="CredentialEmptyLocalBody" xml:space="preserve">
+    <value>Чтобы сохранить их, нажмите «Новые данные для входа…».</value>
+  </data>
+  <data name="CredentialVaultEmptyBody" xml:space="preserve">
+    <value>Asura показывает данные для входа на сайты, кроме удалённых и тех, для которых нужно снова вводить мастер-пароль.</value>
+  </data>
+  <data name="CredentialForSite" xml:space="preserve">
+    <value>Для этого сайта</value>
+  </data>
+  <data name="CredentialForConnection" xml:space="preserve">
+    <value>Для этого подключения</value>
+  </data>
+  <data name="CredentialNotChecked" xml:space="preserve">
+    <value>Ещё не проверено</value>
+  </data>
+  <data name="CredentialCheck" xml:space="preserve">
+    <value>Найти данные</value>
+  </data>
+  <data name="CredentialNoFileLogins" xml:space="preserve">
+    <value>В этой базе данных нет данных для входа.</value>
+  </data>
+  <data name="CredentialManagerLocked" xml:space="preserve">
+    <value>Разблокируйте {name}</value>
+  </data>
+  <data name="CredentialManagerOpen" xml:space="preserve">
+    <value>{name} разблокирован</value>
+  </data>
+  <data name="CredentialManagerSignedOut" xml:space="preserve">
+    <value>Вы не вошли в {name}</value>
+  </data>
+  <data name="CredentialShowLogins" xml:space="preserve">
+    <value>Показать данные для входа</value>
+  </data>
+  <data name="CredentialDetails" xml:space="preserve">
+    <value>Показать подробности</value>
+  </data>
+  <data name="CredentialStatus" xml:space="preserve">
+    <value>Статус</value>
+  </data>
+  <data name="CredentialSavedCount" xml:space="preserve">
+    <value>Добавлено в Asura</value>
+  </data>
+  <data name="CredentialRemoveBlocked" xml:space="preserve">
+    <value>Чтобы убрать {name}, сначала уберите из Asura его данные для входа.</value>
+  </data>
+  <data name="CredentialRemoveLocked" xml:space="preserve">
+    <value>Чтобы убрать {name}, сначала разблокируйте его.</value>
+  </data>
+  <data name="CredentialQuickOff" xml:space="preserve">
+    <value>Asura каждый раз запрашивает мастер-пароль.</value>
+  </data>
+  <data name="CredentialQuickPinHint" xml:space="preserve">
+    <value>Этот PIN-код открывает Bitwarden в Asura в течение 15 минут. Это закончится раньше, если вы заблокируете Bitwarden здесь или завершите работу Asura.</value>
+  </data>
+  <data name="CredentialQuickSensorHint" xml:space="preserve">
+    <value>{method} открывает Bitwarden в Asura в течение 15 минут. Это закончится раньше, если вы заблокируете Bitwarden здесь или завершите работу Asura.</value>
+  </data>
+  <data name="CredentialQuickKeepHint" xml:space="preserve">
+    <value>Любой, кто пользуется этим компьютером, сможет открыть Bitwarden в Asura в течение 15 минут. Это закончится раньше, если вы заблокируете Bitwarden здесь или завершите работу Asura.</value>
+  </data>
+  <data name="CredentialFillQuestion" xml:space="preserve">
+    <value>Подставить эти данные для входа на {site}?</value>
+  </data>
+  <data name="CredentialFillUsernameQuestion" xml:space="preserve">
+    <value>Подставить имя пользователя на {site}?</value>
+  </data>
+  <data name="CredentialFillCodeQuestion" xml:space="preserve">
+    <value>Подставить код на {site}?</value>
+  </data>
+  <data name="CredentialTestQuestion" xml:space="preserve">
+    <value>Проверить эти данные для входа на {site}?</value>
+  </data>
+  <data name="CredentialWillFill" xml:space="preserve">
+    <value>Будет подставлено</value>
+  </data>
+  <data name="CredentialFrom" xml:space="preserve">
+    <value>Откуда</value>
+  </data>
+  <data name="CredentialSuggested" xml:space="preserve">
+    <value>KeePassXC выбрал эти данные для входа по собственным правилам, которые могут учитывать и другие сайты. Проверьте, что это те, которые вам нужны.</value>
+  </data>
+  <data name="CredentialSiteDiffers" xml:space="preserve">
+    <value>Эти данные для входа предназначены для {saved}. Сейчас открыт {current}, поэтому Asura не подставит их здесь.</value>
+  </data>
+  <data name="CredentialUseInvite" xml:space="preserve">
+    <value>Нажмите «Использовать с подключением…», чтобы эти данные для входа были первыми в списке этого подключения. Это действует только в этом рабочем пространстве.</value>
+  </data>
+  <data name="CredentialTestUse" xml:space="preserve">
+    <value>Проверить…</value>
+  </data>
+  <data name="CredentialAddNow" xml:space="preserve">
+    <value>Добавить в Asura</value>
+  </data>
+  <data name="CredentialManualAsk" xml:space="preserve">
+    <value>Ввести вручную…</value>
+  </data>
+  <data name="CredentialConnectTitle" xml:space="preserve">
+    <value>Подключить менеджер паролей</value>
+  </data>
+  <data name="CredentialFindTitle" xml:space="preserve">
+    <value>Найти данные для входа</value>
+  </data>
+  <data name="CredentialFavorites" xml:space="preserve">
+    <value>Избранное</value>
+  </data>
+  <data name="CredentialFavorite" xml:space="preserve">
+    <value>В избранном</value>
+  </data>
+  <data name="CredentialAddFavorite" xml:space="preserve">
+    <value>Добавить в избранное</value>
+  </data>
+  <data name="CredentialRemoveFavorite" xml:space="preserve">
+    <value>Убрать из избранного</value>
+  </data>
+  <data name="CredentialLoginTitle" xml:space="preserve">
+    <value>Название</value>
+  </data>
+  <data name="CredentialWebsite" xml:space="preserve">
+    <value>Сайт</value>
+  </data>
+  <data name="CredentialNoResults" xml:space="preserve">
+    <value>Данные для входа не найдены</value>
+  </data>
+  <data name="CredentialEmptyAdded" xml:space="preserve">
+    <value>В Asura пока ничего не добавлено</value>
+  </data>
+  <data name="CredentialEmptyAddedBody" xml:space="preserve">
+    <value>Выберите менеджер паролей, чтобы найти в нём данные для входа, или нажмите «Новые данные для входа…».</value>
+  </data>
+  <data name="CredentialNeverSaved" xml:space="preserve">
+    <value>Asura никогда не сохраняет ваш мастер-пароль.</value>
+  </data>
+  <data name="CredentialUsernameNext" xml:space="preserve">
+    <value>Имя пользователя подставлено. Продолжите на странице, затем нажмите «Подставить данные».</value>
+  </data>
+  <data name="CredentialUsernameFilled" xml:space="preserve">
+    <value>Имя пользователя подставлено. Продолжите на странице.</value>
+  </data>
+  <data name="CredentialLoginFilled" xml:space="preserve">
+    <value>Данные для входа подставлены. Продолжите на странице.</value>
+  </data>
+  <data name="CredentialCodeFilled" xml:space="preserve">
+    <value>Код подставлен. Продолжите на странице.</value>
+  </data>
+  <data name="CredentialDeleted" xml:space="preserve">
+    <value>Данные для входа удалены.</value>
+  </data>
+  <data name="CredentialRemoved" xml:space="preserve">
+    <value>«{name}» больше нет в Asura.</value>
+  </data>
+  <data name="CredentialChooseSaved" xml:space="preserve">
+    <value>Выбрать сохранённые данные для входа</value>
+  </data>
+  <data name="CredentialConnectTip" xml:space="preserve">
+    <value>Подключить менеджер паролей</value>
+  </data>
+  <data name="CredentialScopeAll" xml:space="preserve">
+    <value>Все рабочие пространства</value>
+  </data>
+  <data name="CredentialThisWorkspace" xml:space="preserve">
+    <value>Это рабочее пространство</value>
+  </data>
+  <data name="CredentialKeePassApp" xml:space="preserve">
+    <value>Приложение KeePassXC</value>
+  </data>
+  <data name="CredentialKeePassFile" xml:space="preserve">
+    <value>Файл KeePassXC</value>
+  </data>
+  <data name="CredentialCodeSet" xml:space="preserve">
+    <value>Настроен</value>
+  </data>
+  <data name="CredentialCodeExpires" xml:space="preserve">
+    <value>{seconds, plural, one {Код действует ещё # секунду.} few {Код действует ещё # секунды.} many {Код действует ещё # секунд.} other {Код действует ещё # секунды.}}</value>
+  </data>
+  <data name="CredentialConnectionsTitle" xml:space="preserve">
+    <value>Подключения</value>
+  </data>
+  <data name="CredentialConnection" xml:space="preserve">
+    <value>Подключение</value>
+  </data>
+  <data name="CredentialDatabasePanel" xml:space="preserve">
+    <value>База данных</value>
+  </data>
+  <data name="CredentialBrowserPanel" xml:space="preserve">
+    <value>Браузер</value>
+  </data>
+  <data name="CredentialLibraryTitle" xml:space="preserve">
+    <value>Управлять данными для входа</value>
+  </data>
+  <data name="CredentialLinkStopped" xml:space="preserve">
+    <value>Подключение больше не использует эти данные для входа.</value>
+  </data>
+  <data name="CredentialUnlocksOnUse" xml:space="preserve">
+    <value>Разблокируется при использовании</value>
+  </data>
+  <data name="CredentialUnlockFirst" xml:space="preserve">
+    <value>Данные для входа заблокированы. Разблокируйте их и повторите попытку.</value>
+  </data>
+  <data name="CredentialLoginHeading" xml:space="preserve">
+    <value>Данные для входа</value>
+  </data>
+  <data name="CredentialNewLoginTitle" xml:space="preserve">
+    <value>Новые данные для входа</value>
+  </data>
+  <data name="CredentialNewLoginTip" xml:space="preserve">
+    <value>Новые данные для входа</value>
+  </data>
+  <data name="CredentialEditTitle" xml:space="preserve">
+    <value>Изменить данные для входа</value>
+  </data>
+  <data name="CredentialCheckAgain" xml:space="preserve">
+    <value>Проверить ещё раз</value>
+  </data>
+  <data name="CredentialPasskeyTitle" xml:space="preserve">
+    <value>Использовать ключ доступа</value>
+  </data>
+  <data name="CredentialOpenBrowser" xml:space="preserve">
+    <value>Открыть браузер</value>
+  </data>
+  <data name="CredentialFile" xml:space="preserve">
+    <value>Файл базы данных</value>
+  </data>
+  <data name="CredentialChooseFile" xml:space="preserve">
+    <value>Выбрать файл</value>
+  </data>
+  <data name="CredentialChooseFileTitle" xml:space="preserve">
+    <value>Выберите базу данных KeePassXC</value>
+  </data>
+  <data name="CredentialPassphrase" xml:space="preserve">
+    <value>Кодовая фраза базы данных</value>
+  </data>
+  <data name="CredentialFilter" xml:space="preserve">
+    <value>Какие данные для входа показать</value>
+  </data>
+  <data name="CredentialPinField" xml:space="preserve">
+    <value>PIN-код быстрой разблокировки</value>
+  </data>
+  <data name="CredentialRepeatPin" xml:space="preserve">
+    <value>Повторите PIN-код</value>
+  </data>
+  <data name="CredentialPinRule" xml:space="preserve">
+    <value>PIN-код должен содержать от 6 до 12 цифр.</value>
+  </data>
+  <data name="CredentialPinMismatch" xml:space="preserve">
+    <value>PIN-коды не совпадают. Повторите PIN-код.</value>
+  </data>
+  <data name="CredentialPinRefused" xml:space="preserve">
+    <value>Не удалось разблокировать с этим PIN-кодом. Повторите попытку.</value>
+  </data>
+  <data name="CredentialUnlockWith" xml:space="preserve">
+    <value>Разблокировать через {method}</value>
+  </data>
+  <data name="CredentialNoLongerMatches" xml:space="preserve">
+    <value>Эти данные для входа больше не подходят к открытому сайту. Найдите их заново.</value>
+  </data>
+  <data name="CredentialTouchOff" xml:space="preserve">
+    <value>Touch ID больше не открывает Bitwarden в Asura.</value>
+  </data>
+  <data name="CredentialWorking" xml:space="preserve">
+    <value>Выполняется…</value>
+  </data>
+  <data name="CredentialLoadFailed" xml:space="preserve">
+    <value>Не удалось открыть данные для входа. Закройте окно «Данные для входа» и повторите попытку.</value>
+  </data>
+  <data name="CredentialCantSave" xml:space="preserve">
+    <value>Сейчас Asura не может сохранять данные для входа. Разблокируйте {store} и повторите попытку.</value>
+  </data>
+  <data name="CredentialSaved" xml:space="preserve">
+    <value>Данные для входа сохранены.</value>
+  </data>
+  <data name="CredentialAdded" xml:space="preserve">
+    <value>Данные для входа добавлены в Asura.</value>
+  </data>
+  <data name="CredentialConnect" xml:space="preserve">
+    <value>Подключить</value>
+  </data>
+  <data name="CredentialVerify" xml:space="preserve">
+    <value>Войти</value>
+  </data>
+  <data name="CredentialVerificationTitle" xml:space="preserve">
+    <value>Код подтверждения</value>
+  </data>
+  <data name="CredentialFindAccounts" xml:space="preserve">
+    <value>Найти учётные записи</value>
+  </data>
+  <data name="CredentialSignedOut" xml:space="preserve">
+    <value>Вход не выполнен</value>
+  </data>
+  <data name="CredentialSignOutDone" xml:space="preserve">
+    <value>Вы вышли из Bitwarden.</value>
+  </data>
+  <data name="CredentialRefresh" xml:space="preserve">
+    <value>Обновить список данных для входа</value>
+  </data>
+  <data name="CredentialReadOnly" xml:space="preserve">
+    <value>Asura никогда не изменяет этот файл.</value>
+  </data>
+  <data name="CredentialTest" xml:space="preserve">
+    <value>Проверить подключение</value>
+  </data>
+  <data name="CredentialTestPassed" xml:space="preserve">
+    <value>Данные для входа подходят. Эта панель остаётся отключённой.</value>
+  </data>
+  <data name="CredentialCanBeUsedWith" xml:space="preserve">
+    <value>Можно использовать с</value>
+  </data>
+  <data name="CredentialFillsOn" xml:space="preserve">
+    <value>Где подставляются</value>
+  </data>
+  <data name="CredentialSiteTip" xml:space="preserve">
+    <value>Данные для входа на этот сайт</value>
+  </data>
+  <data name="CredentialSiteMenu" xml:space="preserve">
+    <value>Данные для входа на этот сайт</value>
+  </data>
+  <data name="CredentialAddFavoriteTip" xml:space="preserve">
+    <value>Добавить в избранное</value>
+  </data>
+  <data name="CredentialRemoveFavoriteTip" xml:space="preserve">
+    <value>Убрать из избранного</value>
+  </data>
+  <data name="CredentialFindTip" xml:space="preserve">
+    <value>Найти данные для входа</value>
   </data>
 </root>

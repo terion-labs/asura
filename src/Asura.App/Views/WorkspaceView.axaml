@@ -167,6 +167,7 @@
           <Panel>
             <icons:SymbolIcon Symbol="CalendarWeekNumbers" FontSize="{DynamicResource ShellIconSizeMd}" />
             <controls:ActivityIndicator
+                x:Name="WorkspacesMenuBadge"
                 Activity="{Binding MenuActivity}"
                 Margin="{controls:Inset Left=Sm, Bottom=Sm, Scale=-1}"
                 HorizontalAlignment="Left" VerticalAlignment="Bottom"
@@ -264,8 +265,8 @@
               x:Name="WorkspaceCredentialsButton"
               Classes="IconButton"
               Click="OnCredentialsClick"
-              ToolTip.Tip="{x:Static v:WorkspacesText.EditorCredentialsHeading}"
-              AutomationProperties.Name="{x:Static v:WorkspacesText.EditorCredentialsHeading}">
+              ToolTip.Tip="{x:Static v:WorkspacesText.CredentialTitle}"
+              AutomationProperties.Name="{x:Static v:WorkspacesText.CredentialTitle}">
             <icons:SymbolIcon Symbol="Key" FontSize="{DynamicResource ShellIconSizeMd}" />
           </Button>
           <Button
@@ -1105,7 +1106,7 @@
     <Border x:Name="CredentialVeil" IsVisible="False" Grid.Row="1" Grid.RowSpan="3" Grid.ColumnSpan="2"
         ZIndex="119" Background="{DynamicResource ShellScrimBrush}" />
     <views:CredentialDrawer x:Name="CredentialsDrawer" Grid.Row="2" Grid.ColumnSpan="2"
-        HorizontalAlignment="Right" VerticalAlignment="Stretch" ZIndex="120"
+        HorizontalAlignment="Right" VerticalAlignment="Top" ZIndex="120"
         Margin="{controls:Inset Left=Sm, Right=Sm, Bottom=Sm}" IsVisible="False" />
   </Grid>
 </UserControl>

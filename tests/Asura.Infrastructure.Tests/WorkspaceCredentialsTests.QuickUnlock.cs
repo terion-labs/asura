@@ -53,6 +53,29 @@ public sealed partial class WorkspaceCredentialsTests
     }
 
     [Fact]
+    public async Task A_refused_removal_keeps_the_quick_unlock_of_a_store_with_logins()
+    {
+        using var stores = new WorkspaceCredentials(new InMemorySecretVault(), new SiteReader());
+        var owner = WorkspaceId.New();
+        var store = await stores.AddStoreAsync(owner, false, "Work", QuickBrowse.Provider, SiteReader.Account, None);
+        Assert.NotNull(store);
+        using var password = SecretMaterial.CopyFrom("synthetic"u8);
+        using var pin = SecretMaterial.CopyFrom("017238"u8);
+        using var authentication = await stores.DiscoverAsync(owner, store, QuickBrowse with { Browse = false }, password, null, null, None);
+        Assert.True(await stores.EnableQuickUnlockAsync(owner, store, authentication, QuickUnlockMethod.Pin, pin, None));
+        var login = new CredentialRegistration("Site", Website, store.Provider, store.Source,
+            "22222222-2222-4222-8222-222222222222", store.Id, "alice");
+        Assert.True(await stores.AddAsync(owner, false, login, null, None));
+
+        Assert.False(await stores.RemoveStoreAsync(owner, store, None));
+        Assert.Equal(QuickUnlockMethod.Pin, stores.QuickMethod(owner, store));
+
+        Assert.True(await stores.RemoveAsync(owner, Assert.Single((await stores.ListAsync(owner, None))!), None));
+        Assert.True(await stores.RemoveStoreAsync(owner, store, None));
+        Assert.Equal(QuickUnlockMethod.Off, stores.QuickMethod(owner, store));
+    }
+
+    [Fact]
     public async Task Quick_unlock_checks_biometrics_on_each_attempt_and_never_renews_its_deadline()
     {
         var clock = new QuickClock();

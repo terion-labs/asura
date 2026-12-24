@@ -238,22 +238,19 @@
     <value>Koneksi tersebut tidak lagi tersedia. Pilih koneksi lain.</value>
   </data>
   <data name="CredentialAccount" xml:space="preserve">
-    <value>ID akun</value>
-  </data>
-  <data name="CredentialAccountChanged" xml:space="preserve">
-    <value>Akun ini tidak cocok dengan brankas yang disimpan.</value>
+    <value>Akun</value>
   </data>
   <data name="CredentialAccountHint" xml:space="preserve">
-    <value>Aktifkan integrasi aplikasi desktop di 1Password, lalu muat ulang daftar akun.</value>
+    <value>Di 1Password, buka Settings › Developer, lalu aktifkan “Integrate with 1Password CLI”.</value>
   </data>
   <data name="CredentialAddStore" xml:space="preserve">
-    <value>Tambah brankas</value>
+    <value>Hubungkan Pengelola Kata Sandi…</value>
   </data>
   <data name="CredentialAddress" xml:space="preserve">
-    <value>HTTPS</value>
+    <value>https://example.com</value>
   </data>
   <data name="CredentialAllEntries" xml:space="preserve">
-    <value>Semua entri</value>
+    <value>Semua Login</value>
   </data>
   <data name="CredentialAllWorkspaces" xml:space="preserve">
     <value>Semua ruang kerja</value>
@@ -262,28 +259,16 @@
     <value>Bitwarden</value>
   </data>
   <data name="CredentialBitwardenHint" xml:space="preserve">
-    <value>Buka item di browser, lalu masukkan kata sandi atau kode di sini. Asura tidak akan menyimpannya.</value>
-  </data>
-  <data name="CredentialBitwardenLink" xml:space="preserve">
-    <value>Tautan item Bitwarden</value>
+    <value>Buka login di Bitwarden, lalu ketik kata sandi atau kodenya di sini. Asura tidak menyimpan apa yang Anda ketik.</value>
   </data>
   <data name="CredentialBitwardenOpen" xml:space="preserve">
-    <value>Buka item di Bitwarden</value>
+    <value>Buka di Bitwarden</value>
   </data>
   <data name="CredentialBitwardenSignIn" xml:space="preserve">
-    <value>Login dengan CLI Bitwarden. Asura hanya membiarkan brankas tidak terkunci selama panel ini terbuka.</value>
-  </data>
-  <data name="CredentialBrowserHint" xml:space="preserve">
-    <value>Pilih data login untuk situs ini.</value>
+    <value>Masuk ke Bitwarden untuk menggunakan loginnya di sini.</value>
   </data>
   <data name="CredentialCode" xml:space="preserve">
     <value>Kode sekali pakai</value>
-  </data>
-  <data name="CredentialCodeTime" xml:space="preserve">
-    <value>Kode kedaluwarsa dalam {seconds} dtk.</value>
-  </data>
-  <data name="CredentialConnectFailed" xml:space="preserve">
-    <value>Tidak dapat terhubung. Periksa jaringan dan pengelola kata sandi Anda, lalu coba lagi.</value>
   </data>
   <data name="CredentialConnections" xml:space="preserve">
     <value>Koneksi…</value>
@@ -292,52 +277,40 @@
     <value>PostgreSQL</value>
   </data>
   <data name="CredentialDatabaseHint" xml:space="preserve">
-    <value>Uji koneksi dengan TLS terverifikasi. Panel tetap terputus.</value>
-  </data>
-  <data name="CredentialDeletePrompt" xml:space="preserve">
-    <value>Hapus data login ini dari Asura?</value>
-  </data>
-  <data name="CredentialDisconnectPrompt" xml:space="preserve">
-    <value>Keluar dari Bitwarden di semua ruang kerja dalam profil Asura ini? Login yang disimpan akan tetap tertaut.</value>
+    <value>Asura masuk satu kali melalui koneksi terenkripsi yang terverifikasi, lalu memutus koneksi.</value>
   </data>
   <data name="CredentialEmail" xml:space="preserve">
     <value>Alamat email</value>
   </data>
   <data name="CredentialEntryCount" xml:space="preserve">
-    <value>Entri · {count, number}</value>
-  </data>
-  <data name="CredentialFailed" xml:space="preserve">
-    <value>Data login ini tidak dapat digunakan. Periksa entri dan buka kunci brankasnya.</value>
+    <value>{count, plural, other {# login}}</value>
   </data>
   <data name="CredentialFill" xml:space="preserve">
-    <value>Isi</value>
+    <value>Isi Login</value>
   </data>
   <data name="CredentialFillCode" xml:space="preserve">
-    <value>Isi kode</value>
+    <value>Isi Kode</value>
   </data>
   <data name="CredentialFillUsername" xml:space="preserve">
-    <value>Isi nama pengguna</value>
+    <value>Isi Nama Pengguna</value>
   </data>
   <data name="CredentialFindHint" xml:space="preserve">
-    <value>Pilih login yang akan ditautkan. Kata sandinya tetap berada di pengelola kata sandi.</value>
+    <value>Pilih login yang akan ditambahkan. Kata sandinya tetap berada di pengelola kata sandi.</value>
   </data>
   <data name="CredentialFindLogin" xml:space="preserve">
-    <value>Cari login</value>
+    <value>Cari Login…</value>
   </data>
   <data name="CredentialFormHint" xml:space="preserve">
-    <value>Isi tanpa mengirim. Halaman dapat membaca nilai ini.</value>
+    <value>Asura mengisi formulir ini, tetapi tidak mengirimkannya. Halaman dapat membaca isian tersebut. Setelah itu, agen AI tidak dapat menggunakan panel browser ini.</value>
   </data>
   <data name="CredentialHint" xml:space="preserve">
-    <value>Buka halaman login HTTPS atau pilih koneksi PostgreSQL yang tersimpan.</value>
+    <value>Untuk menggunakan login, buka halaman masuk yang diawali https:// atau koneksi PostgreSQL.</value>
   </data>
   <data name="CredentialInUse" xml:space="preserve">
-    <value>Sedang digunakan</value>
+    <value>Digunakan</value>
   </data>
   <data name="CredentialIncorrectEntry" xml:space="preserve">
-    <value>Periksa detail login dan kunci penyiapan.</value>
-  </data>
-  <data name="CredentialItem" xml:space="preserve">
-    <value>ID brankas / ID item</value>
+    <value>Asura tidak dapat menyimpan detail ini. Periksa setiap kolom, lalu coba lagi.</value>
   </data>
   <data name="CredentialKeePass" xml:space="preserve">
     <value>KeePassXC</value>
@@ -346,91 +319,67 @@
     <value>Kosongkan untuk mempertahankan kata sandi saat ini.</value>
   </data>
   <data name="CredentialKeepassChoose" xml:space="preserve">
-    <value>Pilih database dan masukkan frasa sandinya untuk melihat daftar login.</value>
+    <value>Pilih file database KeePassXC Anda dan masukkan frasa sandinya.</value>
   </data>
   <data name="CredentialLibrary" xml:space="preserve">
-    <value>Brankas dan entri</value>
+    <value>Kelola Login</value>
   </data>
   <data name="CredentialLink" xml:space="preserve">
-    <value>Tautkan ke koneksi…</value>
+    <value>Gunakan dengan Koneksi…</value>
   </data>
   <data name="CredentialLinkHint" xml:space="preserve">
-    <value>Hanya ruang kerja ini yang dapat menggunakan tautan ini.</value>
+    <value>Ini hanya berlaku di ruang kerja ini.</value>
   </data>
   <data name="CredentialLinkLogin" xml:space="preserve">
-    <value>Tautkan login</value>
+    <value>Tambahkan ke Login…</value>
   </data>
   <data name="CredentialLinkReview" xml:space="preserve">
-    <value>Tautkan login ini?</value>
+    <value>Gunakan login ini dengan “{connection}”?</value>
   </data>
   <data name="CredentialLinkSaved" xml:space="preserve">
-    <value>Login ditautkan.</value>
-  </data>
-  <data name="CredentialLinkedItems" xml:space="preserve">
-    <value>Item tertaut</value>
+    <value>Koneksi kini menggunakan login ini.</value>
   </data>
   <data name="CredentialLocalOnly" xml:space="preserve">
-    <value>Hanya kredensial Asura</value>
-  </data>
-  <data name="CredentialLock" xml:space="preserve">
-    <value>Kunci brankas</value>
+    <value>Asura menyimpan login ini di {store}.</value>
   </data>
   <data name="CredentialLockAll" xml:space="preserve">
-    <value>Kunci semua</value>
+    <value>Kunci Semua</value>
   </data>
   <data name="CredentialLocked" xml:space="preserve">
     <value>Terkunci</value>
   </data>
   <data name="CredentialLockedStore" xml:space="preserve">
-    <value>Buka kunci untuk melihat entri.</value>
+    <value>Buka kunci untuk melihat loginnya.</value>
   </data>
   <data name="CredentialLogin" xml:space="preserve">
     <value>Login</value>
   </data>
-  <data name="CredentialLoginReview" xml:space="preserve">
-    <value>Isi data login?</value>
-  </data>
   <data name="CredentialManual" xml:space="preserve">
-    <value>Masukkan secara manual</value>
+    <value>Masukkan Secara Manual</value>
   </data>
   <data name="CredentialManualHint" xml:space="preserve">
-    <value>Isi formulir ini tanpa menyimpan data login.</value>
+    <value>Asura mengisi formulir ini tanpa menyimpan atau mengirimkannya. Halaman dapat membaca isian tersebut.</value>
   </data>
   <data name="CredentialMasterPassword" xml:space="preserve">
     <value>Kata sandi utama</value>
-  </data>
-  <data name="CredentialMatchedSite" xml:space="preserve">
-    <value>Situs yang cocok</value>
   </data>
   <data name="CredentialMissingHint" xml:space="preserve">
     <value>Tambahkan nama pengguna untuk mengisi kedua kolom sekaligus.</value>
   </data>
   <data name="CredentialMissingUsername" xml:space="preserve">
-    <value>Tambahkan nama pengguna</value>
+    <value>Tambah Nama Pengguna…</value>
   </data>
   <data name="CredentialNewLogin" xml:space="preserve">
-    <value>Login baru</value>
+    <value>Login Baru…</value>
   </data>
   <data name="CredentialNoAccount" xml:space="preserve">
     <value>Tanpa nama pengguna</value>
   </data>
   <data name="CredentialNoConnections" xml:space="preserve">
-    <value>Tidak ada koneksi PostgreSQL yang sesuai di ruang kerja ini.</value>
-  </data>
-  <data name="CredentialNoEntry" xml:space="preserve">
-    <value>Tidak ada entri di tampilan ini.</value>
+    <value>Belum ada login PostgreSQL. Buka koneksi PostgreSQL yang tersimpan, lalu pilih “Login Baru…”.</value>
   </data>
   <data name="CredentialNoForm" xml:space="preserve">
-    <value>Tidak ada formulir login yang cocok. Jika ada lebih dari satu, pilih kolom dan coba lagi.</value>
-  </data>
-  <data name="CredentialNoLink" xml:space="preserve">
-    <value>Tidak ada koneksi tertaut</value>
-  </data>
-  <data name="CredentialNoMatches" xml:space="preserve">
-    <value>Tidak ada data login tersimpan untuk situs ini.</value>
-  </data>
-  <data name="CredentialNoStores" xml:space="preserve">
-    <value>Tambahkan brankas untuk menyimpan dan mengatur data login Anda.</value>
+    <value>Asura tidak menemukan formulir masuk untuk diisi. Klik kolom di halaman, lalu pilih “Periksa Lagi”.</value>
   </data>
   <data name="CredentialNotes" xml:space="preserve">
     <value>Catatan</value>
@@ -439,109 +388,79 @@
     <value>1Password</value>
   </data>
   <data name="CredentialOnlyLinked" xml:space="preserve">
-    <value>Hanya item yang ditautkan di Asura</value>
+    <value>Hanya menampilkan login yang Anda tambahkan ke Asura.</value>
   </data>
   <data name="CredentialOpenSite" xml:space="preserve">
-    <value>Buka situs HTTPS di panel browser untuk mencari data login situs tersebut.</value>
-  </data>
-  <data name="CredentialOtpReview" xml:space="preserve">
-    <value>Isi kode?</value>
+    <value>Buka situs web https:// di panel browser, lalu cari loginnya di sini.</value>
   </data>
   <data name="CredentialOtpSecret" xml:space="preserve">
-    <value>Kunci penyiapan (Base32)</value>
+    <value>Kunci penyiapan</value>
   </data>
   <data name="CredentialPairHint" xml:space="preserve">
-    <value>Buka database di KeePassXC, aktifkan integrasi browser, lalu setujui koneksi di sana.</value>
+    <value>Di KeePassXC, buka database Anda dan aktifkan integrasi browser. KeePassXC lalu meminta Anda menyetujui Asura.</value>
   </data>
   <data name="CredentialPasskey" xml:space="preserve">
-    <value>Gunakan kunci sandi di browser default</value>
+    <value>Gunakan Kunci Sandi di Browser Anda…</value>
   </data>
   <data name="CredentialPasskeyNote" xml:space="preserve">
-    <value>Situs akan terbuka di browser default. Anda hanya akan tetap masuk di sana.</value>
+    <value>Situs akan terbuka di browser default Anda. Anda masuk di sana, bukan di Asura.</value>
   </data>
   <data name="CredentialPath" xml:space="preserve">
-    <value>Grup / entri</value>
-  </data>
-  <data name="CredentialProvider" xml:space="preserve">
-    <value>Pengelola kata sandi</value>
+    <value>Lokasi di KeePassXC</value>
   </data>
   <data name="CredentialRemoveCode" xml:space="preserve">
     <value>Hapus kode sekali pakai</value>
   </data>
-  <data name="CredentialRemoveStore" xml:space="preserve">
-    <value>Hapus brankas</value>
-  </data>
-  <data name="CredentialRemoveStorePrompt" xml:space="preserve">
-    <value>Hapus brankas ini dari Asura?</value>
-  </data>
   <data name="CredentialReviewUse" xml:space="preserve">
-    <value>Tinjau…</value>
+    <value>Isi…</value>
   </data>
   <data name="CredentialScope" xml:space="preserve">
-    <value>Tersedia di</value>
+    <value>Ketersediaan</value>
   </data>
   <data name="CredentialSearch" xml:space="preserve">
-    <value>Cari kredensial</value>
+    <value>Cari login</value>
   </data>
   <data name="CredentialSearchHint" xml:space="preserve">
-    <value>Cari berdasarkan nama atau situs web. Bitwarden mengirim setiap hasil yang cocok secara lengkap. Asura hanya menyimpan data login yang Anda pilih.</value>
+    <value>Bitwarden mengirim setiap hasil yang cocok secara lengkap. Asura hanya menyimpan detail login yang Anda pilih.</value>
   </data>
   <data name="CredentialSearchSite" xml:space="preserve">
-    <value>Cari situs ini</value>
+    <value>Cari untuk Situs Ini</value>
   </data>
   <data name="CredentialServer" xml:space="preserve">
     <value>Server</value>
   </data>
-  <data name="CredentialShowAll" xml:space="preserve">
-    <value>Tampilkan semua entri</value>
-  </data>
   <data name="CredentialShowingUnlocked" xml:space="preserve">
-    <value>Menampilkan sumber yang tidak terkunci</value>
+    <value>Buka kunci pengelola kata sandi untuk melihat semua loginnya.</value>
   </data>
   <data name="CredentialSiteHint" xml:space="preserve">
-    <value>Asura hanya mengisi data login ini di situs ini. Halaman dapat membaca nilai yang diisi.</value>
+    <value>Asura hanya mengisi login ini di situs ini.</value>
   </data>
   <data name="CredentialSiteLookupHint" xml:space="preserve">
-    <value>Cari situs saat ini di KeePassXC. KeePassXC dapat mengirim kata sandi dari beberapa hasil yang cocok. Asura membuangnya dan meminta kembali kata sandi yang dipilih saat Anda mengisi formulir.</value>
+    <value>Asura membuang kata sandi yang dikirim KeePassXC bersama hasil yang cocok. Saat Anda mengisi, Asura hanya meminta lagi kata sandi login yang Anda pilih dari KeePassXC.</value>
   </data>
   <data name="CredentialSources" xml:space="preserve">
-    <value>Sumber</value>
+    <value>Pengelola kata sandi</value>
   </data>
   <data name="CredentialStore" xml:space="preserve">
-    <value>Brankas</value>
-  </data>
-  <data name="CredentialStoreError" xml:space="preserve">
-    <value>Periksa nama brankas dan detail koneksi.</value>
-  </data>
-  <data name="CredentialToolMissing" xml:space="preserve">
-    <value>Instal alat baris perintah pengelola kata sandi, lalu coba lagi.</value>
+    <value>Pengelola kata sandi</value>
   </data>
   <data name="CredentialToolSetup" xml:space="preserve">
-    <value>Atur CLI…</value>
-  </data>
-  <data name="CredentialUnavailableManager" xml:space="preserve">
-    <value>Instal pengelola kata sandi dan alat baris perintahnya untuk menghubungkan brankas ini.</value>
+    <value>Cara Memasang</value>
   </data>
   <data name="CredentialUnlink" xml:space="preserve">
-    <value>Batalkan tautan…</value>
+    <value>Berhenti Menggunakan…</value>
   </data>
   <data name="CredentialUnlinkReview" xml:space="preserve">
-    <value>Batalkan tautan login ini?</value>
+    <value>Berhenti menggunakan login ini dengan “{connection}”?</value>
   </data>
   <data name="CredentialPin" xml:space="preserve">
     <value>PIN</value>
   </data>
-  <data name="CredentialQuickUnlock" xml:space="preserve">
-    <value>Buka kunci cepat selama 15 menit</value>
-  </data>
-  <data name="CredentialQuickHint" xml:space="preserve">
-    <value>Asura menyimpan sesi ini di memori. Kunci penyimpanan untuk mengakhiri sesi lebih awal.</value>
-  </data>
   <data name="CredentialQuickPin" xml:space="preserve">
-    <value>Buat PIN 6–12 digit untuk Asura</value>
+    <value>PIN baru</value>
   </data>
   <data name="CredentialMasterInstead" xml:space="preserve">
-    <value>Gunakan kata sandi utama</value>
+    <value>Gunakan Kata Sandi Utama</value>
   </data>
   <data name="CredentialUnlockBitwarden" xml:space="preserve">
     <value>membuka kunci Bitwarden di Asura</value>
@@ -553,55 +472,289 @@
     <value>Kunci</value>
   </data>
   <data name="CredentialKeepUnlocked" xml:space="preserve">
-    <value>Tetap terbuka</value>
+    <value>Tetap Terbuka</value>
   </data>
   <data name="CredentialUnlockTogether" xml:space="preserve">
-    <value>Buka bersama dengan {method}</value>
-  </data>
-  <data name="CredentialManagedExternally" xml:space="preserve">
-    <value>Dikelola di aplikasi</value>
+    <value>Buka Kunci Semua dengan {method}</value>
   </data>
   <data name="CredentialNoSiteLogin" xml:space="preserve">
-    <value>Tidak ada kecocokan untuk situs ini</value>
+    <value>Tidak ada yang cocok untuk situs ini</value>
   </data>
   <data name="CredentialUnlockMethod" xml:space="preserve">
     <value>Buka kunci cepat</value>
   </data>
   <data name="CredentialTouchHint" xml:space="preserve">
-    <value>Gunakan Touch ID di Mac ini bahkan setelah memulai ulang Asura.</value>
+    <value>Touch ID membuka Bitwarden di Asura hingga Anda mematikannya, bahkan setelah Anda keluar dari aplikasi. Asura menyimpan akses tersebut secara terenkripsi di Mac ini.</value>
   </data>
   <data name="CredentialDisableTouch" xml:space="preserve">
     <value>Matikan Touch ID</value>
   </data>
   <data name="CredentialQuickSaveFailed" xml:space="preserve">
-    <value>Pengaturan buka kunci cepat tidak dapat disimpan. Coba lagi.</value>
+    <value>Tidak dapat menyimpan pilihan buka kunci cepat. Coba lagi.</value>
   </data>
   <data name="CredentialUnlock" xml:space="preserve">
-    <value>Buka kunci</value>
+    <value>Buka Kunci</value>
   </data>
-  <data name="CredentialUnlockFailed" xml:space="preserve">
-    <value>Tidak dapat membuka kunci brankas. Periksa data login Anda dan coba lagi.</value>
+  <data name="CredentialBlockedTitle" xml:space="preserve">
+    <value>Login tidak tersedia saat ini</value>
+  </data>
+  <data name="CredentialBlockedLocked" xml:space="preserve">
+    <value>Buka kunci Asura untuk menggunakan login Anda.</value>
+  </data>
+  <data name="CredentialBlockedAgent" xml:space="preserve">
+    <value>Agen sedang berjalan. Login Anda akan terbuka di sini setelah agen selesai.</value>
+  </data>
+  <data name="CredentialBlockedChat" xml:space="preserve">
+    <value>Obrolan agen sedang bekerja. Login Anda akan terbuka di sini setelah selesai.</value>
+  </data>
+  <data name="CredentialBlockedCanvas" xml:space="preserve">
+    <value>Kembali ke ruang kerja untuk menggunakan login Anda.</value>
+  </data>
+  <data name="CredentialIdleNotice" xml:space="preserve">
+    <value>“Login” akan segera ditutup untuk melindungi kata sandi Anda.</value>
+  </data>
+  <data name="CredentialIdleTime" xml:space="preserve">
+    <value>{seconds, plural, other {Ditutup dalam # detik.}}</value>
+  </data>
+  <data name="CredentialStayOpen" xml:space="preserve">
+    <value>Tetap Buka</value>
+  </data>
+  <data name="CredentialWaiting" xml:space="preserve">
+    <value>Menunggu {name}…</value>
+  </data>
+  <data name="CredentialDeleteAsk" xml:space="preserve">
+    <value>Hapus Login…</value>
+  </data>
+  <data name="CredentialDeleteQuestion" xml:space="preserve">
+    <value>Hapus “{name}”? Asura akan menghapus kata sandinya dari {place}. Tindakan ini tidak dapat diurungkan.</value>
+  </data>
+  <data name="CredentialDeleteAction" xml:space="preserve">
+    <value>Hapus Login</value>
+  </data>
+  <data name="CredentialRemoveAsk" xml:space="preserve">
+    <value>Hapus dari Asura…</value>
+  </data>
+  <data name="CredentialRemoveQuestion" xml:space="preserve">
+    <value>Hapus “{name}” dari Asura? Login tetap ada di {manager}.</value>
+  </data>
+  <data name="CredentialRemoveManagerQuestion" xml:space="preserve">
+    <value>Hapus “{name}” dari Asura? Tidak ada yang berubah di {manager}.</value>
+  </data>
+  <data name="CredentialRemoveEmptyQuestion" xml:space="preserve">
+    <value>Hapus “{name}” dari Asura? Tidak ada login di dalamnya.</value>
+  </data>
+  <data name="CredentialRemoveAction" xml:space="preserve">
+    <value>Hapus dari Asura</value>
+  </data>
+  <data name="CredentialSignOutAsk" xml:space="preserve">
+    <value>Keluar dari Bitwarden…</value>
+  </data>
+  <data name="CredentialSignOutQuestion" xml:space="preserve">
+    <value>Keluar dari Bitwarden di setiap ruang kerja? Ini juga mematikan buka kunci cepat. Login yang Anda tambahkan tetap ada di Asura.</value>
+  </data>
+  <data name="CredentialSignOutAction" xml:space="preserve">
+    <value>Keluar</value>
+  </data>
+  <data name="CredentialDiscardQuestion" xml:space="preserve">
+    <value>Buang apa yang Anda ketik?</value>
+  </data>
+  <data name="CredentialDiscard" xml:space="preserve">
+    <value>Buang</value>
+  </data>
+  <data name="CredentialKeepEditing" xml:space="preserve">
+    <value>Lanjutkan Mengedit</value>
+  </data>
+  <data name="CredentialNeedTitle" xml:space="preserve">
+    <value>Masukkan judul.</value>
+  </data>
+  <data name="CredentialNeedAddress" xml:space="preserve">
+    <value>Masukkan alamat yang diawali https://.</value>
+  </data>
+  <data name="CredentialNeedUsername" xml:space="preserve">
+    <value>Masukkan nama pengguna.</value>
+  </data>
+  <data name="CredentialNeedPassword" xml:space="preserve">
+    <value>Masukkan kata sandi.</value>
+  </data>
+  <data name="CredentialNeedCode" xml:space="preserve">
+    <value>Masukkan kode.</value>
+  </data>
+  <data name="CredentialNeedDigits" xml:space="preserve">
+    <value>Masukkan kode 6 hingga 8 digit.</value>
+  </data>
+  <data name="CredentialNeedMaster" xml:space="preserve">
+    <value>Masukkan kata sandi utama Bitwarden Anda.</value>
+  </data>
+  <data name="CredentialNeedPassphrase" xml:space="preserve">
+    <value>Masukkan frasa sandi untuk database ini.</value>
+  </data>
+  <data name="CredentialNeedEmail" xml:space="preserve">
+    <value>Masukkan alamat email akun Bitwarden Anda.</value>
+  </data>
+  <data name="CredentialNeedDatabase" xml:space="preserve">
+    <value>Pilih file database KeePassXC.</value>
+  </data>
+  <data name="CredentialNeedAccount" xml:space="preserve">
+    <value>Pilih akun 1Password.</value>
+  </data>
+  <data name="CredentialNeedLogin" xml:space="preserve">
+    <value>Pilih login dari {manager} sebelum menyimpan.</value>
+  </data>
+  <data name="CredentialNeedKey" xml:space="preserve">
+    <value>Periksa kunci penyiapan. Kunci hanya berisi huruf A hingga Z dan angka 2 hingga 7.</value>
+  </data>
+  <data name="CredentialNeedText" xml:space="preserve">
+    <value>Hapus pemisah baris dan karakter tersembunyi lainnya, lalu coba lagi.</value>
+  </data>
+  <data name="CredentialNameTaken" xml:space="preserve">
+    <value>“{name}” sudah digunakan di sini. Pilih nama lain.</value>
+  </data>
+  <data name="CredentialReenterPassword" xml:space="preserve">
+    <value>Masukkan lagi kata sandi. Asura mengosongkan kolom ini setelah setiap percobaan.</value>
+  </data>
+  <data name="CredentialReenterPassphrase" xml:space="preserve">
+    <value>Masukkan lagi frasa sandi. Asura mengosongkan kolom ini setelah setiap percobaan.</value>
+  </data>
+  <data name="CredentialReenterCode" xml:space="preserve">
+    <value>Masukkan lagi kode. Asura mengosongkan kolom ini setelah setiap percobaan.</value>
+  </data>
+  <data name="CredentialReenterKey" xml:space="preserve">
+    <value>Masukkan lagi kunci penyiapan. Asura mengosongkan kolom ini setelah setiap percobaan.</value>
+  </data>
+  <data name="CredentialMasterRefused" xml:space="preserve">
+    <value>Tidak dapat membuka kunci. Periksa kata sandi utama Anda.</value>
+  </data>
+  <data name="CredentialPassphraseRefused" xml:space="preserve">
+    <value>Tidak dapat membuka database. Periksa frasa sandinya dan pastikan filenya masih ada.</value>
+  </data>
+  <data name="CredentialCodeRefused" xml:space="preserve">
+    <value>Bitwarden tidak menerima kode atau kata sandi. Masukkan lagi kata sandi Anda untuk mendapatkan kode baru.</value>
+  </data>
+  <data name="CredentialCodeExpired" xml:space="preserve">
+    <value>Tidak dapat menyelesaikan proses masuk. Kode mungkin sudah kedaluwarsa. Masukkan lagi kata sandi Anda untuk mendapatkan kode baru.</value>
+  </data>
+  <data name="CredentialAppLocked" xml:space="preserve">
+    <value>KeePassXC terkunci atau menolak permintaan. Buka kuncinya, lalu coba lagi.</value>
+  </data>
+  <data name="CredentialBitwardenChanged" xml:space="preserve">
+    <value>Bitwarden masuk dengan akun lain. Keluar, atau gunakan akun yang Anda hubungkan sebelumnya.</value>
+  </data>
+  <data name="CredentialPairingFailed" xml:space="preserve">
+    <value>Tidak dapat mengonfirmasi koneksi dengan KeePassXC. Hubungkan lagi.</value>
+  </data>
+  <data name="CredentialOnePasswordClosed" xml:space="preserve">
+    <value>Tidak dapat menampilkan login 1Password Anda. Buka kunci 1Password dan pastikan “Integrate with 1Password CLI” aktif.</value>
+  </data>
+  <data name="CredentialNoAnswer" xml:space="preserve">
+    <value>Tidak mendapat jawaban dari {manager}. Pastikan {manager} sudah disiapkan dan Anda sedang online, lalu coba lagi.</value>
+  </data>
+  <data name="CredentialToolFor" xml:space="preserve">
+    <value>Asura tidak menemukan alat baris perintah {manager} yang dapat digunakan. Pasang alat tersebut, lalu coba lagi.</value>
+  </data>
+  <data name="CredentialToolFolder" xml:space="preserve">
+    <value>Asura tidak menemukan alat baris perintah Bitwarden yang dapat digunakan. Unduh dari Bitwarden dan letakkan di {folder}.</value>
+  </data>
+  <data name="CredentialProxyMissing" xml:space="preserve">
+    <value>Asura tidak menemukan bagian KeePassXC yang diperlukannya. Pasang atau perbarui KeePassXC, lalu coba lagi.</value>
+  </data>
+  <data name="CredentialStillMissing" xml:space="preserve">
+    <value>Asura masih tidak dapat menemukan alat {manager} yang diperlukan. Selesaikan pemasangan alat tersebut, lalu coba lagi.</value>
+  </data>
+  <data name="CredentialNoAccounts" xml:space="preserve">
+    <value>1Password tidak menampilkan akun apa pun. Aktifkan “Integrate with 1Password CLI”, lalu pilih “Cari Akun”.</value>
+  </data>
+  <data name="CredentialStillLocked" xml:space="preserve">
+    <value>Masih terkunci. Coba lagi.</value>
+  </data>
+  <data name="CredentialSaveFailed" xml:space="preserve">
+    <value>Tidak dapat menyimpan login ini. Coba lagi.</value>
+  </data>
+  <data name="CredentialConnectSaveFailed" xml:space="preserve">
+    <value>Tidak dapat menyimpan pengelola kata sandi ini. Coba lagi.</value>
+  </data>
+  <data name="CredentialDeleteFailed" xml:space="preserve">
+    <value>Tidak dapat menghapus login ini. Coba lagi.</value>
+  </data>
+  <data name="CredentialRemoveFailed" xml:space="preserve">
+    <value>Tidak dapat menghapus login ini dari Asura. Coba lagi.</value>
+  </data>
+  <data name="CredentialRemoveManagerFailed" xml:space="preserve">
+    <value>Tidak dapat menghapus pengelola kata sandi ini. Hapus loginnya dari Asura, lalu coba lagi.</value>
+  </data>
+  <data name="CredentialSignOutFailed" xml:space="preserve">
+    <value>Tidak dapat keluar dari Bitwarden. Periksa koneksi Anda, lalu coba lagi.</value>
+  </data>
+  <data name="CredentialLinkFailed" xml:space="preserve">
+    <value>Tidak dapat memperbarui koneksi. Koneksi mungkin telah berubah, jadi periksa lalu coba lagi.</value>
+  </data>
+  <data name="CredentialLinkStale" xml:space="preserve">
+    <value>Koneksi ini berubah setelah Anda memilih login ini. Pilih “Berhenti Menggunakan…”, lalu “Gunakan dengan Koneksi…”.</value>
+  </data>
+  <data name="CredentialFillFailed" xml:space="preserve">
+    <value>Tidak dapat mengisi halaman. Halaman mungkin telah berubah, atau pengelola kata sandi Anda mungkin terkunci. Coba lagi.</value>
+  </data>
+  <data name="CredentialTestFailed" xml:space="preserve">
+    <value>Tidak dapat terhubung dengan login ini. Periksa login dan koneksinya, lalu coba lagi.</value>
+  </data>
+  <data name="CredentialWrongAccount" xml:space="preserve">
+    <value>Halaman sudah berisi nama pengguna lain. Kosongkan di sana, atau pilih login lain.</value>
+  </data>
+  <data name="CredentialUnexpected" xml:space="preserve">
+    <value>Asura tidak dapat menyelesaikan ini. Periksa apa yang berubah, lalu coba lagi.</value>
+  </data>
+  <data name="CredentialOpenFailed" xml:space="preserve">
+    <value>Tidak dapat membuka browser web Anda. Coba lagi.</value>
+  </data>
+  <data name="CredentialCodeNext" xml:space="preserve">
+    <value>Login telah diisi. Kirimkan formulirnya di halaman. Saat halaman meminta kode, pilih “Isi Kode”.</value>
+  </data>
+  <data name="CredentialKeepPanel" xml:space="preserve">
+    <value>Tetap di panel ini hingga Anda memasukkan kode. Beralih panel atau tab di Asura akan membatalkan proses masuk.</value>
+  </data>
+  <data name="CredentialQuickEnds" xml:space="preserve">
+    <value>Membuka kunci dengan kata sandi utama akan mematikan buka kunci cepat.</value>
+  </data>
+  <data name="CredentialQuickInstead" xml:space="preserve">
+    <value>Gunakan Buka Kunci Cepat</value>
+  </data>
+  <data name="CredentialBrowseHint" xml:space="preserve">
+    <value>Kunci terbuka. Untuk melihat loginnya, pilih “{library}”.</value>
+  </data>
+  <data name="CredentialRouteHint" xml:space="preserve">
+    <value>Asura hanya mengisi login saat ruang kerja ini terhubung langsung, tanpa VPN, proksi, atau isolasi.</value>
+  </data>
+  <data name="CredentialSignIn" xml:space="preserve">
+    <value>Masuk…</value>
+  </data>
+  <data name="CredentialNeedsUsername" xml:space="preserve">
+    <value>Login ini tidak memiliki nama pengguna. Pilih “Tambah Nama Pengguna…”.</value>
+  </data>
+  <data name="CredentialNeedsCode" xml:space="preserve">
+    <value>Login ini tidak memiliki kode sekali pakai. Pilih “Edit…” untuk menambahkannya.</value>
+  </data>
+  <data name="CredentialUseConnection" xml:space="preserve">
+    <value>Gunakan dengan Koneksi</value>
+  </data>
+  <data name="CredentialStopUsing" xml:space="preserve">
+    <value>Berhenti Menggunakan</value>
   </data>
   <data name="CredentialUseOnce" xml:space="preserve">
-    <value>Kolom</value>
+    <value>Yang akan diisi</value>
   </data>
   <data name="CredentialUsedBy" xml:space="preserve">
     <value>Digunakan oleh</value>
   </data>
   <data name="CredentialVaultEmpty" xml:space="preserve">
-    <value>Tidak ada login yang tersedia di Bitwarden.</value>
+    <value>Tidak ada login Bitwarden untuk ditampilkan</value>
   </data>
   <data name="CredentialVaultBrowse" xml:space="preserve">
-    <value>Buka kunci untuk melihat login. Bitwarden mengembalikan item lengkap. Asura hanya menyimpan ringkasan selama panel ini terbuka.</value>
+    <value>Buka kunci untuk melihat semua login Bitwarden Anda.</value>
   </data>
   <data name="CredentialVerification" xml:space="preserve">
     <value>Kode verifikasi</value>
   </data>
   <data name="CredentialVerificationHint" xml:space="preserve">
     <value>Masukkan kode dari aplikasi autentikator atau email Anda.</value>
-  </data>
-  <data name="CredentialWorkspaceOnly" xml:space="preserve">
-    <value>Hanya {workspace}</value>
   </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>Langsung. Lalu lintas ruang kerja menggunakan jaringan komputer ini sendiri.</value>
@@ -3542,5 +3695,401 @@
   </data>
   <data name="WorkspacesMenuTerminateItem" xml:space="preserve">
     <value>Hentikan {name}…</value>
+  </data>
+  <data name="CredentialTitle" xml:space="preserve">
+    <value>Login</value>
+  </data>
+  <data name="CredentialMore" xml:space="preserve">
+    <value>Lainnya</value>
+  </data>
+  <data name="CredentialConnectNamed" xml:space="preserve">
+    <value>Hubungkan {manager}</value>
+  </data>
+  <data name="CredentialChooseManager" xml:space="preserve">
+    <value>Di mana Anda menyimpan login?</value>
+  </data>
+  <data name="CredentialInstalled" xml:space="preserve">
+    <value>Terpasang</value>
+  </data>
+  <data name="CredentialNeedsSetup" xml:space="preserve">
+    <value>Perlu disiapkan</value>
+  </data>
+  <data name="CredentialAboutOnePassword" xml:space="preserve">
+    <value>Setujui akses di aplikasi 1Password.</value>
+  </data>
+  <data name="CredentialAboutBitwarden" xml:space="preserve">
+    <value>Masuk dengan alamat email dan kata sandi utama Anda.</value>
+  </data>
+  <data name="CredentialAboutDatabase" xml:space="preserve">
+    <value>Buka file database dengan frasa sandinya.</value>
+  </data>
+  <data name="CredentialAboutBrowser" xml:space="preserve">
+    <value>Minta login untuk situs yang terbuka dari aplikasi KeePassXC.</value>
+  </data>
+  <data name="CredentialAboutLocal" xml:space="preserve">
+    <value>Asura menyimpan login ini sendiri. Tidak ada yang perlu disiapkan.</value>
+  </data>
+  <data name="CredentialEmptyTitle" xml:space="preserve">
+    <value>Belum ada login</value>
+  </data>
+  <data name="CredentialEmptyBody" xml:space="preserve">
+    <value>Hubungkan pengelola kata sandi yang sudah Anda gunakan, atau simpan login di Asura.</value>
+  </data>
+  <data name="CredentialEmptySite" xml:space="preserve">
+    <value>Tidak ada login untuk {site}</value>
+  </data>
+  <data name="CredentialEmptySiteBody" xml:space="preserve">
+    <value>Simpan di sini, atau cari di pengelola kata sandi.</value>
+  </data>
+  <data name="CredentialEmptySearch" xml:space="preserve">
+    <value>Tidak ada login yang cocok dengan “{query}”</value>
+  </data>
+  <data name="CredentialEmptySearchBody" xml:space="preserve">
+    <value>Periksa ejaannya, atau buka kunci pengelola kata sandi yang menyimpannya.</value>
+  </data>
+  <data name="CredentialEmptyFavorites" xml:space="preserve">
+    <value>Belum ada favorit</value>
+  </data>
+  <data name="CredentialEmptyFavoritesBody" xml:space="preserve">
+    <value>Pilih bintang pada login untuk menyimpannya di sini.</value>
+  </data>
+  <data name="CredentialEmptyUse" xml:space="preserve">
+    <value>Tidak ada login yang digunakan</value>
+  </data>
+  <data name="CredentialEmptyUseBody" xml:space="preserve">
+    <value>Login untuk situs web dan koneksi Anda muncul di sini.</value>
+  </data>
+  <data name="CredentialEmptyManager" xml:space="preserve">
+    <value>Belum ada yang ditambahkan dari {name}</value>
+  </data>
+  <data name="CredentialEmptyManagerBody" xml:space="preserve">
+    <value>Cari login untuk digunakan di Asura. Kata sandinya tetap berada di {manager}.</value>
+  </data>
+  <data name="CredentialEmptyLocal" xml:space="preserve">
+    <value>Belum ada login di {name}</value>
+  </data>
+  <data name="CredentialEmptyLocalBody" xml:space="preserve">
+    <value>Pilih “Login Baru…” untuk menyimpannya.</value>
+  </data>
+  <data name="CredentialVaultEmptyBody" xml:space="preserve">
+    <value>Asura menampilkan login situs web, kecuali yang sudah dihapus dan yang meminta kata sandi utama Anda lagi.</value>
+  </data>
+  <data name="CredentialForSite" xml:space="preserve">
+    <value>Untuk situs ini</value>
+  </data>
+  <data name="CredentialForConnection" xml:space="preserve">
+    <value>Untuk koneksi ini</value>
+  </data>
+  <data name="CredentialNotChecked" xml:space="preserve">
+    <value>Belum diperiksa</value>
+  </data>
+  <data name="CredentialCheck" xml:space="preserve">
+    <value>Cari Login</value>
+  </data>
+  <data name="CredentialNoFileLogins" xml:space="preserve">
+    <value>Database ini tidak memiliki login.</value>
+  </data>
+  <data name="CredentialManagerLocked" xml:space="preserve">
+    <value>Buka kunci {name}</value>
+  </data>
+  <data name="CredentialManagerOpen" xml:space="preserve">
+    <value>{name} sudah terbuka</value>
+  </data>
+  <data name="CredentialManagerSignedOut" xml:space="preserve">
+    <value>Anda telah keluar dari {name}</value>
+  </data>
+  <data name="CredentialShowLogins" xml:space="preserve">
+    <value>Tampilkan Login</value>
+  </data>
+  <data name="CredentialDetails" xml:space="preserve">
+    <value>Tampilkan Detail</value>
+  </data>
+  <data name="CredentialStatus" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="CredentialSavedCount" xml:space="preserve">
+    <value>Login di Asura</value>
+  </data>
+  <data name="CredentialRemoveBlocked" xml:space="preserve">
+    <value>Untuk menghapus {name}, hapus dahulu loginnya dari Asura.</value>
+  </data>
+  <data name="CredentialRemoveLocked" xml:space="preserve">
+    <value>Untuk menghapus {name}, buka kuncinya dahulu.</value>
+  </data>
+  <data name="CredentialQuickOff" xml:space="preserve">
+    <value>Asura meminta kata sandi utama Anda setiap kali.</value>
+  </data>
+  <data name="CredentialQuickPinHint" xml:space="preserve">
+    <value>PIN ini membuka Bitwarden di Asura selama 15 menit. Waktu ini berakhir lebih cepat jika Anda mengunci Bitwarden di sini atau keluar dari Asura.</value>
+  </data>
+  <data name="CredentialQuickSensorHint" xml:space="preserve">
+    <value>{method} membuka Bitwarden di Asura selama 15 menit. Waktu ini berakhir lebih cepat jika Anda mengunci Bitwarden di sini atau keluar dari Asura.</value>
+  </data>
+  <data name="CredentialQuickKeepHint" xml:space="preserve">
+    <value>Siapa pun yang menggunakan komputer ini dapat membuka Bitwarden di Asura selama 15 menit. Waktu ini berakhir lebih cepat jika Anda mengunci Bitwarden di sini atau keluar dari Asura.</value>
+  </data>
+  <data name="CredentialFillQuestion" xml:space="preserve">
+    <value>Isi login ini di {site}?</value>
+  </data>
+  <data name="CredentialFillUsernameQuestion" xml:space="preserve">
+    <value>Isi nama pengguna di {site}?</value>
+  </data>
+  <data name="CredentialFillCodeQuestion" xml:space="preserve">
+    <value>Isi kode di {site}?</value>
+  </data>
+  <data name="CredentialTestQuestion" xml:space="preserve">
+    <value>Uji login ini dengan {site}?</value>
+  </data>
+  <data name="CredentialWillFill" xml:space="preserve">
+    <value>Akan diisi</value>
+  </data>
+  <data name="CredentialFrom" xml:space="preserve">
+    <value>Sumber</value>
+  </data>
+  <data name="CredentialSuggested" xml:space="preserve">
+    <value>KeePassXC memilih login ini berdasarkan aturannya sendiri, yang dapat mencakup situs lain. Pastikan ini login yang Anda inginkan.</value>
+  </data>
+  <data name="CredentialSiteDiffers" xml:space="preserve">
+    <value>Login ini untuk {saved}. Anda berada di {current}, jadi Asura tidak akan mengisinya di sini.</value>
+  </data>
+  <data name="CredentialUseInvite" xml:space="preserve">
+    <value>Pilih “Gunakan dengan Koneksi…” agar koneksi ini menampilkan login ini di urutan pertama. Ini hanya berlaku di ruang kerja ini.</value>
+  </data>
+  <data name="CredentialTestUse" xml:space="preserve">
+    <value>Uji…</value>
+  </data>
+  <data name="CredentialAddNow" xml:space="preserve">
+    <value>Tambahkan ke Login</value>
+  </data>
+  <data name="CredentialManualAsk" xml:space="preserve">
+    <value>Masukkan Secara Manual…</value>
+  </data>
+  <data name="CredentialConnectTitle" xml:space="preserve">
+    <value>Hubungkan Pengelola Kata Sandi</value>
+  </data>
+  <data name="CredentialFindTitle" xml:space="preserve">
+    <value>Cari Login</value>
+  </data>
+  <data name="CredentialFavorites" xml:space="preserve">
+    <value>Favorit</value>
+  </data>
+  <data name="CredentialFavorite" xml:space="preserve">
+    <value>Favorit</value>
+  </data>
+  <data name="CredentialAddFavorite" xml:space="preserve">
+    <value>Tambahkan ke Favorit</value>
+  </data>
+  <data name="CredentialRemoveFavorite" xml:space="preserve">
+    <value>Hapus dari Favorit</value>
+  </data>
+  <data name="CredentialLoginTitle" xml:space="preserve">
+    <value>Judul</value>
+  </data>
+  <data name="CredentialWebsite" xml:space="preserve">
+    <value>Situs web</value>
+  </data>
+  <data name="CredentialNoResults" xml:space="preserve">
+    <value>Login tidak ditemukan</value>
+  </data>
+  <data name="CredentialEmptyAdded" xml:space="preserve">
+    <value>Belum ada yang ditambahkan ke Asura</value>
+  </data>
+  <data name="CredentialEmptyAddedBody" xml:space="preserve">
+    <value>Pilih pengelola kata sandi untuk mencari loginnya, atau pilih “Login Baru…”.</value>
+  </data>
+  <data name="CredentialNeverSaved" xml:space="preserve">
+    <value>Asura tidak pernah menyimpan kata sandi utama Anda.</value>
+  </data>
+  <data name="CredentialUsernameNext" xml:space="preserve">
+    <value>Nama pengguna telah diisi. Lanjutkan di halaman, lalu pilih “Isi Login”.</value>
+  </data>
+  <data name="CredentialUsernameFilled" xml:space="preserve">
+    <value>Nama pengguna telah diisi. Lanjutkan di halaman.</value>
+  </data>
+  <data name="CredentialLoginFilled" xml:space="preserve">
+    <value>Login telah diisi. Lanjutkan di halaman.</value>
+  </data>
+  <data name="CredentialCodeFilled" xml:space="preserve">
+    <value>Kode telah diisi. Lanjutkan di halaman.</value>
+  </data>
+  <data name="CredentialDeleted" xml:space="preserve">
+    <value>Login dihapus.</value>
+  </data>
+  <data name="CredentialRemoved" xml:space="preserve">
+    <value>“{name}” tidak lagi ada di Asura.</value>
+  </data>
+  <data name="CredentialChooseSaved" xml:space="preserve">
+    <value>Pilih login tersimpan</value>
+  </data>
+  <data name="CredentialConnectTip" xml:space="preserve">
+    <value>Hubungkan pengelola kata sandi</value>
+  </data>
+  <data name="CredentialScopeAll" xml:space="preserve">
+    <value>Semua Ruang Kerja</value>
+  </data>
+  <data name="CredentialThisWorkspace" xml:space="preserve">
+    <value>Ruang kerja ini</value>
+  </data>
+  <data name="CredentialKeePassApp" xml:space="preserve">
+    <value>Aplikasi KeePassXC</value>
+  </data>
+  <data name="CredentialKeePassFile" xml:space="preserve">
+    <value>File KeePassXC</value>
+  </data>
+  <data name="CredentialCodeSet" xml:space="preserve">
+    <value>Sudah disiapkan</value>
+  </data>
+  <data name="CredentialCodeExpires" xml:space="preserve">
+    <value>{seconds, plural, other {Kode kedaluwarsa dalam # detik.}}</value>
+  </data>
+  <data name="CredentialConnectionsTitle" xml:space="preserve">
+    <value>Koneksi</value>
+  </data>
+  <data name="CredentialConnection" xml:space="preserve">
+    <value>Koneksi</value>
+  </data>
+  <data name="CredentialDatabasePanel" xml:space="preserve">
+    <value>Database</value>
+  </data>
+  <data name="CredentialBrowserPanel" xml:space="preserve">
+    <value>Browser</value>
+  </data>
+  <data name="CredentialLibraryTitle" xml:space="preserve">
+    <value>Kelola Login</value>
+  </data>
+  <data name="CredentialLinkStopped" xml:space="preserve">
+    <value>Koneksi tidak lagi menggunakan login ini.</value>
+  </data>
+  <data name="CredentialUnlocksOnUse" xml:space="preserve">
+    <value>Terbuka saat digunakan</value>
+  </data>
+  <data name="CredentialUnlockFirst" xml:space="preserve">
+    <value>Login Anda terkunci. Buka kuncinya, lalu coba lagi.</value>
+  </data>
+  <data name="CredentialLoginHeading" xml:space="preserve">
+    <value>Detail login</value>
+  </data>
+  <data name="CredentialNewLoginTitle" xml:space="preserve">
+    <value>Login Baru</value>
+  </data>
+  <data name="CredentialNewLoginTip" xml:space="preserve">
+    <value>Login baru</value>
+  </data>
+  <data name="CredentialEditTitle" xml:space="preserve">
+    <value>Edit Login</value>
+  </data>
+  <data name="CredentialCheckAgain" xml:space="preserve">
+    <value>Periksa Lagi</value>
+  </data>
+  <data name="CredentialPasskeyTitle" xml:space="preserve">
+    <value>Gunakan Kunci Sandi</value>
+  </data>
+  <data name="CredentialOpenBrowser" xml:space="preserve">
+    <value>Buka Browser</value>
+  </data>
+  <data name="CredentialFile" xml:space="preserve">
+    <value>File database</value>
+  </data>
+  <data name="CredentialChooseFile" xml:space="preserve">
+    <value>Pilih file</value>
+  </data>
+  <data name="CredentialChooseFileTitle" xml:space="preserve">
+    <value>Pilih Database KeePassXC</value>
+  </data>
+  <data name="CredentialPassphrase" xml:space="preserve">
+    <value>Frasa sandi database</value>
+  </data>
+  <data name="CredentialFilter" xml:space="preserve">
+    <value>Login yang ditampilkan</value>
+  </data>
+  <data name="CredentialPinField" xml:space="preserve">
+    <value>PIN buka kunci cepat</value>
+  </data>
+  <data name="CredentialRepeatPin" xml:space="preserve">
+    <value>Ulangi PIN</value>
+  </data>
+  <data name="CredentialPinRule" xml:space="preserve">
+    <value>PIN harus terdiri dari 6 hingga 12 digit.</value>
+  </data>
+  <data name="CredentialPinMismatch" xml:space="preserve">
+    <value>PIN tidak cocok. Ulangi PIN sekali lagi.</value>
+  </data>
+  <data name="CredentialPinRefused" xml:space="preserve">
+    <value>Tidak dapat membuka kunci dengan PIN ini. Coba lagi.</value>
+  </data>
+  <data name="CredentialUnlockWith" xml:space="preserve">
+    <value>Buka Kunci dengan {method}</value>
+  </data>
+  <data name="CredentialNoLongerMatches" xml:space="preserve">
+    <value>Login ini tidak lagi cocok dengan situs yang terbuka. Cari lagi.</value>
+  </data>
+  <data name="CredentialTouchOff" xml:space="preserve">
+    <value>Touch ID tidak lagi membuka Bitwarden di Asura.</value>
+  </data>
+  <data name="CredentialWorking" xml:space="preserve">
+    <value>Memproses…</value>
+  </data>
+  <data name="CredentialLoadFailed" xml:space="preserve">
+    <value>Tidak dapat membuka login Anda. Tutup “Login”, lalu coba lagi.</value>
+  </data>
+  <data name="CredentialCantSave" xml:space="preserve">
+    <value>Asura tidak dapat menyimpan login saat ini. Buka kunci {store}, lalu coba lagi.</value>
+  </data>
+  <data name="CredentialSaved" xml:space="preserve">
+    <value>Login disimpan.</value>
+  </data>
+  <data name="CredentialAdded" xml:space="preserve">
+    <value>Ditambahkan ke Login.</value>
+  </data>
+  <data name="CredentialConnect" xml:space="preserve">
+    <value>Hubungkan</value>
+  </data>
+  <data name="CredentialVerify" xml:space="preserve">
+    <value>Masuk</value>
+  </data>
+  <data name="CredentialVerificationTitle" xml:space="preserve">
+    <value>Kode Verifikasi</value>
+  </data>
+  <data name="CredentialFindAccounts" xml:space="preserve">
+    <value>Cari Akun</value>
+  </data>
+  <data name="CredentialSignedOut" xml:space="preserve">
+    <value>Sudah keluar</value>
+  </data>
+  <data name="CredentialSignOutDone" xml:space="preserve">
+    <value>Anda telah keluar dari Bitwarden.</value>
+  </data>
+  <data name="CredentialRefresh" xml:space="preserve">
+    <value>Segarkan login</value>
+  </data>
+  <data name="CredentialReadOnly" xml:space="preserve">
+    <value>Asura tidak pernah mengubah file ini.</value>
+  </data>
+  <data name="CredentialTest" xml:space="preserve">
+    <value>Uji Koneksi</value>
+  </data>
+  <data name="CredentialTestPassed" xml:space="preserve">
+    <value>Login berfungsi. Panel ini tetap terputus.</value>
+  </data>
+  <data name="CredentialCanBeUsedWith" xml:space="preserve">
+    <value>Dapat digunakan dengan</value>
+  </data>
+  <data name="CredentialFillsOn" xml:space="preserve">
+    <value>Situs untuk pengisian</value>
+  </data>
+  <data name="CredentialSiteTip" xml:space="preserve">
+    <value>Login untuk situs ini</value>
+  </data>
+  <data name="CredentialSiteMenu" xml:space="preserve">
+    <value>Login untuk Situs Ini</value>
+  </data>
+  <data name="CredentialAddFavoriteTip" xml:space="preserve">
+    <value>Tambahkan ke favorit</value>
+  </data>
+  <data name="CredentialRemoveFavoriteTip" xml:space="preserve">
+    <value>Hapus dari favorit</value>
+  </data>
+  <data name="CredentialFindTip" xml:space="preserve">
+    <value>Cari login</value>
   </data>
 </root>

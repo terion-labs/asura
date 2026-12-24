@@ -167,7 +167,10 @@ public sealed class DatabaseRecoveryStateTests
         {
             ResolveCount++;
             if (BeforeResolve is not null) { await BeforeResolve(cancellationToken); }
-            var entry = _entries[request.Reference];
+            if (!_entries.TryGetValue(request.Reference, out var entry))
+            {
+                return SecretVaultResult<SecretMaterial>.Fail(SecretVaultError.Create(SecretVaultErrorCode.NotFound));
+            }
             Assert.Equal(request.Scope, entry.Metadata.Scope);
             return SecretVaultResult<SecretMaterial>.Succeed(entry.Material.Clone());
         }

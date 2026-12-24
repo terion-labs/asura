@@ -24,8 +24,12 @@ internal sealed class CefCredentialField(
     private const int MaximumSecretBytes = 16 * 1024;
     private static readonly TimeSpan Timeout = TimeSpan.FromSeconds(4);
     private static readonly UTF8Encoding StrictUtf8 = new(false, true);
+    // A fixed word from CredentialForms.js, never text from the page.
+    private const string AnotherAccount = "account";
     private int _used;
     private int _released;
+
+    public bool AccountMismatch { get; private set; }
 
     private static string LoadCredentialScript()
     {
@@ -153,8 +157,14 @@ internal sealed class CefCredentialField(
             using var reply = await SendAsync(transport, "Runtime.callFunctionOn", parameters, cancellationToken)
                 .ConfigureAwait(true);
             var answer = reply.RootElement.GetProperty("result");
-            return !answer.TryGetProperty("exceptionDetails", out _)
-                && answer.GetProperty("result").GetProperty("value").ValueKind == JsonValueKind.True;
+            if (answer.TryGetProperty("exceptionDetails", out _))
+            {
+                return false;
+            }
+
+            var value = answer.GetProperty("result").GetProperty("value");
+            AccountMismatch = value.ValueKind == JsonValueKind.String && value.ValueEquals(AnotherAccount);
+            return value.ValueKind == JsonValueKind.True;
         }
         catch (Exception)
         {

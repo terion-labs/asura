@@ -238,22 +238,19 @@
     <value>該連線已無法使用。請選擇其他連線。</value>
   </data>
   <data name="CredentialAccount" xml:space="preserve">
-    <value>帳號 ID</value>
-  </data>
-  <data name="CredentialAccountChanged" xml:space="preserve">
-    <value>此帳號與已儲存的保管庫不符。</value>
+    <value>帳號</value>
   </data>
   <data name="CredentialAccountHint" xml:space="preserve">
-    <value>在 1Password 中啟用桌面 App 整合功能，然後重新整理帳號列表。</value>
+    <value>在 1Password 中開啟「設定」›「開發者」，然後開啟「與 1Password CLI 整合」。</value>
   </data>
   <data name="CredentialAddStore" xml:space="preserve">
-    <value>新增保管庫</value>
+    <value>連接密碼管理器…</value>
   </data>
   <data name="CredentialAddress" xml:space="preserve">
-    <value>HTTPS</value>
+    <value>https://example.com</value>
   </data>
   <data name="CredentialAllEntries" xml:space="preserve">
-    <value>所有項目</value>
+    <value>所有登入資訊</value>
   </data>
   <data name="CredentialAllWorkspaces" xml:space="preserve">
     <value>所有工作區</value>
@@ -262,28 +259,16 @@
     <value>Bitwarden</value>
   </data>
   <data name="CredentialBitwardenHint" xml:space="preserve">
-    <value>在瀏覽器中開啟該項目，然後在這裡輸入密碼或驗證碼。Asura 不會儲存你輸入的內容。</value>
-  </data>
-  <data name="CredentialBitwardenLink" xml:space="preserve">
-    <value>Bitwarden 項目連結</value>
+    <value>在 Bitwarden 中開啟此登入資訊，然後在此輸入其密碼或驗證碼。Asura 不會儲存您輸入的內容。</value>
   </data>
   <data name="CredentialBitwardenOpen" xml:space="preserve">
-    <value>在 Bitwarden 中開啟項目</value>
+    <value>在 Bitwarden 中開啟</value>
   </data>
   <data name="CredentialBitwardenSignIn" xml:space="preserve">
-    <value>使用 Bitwarden CLI 登入。Asura 只會在此面板開啟時讓保管庫維持解鎖狀態。</value>
-  </data>
-  <data name="CredentialBrowserHint" xml:space="preserve">
-    <value>請選擇此網站的登入資訊。</value>
+    <value>登入 Bitwarden 後，即可在此使用其中的登入資訊。</value>
   </data>
   <data name="CredentialCode" xml:space="preserve">
     <value>一次性驗證碼</value>
-  </data>
-  <data name="CredentialCodeTime" xml:space="preserve">
-    <value>驗證碼將在 {seconds} 秒後到期。</value>
-  </data>
-  <data name="CredentialConnectFailed" xml:space="preserve">
-    <value>無法連線。請檢查網路和密碼管理工具，然後再試一次。</value>
   </data>
   <data name="CredentialConnections" xml:space="preserve">
     <value>連線…</value>
@@ -292,25 +277,16 @@
     <value>PostgreSQL</value>
   </data>
   <data name="CredentialDatabaseHint" xml:space="preserve">
-    <value>驗證 TLS 憑證並測試連線。面板會維持中斷連線的狀態。</value>
-  </data>
-  <data name="CredentialDeletePrompt" xml:space="preserve">
-    <value>要從 Asura 刪除此登入資訊嗎？</value>
-  </data>
-  <data name="CredentialDisconnectPrompt" xml:space="preserve">
-    <value>要在此 Asura 設定檔的所有工作區中登出 Bitwarden 嗎？已儲存的登入資訊會保留連結。</value>
+    <value>Asura 會使用經過驗證的加密連線登入一次，然後中斷連線。</value>
   </data>
   <data name="CredentialEmail" xml:space="preserve">
     <value>電子郵件地址</value>
   </data>
   <data name="CredentialEntryCount" xml:space="preserve">
-    <value>項目 · {count, number}</value>
-  </data>
-  <data name="CredentialFailed" xml:space="preserve">
-    <value>無法使用此登入資訊。請檢查項目並解鎖其所在的保管庫。</value>
+    <value>{count, plural, other {# 筆登入資訊}}</value>
   </data>
   <data name="CredentialFill" xml:space="preserve">
-    <value>填入</value>
+    <value>填入登入資訊</value>
   </data>
   <data name="CredentialFillCode" xml:space="preserve">
     <value>填入驗證碼</value>
@@ -319,25 +295,22 @@
     <value>填入使用者名稱</value>
   </data>
   <data name="CredentialFindHint" xml:space="preserve">
-    <value>選擇要連結的登入資訊。密碼仍會保留在密碼管理工具中。</value>
+    <value>選擇要加入的登入資訊。其密碼仍保留在密碼管理器中。</value>
   </data>
   <data name="CredentialFindLogin" xml:space="preserve">
-    <value>尋找登入資訊</value>
+    <value>尋找登入資訊…</value>
   </data>
   <data name="CredentialFormHint" xml:space="preserve">
-    <value>僅填入，不送出。網頁可以讀取這些值。</value>
+    <value>Asura 會填寫此表單，但不會送出。網頁可以讀取填入的內容。之後，AI 代理無法再使用此瀏覽器面板。</value>
   </data>
   <data name="CredentialHint" xml:space="preserve">
-    <value>開啟 HTTPS 登入頁面或選取已儲存的 PostgreSQL 連線。</value>
+    <value>若要使用登入資訊，請開啟以 https:// 開頭的登入頁面或 PostgreSQL 連線。</value>
   </data>
   <data name="CredentialInUse" xml:space="preserve">
     <value>使用中</value>
   </data>
   <data name="CredentialIncorrectEntry" xml:space="preserve">
-    <value>請檢查登入資訊和設定金鑰。</value>
-  </data>
-  <data name="CredentialItem" xml:space="preserve">
-    <value>保管庫 ID / 項目 ID</value>
+    <value>Asura 無法儲存這些資料。請檢查每個欄位，然後再試一次。</value>
   </data>
   <data name="CredentialKeePass" xml:space="preserve">
     <value>KeePassXC</value>
@@ -346,34 +319,28 @@
     <value>留空即可保留目前的密碼。</value>
   </data>
   <data name="CredentialKeepassChoose" xml:space="preserve">
-    <value>選擇資料庫並輸入其密碼片語，即可瀏覽登入資訊。</value>
+    <value>選擇您的 KeePassXC 資料庫檔案，並輸入其密碼片語。</value>
   </data>
   <data name="CredentialLibrary" xml:space="preserve">
-    <value>保管庫與項目</value>
+    <value>管理登入資訊</value>
   </data>
   <data name="CredentialLink" xml:space="preserve">
-    <value>連結至連線…</value>
+    <value>搭配連線使用…</value>
   </data>
   <data name="CredentialLinkHint" xml:space="preserve">
-    <value>只有此工作區可以使用此連結。</value>
+    <value>這只會套用至此工作區。</value>
   </data>
   <data name="CredentialLinkLogin" xml:space="preserve">
-    <value>連結登入資訊</value>
+    <value>加入至登入資訊…</value>
   </data>
   <data name="CredentialLinkReview" xml:space="preserve">
-    <value>連結此登入資訊？</value>
+    <value>要將此登入資訊用於「{connection}」嗎？</value>
   </data>
   <data name="CredentialLinkSaved" xml:space="preserve">
-    <value>已連結登入資訊。</value>
-  </data>
-  <data name="CredentialLinkedItems" xml:space="preserve">
-    <value>已連結的項目</value>
+    <value>此連線現在會使用此登入資訊。</value>
   </data>
   <data name="CredentialLocalOnly" xml:space="preserve">
-    <value>僅顯示 Asura 憑證</value>
-  </data>
-  <data name="CredentialLock" xml:space="preserve">
-    <value>鎖定保管庫</value>
+    <value>Asura 將這些登入資訊儲存於 {store}。</value>
   </data>
   <data name="CredentialLockAll" xml:space="preserve">
     <value>全部鎖定</value>
@@ -382,55 +349,37 @@
     <value>已鎖定</value>
   </data>
   <data name="CredentialLockedStore" xml:space="preserve">
-    <value>解鎖後即可查看項目。</value>
+    <value>解鎖後即可查看其中的登入資訊。</value>
   </data>
   <data name="CredentialLogin" xml:space="preserve">
     <value>登入資訊</value>
-  </data>
-  <data name="CredentialLoginReview" xml:space="preserve">
-    <value>填入登入資訊？</value>
   </data>
   <data name="CredentialManual" xml:space="preserve">
     <value>手動輸入</value>
   </data>
   <data name="CredentialManualHint" xml:space="preserve">
-    <value>填入此表單而不儲存登入資訊。</value>
+    <value>Asura 會填寫此表單，但不會儲存或送出。網頁可以讀取填入的內容。</value>
   </data>
   <data name="CredentialMasterPassword" xml:space="preserve">
     <value>主密碼</value>
-  </data>
-  <data name="CredentialMatchedSite" xml:space="preserve">
-    <value>相符的網站</value>
   </data>
   <data name="CredentialMissingHint" xml:space="preserve">
     <value>新增使用者名稱即可同時填入兩個欄位。</value>
   </data>
   <data name="CredentialMissingUsername" xml:space="preserve">
-    <value>新增使用者名稱</value>
+    <value>新增使用者名稱…</value>
   </data>
   <data name="CredentialNewLogin" xml:space="preserve">
-    <value>新增登入資訊</value>
+    <value>新增登入資訊…</value>
   </data>
   <data name="CredentialNoAccount" xml:space="preserve">
     <value>無使用者名稱</value>
   </data>
   <data name="CredentialNoConnections" xml:space="preserve">
-    <value>此工作區沒有符合條件的 PostgreSQL 連線。</value>
-  </data>
-  <data name="CredentialNoEntry" xml:space="preserve">
-    <value>此檢視中沒有項目。</value>
+    <value>還沒有 PostgreSQL 登入資訊。請開啟已儲存的 PostgreSQL 連線，然後選擇「新增登入資訊…」。</value>
   </data>
   <data name="CredentialNoForm" xml:space="preserve">
-    <value>找不到相符的登入表單。若有多個表單，請選取一個欄位再試一次。</value>
-  </data>
-  <data name="CredentialNoLink" xml:space="preserve">
-    <value>沒有已連結的連線</value>
-  </data>
-  <data name="CredentialNoMatches" xml:space="preserve">
-    <value>沒有為此網站儲存的登入資訊。</value>
-  </data>
-  <data name="CredentialNoStores" xml:space="preserve">
-    <value>新增保管庫以儲存和整理登入資訊。</value>
+    <value>Asura 找不到可填入的登入表單。請按一下網頁上的欄位，然後選擇「重新檢查」。</value>
   </data>
   <data name="CredentialNotes" xml:space="preserve">
     <value>備註</value>
@@ -439,106 +388,76 @@
     <value>1Password</value>
   </data>
   <data name="CredentialOnlyLinked" xml:space="preserve">
-    <value>僅顯示在 Asura 中連結的項目</value>
+    <value>僅顯示您加入 Asura 的登入資訊。</value>
   </data>
   <data name="CredentialOpenSite" xml:space="preserve">
-    <value>在瀏覽器面板中開啟 HTTPS 網站，即可尋找該網站的登入資訊。</value>
-  </data>
-  <data name="CredentialOtpReview" xml:space="preserve">
-    <value>填入驗證碼？</value>
+    <value>請在瀏覽器面板中開啟 https:// 網站，然後在此尋找其登入資訊。</value>
   </data>
   <data name="CredentialOtpSecret" xml:space="preserve">
-    <value>設定金鑰（Base32）</value>
+    <value>設定金鑰</value>
   </data>
   <data name="CredentialPairHint" xml:space="preserve">
-    <value>在 KeePassXC 中開啟資料庫，啟用瀏覽器整合功能並核准連線。</value>
+    <value>在 KeePassXC 中開啟資料庫，並開啟瀏覽器整合。接著 KeePassXC 會請您核准 Asura。</value>
   </data>
   <data name="CredentialPasskey" xml:space="preserve">
-    <value>在預設瀏覽器中使用通行密鑰</value>
+    <value>在瀏覽器中使用通行密鑰…</value>
   </data>
   <data name="CredentialPasskeyNote" xml:space="preserve">
-    <value>網站將在預設瀏覽器中開啟。你只會在該瀏覽器中保持登入狀態。</value>
+    <value>這會在預設瀏覽器中開啟該網站。您將在瀏覽器中登入，而不是在 Asura 中。</value>
   </data>
   <data name="CredentialPath" xml:space="preserve">
-    <value>群組 / 項目</value>
-  </data>
-  <data name="CredentialProvider" xml:space="preserve">
-    <value>密碼管理器</value>
+    <value>在 KeePassXC 中的位置</value>
   </data>
   <data name="CredentialRemoveCode" xml:space="preserve">
     <value>移除一次性驗證碼</value>
   </data>
-  <data name="CredentialRemoveStore" xml:space="preserve">
-    <value>移除保管庫</value>
-  </data>
-  <data name="CredentialRemoveStorePrompt" xml:space="preserve">
-    <value>要從 Asura 移除此保管庫嗎？</value>
-  </data>
   <data name="CredentialReviewUse" xml:space="preserve">
-    <value>檢閱…</value>
+    <value>填入…</value>
   </data>
   <data name="CredentialScope" xml:space="preserve">
     <value>適用範圍</value>
   </data>
   <data name="CredentialSearch" xml:space="preserve">
-    <value>搜尋憑證</value>
+    <value>搜尋登入資訊</value>
   </data>
   <data name="CredentialSearchHint" xml:space="preserve">
-    <value>依名稱或網站搜尋。Bitwarden 會傳送每筆相符項目的完整內容。Asura 只會保留你選取的登入資訊。</value>
+    <value>Bitwarden 會傳送每個相符項目的完整內容。Asura 僅保留您所選登入資訊的詳細資料。</value>
   </data>
   <data name="CredentialSearchSite" xml:space="preserve">
-    <value>搜尋此網站</value>
+    <value>尋找此網站的登入資訊</value>
   </data>
   <data name="CredentialServer" xml:space="preserve">
     <value>伺服器</value>
   </data>
-  <data name="CredentialShowAll" xml:space="preserve">
-    <value>顯示所有項目</value>
-  </data>
   <data name="CredentialShowingUnlocked" xml:space="preserve">
-    <value>正在顯示已解鎖的來源</value>
+    <value>解鎖密碼管理器後，即可查看其中的所有登入資訊。</value>
   </data>
   <data name="CredentialSiteHint" xml:space="preserve">
-    <value>Asura 只會在此網站填入這組登入資訊。網頁可以讀取填入的值。</value>
+    <value>Asura 僅會在此網站填入此登入資訊。</value>
   </data>
   <data name="CredentialSiteLookupHint" xml:space="preserve">
-    <value>在 KeePassXC 中搜尋目前的網站。它可能會傳回多筆相符項目的密碼。Asura 會捨棄這些密碼，填寫時再要求所選項目的密碼。</value>
+    <value>Asura 會捨棄 KeePassXC 隨相符項目傳送的密碼，並在填入時僅向 KeePassXC 重新要求您所選項目的密碼。</value>
   </data>
   <data name="CredentialSources" xml:space="preserve">
-    <value>來源</value>
+    <value>密碼管理器</value>
   </data>
   <data name="CredentialStore" xml:space="preserve">
-    <value>保管庫</value>
-  </data>
-  <data name="CredentialStoreError" xml:space="preserve">
-    <value>請檢查保管庫名稱和連線資訊。</value>
-  </data>
-  <data name="CredentialToolMissing" xml:space="preserve">
-    <value>請安裝密碼管理工具的命令列工具，然後再試一次。</value>
+    <value>密碼管理器</value>
   </data>
   <data name="CredentialToolSetup" xml:space="preserve">
-    <value>設定 CLI…</value>
-  </data>
-  <data name="CredentialUnavailableManager" xml:space="preserve">
-    <value>請安裝密碼管理器及其命令列工具，以連接此保管庫。</value>
+    <value>安裝方式</value>
   </data>
   <data name="CredentialUnlink" xml:space="preserve">
-    <value>取消連結…</value>
+    <value>停止使用…</value>
   </data>
   <data name="CredentialUnlinkReview" xml:space="preserve">
-    <value>取消連結此登入資訊？</value>
+    <value>要停止將此登入資訊用於「{connection}」嗎？</value>
   </data>
   <data name="CredentialPin" xml:space="preserve">
     <value>PIN 碼</value>
   </data>
-  <data name="CredentialQuickUnlock" xml:space="preserve">
-    <value>15 分鐘內快速解鎖</value>
-  </data>
-  <data name="CredentialQuickHint" xml:space="preserve">
-    <value>Asura 會將此工作階段保留在記憶體中。鎖定儲存庫即可提早結束工作階段。</value>
-  </data>
   <data name="CredentialQuickPin" xml:space="preserve">
-    <value>為 Asura 設定 6 至 12 位數字 PIN 碼</value>
+    <value>新 PIN 碼</value>
   </data>
   <data name="CredentialMasterInstead" xml:space="preserve">
     <value>使用主密碼</value>
@@ -556,52 +475,286 @@
     <value>保持解鎖</value>
   </data>
   <data name="CredentialUnlockTogether" xml:space="preserve">
-    <value>使用 {method} 一併解鎖</value>
-  </data>
-  <data name="CredentialManagedExternally" xml:space="preserve">
-    <value>由應用程式管理</value>
+    <value>使用 {method} 全部解鎖</value>
   </data>
   <data name="CredentialNoSiteLogin" xml:space="preserve">
-    <value>沒有符合此網站的登入項目</value>
+    <value>沒有符合此網站的登入資訊</value>
   </data>
   <data name="CredentialUnlockMethod" xml:space="preserve">
     <value>快速解鎖</value>
   </data>
   <data name="CredentialTouchHint" xml:space="preserve">
-    <value>即使重新啟動 Asura，仍可在這台 Mac 上使用 Touch ID。</value>
+    <value>在您關閉此功能之前，即使結束 Asura，Touch ID 仍可在 Asura 中開啟 Bitwarden。Asura 會將存取權加密儲存在這台 Mac 上。</value>
   </data>
   <data name="CredentialDisableTouch" xml:space="preserve">
     <value>關閉 Touch ID</value>
   </data>
   <data name="CredentialQuickSaveFailed" xml:space="preserve">
-    <value>無法儲存快速解鎖設定。請再試一次。</value>
+    <value>無法儲存快速解鎖選項。請再試一次。</value>
   </data>
   <data name="CredentialUnlock" xml:space="preserve">
     <value>解鎖</value>
   </data>
-  <data name="CredentialUnlockFailed" xml:space="preserve">
-    <value>無法解鎖保管庫。請檢查登入資訊，然後再試一次。</value>
+  <data name="CredentialBlockedTitle" xml:space="preserve">
+    <value>登入資訊暫時無法使用</value>
+  </data>
+  <data name="CredentialBlockedLocked" xml:space="preserve">
+    <value>解鎖 Asura 後即可使用登入資訊。</value>
+  </data>
+  <data name="CredentialBlockedAgent" xml:space="preserve">
+    <value>代理正在執行。執行完成後，登入資訊會在此開啟。</value>
+  </data>
+  <data name="CredentialBlockedChat" xml:space="preserve">
+    <value>代理聊天正在處理。處理完成後，登入資訊會在此開啟。</value>
+  </data>
+  <data name="CredentialBlockedCanvas" xml:space="preserve">
+    <value>返回工作區後即可使用登入資訊。</value>
+  </data>
+  <data name="CredentialIdleNotice" xml:space="preserve">
+    <value>為保護您的密碼，「登入資訊」即將關閉。</value>
+  </data>
+  <data name="CredentialIdleTime" xml:space="preserve">
+    <value>{seconds, plural, other {# 秒後關閉。}}</value>
+  </data>
+  <data name="CredentialStayOpen" xml:space="preserve">
+    <value>保持開啟</value>
+  </data>
+  <data name="CredentialWaiting" xml:space="preserve">
+    <value>正在等待 {name}…</value>
+  </data>
+  <data name="CredentialDeleteAsk" xml:space="preserve">
+    <value>刪除登入資訊…</value>
+  </data>
+  <data name="CredentialDeleteQuestion" xml:space="preserve">
+    <value>要刪除「{name}」嗎？Asura 會從 {place} 移除其密碼。此動作無法還原。</value>
+  </data>
+  <data name="CredentialDeleteAction" xml:space="preserve">
+    <value>刪除登入資訊</value>
+  </data>
+  <data name="CredentialRemoveAsk" xml:space="preserve">
+    <value>從 Asura 移除…</value>
+  </data>
+  <data name="CredentialRemoveQuestion" xml:space="preserve">
+    <value>要從 Asura 移除「{name}」嗎？此登入資訊仍保留在 {manager} 中。</value>
+  </data>
+  <data name="CredentialRemoveManagerQuestion" xml:space="preserve">
+    <value>要從 Asura 移除「{name}」嗎？{manager} 中的內容不會變更。</value>
+  </data>
+  <data name="CredentialRemoveEmptyQuestion" xml:space="preserve">
+    <value>要從 Asura 移除「{name}」嗎？其中沒有登入資訊。</value>
+  </data>
+  <data name="CredentialRemoveAction" xml:space="preserve">
+    <value>從 Asura 移除</value>
+  </data>
+  <data name="CredentialSignOutAsk" xml:space="preserve">
+    <value>登出 Bitwarden…</value>
+  </data>
+  <data name="CredentialSignOutQuestion" xml:space="preserve">
+    <value>要在所有工作區中登出 Bitwarden 嗎？這也會關閉快速解鎖。您加入的登入資訊仍保留在 Asura 中。</value>
+  </data>
+  <data name="CredentialSignOutAction" xml:space="preserve">
+    <value>登出</value>
+  </data>
+  <data name="CredentialDiscardQuestion" xml:space="preserve">
+    <value>要捨棄已輸入的內容嗎？</value>
+  </data>
+  <data name="CredentialDiscard" xml:space="preserve">
+    <value>捨棄</value>
+  </data>
+  <data name="CredentialKeepEditing" xml:space="preserve">
+    <value>繼續編輯</value>
+  </data>
+  <data name="CredentialNeedTitle" xml:space="preserve">
+    <value>請輸入標題。</value>
+  </data>
+  <data name="CredentialNeedAddress" xml:space="preserve">
+    <value>請輸入以 https:// 開頭的網址。</value>
+  </data>
+  <data name="CredentialNeedUsername" xml:space="preserve">
+    <value>請輸入使用者名稱。</value>
+  </data>
+  <data name="CredentialNeedPassword" xml:space="preserve">
+    <value>請輸入密碼。</value>
+  </data>
+  <data name="CredentialNeedCode" xml:space="preserve">
+    <value>請輸入驗證碼。</value>
+  </data>
+  <data name="CredentialNeedDigits" xml:space="preserve">
+    <value>請輸入 6 到 8 位數的驗證碼。</value>
+  </data>
+  <data name="CredentialNeedMaster" xml:space="preserve">
+    <value>請輸入您的 Bitwarden 主密碼。</value>
+  </data>
+  <data name="CredentialNeedPassphrase" xml:space="preserve">
+    <value>請輸入此資料庫的密碼片語。</value>
+  </data>
+  <data name="CredentialNeedEmail" xml:space="preserve">
+    <value>請輸入您的 Bitwarden 帳號的電子郵件地址。</value>
+  </data>
+  <data name="CredentialNeedDatabase" xml:space="preserve">
+    <value>請選擇 KeePassXC 資料庫檔案。</value>
+  </data>
+  <data name="CredentialNeedAccount" xml:space="preserve">
+    <value>請選擇 1Password 帳號。</value>
+  </data>
+  <data name="CredentialNeedLogin" xml:space="preserve">
+    <value>請先從 {manager} 選擇登入資訊，然後再儲存。</value>
+  </data>
+  <data name="CredentialNeedKey" xml:space="preserve">
+    <value>請檢查設定金鑰。它只包含字母 A 到 Z 和數字 2 到 7。</value>
+  </data>
+  <data name="CredentialNeedText" xml:space="preserve">
+    <value>請移除換行和其他隱藏字元，然後再試一次。</value>
+  </data>
+  <data name="CredentialNameTaken" xml:space="preserve">
+    <value>「{name}」在此已被使用。請選擇其他名稱。</value>
+  </data>
+  <data name="CredentialReenterPassword" xml:space="preserve">
+    <value>請重新輸入密碼。Asura 會在每次嘗試後清空此欄位。</value>
+  </data>
+  <data name="CredentialReenterPassphrase" xml:space="preserve">
+    <value>請重新輸入密碼片語。Asura 會在每次嘗試後清空此欄位。</value>
+  </data>
+  <data name="CredentialReenterCode" xml:space="preserve">
+    <value>請重新輸入驗證碼。Asura 會在每次嘗試後清空此欄位。</value>
+  </data>
+  <data name="CredentialReenterKey" xml:space="preserve">
+    <value>請重新輸入設定金鑰。Asura 會在每次嘗試後清空此欄位。</value>
+  </data>
+  <data name="CredentialMasterRefused" xml:space="preserve">
+    <value>無法解鎖。請檢查您的主密碼。</value>
+  </data>
+  <data name="CredentialPassphraseRefused" xml:space="preserve">
+    <value>無法開啟資料庫。請檢查其密碼片語，並確認檔案仍在原處。</value>
+  </data>
+  <data name="CredentialCodeRefused" xml:space="preserve">
+    <value>Bitwarden 未接受驗證碼或密碼。請重新輸入密碼以取得新的驗證碼。</value>
+  </data>
+  <data name="CredentialCodeExpired" xml:space="preserve">
+    <value>無法完成登入。驗證碼可能已過期。請重新輸入密碼以取得新的驗證碼。</value>
+  </data>
+  <data name="CredentialAppLocked" xml:space="preserve">
+    <value>KeePassXC 已鎖定或拒絕了要求。請將其解鎖，然後再試一次。</value>
+  </data>
+  <data name="CredentialBitwardenChanged" xml:space="preserve">
+    <value>Bitwarden 目前登入的是其他帳號。請登出，或使用先前連接的帳號。</value>
+  </data>
+  <data name="CredentialPairingFailed" xml:space="preserve">
+    <value>無法確認與 KeePassXC 的連線。請重新連接。</value>
+  </data>
+  <data name="CredentialOnePasswordClosed" xml:space="preserve">
+    <value>無法列出您的 1Password 登入資訊。請解鎖 1Password，並確認已開啟「與 1Password CLI 整合」。</value>
+  </data>
+  <data name="CredentialNoAnswer" xml:space="preserve">
+    <value>未收到 {manager} 的回應。請確認 {manager} 已設定完成且您已連上網路，然後再試一次。</value>
+  </data>
+  <data name="CredentialToolFor" xml:space="preserve">
+    <value>Asura 找不到可用的 {manager} 命令列工具。請安裝，然後再試一次。</value>
+  </data>
+  <data name="CredentialToolFolder" xml:space="preserve">
+    <value>Asura 找不到可用的 Bitwarden 命令列工具。請從 Bitwarden 下載，並將其放入 {folder}。</value>
+  </data>
+  <data name="CredentialProxyMissing" xml:space="preserve">
+    <value>Asura 找不到所需的 KeePassXC 元件。請安裝或更新 KeePassXC，然後再試一次。</value>
+  </data>
+  <data name="CredentialStillMissing" xml:space="preserve">
+    <value>Asura 仍找不到所需的 {manager} 工具。請完成該工具的安裝，然後再試一次。</value>
+  </data>
+  <data name="CredentialNoAccounts" xml:space="preserve">
+    <value>1Password 未列出任何帳號。請開啟「與 1Password CLI 整合」，然後選擇「尋找帳號」。</value>
+  </data>
+  <data name="CredentialStillLocked" xml:space="preserve">
+    <value>仍處於鎖定狀態。請再試一次。</value>
+  </data>
+  <data name="CredentialSaveFailed" xml:space="preserve">
+    <value>無法儲存此登入資訊。請再試一次。</value>
+  </data>
+  <data name="CredentialConnectSaveFailed" xml:space="preserve">
+    <value>無法儲存此密碼管理器。請再試一次。</value>
+  </data>
+  <data name="CredentialDeleteFailed" xml:space="preserve">
+    <value>無法刪除此登入資訊。請再試一次。</value>
+  </data>
+  <data name="CredentialRemoveFailed" xml:space="preserve">
+    <value>無法從 Asura 移除此登入資訊。請再試一次。</value>
+  </data>
+  <data name="CredentialRemoveManagerFailed" xml:space="preserve">
+    <value>無法移除此密碼管理器。請先從 Asura 移除其登入資訊，然後再試一次。</value>
+  </data>
+  <data name="CredentialSignOutFailed" xml:space="preserve">
+    <value>無法登出 Bitwarden。請檢查網路連線，然後再試一次。</value>
+  </data>
+  <data name="CredentialLinkFailed" xml:space="preserve">
+    <value>無法更新此連線。它可能已變更，請檢查後再試一次。</value>
+  </data>
+  <data name="CredentialLinkStale" xml:space="preserve">
+    <value>在您選擇此登入資訊後，此連線已變更。請選擇「停止使用…」，然後選擇「搭配連線使用…」。</value>
+  </data>
+  <data name="CredentialFillFailed" xml:space="preserve">
+    <value>無法填寫網頁。網頁可能已變更，或密碼管理器可能已鎖定。請再試一次。</value>
+  </data>
+  <data name="CredentialTestFailed" xml:space="preserve">
+    <value>無法使用此登入資訊連線。請檢查登入資訊和連線，然後再試一次。</value>
+  </data>
+  <data name="CredentialWrongAccount" xml:space="preserve">
+    <value>網頁上已有其他使用者名稱。請在網頁上將其清除，或選擇其他登入資訊。</value>
+  </data>
+  <data name="CredentialUnexpected" xml:space="preserve">
+    <value>Asura 無法完成此操作。請檢查已變更的內容，然後再試一次。</value>
+  </data>
+  <data name="CredentialOpenFailed" xml:space="preserve">
+    <value>無法開啟網頁瀏覽器。請再試一次。</value>
+  </data>
+  <data name="CredentialCodeNext" xml:space="preserve">
+    <value>已填入登入資訊。請在網頁上送出。當網頁要求輸入驗證碼時，請選擇「填入驗證碼」。</value>
+  </data>
+  <data name="CredentialKeepPanel" xml:space="preserve">
+    <value>輸入驗證碼之前，請留在此面板中。在 Asura 中切換面板或分頁會取消登入。</value>
+  </data>
+  <data name="CredentialQuickEnds" xml:space="preserve">
+    <value>使用主密碼解鎖會關閉快速解鎖。</value>
+  </data>
+  <data name="CredentialQuickInstead" xml:space="preserve">
+    <value>使用快速解鎖</value>
+  </data>
+  <data name="CredentialBrowseHint" xml:space="preserve">
+    <value>已解鎖。若要查看其中的登入資訊，請選擇「{library}」。</value>
+  </data>
+  <data name="CredentialRouteHint" xml:space="preserve">
+    <value>僅當此工作區直接連線，未使用 VPN、代理伺服器或隔離時，Asura 才會填入登入資訊。</value>
+  </data>
+  <data name="CredentialSignIn" xml:space="preserve">
+    <value>登入…</value>
+  </data>
+  <data name="CredentialNeedsUsername" xml:space="preserve">
+    <value>此登入資訊沒有使用者名稱。請選擇「新增使用者名稱…」。</value>
+  </data>
+  <data name="CredentialNeedsCode" xml:space="preserve">
+    <value>此登入資訊沒有一次性驗證碼。若要新增，請選擇「編輯…」。</value>
+  </data>
+  <data name="CredentialUseConnection" xml:space="preserve">
+    <value>搭配連線使用</value>
+  </data>
+  <data name="CredentialStopUsing" xml:space="preserve">
+    <value>停止使用</value>
   </data>
   <data name="CredentialUseOnce" xml:space="preserve">
-    <value>欄位</value>
+    <value>要填入的內容</value>
   </data>
   <data name="CredentialUsedBy" xml:space="preserve">
     <value>使用此登入資訊的連線</value>
   </data>
   <data name="CredentialVaultEmpty" xml:space="preserve">
-    <value>Bitwarden 中沒有可用的登入資訊。</value>
+    <value>沒有可顯示的 Bitwarden 登入資訊</value>
   </data>
   <data name="CredentialVaultBrowse" xml:space="preserve">
-    <value>解鎖以瀏覽登入資訊。Bitwarden 會傳回完整項目。Asura 僅在此面板開啟時保留登入摘要。</value>
+    <value>解鎖後即可查看您的所有 Bitwarden 登入資訊。</value>
   </data>
   <data name="CredentialVerification" xml:space="preserve">
     <value>驗證碼</value>
   </data>
   <data name="CredentialVerificationHint" xml:space="preserve">
     <value>請輸入驗證器 App 或電子郵件中的驗證碼。</value>
-  </data>
-  <data name="CredentialWorkspaceOnly" xml:space="preserve">
-    <value>僅限 {workspace}</value>
   </data>
   <data name="DefaultRouteDirect" xml:space="preserve">
     <value>直連。工作區流量會使用這部電腦本身的網路。</value>
@@ -3542,5 +3695,401 @@
   </data>
   <data name="WorkspacesMenuTerminateItem" xml:space="preserve">
     <value>終止「{name}」…</value>
+  </data>
+  <data name="CredentialTitle" xml:space="preserve">
+    <value>登入資訊</value>
+  </data>
+  <data name="CredentialMore" xml:space="preserve">
+    <value>更多</value>
+  </data>
+  <data name="CredentialConnectNamed" xml:space="preserve">
+    <value>連接 {manager}</value>
+  </data>
+  <data name="CredentialChooseManager" xml:space="preserve">
+    <value>您的登入資訊儲存在哪裡？</value>
+  </data>
+  <data name="CredentialInstalled" xml:space="preserve">
+    <value>已安裝</value>
+  </data>
+  <data name="CredentialNeedsSetup" xml:space="preserve">
+    <value>需要設定</value>
+  </data>
+  <data name="CredentialAboutOnePassword" xml:space="preserve">
+    <value>在 1Password App 中核准存取。</value>
+  </data>
+  <data name="CredentialAboutBitwarden" xml:space="preserve">
+    <value>使用電子郵件地址和主密碼登入。</value>
+  </data>
+  <data name="CredentialAboutDatabase" xml:space="preserve">
+    <value>使用密碼片語開啟資料庫檔案。</value>
+  </data>
+  <data name="CredentialAboutBrowser" xml:space="preserve">
+    <value>向 KeePassXC App 要求目前網站的登入資訊。</value>
+  </data>
+  <data name="CredentialAboutLocal" xml:space="preserve">
+    <value>這些登入資訊由 Asura 自行儲存。無需任何設定。</value>
+  </data>
+  <data name="CredentialEmptyTitle" xml:space="preserve">
+    <value>還沒有登入資訊</value>
+  </data>
+  <data name="CredentialEmptyBody" xml:space="preserve">
+    <value>連接您已在使用的密碼管理器，或在 Asura 中儲存登入資訊。</value>
+  </data>
+  <data name="CredentialEmptySite" xml:space="preserve">
+    <value>沒有 {site} 的登入資訊</value>
+  </data>
+  <data name="CredentialEmptySiteBody" xml:space="preserve">
+    <value>在此儲存，或在密碼管理器中尋找。</value>
+  </data>
+  <data name="CredentialEmptySearch" xml:space="preserve">
+    <value>沒有符合「{query}」的登入資訊</value>
+  </data>
+  <data name="CredentialEmptySearchBody" xml:space="preserve">
+    <value>檢查拼字，或解鎖存有該登入資訊的密碼管理器。</value>
+  </data>
+  <data name="CredentialEmptyFavorites" xml:space="preserve">
+    <value>還沒有我的最愛</value>
+  </data>
+  <data name="CredentialEmptyFavoritesBody" xml:space="preserve">
+    <value>選擇登入資訊上的星號，即可將其保留在此。</value>
+  </data>
+  <data name="CredentialEmptyUse" xml:space="preserve">
+    <value>沒有使用中的登入資訊</value>
+  </data>
+  <data name="CredentialEmptyUseBody" xml:space="preserve">
+    <value>用於網站和連線的登入資訊會顯示在此。</value>
+  </data>
+  <data name="CredentialEmptyManager" xml:space="preserve">
+    <value>尚未從 {name} 加入任何項目</value>
+  </data>
+  <data name="CredentialEmptyManagerBody" xml:space="preserve">
+    <value>尋找登入資訊，以便在 Asura 中使用。其密碼仍保留在 {manager} 中。</value>
+  </data>
+  <data name="CredentialEmptyLocal" xml:space="preserve">
+    <value>{name} 中還沒有登入資訊</value>
+  </data>
+  <data name="CredentialEmptyLocalBody" xml:space="preserve">
+    <value>選擇「新增登入資訊…」即可儲存。</value>
+  </data>
+  <data name="CredentialVaultEmptyBody" xml:space="preserve">
+    <value>Asura 會列出網站登入資訊。已刪除的以及需要再次輸入主密碼的登入資訊不會列出。</value>
+  </data>
+  <data name="CredentialForSite" xml:space="preserve">
+    <value>用於此網站</value>
+  </data>
+  <data name="CredentialForConnection" xml:space="preserve">
+    <value>用於此連線</value>
+  </data>
+  <data name="CredentialNotChecked" xml:space="preserve">
+    <value>尚未檢查</value>
+  </data>
+  <data name="CredentialCheck" xml:space="preserve">
+    <value>尋找登入資訊</value>
+  </data>
+  <data name="CredentialNoFileLogins" xml:space="preserve">
+    <value>此資料庫中沒有登入資訊。</value>
+  </data>
+  <data name="CredentialManagerLocked" xml:space="preserve">
+    <value>解鎖 {name}</value>
+  </data>
+  <data name="CredentialManagerOpen" xml:space="preserve">
+    <value>{name} 已解鎖</value>
+  </data>
+  <data name="CredentialManagerSignedOut" xml:space="preserve">
+    <value>您已登出 {name}</value>
+  </data>
+  <data name="CredentialShowLogins" xml:space="preserve">
+    <value>顯示登入資訊</value>
+  </data>
+  <data name="CredentialDetails" xml:space="preserve">
+    <value>顯示詳細資料</value>
+  </data>
+  <data name="CredentialStatus" xml:space="preserve">
+    <value>狀態</value>
+  </data>
+  <data name="CredentialSavedCount" xml:space="preserve">
+    <value>Asura 中的登入資訊</value>
+  </data>
+  <data name="CredentialRemoveBlocked" xml:space="preserve">
+    <value>若要移除 {name}，請先從 Asura 移除其登入資訊。</value>
+  </data>
+  <data name="CredentialRemoveLocked" xml:space="preserve">
+    <value>若要移除 {name}，請先將其解鎖。</value>
+  </data>
+  <data name="CredentialQuickOff" xml:space="preserve">
+    <value>Asura 每次都會要求輸入主密碼。</value>
+  </data>
+  <data name="CredentialQuickPinHint" xml:space="preserve">
+    <value>此 PIN 碼可在 15 分鐘內開啟 Asura 中的 Bitwarden。如果您在此處鎖定 Bitwarden 或結束 Asura，則會提前結束。</value>
+  </data>
+  <data name="CredentialQuickSensorHint" xml:space="preserve">
+    <value>{method} 可在 15 分鐘內開啟 Asura 中的 Bitwarden。如果您在此處鎖定 Bitwarden 或結束 Asura，則會提前結束。</value>
+  </data>
+  <data name="CredentialQuickKeepHint" xml:space="preserve">
+    <value>在 15 分鐘內，任何使用這部電腦的人都可以在 Asura 中開啟 Bitwarden。如果您在此處鎖定 Bitwarden 或結束 Asura，則會提前結束。</value>
+  </data>
+  <data name="CredentialFillQuestion" xml:space="preserve">
+    <value>要在 {site} 上填入此登入資訊嗎？</value>
+  </data>
+  <data name="CredentialFillUsernameQuestion" xml:space="preserve">
+    <value>要在 {site} 上填入使用者名稱嗎？</value>
+  </data>
+  <data name="CredentialFillCodeQuestion" xml:space="preserve">
+    <value>要在 {site} 上填入驗證碼嗎？</value>
+  </data>
+  <data name="CredentialTestQuestion" xml:space="preserve">
+    <value>要使用 {site} 測試此登入資訊嗎？</value>
+  </data>
+  <data name="CredentialWillFill" xml:space="preserve">
+    <value>將填入的內容</value>
+  </data>
+  <data name="CredentialFrom" xml:space="preserve">
+    <value>來源</value>
+  </data>
+  <data name="CredentialSuggested" xml:space="preserve">
+    <value>KeePassXC 依自己的規則選擇了此登入資訊，這些規則可能涵蓋其他網站。請確認這是您想要的登入資訊。</value>
+  </data>
+  <data name="CredentialSiteDiffers" xml:space="preserve">
+    <value>此登入資訊用於 {saved}。您目前位於 {current}，因此 Asura 不會在此填入。</value>
+  </data>
+  <data name="CredentialUseInvite" xml:space="preserve">
+    <value>選擇「搭配連線使用…」後，此連線會優先列出此登入資訊。這僅適用於此工作區。</value>
+  </data>
+  <data name="CredentialTestUse" xml:space="preserve">
+    <value>測試…</value>
+  </data>
+  <data name="CredentialAddNow" xml:space="preserve">
+    <value>加入至登入資訊</value>
+  </data>
+  <data name="CredentialManualAsk" xml:space="preserve">
+    <value>手動輸入…</value>
+  </data>
+  <data name="CredentialConnectTitle" xml:space="preserve">
+    <value>連接密碼管理器</value>
+  </data>
+  <data name="CredentialFindTitle" xml:space="preserve">
+    <value>尋找登入資訊</value>
+  </data>
+  <data name="CredentialFavorites" xml:space="preserve">
+    <value>我的最愛</value>
+  </data>
+  <data name="CredentialFavorite" xml:space="preserve">
+    <value>已加入我的最愛</value>
+  </data>
+  <data name="CredentialAddFavorite" xml:space="preserve">
+    <value>加入我的最愛</value>
+  </data>
+  <data name="CredentialRemoveFavorite" xml:space="preserve">
+    <value>從我的最愛移除</value>
+  </data>
+  <data name="CredentialLoginTitle" xml:space="preserve">
+    <value>標題</value>
+  </data>
+  <data name="CredentialWebsite" xml:space="preserve">
+    <value>網站</value>
+  </data>
+  <data name="CredentialNoResults" xml:space="preserve">
+    <value>找不到登入資訊</value>
+  </data>
+  <data name="CredentialEmptyAdded" xml:space="preserve">
+    <value>尚未在 Asura 中加入任何項目</value>
+  </data>
+  <data name="CredentialEmptyAddedBody" xml:space="preserve">
+    <value>選擇一個密碼管理器以尋找其中的登入資訊，或選擇「新增登入資訊…」。</value>
+  </data>
+  <data name="CredentialNeverSaved" xml:space="preserve">
+    <value>Asura 絕不會儲存您的主密碼。</value>
+  </data>
+  <data name="CredentialUsernameNext" xml:space="preserve">
+    <value>已填入使用者名稱。請在網頁上繼續，然後選擇「填入登入資訊」。</value>
+  </data>
+  <data name="CredentialUsernameFilled" xml:space="preserve">
+    <value>已填入使用者名稱。請在網頁上繼續。</value>
+  </data>
+  <data name="CredentialLoginFilled" xml:space="preserve">
+    <value>已填入登入資訊。請在網頁上繼續。</value>
+  </data>
+  <data name="CredentialCodeFilled" xml:space="preserve">
+    <value>已填入驗證碼。請在網頁上繼續。</value>
+  </data>
+  <data name="CredentialDeleted" xml:space="preserve">
+    <value>已刪除登入資訊。</value>
+  </data>
+  <data name="CredentialRemoved" xml:space="preserve">
+    <value>「{name}」已不在 Asura 中。</value>
+  </data>
+  <data name="CredentialChooseSaved" xml:space="preserve">
+    <value>選擇已儲存的登入資訊</value>
+  </data>
+  <data name="CredentialConnectTip" xml:space="preserve">
+    <value>連接密碼管理器</value>
+  </data>
+  <data name="CredentialScopeAll" xml:space="preserve">
+    <value>所有工作區</value>
+  </data>
+  <data name="CredentialThisWorkspace" xml:space="preserve">
+    <value>此工作區</value>
+  </data>
+  <data name="CredentialKeePassApp" xml:space="preserve">
+    <value>KeePassXC App</value>
+  </data>
+  <data name="CredentialKeePassFile" xml:space="preserve">
+    <value>KeePassXC 檔案</value>
+  </data>
+  <data name="CredentialCodeSet" xml:space="preserve">
+    <value>已設定</value>
+  </data>
+  <data name="CredentialCodeExpires" xml:space="preserve">
+    <value>{seconds, plural, other {驗證碼將在 # 秒後過期。}}</value>
+  </data>
+  <data name="CredentialConnectionsTitle" xml:space="preserve">
+    <value>連線</value>
+  </data>
+  <data name="CredentialConnection" xml:space="preserve">
+    <value>連線</value>
+  </data>
+  <data name="CredentialDatabasePanel" xml:space="preserve">
+    <value>資料庫</value>
+  </data>
+  <data name="CredentialBrowserPanel" xml:space="preserve">
+    <value>瀏覽器</value>
+  </data>
+  <data name="CredentialLibraryTitle" xml:space="preserve">
+    <value>管理登入資訊</value>
+  </data>
+  <data name="CredentialLinkStopped" xml:space="preserve">
+    <value>此連線已不再使用此登入資訊。</value>
+  </data>
+  <data name="CredentialUnlocksOnUse" xml:space="preserve">
+    <value>使用時解鎖</value>
+  </data>
+  <data name="CredentialUnlockFirst" xml:space="preserve">
+    <value>您的登入資訊已鎖定。請將其解鎖，然後再試一次。</value>
+  </data>
+  <data name="CredentialLoginHeading" xml:space="preserve">
+    <value>登入資訊詳細資料</value>
+  </data>
+  <data name="CredentialNewLoginTitle" xml:space="preserve">
+    <value>新增登入資訊</value>
+  </data>
+  <data name="CredentialNewLoginTip" xml:space="preserve">
+    <value>新增登入資訊</value>
+  </data>
+  <data name="CredentialEditTitle" xml:space="preserve">
+    <value>編輯登入資訊</value>
+  </data>
+  <data name="CredentialCheckAgain" xml:space="preserve">
+    <value>重新檢查</value>
+  </data>
+  <data name="CredentialPasskeyTitle" xml:space="preserve">
+    <value>使用通行密鑰</value>
+  </data>
+  <data name="CredentialOpenBrowser" xml:space="preserve">
+    <value>開啟瀏覽器</value>
+  </data>
+  <data name="CredentialFile" xml:space="preserve">
+    <value>資料庫檔案</value>
+  </data>
+  <data name="CredentialChooseFile" xml:space="preserve">
+    <value>選擇檔案</value>
+  </data>
+  <data name="CredentialChooseFileTitle" xml:space="preserve">
+    <value>選擇 KeePassXC 資料庫</value>
+  </data>
+  <data name="CredentialPassphrase" xml:space="preserve">
+    <value>資料庫密碼片語</value>
+  </data>
+  <data name="CredentialFilter" xml:space="preserve">
+    <value>要顯示的登入資訊</value>
+  </data>
+  <data name="CredentialPinField" xml:space="preserve">
+    <value>快速解鎖 PIN 碼</value>
+  </data>
+  <data name="CredentialRepeatPin" xml:space="preserve">
+    <value>再次輸入 PIN 碼</value>
+  </data>
+  <data name="CredentialPinRule" xml:space="preserve">
+    <value>PIN 碼必須為 6 到 12 位數字。</value>
+  </data>
+  <data name="CredentialPinMismatch" xml:space="preserve">
+    <value>兩次輸入的 PIN 碼不一致。請再次輸入 PIN 碼。</value>
+  </data>
+  <data name="CredentialPinRefused" xml:space="preserve">
+    <value>無法使用此 PIN 碼解鎖。請再試一次。</value>
+  </data>
+  <data name="CredentialUnlockWith" xml:space="preserve">
+    <value>使用 {method} 解鎖</value>
+  </data>
+  <data name="CredentialNoLongerMatches" xml:space="preserve">
+    <value>此登入資訊不再符合目前的網站。請重新尋找。</value>
+  </data>
+  <data name="CredentialTouchOff" xml:space="preserve">
+    <value>Touch ID 不再用於在 Asura 中開啟 Bitwarden。</value>
+  </data>
+  <data name="CredentialWorking" xml:space="preserve">
+    <value>正在處理…</value>
+  </data>
+  <data name="CredentialLoadFailed" xml:space="preserve">
+    <value>無法開啟您的登入資訊。請關閉「登入資訊」，然後再試一次。</value>
+  </data>
+  <data name="CredentialCantSave" xml:space="preserve">
+    <value>Asura 目前無法儲存登入資訊。請解鎖 {store}，然後再試一次。</value>
+  </data>
+  <data name="CredentialSaved" xml:space="preserve">
+    <value>已儲存登入資訊。</value>
+  </data>
+  <data name="CredentialAdded" xml:space="preserve">
+    <value>已加入至登入資訊。</value>
+  </data>
+  <data name="CredentialConnect" xml:space="preserve">
+    <value>連接</value>
+  </data>
+  <data name="CredentialVerify" xml:space="preserve">
+    <value>登入</value>
+  </data>
+  <data name="CredentialVerificationTitle" xml:space="preserve">
+    <value>驗證碼</value>
+  </data>
+  <data name="CredentialFindAccounts" xml:space="preserve">
+    <value>尋找帳號</value>
+  </data>
+  <data name="CredentialSignedOut" xml:space="preserve">
+    <value>已登出</value>
+  </data>
+  <data name="CredentialSignOutDone" xml:space="preserve">
+    <value>您已登出 Bitwarden。</value>
+  </data>
+  <data name="CredentialRefresh" xml:space="preserve">
+    <value>重新整理登入資訊</value>
+  </data>
+  <data name="CredentialReadOnly" xml:space="preserve">
+    <value>Asura 絕不會變更此檔案。</value>
+  </data>
+  <data name="CredentialTest" xml:space="preserve">
+    <value>測試連線</value>
+  </data>
+  <data name="CredentialTestPassed" xml:space="preserve">
+    <value>此登入資訊有效。此面板仍維持未連線狀態。</value>
+  </data>
+  <data name="CredentialCanBeUsedWith" xml:space="preserve">
+    <value>可使用此登入資訊的連線</value>
+  </data>
+  <data name="CredentialFillsOn" xml:space="preserve">
+    <value>可填入的網站</value>
+  </data>
+  <data name="CredentialSiteTip" xml:space="preserve">
+    <value>此網站的登入資訊</value>
+  </data>
+  <data name="CredentialSiteMenu" xml:space="preserve">
+    <value>此網站的登入資訊</value>
+  </data>
+  <data name="CredentialAddFavoriteTip" xml:space="preserve">
+    <value>加入我的最愛</value>
+  </data>
+  <data name="CredentialRemoveFavoriteTip" xml:space="preserve">
+    <value>從我的最愛移除</value>
+  </data>
+  <data name="CredentialFindTip" xml:space="preserve">
+    <value>尋找登入資訊</value>
   </data>
 </root>
