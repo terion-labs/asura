@@ -41,7 +41,8 @@ internal sealed record CredentialStoreRow(CredentialStore? Store, string Name, s
     public bool Bitwarden => Store?.Provider == CredentialFieldProvider.Bitwarden && BitwardenAccount.TryParse(Store.Source, out _, out _);
     public int? VaultCount { get; init; }
     public int VisibleCount => VaultCount ?? Count;
-    public bool ShowLock => Locked || Bitwarden && VaultCount is null;
+    public bool HasAccess { get; init; }
+    public bool ShowLock => Locked || Bitwarden && VaultCount is null && !HasAccess;
     public bool Cloud => !Local && !File;
     public string Description => Locked ? Scope + " · " + WorkspacesText.CredentialLocked
         : File ? FilesText.PrivilegeReadOnly + " · " + Scope : Scope;
@@ -171,6 +172,7 @@ public sealed partial class CredentialDrawer : UserControl
             {
                 _actions = actions;
                 RenderRows();
+                await LoadOpenStoresAsync(request);
             }
         }
     }
@@ -194,7 +196,7 @@ public sealed partial class CredentialDrawer : UserControl
         SetVeil(false);
         _folder = null;
         _links = [];
-        LockedSources.ItemsSource = null;
+        ClearPickerSources();
         IsVisible = false;
         _entries = [];
         VaultPrompt.IsVisible = false;
@@ -226,6 +228,7 @@ public sealed partial class CredentialDrawer : UserControl
 
     private void ClearDetail()
     {
+        CollapsePickerForms();
         ClearDirectory();
         EnrollmentQuick.Reset();
         DirectoryQuick.Reset();
@@ -306,7 +309,6 @@ public sealed partial class CredentialDrawer : UserControl
         Sidebar.IsVisible = _wide;
         Sidebar.IsEnabled = !_busy && !editing;
         Library.IsVisible = _wide || !details;
-        Library.VerticalAlignment = _wide ? VerticalAlignment.Stretch : VerticalAlignment.Top;
         PickerAdd.IsVisible = !_manage && !details && PickerAdd.IsVisible;
         Library.IsEnabled = !_busy && !editing;
         DetailsPane.IsVisible = _wide || details;
@@ -371,6 +373,10 @@ public sealed partial class CredentialDrawer : UserControl
         }
 
         ShowLibrary();
+        if (!_manage && NeedsLookup)
+        {
+            _ = RunAsync(LoadOpenStoresAsync);
+        }
     }
 
     private void OnDrawerKey(object? sender, KeyEventArgs args)
@@ -532,6 +538,10 @@ public sealed partial class CredentialDrawer : UserControl
                         FocusReview();
                     }
                 }
+                else if (!_manage && Cards.FirstOrDefault(card => card.Expanded) is { } expanded)
+                {
+                    expanded.FocusInput();
+                }
                 else if (VaultQuick.IsEffectivelyVisible && VaultQuick.Active != QuickUnlockMethod.Off)
                 {
                     VaultQuick.FocusUnlock(BrowseVault);
@@ -547,6 +557,10 @@ public sealed partial class CredentialDrawer : UserControl
                 else if (Entries.IsVisible)
                 {
                     Entries.Focus();
+                }
+                else if (PickerSources.IsVisible)
+                {
+                    FocusPickerAction();
                 }
                 else if (UnlockStores.IsVisible)
                 {

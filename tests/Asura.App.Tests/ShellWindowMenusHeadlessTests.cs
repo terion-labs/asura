@@ -606,7 +606,10 @@ public sealed class ShellWindowMenusHeadlessTests
             Assert.True(master.IsEffectivelyVisible);
             var method = options.FindControl<ComboBox>("Method")!;
             Assert.Equal(0, method.SelectedIndex);
-            Assert.Equal(2, method.ItemCount);
+            Assert.Collection(method.Items,
+                item => Assert.Equal(Core.Vocabulary.CommonText.Off, item?.ToString()),
+                item => Assert.Equal(Core.Vocabulary.WorkspacesText.CredentialPin, item?.ToString()),
+                item => Assert.Equal(Core.Vocabulary.WorkspacesText.CredentialKeepUnlocked, item?.ToString()));
             method.SelectedIndex = 1;
             master.Text = "synthetic";
             pin.Text = "109287";

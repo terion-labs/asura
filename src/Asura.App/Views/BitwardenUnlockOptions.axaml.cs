@@ -19,9 +19,14 @@ public sealed partial class BitwardenUnlockOptions : UserControl
 
     public BitwardenUnlockOptions() => InitializeComponent();
 
+    private sealed record Choice(QuickUnlockMethod Method, string Label)
+    {
+        public override string ToString() => Label;
+    }
+
     internal QuickUnlockMethod Active { get; private set; }
     internal QuickUnlockMethod Selection => !IsVisible ? QuickUnlockMethod.Off : Active != QuickUnlockMethod.Off ? Active
-        : Method.SelectedIndex switch { 1 => QuickUnlockMethod.Pin, 2 => QuickUnlockMethod.Biometric, _ => QuickUnlockMethod.Off };
+        : (Method.SelectedItem as Choice)?.Method ?? QuickUnlockMethod.Off;
 
     internal string? BiometricLabel => SensorLabel.Text;
     internal event EventHandler? Submitted;
@@ -57,8 +62,12 @@ public sealed partial class BitwardenUnlockOptions : UserControl
         Fallback.IsVisible = !separateActions && !Setup.IsVisible;
         Sensor.IsVisible = !separateActions && active == QuickUnlockMethod.Biometric;
         SensorLabel.Text = sensor is null ? string.Empty : ShellText.LockUnlockWith(sensor);
-        string[] methods = sensor is null ? [CommonText.Off, WorkspacesText.CredentialPin]
-            : [CommonText.Off, WorkspacesText.CredentialPin, sensor];
+        List<Choice> methods = [new(QuickUnlockMethod.Off, CommonText.Off), new(QuickUnlockMethod.Pin, WorkspacesText.CredentialPin)];
+        if (sensor is not null)
+        {
+            methods.Add(new(QuickUnlockMethod.Biometric, sensor));
+        }
+        methods.Add(new(QuickUnlockMethod.KeepUnlocked, WorkspacesText.CredentialKeepUnlocked));
         Method.ItemsSource = methods;
         Method.SelectedIndex = 0;
         UpdateInputs();

@@ -130,6 +130,7 @@ public sealed partial class CredentialDrawer
             .ThenBy(store => store.Name, StringComparer.CurrentCultureIgnoreCase)
             .Select(store => new CredentialStoreRow(store, store.IsImplicit ? ProviderName(store.Provider) : store.Name,
                 ScopeName(store.Owner), counts.GetValueOrDefault(store.Id), _stores?.IsStoreLocked(store.Id) == true))];
+        BuildPickerSources();
         _filter = _sources.FirstOrDefault(row => row.Store?.Id == _filter?.Store?.Id);
         _rendering = true;
         StoreList.ItemsSource = _sources;
@@ -209,7 +210,8 @@ public sealed partial class CredentialDrawer
                     .OrderBy(group => group.Key, StringComparer.CurrentCultureIgnoreCase)
                     .Select(group => new CredentialFolder(group.Key, group.Count(), string.Equals(group.Key, _folder, StringComparison.Ordinal)))]
                 } : row).ToArray();
-            StoreList.ItemsSource = filters;
+            StoreList.ItemsSource = filters.Select(row => row.Store is { } store && IsOpen(store)
+                ? row with { HasAccess = true } : row).ToArray();
             var sourceIndex = Array.IndexOf(_sources, _filter);
             StoreList.SelectedIndex = sourceIndex;
             Filter.SelectedIndex = _filter is null ? _favorites ? 1 : _inUse ? 2 : 0 : sourceIndex + 3;
@@ -229,7 +231,7 @@ public sealed partial class CredentialDrawer
                 { Cloud: true } => WorkspacesText.CredentialOnlyLinked,
                 _ => WorkspacesText.CredentialShowingUnlocked,
             };
-            LockedSources.ItemsSource = _manage ? null : _sources.Where(row => row.Locked).ToArray();
+            RenderPickerSources();
             FindRemote.IsVisible = !locked && !_wide && _sources.Any(IsSearchable)
                 && (!_manage || _filter?.Store?.Provider is null);
             var site = !_manage && request.Destination is { Profile: null };
@@ -246,7 +248,7 @@ public sealed partial class CredentialDrawer
             UnlockStores.IsVisible = locked;
             var target = _manage ? null : request.Destination;
             var query = Search.Text?.Trim() ?? string.Empty;
-            var eligible = _entries.Where(entry =>
+            var eligible = PickerEntries().Where(entry =>
                 (target is null || target == entry.Registration.Destination)
                 && (_filter?.Store is not { } store || store.Id == WorkspaceCredentials.StoreIdFor(entry))
                 && (!_inUse || IsLinked(entry)) && (_folder is null || string.Equals(FolderFor(entry), _folder, StringComparison.Ordinal))
@@ -298,13 +300,18 @@ public sealed partial class CredentialDrawer
                 : _filter?.Locked == true ? string.Empty : WorkspacesText.CredentialEntryCount(rows.Count);
             Entries.ItemsSource = rows;
             Entries.IsVisible = rows.Count > 0;
-            Empty.IsVisible = rows.Count == 0 && !locked && _filter?.Locked != true && !VaultPrompt.IsVisible;
+            Empty.IsVisible = rows.Count == 0 && (!PickerSources.IsVisible || query.Length > 0) && !locked && _filter?.Locked != true && !VaultPrompt.IsVisible;
             EmptyText.Text = _sources.Length == 0 ? WorkspacesText.CredentialNoStores
                 : site && query.Length == 0 ? WorkspacesText.CredentialNoMatches
                 : query.Length > 0 || _favorites ? FilesText.NoMatchingItems
                 : VaultToOpen is not null ? WorkspacesText.CredentialVaultEmpty
                 : _sources.Any(row => row.Bitwarden) ? WorkspacesText.CredentialLockedStore : SettingsText.SecurityNoStoredCredentialsHeading;
-            var shortList = !_manage && request.Destination is not null && eligible.Length is > 0 and <= 4 && query.Length == 0;
+            var shortList = !_manage && query.Length == 0 && eligible.Length <= 4
+                && (PickerSources.IsVisible || request.Destination is not null && eligible.Length > 0);
+            if (PickerSources.IsVisible && request.CanUse && !noForm && eligible.Length == 0)
+            {
+                Hint.IsVisible = false;
+            }
             PickerAdd.IsVisible = !locked && shortList;
             SearchBar.IsVisible = !locked && !shortList && (_manage || eligible.Length > 0 || query.Length > 0);
             SearchBar.IsVisible &= !VaultPrompt.IsVisible || rows.Count > 0 || query.Length > 0;
@@ -397,8 +404,15 @@ public sealed partial class CredentialDrawer
             return;
         }
 
+        await LockSourceAsync(request, stores, store);
+    });
+
+    private async Task LockSourceAsync(CredentialPanelRequest request, WorkspaceCredentials stores, CredentialStore store)
+    {
         ClearDetail();
-        ForgetAccess();
+        ForgetAccess(store);
+        // LockStore invalidates all transient site choices, even in other windows.
+        _siteLogins.Clear();
         stores.Locked -= OnLocked;
         try
         {
@@ -414,9 +428,13 @@ public sealed partial class CredentialDrawer
         await RefreshAsync(request);
         if (request.IsCurrent)
         {
-            ChangeFilter(_sources.FirstOrDefault(row => row.Store == store), false);
+            ChangeFilter(_manage ? _sources.FirstOrDefault(row => row.Store == store) : null, false);
+            if (!_manage)
+            {
+                await LoadOpenStoresAsync(request);
+            }
         }
-    });
+    }
 
     private async void OnUnlockSource(object? sender, RoutedEventArgs args) => await RunAsync(async request =>
     {

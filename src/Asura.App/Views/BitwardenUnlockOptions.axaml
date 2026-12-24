@@ -9,7 +9,7 @@
   <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
     <Grid x:Name="Setup" ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}" Margin="{controls:Inset Top=Sm}">
       <TextBlock Classes="detail" Text="{x:Static v:WorkspacesText.CredentialQuickUnlock}" VerticalAlignment="Center" />
-      <ComboBox Grid.Column="1" x:Name="Method" SelectionChanged="OnMethod" MaxWidth="{controls:TextScaled 150}"
+      <ComboBox Grid.Column="1" x:Name="Method" SelectionChanged="OnMethod" MaxWidth="{controls:TextScaled 190}"
           AutomationProperties.Name="{x:Static v:WorkspacesText.CredentialQuickUnlock}" />
     </Grid>
     <TextBlock x:Name="Hint" Classes="detail" IsVisible="False" Text="{x:Static v:WorkspacesText.CredentialQuickHint}" />

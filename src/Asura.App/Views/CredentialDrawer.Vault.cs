@@ -10,13 +10,14 @@ namespace Asura.App.Views;
 
 public sealed partial class CredentialDrawer
 {
-    // Only the currently unlocked store has an in-memory list. Null means
+    // Keep at most one full listing, separate from per-site matches. Null means
     // we haven't read it, whereas an empty list is a successful, empty read.
     private IReadOnlyList<CredentialCandidate>? _vaultLogins;
+    private CredentialStore? _listedStore;
     private CredentialCandidate? _previewLogin;
 
-    private CredentialStoreRow? ListedVault => _vaultLogins is not null && AccessFor(_unlockedStore) is not null
-        ? _sources.FirstOrDefault(row => row.Store == _unlockedStore) : null;
+    private CredentialStoreRow? ListedVault => _vaultLogins is not null && AccessFor(_listedStore) is not null
+        ? _sources.FirstOrDefault(row => row.Store == _listedStore) : null;
 
     private CredentialStoreRow? VaultToOpen => _filter is { Bitwarden: true, Locked: false } ? _filter : null;
 
@@ -116,7 +117,7 @@ public sealed partial class CredentialDrawer
 
         if (result.Status != CredentialDiscoveryStatus.Success)
         {
-            ForgetAccess();
+            ForgetAccess(store);
             ShowLibrary();
             if (result.Status == CredentialDiscoveryStatus.SignInRequired)
             {
@@ -130,6 +131,8 @@ public sealed partial class CredentialDrawer
         }
 
         RememberAccess(store, result.Session, null);
+        _siteLogins.Remove(store);
+        _listedStore = store;
         _vaultLogins = result.Entries;
         ShowLibrary();
     }

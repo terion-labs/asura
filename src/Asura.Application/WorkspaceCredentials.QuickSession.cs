@@ -5,21 +5,21 @@ namespace Asura.Application;
 public sealed partial class WorkspaceCredentials
 {
     // Never persisted. PIN mode holds only authenticated ciphertext. The
-    // biometric mode is a local user-presence check on a live in-memory
-    // session, like the application lock. It is not a keychain binding.
+    // biometric mode gates a live session on user presence. KeepUnlocked
+    // is a separate, explicit opt-in to reuse without a local prompt.
     private sealed class QuickSession : IDisposable
     {
         private readonly byte[] _salt = RandomNumberGenerator.GetBytes(16);
         private readonly byte[] _nonce = RandomNumberGenerator.GetBytes(12);
         private readonly byte[] _tag = new byte[16];
-        private readonly SecretMaterial _value;
+        private SecretMaterial _value;
 
-        public QuickSession(CredentialStore store, string server, TimeProvider clock, SecretMaterial access, SecretMaterial? pin)
+        public QuickSession(CredentialStore store, string server, TimeProvider clock, SecretMaterial access, QuickUnlockMethod method, SecretMaterial? pin)
         {
             Store = store;
             Server = server;
             Until = clock.GetUtcNow() + QuickLifetime;
-            Method = pin is null ? QuickUnlockMethod.Biometric : QuickUnlockMethod.Pin;
+            Method = method;
             if (pin is null)
             {
                 _value = access.Clone();
@@ -96,9 +96,23 @@ public sealed partial class WorkspaceCredentials
             }
         }
 
+        public bool TryRotate(SecretMaterial access)
+        {
+            // There is no retained PIN key to seal a replacement. Never
+            // downgrade a PIN-protected session to unprotected material.
+            if (Method == QuickUnlockMethod.Pin || Busy)
+            {
+                return false;
+            }
+            var previous = _value;
+            _value = access.Clone();
+            previous.Dispose();
+            return true;
+        }
+
         public SecretMaterial? Open(SecretMaterial? key)
         {
-            if (Method == QuickUnlockMethod.Biometric)
+            if (Method is QuickUnlockMethod.Biometric or QuickUnlockMethod.KeepUnlocked)
             {
                 return _value.Clone();
             }

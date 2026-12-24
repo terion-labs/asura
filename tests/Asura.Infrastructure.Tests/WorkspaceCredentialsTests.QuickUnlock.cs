@@ -98,6 +98,89 @@ public sealed partial class WorkspaceCredentialsTests
         Assert.Equal(QuickUnlockMethod.Off, stores.QuickMethod(null, store));
     }
 
+    [Fact]
+    public async Task One_approval_resumes_only_visible_biometric_stores_and_preserves_independent_locks()
+    {
+        var reader = new SiteReader { RotateSession = true };
+        var sensor = new Biometric();
+        var workspace = WorkspaceId.New();
+        using var stores = new WorkspaceCredentials(new InMemorySecretVault(), reader, sensor);
+        using var request = new CancellationTokenSource();
+        async Task<CredentialStore> EnrollAsync(WorkspaceId? owner, string name, QuickUnlockMethod method)
+        {
+            var store = await stores.AddStoreAsync(owner, owner is null, name, QuickBrowse.Provider, SiteReader.Account, None);
+            Assert.NotNull(store);
+            using var password = SecretMaterial.CopyFrom("fixture"u8);
+            using var pin = method == QuickUnlockMethod.Pin ? SecretMaterial.CopyFrom("012345"u8) : null;
+            using var result = await stores.DiscoverAsync(owner, store, QuickBrowse with { Browse = false }, password, null, null, None);
+            Assert.True(await stores.EnableQuickUnlockAsync(owner, store, result, method, pin, None));
+            return store;
+        }
+
+        var oldPin = await EnrollAsync(workspace, "Older PIN", QuickUnlockMethod.Pin);
+        var personal = await EnrollAsync(null, "Personal", QuickUnlockMethod.Biometric);
+        Assert.Equal(QuickUnlockMethod.Off, stores.QuickMethod(workspace, oldPin));
+        var team = await EnrollAsync(workspace, "Team", QuickUnlockMethod.Biometric);
+        var other = await EnrollAsync(WorkspaceId.New(), "Other", QuickUnlockMethod.Biometric);
+        var pinOnly = await EnrollAsync(workspace, "PIN", QuickUnlockMethod.Pin);
+        CredentialStore[] targets = [team, team, personal, other, pinOnly];
+        Assert.Empty(await stores.UnlockBiometricStoresAsync(workspace, targets, Website.Authority, request.Token));
+        Assert.Equal(1, sensor.Calls);
+        Assert.Equal(0, reader.Queries);
+        sensor.Approve = true;
+        var results = await stores.UnlockBiometricStoresAsync(workspace, targets, Website.Authority, request.Token);
+        try
+        {
+            Assert.Equal(2, sensor.Calls);
+            Assert.Equal(2, reader.Queries);
+            Assert.Equal(2, results.Count);
+            foreach (var store in new[] { personal, team })
+            {
+                var candidate = Assert.Single(results[store].Entries);
+                Assert.Equal(store.Id, candidate.SiteMatch?.Registration.StoreId);
+                Assert.Equal(Website, candidate.SiteMatch?.Registration.Destination);
+            }
+        }
+        finally
+        {
+            foreach (var result in results.Values)
+            {
+                result.Dispose();
+            }
+        }
+
+        stores.LockStore(workspace, team);
+        Assert.Equal(QuickUnlockMethod.Off, stores.QuickMethod(workspace, team));
+        Assert.Equal(QuickUnlockMethod.Biometric, stores.QuickMethod(workspace, personal));
+        Assert.Equal(QuickUnlockMethod.Pin, stores.QuickMethod(workspace, pinOnly));
+        _ = await stores.DisconnectAsync(workspace, personal, None);
+        Assert.Equal(QuickUnlockMethod.Off, stores.QuickMethod(workspace, pinOnly));
+        Assert.Equal(QuickUnlockMethod.Off, stores.QuickMethod(other.Owner, other));
+    }
+
+    [Fact]
+    public async Task Keep_unlocked_requires_opt_in_and_expires_without_renewal()
+    {
+        var clock = new QuickClock();
+        var reader = new SiteReader();
+        using var stores = new WorkspaceCredentials(new InMemorySecretVault(), reader, timeProvider: clock);
+        var store = await stores.AddStoreAsync(null, true, "Personal", QuickBrowse.Provider, SiteReader.Account, None);
+        Assert.NotNull(store);
+        using var password = SecretMaterial.CopyFrom("fixture"u8);
+        using var proof = await stores.DiscoverAsync(null, store, QuickBrowse with { Browse = false }, password, null, null, None);
+        const QuickUnlockMethod keep = QuickUnlockMethod.KeepUnlocked;
+        using var denied = await stores.ResumeBitwardenAsync(null, store, QuickBrowse, keep, null, None);
+        Assert.Equal(CredentialDiscoveryStatus.UnlockFailed, denied.Status);
+        Assert.True(await stores.EnableQuickUnlockAsync(null, store, proof, keep, null, None));
+        clock.Minutes = 14;
+        using var accepted = await stores.ResumeBitwardenAsync(null, store, QuickBrowse, keep, null, None);
+        Assert.Single(accepted.Entries);
+        clock.Minutes = 15;
+        using var expired = await stores.ResumeBitwardenAsync(null, store, QuickBrowse, keep, null, None);
+        Assert.Empty(expired.Entries);
+        Assert.Equal(1, reader.Queries);
+    }
+
     private sealed class QuickClock : TimeProvider
     {
         public int Minutes { get; set; }

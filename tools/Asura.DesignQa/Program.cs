@@ -506,6 +506,10 @@ internal sealed class QaApplication : Avalonia.Application
         new("workspace-credential-library", vm => vm.ShowWorkspace(), PrepareCapture: OpenCredentialLibrary),
         new("workspace-credential-store", vm => vm.ShowWorkspace(), PrepareCapture: OpenCredentialStore),
         new("workspace-credential-single", vm => vm.ShowWorkspace(), PrepareCapture: OpenSingleCredential),
+        new("workspace-credential-sources", vm => vm.ShowWorkspace(), PrepareCapture: window => OpenSourcePicker(window, "locked")),
+        new("workspace-credential-inline", vm => vm.ShowWorkspace(), PrepareCapture: window => OpenSourcePicker(window, "inline")),
+        new("workspace-credential-matched", vm => vm.ShowWorkspace(), PrepareCapture: window => OpenSourcePicker(window, "matched")),
+        new("workspace-credential-group", vm => vm.ShowWorkspace(), PrepareCapture: window => OpenSourcePicker(window, "group")),
         new("workspace-credential-picker", vm => vm.ShowWorkspace(), PrepareCapture: OpenCredentialPicker),
         new("workspace-credential-review", vm => vm.ShowWorkspace(), PrepareCapture: OpenCredentialReview),
         new("workspace-credential-bitwarden", vm => vm.ShowWorkspace(), PrepareCapture: OpenBitwardenSetup),
@@ -1359,6 +1363,46 @@ internal sealed class QaApplication : Avalonia.Application
             || !string.Equals(drawer.FindControl<TextBlock>("ReviewLabel")!.Text, "test", StringComparison.Ordinal))
         {
             throw new InvalidOperationException("The global login without a username was not selected for the browser.");
+        }
+    }
+
+    private static void OpenSourcePicker(MainWindow window, string state)
+    {
+        OpenCredentials(window);
+        Dispatcher.UIThread.RunJobs();
+        window.UpdateLayout();
+        var drawer = window.GetVisualDescendants().OfType<CredentialDrawer>().Single();
+        var sources = drawer.GetVisualDescendants().OfType<CredentialPickerSource>().ToArray();
+        if (sources.Length != (state is "group" ? 2 : 1) || !sources[0].IsEffectivelyVisible
+            || drawer.FindControl<StackPanel>("Empty")!.IsEffectivelyVisible
+            || drawer.FindControl<Button>("UnlockTogether")!.IsEffectivelyVisible != (state is "group"))
+        {
+            throw new InvalidOperationException("The picker did not show the connected sources.");
+        }
+        if (state is "inline" or "matched")
+        {
+            var card = sources[0];
+            card.FindControl<Button>("Toggle")!.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+            window.UpdateLayout();
+            if (!card.Secret.IsEffectivelyVisible)
+            {
+                throw new InvalidOperationException("Expected inline password prompt.");
+            }
+            if (state is "matched")
+            {
+                card.Secret.Text = "synthetic";
+                card.FindControl<Button>("Submit")!.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+                Dispatcher.UIThread.RunJobs();
+                window.UpdateLayout();
+                if (drawer.FindControl<ListBox>("Entries")!.ItemCount != 1 || card.Secret.IsEffectivelyVisible)
+                {
+                    throw new InvalidOperationException("Expected one unlinked site suggestion.");
+                }
+            }
+            else
+            {
+                card.Options.FindControl<ComboBox>("Method")!.SelectedIndex = 3;
+            }
         }
     }
 
@@ -5490,8 +5534,9 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
         route.Apply(viewModel);
         var single = route.Name is "workspace-credential-single";
         var browser = single || route.Name is "workspace-credential-picker" or "workspace-credential-review" or "workspace-credential-find";
-        var quick = route.Name is "workspace-credential-pin" or "workspace-credential-touch";
-        var vault = quick || route.Name is "workspace-credential-vault" or "workspace-credential-locked" or "workspace-credential-quick";
+        var quick = route.Name is "workspace-credential-pin" or "workspace-credential-touch" or "workspace-credential-group";
+        var vault = quick || route.Name is "workspace-credential-vault" or "workspace-credential-locked" or "workspace-credential-quick"
+            or "workspace-credential-sources" or "workspace-credential-inline" or "workspace-credential-matched";
         if (browser || vault || route.Name is "workspace-credential-bitwarden" or "workspace-credential-code")
         {
             await PrepareCredentialBrowserAsync(viewModel, single, route.Name is "workspace-credential-review");
@@ -5506,18 +5551,25 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
             {
                 var stores = viewModel.Credentials!;
                 var workspace = viewModel.CredentialWorkspace;
-                var store = (await stores.ListStoresAsync(workspace, CancellationToken.None))!.Single();
-                using var password = SecretMaterial.CopyFrom("synthetic"u8);
-                using var authentication = await stores.DiscoverAsync(workspace, store,
-                    new(CredentialFieldProvider.Bitwarden, store.Source, string.Empty) { Browse = true },
-                    password, null, null, CancellationToken.None);
-                using var pin = route.Name is "workspace-credential-pin" ? SecretMaterial.CopyFrom("183976"u8) : null;
-                var method = pin is null ? QuickUnlockMethod.Biometric : QuickUnlockMethod.Pin;
-                if (!await stores.EnableQuickUnlockAsync(workspace, store, authentication, method, pin, CancellationToken.None))
+                if (route.Name is "workspace-credential-group")
                 {
-                    throw new InvalidOperationException("Could not prepare quick unlock.");
+                    var team = (await stores.ListStoresAsync(workspace, CancellationToken.None))!.Single();
+                    _ = await stores.AddStoreAsync(workspace, true, "Personal", team.Provider, team.Source, CancellationToken.None);
                 }
-                s_undoAfterRoute.Add(() => stores.ForgetQuickUnlock(workspace, store));
+                foreach (var store in (await stores.ListStoresAsync(workspace, CancellationToken.None))!)
+                {
+                    using var password = SecretMaterial.CopyFrom("synthetic"u8);
+                    using var authentication = await stores.DiscoverAsync(workspace, store,
+                        new(CredentialFieldProvider.Bitwarden, store.Source, string.Empty) { Browse = true },
+                        password, null, null, CancellationToken.None);
+                    using var pin = route.Name is "workspace-credential-pin" ? SecretMaterial.CopyFrom("183976"u8) : null;
+                    var method = pin is null ? QuickUnlockMethod.Biometric : QuickUnlockMethod.Pin;
+                    if (!await stores.EnableQuickUnlockAsync(workspace, store, authentication, method, pin, CancellationToken.None))
+                    {
+                        throw new InvalidOperationException("Could not prepare quick unlock.");
+                    }
+                    s_undoAfterRoute.Add(() => stores.ForgetQuickUnlock(workspace, store));
+                }
             }
         }
 

@@ -135,7 +135,7 @@ public sealed partial class WorkspaceCredentials
             if (search.Provider == CredentialFieldProvider.Bitwarden && unlock is not null && access is null
                 && BitwardenAccount.TryParse(source, out var region, out _))
             {
-                ForgetRegion(region);
+                ResetRegion(region, discovery, store?.Id);
                 _authentications.Add(discovery, new(workspace, store, Volatile.Read(ref _generation), token));
             }
             return discovery;
@@ -151,7 +151,7 @@ public sealed partial class WorkspaceCredentials
     public async Task<bool> DisconnectRegionAsync(string server, CancellationToken token)
     {
         using var session = Session(token);
-        ForgetRegion(server);
+        ResetRegion(server);
         return server is BitwardenAccount.UnitedStates or BitwardenAccount.Europe && !session.IsCancellationRequested
             && reader is ICredentialDirectory directory && await directory.SignOutAsync(server, session.Token).ConfigureAwait(false);
     }
@@ -166,7 +166,7 @@ public sealed partial class WorkspaceCredentials
         {
             return false;
         }
-        ForgetRegion(server);
+        ResetRegion(server);
         return await directory.SignOutAsync(store.Source, session.Token).ConfigureAwait(false);
     }
 

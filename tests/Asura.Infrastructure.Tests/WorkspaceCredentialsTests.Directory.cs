@@ -118,6 +118,8 @@ public sealed partial class WorkspaceCredentialsTests
         public const string Id = "0123456789abcdef0123456789abcdef";
         public List<CredentialFieldRequest> Fields { get; } = [];
         public int Queries { get; private set; }
+        public bool RotateSession { get; init; }
+        private byte[] _currentSession = "session"u8.ToArray();
         public bool CanRead(CredentialFieldRequest request) => true;
         public bool IsAvailable(CredentialFieldProvider provider) => true;
         public bool IsInstalled(CredentialFieldProvider provider) => true;
@@ -130,11 +132,16 @@ public sealed partial class WorkspaceCredentialsTests
             var source = search.Provider == CredentialFieldProvider.KeePassBrowser ? new string('a', 64) : Account;
             if (search.Query.Length == 0 && !search.Browse)
             {
-                return Task.FromResult(new CredentialDiscovery(CredentialDiscoveryStatus.Success, [], source, SecretMaterial.CopyFrom("session"u8)));
+                if (RotateSession && unlock is not null)
+                {
+                    // Each fresh master unlock invalidates the previous regional CLI session.
+                    _currentSession = Guid.NewGuid().ToByteArray();
+                }
+                return Task.FromResult(new CredentialDiscovery(CredentialDiscoveryStatus.Success, [], source, SecretMaterial.CopyFrom(_currentSession)));
             }
 
             Assert.NotNull(session);
-            Assert.True(SecretVaultBuffers.Copy(session).AsSpan().SequenceEqual("session"u8));
+            Assert.True(SecretVaultBuffers.Copy(session).AsSpan().SequenceEqual(_currentSession));
             Queries++;
             return Task.FromResult(new CredentialDiscovery(CredentialDiscoveryStatus.Success,
                 [new(Id, "Website", "alice", Website.Authority)], source));

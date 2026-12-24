@@ -343,6 +343,9 @@ public static partial class WorkspacesText
     /// <summary>Leave blank to keep the current password.</summary>
     public static string CredentialKeepPassword => Catalog.Get(nameof(CredentialKeepPassword));
 
+    /// <summary>Keep unlocked</summary>
+    public static string CredentialKeepUnlocked => Catalog.Get(nameof(CredentialKeepUnlocked));
+
     /// <summary>Choose a database and enter its passphrase to browse logins.</summary>
     public static string CredentialKeepassChoose => Catalog.Get(nameof(CredentialKeepassChoose));
 
@@ -373,6 +376,9 @@ public static partial class WorkspacesText
     /// <summary>Lock Store</summary>
     public static string CredentialLock => Catalog.Get(nameof(CredentialLock));
 
+    /// <summary>Lock</summary>
+    public static string CredentialLockAction => Catalog.Get(nameof(CredentialLockAction));
+
     /// <summary>Lock All</summary>
     public static string CredentialLockAll => Catalog.Get(nameof(CredentialLockAll));
 
@@ -387,6 +393,9 @@ public static partial class WorkspacesText
 
     /// <summary>Fill login?</summary>
     public static string CredentialLoginReview => Catalog.Get(nameof(CredentialLoginReview));
+
+    /// <summary>Managed in app</summary>
+    public static string CredentialManagedExternally => Catalog.Get(nameof(CredentialManagedExternally));
 
     /// <summary>Enter Manually</summary>
     public static string CredentialManual => Catalog.Get(nameof(CredentialManual));
@@ -429,6 +438,9 @@ public static partial class WorkspacesText
 
     /// <summary>No saved logins for this site.</summary>
     public static string CredentialNoMatches => Catalog.Get(nameof(CredentialNoMatches));
+
+    /// <summary>No match for this site</summary>
+    public static string CredentialNoSiteLogin => Catalog.Get(nameof(CredentialNoSiteLogin));
 
     /// <summary>Add a store to save and organize your logins.</summary>
     public static string CredentialNoStores => Catalog.Get(nameof(CredentialNoStores));
@@ -549,6 +561,12 @@ public static partial class WorkspacesText
 
     /// <summary>Couldn’t unlock the store. Check your sign-in details and try again.</summary>
     public static string CredentialUnlockFailed => Catalog.Get(nameof(CredentialUnlockFailed));
+
+    /// <summary>Unlock together with {method}</summary>
+    public static string CredentialUnlockTogether(string method) => Catalog.Format(nameof(CredentialUnlockTogether), MessageArgument.Of(method));
+
+    /// <summary>Unlocked</summary>
+    public static string CredentialUnlocked => Catalog.Get(nameof(CredentialUnlocked));
 
     /// <summary>Field</summary>
     public static string CredentialUseOnce => Catalog.Get(nameof(CredentialUseOnce));

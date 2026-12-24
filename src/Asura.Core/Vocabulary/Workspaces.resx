@@ -686,6 +686,30 @@
     <value>unlock Bitwarden in Asura</value>
     <comment>Reason given in the operating system biometric prompt</comment>
   </data>
+  <data name="CredentialUnlocked" xml:space="preserve">
+    <value>Unlocked</value>
+    <comment>State of a store that is open in this drawer</comment>
+  </data>
+  <data name="CredentialLockAction" xml:space="preserve">
+    <value>Lock</value>
+    <comment>Short verb on an individual store in the picker</comment>
+  </data>
+  <data name="CredentialKeepUnlocked" xml:space="preserve">
+    <value>Keep unlocked</value>
+    <comment>Option to reuse this Bitwarden session without another prompt for the displayed interval</comment>
+  </data>
+  <data name="CredentialUnlockTogether" xml:space="preserve">
+    <value>Unlock together with {method}</value>
+    <comment>Button to open multiple eligible stores with one biometric check. The method is a name like Touch ID</comment>
+  </data>
+  <data name="CredentialManagedExternally" xml:space="preserve">
+    <value>Managed in app</value>
+    <comment>State of a store whose desktop app must confirm access</comment>
+  </data>
+  <data name="CredentialNoSiteLogin" xml:space="preserve">
+    <value>No match for this site</value>
+    <comment>The store was checked but returned no matches for the current website</comment>
+  </data>
   <data name="CredentialUnlock" xml:space="preserve">
     <value>Unlock</value>
     <comment>Button to unlock a selected credential store</comment>

@@ -105,6 +105,13 @@ internal sealed class QaCredentialLibrary : ISecretVault, ICredentialFieldReader
         {
             return PromptAsync(requestCode, token);
         }
+        if (search is { ByUrl: true, Query: DispatchOrigin } && (unlock is not null || session is not null)
+            && string.Equals(search.Source, BitwardenSource, StringComparison.Ordinal))
+        {
+            return Task.FromResult(new CredentialDiscovery(CredentialDiscoveryStatus.Success,
+                [new("33333333-3333-4333-8333-333333333333", "Dispatch", "reports@demo.test", DispatchOrigin)],
+                BitwardenSource, SecretMaterial.CopyFrom("synthetic-session"u8)));
+        }
         if (search is { Browse: true, Source: var account } && string.Equals(account, BitwardenSource, StringComparison.Ordinal)
             && unlock is not null)
         {

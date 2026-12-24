@@ -4,7 +4,7 @@ using Asura.Core.Vocabulary;
 
 namespace Asura.Application;
 
-public enum QuickUnlockMethod { Off, Pin, Biometric }
+public enum QuickUnlockMethod { Off, Pin, Biometric, KeepUnlocked }
 
 public sealed partial class WorkspaceCredentials
 {
@@ -12,7 +12,7 @@ public sealed partial class WorkspaceCredentials
     // subsequent search, cloned result or resumed session cannot extend the lease.
     private sealed record Authentication(WorkspaceId? Workspace, CredentialStore? Store, long Generation, CancellationToken Request);
     private readonly ConditionalWeakTable<CredentialDiscovery, Authentication> _authentications = [];
-    private readonly Dictionary<string, QuickSession> _quickSessions = new(StringComparer.Ordinal);
+    private readonly Dictionary<SecretRef, QuickSession> _quickSessions = [];
     private static readonly TimeSpan QuickLifetime = TimeSpan.FromMinutes(15);
 
     public string? BiometricMethod => biometrics is { IsAvailable: true } ? biometrics.MethodName : null;
@@ -39,8 +39,8 @@ public sealed partial class WorkspaceCredentials
     private QuickSession? CurrentQuickSession(WorkspaceId? workspace, CredentialStore store)
     {
         if (_session is null || _lockedStores.Contains(store.Id) || store.Provider != CredentialFieldProvider.Bitwarden
-            || store.Owner is not null && workspace != store.Owner || !BitwardenAccount.TryParse(store.Source, out var server, out _)
-            || !_quickSessions.TryGetValue(server, out var entry) || entry.Store != store)
+            || store.Owner is not null && workspace != store.Owner || !BitwardenAccount.TryParse(store.Source, out _, out _)
+            || !_quickSessions.TryGetValue(store.Id, out var entry) || entry.Store != store)
         {
             return null;
         }
@@ -56,21 +56,31 @@ public sealed partial class WorkspaceCredentials
     {
         lock (_state)
         {
-            if (_quickSessions.GetValueOrDefault(entry.Server) == entry)
+            if (_quickSessions.GetValueOrDefault(entry.Store.Id) == entry)
             {
-                _quickSessions.Remove(entry.Server);
+                _quickSessions.Remove(entry.Store.Id);
                 entry.Dispose();
             }
         }
     }
 
-    private void ForgetRegion(string server)
+    // A master unlock rotates the CLI session for the entire regional
+    // profile. Only existing grants for the same verified account can follow
+    // it. Preserve their store, approval method and original deadline.
+    private void ResetRegion(string server, CredentialDiscovery? login = null, SecretRef? reset = null)
     {
         lock (_state)
         {
-            if (_quickSessions.Remove(server, out var entry))
+            foreach (var entry in _quickSessions.Values.Where(entry =>
+                string.Equals(entry.Server, server, StringComparison.Ordinal)).ToArray())
             {
-                entry.Dispose();
+                if (login?.Session is not { } access || entry.Store.Id == reset
+                    || !string.Equals(entry.Store.Source, login.Source, StringComparison.Ordinal)
+                    || (timeProvider ?? TimeProvider.System).GetUtcNow() >= entry.Until
+                    || !entry.TryRotate(access))
+                {
+                    Expire(entry);
+                }
             }
         }
     }
@@ -83,8 +93,8 @@ public sealed partial class WorkspaceCredentials
             || proof.Store is { } prior && prior.Id != store.Id || proof.Request.IsCancellationRequested
             || authentication.Session is not { IsDisposed: false } access || !string.Equals(authentication.Source, store.Source, StringComparison.Ordinal)
             || store.Provider != CredentialFieldProvider.Bitwarden || !BitwardenAccount.TryParse(store.Source, out var server, out _)
-            || method is not (QuickUnlockMethod.Pin or QuickUnlockMethod.Biometric)
-            || (method == QuickUnlockMethod.Pin ? !QuickSession.ValidPin(pin) : pin is not null || BiometricMethod is null)
+            || method is not (QuickUnlockMethod.Pin or QuickUnlockMethod.Biometric or QuickUnlockMethod.KeepUnlocked)
+            || (method == QuickUnlockMethod.Pin ? !QuickSession.ValidPin(pin) : pin is not null || method == QuickUnlockMethod.Biometric && BiometricMethod is null)
             || !await CanBrowseAsync(workspace, store, session.Token).ConfigureAwait(false)
             || !_authentications.Remove(authentication))
         {
@@ -92,7 +102,7 @@ public sealed partial class WorkspaceCredentials
         }
 
         var clock = timeProvider ?? TimeProvider.System;
-        var entry = await Task.Run(() => new QuickSession(store, server, clock, access, pin), session.Token).ConfigureAwait(false);
+        var entry = await Task.Run(() => new QuickSession(store, server, clock, access, method, pin), session.Token).ConfigureAwait(false);
         lock (_state)
         {
             if (_generation != proof.Generation || proof.Request.IsCancellationRequested || session.IsCancellationRequested)
@@ -101,8 +111,8 @@ public sealed partial class WorkspaceCredentials
                 return false;
             }
 
-            ForgetRegion(server);
-            _quickSessions[server] = entry;
+            ForgetQuickUnlock(workspace, store);
+            _quickSessions[store.Id] = entry;
             entry.Timer = clock.CreateTimer(_ => Expire(entry), null, QuickLifetime, Timeout.InfiniteTimeSpan);
             return true;
         }
@@ -110,14 +120,80 @@ public sealed partial class WorkspaceCredentials
 
     // Ask for local approval before cloning the CLI session. The provider
     // must still verify the pinned account and sync before each new drawer.
-    public async Task<CredentialDiscovery> ResumeBitwardenAsync(WorkspaceId? workspace, CredentialStore store,
-        CredentialSearch search, QuickUnlockMethod method, SecretMaterial? pin, CancellationToken token)
+    public Task<CredentialDiscovery> ResumeBitwardenAsync(WorkspaceId? workspace, CredentialStore store,
+        CredentialSearch search, QuickUnlockMethod method, SecretMaterial? pin, CancellationToken token) =>
+        ResumeCoreAsync(workspace, store, search, method, pin, null, token);
+
+    // Capture the exact leases before prompting. A newly enrolled session,
+    // even for the same account, cannot inherit an earlier approval.
+    public async Task<IReadOnlyDictionary<CredentialStore, CredentialDiscovery>> UnlockBiometricStoresAsync(
+        WorkspaceId? workspace, IReadOnlyList<CredentialStore> stores, string? origin, CancellationToken token)
+    {
+        using var session = Session(token);
+        var results = new Dictionary<CredentialStore, CredentialDiscovery>();
+        var targets = stores.Distinct().ToArray();
+        QuickSession[] approved;
+        lock (_state)
+        {
+            approved = [.. targets.Select(store => CurrentQuickSession(workspace, store))
+                .OfType<QuickSession>().Where(entry => !entry.Busy && entry.Method == QuickUnlockMethod.Biometric)];
+        }
+        if (approved.Length == 0 || session.IsCancellationRequested || biometrics is not { IsAvailable: true }
+            || origin is not null && !string.Equals(CredentialDestination.Website(origin)?.Authority, origin, StringComparison.Ordinal)
+            || !await biometrics.AuthenticateAsync(WorkspacesText.CredentialUnlockBitwarden, session.Token).ConfigureAwait(false))
+        {
+            return results;
+        }
+
+        try
+        {
+            // The CLI takes an exclusive profile lock, including for read operations.
+            foreach (var entry in approved)
+            {
+                if (session.IsCancellationRequested)
+                {
+                    break;
+                }
+
+                var search = new CredentialSearch(CredentialFieldProvider.Bitwarden, entry.Store.Source,
+                    origin ?? string.Empty, ByUrl: origin is not null);
+                results[entry.Store] = await ResumeCoreAsync(workspace, entry.Store, search,
+                    QuickUnlockMethod.Biometric, null, entry, token).ConfigureAwait(false);
+            }
+
+            lock (_state)
+            {
+                foreach (var entry in approved)
+                {
+                    if (results.TryGetValue(entry.Store, out var result) && result.Status == CredentialDiscoveryStatus.Success
+                        && (session.IsCancellationRequested || CurrentQuickSession(workspace, entry.Store) != entry))
+                    {
+                        result.Dispose();
+                        results.Remove(entry.Store);
+                    }
+                }
+            }
+            return results;
+        }
+        catch
+        {
+            foreach (var result in results.Values)
+            {
+                result.Dispose();
+            }
+            throw;
+        }
+    }
+
+    private async Task<CredentialDiscovery> ResumeCoreAsync(WorkspaceId? workspace, CredentialStore store,
+        CredentialSearch search, QuickUnlockMethod method, SecretMaterial? pin, QuickSession? approved, CancellationToken token)
     {
         using var session = Session(token);
         QuickSession entry;
         lock (_state)
         {
             if (CurrentQuickSession(workspace, store) is not { } current || current.Method != method || current.Busy
+                || approved is not null && approved != current
                 || (method == QuickUnlockMethod.Pin ? !QuickSession.ValidPin(pin) : pin is not null)
                 || search.Provider != CredentialFieldProvider.Bitwarden || !string.Equals(search.Source, store.Source, StringComparison.Ordinal))
             {
@@ -129,7 +205,7 @@ public sealed partial class WorkspaceCredentials
 
         try
         {
-            if (method == QuickUnlockMethod.Biometric && (biometrics is not { IsAvailable: true }
+            if (approved is null && method == QuickUnlockMethod.Biometric && (biometrics is not { IsAvailable: true }
                 || !await biometrics.AuthenticateAsync(WorkspacesText.CredentialUnlockBitwarden, session.Token).ConfigureAwait(false)))
             {
                 return new(CredentialDiscoveryStatus.UnlockFailed, []);

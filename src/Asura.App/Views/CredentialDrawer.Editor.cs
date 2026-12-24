@@ -73,7 +73,7 @@ public sealed partial class CredentialDrawer
             if (_stores is not null && _filter?.Store is { } store
                 && await _stores.RemoveStoreAsync(request.Owner, store, request.Token) && request.IsCurrent)
             {
-                ForgetAccess();
+                ForgetAccess(store);
                 await RefreshAsync(request);
                 if (request.IsCurrent)
                 {

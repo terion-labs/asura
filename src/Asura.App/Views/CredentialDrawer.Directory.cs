@@ -20,8 +20,8 @@ public sealed partial class CredentialDrawer
 {
     private CredentialCandidate? _candidate;
     private CredentialStore? _disconnecting;
-    private SecretMaterial? _access;
-    private CredentialStore? _unlockedStore;
+    private readonly Dictionary<CredentialStore, SecretMaterial> _access = [];
+    private readonly HashSet<CredentialStore> _delegated = [];
 
     private void ClearDirectory()
     {
@@ -43,39 +43,83 @@ public sealed partial class CredentialDrawer
         !row.Locked && row.Store?.Provider is not null && row.Store is not
         { Provider: CredentialFieldProvider.Bitwarden, Source.Length: 0, IsImplicit: true };
 
-    private void ForgetAccess()
+    private void ForgetAccess(CredentialStore? store = null)
     {
-        _vaultLogins = null;
-        _access?.Dispose();
-        _access = null;
-        _unlockedStore = null;
+        if (store is null || _listedStore == store)
+        {
+            _vaultLogins = null;
+            _listedStore = null;
+        }
+
+        if (store is null)
+        {
+            foreach (var secret in _access.Values)
+            {
+                secret.Dispose();
+            }
+            _access.Clear();
+            _delegated.Clear();
+            _signedOut.Clear();
+            _siteLogins.Clear();
+        }
+        else
+        {
+            if (_access.Remove(store, out var secret))
+            {
+                secret.Dispose();
+            }
+            _delegated.Remove(store);
+            _siteLogins.Remove(store);
+        }
     }
 
-    // One temporary unlock, confined to this drawer and store. Never pass
-    // Bitwarden session data down the legacy manual handoff path.
+    // Each store owns its own drawer-scoped access. A site search must not
+    // discard another store's session or its open library listing.
     private void RememberAccess(CredentialStore store, SecretMaterial? session, SecretMaterial? passphrase)
     {
-        var access = store.Provider switch
+        _signedOut.Remove(store.Source);
+        if (store.Provider is CredentialFieldProvider.OnePassword or CredentialFieldProvider.KeePassBrowser)
         {
-            CredentialFieldProvider.Bitwarden => session,
-            CredentialFieldProvider.KeePassXc => passphrase,
-            _ => null,
-        };
+            _delegated.Add(store);
+            return;
+        }
+        var access = store.Provider == CredentialFieldProvider.KeePassXc ? passphrase : session;
         if (access is not null)
         {
-            var copy = access.Clone();
-            if (_unlockedStore != store)
+            // A new Bitwarden unlock invalidates the older CLI session. Keep
+            // already-open sibling stores in this drawer usable as well.
+            if (store.Provider == CredentialFieldProvider.Bitwarden)
             {
-                _vaultLogins = null;
+                foreach (var sibling in _access.Keys.Where(other => other != store && other.Provider == store.Provider
+                    && string.Equals(other.Source, store.Source, StringComparison.Ordinal)).ToArray())
+                {
+                    _access[sibling].Dispose();
+                    _access[sibling] = access.Clone();
+                }
             }
-            _access?.Dispose();
-            _unlockedStore = store;
-            _access = copy;
+
+            var copy = access.Clone();
+            if (_access.Remove(store, out var old))
+            {
+                old.Dispose();
+            }
+            _access.Add(store, copy);
         }
     }
 
     private SecretMaterial? AccessFor(CredentialStore? store) =>
-        store is not null && store == _unlockedStore && _stores?.IsStoreLocked(store.Id) == false ? _access : null;
+        store is not null && _stores?.IsStoreLocked(store.Id) == false ? _access.GetValueOrDefault(store) : null;
+
+    private void ForgetRegionAccess(string source)
+    {
+        var region = BitwardenAccount.TryParse(source, out var server, out _) ? server : source;
+        foreach (var row in _sources.Where(row => row.Bitwarden && row.Store is { } store
+            && BitwardenAccount.TryParse(store.Source, out var current, out _) && string.Equals(region, current, StringComparison.Ordinal)))
+        {
+            ForgetAccess(row.Store!);
+            _signedOut.Add(row.Store!.Source);
+        }
+    }
 
     private static string DiscoveryError(CredentialDiscoveryStatus status) => status switch
     {
@@ -96,7 +140,8 @@ public sealed partial class CredentialDrawer
 
     private void OnFindRemote(object? sender, RoutedEventArgs args)
     {
-        if (_sources.Where(IsSearchable).OrderBy(row => row.Store?.Source.Length == 0).FirstOrDefault() is { } row)
+        if (_sources.Where(IsSearchable).OrderByDescending(row => row.Store is { } store && IsOpen(store))
+            .ThenBy(row => row.Store?.Source.Length == 0).FirstOrDefault() is { } row)
         {
             ShowDirectory(row);
         }
@@ -120,6 +165,7 @@ public sealed partial class CredentialDrawer
         DirectoryStore.ItemsSource = _sources.Where(IsSearchable).ToArray();
         DirectoryStore.SelectedItem = row;
         ConfigureDirectory(row);
+        initial ??= row.Store is { } store ? _siteLogins.GetValueOrDefault(store) : null;
         if (initial is { Count: > 0 })
         {
             ShowMatches(initial);
@@ -193,7 +239,7 @@ public sealed partial class CredentialDrawer
         {
             if (_stores is { } stores && await stores.DisconnectAsync(request.Owner, store, request.Token) && request.IsCurrent)
             {
-                ForgetAccess();
+                ForgetRegionAccess(store.Source);
                 ShowLibrary();
                 Message(CommonText.NotConnected);
             }
@@ -276,7 +322,7 @@ public sealed partial class CredentialDrawer
 
         if (result.Status != CredentialDiscoveryStatus.Success)
         {
-            ForgetAccess();
+            ForgetAccess(store);
             ConfigureDirectory(row);
             if (result.Status == CredentialDiscoveryStatus.SignInRequired && provider == CredentialFieldProvider.Bitwarden)
             {
@@ -288,11 +334,16 @@ public sealed partial class CredentialDrawer
         }
 
         RememberAccess(store, result.Session, password);
+        if (site)
+        {
+            CaptureSite(store, request, result);
+        }
         DirectoryQuick.Reset();
         DirectoryUnlockRow.IsVisible = false;
         if (browse)
         {
             _manage = true;
+            _listedStore = store;
             _vaultLogins = result.Entries;
             ChangeFilter(row, false);
             return;

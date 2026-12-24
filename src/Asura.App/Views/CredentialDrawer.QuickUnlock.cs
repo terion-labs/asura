@@ -8,13 +8,14 @@ namespace Asura.App.Views;
 public sealed partial class CredentialDrawer
 {
     private async Task<CredentialDiscovery?> UnlockBitwardenAsync(CredentialPanelRequest request,
-        CredentialStore store, CredentialSearch search, BitwardenUnlockOptions options, TextBox field)
+        CredentialStore store, CredentialSearch search, BitwardenUnlockOptions options, TextBox field, Action<string>? feedback = null)
     {
         if (_stores is not { } stores || !request.IsCurrent)
         {
             return null;
         }
 
+        feedback ??= Message;
         using var cached = AccessFor(store)?.Clone();
         if (cached is not null)
         {
@@ -25,10 +26,10 @@ public sealed partial class CredentialDrawer
         var method = options.Selection;
         if (active == QuickUnlockMethod.Off && string.IsNullOrEmpty(field.Text))
         {
-            Message(ConnectionsText.CredentialDraftIncomplete);
+            feedback(ConnectionsText.CredentialDraftIncomplete);
             return null;
         }
-        if (!options.TryTakePin(Message, out var digits))
+        if (!options.TryTakePin(feedback, out var digits))
         {
             return null;
         }
@@ -40,7 +41,7 @@ public sealed partial class CredentialDrawer
                 && stores.QuickMethod(request.Owner, store) == active)
             {
                 resumed.Dispose();
-                Message(active == QuickUnlockMethod.Pin ? ShellText.LockPinRefused : WorkspacesText.CredentialUnlockFailed);
+                feedback(active == QuickUnlockMethod.Pin ? ShellText.LockPinRefused : WorkspacesText.CredentialUnlockFailed);
                 return null;
             }
             return resumed;

@@ -83,7 +83,7 @@ public sealed partial class CredentialDrawer
         {
             if (_stores is not null && await _stores.DisconnectRegionAsync(server, request.Token) && request.IsCurrent)
             {
-                ForgetAccess();
+                ForgetRegionAccess(server);
                 ClearChallenge();
                 Message(CommonText.NotConnected);
             }
