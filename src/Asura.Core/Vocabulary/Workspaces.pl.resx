@@ -240,6 +240,12 @@
   <data name="CredentialAccount" xml:space="preserve">
     <value>ID konta</value>
   </data>
+  <data name="CredentialAccountChanged" xml:space="preserve">
+    <value>To konto nie pasuje do zapisanego sejfu.</value>
+  </data>
+  <data name="CredentialAccountHint" xml:space="preserve">
+    <value>Włącz integrację z aplikacją komputerową w 1Password, a następnie odśwież listę kont.</value>
+  </data>
   <data name="CredentialAddStore" xml:space="preserve">
     <value>Dodaj sejf</value>
   </data>
@@ -264,6 +270,9 @@
   <data name="CredentialBitwardenOpen" xml:space="preserve">
     <value>Otwórz element w Bitwarden</value>
   </data>
+  <data name="CredentialBitwardenSignIn" xml:space="preserve">
+    <value>Zaloguj się za pomocą Bitwarden CLI. Asura pozostawia sejf odblokowany tylko do czasu zamknięcia tego panelu.</value>
+  </data>
   <data name="CredentialBrowserHint" xml:space="preserve">
     <value>Wybierz dane logowania do tej witryny.</value>
   </data>
@@ -272,6 +281,9 @@
   </data>
   <data name="CredentialCodeTime" xml:space="preserve">
     <value>Kod wygaśnie za {seconds} s.</value>
+  </data>
+  <data name="CredentialConnectFailed" xml:space="preserve">
+    <value>Nie udało się połączyć. Sprawdź sieć i menedżera haseł i spróbuj ponownie.</value>
   </data>
   <data name="CredentialConnections" xml:space="preserve">
     <value>Połączenia…</value>
@@ -284,6 +296,12 @@
   </data>
   <data name="CredentialDeletePrompt" xml:space="preserve">
     <value>Usunąć te dane logowania z aplikacji Asura?</value>
+  </data>
+  <data name="CredentialDisconnectPrompt" xml:space="preserve">
+    <value>Wylogować się z Bitwarden we wszystkich przestrzeniach roboczych w tym profilu Asura? Zapisane dane logowania pozostaną powiązane.</value>
+  </data>
+  <data name="CredentialEmail" xml:space="preserve">
+    <value>Adres e-mail</value>
   </data>
   <data name="CredentialEntryCount" xml:space="preserve">
     <value>Wpisy · {count, number}</value>
@@ -299,6 +317,12 @@
   </data>
   <data name="CredentialFillUsername" xml:space="preserve">
     <value>Wypełnij nazwę użytkownika</value>
+  </data>
+  <data name="CredentialFindHint" xml:space="preserve">
+    <value>Wybierz dane logowania do powiązania. Hasło pozostanie w menedżerze haseł.</value>
+  </data>
+  <data name="CredentialFindLogin" xml:space="preserve">
+    <value>Znajdź dane logowania</value>
   </data>
   <data name="CredentialFormHint" xml:space="preserve">
     <value>Wypełnij bez wysyłania. Strona może odczytać te wartości.</value>
@@ -320,6 +344,9 @@
   </data>
   <data name="CredentialKeepPassword" xml:space="preserve">
     <value>Pozostaw pole puste, aby zachować obecne hasło.</value>
+  </data>
+  <data name="CredentialKeepassChoose" xml:space="preserve">
+    <value>Wybierz bazę danych i wpisz jej hasło, aby przeglądać dane logowania.</value>
   </data>
   <data name="CredentialLibrary" xml:space="preserve">
     <value>Sejfy i wpisy</value>
@@ -369,6 +396,9 @@
   <data name="CredentialManualHint" xml:space="preserve">
     <value>Wypełnij formularz bez zapisywania danych logowania.</value>
   </data>
+  <data name="CredentialMasterPassword" xml:space="preserve">
+    <value>Hasło główne</value>
+  </data>
   <data name="CredentialMatchedSite" xml:space="preserve">
     <value>Pasująca witryna</value>
   </data>
@@ -411,11 +441,17 @@
   <data name="CredentialOnlyLinked" xml:space="preserve">
     <value>Tylko elementy powiązane w aplikacji Asura</value>
   </data>
+  <data name="CredentialOpenSite" xml:space="preserve">
+    <value>Otwórz witrynę HTTPS w panelu przeglądarki, aby znaleźć jej dane logowania.</value>
+  </data>
   <data name="CredentialOtpReview" xml:space="preserve">
     <value>Wypełnić kod?</value>
   </data>
   <data name="CredentialOtpSecret" xml:space="preserve">
     <value>Klucz konfiguracji (Base32)</value>
+  </data>
+  <data name="CredentialPairHint" xml:space="preserve">
+    <value>Otwórz bazę danych w KeePassXC, włącz integrację z przeglądarką i zatwierdź tam połączenie.</value>
   </data>
   <data name="CredentialPasskey" xml:space="preserve">
     <value>Użyj klucza dostępu w domyślnej przeglądarce</value>
@@ -447,6 +483,15 @@
   <data name="CredentialSearch" xml:space="preserve">
     <value>Szukaj poświadczeń</value>
   </data>
+  <data name="CredentialSearchHint" xml:space="preserve">
+    <value>Szukaj według nazwy lub witryny. Bitwarden wysyła pełną zawartość każdego pasującego wpisu. Asura zachowuje tylko wybrane dane logowania.</value>
+  </data>
+  <data name="CredentialSearchSite" xml:space="preserve">
+    <value>Wyszukaj tę witrynę</value>
+  </data>
+  <data name="CredentialServer" xml:space="preserve">
+    <value>Serwer</value>
+  </data>
   <data name="CredentialShowAll" xml:space="preserve">
     <value>Pokaż wszystkie wpisy</value>
   </data>
@@ -456,6 +501,9 @@
   <data name="CredentialSiteHint" xml:space="preserve">
     <value>Asura wypełnia te dane logowania tylko w tej witrynie. Strona może odczytać wprowadzone wartości.</value>
   </data>
+  <data name="CredentialSiteLookupHint" xml:space="preserve">
+    <value>Wyszukaj bieżącą witrynę w KeePassXC. Program może zwrócić hasła do kilku pasujących wpisów. Asura je odrzuca i podczas wypełniania formularza ponownie prosi o wybrane hasło.</value>
+  </data>
   <data name="CredentialSources" xml:space="preserve">
     <value>Źródła</value>
   </data>
@@ -464,6 +512,12 @@
   </data>
   <data name="CredentialStoreError" xml:space="preserve">
     <value>Sprawdź nazwę sejfu i szczegóły połączenia.</value>
+  </data>
+  <data name="CredentialToolMissing" xml:space="preserve">
+    <value>Zainstaluj narzędzie wiersza poleceń menedżera haseł i spróbuj ponownie.</value>
+  </data>
+  <data name="CredentialToolSetup" xml:space="preserve">
+    <value>Skonfiguruj CLI…</value>
   </data>
   <data name="CredentialUnavailableManager" xml:space="preserve">
     <value>Zainstaluj menedżer haseł i jego narzędzie wiersza poleceń, aby połączyć ten sejf.</value>
@@ -477,11 +531,20 @@
   <data name="CredentialUnlock" xml:space="preserve">
     <value>Odblokuj</value>
   </data>
+  <data name="CredentialUnlockFailed" xml:space="preserve">
+    <value>Nie udało się odblokować sejfu. Sprawdź dane logowania i spróbuj ponownie.</value>
+  </data>
   <data name="CredentialUseOnce" xml:space="preserve">
     <value>Pole</value>
   </data>
   <data name="CredentialUsedBy" xml:space="preserve">
     <value>Używane przez</value>
+  </data>
+  <data name="CredentialVerification" xml:space="preserve">
+    <value>Kod weryfikacyjny</value>
+  </data>
+  <data name="CredentialVerificationHint" xml:space="preserve">
+    <value>Wpisz kod z aplikacji uwierzytelniającej lub wiadomości e-mail i spróbuj ponownie.</value>
   </data>
   <data name="CredentialWorkspaceOnly" xml:space="preserve">
     <value>Tylko {workspace}</value>

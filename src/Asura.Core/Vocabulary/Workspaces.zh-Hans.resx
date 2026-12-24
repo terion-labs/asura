@@ -240,6 +240,12 @@
   <data name="CredentialAccount" xml:space="preserve">
     <value>账户 ID</value>
   </data>
+  <data name="CredentialAccountChanged" xml:space="preserve">
+    <value>此账户与已保存的保险库不匹配。</value>
+  </data>
+  <data name="CredentialAccountHint" xml:space="preserve">
+    <value>在 1Password 中启用桌面应用集成，然后刷新账户列表。</value>
+  </data>
   <data name="CredentialAddStore" xml:space="preserve">
     <value>添加保险库</value>
   </data>
@@ -264,6 +270,9 @@
   <data name="CredentialBitwardenOpen" xml:space="preserve">
     <value>在 Bitwarden 中打开项目</value>
   </data>
+  <data name="CredentialBitwardenSignIn" xml:space="preserve">
+    <value>使用 Bitwarden CLI 登录。Asura 仅在此面板打开时保持保险库解锁。</value>
+  </data>
   <data name="CredentialBrowserHint" xml:space="preserve">
     <value>为此网站选择登录信息。</value>
   </data>
@@ -272,6 +281,9 @@
   </data>
   <data name="CredentialCodeTime" xml:space="preserve">
     <value>验证码将在 {seconds} 秒后过期。</value>
+  </data>
+  <data name="CredentialConnectFailed" xml:space="preserve">
+    <value>无法连接。请检查网络和密码管理器，然后重试。</value>
   </data>
   <data name="CredentialConnections" xml:space="preserve">
     <value>连接…</value>
@@ -284,6 +296,12 @@
   </data>
   <data name="CredentialDeletePrompt" xml:space="preserve">
     <value>从 Asura 中删除此登录信息？</value>
+  </data>
+  <data name="CredentialDisconnectPrompt" xml:space="preserve">
+    <value>要在此 Asura 配置文件的所有工作区中退出登录 Bitwarden 吗？已保存的登录信息将保持关联。</value>
+  </data>
+  <data name="CredentialEmail" xml:space="preserve">
+    <value>电子邮件地址</value>
   </data>
   <data name="CredentialEntryCount" xml:space="preserve">
     <value>条目 · {count, number}</value>
@@ -299,6 +317,12 @@
   </data>
   <data name="CredentialFillUsername" xml:space="preserve">
     <value>填充用户名</value>
+  </data>
+  <data name="CredentialFindHint" xml:space="preserve">
+    <value>选择要关联的登录信息。密码仍保留在密码管理器中。</value>
+  </data>
+  <data name="CredentialFindLogin" xml:space="preserve">
+    <value>查找登录信息</value>
   </data>
   <data name="CredentialFormHint" xml:space="preserve">
     <value>仅填充，不提交。页面可以读取这些值。</value>
@@ -320,6 +344,9 @@
   </data>
   <data name="CredentialKeepPassword" xml:space="preserve">
     <value>留空可保留当前密码。</value>
+  </data>
+  <data name="CredentialKeepassChoose" xml:space="preserve">
+    <value>选择数据库并输入其密码短语，即可浏览登录信息。</value>
   </data>
   <data name="CredentialLibrary" xml:space="preserve">
     <value>保险库和条目</value>
@@ -369,6 +396,9 @@
   <data name="CredentialManualHint" xml:space="preserve">
     <value>填充此表单而不保存登录信息。</value>
   </data>
+  <data name="CredentialMasterPassword" xml:space="preserve">
+    <value>主密码</value>
+  </data>
   <data name="CredentialMatchedSite" xml:space="preserve">
     <value>匹配的网站</value>
   </data>
@@ -411,11 +441,17 @@
   <data name="CredentialOnlyLinked" xml:space="preserve">
     <value>仅显示在 Asura 中关联的项目</value>
   </data>
+  <data name="CredentialOpenSite" xml:space="preserve">
+    <value>在浏览器面板中打开 HTTPS 网站，即可查找该网站的登录信息。</value>
+  </data>
   <data name="CredentialOtpReview" xml:space="preserve">
     <value>填充验证码？</value>
   </data>
   <data name="CredentialOtpSecret" xml:space="preserve">
     <value>设置密钥 (Base32)</value>
+  </data>
+  <data name="CredentialPairHint" xml:space="preserve">
+    <value>在 KeePassXC 中打开数据库，启用浏览器集成并批准连接。</value>
   </data>
   <data name="CredentialPasskey" xml:space="preserve">
     <value>在默认浏览器中使用通行密钥</value>
@@ -447,6 +483,15 @@
   <data name="CredentialSearch" xml:space="preserve">
     <value>搜索凭据</value>
   </data>
+  <data name="CredentialSearchHint" xml:space="preserve">
+    <value>按名称或网站搜索。Bitwarden 会发送每个匹配条目的完整内容。Asura 仅保留你选择的登录信息。</value>
+  </data>
+  <data name="CredentialSearchSite" xml:space="preserve">
+    <value>搜索此网站</value>
+  </data>
+  <data name="CredentialServer" xml:space="preserve">
+    <value>服务器</value>
+  </data>
   <data name="CredentialShowAll" xml:space="preserve">
     <value>显示所有条目</value>
   </data>
@@ -456,6 +501,9 @@
   <data name="CredentialSiteHint" xml:space="preserve">
     <value>Asura 只会在此网站填充此登录信息。页面可以读取填入的值。</value>
   </data>
+  <data name="CredentialSiteLookupHint" xml:space="preserve">
+    <value>在 KeePassXC 中搜索当前网站。它可能会返回多个匹配条目的密码。Asura 会丢弃这些密码，填充时再请求所选条目的密码。</value>
+  </data>
   <data name="CredentialSources" xml:space="preserve">
     <value>来源</value>
   </data>
@@ -464,6 +512,12 @@
   </data>
   <data name="CredentialStoreError" xml:space="preserve">
     <value>请检查保险库名称和连接信息。</value>
+  </data>
+  <data name="CredentialToolMissing" xml:space="preserve">
+    <value>请安装密码管理器的命令行工具，然后重试。</value>
+  </data>
+  <data name="CredentialToolSetup" xml:space="preserve">
+    <value>设置 CLI…</value>
   </data>
   <data name="CredentialUnavailableManager" xml:space="preserve">
     <value>请安装密码管理器及其命令行工具以连接此保险库。</value>
@@ -477,11 +531,20 @@
   <data name="CredentialUnlock" xml:space="preserve">
     <value>解锁</value>
   </data>
+  <data name="CredentialUnlockFailed" xml:space="preserve">
+    <value>无法解锁保险库。请检查登录信息，然后重试。</value>
+  </data>
   <data name="CredentialUseOnce" xml:space="preserve">
     <value>字段</value>
   </data>
   <data name="CredentialUsedBy" xml:space="preserve">
     <value>使用方</value>
+  </data>
+  <data name="CredentialVerification" xml:space="preserve">
+    <value>验证码</value>
+  </data>
+  <data name="CredentialVerificationHint" xml:space="preserve">
+    <value>输入身份验证器应用或电子邮件中的验证码，然后重试。</value>
   </data>
   <data name="CredentialWorkspaceOnly" xml:space="preserve">
     <value>仅限 {workspace}</value>

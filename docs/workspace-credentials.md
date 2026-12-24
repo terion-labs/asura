@@ -1,54 +1,80 @@
 # Workspace credentials
 
-Select the **key** between the network indicator and the agent button in the upper-right workspace toolbar. You can also open the drawer with the key in a browser panel or an eligible PostgreSQL password prompt.
+Select the **key** in the upper-right workspace toolbar, between the network indicator and the agent button. A key in a browser panel or an eligible PostgreSQL password prompt opens the same drawer. If the key is unavailable, unlock Asura and wait for active agent tasks to finish.
 
-The compact drawer shows logins for the active site or database, with workspace matches before global ones and favorites first in each group. Select a login to review the account and destination. Only the final **Fill** or **Test** action sends a value. If the drawer is unavailable, unlock Asura and wait for any active agent task to finish.
+The drawer shows saved matches for the active destination, with workspace entries before global entries and favorites first in each group. Choose **[Find Login](#find-and-use-a-login-for-the-current-site)** to look up an account without saving it, or **[Add Store](#add-a-store-and-a-login)** to connect your first manager.
+
+## Add a store and a login
+
+Open **Stores & Entries** and choose **Add Store**. Pick a source, name the store and check **Available in**. The current saved workspace is the default. **Global** makes the store available in every workspace of this local Asura profile. Without a saved workspace, only **Global** is available. Each login inherits its store's scope.
+
+Create your account or database in the password manager first. **Connect** lets Asura use an existing source. If a component is missing, choose **Set Up CLI…** to open the provider's instructions, then **Retry** after installation. See [tool locations](#tool-locations) below.
+
+### Local storage
+
+Choose Keychain on macOS, Credential Manager on Windows, Secret Service on Linux or the local vault for a passphrase-protected profile. Choose **Save**, then **New Login**. You can also start with **New Login** and choose a scope for your first local entry.
+
+Enter a label, the HTTPS site, a username if available, the password and any notes. Choose **Save**. For a database login, the selected PostgreSQL profile supplies the destination and username. Asura reads its own entries only and requests biometric approval where available.
+
+### KeePassXC · Browser
+
+Open and unlock the database in [KeePassXC](https://keepassxc.org/download/). In its settings, enable [Browser Integration](https://keepassxc.org/docs/KeePassXC_UserGuide#_browser_integration). In Asura, choose **Connect**. Approve the pairing in KeePassXC and give it a recognizable name. Asura protects the pairing key separately from saved login details.
+
+Keep KeePassXC running with the paired database active. This mode offers **Search This Site** for the active HTTPS page. It has no general vault search or PostgreSQL lookup. Asura uses the [KeePassXC-Browser protocol](https://github.com/keepassxreboot/keepassxc-browser/blob/5edba08b02333664b4282f2230d01b7a5316f23b/keepassxc-protocol.md) through the official native proxy. You don't need a browser extension inside Asura.
+
+### KeePassXC · File
+
+Choose a trusted local `.kdbx` file, enter its database passphrase and choose **Connect**. This read-only mode lists group and entry paths. **Search** filters those paths. Select one, supply the username and destination, then save the link. Review the file and path each time, since a different entry can occupy the same path. Duplicate paths are omitted.
+
+Asura can reuse the passphrase for that store while the drawer stays open. File mode supports password-protected databases up to 128 MiB. Key files, hardware challenges and site searches are unavailable in this mode.
+
+### 1Password
+
+[Set up your account](https://support.1password.com/explore/get-started/) in the desktop app and enable [desktop authorization for 1Password CLI](https://www.1password.dev/cli/app-integration). In Asura, choose **Refresh**, select the account and choose **Connect**. Approve the desktop prompts.
+
+Asura uses the official CLI to list [accounts](https://www.1password.dev/cli/reference/management-commands/account) and [login summaries](https://www.1password.dev/cli/reference/management-commands/item). It filters those summaries locally by title, username or site. Links retain the selected account, vault and item IDs. You don't need to type them. The CLI requests the selected password or current code at approval time.
+
+### Bitwarden
+
+1. Use an existing account or [create one with Bitwarden](https://bitwarden.com/help/create-bitwarden-account/). Choose the correct region, `https://vault.bitwarden.com` or `https://vault.bitwarden.eu`.
+2. Enter the account email and master password, then choose **Connect**. If the [Bitwarden CLI](https://bitwarden.com/help/cli/) requests an authenticator or email code, enter the six to eight digits in **Verification code** and choose **Connect** again. This continues the same sign-in. Other challenges, including API keys, security keys and method selection, are unsupported.
+3. Use **Search This Site** or enter a name or website and choose **Search**. The picker shows up to 100 eligible logins. It skips deleted items, items requiring another password prompt and items with restricted password visibility.
+
+Asura maintains a separate encrypted CLI profile for each hosted region. All workspaces in this Asura profile share **one signed-in account per region**. The drawer retains its temporary unlock only while open. Closing it leaves the regional CLI profile signed in and locked. Unlock again with your master password when prompted.
+
+Each store stays tied to its original region and account. To switch accounts, open **Find Login**, select the Bitwarden store and choose **Disconnect**, then **Confirm**. If a different account is already signed in when connecting, use **Disconnect** on the mismatch message and confirm. This signs out that region for all workspaces in this Asura profile. Saved links remain tied to the original account. Add a separate store for the new account.
+
+Older [web vault item links](https://bitwarden.com/help/link-to-an-item/) still offer **Open item in Bitwarden** and manual entry for one use. For self-hosted vaults or unsupported sign-in methods, use **Enter Manually**.
+
+## Find and use a login for the current site
+
+1. Open an HTTPS sign-in page in a local Asura browser panel with a direct network connection. Make the form visible. If there are several forms, select a field in the one you want.
+2. Select the **key**. Choose a saved match or **Find Login**. In the library, select an external source under **Sources** to reveal **Find Login**.
+3. For a connected manager, choose the store, unlock it if prompted, check the displayed origin and choose **Search This Site**. Select a match to review it. A new site match can be used once without creating a saved entry. Choose **Link Login** and **Save** if you want to keep the link. A general **Search** opens the link editor for a new result.
+4. Check the account and destination before choosing **Fill**. Asura can fill the username and password together when the account field is empty. If it contains a different username, clear it or select the correct login. On a username-first page, choose **Fill Username**, continue on the site, then reopen the drawer for the password.
+5. If the site asks for a code, reopen the drawer and choose **Fill Code**. A code requires separate approval. When more than one action is available, use **Field** to choose one. Asura recognizes a single code field or four to eight one-digit fields when the length matches.
+
+A fill is bound to the reviewed HTTPS host and port. A login saved for `https://accounts.example.com/login` works on other paths at that origin. A different subdomain or port needs a separate match. KeePassXC decides which entries to suggest under its own matching rules. Its replies omit the saved URLs, so check the suggested account carefully.
+
+Asura does not press Submit. A site can read filled values and act on them immediately. After a fill, agents cannot inspect or control that browser surface until you close it.
+
+**No matching form?** Asura looks for visible sign-in fields in the main document and skips detected registration, password-change and payment forms. Complete sign-up on the site yourself. It rejects ambiguous fields, frames, cross-origin submissions and forms that could put named credentials in the URL. Custom controls can go unrecognized. If a page changes during approval, reopen the drawer.
+
+**Other sign-in options** are under **…** beside **Stores & Entries**. Choose **Enter Manually** to supply a field for this use without saving a login. For passkeys, choose **Use a passkey in your default browser**, check the origin and choose **Open**. Asura opens the site root without the original path, query or fragment. Complete sign-in there. Your passkey and the resulting session stay outside Asura.
 
 ## Find a login in the library
 
 Choose **Stores & Entries**. In a wide window, the left column shows filters and a **Sources** tree, the middle column lists matching entries, and the right column shows the selected login and where it’s used. In a narrow window, use the filter and **Back** to move between views.
 
-- Choose a source to browse one store, or **All Entries** to search across unlocked stores. Press **⌘F** on macOS or **Ctrl+F** on Windows and Linux to search by label, username, host, store or manager.
+- Choose a source to see its linked or local logins. **All Entries** searches those saved entries across unlocked stores. Use **Find Login** for a fresh lookup in a connected manager. Press **⌘F** on macOS or **Ctrl+F** on Windows and Linux to search by label, username, host, store or manager.
 - Star an entry to keep it in **Favorites**. **In Use** includes logins tied to website origins and PostgreSQL logins linked to connections in this workspace. Select a login and check **Used by** to see its destination.
 - When the active panel matches the login, choose **Review…** to return to the compact drawer for approval. You can browse, edit and link logins without filling a form or testing a connection.
-
-## Sign in on the web
-
-1. Open the HTTPS sign-in page in a local Asura browser panel using a direct network connection. Make the form visible. If there are several sign-in forms, select a field in the one you want before opening the drawer.
-2. Select the key, choose a login and check the site. Matching requires the same HTTPS host and port. For example, a login saved for `https://accounts.example.com/login` works on other paths at that origin, but a subdomain or a different port needs its own login.
-3. Choose **Fill**. Asura can fill the saved username and password together when the account field is empty. If that field contains a different username, clear it or choose the correct login. On a username-first page, choose **Fill Username**, continue on the site, then reopen the drawer for the password.
-4. If the site requests a code, open the drawer again and choose **Fill Code**. When several actions are available, use **Field** to choose one. A code requires its own approval. For codes generated locally, the review shows how many seconds remain before the code changes. Asura can fill a single code input or a group of four to eight one-digit inputs when the code length matches.
-
-Asura does not press Submit. The site can read filled values and act on them immediately. Once Asura sends a fill, that browser surface is unavailable for agent inspection and control until you close it.
-
-**No matching form?** Asura checks visible inputs, labels, autocomplete hints and form context in the main document. It avoids ambiguous logins, password changes, registration and payment forms. It rejects cross-origin form actions, submissions that could put named fields in the URL, and fields inside frames. Custom controls and unfamiliar labels can go unrecognized. If a page changes during approval, reopen the drawer to review the new form.
-
-**Other ways to sign in** are under the **…** button beside **Stores & Entries**. Choose **Enter Manually** to supply a field for this use without saving a login. For passkeys, choose **Use a passkey in your default browser**, check the origin and choose **Open**. Asura opens the site root without the original path, query or fragment. Complete sign-in there. Your passkey and the resulting session stay outside Asura.
-
-## Add a store and a login
-
-A store groups logins from one source. Open **Stores & Entries** to add a store or login.
-
-1. Choose **Add Store**, select a password manager and give the store a distinctive name. Under **Available in**, the current saved workspace is the default. **Global** makes the store available to every workspace in this local Asura profile. Without a saved workspace, only Global is available.
-2. Enter the source details below and choose **Save**. Select the store, then choose **New Login**, **Link Login** or the **+** beside Search. For a first local login, you can go straight to **New Login** and choose the scope there.
-3. Check the destination and provide a label, an optional username and notes. For a website, Asura keeps only the HTTPS origin. For PostgreSQL, the selected profile supplies the destination and username. Choose **Save**.
-
-| Manager | Store setup | Login setup and use |
-| --- | --- | --- |
-| Local storage | Choose Keychain on macOS, Credential Manager on Windows, Secret Service on Linux, or the local vault for a passphrase-protected profile. | Enter a password. Asura reads only its own entries and asks for biometric verification where available. |
-| KeePassXC | Choose a trusted local `.kdbx` file. | Enter the exact group and entry path, such as `Work/Reporting`. Review the file and path each time, since a different entry can occupy the same path. Supply the database passphrase for each password or code request. Key files and hardware challenges are unsupported. |
-| 1Password | Enter the account ID and enable [desktop authorization for the CLI](https://www.1password.dev/cli/app-integration). | Enter `vaultID/itemID`. All three IDs must be 26 letters or digits each. The CLI reads the password or requests a current code. |
-| Bitwarden | Name the store and choose its scope. | Paste the [web vault item link](https://bitwarden.com/help/link-to-an-item/). Choose **Open item in Bitwarden**, sign in there, then supply just the password or current code in Asura for this use. |
-
-KeePassXC and 1Password require their command-line tools in standard installation locations. On macOS, put KeePassXC in Applications and install the 1Password CLI in its standard system or Homebrew location. Asura stores links to selected entries and the usernames you supply. It does not import a manager’s vault or save its master password.
-
-Bitwarden supports `https://vault.bitwarden.com/#/vault?itemId=<uuid>` and the corresponding `.eu` link. The link may end in `&action=view`. Asura rebuilds the link from the supported host and item ID. For self-hosted vaults or another manager, use **Enter Manually**.
 
 ## Manage logins and codes
 
 - **Edit** a label, website username or notes. Leave the password blank to keep it. Create a new login to change the destination, store, scope or external item.
-- **One-time code** on a local web login accepts a Base32 setup key. Enter the key itself, without a QR image or `otpauth://` URL. Asura generates six digits every 30 seconds using the [RFC 6238](https://www.rfc-editor.org/rfc/rfc6238.html) HMAC-SHA-1 profile. Leave the key blank when editing to keep it, enter a replacement or choose **Remove one-time code**. Passwords and setup keys are protected separately from the searchable login details.
-- **Delete** a login and confirm to remove its local password and setup key or its external link. External items remain in their manager. Select an empty named store in **Stores & Entries** and choose **Remove Store**.
+- **One-time code** on a local web login accepts a Base32 setup key. Enter the key itself, without a QR image or `otpauth://` URL. The review shows the time remaining. Asura generates six digits every 30 seconds using the [RFC 6238](https://www.rfc-editor.org/rfc/rfc6238.html) HMAC-SHA-1 profile. Leave the key blank when editing to keep it, enter a replacement or choose **Remove one-time code**. Passwords and setup keys are protected separately from the searchable login details.
+- **Delete** a login and confirm to remove its local password and setup key or its external link. External items remain in their manager. Select an empty named store in **Stores & Entries** and choose **Remove Store**. Removing a paired KeePassXC store also deletes its local pairing key. To sign out of Bitwarden, use **Disconnect** before removing its store.
 - **Version 1 logins** keep their original scope, destination and saved password. Asura groups these entries automatically by manager and source. These groups disappear when their last login is removed. For an older web login without a username, choose **Add Username** and save it to fill both fields together.
 
 ## Link a login to a PostgreSQL connection
@@ -71,6 +97,24 @@ Select a source and choose **Lock Store** to hide its entries and linked items. 
 
 Workspace scope controls visibility within Asura. It does not synchronize credentials, share them with a team or restrict independent access to a manager from the host.
 
+### What a search shares
+
+**Search This Site** uses the current HTTPS origin without the page path or query. A temporary result is valid only for the live request, workspace and unlocked store. On approval, Asura requests the chosen field again. Bitwarden also checks the signed-in account, item ID, website and access restrictions. KeePassXC Browser checks the paired database, association and entry ID against a fresh lookup.
+
+The [KeePassXC reply](https://github.com/keepassxreboot/keepassxc/blob/2.8.0/src/browser/BrowserService.cpp#L1188-L1202) and Bitwarden CLI search results can contain passwords or codes for several matches. Asura shows only login summaries and clears the response buffers. Bitwarden search terms and site origins are command-line arguments visible to local process inspection. The master password and temporary session pass through the dedicated CLI process environment. Asura does not save a manager's master password.
+
+## Tool locations
+
+Install official standalone tools for your platform and verify the vendor signature or published checksum. Asura checks known locations and file permissions. It does not search your shell's `PATH` or run npm shims. The CLI tools are `op`, `bw` and `keepassxc-cli`. KeePassXC Browser needs `keepassxc-proxy` and a loadable [libsodium](https://doc.libsodium.org/installation) shared library.
+
+| Platform | Supported locations |
+| --- | --- |
+| macOS | Install KeePassXC in `/Applications`. Asura checks `/usr/local/bin` and `/opt/homebrew/bin` for `op` and `bw`, plus `/usr/bin` for `bw`. It also recognizes `op`, `bw` and `KeePassXC.app` in `~/Library/Application Support/Asura/Tools`. For libsodium, use the app's Frameworks directory or the Homebrew library directory. |
+| Windows | Under Program Files, use `1Password CLI\op.exe`, `Bitwarden CLI\bw.exe` or `Bitwarden\bw.exe`. KeePassXC tools and `libsodium.dll` belong in `KeePassXC`. |
+| Linux | Use `/usr/bin` or `/usr/local/bin`. Browser pairing looks for `libsodium.so.26` or `libsodium.so.23` in `/usr/lib`, `/usr/lib64` or the x86-64 or ARM64 GNU multiarch library directory. |
+
 ## Implementation references
 
-Asura’s [form detector](../src/Asura.Browser/Assets/CredentialForms.js) runs in the embedded browser. Open-source references include [KeePassXC-Browser’s field pairing and code detection](https://github.com/keepassxreboot/keepassxc-browser/blob/5edba08b02333664b4282f2230d01b7a5316f23b/keepassxc-browser/content/fields.js#L14-L68) and [Bitwarden’s login form detection](https://github.com/bitwarden/clients/blob/ea437a3f39b3677fc1cf3f5fec6b974b867cb09e/apps/browser/src/autofill/services/autofill.service.ts#L351-L426). The [earlier workspace study](research/credential-workspace.md) also explores features outside this build.
+Asura's [form detector](../src/Asura.Browser/Assets/CredentialForms.js) runs in the embedded browser. Open-source references include [KeePassXC-Browser’s field pairing and code detection](https://github.com/keepassxreboot/keepassxc-browser/blob/5edba08b02333664b4282f2230d01b7a5316f23b/keepassxc-browser/content/fields.js#L14-L68) and [Bitwarden’s login form detection](https://github.com/bitwarden/clients/blob/ea437a3f39b3677fc1cf3f5fec6b974b867cb09e/apps/browser/src/autofill/services/autofill.service.ts#L351-L426).
+
+Only KeePassXC Browser speaks the extension's native messaging protocol here. Asura uses the official CLIs for 1Password and Bitwarden. Bitwarden’s [CLI](https://github.com/bitwarden/clients/blob/ea437a3f39b3677fc1cf3f5fec6b974b867cb09e/apps/cli/src/service-container/service-container.ts#L642) and [browser extension](https://github.com/bitwarden/clients/blob/ea437a3f39b3677fc1cf3f5fec6b974b867cb09e/apps/browser/src/background/main.background.ts#L952) share the same master-password unlock service. The [workspace study](research/credential-workspace.md) also explores features outside this build.

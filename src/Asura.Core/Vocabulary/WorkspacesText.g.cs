@@ -238,6 +238,12 @@ public static partial class WorkspacesText
     /// <summary>Account ID</summary>
     public static string CredentialAccount => Catalog.Get(nameof(CredentialAccount));
 
+    /// <summary>This account doesn’t match the saved store.</summary>
+    public static string CredentialAccountChanged => Catalog.Get(nameof(CredentialAccountChanged));
+
+    /// <summary>Enable desktop integration in 1Password, then refresh the account list.</summary>
+    public static string CredentialAccountHint => Catalog.Get(nameof(CredentialAccountHint));
+
     /// <summary>Add Store</summary>
     public static string CredentialAddStore => Catalog.Get(nameof(CredentialAddStore));
 
@@ -262,6 +268,9 @@ public static partial class WorkspacesText
     /// <summary>Open item in Bitwarden</summary>
     public static string CredentialBitwardenOpen => Catalog.Get(nameof(CredentialBitwardenOpen));
 
+    /// <summary>Sign in with the Bitwarden CLI. Asura keeps the vault unlocked only while this drawer is open.</summary>
+    public static string CredentialBitwardenSignIn => Catalog.Get(nameof(CredentialBitwardenSignIn));
+
     /// <summary>Choose a login for this site.</summary>
     public static string CredentialBrowserHint => Catalog.Get(nameof(CredentialBrowserHint));
 
@@ -270,6 +279,9 @@ public static partial class WorkspacesText
 
     /// <summary>Code expires in {seconds} s.</summary>
     public static string CredentialCodeTime(string seconds) => Catalog.Format(nameof(CredentialCodeTime), MessageArgument.Of(seconds));
+
+    /// <summary>Couldn’t connect. Check your network and password manager, then try again.</summary>
+    public static string CredentialConnectFailed => Catalog.Get(nameof(CredentialConnectFailed));
 
     /// <summary>Connections…</summary>
     public static string CredentialConnections => Catalog.Get(nameof(CredentialConnections));
@@ -282,6 +294,12 @@ public static partial class WorkspacesText
 
     /// <summary>Delete this login from Asura?</summary>
     public static string CredentialDeletePrompt => Catalog.Get(nameof(CredentialDeletePrompt));
+
+    /// <summary>Sign out of Bitwarden for all workspaces in this Asura profile? Saved logins will remain linked.</summary>
+    public static string CredentialDisconnectPrompt => Catalog.Get(nameof(CredentialDisconnectPrompt));
+
+    /// <summary>Email address</summary>
+    public static string CredentialEmail => Catalog.Get(nameof(CredentialEmail));
 
     /// <summary>Entries · {count, number}</summary>
     public static string CredentialEntryCount(long count) => Catalog.Format(nameof(CredentialEntryCount), MessageArgument.Of(count));
@@ -297,6 +315,12 @@ public static partial class WorkspacesText
 
     /// <summary>Fill Username</summary>
     public static string CredentialFillUsername => Catalog.Get(nameof(CredentialFillUsername));
+
+    /// <summary>Choose a login to link. Its password stays in the password manager.</summary>
+    public static string CredentialFindHint => Catalog.Get(nameof(CredentialFindHint));
+
+    /// <summary>Find Login</summary>
+    public static string CredentialFindLogin => Catalog.Get(nameof(CredentialFindLogin));
 
     /// <summary>Fill without submitting. The page can read these values.</summary>
     public static string CredentialFormHint => Catalog.Get(nameof(CredentialFormHint));
@@ -318,6 +342,9 @@ public static partial class WorkspacesText
 
     /// <summary>Leave blank to keep the current password.</summary>
     public static string CredentialKeepPassword => Catalog.Get(nameof(CredentialKeepPassword));
+
+    /// <summary>Choose a database and enter its passphrase to browse logins.</summary>
+    public static string CredentialKeepassChoose => Catalog.Get(nameof(CredentialKeepassChoose));
 
     /// <summary>Stores &amp; Entries</summary>
     public static string CredentialLibrary => Catalog.Get(nameof(CredentialLibrary));
@@ -367,6 +394,9 @@ public static partial class WorkspacesText
     /// <summary>Fill this form without saving the login.</summary>
     public static string CredentialManualHint => Catalog.Get(nameof(CredentialManualHint));
 
+    /// <summary>Master password</summary>
+    public static string CredentialMasterPassword => Catalog.Get(nameof(CredentialMasterPassword));
+
     /// <summary>Matching site</summary>
     public static string CredentialMatchedSite => Catalog.Get(nameof(CredentialMatchedSite));
 
@@ -409,11 +439,17 @@ public static partial class WorkspacesText
     /// <summary>Only items linked in Asura</summary>
     public static string CredentialOnlyLinked => Catalog.Get(nameof(CredentialOnlyLinked));
 
+    /// <summary>Open an HTTPS site in a browser panel to look up its logins.</summary>
+    public static string CredentialOpenSite => Catalog.Get(nameof(CredentialOpenSite));
+
     /// <summary>Fill code?</summary>
     public static string CredentialOtpReview => Catalog.Get(nameof(CredentialOtpReview));
 
     /// <summary>Setup key (Base32)</summary>
     public static string CredentialOtpSecret => Catalog.Get(nameof(CredentialOtpSecret));
+
+    /// <summary>Open your database in KeePassXC, enable browser integration, and approve the connection there.</summary>
+    public static string CredentialPairHint => Catalog.Get(nameof(CredentialPairHint));
 
     /// <summary>Use a passkey in your default browser</summary>
     public static string CredentialPasskey => Catalog.Get(nameof(CredentialPasskey));
@@ -445,6 +481,15 @@ public static partial class WorkspacesText
     /// <summary>Search credentials</summary>
     public static string CredentialSearch => Catalog.Get(nameof(CredentialSearch));
 
+    /// <summary>Search by name or website. Bitwarden sends each matching item in full. Asura keeps only the login details you choose.</summary>
+    public static string CredentialSearchHint => Catalog.Get(nameof(CredentialSearchHint));
+
+    /// <summary>Search This Site</summary>
+    public static string CredentialSearchSite => Catalog.Get(nameof(CredentialSearchSite));
+
+    /// <summary>Server</summary>
+    public static string CredentialServer => Catalog.Get(nameof(CredentialServer));
+
     /// <summary>Show All Entries</summary>
     public static string CredentialShowAll => Catalog.Get(nameof(CredentialShowAll));
 
@@ -454,6 +499,9 @@ public static partial class WorkspacesText
     /// <summary>Asura fills this login only on this site. The page can read filled values.</summary>
     public static string CredentialSiteHint => Catalog.Get(nameof(CredentialSiteHint));
 
+    /// <summary>Search KeePassXC for the current site. It may return passwords for several matches. Asura discards them and requests the selected password again when you fill.</summary>
+    public static string CredentialSiteLookupHint => Catalog.Get(nameof(CredentialSiteLookupHint));
+
     /// <summary>Sources</summary>
     public static string CredentialSources => Catalog.Get(nameof(CredentialSources));
 
@@ -462,6 +510,12 @@ public static partial class WorkspacesText
 
     /// <summary>Check the store name and connection details.</summary>
     public static string CredentialStoreError => Catalog.Get(nameof(CredentialStoreError));
+
+    /// <summary>Install the password manager’s command-line tool, then try again.</summary>
+    public static string CredentialToolMissing => Catalog.Get(nameof(CredentialToolMissing));
+
+    /// <summary>Set Up CLI…</summary>
+    public static string CredentialToolSetup => Catalog.Get(nameof(CredentialToolSetup));
 
     /// <summary>Install the password manager and its command-line tool to connect this store.</summary>
     public static string CredentialUnavailableManager => Catalog.Get(nameof(CredentialUnavailableManager));
@@ -475,11 +529,20 @@ public static partial class WorkspacesText
     /// <summary>Unlock</summary>
     public static string CredentialUnlock => Catalog.Get(nameof(CredentialUnlock));
 
+    /// <summary>Couldn’t unlock the store. Check your sign-in details and try again.</summary>
+    public static string CredentialUnlockFailed => Catalog.Get(nameof(CredentialUnlockFailed));
+
     /// <summary>Field</summary>
     public static string CredentialUseOnce => Catalog.Get(nameof(CredentialUseOnce));
 
     /// <summary>Used by</summary>
     public static string CredentialUsedBy => Catalog.Get(nameof(CredentialUsedBy));
+
+    /// <summary>Verification code</summary>
+    public static string CredentialVerification => Catalog.Get(nameof(CredentialVerification));
+
+    /// <summary>Enter the code from your authenticator app or email, then try again.</summary>
+    public static string CredentialVerificationHint => Catalog.Get(nameof(CredentialVerificationHint));
 
     /// <summary>{workspace} only</summary>
     public static string CredentialWorkspaceOnly(string workspace) => Catalog.Format(nameof(CredentialWorkspaceOnly), MessageArgument.Of(workspace));

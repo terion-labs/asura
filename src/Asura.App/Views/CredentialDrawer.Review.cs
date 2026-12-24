@@ -43,7 +43,8 @@ public sealed partial class CredentialDrawer
         ReviewSite.Text = request.Destination is { } destination ? Describe(destination) : string.Empty;
         ReviewLabel.Text = item?.Label ?? (passkey ? WorkspacesText.CredentialPasskey : WorkspacesText.CredentialManual);
         LoginBlock.IsVisible = item is not null;
-        Maintenance.IsVisible = inspecting || item is { Username.Length: 0, Destination.Profile: null };
+        KeepLink.IsVisible = entry is not null && _stores?.IsSiteMatch(entry) == true;
+        Maintenance.IsVisible = KeepLink.IsVisible || inspecting || item is { Username.Length: 0, Destination.Profile: null };
         AccountRow.BorderThickness = inspecting ? default : new Avalonia.Thickness(0, 1, 0, 0);
         LoginHeading.IsVisible = MaskedRow.IsVisible = Usage.IsVisible = inspecting;
         SummaryRow.IsVisible = !inspecting;
@@ -71,7 +72,8 @@ public sealed partial class CredentialDrawer
             SavedStore.Text = inspecting ? sourceName : sourceName + " · " + scopeName;
             OtpStatusRow.IsVisible = inspecting && item.HasOneTimeCode;
             OtpStatus.Text = CommonText.Yes;
-            ReviewSource.Text = item.Provider is null ? string.Empty : item.Source + Environment.NewLine + item.Entry;
+            ReviewSource.Text = item.Provider == CredentialFieldProvider.KeePassXc
+                ? item.Source + Environment.NewLine + item.Entry : string.Empty;
             PreviewUse.IsVisible = match && !stale;
             Unlink.IsVisible = link is not null;
             Link.IsVisible = inspecting && !web && link is null && CandidateFor(entry) is not null;
@@ -81,10 +83,11 @@ public sealed partial class CredentialDrawer
                 : stale ? WorkspacesText.CredentialFailed : WorkspacesText.CredentialLinkHint;
         }
 
-        ReviewSource.IsVisible = item?.Provider == CredentialFieldProvider.KeePassXc || inspecting && item?.Provider is not null;
+        ReviewSource.IsVisible = item?.Provider == CredentialFieldProvider.KeePassXc;
         Heading.Text = inspecting ? WorkspacesText.EditorCredentialsHeading : item is null ? ReviewLabel.Text
             : db ? WorkspacesText.CredentialDatabase : WorkspacesText.CredentialLoginReview;
-        var installed = item?.Provider is not { } provider || _stores?.IsAvailable(provider) == true;
+        var installed = item?.Provider is not { } provider || (IsBitwardenLogin(item)
+            ? _stores?.IsInstalled(provider) == true : _stores?.IsAvailable(provider) == true);
         ReviewHint.Text = passkey ? WorkspacesText.CredentialPasskeyNote
             : !installed ? WorkspacesText.CredentialUnavailableManager
             : stale ? WorkspacesText.CredentialFailed : inspecting ? string.Empty : db ? WorkspacesText.CredentialDatabaseHint
@@ -118,7 +121,8 @@ public sealed partial class CredentialDrawer
                     : _actions is { OneTimeCode: true } ? CommonText.Edit + " · " + WorkspacesText.CredentialCode
                     : WorkspacesText.CredentialNoForm;
                 ReviewHint.IsVisible = true;
-                Maintenance.IsVisible = Edit.IsVisible = item is not null;
+                Maintenance.IsVisible = item is not null;
+                Edit.IsVisible = item is not null && !KeepLink.IsVisible;
             }
             else
             {
@@ -177,6 +181,9 @@ public sealed partial class CredentialDrawer
         }
     }
 
+    private static bool IsBitwardenLogin(CredentialRegistration? item) =>
+        item?.Provider == CredentialFieldProvider.Bitwarden && BitwardenAccount.TryParse(item.Source, out _, out _);
+
     private void UpdateField()
     {
         if (Field.SelectedItem is not FieldChoice choice)
@@ -187,13 +194,15 @@ public sealed partial class CredentialDrawer
         var manager = _selected?.Registration.Provider;
         var database = _request?.Destination?.Profile is not null;
         var username = choice.Kind == CredentialFieldKind.Username;
-        Handoff.IsVisible = !username && manager == CredentialFieldProvider.Bitwarden;
+        var pinned = IsBitwardenLogin(_selected?.Registration);
+        Handoff.IsVisible = !username && manager == CredentialFieldProvider.Bitwarden && !pinned;
         ManualAccountRow.IsVisible = _selected is null && !database && choice.Kind != CredentialFieldKind.OneTimeCode
             && (username || _actions?.Username != false);
-        UnlockRow.IsVisible = !username && (_selected is null || Handoff.IsVisible || manager == CredentialFieldProvider.KeePassXc);
+        UnlockRow.IsVisible = !username && (_selected is null || Handoff.IsVisible ||
+            (pinned || manager == CredentialFieldProvider.KeePassXc) && AccessFor(StoreFor(_selected)?.Store) is null);
         Unlock.Clear();
         Prompt(Unlock, UnlockLabel, manager == CredentialFieldProvider.KeePassXc
-            ? ConnectionsText.CredentialKindPassphrase : choice.Name);
+            ? ConnectionsText.CredentialKindPassphrase : pinned ? WorkspacesText.CredentialMasterPassword : choice.Name);
         _countdown.Stop();
         TimeLeft.IsVisible = choice.Kind == CredentialFieldKind.OneTimeCode && _selected?.Registration.HasOneTimeCode == true;
         if (TimeLeft.IsVisible)
@@ -264,7 +273,42 @@ public sealed partial class CredentialDrawer
             return;
         }
 
-        var success = await request.DispatchAsync(_selected, choice.Kind, input, account);
+        var selected = _selected;
+        var store = selected is null ? null : StoreFor(selected)?.Store;
+        var pinned = IsBitwardenLogin(selected?.Registration);
+        if (pinned && choice.Kind != CredentialFieldKind.Username && AccessFor(store) is null)
+        {
+            if (store is null || _stores is null || input is null)
+            {
+                Message(WorkspacesText.CredentialUnlockFailed);
+                return;
+            }
+
+            using var result = await _stores.DiscoverAsync(request.Owner, store,
+                new(CredentialFieldProvider.Bitwarden, store.Source, string.Empty), input, null, null, request.Token);
+            if (!request.IsCurrent)
+            {
+                return;
+            }
+
+            if (result.Status == CredentialDiscoveryStatus.SignInRequired)
+            {
+                StartEnrollment(store, request);
+                return;
+            }
+            if (result.Status != CredentialDiscoveryStatus.Success || result.Session is null)
+            {
+                Message(DiscoveryError(result.Status));
+                return;
+            }
+
+            RememberAccess(store, result.Session, null);
+            UnlockRow.IsVisible = false;
+        }
+
+        using var access = choice.Kind != CredentialFieldKind.Username && (pinned || store?.Provider == CredentialFieldProvider.KeePassXc)
+            ? AccessFor(store)?.Clone() : null;
+        var success = await request.DispatchAsync(selected, choice.Kind, pinned ? access : access ?? input, account);
         if (request.IsCurrent)
         {
             if (success && request.Destination?.Profile is null)

@@ -159,7 +159,7 @@ public static class DesktopComposition
             provider.GetRequiredService<SecretVaultFactoryResult>().Diagnostic);
         services.AddSingleton<ISecretVault>(provider =>
             provider.GetRequiredService<SecretVaultFactoryResult>().Vault);
-        services.AddSingleton<ICredentialFieldReader, CredentialFieldReader>();
+        services.AddSingleton<ICredentialFieldReader>(_ => new CredentialFieldReader(profile.Data.DataDirectory));
         services.AddSingleton<IPostgresCredentialTest, PostgresCredentialTest>();
         services.AddSingleton(provider =>
         {

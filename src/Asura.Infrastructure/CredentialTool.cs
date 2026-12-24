@@ -13,6 +13,11 @@ internal static class CredentialTool
     // Never search PATH, the current directory or a workspace for a password manager.
     public static string? Find(CredentialFieldProvider provider)
     {
+        if (provider == CredentialFieldProvider.Bitwarden)
+        {
+            return BitwardenTool.Find();
+        }
+
         foreach (var path in InstallPaths(provider))
         {
             try
@@ -35,7 +40,8 @@ internal static class CredentialTool
                     file = target;
                 }
 
-                if (IsTrusted(file))
+                if (IsTrusted(file) && (provider != CredentialFieldProvider.KeePassBrowser
+                    || KeePassBrowserSodium.Instance is not null))
                 {
                     return file.FullName;
                 }
@@ -53,11 +59,11 @@ internal static class CredentialTool
         string.Equals(file.Name, "op", StringComparison.Ordinal)
         && file.Directory?.Parent?.FullName is "/opt/homebrew/Caskroom/1password-cli" or "/usr/local/Caskroom/1password-cli";
 
-    private static bool IsTrusted(FileInfo file)
+    internal static bool IsTrusted(FileInfo file, bool executable = true)
     {
         if (!OperatingSystem.IsWindows()
             && ((file.UnixFileMode & (UnixFileMode.GroupWrite | UnixFileMode.OtherWrite)) != 0
-                || (file.UnixFileMode & UnixFileMode.UserExecute) == 0))
+                || executable && (file.UnixFileMode & UnixFileMode.UserExecute) == 0))
         {
             return false;
         }
@@ -76,12 +82,14 @@ internal static class CredentialTool
 
     private static IEnumerable<string> InstallPaths(CredentialFieldProvider provider)
     {
-        if (provider is not (CredentialFieldProvider.OnePassword or CredentialFieldProvider.KeePassXc))
+        if (provider is not (CredentialFieldProvider.OnePassword or CredentialFieldProvider.KeePassXc
+            or CredentialFieldProvider.KeePassBrowser))
         {
             yield break;
         }
 
         var onePassword = provider == CredentialFieldProvider.OnePassword;
+        var keePass = provider == CredentialFieldProvider.KeePassBrowser ? "keepassxc-proxy" : "keepassxc-cli";
         if (OperatingSystem.IsWindows())
         {
             var programs = Environment.GetFolderPath(Environment.SpecialFolder.ProgramFiles);
@@ -89,7 +97,7 @@ internal static class CredentialTool
             {
                 yield return onePassword
                     ? Path.Combine(programs, "1Password CLI", "op.exe")
-                    : Path.Combine(programs, "KeePassXC", "keepassxc-cli.exe");
+                    : Path.Combine(programs, "KeePassXC", keePass + ".exe");
             }
         }
         else if (OperatingSystem.IsMacOS())
@@ -101,23 +109,47 @@ internal static class CredentialTool
             }
             else
             {
-                yield return "/Applications/KeePassXC.app/Contents/MacOS/keepassxc-cli";
+                yield return "/Applications/KeePassXC.app/Contents/MacOS/" + keePass;
+            }
+
+            var profile = Environment.GetFolderPath(Environment.SpecialFolder.UserProfile);
+            if (Path.IsPathFullyQualified(profile))
+            {
+                var tools = Path.Combine(profile, "Library", "Application Support", "Asura", "Tools");
+                yield return onePassword
+                    ? Path.Combine(tools, "op")
+                    : Path.Combine(tools, "KeePassXC.app", "Contents", "MacOS", keePass);
             }
         }
         else if (OperatingSystem.IsLinux())
         {
-            yield return onePassword ? "/usr/bin/op" : "/usr/bin/keepassxc-cli";
-            yield return onePassword ? "/usr/local/bin/op" : "/usr/local/bin/keepassxc-cli";
+            yield return onePassword ? "/usr/bin/op" : "/usr/bin/" + keePass;
+            yield return onePassword ? "/usr/local/bin/op" : "/usr/local/bin/" + keePass;
         }
     }
 
-    public static async Task<SecretMaterial?> ReadAsync(
+    public static Task<SecretMaterial?> ReadAsync(
         ProcessStartInfo start,
         CredentialFieldRequest request,
         ReadOnlyMemory<byte> input,
         TimeSpan timeout,
-        CancellationToken cancellationToken)
+        CancellationToken cancellationToken) =>
+        ExecuteAsync(start, input, timeout, MaximumFieldLength + 2, // Allow a trailing CRLF.
+            output => ReadField(request, output.Span), cancellationToken);
+
+    // The decoder must consume the supplied memory synchronously. The process
+    // buffers are cleared on every exit, including parse failure and cancellation.
+    internal static async Task<TResult?> ExecuteAsync<TResult>(
+        ProcessStartInfo start,
+        ReadOnlyMemory<byte> input,
+        TimeSpan timeout,
+        int maxOutputLength,
+        Func<ReadOnlyMemory<byte>, TResult?> decode,
+        CancellationToken cancellationToken) where TResult : class
     {
+        ArgumentOutOfRangeException.ThrowIfNegativeOrZero(maxOutputLength);
+        var output = new byte[checked(maxOutputLength + 1)]; // Overflow sentinel.
+        var errors = new byte[4096];
         using var deadline = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
         deadline.CancelAfter(timeout);
         var token = deadline.Token;
@@ -127,8 +159,6 @@ internal static class CredentialTool
         // outstanding OS read cannot itself be interrupted with a token.
         void StopOnFailure() => Stop(process);
         using var registration = token.Register(StopOnFailure);
-        var output = new byte[MaximumFieldLength + 3]; // Room for CRLF and an overflow sentinel.
-        var errors = new byte[4096];
         try
         {
             var stdout = CaptureAsync(process.StandardOutput.BaseStream, output, StopOnFailure, token);
@@ -139,13 +169,13 @@ internal static class CredentialTool
                 SendAsync(process.StandardInput, input, token),
                 process.WaitForExitAsync(token)).ConfigureAwait(false);
             token.ThrowIfCancellationRequested();
-            if (process.ExitCode != 0 || await stderr.ConfigureAwait(false) == errors.Length)
+            var length = await stdout.ConfigureAwait(false);
+            if (process.ExitCode != 0 || length > maxOutputLength || await stderr.ConfigureAwait(false) == errors.Length)
             {
                 return null;
             }
 
-            var length = await stdout.ConfigureAwait(false);
-            return ReadField(request, output.AsSpan(0, length));
+            return decode(output.AsMemory(0, length));
         }
         finally
         {
@@ -205,7 +235,7 @@ internal static class CredentialTool
         return SecretMaterial.CopyFrom(output);
     }
 
-    private static void Stop(ChildProcess process)
+    internal static void Stop(ChildProcess process)
     {
         try
         {

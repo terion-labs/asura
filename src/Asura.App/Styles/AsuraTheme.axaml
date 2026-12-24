@@ -454,13 +454,21 @@
     <Setter Property="AutomationProperties.ItemStatus" Value="Current" />
   </Style>
 
+  <!-- The one-point border participates in measurement even when its ink
+       is transparent. Keep that space on every push button so changing the
+       default action preserves both the label baseline and the row height.
+       Fill the reserved edge even on surfaces with a transparent border. -->
+  <Style Selector="Button.PrimaryButton, Button.TextButton">
+    <Setter Property="BorderBrush" Value="Transparent" />
+  </Style>
+  <Style Selector="Button.PrimaryButton /template/ ContentPresenter#PART_ContentPresenter, Button.SecondaryButton /template/ ContentPresenter#PART_ContentPresenter, Button.DestructiveButton /template/ ContentPresenter#PART_ContentPresenter, Button.TextButton /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="BackgroundSizing" Value="OuterBorderEdge" />
+  </Style>
+
   <Style Selector="Button.PrimaryButton">
     <Setter Property="Background" Value="{DynamicResource ShellAccentFillBrush}" />
     <Setter Property="Foreground" Value="{DynamicResource ShellAccentForegroundBrush}" />
-    <Setter Property="BorderThickness" Value="0" />
     <Setter Property="FontWeight" Value="SemiBold" />
-    <Setter Property="Padding" Value="{DynamicResource ShellButtonPadding}" />
-    <Setter Property="CornerRadius" Value="{DynamicResource ShellControlCornerRadius}" />
   </Style>
 
   <!-- The default button stays on its accent under the pointer and while
@@ -472,7 +480,6 @@
 
   <Style Selector="Button.SecondaryButton">
     <Setter Property="Background" Value="{DynamicResource ShellControlSurfaceBrush}" />
-    <Setter Property="Padding" Value="{DynamicResource ShellButtonPadding}" />
     <Setter Property="AutomationProperties.ItemStatus" Value="" />
   </Style>
 
@@ -530,7 +537,6 @@
     <Setter Property="Background" Value="{DynamicResource ShellControlSurfaceBrush}" />
     <Setter Property="BorderBrush" Value="{DynamicResource ShellControlBorderBrush}" />
     <Setter Property="Foreground" Value="{DynamicResource ShellDangerTextBrush}" />
-    <Setter Property="Padding" Value="{DynamicResource ShellButtonPadding}" />
   </Style>
 
   <Style Selector="Button.DestructiveButton:pointerover /template/ ContentPresenter">
@@ -545,9 +551,6 @@
   -->
   <Style Selector="Button.TextButton">
     <Setter Property="Background" Value="Transparent" />
-    <Setter Property="BorderThickness" Value="0" />
-    <Setter Property="Padding" Value="{DynamicResource ShellButtonPadding}" />
-    <Setter Property="MinHeight" Value="{DynamicResource ShellControlMinHeight}" />
     <Setter Property="Foreground" Value="{DynamicResource ShellMutedBrush}" />
   </Style>
 
@@ -967,6 +970,12 @@
          template draws it; one drawn by a template of its own ran on under
          the chevrons. -->
     <Setter Property="TextBlock.TextTrimming" Value="CharacterEllipsis" />
+  </Style>
+
+  <!-- A taller glyph or a fallback font sets the height of the entire row.
+       When stacked each action has the height measured for its own title. -->
+  <Style Selector="controls|ActionRow > Button">
+    <Setter Property="VerticalAlignment" Value="Stretch" />
   </Style>
 
   <!-- The buttons of an action row that has stacked are as wide as the row,

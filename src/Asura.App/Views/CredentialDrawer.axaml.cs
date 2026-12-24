@@ -41,7 +41,7 @@ internal sealed record CredentialStoreRow(CredentialStore? Store, string Name, s
     public bool Expanded => Folders.Length > 0;
     public static Symbol ProviderIcon(CredentialFieldProvider? provider) => provider switch
     {
-        CredentialFieldProvider.KeePassXc => Symbol.Database,
+        CredentialFieldProvider.KeePassXc or CredentialFieldProvider.KeePassBrowser => Symbol.Database,
         null => Symbol.Key,
         _ => Symbol.Shield,
     };
@@ -78,6 +78,9 @@ public sealed partial class CredentialDrawer : UserControl
     public CredentialDrawer()
     {
         InitializeComponent();
+        KeePassFileOption.Content = ProviderName(CredentialFieldProvider.KeePassXc);
+        BrowserPairOption.Content = ProviderName(CredentialFieldProvider.KeePassBrowser);
+        Server.ItemsSource = new[] { BitwardenAccount.UnitedStates, BitwardenAccount.Europe };
         SearchShortcut.Text = ShortcutText.Format(new KeyStroke(nameof(Key.F), OperatingSystem.IsMacOS()
             ? Asura.Core.KeyModifiers.Meta : Asura.Core.KeyModifiers.Control), HostPlatform.Current);
         _countdown.Tick += (_, _) => UpdateCountdown();
@@ -116,7 +119,7 @@ public sealed partial class CredentialDrawer : UserControl
         }
 
         this.FindAncestorOfType<WorkspaceView>()?.FindControl<Button>("WorkspaceCredentialsButton")?.Classes.Set("active", true);
-        Body.IsEnabled = Back.IsEnabled = true;
+        SetBusy(false);
         Body.IsVisible = host.CanShowCredentials;
         if (!host.CanShowCredentials)
         {
@@ -162,6 +165,7 @@ public sealed partial class CredentialDrawer : UserControl
     internal void Dismiss(bool restoreFocus = true)
     {
         _timeout.Stop();
+        ForgetAccess();
         if (Parent is Grid parent)
         {
             parent.SizeChanged -= OnHostSizeChanged;
@@ -191,6 +195,8 @@ public sealed partial class CredentialDrawer : UserControl
         ListTitle.Text = SourceNote.Text = string.Empty;
         _rendering = false;
         Target.Text = Hint.Text = PanelTitle.Text = string.Empty;
+        // ComboBox keeps its displayed selection until the index changes.
+        Scope.SelectedIndex = StoreScope.SelectedIndex = -1;
         ScopeWorkspace.Content = StoreScopeWorkspace.Content = CommonText.Workspace;
         Message(string.Empty);
         if (restoreFocus)
@@ -203,6 +209,7 @@ public sealed partial class CredentialDrawer : UserControl
 
     private void ClearDetail()
     {
+        ClearDirectory();
         _countdown.Stop();
         TimeLeft.IsVisible = false;
         Favorite.IsVisible = LockSource.IsVisible = false;
@@ -263,15 +270,15 @@ public sealed partial class CredentialDrawer : UserControl
         VerticalAlignment = _manage ? VerticalAlignment.Center : VerticalAlignment.Stretch;
         Width = Math.Min(_manage ? 1240 : 373, Math.Max(0, width - (_wide ? 64 : Margin.Left + Margin.Right)));
         Height = _manage && Parent is Grid host ? Math.Max(0, Math.Min(Math.Min(830, host.Bounds.Height * 0.86), host.Bounds.Height - 32)) : double.NaN;
-        var details = Review.IsVisible || Editor.IsVisible || StoreEditor.IsVisible || ConnectionReview.IsVisible;
+        var details = Review.IsVisible || Editor.IsVisible || StoreEditor.IsVisible || ConnectionReview.IsVisible || DirectoryPanel.IsVisible;
         var locked = _stores?.IsLocked == true;
-        var editing = Editor.IsVisible || StoreEditor.IsVisible || ConnectionReview.IsVisible;
+        var editing = Editor.IsVisible || StoreEditor.IsVisible || ConnectionReview.IsVisible || DirectoryPanel.IsVisible;
         Sidebar.IsVisible = _wide;
-        Sidebar.IsEnabled = !editing;
+        Sidebar.IsEnabled = !_busy && !editing;
         Library.IsVisible = _wide || !details;
         Library.VerticalAlignment = _wide ? VerticalAlignment.Stretch : VerticalAlignment.Top;
-        PickerAdd.IsVisible = false;
-        Library.IsEnabled = !editing;
+        PickerAdd.IsVisible = !_manage && !details && PickerAdd.IsVisible;
+        Library.IsEnabled = !_busy && !editing;
         DetailsPane.IsVisible = _wide || details;
         Body.ColumnDefinitions[1].Width = _wide ? new GridLength(0.84, GridUnitType.Star) : details ? new GridLength(0) : GridLength.Star;
         Body.ColumnDefinitions[2].Width = DetailsPane.IsVisible ? new GridLength(1.25, GridUnitType.Star) : new GridLength(0);
@@ -291,11 +298,23 @@ public sealed partial class CredentialDrawer : UserControl
 
     private void OnBack(object? sender, RoutedEventArgs args)
     {
+        if (_challenge is not null)
+        {
+            Dismiss();
+            return;
+        }
+
         if (_returnToViewer && Review.IsVisible)
         {
             _returnToViewer = false;
             _manage = true;
             SelectEntry(_selected?.Id);
+            return;
+        }
+
+        if (DirectoryPanel.IsVisible || StoreEditor.IsVisible)
+        {
+            ShowLibrary();
             return;
         }
 
@@ -397,6 +416,16 @@ public sealed partial class CredentialDrawer : UserControl
         return string.IsNullOrEmpty(value) ? null : SecretMaterial.TakeOwnership(Encoding.UTF8.GetBytes(value));
     }
 
+    private void SetBusy(bool busy)
+    {
+        // Leave the dismiss button in either header operable during a slow
+        // provider request. Closing the drawer also cancels the child process.
+        _busy = busy;
+        DetailContent.IsEnabled = Back.IsEnabled = Favorite.IsEnabled = LockSource.IsEnabled = !busy;
+        Sidebar.IsEnabled = Library.IsEnabled = !busy && !Editor.IsVisible && !StoreEditor.IsVisible
+            && !ConnectionReview.IsVisible && !DirectoryPanel.IsVisible;
+    }
+
     private async Task RunAsync(Func<CredentialPanelRequest, Task> action)
     {
         if (_request is not { IsCurrent: true } request || _busy)
@@ -404,8 +433,7 @@ public sealed partial class CredentialDrawer : UserControl
             return;
         }
 
-        _busy = true;
-        Body.IsEnabled = Back.IsEnabled = false;
+        SetBusy(true);
         Message(CommonText.LoadingEllipsis);
         try
         {
@@ -426,8 +454,13 @@ public sealed partial class CredentialDrawer : UserControl
         {
             if (ReferenceEquals(request, _request))
             {
-                _busy = false;
-                Body.IsEnabled = Back.IsEnabled = true;
+                if (_challenge is not null)
+                {
+                    ClearChallenge();
+                    MasterRow.IsVisible = SetupHint.IsVisible = true;
+                }
+
+                SetBusy(false);
                 if (string.Equals(Status.Text, CommonText.LoadingEllipsis, StringComparison.Ordinal))
                 {
                     Message(string.Empty);
@@ -439,7 +472,22 @@ public sealed partial class CredentialDrawer : UserControl
                 }
                 else if (StoreEditor.IsVisible)
                 {
-                    StoreName.Focus();
+                    if (VerificationRow.IsVisible)
+                    {
+                        Verification.Focus();
+                    }
+                    else if (MasterRow.IsVisible)
+                    {
+                        Master.Focus();
+                    }
+                    else
+                    {
+                        StoreName.Focus();
+                    }
+                }
+                else if (DirectoryPanel.IsVisible)
+                {
+                    FocusDirectory();
                 }
                 else if (Review.IsVisible)
                 {

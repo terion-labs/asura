@@ -240,6 +240,12 @@
   <data name="CredentialAccount" xml:space="preserve">
     <value>Konto-id</value>
   </data>
+  <data name="CredentialAccountChanged" xml:space="preserve">
+    <value>Denne konto passer ikke til den gemte boks.</value>
+  </data>
+  <data name="CredentialAccountHint" xml:space="preserve">
+    <value>Slå integration med skrivebordsappen til i 1Password, og opdater listen over konti.</value>
+  </data>
   <data name="CredentialAddStore" xml:space="preserve">
     <value>Tilføj boks</value>
   </data>
@@ -264,6 +270,9 @@
   <data name="CredentialBitwardenOpen" xml:space="preserve">
     <value>Åbn element i Bitwarden</value>
   </data>
+  <data name="CredentialBitwardenSignIn" xml:space="preserve">
+    <value>Log ind med Bitwarden CLI. Asura holder kun boksen låst op, mens dette panel er åbent.</value>
+  </data>
   <data name="CredentialBrowserHint" xml:space="preserve">
     <value>Vælg et login til dette websted.</value>
   </data>
@@ -272,6 +281,9 @@
   </data>
   <data name="CredentialCodeTime" xml:space="preserve">
     <value>Koden udløber om {seconds} sek.</value>
+  </data>
+  <data name="CredentialConnectFailed" xml:space="preserve">
+    <value>Der kunne ikke oprettes forbindelse. Tjek dit netværk og din adgangskodeadministrator, og prøv igen.</value>
   </data>
   <data name="CredentialConnections" xml:space="preserve">
     <value>Forbindelser…</value>
@@ -284,6 +296,12 @@
   </data>
   <data name="CredentialDeletePrompt" xml:space="preserve">
     <value>Vil du slette dette login fra Asura?</value>
+  </data>
+  <data name="CredentialDisconnectPrompt" xml:space="preserve">
+    <value>Vil du logge ud af Bitwarden i alle arbejdsområder i denne Asura-profil? Gemte login forbliver tilknyttet.</value>
+  </data>
+  <data name="CredentialEmail" xml:space="preserve">
+    <value>Mailadresse</value>
   </data>
   <data name="CredentialEntryCount" xml:space="preserve">
     <value>Poster · {count, number}</value>
@@ -299,6 +317,12 @@
   </data>
   <data name="CredentialFillUsername" xml:space="preserve">
     <value>Udfyld brugernavn</value>
+  </data>
+  <data name="CredentialFindHint" xml:space="preserve">
+    <value>Vælg et login, der skal tilknyttes. Adgangskoden bliver i adgangskodeadministratoren.</value>
+  </data>
+  <data name="CredentialFindLogin" xml:space="preserve">
+    <value>Find login</value>
   </data>
   <data name="CredentialFormHint" xml:space="preserve">
     <value>Udfyld uden at sende. Siden kan læse disse værdier.</value>
@@ -320,6 +344,9 @@
   </data>
   <data name="CredentialKeepPassword" xml:space="preserve">
     <value>Lad feltet være tomt for at beholde den nuværende adgangskode.</value>
+  </data>
+  <data name="CredentialKeepassChoose" xml:space="preserve">
+    <value>Vælg en database, og angiv dens adgangsfrase for at se login.</value>
   </data>
   <data name="CredentialLibrary" xml:space="preserve">
     <value>Bokse og poster</value>
@@ -369,6 +396,9 @@
   <data name="CredentialManualHint" xml:space="preserve">
     <value>Udfyld formularen uden at gemme dit login.</value>
   </data>
+  <data name="CredentialMasterPassword" xml:space="preserve">
+    <value>Hovedadgangskode</value>
+  </data>
   <data name="CredentialMatchedSite" xml:space="preserve">
     <value>Matchende websted</value>
   </data>
@@ -411,11 +441,17 @@
   <data name="CredentialOnlyLinked" xml:space="preserve">
     <value>Kun poster tilknyttet i Asura</value>
   </data>
+  <data name="CredentialOpenSite" xml:space="preserve">
+    <value>Åbn et HTTPS-websted i et browserpanel for at finde login til det.</value>
+  </data>
   <data name="CredentialOtpReview" xml:space="preserve">
     <value>Udfyld kode?</value>
   </data>
   <data name="CredentialOtpSecret" xml:space="preserve">
     <value>Konfigurationsnøgle (Base32)</value>
+  </data>
+  <data name="CredentialPairHint" xml:space="preserve">
+    <value>Åbn din database i KeePassXC, slå browserintegration til, og godkend forbindelsen der.</value>
   </data>
   <data name="CredentialPasskey" xml:space="preserve">
     <value>Brug en adgangsnøgle i din standardbrowser</value>
@@ -447,6 +483,15 @@
   <data name="CredentialSearch" xml:space="preserve">
     <value>Søg i legitimationsoplysninger</value>
   </data>
+  <data name="CredentialSearchHint" xml:space="preserve">
+    <value>Søg efter navn eller websted. Bitwarden sender hele indholdet af hvert match. Asura gemmer kun de loginoplysninger, du vælger.</value>
+  </data>
+  <data name="CredentialSearchSite" xml:space="preserve">
+    <value>Søg efter dette websted</value>
+  </data>
+  <data name="CredentialServer" xml:space="preserve">
+    <value>Server</value>
+  </data>
   <data name="CredentialShowAll" xml:space="preserve">
     <value>Vis alle poster</value>
   </data>
@@ -456,6 +501,9 @@
   <data name="CredentialSiteHint" xml:space="preserve">
     <value>Asura udfylder kun dette login på dette websted. Siden kan læse de udfyldte værdier.</value>
   </data>
+  <data name="CredentialSiteLookupHint" xml:space="preserve">
+    <value>Søg i KeePassXC efter det aktuelle websted. KeePassXC kan returnere adgangskoder for flere match. Asura kasserer dem og anmoder om den valgte adgangskode igen, når du udfylder felterne.</value>
+  </data>
   <data name="CredentialSources" xml:space="preserve">
     <value>Kilder</value>
   </data>
@@ -464,6 +512,12 @@
   </data>
   <data name="CredentialStoreError" xml:space="preserve">
     <value>Kontrollér boksens navn og forbindelsesoplysningerne.</value>
+  </data>
+  <data name="CredentialToolMissing" xml:space="preserve">
+    <value>Installer adgangskodeadministratorens kommandolinjeværktøj, og prøv igen.</value>
+  </data>
+  <data name="CredentialToolSetup" xml:space="preserve">
+    <value>Indstil CLI…</value>
   </data>
   <data name="CredentialUnavailableManager" xml:space="preserve">
     <value>Installér adgangskodeadministratoren og dens kommandolinjeværktøj for at tilslutte denne boks.</value>
@@ -477,11 +531,20 @@
   <data name="CredentialUnlock" xml:space="preserve">
     <value>Lås op</value>
   </data>
+  <data name="CredentialUnlockFailed" xml:space="preserve">
+    <value>Boksen kunne ikke låses op. Tjek dine loginoplysninger, og prøv igen.</value>
+  </data>
   <data name="CredentialUseOnce" xml:space="preserve">
     <value>Felt</value>
   </data>
   <data name="CredentialUsedBy" xml:space="preserve">
     <value>Bruges af</value>
+  </data>
+  <data name="CredentialVerification" xml:space="preserve">
+    <value>Bekræftelseskode</value>
+  </data>
+  <data name="CredentialVerificationHint" xml:space="preserve">
+    <value>Indtast koden fra din godkendelsesapp eller mail, og prøv igen.</value>
   </data>
   <data name="CredentialWorkspaceOnly" xml:space="preserve">
     <value>Kun {workspace}</value>

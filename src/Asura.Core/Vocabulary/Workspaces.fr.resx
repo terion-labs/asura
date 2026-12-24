@@ -240,6 +240,12 @@
   <data name="CredentialAccount" xml:space="preserve">
     <value>ID du compte</value>
   </data>
+  <data name="CredentialAccountChanged" xml:space="preserve">
+    <value>Ce compte ne correspond pas au coffre enregistré.</value>
+  </data>
+  <data name="CredentialAccountHint" xml:space="preserve">
+    <value>Activez l’intégration avec l’application de bureau dans 1Password, puis actualisez la liste des comptes.</value>
+  </data>
   <data name="CredentialAddStore" xml:space="preserve">
     <value>Ajouter un coffre</value>
   </data>
@@ -264,6 +270,9 @@
   <data name="CredentialBitwardenOpen" xml:space="preserve">
     <value>Ouvrir l’élément dans Bitwarden</value>
   </data>
+  <data name="CredentialBitwardenSignIn" xml:space="preserve">
+    <value>Connectez-vous avec la CLI de Bitwarden. Asura garde le coffre déverrouillé uniquement tant que ce volet reste ouvert.</value>
+  </data>
   <data name="CredentialBrowserHint" xml:space="preserve">
     <value>Choisissez un identifiant pour ce site.</value>
   </data>
@@ -272,6 +281,9 @@
   </data>
   <data name="CredentialCodeTime" xml:space="preserve">
     <value>Le code expire dans {seconds} s.</value>
+  </data>
+  <data name="CredentialConnectFailed" xml:space="preserve">
+    <value>Connexion impossible. Vérifiez votre réseau et votre gestionnaire de mots de passe, puis réessayez.</value>
   </data>
   <data name="CredentialConnections" xml:space="preserve">
     <value>Connexions…</value>
@@ -284,6 +296,12 @@
   </data>
   <data name="CredentialDeletePrompt" xml:space="preserve">
     <value>Supprimer cet identifiant d’Asura ?</value>
+  </data>
+  <data name="CredentialDisconnectPrompt" xml:space="preserve">
+    <value>Se déconnecter de Bitwarden dans tous les espaces de travail de ce profil Asura ? Les identifiants enregistrés resteront associés.</value>
+  </data>
+  <data name="CredentialEmail" xml:space="preserve">
+    <value>Adresse e-mail</value>
   </data>
   <data name="CredentialEntryCount" xml:space="preserve">
     <value>Entrées · {count, number}</value>
@@ -299,6 +317,12 @@
   </data>
   <data name="CredentialFillUsername" xml:space="preserve">
     <value>Remplir le nom d’utilisateur</value>
+  </data>
+  <data name="CredentialFindHint" xml:space="preserve">
+    <value>Choisissez un identifiant à associer. Son mot de passe reste dans le gestionnaire de mots de passe.</value>
+  </data>
+  <data name="CredentialFindLogin" xml:space="preserve">
+    <value>Rechercher un identifiant</value>
   </data>
   <data name="CredentialFormHint" xml:space="preserve">
     <value>Remplir sans envoyer. La page peut lire ces valeurs.</value>
@@ -320,6 +344,9 @@
   </data>
   <data name="CredentialKeepPassword" xml:space="preserve">
     <value>Laissez ce champ vide pour conserver le mot de passe actuel.</value>
+  </data>
+  <data name="CredentialKeepassChoose" xml:space="preserve">
+    <value>Choisissez une base de données et saisissez sa phrase secrète pour parcourir les identifiants.</value>
   </data>
   <data name="CredentialLibrary" xml:space="preserve">
     <value>Coffres et entrées</value>
@@ -369,6 +396,9 @@
   <data name="CredentialManualHint" xml:space="preserve">
     <value>Remplissez ce formulaire sans enregistrer l’identifiant.</value>
   </data>
+  <data name="CredentialMasterPassword" xml:space="preserve">
+    <value>Mot de passe principal</value>
+  </data>
   <data name="CredentialMatchedSite" xml:space="preserve">
     <value>Site correspondant</value>
   </data>
@@ -411,11 +441,17 @@
   <data name="CredentialOnlyLinked" xml:space="preserve">
     <value>Éléments associés dans Asura uniquement</value>
   </data>
+  <data name="CredentialOpenSite" xml:space="preserve">
+    <value>Ouvrez un site HTTPS dans un panneau de navigateur pour rechercher ses identifiants.</value>
+  </data>
   <data name="CredentialOtpReview" xml:space="preserve">
     <value>Remplir le code ?</value>
   </data>
   <data name="CredentialOtpSecret" xml:space="preserve">
     <value>Clé de configuration (Base32)</value>
+  </data>
+  <data name="CredentialPairHint" xml:space="preserve">
+    <value>Ouvrez votre base de données dans KeePassXC, activez l’intégration avec le navigateur et approuvez la connexion dans KeePassXC.</value>
   </data>
   <data name="CredentialPasskey" xml:space="preserve">
     <value>Utiliser une clé d’accès dans le navigateur par défaut</value>
@@ -447,6 +483,15 @@
   <data name="CredentialSearch" xml:space="preserve">
     <value>Rechercher des identifiants</value>
   </data>
+  <data name="CredentialSearchHint" xml:space="preserve">
+    <value>Recherchez par nom ou par site web. Bitwarden envoie chaque résultat dans son intégralité. Asura ne conserve que les identifiants de votre choix.</value>
+  </data>
+  <data name="CredentialSearchSite" xml:space="preserve">
+    <value>Rechercher ce site</value>
+  </data>
+  <data name="CredentialServer" xml:space="preserve">
+    <value>Serveur</value>
+  </data>
   <data name="CredentialShowAll" xml:space="preserve">
     <value>Afficher toutes les entrées</value>
   </data>
@@ -456,6 +501,9 @@
   <data name="CredentialSiteHint" xml:space="preserve">
     <value>Asura ne remplit cet identifiant que sur ce site. La page peut lire les valeurs saisies.</value>
   </data>
+  <data name="CredentialSiteLookupHint" xml:space="preserve">
+    <value>Recherchez le site actuel dans KeePassXC. Il peut renvoyer les mots de passe de plusieurs résultats. Asura les supprime et redemande le mot de passe choisi au moment de remplir le formulaire.</value>
+  </data>
   <data name="CredentialSources" xml:space="preserve">
     <value>Sources</value>
   </data>
@@ -464,6 +512,12 @@
   </data>
   <data name="CredentialStoreError" xml:space="preserve">
     <value>Vérifiez le nom du coffre et les paramètres de connexion.</value>
+  </data>
+  <data name="CredentialToolMissing" xml:space="preserve">
+    <value>Installez l’outil en ligne de commande du gestionnaire de mots de passe, puis réessayez.</value>
+  </data>
+  <data name="CredentialToolSetup" xml:space="preserve">
+    <value>Configurer la CLI…</value>
   </data>
   <data name="CredentialUnavailableManager" xml:space="preserve">
     <value>Installez le gestionnaire de mots de passe et son outil en ligne de commande pour connecter ce coffre.</value>
@@ -477,11 +531,20 @@
   <data name="CredentialUnlock" xml:space="preserve">
     <value>Déverrouiller</value>
   </data>
+  <data name="CredentialUnlockFailed" xml:space="preserve">
+    <value>Impossible de déverrouiller le coffre. Vérifiez vos identifiants et réessayez.</value>
+  </data>
   <data name="CredentialUseOnce" xml:space="preserve">
     <value>Champ</value>
   </data>
   <data name="CredentialUsedBy" xml:space="preserve">
     <value>Utilisé par</value>
+  </data>
+  <data name="CredentialVerification" xml:space="preserve">
+    <value>Code de vérification</value>
+  </data>
+  <data name="CredentialVerificationHint" xml:space="preserve">
+    <value>Saisissez le code de votre application d’authentification ou celui reçu par e-mail, puis réessayez.</value>
   </data>
   <data name="CredentialWorkspaceOnly" xml:space="preserve">
     <value>{workspace} uniquement</value>

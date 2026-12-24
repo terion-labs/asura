@@ -240,6 +240,12 @@
   <data name="CredentialAccount" xml:space="preserve">
     <value>Αναγνωριστικό λογαριασμού</value>
   </data>
+  <data name="CredentialAccountChanged" xml:space="preserve">
+    <value>Ο λογαριασμός δεν αντιστοιχεί στην αποθηκευμένη θυρίδα.</value>
+  </data>
+  <data name="CredentialAccountHint" xml:space="preserve">
+    <value>Ενεργοποιήστε την ενσωμάτωση με την εφαρμογή υπολογιστή στο 1Password και ανανεώστε τη λίστα λογαριασμών.</value>
+  </data>
   <data name="CredentialAddStore" xml:space="preserve">
     <value>Προσθήκη θυρίδας</value>
   </data>
@@ -264,6 +270,9 @@
   <data name="CredentialBitwardenOpen" xml:space="preserve">
     <value>Άνοιγμα στοιχείου στο Bitwarden</value>
   </data>
+  <data name="CredentialBitwardenSignIn" xml:space="preserve">
+    <value>Συνδεθείτε μέσω του Bitwarden CLI. Το Asura διατηρεί τη θυρίδα ξεκλείδωτη μόνο όσο αυτό το πλαίσιο είναι ανοιχτό.</value>
+  </data>
   <data name="CredentialBrowserHint" xml:space="preserve">
     <value>Επιλέξτε στοιχεία σύνδεσης για αυτόν τον ιστότοπο.</value>
   </data>
@@ -272,6 +281,9 @@
   </data>
   <data name="CredentialCodeTime" xml:space="preserve">
     <value>Ο κωδικός λήγει σε {seconds} δευτ.</value>
+  </data>
+  <data name="CredentialConnectFailed" xml:space="preserve">
+    <value>Η σύνδεση απέτυχε. Ελέγξτε το δίκτυο και την εφαρμογή διαχείρισης κωδικών πρόσβασης και δοκιμάστε ξανά.</value>
   </data>
   <data name="CredentialConnections" xml:space="preserve">
     <value>Συνδέσεις…</value>
@@ -284,6 +296,12 @@
   </data>
   <data name="CredentialDeletePrompt" xml:space="preserve">
     <value>Να διαγραφούν αυτά τα στοιχεία σύνδεσης από το Asura;</value>
+  </data>
+  <data name="CredentialDisconnectPrompt" xml:space="preserve">
+    <value>Να γίνει αποσύνδεση από το Bitwarden σε όλους τους χώρους εργασίας αυτού του προφίλ Asura; Τα αποθηκευμένα στοιχεία σύνδεσης θα παραμείνουν συσχετισμένα.</value>
+  </data>
+  <data name="CredentialEmail" xml:space="preserve">
+    <value>Διεύθυνση email</value>
   </data>
   <data name="CredentialEntryCount" xml:space="preserve">
     <value>Καταχωρίσεις · {count, number}</value>
@@ -299,6 +317,12 @@
   </data>
   <data name="CredentialFillUsername" xml:space="preserve">
     <value>Συμπλήρωση ονόματος χρήστη</value>
+  </data>
+  <data name="CredentialFindHint" xml:space="preserve">
+    <value>Επιλέξτε τα στοιχεία σύνδεσης που θέλετε να συσχετίσετε. Ο κωδικός πρόσβασης παραμένει στην εφαρμογή διαχείρισης κωδικών πρόσβασης.</value>
+  </data>
+  <data name="CredentialFindLogin" xml:space="preserve">
+    <value>Εύρεση στοιχείων σύνδεσης</value>
   </data>
   <data name="CredentialFormHint" xml:space="preserve">
     <value>Συμπλήρωση χωρίς υποβολή. Η σελίδα μπορεί να διαβάσει αυτές τις τιμές.</value>
@@ -320,6 +344,9 @@
   </data>
   <data name="CredentialKeepPassword" xml:space="preserve">
     <value>Αφήστε το πεδίο κενό για να διατηρήσετε τον τρέχοντα κωδικό πρόσβασης.</value>
+  </data>
+  <data name="CredentialKeepassChoose" xml:space="preserve">
+    <value>Επιλέξτε μια βάση δεδομένων και εισαγάγετε τη φράση πρόσβασης για να δείτε τα στοιχεία σύνδεσης.</value>
   </data>
   <data name="CredentialLibrary" xml:space="preserve">
     <value>Θυρίδες και καταχωρίσεις</value>
@@ -369,6 +396,9 @@
   <data name="CredentialManualHint" xml:space="preserve">
     <value>Συμπληρώστε τη φόρμα χωρίς να αποθηκεύσετε τα στοιχεία σύνδεσης.</value>
   </data>
+  <data name="CredentialMasterPassword" xml:space="preserve">
+    <value>Κύριος κωδικός πρόσβασης</value>
+  </data>
   <data name="CredentialMatchedSite" xml:space="preserve">
     <value>Αντίστοιχος ιστότοπος</value>
   </data>
@@ -411,11 +441,17 @@
   <data name="CredentialOnlyLinked" xml:space="preserve">
     <value>Μόνο στοιχεία συσχετισμένα στο Asura</value>
   </data>
+  <data name="CredentialOpenSite" xml:space="preserve">
+    <value>Ανοίξτε έναν ιστότοπο HTTPS σε έναν πίνακα προγράμματος περιήγησης για να βρείτε τα στοιχεία σύνδεσής του.</value>
+  </data>
   <data name="CredentialOtpReview" xml:space="preserve">
     <value>Να συμπληρωθεί ο κωδικός;</value>
   </data>
   <data name="CredentialOtpSecret" xml:space="preserve">
     <value>Κλειδί ρύθμισης (Base32)</value>
+  </data>
+  <data name="CredentialPairHint" xml:space="preserve">
+    <value>Ανοίξτε τη βάση δεδομένων σας στο KeePassXC, ενεργοποιήστε την ενσωμάτωση με το πρόγραμμα περιήγησης και εγκρίνετε τη σύνδεση εκεί.</value>
   </data>
   <data name="CredentialPasskey" xml:space="preserve">
     <value>Χρήση κλειδιού πρόσβασης στο προεπιλεγμένο πρόγραμμα περιήγησης</value>
@@ -447,6 +483,15 @@
   <data name="CredentialSearch" xml:space="preserve">
     <value>Αναζήτηση διαπιστευτηρίων</value>
   </data>
+  <data name="CredentialSearchHint" xml:space="preserve">
+    <value>Αναζητήστε με βάση το όνομα ή τον ιστότοπο. Το Bitwarden στέλνει κάθε αποτέλεσμα με όλα του τα στοιχεία. Το Asura διατηρεί μόνο τα στοιχεία σύνδεσης που επιλέγετε.</value>
+  </data>
+  <data name="CredentialSearchSite" xml:space="preserve">
+    <value>Αναζήτηση για αυτόν τον ιστότοπο</value>
+  </data>
+  <data name="CredentialServer" xml:space="preserve">
+    <value>Διακομιστής</value>
+  </data>
   <data name="CredentialShowAll" xml:space="preserve">
     <value>Εμφάνιση όλων των καταχωρίσεων</value>
   </data>
@@ -456,6 +501,9 @@
   <data name="CredentialSiteHint" xml:space="preserve">
     <value>Το Asura συμπληρώνει αυτά τα στοιχεία σύνδεσης μόνο σε αυτόν τον ιστότοπο. Η σελίδα μπορεί να διαβάσει τις τιμές.</value>
   </data>
+  <data name="CredentialSiteLookupHint" xml:space="preserve">
+    <value>Αναζητήστε τον τρέχοντα ιστότοπο στο KeePassXC. Μπορεί να επιστρέψει κωδικούς πρόσβασης για πολλά αποτελέσματα. Το Asura τους απορρίπτει και ζητά ξανά τον επιλεγμένο κωδικό πρόσβασης κατά τη συμπλήρωση.</value>
+  </data>
   <data name="CredentialSources" xml:space="preserve">
     <value>Πηγές</value>
   </data>
@@ -464,6 +512,12 @@
   </data>
   <data name="CredentialStoreError" xml:space="preserve">
     <value>Ελέγξτε το όνομα της θυρίδας και τα στοιχεία σύνδεσης.</value>
+  </data>
+  <data name="CredentialToolMissing" xml:space="preserve">
+    <value>Εγκαταστήστε το εργαλείο γραμμής εντολών της εφαρμογής διαχείρισης κωδικών πρόσβασης και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="CredentialToolSetup" xml:space="preserve">
+    <value>Ρύθμιση CLI…</value>
   </data>
   <data name="CredentialUnavailableManager" xml:space="preserve">
     <value>Για να συνδέσετε αυτήν τη θυρίδα, εγκαταστήστε την εφαρμογή διαχείρισης κωδικών πρόσβασης και το εργαλείο γραμμής εντολών της.</value>
@@ -477,11 +531,20 @@
   <data name="CredentialUnlock" xml:space="preserve">
     <value>Ξεκλείδωμα</value>
   </data>
+  <data name="CredentialUnlockFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατό το ξεκλείδωμα της θυρίδας. Ελέγξτε τα στοιχεία σύνδεσής σας και δοκιμάστε ξανά.</value>
+  </data>
   <data name="CredentialUseOnce" xml:space="preserve">
     <value>Πεδίο</value>
   </data>
   <data name="CredentialUsedBy" xml:space="preserve">
     <value>Χρησιμοποιείται από</value>
+  </data>
+  <data name="CredentialVerification" xml:space="preserve">
+    <value>Κωδικός επαλήθευσης</value>
+  </data>
+  <data name="CredentialVerificationHint" xml:space="preserve">
+    <value>Εισαγάγετε τον κωδικό από την εφαρμογή ελέγχου ταυτότητας ή το email σας και δοκιμάστε ξανά.</value>
   </data>
   <data name="CredentialWorkspaceOnly" xml:space="preserve">
     <value>Μόνο {workspace}</value>

@@ -1,6 +1,6 @@
 # Credentials in the workspace
 
-The [native credential library](../workspace-credentials.md) follows the [viewer prototype](password-manager-viewer.html) with a source tree, search, **Favorites**, **In Use** and a separate compact approval step. It supports per-store locking, browser sign-in, local code countdowns and workspace-specific links for PostgreSQL tests. The offline study below also simulates full manager browsing, SSH and file connections, and an embedded passkey prompt. Those features remain outside the current build.
+The [native credential library](../workspace-credentials.md) follows the [viewer prototype](password-manager-viewer.html) with scoped stores, **Favorites**, **In Use**, per-store locking and a separate approval step. You can search the current site and fill once without saving a link. KeePassXC Browser uses the extension’s native protocol. KeePassXC files, 1Password and Bitwarden use their official command-line tools. PostgreSQL links remember a workspace preference for one-time tests. The offline study below also explores SSH and file connections and an embedded passkey prompt. This build opens passkey sign-in in the default browser.
 
 [Open the workspace prototype](credential-workspace.html) locally · [Provider research and storage design](password-managers.md) · [Full viewer study](password-manager-viewer.html)
 

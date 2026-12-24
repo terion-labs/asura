@@ -1,16 +1,17 @@
 using System.ComponentModel;
 using System.Diagnostics;
 using System.Security.Cryptography;
+using System.Text.Json;
 using System.Text.Unicode;
 using Asura.Application;
 
 namespace Asura.Infrastructure;
 
 /// <summary>
-/// Reads only a selected password or a generated code. Never request item JSON,
-/// a TOTP seed or a vault listing. CLI prompts and errors stay out of diagnostics.
+/// Discovery returns picker metadata only. Secret reads require a separate,
+/// explicitly selected field. CLI prompts and errors stay out of diagnostics.
 /// </summary>
-public sealed class CredentialFieldReader : ICredentialFieldReader
+public sealed partial class CredentialFieldReader : ICredentialFieldReader, ICredentialDirectory
 {
     private const int OnePasswordIdLength = 26;
     private const int MaxUnlockLength = 4096;
@@ -29,8 +30,10 @@ public sealed class CredentialFieldReader : ICredentialFieldReader
         _timeout = timeout;
     }
 
+    public bool IsInstalled(CredentialFieldProvider provider) => _findExecutable(provider) is not null;
+
     public bool IsAvailable(CredentialFieldProvider provider) =>
-        provider == CredentialFieldProvider.Bitwarden || _findExecutable(provider) is not null;
+        provider == CredentialFieldProvider.Bitwarden || IsInstalled(provider);
 
     public bool CanRead(CredentialFieldRequest request)
     {
@@ -52,8 +55,14 @@ public sealed class CredentialFieldReader : ICredentialFieldReader
                 && IsId(request.Entry.AsSpan(OnePasswordIdLength + 1)),
             CredentialFieldProvider.KeePassXc =>
                 IsDatabasePath(request.Source) && IsEntryPath(request.Entry),
+            CredentialFieldProvider.KeePassBrowser =>
+                IsBrowserSource(request.Source) && IsBrowserEntry(request.Entry)
+                && (request.Origin is null || IsExactOrigin(request.Origin)),
             CredentialFieldProvider.Bitwarden =>
-                BitwardenItemLink.Create(request.Source, request.Entry) is not null,
+                BitwardenItemLink.Create(request.Source, request.Entry) is not null
+                || (BitwardenAccount.TryParse(request.Source, out _, out _)
+                    && request.Entry.Length == 36 && Guid.TryParseExact(request.Entry, "D", out var item)
+                    && item != Guid.Empty),
             _ => false,
         };
     }
@@ -64,16 +73,8 @@ public sealed class CredentialFieldReader : ICredentialFieldReader
         CancellationToken cancellationToken)
     {
         ArgumentNullException.ThrowIfNull(request);
-        // Bitwarden only opens a reviewed link in the system browser. Asura never
-        // acquires a Bitwarden session, unlock input, item data or generated code.
-        if (request.Provider == CredentialFieldProvider.Bitwarden)
-        {
-            return null;
-        }
-
         cancellationToken.ThrowIfCancellationRequested();
-        if (!CanRead(request)
-            || (request.Provider == CredentialFieldProvider.KeePassXc) != (unlock is not null))
+        if (!CanRead(request))
         {
             return null;
         }
@@ -81,36 +82,33 @@ public sealed class CredentialFieldReader : ICredentialFieldReader
         byte[] input = [];
         try
         {
-            if (_findExecutable(request.Provider) is not { } executable)
+            if (request.Provider == CredentialFieldProvider.KeePassBrowser)
             {
-                return null;
+                return unlock is not null && IsExactOrigin(request.Origin)
+                    ? await ReadBrowserAsync(request, unlock, cancellationToken).ConfigureAwait(false)
+                    : null;
             }
 
-            if (unlock is not null)
+            if (request.Provider == CredentialFieldProvider.Bitwarden)
             {
-                var database = new FileInfo(request.Source);
-                if (!database.Exists || database.Length is <= 0 or > MaxDatabaseLength
-                    || database.Attributes.HasFlag(FileAttributes.ReparsePoint)
-                    || unlock.Length > MaxUnlockLength)
-                {
-                    return null;
-                }
+                // Unpinned web-vault links remain browser handoffs, even when a
+                // Bitwarden session for another account happens to be open.
+                return unlock is not null && BitwardenAccount.TryParse(request.Source, out _, out _)
+                    ? await ReadBitwardenAsync(request, unlock, cancellationToken).ConfigureAwait(false)
+                    : null;
+            }
 
-                input = new byte[unlock.Length + 1];
-                unlock.CopyTo(input);
-                if (!IsSingleLine(input.AsSpan(0, input.Length - 1)))
-                {
-                    return null;
-                }
-
-                input[^1] = (byte)'\n';
+            if ((request.Provider == CredentialFieldProvider.KeePassXc) != (unlock is not null)
+                || _findExecutable(request.Provider) is not { } executable
+                || unlock is not null && !TryDatabaseInput(request.Source, unlock, out input))
+            {
+                return null;
             }
 
             var start = CreateStartInfo(executable, request);
             return await CredentialTool.ReadAsync(start, request, input, _timeout, cancellationToken).ConfigureAwait(false);
         }
-        catch (Exception error) when (error is IOException or Win32Exception or UnauthorizedAccessException
-            or InvalidOperationException or OperationCanceledException or ArgumentException or NotSupportedException)
+        catch (Exception error) when (IsToolFailure(error))
         {
             cancellationToken.ThrowIfCancellationRequested();
             return null;
@@ -119,6 +117,28 @@ public sealed class CredentialFieldReader : ICredentialFieldReader
         {
             CryptographicOperations.ZeroMemory(input);
         }
+    }
+
+    private static bool IsToolFailure(Exception error) =>
+        error is IOException or Win32Exception or UnauthorizedAccessException or JsonException
+            or InvalidOperationException or OperationCanceledException or ArgumentException or NotSupportedException
+            or CryptographicException or InvalidDataException or FormatException or KeyNotFoundException;
+
+    private static bool TryDatabaseInput(string source, SecretMaterial unlock, out byte[] input)
+    {
+        input = [];
+        var database = new FileInfo(source);
+        if (!database.Exists || database.Length is <= 0 or > MaxDatabaseLength
+            || database.Attributes.HasFlag(FileAttributes.ReparsePoint)
+            || unlock.Length > MaxUnlockLength)
+        {
+            return false;
+        }
+
+        input = new byte[unlock.Length + 1];
+        unlock.CopyTo(input);
+        input[^1] = (byte)'\n';
+        return IsSingleLine(input.AsSpan(0, input.Length - 1));
     }
 
     internal static bool IsSingleLine(ReadOnlySpan<byte> value) =>
@@ -160,7 +180,7 @@ public sealed class CredentialFieldReader : ICredentialFieldReader
         && (path[0] == '/' ? path[1..] : path).Split('/').All(component =>
             !string.IsNullOrWhiteSpace(component) && component is not ("." or ".."));
 
-    internal static ProcessStartInfo CreateStartInfo(string executable, CredentialFieldRequest request)
+    internal static ProcessStartInfo CreateStartInfo(string executable)
     {
         var start = new ProcessStartInfo(executable)
         {
@@ -175,7 +195,7 @@ public sealed class CredentialFieldReader : ICredentialFieldReader
         // Discard inherited provider sessions, config overrides, plugin and loader
         // paths. Preserve just the host's profile and desktop integration variables.
         start.Environment.Clear();
-        foreach (var name in new[] { "HOME", "USER", "USERPROFILE", "LOCALAPPDATA", "APPDATA", "SystemRoot", "XDG_RUNTIME_DIR", "LANG" })
+        foreach (var name in new[] { "HOME", "USER", "USERNAME", "USERPROFILE", "LOCALAPPDATA", "APPDATA", "SystemRoot", "XDG_RUNTIME_DIR", "LANG" })
         {
             if (Environment.GetEnvironmentVariable(name) is { } value)
             {
@@ -183,12 +203,25 @@ public sealed class CredentialFieldReader : ICredentialFieldReader
             }
         }
 
+        return start;
+    }
+
+    private static ProcessStartInfo OnePasswordStartInfo(string executable)
+    {
+        var start = CreateStartInfo(executable);
+        start.Environment["OP_BIOMETRIC_UNLOCK_ENABLED"] = "true";
+        start.Environment["OP_CACHE"] = "false";
+        return start;
+    }
+
+    internal static ProcessStartInfo CreateStartInfo(string executable, CredentialFieldRequest request)
+    {
         var password = request.Field == CredentialFieldKind.Password;
+        ProcessStartInfo start;
         string[] arguments;
         if (request.Provider == CredentialFieldProvider.OnePassword)
         {
-            start.Environment["OP_BIOMETRIC_UNLOCK_ENABLED"] = "true";
-            start.Environment["OP_CACHE"] = "false";
+            start = OnePasswordStartInfo(executable);
             arguments = password
                 ? ["read", "--account", request.Source, "--no-newline", $"op://{request.Entry}/password"]
                 : ["item", "get", request.Entry[(OnePasswordIdLength + 1)..], "--account", request.Source,
@@ -196,6 +229,7 @@ public sealed class CredentialFieldReader : ICredentialFieldReader
         }
         else if (request.Provider == CredentialFieldProvider.KeePassXc)
         {
+            start = CreateStartInfo(executable);
             arguments = password
                 ? ["show", "--quiet", "--attributes", "Password", request.Source, request.Entry]
                 : ["show", "--quiet", "--totp", request.Source, request.Entry];

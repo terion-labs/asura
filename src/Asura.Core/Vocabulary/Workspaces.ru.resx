@@ -240,6 +240,12 @@
   <data name="CredentialAccount" xml:space="preserve">
     <value>ID учётной записи</value>
   </data>
+  <data name="CredentialAccountChanged" xml:space="preserve">
+    <value>Эта учётная запись не соответствует сохранённому хранилищу.</value>
+  </data>
+  <data name="CredentialAccountHint" xml:space="preserve">
+    <value>Включите интеграцию с настольным приложением в 1Password, затем обновите список учётных записей.</value>
+  </data>
   <data name="CredentialAddStore" xml:space="preserve">
     <value>Добавить хранилище</value>
   </data>
@@ -264,6 +270,9 @@
   <data name="CredentialBitwardenOpen" xml:space="preserve">
     <value>Открыть запись в Bitwarden</value>
   </data>
+  <data name="CredentialBitwardenSignIn" xml:space="preserve">
+    <value>Войдите через Bitwarden CLI. Asura оставляет хранилище разблокированным, только пока открыта эта панель.</value>
+  </data>
   <data name="CredentialBrowserHint" xml:space="preserve">
     <value>Выберите данные для входа на этот сайт.</value>
   </data>
@@ -272,6 +281,9 @@
   </data>
   <data name="CredentialCodeTime" xml:space="preserve">
     <value>Срок действия кода истекает через {seconds} с.</value>
+  </data>
+  <data name="CredentialConnectFailed" xml:space="preserve">
+    <value>Не удалось подключиться. Проверьте сеть и менеджер паролей и повторите попытку.</value>
   </data>
   <data name="CredentialConnections" xml:space="preserve">
     <value>Подключения…</value>
@@ -284,6 +296,12 @@
   </data>
   <data name="CredentialDeletePrompt" xml:space="preserve">
     <value>Удалить эти данные для входа из Asura?</value>
+  </data>
+  <data name="CredentialDisconnectPrompt" xml:space="preserve">
+    <value>Выйти из Bitwarden во всех рабочих пространствах этого профиля Asura? Сохранённые данные для входа останутся связанными.</value>
+  </data>
+  <data name="CredentialEmail" xml:space="preserve">
+    <value>Адрес электронной почты</value>
   </data>
   <data name="CredentialEntryCount" xml:space="preserve">
     <value>Записи · {count, number}</value>
@@ -299,6 +317,12 @@
   </data>
   <data name="CredentialFillUsername" xml:space="preserve">
     <value>Подставить имя пользователя</value>
+  </data>
+  <data name="CredentialFindHint" xml:space="preserve">
+    <value>Выберите данные для входа, которые хотите связать. Пароль останется в менеджере паролей.</value>
+  </data>
+  <data name="CredentialFindLogin" xml:space="preserve">
+    <value>Найти данные для входа</value>
   </data>
   <data name="CredentialFormHint" xml:space="preserve">
     <value>Заполнить без отправки. Страница может прочитать эти значения.</value>
@@ -320,6 +344,9 @@
   </data>
   <data name="CredentialKeepPassword" xml:space="preserve">
     <value>Оставьте поле пустым, чтобы сохранить текущий пароль.</value>
+  </data>
+  <data name="CredentialKeepassChoose" xml:space="preserve">
+    <value>Выберите базу данных и введите её парольную фразу, чтобы просмотреть данные для входа.</value>
   </data>
   <data name="CredentialLibrary" xml:space="preserve">
     <value>Хранилища и записи</value>
@@ -369,6 +396,9 @@
   <data name="CredentialManualHint" xml:space="preserve">
     <value>Заполните форму, не сохраняя данные для входа.</value>
   </data>
+  <data name="CredentialMasterPassword" xml:space="preserve">
+    <value>Мастер-пароль</value>
+  </data>
   <data name="CredentialMatchedSite" xml:space="preserve">
     <value>Подходящий сайт</value>
   </data>
@@ -411,11 +441,17 @@
   <data name="CredentialOnlyLinked" xml:space="preserve">
     <value>Только записи, связанные в Asura</value>
   </data>
+  <data name="CredentialOpenSite" xml:space="preserve">
+    <value>Откройте сайт по HTTPS в панели браузера, чтобы найти данные для входа на него.</value>
+  </data>
   <data name="CredentialOtpReview" xml:space="preserve">
     <value>Подставить код?</value>
   </data>
   <data name="CredentialOtpSecret" xml:space="preserve">
     <value>Ключ настройки (Base32)</value>
+  </data>
+  <data name="CredentialPairHint" xml:space="preserve">
+    <value>Откройте базу данных в KeePassXC, включите интеграцию с браузером и подтвердите подключение в KeePassXC.</value>
   </data>
   <data name="CredentialPasskey" xml:space="preserve">
     <value>Использовать ключ доступа в браузере по умолчанию</value>
@@ -447,6 +483,15 @@
   <data name="CredentialSearch" xml:space="preserve">
     <value>Поиск учётных данных</value>
   </data>
+  <data name="CredentialSearchHint" xml:space="preserve">
+    <value>Ищите по названию или сайту. Bitwarden отправляет каждую найденную запись целиком. Asura сохраняет только выбранные данные для входа.</value>
+  </data>
+  <data name="CredentialSearchSite" xml:space="preserve">
+    <value>Найти этот сайт</value>
+  </data>
+  <data name="CredentialServer" xml:space="preserve">
+    <value>Сервер</value>
+  </data>
   <data name="CredentialShowAll" xml:space="preserve">
     <value>Показать все записи</value>
   </data>
@@ -456,6 +501,9 @@
   <data name="CredentialSiteHint" xml:space="preserve">
     <value>Asura подставляет эти данные только на этом сайте. Страница может прочитать введённые значения.</value>
   </data>
+  <data name="CredentialSiteLookupHint" xml:space="preserve">
+    <value>Найдите текущий сайт в KeePassXC. Программа может вернуть пароли для нескольких записей. Asura отбрасывает их и при заполнении формы снова запрашивает выбранный пароль.</value>
+  </data>
   <data name="CredentialSources" xml:space="preserve">
     <value>Источники</value>
   </data>
@@ -464,6 +512,12 @@
   </data>
   <data name="CredentialStoreError" xml:space="preserve">
     <value>Проверьте название хранилища и параметры подключения.</value>
+  </data>
+  <data name="CredentialToolMissing" xml:space="preserve">
+    <value>Установите инструмент командной строки менеджера паролей и повторите попытку.</value>
+  </data>
+  <data name="CredentialToolSetup" xml:space="preserve">
+    <value>Настроить CLI…</value>
   </data>
   <data name="CredentialUnavailableManager" xml:space="preserve">
     <value>Чтобы подключить это хранилище, установите менеджер паролей и его утилиту командной строки.</value>
@@ -477,11 +531,20 @@
   <data name="CredentialUnlock" xml:space="preserve">
     <value>Разблокировать</value>
   </data>
+  <data name="CredentialUnlockFailed" xml:space="preserve">
+    <value>Не удалось разблокировать хранилище. Проверьте данные для входа и повторите попытку.</value>
+  </data>
   <data name="CredentialUseOnce" xml:space="preserve">
     <value>Поле</value>
   </data>
   <data name="CredentialUsedBy" xml:space="preserve">
     <value>Где используется</value>
+  </data>
+  <data name="CredentialVerification" xml:space="preserve">
+    <value>Код подтверждения</value>
+  </data>
+  <data name="CredentialVerificationHint" xml:space="preserve">
+    <value>Введите код из приложения для аутентификации или письма и повторите попытку.</value>
   </data>
   <data name="CredentialWorkspaceOnly" xml:space="preserve">
     <value>Только {workspace}</value>

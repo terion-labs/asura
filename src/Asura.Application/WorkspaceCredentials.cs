@@ -142,6 +142,7 @@ public sealed partial class WorkspaceCredentials(ISecretVault vault, ICredential
                 ? CredentialDestination.Website(target.Authority) == target
                 : ValidText(target.Profile, 256) && ValidText(target.Database, 256) && ValidText(target.Username, 256)
                     && (item.Username.Length == 0 || string.Equals(item.Username, target.Username, StringComparison.Ordinal)))
+            && (item.Provider != CredentialFieldProvider.KeePassBrowser || target.Profile is null && item.StoreId.HasValue)
             && (!item.HasOneTimeCode || item.Provider is null && target.Profile is null)
             && (item.Provider is { } provider
                 ? Enum.IsDefined(provider) && ValidText(item.Source, 2048) && ValidText(item.Entry, 1024)
@@ -171,7 +172,7 @@ public sealed partial class WorkspaceCredentials(ISecretVault vault, ICredential
         if (target != item.Destination || !Enum.IsDefined(field)
             || target.Profile is not null && field != CredentialFieldKind.Password
             || field == CredentialFieldKind.OneTimeCode && item.Provider is null && !item.HasOneTimeCode
-            || !await CurrentForUseAsync(workspace, selected, token).ConfigureAwait(false))
+            || !await CurrentFieldAsync(workspace, selected, token).ConfigureAwait(false))
         {
             return null;
         }
@@ -183,18 +184,31 @@ public sealed partial class WorkspaceCredentials(ISecretVault vault, ICredential
             {
                 result = item.Username.Length == 0 ? null : SecretMaterial.TakeOwnership(Encoding.UTF8.GetBytes(item.Username));
             }
-            else if (item.Provider == CredentialFieldProvider.Bitwarden)
+            else if (item.Provider == CredentialFieldProvider.Bitwarden && !BitwardenAccount.TryParse(item.Source, out _, out _))
             {
-                // The user provides one field after the browser handoff.
+                // Only pre-connection web links use manual input. Never treat an unlock or session as a field.
                 result = unlock?.Clone();
+            }
+            else if (item.Provider == CredentialFieldProvider.KeePassBrowser && item.StoreId is { } storeId)
+            {
+                using var association = await PairingAsync(storeId, selected.Owner, token).ConfigureAwait(false);
+                if (association is not null && await CurrentFieldAsync(workspace, selected, token).ConfigureAwait(false))
+                {
+                    result = await reader.ReadAsync(new(CredentialFieldProvider.KeePassBrowser, field, item.Source, item.Entry)
+                    { Origin = target.Authority }, association, token).ConfigureAwait(false);
+                }
             }
             else if (item.Provider is { } provider)
             {
-                result = await reader.ReadAsync(new(provider, field, item.Source, item.Entry), unlock, token)
+                var request = new CredentialFieldRequest(provider, field, item.Source, item.Entry)
+                {
+                    Origin = provider == CredentialFieldProvider.Bitwarden && target.Profile is null ? target.Authority : null,
+                };
+                result = await reader.ReadAsync(request, unlock, token)
                     .ConfigureAwait(false);
             }
             else if (await ApproveAsync(token).ConfigureAwait(false)
-                && await CurrentForUseAsync(workspace, selected, token).ConfigureAwait(false))
+                && await CurrentFieldAsync(workspace, selected, token).ConfigureAwait(false))
             {
                 var scope = Scope(selected.Owner);
                 var id = field == CredentialFieldKind.Password ? PasswordId(selected) : CodeId(selected);
@@ -213,7 +227,7 @@ public sealed partial class WorkspaceCredentials(ISecretVault vault, ICredential
                 }
             }
 
-            if (result is null || !await CurrentForUseAsync(workspace, selected, token).ConfigureAwait(false))
+            if (result is null || !await CurrentFieldAsync(workspace, selected, token).ConfigureAwait(false))
             {
                 return null;
             }

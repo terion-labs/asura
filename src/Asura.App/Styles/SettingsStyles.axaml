@@ -359,7 +359,7 @@
   <!-- A push button in a grouped form is the regular one System Settings
        puts in a row — "Details…", "Edit…" — not the taller bezel a sheet's
        footer wears. -->
-  <Style Selector="StackPanel.SettingsPage Button.SecondaryButton, StackPanel.SettingsPage Button.PrimaryButton, StackPanel.SettingsPage Button.DestructiveButton">
+  <Style Selector="StackPanel.SettingsPage Button.SecondaryButton, StackPanel.SettingsPage Button.PrimaryButton, StackPanel.SettingsPage Button.DestructiveButton, StackPanel.SettingsPage Button.TextButton">
     <Setter Property="MinHeight" Value="{DynamicResource ShellSettingsPushButtonHeight}" />
     <Setter Property="Padding" Value="{DynamicResource ShellSettingsPushButtonPadding}" />
   </Style>

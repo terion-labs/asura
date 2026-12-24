@@ -508,6 +508,8 @@ internal sealed class QaApplication : Avalonia.Application
         new("workspace-credential-single", vm => vm.ShowWorkspace(), PrepareCapture: OpenSingleCredential),
         new("workspace-credential-picker", vm => vm.ShowWorkspace(), PrepareCapture: OpenCredentialPicker),
         new("workspace-credential-review", vm => vm.ShowWorkspace(), PrepareCapture: OpenCredentialReview),
+        new("workspace-credential-bitwarden", vm => vm.ShowWorkspace(), PrepareCapture: OpenBitwardenSetup),
+        new("workspace-credential-find", vm => vm.ShowWorkspace(), PrepareCapture: FindBitwardenLogins),
         new("workspace-credentials-minimum", vm => vm.ShowWorkspace(), Width: 640, Height: 480,
             PrepareCapture: OpenCredentials),
         // The window's own minimum, 640 × 480: the size Split View and tiling
@@ -1424,6 +1426,69 @@ internal sealed class QaApplication : Avalonia.Application
             || !drawer.FindControl<TextBox>("SourceInput")!.IsEffectivelyVisible)
         {
             throw new InvalidOperationException("The KeePassXC store setup did not open.");
+        }
+    }
+
+    private static void OpenBitwardenSetup(MainWindow window)
+    {
+        OpenCredentials(window);
+        var drawer = window.GetVisualDescendants().OfType<CredentialDrawer>().Single();
+        var add = drawer.FindControl<Button>("AddStore")!;
+        if (!add.IsEffectivelyVisible)
+        {
+            throw new InvalidOperationException("The empty browser picker did not offer store setup.");
+        }
+
+        add.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+        drawer.FindControl<ComboBox>("Provider")!.SelectedIndex = 3;
+        drawer.FindControl<TextBox>("StoreName")!.Text = "Dispatch team";
+        drawer.FindControl<TextBox>("LoginEmail")!.Text = "sam@demo.test";
+        window.UpdateLayout();
+        // Check the label the person sees. A reused combo box can still
+        // present the previous workspace with the correct index selected.
+        if (!drawer.FindControl<ComboBox>("StoreScope")!.GetVisualDescendants().OfType<TextBlock>()
+            .Any(label => label.IsEffectivelyVisible && string.Equals(label.Text, "Finance", StringComparison.Ordinal)))
+        {
+            throw new InvalidOperationException("The store setup did not show the active Finance workspace.");
+        }
+
+        if (!drawer.FindControl<ComboBox>("Server")!.IsEffectivelyVisible
+            || !drawer.FindControl<TextBox>("LoginEmail")!.IsEffectivelyVisible
+            || drawer.FindControl<TextBox>("Master") is not { IsEffectivelyVisible: true, PasswordChar: not '\0' })
+        {
+            throw new InvalidOperationException("Bitwarden setup did not offer the account and protected password fields.");
+        }
+    }
+
+    private static void FindBitwardenLogins(MainWindow window)
+    {
+        OpenCredentialPicker(window);
+        var drawer = window.GetVisualDescendants().OfType<CredentialDrawer>().Single();
+        var find = drawer.FindControl<Button>("FindRemote")!;
+        if (!find.IsEffectivelyVisible)
+        {
+            throw new InvalidOperationException("The browser picker did not offer to find more logins.");
+        }
+
+        find.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+        var stores = drawer.FindControl<ComboBox>("DirectoryStore")!;
+        stores.SelectedItem = stores.Items.OfType<CredentialStoreRow>().Single(row => row.Store?.Provider == CredentialFieldProvider.Bitwarden);
+        var password = drawer.FindControl<TextBox>("DirectoryPassword")!;
+        var query = drawer.FindControl<TextBox>("DirectoryQuery")!;
+        if (!password.IsEffectivelyVisible || password.PasswordChar == '\0' || !query.IsEffectivelyVisible)
+        {
+            throw new InvalidOperationException("The Bitwarden directory did not offer a protected unlock and search.");
+        }
+
+        password.Text = "synthetic";
+        query.Text = "Dispatch";
+        drawer.FindControl<Button>("FindItems")!.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+        Dispatcher.UIThread.RunJobs();
+        window.UpdateLayout();
+        if (!string.IsNullOrEmpty(password.Text)
+            || drawer.FindControl<ListBox>("Matches") is not { IsEffectivelyVisible: true, ItemCount: 2 })
+        {
+            throw new InvalidOperationException("The directory did not clear the unlock field and show both matching logins.");
         }
     }
 
@@ -5352,8 +5417,8 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
 
         route.Apply(viewModel);
         var single = route.Name is "workspace-credential-single";
-        var browser = single || route.Name is "workspace-credential-picker" or "workspace-credential-review";
-        if (browser)
+        var browser = single || route.Name is "workspace-credential-picker" or "workspace-credential-review" or "workspace-credential-find";
+        if (browser || route.Name is "workspace-credential-bitwarden")
         {
             await PrepareCredentialBrowserAsync(viewModel, single, route.Name is "workspace-credential-review");
         }

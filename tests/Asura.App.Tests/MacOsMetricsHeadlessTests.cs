@@ -22,6 +22,86 @@ namespace Asura.App.Tests;
 [Collection(AvaloniaUiCollection.Name)]
 public sealed class MacOsMetricsHeadlessTests
 {
+    [Theory]
+    [InlineData(PlatformProfile.MacOsClassic, InterfaceDensity.Compact, 1)]
+    [InlineData(PlatformProfile.MacOsLiquidGlass, InterfaceDensity.Cozy, 1)]
+    [InlineData(PlatformProfile.MacOsLiquidGlass, InterfaceDensity.Comfortable, 1.5)]
+    [InlineData(PlatformProfile.Windows11, InterfaceDensity.Cozy, 1.25)]
+    public Task Push_button_roles_share_one_height_at_each_density(
+        PlatformProfile profile, InterfaceDensity density, double textScale) =>
+        RunHeadlessAsync(window =>
+        {
+            var actions = Actions();
+            var settings = Actions();
+            var dense = Actions();
+            foreach (var button in dense.Children)
+            {
+                button.Classes.Add("Dense");
+            }
+
+            var icon = new Button { Classes = { "IconButton", "Compact" } };
+            Show(window, new StackPanel
+            {
+                Children =
+                {
+                    actions,
+                    new StackPanel { Classes = { "SettingsPage" }, Children = { settings } },
+                    dense,
+                    icon,
+                },
+            });
+
+            AssertAligned(actions);
+            AssertAligned(settings);
+            AssertAligned(dense);
+            Assert.True(settings.Bounds.Height < actions.Bounds.Height);
+            Assert.True(dense.Bounds.Height < actions.Bounds.Height);
+            var side = Number(window, "ShellCompactIconButtonSize");
+            Assert.Equal(new Size(side, side), icon.Bounds.Size);
+
+            static StackPanel Actions()
+            {
+                var panel = new StackPanel { Orientation = Orientation.Horizontal };
+                foreach (var role in new[] { "SecondaryButton", "PrimaryButton", "DestructiveButton", "TextButton" })
+                {
+                    // Centered buttons expose differences in the natural height
+                    // even when the parent would otherwise stretch them to fit.
+                    panel.Children.Add(new Button { Classes = { role }, Content = "Apply", VerticalAlignment = VerticalAlignment.Center });
+                }
+
+                return panel;
+            }
+
+            static void AssertAligned(StackPanel row)
+            {
+                foreach (var button in row.Children.Cast<Button>())
+                {
+                    Assert.Equal(row.Bounds.Height, button.Bounds.Height);
+                    Assert.Equal(0, button.Bounds.Y);
+                }
+            }
+        }, new EffectiveTheme(EffectiveAppearanceMode.Dark, profile, RgbColor.Parse("#FF8400"), AccentSource.Host,
+            HighContrast: false, MotionEnabled: true, AdvancedMaterialsEnabled: false, TextScale: textScale, Density: density));
+
+    [Fact]
+    public Task Actions_align_beside_a_taller_glyph_and_keep_their_own_heights_when_stacked() =>
+        RunHeadlessAsync(window =>
+        {
+            var cancel = new Button { Classes = { "SecondaryButton" }, Content = "Cancel" };
+            var primary = new Button { Classes = { "PrimaryButton" }, Content = new SymbolIcon { FontSize = 30 } };
+            var row = new ActionRow { Width = 400, Spacing = 8, Children = { cancel, primary } };
+            Show(window, new StackPanel { Children = { row } });
+
+            Assert.True(primary.DesiredSize.Height > cancel.DesiredSize.Height);
+            Assert.Equal(primary.Bounds.Height, cancel.Bounds.Height);
+            Assert.Equal(primary.Bounds.Y, cancel.Bounds.Y);
+
+            row.Width = Math.Max(primary.DesiredSize.Width, cancel.DesiredSize.Width);
+            window.UpdateLayout();
+            Assert.Equal(primary.Bounds.Bottom + row.Spacing, cancel.Bounds.Top);
+            Assert.Equal(cancel.DesiredSize.Height, cancel.Bounds.Height);
+        });
+
     /// <summary>
     /// Every item of a menu is the same height, and the menu's inset is the
     /// same above the first item, under the last and beside them: Fluent's

@@ -17,9 +17,12 @@ namespace Asura.DesignQa;
 /// the setup controls, but retains only synthetic registration metadata in memory.
 /// A capture must never resolve a real secret, launch a tool or contact a provider.
 /// </summary>
-internal sealed class QaCredentialLibrary : ISecretVault, ICredentialFieldReader
+internal sealed class QaCredentialLibrary : ISecretVault, ICredentialFieldReader, ICredentialDirectory
 {
     private readonly Dictionary<SecretRef, (SecretMetadata Metadata, SecretMaterial Material)> _records = [];
+    private static readonly string BitwardenSource =
+        BitwardenAccount.Create(BitwardenAccount.UnitedStates, "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa")
+        ?? throw new InvalidOperationException("Invalid sample Bitwarden account.");
 
     public const string SingleOrigin = "https://the-internet.herokuapp.com";
     public const string DispatchOrigin = "https://dispatch.demo.test";
@@ -42,7 +45,7 @@ internal sealed class QaCredentialLibrary : ISecretVault, ICredentialFieldReader
         }
 
         var team = await StoreAsync(false, "Team.kdbx", CredentialFieldProvider.KeePassXc, "/Demo/Team.kdbx");
-        var bitwarden = await StoreAsync(false, "Bitwarden", CredentialFieldProvider.Bitwarden);
+        var bitwarden = await StoreAsync(false, "Bitwarden", CredentialFieldProvider.Bitwarden, BitwardenSource);
         var personal = await StoreAsync(true, "Personal", CredentialFieldProvider.OnePassword, "demo-account");
         var local = await StoreAsync(true, "Asura");
         await AddAsync(team, "Orders reader", new("orders-ro.demo.test:5432", "orders", "orders", "orders_reader"),
@@ -64,8 +67,7 @@ internal sealed class QaCredentialLibrary : ISecretVault, ICredentialFieldReader
         async Task AddAsync(CredentialStore store, string label, CredentialDestination target, string username,
             string entry = "", bool favorite = false, bool withCode = false)
         {
-            var source = store.Provider == CredentialFieldProvider.Bitwarden ? "https://vault.demo.test" : store.Source;
-            var registration = new CredentialRegistration(label, target, store.Provider, source, entry,
+            var registration = new CredentialRegistration(label, target, store.Provider, store.Source, entry,
                 store.Id, username, Favorite: favorite);
             using var password = store.Provider is null ? SecretMaterial.CopyFrom("synthetic"u8) : null;
             using var setup = withCode ? SecretMaterial.CopyFrom("JBSWY3DPEHPK3PXP"u8) : null;
@@ -83,6 +85,29 @@ internal sealed class QaCredentialLibrary : ISecretVault, ICredentialFieldReader
     public bool CanRead(CredentialFieldRequest request) => true;
 
     public bool IsAvailable(CredentialFieldProvider provider) => true;
+
+    public bool IsInstalled(CredentialFieldProvider provider) => true;
+
+    public Task<IReadOnlyList<CredentialAccount>> ListAccountsAsync(CancellationToken token) =>
+        throw new NotSupportedException();
+
+    public Task<CredentialDiscovery> DiscoverAsync(CredentialSearch search, SecretMaterial? unlock,
+        SecretMaterial? code, SecretMaterial? session, CancellationToken token)
+    {
+        token.ThrowIfCancellationRequested();
+        if (search is not { Provider: CredentialFieldProvider.Bitwarden, Query: "Dispatch", ByUrl: false }
+            || !string.Equals(search.Source, BitwardenSource, StringComparison.Ordinal)
+            || unlock is null || code is not null || session is not null)
+        {
+            throw new InvalidOperationException("Unexpected password manager request during capture.");
+        }
+
+        return Task.FromResult(new CredentialDiscovery(CredentialDiscoveryStatus.Success,
+        [
+            new("33333333-3333-4333-8333-333333333333", "Dispatch reports", "reports@demo.test", DispatchOrigin),
+            new("44444444-4444-4444-8444-444444444444", "Dispatch billing", "billing@demo.test", DispatchOrigin),
+        ], BitwardenSource, SecretMaterial.CopyFrom("synthetic-session"u8)));
+    }
 
     public ValueTask<SecretMaterial?> ReadAsync(CredentialFieldRequest request, SecretMaterial? unlock,
         CancellationToken cancellationToken) => throw new NotSupportedException();

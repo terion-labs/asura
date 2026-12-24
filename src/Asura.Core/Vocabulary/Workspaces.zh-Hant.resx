@@ -240,6 +240,12 @@
   <data name="CredentialAccount" xml:space="preserve">
     <value>帳號 ID</value>
   </data>
+  <data name="CredentialAccountChanged" xml:space="preserve">
+    <value>此帳號與已儲存的保管庫不符。</value>
+  </data>
+  <data name="CredentialAccountHint" xml:space="preserve">
+    <value>在 1Password 中啟用桌面 App 整合功能，然後重新整理帳號列表。</value>
+  </data>
   <data name="CredentialAddStore" xml:space="preserve">
     <value>新增保管庫</value>
   </data>
@@ -264,6 +270,9 @@
   <data name="CredentialBitwardenOpen" xml:space="preserve">
     <value>在 Bitwarden 中開啟項目</value>
   </data>
+  <data name="CredentialBitwardenSignIn" xml:space="preserve">
+    <value>使用 Bitwarden CLI 登入。Asura 只會在此面板開啟時讓保管庫維持解鎖狀態。</value>
+  </data>
   <data name="CredentialBrowserHint" xml:space="preserve">
     <value>請選擇此網站的登入資訊。</value>
   </data>
@@ -272,6 +281,9 @@
   </data>
   <data name="CredentialCodeTime" xml:space="preserve">
     <value>驗證碼將在 {seconds} 秒後到期。</value>
+  </data>
+  <data name="CredentialConnectFailed" xml:space="preserve">
+    <value>無法連線。請檢查網路和密碼管理工具，然後再試一次。</value>
   </data>
   <data name="CredentialConnections" xml:space="preserve">
     <value>連線…</value>
@@ -284,6 +296,12 @@
   </data>
   <data name="CredentialDeletePrompt" xml:space="preserve">
     <value>要從 Asura 刪除此登入資訊嗎？</value>
+  </data>
+  <data name="CredentialDisconnectPrompt" xml:space="preserve">
+    <value>要在此 Asura 設定檔的所有工作區中登出 Bitwarden 嗎？已儲存的登入資訊會保留連結。</value>
+  </data>
+  <data name="CredentialEmail" xml:space="preserve">
+    <value>電子郵件地址</value>
   </data>
   <data name="CredentialEntryCount" xml:space="preserve">
     <value>項目 · {count, number}</value>
@@ -299,6 +317,12 @@
   </data>
   <data name="CredentialFillUsername" xml:space="preserve">
     <value>填入使用者名稱</value>
+  </data>
+  <data name="CredentialFindHint" xml:space="preserve">
+    <value>選擇要連結的登入資訊。密碼仍會保留在密碼管理工具中。</value>
+  </data>
+  <data name="CredentialFindLogin" xml:space="preserve">
+    <value>尋找登入資訊</value>
   </data>
   <data name="CredentialFormHint" xml:space="preserve">
     <value>僅填入，不送出。網頁可以讀取這些值。</value>
@@ -320,6 +344,9 @@
   </data>
   <data name="CredentialKeepPassword" xml:space="preserve">
     <value>留空即可保留目前的密碼。</value>
+  </data>
+  <data name="CredentialKeepassChoose" xml:space="preserve">
+    <value>選擇資料庫並輸入其密碼片語，即可瀏覽登入資訊。</value>
   </data>
   <data name="CredentialLibrary" xml:space="preserve">
     <value>保管庫與項目</value>
@@ -369,6 +396,9 @@
   <data name="CredentialManualHint" xml:space="preserve">
     <value>填入此表單而不儲存登入資訊。</value>
   </data>
+  <data name="CredentialMasterPassword" xml:space="preserve">
+    <value>主密碼</value>
+  </data>
   <data name="CredentialMatchedSite" xml:space="preserve">
     <value>相符的網站</value>
   </data>
@@ -411,11 +441,17 @@
   <data name="CredentialOnlyLinked" xml:space="preserve">
     <value>僅顯示在 Asura 中連結的項目</value>
   </data>
+  <data name="CredentialOpenSite" xml:space="preserve">
+    <value>在瀏覽器面板中開啟 HTTPS 網站，即可尋找該網站的登入資訊。</value>
+  </data>
   <data name="CredentialOtpReview" xml:space="preserve">
     <value>填入驗證碼？</value>
   </data>
   <data name="CredentialOtpSecret" xml:space="preserve">
     <value>設定金鑰（Base32）</value>
+  </data>
+  <data name="CredentialPairHint" xml:space="preserve">
+    <value>在 KeePassXC 中開啟資料庫，啟用瀏覽器整合功能並核准連線。</value>
   </data>
   <data name="CredentialPasskey" xml:space="preserve">
     <value>在預設瀏覽器中使用通行密鑰</value>
@@ -447,6 +483,15 @@
   <data name="CredentialSearch" xml:space="preserve">
     <value>搜尋憑證</value>
   </data>
+  <data name="CredentialSearchHint" xml:space="preserve">
+    <value>依名稱或網站搜尋。Bitwarden 會傳送每筆相符項目的完整內容。Asura 只會保留你選取的登入資訊。</value>
+  </data>
+  <data name="CredentialSearchSite" xml:space="preserve">
+    <value>搜尋此網站</value>
+  </data>
+  <data name="CredentialServer" xml:space="preserve">
+    <value>伺服器</value>
+  </data>
   <data name="CredentialShowAll" xml:space="preserve">
     <value>顯示所有項目</value>
   </data>
@@ -456,6 +501,9 @@
   <data name="CredentialSiteHint" xml:space="preserve">
     <value>Asura 只會在此網站填入這組登入資訊。網頁可以讀取填入的值。</value>
   </data>
+  <data name="CredentialSiteLookupHint" xml:space="preserve">
+    <value>在 KeePassXC 中搜尋目前的網站。它可能會傳回多筆相符項目的密碼。Asura 會捨棄這些密碼，填寫時再要求所選項目的密碼。</value>
+  </data>
   <data name="CredentialSources" xml:space="preserve">
     <value>來源</value>
   </data>
@@ -464,6 +512,12 @@
   </data>
   <data name="CredentialStoreError" xml:space="preserve">
     <value>請檢查保管庫名稱和連線資訊。</value>
+  </data>
+  <data name="CredentialToolMissing" xml:space="preserve">
+    <value>請安裝密碼管理工具的命令列工具，然後再試一次。</value>
+  </data>
+  <data name="CredentialToolSetup" xml:space="preserve">
+    <value>設定 CLI…</value>
   </data>
   <data name="CredentialUnavailableManager" xml:space="preserve">
     <value>請安裝密碼管理器及其命令列工具，以連接此保管庫。</value>
@@ -477,11 +531,20 @@
   <data name="CredentialUnlock" xml:space="preserve">
     <value>解鎖</value>
   </data>
+  <data name="CredentialUnlockFailed" xml:space="preserve">
+    <value>無法解鎖保管庫。請檢查登入資訊，然後再試一次。</value>
+  </data>
   <data name="CredentialUseOnce" xml:space="preserve">
     <value>欄位</value>
   </data>
   <data name="CredentialUsedBy" xml:space="preserve">
     <value>使用此登入資訊的連線</value>
+  </data>
+  <data name="CredentialVerification" xml:space="preserve">
+    <value>驗證碼</value>
+  </data>
+  <data name="CredentialVerificationHint" xml:space="preserve">
+    <value>輸入驗證器 App 或電子郵件中的驗證碼，然後再試一次。</value>
   </data>
   <data name="CredentialWorkspaceOnly" xml:space="preserve">
     <value>僅限 {workspace}</value>

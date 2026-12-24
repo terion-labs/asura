@@ -240,6 +240,12 @@
   <data name="CredentialAccount" xml:space="preserve">
     <value>ID da conta</value>
   </data>
+  <data name="CredentialAccountChanged" xml:space="preserve">
+    <value>Esta conta não corresponde ao cofre guardado.</value>
+  </data>
+  <data name="CredentialAccountHint" xml:space="preserve">
+    <value>Ative a integração com a aplicação de computador no 1Password e atualize a lista de contas.</value>
+  </data>
   <data name="CredentialAddStore" xml:space="preserve">
     <value>Adicionar cofre</value>
   </data>
@@ -264,6 +270,9 @@
   <data name="CredentialBitwardenOpen" xml:space="preserve">
     <value>Abrir item no Bitwarden</value>
   </data>
+  <data name="CredentialBitwardenSignIn" xml:space="preserve">
+    <value>Inicie sessão com a CLI do Bitwarden. O Asura mantém o cofre desbloqueado apenas enquanto este painel estiver aberto.</value>
+  </data>
   <data name="CredentialBrowserHint" xml:space="preserve">
     <value>Escolha os dados de acesso a este site.</value>
   </data>
@@ -272,6 +281,9 @@
   </data>
   <data name="CredentialCodeTime" xml:space="preserve">
     <value>O código expira dentro de {seconds} s.</value>
+  </data>
+  <data name="CredentialConnectFailed" xml:space="preserve">
+    <value>Não foi possível estabelecer ligação. Verifique a rede e o gestor de palavras-passe e tente novamente.</value>
   </data>
   <data name="CredentialConnections" xml:space="preserve">
     <value>Ligações…</value>
@@ -284,6 +296,12 @@
   </data>
   <data name="CredentialDeletePrompt" xml:space="preserve">
     <value>Eliminar estes dados de acesso do Asura?</value>
+  </data>
+  <data name="CredentialDisconnectPrompt" xml:space="preserve">
+    <value>Terminar sessão no Bitwarden em todos os espaços de trabalho deste perfil do Asura? Os dados de acesso guardados continuarão associados.</value>
+  </data>
+  <data name="CredentialEmail" xml:space="preserve">
+    <value>Endereço de e-mail</value>
   </data>
   <data name="CredentialEntryCount" xml:space="preserve">
     <value>Entradas · {count, number}</value>
@@ -299,6 +317,12 @@
   </data>
   <data name="CredentialFillUsername" xml:space="preserve">
     <value>Preencher nome de utilizador</value>
+  </data>
+  <data name="CredentialFindHint" xml:space="preserve">
+    <value>Escolha os dados de acesso a associar. A palavra-passe permanece no gestor de palavras-passe.</value>
+  </data>
+  <data name="CredentialFindLogin" xml:space="preserve">
+    <value>Procurar dados de acesso</value>
   </data>
   <data name="CredentialFormHint" xml:space="preserve">
     <value>Preencher sem enviar. A página pode ler estes valores.</value>
@@ -320,6 +344,9 @@
   </data>
   <data name="CredentialKeepPassword" xml:space="preserve">
     <value>Deixe em branco para manter a palavra-passe atual.</value>
+  </data>
+  <data name="CredentialKeepassChoose" xml:space="preserve">
+    <value>Escolha uma base de dados e introduza a respetiva frase de acesso para consultar os dados de acesso.</value>
   </data>
   <data name="CredentialLibrary" xml:space="preserve">
     <value>Cofres e entradas</value>
@@ -369,6 +396,9 @@
   <data name="CredentialManualHint" xml:space="preserve">
     <value>Preencha este formulário sem guardar os dados de acesso.</value>
   </data>
+  <data name="CredentialMasterPassword" xml:space="preserve">
+    <value>Palavra-passe principal</value>
+  </data>
   <data name="CredentialMatchedSite" xml:space="preserve">
     <value>Site correspondente</value>
   </data>
@@ -411,11 +441,17 @@
   <data name="CredentialOnlyLinked" xml:space="preserve">
     <value>Só itens associados no Asura</value>
   </data>
+  <data name="CredentialOpenSite" xml:space="preserve">
+    <value>Abra um site HTTPS num painel do navegador para procurar os respetivos dados de acesso.</value>
+  </data>
   <data name="CredentialOtpReview" xml:space="preserve">
     <value>Preencher código?</value>
   </data>
   <data name="CredentialOtpSecret" xml:space="preserve">
     <value>Chave de configuração (Base32)</value>
+  </data>
+  <data name="CredentialPairHint" xml:space="preserve">
+    <value>Abra a base de dados no KeePassXC, ative a integração com o navegador e aprove a ligação no KeePassXC.</value>
   </data>
   <data name="CredentialPasskey" xml:space="preserve">
     <value>Usar uma chave de acesso no navegador predefinido</value>
@@ -447,6 +483,15 @@
   <data name="CredentialSearch" xml:space="preserve">
     <value>Pesquisar credenciais</value>
   </data>
+  <data name="CredentialSearchHint" xml:space="preserve">
+    <value>Pesquise por nome ou site. O Bitwarden envia o conteúdo integral de cada resultado. O Asura guarda apenas os dados de acesso que escolher.</value>
+  </data>
+  <data name="CredentialSearchSite" xml:space="preserve">
+    <value>Pesquisar este site</value>
+  </data>
+  <data name="CredentialServer" xml:space="preserve">
+    <value>Servidor</value>
+  </data>
   <data name="CredentialShowAll" xml:space="preserve">
     <value>Mostrar todas as entradas</value>
   </data>
@@ -456,6 +501,9 @@
   <data name="CredentialSiteHint" xml:space="preserve">
     <value>O Asura só preenche estes dados de acesso neste site. A página pode ler os valores preenchidos.</value>
   </data>
+  <data name="CredentialSiteLookupHint" xml:space="preserve">
+    <value>Pesquise o site atual no KeePassXC. Este pode devolver palavras-passe de vários resultados. O Asura descarta-as e volta a pedir a palavra-passe selecionada ao preencher o formulário.</value>
+  </data>
   <data name="CredentialSources" xml:space="preserve">
     <value>Origens</value>
   </data>
@@ -464,6 +512,12 @@
   </data>
   <data name="CredentialStoreError" xml:space="preserve">
     <value>Verifique o nome do cofre e os dados da ligação.</value>
+  </data>
+  <data name="CredentialToolMissing" xml:space="preserve">
+    <value>Instale a ferramenta de linha de comandos do gestor de palavras-passe e tente novamente.</value>
+  </data>
+  <data name="CredentialToolSetup" xml:space="preserve">
+    <value>Configurar a CLI…</value>
   </data>
   <data name="CredentialUnavailableManager" xml:space="preserve">
     <value>Instale o gestor de palavras-passe e a respetiva ferramenta de linha de comandos para ligar este cofre.</value>
@@ -477,11 +531,20 @@
   <data name="CredentialUnlock" xml:space="preserve">
     <value>Desbloquear</value>
   </data>
+  <data name="CredentialUnlockFailed" xml:space="preserve">
+    <value>Não foi possível desbloquear o cofre. Verifique os dados de acesso e tente novamente.</value>
+  </data>
   <data name="CredentialUseOnce" xml:space="preserve">
     <value>Campo</value>
   </data>
   <data name="CredentialUsedBy" xml:space="preserve">
     <value>Usado por</value>
+  </data>
+  <data name="CredentialVerification" xml:space="preserve">
+    <value>Código de verificação</value>
+  </data>
+  <data name="CredentialVerificationHint" xml:space="preserve">
+    <value>Introduza o código da aplicação de autenticação ou do e-mail e tente novamente.</value>
   </data>
   <data name="CredentialWorkspaceOnly" xml:space="preserve">
     <value>Apenas {workspace}</value>

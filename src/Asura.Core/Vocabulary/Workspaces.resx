@@ -278,6 +278,14 @@
     <value>Account ID</value>
     <comment>Account identifier used to select a 1Password account</comment>
   </data>
+  <data name="CredentialAccountChanged" xml:space="preserve">
+    <value>This account doesn’t match the saved store.</value>
+    <comment>Warning when the current account differs from the one associated with the saved store</comment>
+  </data>
+  <data name="CredentialAccountHint" xml:space="preserve">
+    <value>Enable desktop integration in 1Password, then refresh the account list.</value>
+    <comment>Instructions for listing accounts through the 1Password desktop app</comment>
+  </data>
   <data name="CredentialAddStore" xml:space="preserve">
     <value>Add Store</value>
     <comment>Button to add a named store to the credential library</comment>
@@ -310,6 +318,10 @@
     <value>Open item in Bitwarden</value>
     <comment>Button to open the selected item in the Bitwarden web vault</comment>
   </data>
+  <data name="CredentialBitwardenSignIn" xml:space="preserve">
+    <value>Sign in with the Bitwarden CLI. Asura keeps the vault unlocked only while this drawer is open.</value>
+    <comment>Explanation of the lifetime of a Bitwarden sign-in in the credentials drawer</comment>
+  </data>
   <data name="CredentialBrowserHint" xml:space="preserve">
     <value>Choose a login for this site.</value>
     <comment>Prompt above the matching saved logins for the active website</comment>
@@ -321,6 +333,10 @@
   <data name="CredentialCodeTime" xml:space="preserve">
     <value>Code expires in {seconds} s.</value>
     <comment>Countdown in the one-time code review, seconds is the remaining time in seconds</comment>
+  </data>
+  <data name="CredentialConnectFailed" xml:space="preserve">
+    <value>Couldn’t connect. Check your network and password manager, then try again.</value>
+    <comment>Error while connecting to a password manager</comment>
   </data>
   <data name="CredentialConnections" xml:space="preserve">
     <value>Connections…</value>
@@ -337,6 +353,14 @@
   <data name="CredentialDeletePrompt" xml:space="preserve">
     <value>Delete this login from Asura?</value>
     <comment>Confirmation before deleting a saved login</comment>
+  </data>
+  <data name="CredentialDisconnectPrompt" xml:space="preserve">
+    <value>Sign out of Bitwarden for all workspaces in this Asura profile? Saved logins will remain linked.</value>
+    <comment>Confirmation before signing out of the Bitwarden account shared by all workspaces in this Asura profile</comment>
+  </data>
+  <data name="CredentialEmail" xml:space="preserve">
+    <value>Email address</value>
+    <comment>Field for the email address used to sign in to a password manager</comment>
   </data>
   <data name="CredentialEntryCount" xml:space="preserve">
     <value>Entries · {count, number}</value>
@@ -357,6 +381,14 @@
   <data name="CredentialFillUsername" xml:space="preserve">
     <value>Fill Username</value>
     <comment>Action to fill the username field on the active page</comment>
+  </data>
+  <data name="CredentialFindHint" xml:space="preserve">
+    <value>Choose a login to link. Its password stays in the password manager.</value>
+    <comment>Prompt when choosing a login from a password manager</comment>
+  </data>
+  <data name="CredentialFindLogin" xml:space="preserve">
+    <value>Find Login</value>
+    <comment>Button to search a connected password manager for an existing login</comment>
   </data>
   <data name="CredentialFormHint" xml:space="preserve">
     <value>Fill without submitting. The page can read these values.</value>
@@ -385,6 +417,10 @@
   <data name="CredentialKeepPassword" xml:space="preserve">
     <value>Leave blank to keep the current password.</value>
     <comment>Password field hint while editing an existing login</comment>
+  </data>
+  <data name="CredentialKeepassChoose" xml:space="preserve">
+    <value>Choose a database and enter its passphrase to browse logins.</value>
+    <comment>Prompt when opening a KeePass database in the credentials drawer</comment>
   </data>
   <data name="CredentialLibrary" xml:space="preserve">
     <value>Stores &amp; Entries</value>
@@ -450,6 +486,10 @@
     <value>Fill this form without saving the login.</value>
     <comment>Hint for manual form completion</comment>
   </data>
+  <data name="CredentialMasterPassword" xml:space="preserve">
+    <value>Master password</value>
+    <comment>Password field for unlocking a Bitwarden vault</comment>
+  </data>
   <data name="CredentialMatchedSite" xml:space="preserve">
     <value>Matching site</value>
     <comment>Label for the website matching a saved login</comment>
@@ -506,6 +546,10 @@
     <value>Only items linked in Asura</value>
     <comment>Describes an external source whose entries must be linked individually</comment>
   </data>
+  <data name="CredentialOpenSite" xml:space="preserve">
+    <value>Open an HTTPS site in a browser panel to look up its logins.</value>
+    <comment>Prompt when no secure website is available for a KeePassXC lookup</comment>
+  </data>
   <data name="CredentialOtpReview" xml:space="preserve">
     <value>Fill code?</value>
     <comment>Confirmation heading before filling a one-time code on a website</comment>
@@ -513,6 +557,10 @@
   <data name="CredentialOtpSecret" xml:space="preserve">
     <value>Setup key (Base32)</value>
     <comment>Field for the Base32 setup key used to generate one-time codes</comment>
+  </data>
+  <data name="CredentialPairHint" xml:space="preserve">
+    <value>Open your database in KeePassXC, enable browser integration, and approve the connection there.</value>
+    <comment>Instructions for pairing Asura with the KeePassXC desktop app</comment>
   </data>
   <data name="CredentialPasskey" xml:space="preserve">
     <value>Use a passkey in your default browser</value>
@@ -554,6 +602,18 @@
     <value>Search credentials</value>
     <comment>Placeholder for the search field in the credential library</comment>
   </data>
+  <data name="CredentialSearchHint" xml:space="preserve">
+    <value>Search by name or website. Bitwarden sends each matching item in full. Asura keeps only the login details you choose.</value>
+    <comment>Explains what Bitwarden returns for a search and what Asura retains</comment>
+  </data>
+  <data name="CredentialSearchSite" xml:space="preserve">
+    <value>Search This Site</value>
+    <comment>Button to find saved logins for the current website</comment>
+  </data>
+  <data name="CredentialServer" xml:space="preserve">
+    <value>Server</value>
+    <comment>Field for the Bitwarden server address</comment>
+  </data>
   <data name="CredentialShowAll" xml:space="preserve">
     <value>Show All Entries</value>
     <comment>Button that clears the current filter and displays the complete library</comment>
@@ -566,6 +626,10 @@
     <value>Asura fills this login only on this site. The page can read filled values.</value>
     <comment>Site restriction and disclosure on the login details page</comment>
   </data>
+  <data name="CredentialSiteLookupHint" xml:space="preserve">
+    <value>Search KeePassXC for the current site. It may return passwords for several matches. Asura discards them and requests the selected password again when you fill.</value>
+    <comment>Explains how the KeePassXC browser integration handles passwords when looking up matching logins</comment>
+  </data>
   <data name="CredentialSources" xml:space="preserve">
     <value>Sources</value>
     <comment>Heading above the credential stores in the library sidebar</comment>
@@ -577,6 +641,14 @@
   <data name="CredentialStoreError" xml:space="preserve">
     <value>Check the store name and connection details.</value>
     <comment>Error when a credential store cannot be configured</comment>
+  </data>
+  <data name="CredentialToolMissing" xml:space="preserve">
+    <value>Install the password manager’s command-line tool, then try again.</value>
+    <comment>Prompt when Asura cannot find the password manager’s command-line tool</comment>
+  </data>
+  <data name="CredentialToolSetup" xml:space="preserve">
+    <value>Set Up CLI…</value>
+    <comment>Button to open setup instructions for the password manager’s command-line tool</comment>
   </data>
   <data name="CredentialUnavailableManager" xml:space="preserve">
     <value>Install the password manager and its command-line tool to connect this store.</value>
@@ -594,6 +666,10 @@
     <value>Unlock</value>
     <comment>Button to unlock a selected credential store</comment>
   </data>
+  <data name="CredentialUnlockFailed" xml:space="preserve">
+    <value>Couldn’t unlock the store. Check your sign-in details and try again.</value>
+    <comment>Error when the password manager cannot unlock a store</comment>
+  </data>
   <data name="CredentialUseOnce" xml:space="preserve">
     <value>Field</value>
     <comment>Label for choosing which sign-in field to fill</comment>
@@ -601,6 +677,14 @@
   <data name="CredentialUsedBy" xml:space="preserve">
     <value>Used by</value>
     <comment>Heading above the connections using this login</comment>
+  </data>
+  <data name="CredentialVerification" xml:space="preserve">
+    <value>Verification code</value>
+    <comment>Field for the code used to sign in to the password manager</comment>
+  </data>
+  <data name="CredentialVerificationHint" xml:space="preserve">
+    <value>Enter the code from your authenticator app or email, then try again.</value>
+    <comment>Prompt when the password manager asks for a verification code</comment>
   </data>
   <data name="CredentialWorkspaceOnly" xml:space="preserve">
     <value>{workspace} only</value>

@@ -16,7 +16,8 @@ public sealed partial class CredentialDrawer
 
     private static string ProviderName(CredentialFieldProvider? provider) => provider switch
     {
-        CredentialFieldProvider.KeePassXc => WorkspacesText.CredentialKeePass,
+        CredentialFieldProvider.KeePassXc => WorkspacesText.CredentialKeePass + " · " + CommonText.File,
+        CredentialFieldProvider.KeePassBrowser => WorkspacesText.CredentialKeePass + " · " + ShellText.MainBrowserTitle,
         CredentialFieldProvider.OnePassword => WorkspacesText.CredentialOnePassword,
         CredentialFieldProvider.Bitwarden => WorkspacesText.CredentialBitwarden,
         _ => PlatformTerms.SecretStore,
@@ -129,7 +130,7 @@ public sealed partial class CredentialDrawer
 
     private void OnSearch(object? sender, TextChangedEventArgs args)
     {
-        if (!_rendering && _request is not null && !Editor.IsVisible && !StoreEditor.IsVisible && !ConnectionReview.IsVisible && Library.IsVisible && !_returnToViewer)
+        if (!_rendering && _request is not null && !Editor.IsVisible && !StoreEditor.IsVisible && !ConnectionReview.IsVisible && !DirectoryPanel.IsVisible && Library.IsVisible && !_returnToViewer)
         {
 
             RenderRows();
@@ -210,6 +211,8 @@ public sealed partial class CredentialDrawer
                 _ => WorkspacesText.CredentialShowingUnlocked,
             };
             LockedSources.ItemsSource = _manage ? null : _sources.Where(row => row.Locked).ToArray();
+            FindRemote.IsVisible = !locked && !_wide && _sources.Any(IsSearchable)
+                && (!_manage || _filter?.Store?.Provider is null);
             var site = !_manage && request.Destination is { Profile: null };
             TargetCard.IsVisible = !_manage && request.Destination is not null;
             var noForm = _actions is { Password: false, Username: false, OneTimeCode: false };
@@ -271,7 +274,7 @@ public sealed partial class CredentialDrawer
             Add.Content = QuickAddTag();
             ToolTip.SetTip(QuickAdd, Add.Content);
             Avalonia.Automation.AutomationProperties.SetName(QuickAdd, QuickAddTag());
-            if (_wide && !Editor.IsVisible && !StoreEditor.IsVisible && !ConnectionReview.IsVisible)
+            if (_wide && !Editor.IsVisible && !StoreEditor.IsVisible && !ConnectionReview.IsVisible && !DirectoryPanel.IsVisible)
             {
                 if (rows.Count > 0)
                 {
@@ -293,8 +296,12 @@ public sealed partial class CredentialDrawer
         }
     }
 
-    private string QuickAddTag() => _filter?.Store?.Provider is null
-        ? WorkspacesText.CredentialNewLogin : WorkspacesText.CredentialLinkLogin;
+    private string QuickAddTag() => _filter?.Store switch
+    {
+        { Provider: CredentialFieldProvider.Bitwarden, Source.Length: 0, IsImplicit: false } => CommonText.Connect,
+        { Provider: not null } => WorkspacesText.CredentialFindLogin,
+        _ => WorkspacesText.CredentialNewLogin,
+    };
 
     private void ShowStoreInfo()
     {
@@ -302,8 +309,14 @@ public sealed partial class CredentialDrawer
         StoreTile.Symbol = _filter?.Icon ?? FluentIcons.Common.Symbol.Key;
         StoreTitle.Text = _filter?.Name ?? (_favorites ? WorkspacesText.IconHeart : WorkspacesText.CredentialAllEntries);
         StoreDescription.Text = store is null ? _sources.Length == 0 ? WorkspacesText.CredentialNoStores : string.Empty
-            : string.Join(" · ", ProviderName(store.Provider), ScopeName(store.Owner)) +
-                (store.Source.Length == 0 ? string.Empty : Environment.NewLine + store.Source);
+            : string.Join(" · ", ProviderName(store.Provider), ScopeName(store.Owner));
+        StoreHelper.Text = store switch
+        {
+            { Provider: CredentialFieldProvider.Bitwarden, Source.Length: 0 } => WorkspacesText.CredentialBitwardenSignIn,
+            { Provider: CredentialFieldProvider.KeePassBrowser } => WorkspacesText.CredentialSiteLookupHint,
+            { Provider: not null } => WorkspacesText.CredentialFindHint,
+            _ => string.Empty,
+        };
         Breadcrumb.Text = ListTitle.Text;
         UnlockSource.IsVisible = _filter?.Locked == true;
         StoreAdd.IsVisible = !UnlockSource.IsVisible;
@@ -315,6 +328,7 @@ public sealed partial class CredentialDrawer
         {
             StoreDescription.Text = WorkspacesText.CredentialNoEntry;
         }
+        StoreHelper.IsVisible = !UnlockSource.IsVisible && !string.IsNullOrEmpty(StoreHelper.Text);
         StoreAdd.Content = QuickAddTag();
         RemoveStore.IsVisible = store is { IsImplicit: false } && _filter is { Count: 0, Locked: false };
         RemoveStore.Content = WorkspacesText.CredentialRemoveStore;
@@ -332,6 +346,7 @@ public sealed partial class CredentialDrawer
         }
 
         ClearDetail();
+        ForgetAccess();
         stores.Locked -= OnLocked;
         try
         {

@@ -38,7 +38,8 @@ public sealed partial class WorkspaceCredentials
     }
 
     private static string StoreSource(CredentialRegistration item) =>
-        item.Provider == CredentialFieldProvider.Bitwarden ? string.Empty : item.Source;
+        item.Provider == CredentialFieldProvider.Bitwarden && !BitwardenAccount.TryParse(item.Source, out _, out _)
+            ? string.Empty : item.Source;
 
     public async Task<IReadOnlyList<CredentialStore>?> ListStoresAsync(WorkspaceId? workspace, CancellationToken cancellationToken) =>
         (await ListCatalogAsync(workspace, cancellationToken).ConfigureAwait(false))?.Stores;
@@ -48,10 +49,15 @@ public sealed partial class WorkspaceCredentials
 
     public async Task<CredentialStore?> AddStoreAsync(WorkspaceId? workspace, bool global, string name,
         CredentialFieldProvider? provider, string source, CancellationToken cancellationToken)
+        => await AddStoreAsync(workspace, global, name, provider, source, null, cancellationToken).ConfigureAwait(false);
+
+    public async Task<CredentialStore?> AddStoreAsync(WorkspaceId? workspace, bool global, string name,
+        CredentialFieldProvider? provider, string source, SecretMaterial? pairing, CancellationToken cancellationToken)
     {
         using var session = Session(cancellationToken);
         var store = new CredentialStore(SecretRef.New(), global ? null : workspace, name, provider, source);
-        if (!global && workspace is null || !ValidStore(store) || !await EnterAsync(session.Token).ConfigureAwait(false))
+        if ((provider == CredentialFieldProvider.KeePassBrowser) != (pairing is not null)
+            || !global && workspace is null || !ValidStore(store) || !await EnterAsync(session.Token).ConfigureAwait(false))
         {
             return null;
         }
@@ -61,8 +67,27 @@ public sealed partial class WorkspaceCredentials
             var scope = Scope(store.Owner);
             using var metadata = SecretMaterial.TakeOwnership(
                 JsonSerializer.SerializeToUtf8Bytes(store, CredentialJsonContext.Default.CredentialStore));
-            return await CreateAsync(vault, new(store.Id, StoreLabel, SecretKind.Other, scope, Purpose(scope)),
-                metadata, session.Token).ConfigureAwait(false) && !session.IsCancellationRequested ? store : null;
+            if (pairing is not null && !await CreateAsync(Passwords,
+                    new(PairingId(store.Id), "asura-keepass-pairing-v1", SecretKind.Token, scope, Purpose(scope)),
+                    pairing, session.Token).ConfigureAwait(false))
+            {
+                return null;
+            }
+
+            var created = false;
+            try
+            {
+                created = await CreateAsync(vault, new(store.Id, StoreLabel, SecretKind.Other, scope, Purpose(scope)),
+                    metadata, session.Token).ConfigureAwait(false);
+                return created && !session.IsCancellationRequested ? store : null;
+            }
+            finally
+            {
+                if (pairing is not null && !created)
+                {
+                    _ = await DeleteAsync(Passwords, PairingId(store.Id), scope, CancellationToken.None).ConfigureAwait(false);
+                }
+            }
         }
         finally
         {
@@ -85,7 +110,9 @@ public sealed partial class WorkspaceCredentials
             var catalog = new Catalog();
             return await AppendAsync(store.Owner, catalog, session.Token).ConfigureAwait(false)
                 && catalog.Stores.Contains(store) && !catalog.Entries.Any(entry => StoreIdFor(entry) == store.Id)
-                && await DeleteAsync(vault, store.Id, Scope(store.Owner), session.Token).ConfigureAwait(false);
+                && (store.Provider != CredentialFieldProvider.KeePassBrowser || await DeleteAsync(Passwords, PairingId(store.Id),
+                    Scope(store.Owner), session.Token).ConfigureAwait(false))
+                && await DeleteAsync(vault, store.Id, Scope(store.Owner), CancellationToken.None).ConfigureAwait(false);
         }
         finally
         {
@@ -104,7 +131,10 @@ public sealed partial class WorkspaceCredentials
         const string id = "aaaaaaaaaaaaaaaaaaaaaaaaaa";
         return store.Provider switch
         {
-            null or CredentialFieldProvider.Bitwarden => store.Source is { Length: 0 },
+            null => store.Source is { Length: 0 },
+            CredentialFieldProvider.Bitwarden => store.Source is { Length: 0 } || BitwardenAccount.TryParse(store.Source, out _, out _),
+            CredentialFieldProvider.KeePassBrowser => ValidText(store.Source, 256) && reader.CanRead(
+                new(CredentialFieldProvider.KeePassBrowser, CredentialFieldKind.Password, store.Source, "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa")),
             CredentialFieldProvider.OnePassword or CredentialFieldProvider.KeePassXc =>
                 ValidText(store.Source, 2048) && reader.CanRead(new(store.Provider.Value, CredentialFieldKind.Password,
                     store.Source, store.Provider == CredentialFieldProvider.OnePassword ? id + "/" + id : "entry")),
@@ -203,7 +233,8 @@ public sealed partial class WorkspaceCredentials
     }
 
     private static bool Matches(CredentialStore store, CredentialRegistration item) =>
-        store.Provider == item.Provider && string.Equals(store.Source, StoreSource(item), StringComparison.Ordinal);
+        store.Provider == item.Provider && (string.Equals(store.Source, StoreSource(item), StringComparison.Ordinal)
+            || store.Provider == CredentialFieldProvider.Bitwarden && BitwardenItemLink.Create(item.Source, item.Entry) is not null);
 
     private async Task<CredentialStore?> StoreAsync(WorkspaceId? owner, SecretRef id, CancellationToken token)
     {

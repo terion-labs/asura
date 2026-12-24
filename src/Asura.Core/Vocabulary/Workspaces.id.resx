@@ -240,6 +240,12 @@
   <data name="CredentialAccount" xml:space="preserve">
     <value>ID akun</value>
   </data>
+  <data name="CredentialAccountChanged" xml:space="preserve">
+    <value>Akun ini tidak cocok dengan brankas yang disimpan.</value>
+  </data>
+  <data name="CredentialAccountHint" xml:space="preserve">
+    <value>Aktifkan integrasi aplikasi desktop di 1Password, lalu muat ulang daftar akun.</value>
+  </data>
   <data name="CredentialAddStore" xml:space="preserve">
     <value>Tambah brankas</value>
   </data>
@@ -264,6 +270,9 @@
   <data name="CredentialBitwardenOpen" xml:space="preserve">
     <value>Buka item di Bitwarden</value>
   </data>
+  <data name="CredentialBitwardenSignIn" xml:space="preserve">
+    <value>Login dengan CLI Bitwarden. Asura hanya membiarkan brankas tidak terkunci selama panel ini terbuka.</value>
+  </data>
   <data name="CredentialBrowserHint" xml:space="preserve">
     <value>Pilih data login untuk situs ini.</value>
   </data>
@@ -272,6 +281,9 @@
   </data>
   <data name="CredentialCodeTime" xml:space="preserve">
     <value>Kode kedaluwarsa dalam {seconds} dtk.</value>
+  </data>
+  <data name="CredentialConnectFailed" xml:space="preserve">
+    <value>Tidak dapat terhubung. Periksa jaringan dan pengelola kata sandi Anda, lalu coba lagi.</value>
   </data>
   <data name="CredentialConnections" xml:space="preserve">
     <value>Koneksi…</value>
@@ -284,6 +296,12 @@
   </data>
   <data name="CredentialDeletePrompt" xml:space="preserve">
     <value>Hapus data login ini dari Asura?</value>
+  </data>
+  <data name="CredentialDisconnectPrompt" xml:space="preserve">
+    <value>Keluar dari Bitwarden di semua ruang kerja dalam profil Asura ini? Login yang disimpan akan tetap tertaut.</value>
+  </data>
+  <data name="CredentialEmail" xml:space="preserve">
+    <value>Alamat email</value>
   </data>
   <data name="CredentialEntryCount" xml:space="preserve">
     <value>Entri · {count, number}</value>
@@ -299,6 +317,12 @@
   </data>
   <data name="CredentialFillUsername" xml:space="preserve">
     <value>Isi nama pengguna</value>
+  </data>
+  <data name="CredentialFindHint" xml:space="preserve">
+    <value>Pilih login yang akan ditautkan. Kata sandinya tetap berada di pengelola kata sandi.</value>
+  </data>
+  <data name="CredentialFindLogin" xml:space="preserve">
+    <value>Cari login</value>
   </data>
   <data name="CredentialFormHint" xml:space="preserve">
     <value>Isi tanpa mengirim. Halaman dapat membaca nilai ini.</value>
@@ -320,6 +344,9 @@
   </data>
   <data name="CredentialKeepPassword" xml:space="preserve">
     <value>Kosongkan untuk mempertahankan kata sandi saat ini.</value>
+  </data>
+  <data name="CredentialKeepassChoose" xml:space="preserve">
+    <value>Pilih database dan masukkan frasa sandinya untuk melihat daftar login.</value>
   </data>
   <data name="CredentialLibrary" xml:space="preserve">
     <value>Brankas dan entri</value>
@@ -369,6 +396,9 @@
   <data name="CredentialManualHint" xml:space="preserve">
     <value>Isi formulir ini tanpa menyimpan data login.</value>
   </data>
+  <data name="CredentialMasterPassword" xml:space="preserve">
+    <value>Kata sandi utama</value>
+  </data>
   <data name="CredentialMatchedSite" xml:space="preserve">
     <value>Situs yang cocok</value>
   </data>
@@ -411,11 +441,17 @@
   <data name="CredentialOnlyLinked" xml:space="preserve">
     <value>Hanya item yang ditautkan di Asura</value>
   </data>
+  <data name="CredentialOpenSite" xml:space="preserve">
+    <value>Buka situs HTTPS di panel browser untuk mencari data login situs tersebut.</value>
+  </data>
   <data name="CredentialOtpReview" xml:space="preserve">
     <value>Isi kode?</value>
   </data>
   <data name="CredentialOtpSecret" xml:space="preserve">
     <value>Kunci penyiapan (Base32)</value>
+  </data>
+  <data name="CredentialPairHint" xml:space="preserve">
+    <value>Buka database di KeePassXC, aktifkan integrasi browser, lalu setujui koneksi di sana.</value>
   </data>
   <data name="CredentialPasskey" xml:space="preserve">
     <value>Gunakan kunci sandi di browser default</value>
@@ -447,6 +483,15 @@
   <data name="CredentialSearch" xml:space="preserve">
     <value>Cari kredensial</value>
   </data>
+  <data name="CredentialSearchHint" xml:space="preserve">
+    <value>Cari berdasarkan nama atau situs web. Bitwarden mengirim setiap hasil yang cocok secara lengkap. Asura hanya menyimpan data login yang Anda pilih.</value>
+  </data>
+  <data name="CredentialSearchSite" xml:space="preserve">
+    <value>Cari situs ini</value>
+  </data>
+  <data name="CredentialServer" xml:space="preserve">
+    <value>Server</value>
+  </data>
   <data name="CredentialShowAll" xml:space="preserve">
     <value>Tampilkan semua entri</value>
   </data>
@@ -456,6 +501,9 @@
   <data name="CredentialSiteHint" xml:space="preserve">
     <value>Asura hanya mengisi data login ini di situs ini. Halaman dapat membaca nilai yang diisi.</value>
   </data>
+  <data name="CredentialSiteLookupHint" xml:space="preserve">
+    <value>Cari situs saat ini di KeePassXC. KeePassXC dapat mengirim kata sandi dari beberapa hasil yang cocok. Asura membuangnya dan meminta kembali kata sandi yang dipilih saat Anda mengisi formulir.</value>
+  </data>
   <data name="CredentialSources" xml:space="preserve">
     <value>Sumber</value>
   </data>
@@ -464,6 +512,12 @@
   </data>
   <data name="CredentialStoreError" xml:space="preserve">
     <value>Periksa nama brankas dan detail koneksi.</value>
+  </data>
+  <data name="CredentialToolMissing" xml:space="preserve">
+    <value>Instal alat baris perintah pengelola kata sandi, lalu coba lagi.</value>
+  </data>
+  <data name="CredentialToolSetup" xml:space="preserve">
+    <value>Atur CLI…</value>
   </data>
   <data name="CredentialUnavailableManager" xml:space="preserve">
     <value>Instal pengelola kata sandi dan alat baris perintahnya untuk menghubungkan brankas ini.</value>
@@ -477,11 +531,20 @@
   <data name="CredentialUnlock" xml:space="preserve">
     <value>Buka kunci</value>
   </data>
+  <data name="CredentialUnlockFailed" xml:space="preserve">
+    <value>Tidak dapat membuka kunci brankas. Periksa data login Anda dan coba lagi.</value>
+  </data>
   <data name="CredentialUseOnce" xml:space="preserve">
     <value>Kolom</value>
   </data>
   <data name="CredentialUsedBy" xml:space="preserve">
     <value>Digunakan oleh</value>
+  </data>
+  <data name="CredentialVerification" xml:space="preserve">
+    <value>Kode verifikasi</value>
+  </data>
+  <data name="CredentialVerificationHint" xml:space="preserve">
+    <value>Masukkan kode dari aplikasi autentikator atau email Anda, lalu coba lagi.</value>
   </data>
   <data name="CredentialWorkspaceOnly" xml:space="preserve">
     <value>Hanya {workspace}</value>

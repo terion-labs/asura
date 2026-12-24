@@ -16,6 +16,7 @@ public sealed partial class CredentialDrawer
         1 => CredentialFieldProvider.KeePassXc,
         2 => CredentialFieldProvider.OnePassword,
         3 => CredentialFieldProvider.Bitwarden,
+        4 => CredentialFieldProvider.KeePassBrowser,
         _ => null,
     };
 
@@ -32,37 +33,7 @@ public sealed partial class CredentialDrawer
             return;
         }
 
-        ClearDetail();
-        StoreEditor.IsVisible = true;
-        StoreScope.SelectedIndex = request.Owner.HasValue ? 0 : 1;
-        Provider.SelectedIndex = 0;
-        ConfigureSource();
-        ArrangePanes();
-        StoreName.Focus();
-    }
-
-    private void OnProvider(object? sender, SelectionChangedEventArgs args)
-    {
-        if (_request is not null && StoreEditor.IsVisible)
-        {
-            ConfigureSource();
-        }
-    }
-
-    private void ConfigureSource()
-    {
-        SourceInput.Clear();
-        StoreName.PlaceholderText = ProviderName(Manager);
-        Browse.IsVisible = Manager == CredentialFieldProvider.KeePassXc;
-        SourceRow.IsVisible = Browse.IsVisible || Manager == CredentialFieldProvider.OnePassword;
-        Prompt(SourceInput, SourceLabel, Browse.IsVisible ? CommonText.File : WorkspacesText.CredentialAccount);
-        var missing = Manager is { } provider && _stores?.IsAvailable(provider) != true;
-        SetupHint.Text = _stores?.CanPersist != true ? ConnectionsText.CredentialStorageUnavailable
-            : missing ? WorkspacesText.CredentialUnavailableManager
-            : Manager == CredentialFieldProvider.Bitwarden ? WorkspacesText.CredentialBitwardenHint : string.Empty;
-        SetupHint.IsVisible = !string.IsNullOrEmpty(SetupHint.Text);
-        SaveStore.IsEnabled = _stores?.CanPersist == true && !missing;
-        Message(string.Empty);
+        StartEnrollment(null, request);
     }
 
     private async void OnBrowse(object? sender, RoutedEventArgs args) => await RunAsync(async request =>
@@ -87,35 +58,6 @@ public sealed partial class CredentialDrawer
         }
     });
 
-    private async void OnSaveStore(object? sender, RoutedEventArgs args) => await RunAsync(async request =>
-    {
-        var name = string.IsNullOrWhiteSpace(StoreName.Text) ? ProviderName(Manager) : StoreName.Text.Trim();
-        var source = SourceRow.IsVisible ? SourceInput.Text?.Trim() ?? string.Empty : string.Empty;
-        var global = StoreScope.SelectedIndex == 1;
-        if (_stores is not { CanPersist: true } stores || StoreScope.SelectedIndex < 0
-            || _sources.Any(row => row.Store?.Owner.HasValue == !global && string.Equals(row.Name, name, StringComparison.OrdinalIgnoreCase))
-            || await stores.AddStoreAsync(request.Owner, global, name, Manager, source, request.Token) is not { } added)
-        {
-            if (request.IsCurrent)
-            {
-                Message(WorkspacesText.CredentialStoreError);
-            }
-
-            return;
-        }
-
-        if (request.IsCurrent)
-        {
-            await RefreshAsync(request);
-            if (request.IsCurrent && _sources.FirstOrDefault(row => row.Store == added) is { } created)
-            {
-                _manage = true;
-                ChangeFilter(created, false);
-                Message(CommonText.Saved);
-            }
-        }
-    });
-
     private async void OnRemoveStore(object? sender, RoutedEventArgs args)
     {
         if (!_confirmRemoval)
@@ -131,6 +73,7 @@ public sealed partial class CredentialDrawer
             if (_stores is not null && _filter?.Store is { } store
                 && await _stores.RemoveStoreAsync(request.Owner, store, request.Token) && request.IsCurrent)
             {
+                ForgetAccess();
                 await RefreshAsync(request);
                 if (request.IsCurrent)
                 {
@@ -144,18 +87,38 @@ public sealed partial class CredentialDrawer
         });
     }
 
-    private void OnAdd(object? sender, RoutedEventArgs args) => OpenEditor(null);
+    private void OnAdd(object? sender, RoutedEventArgs args)
+    {
+        if (_filter?.Store?.Provider is not null)
+        {
+            ShowDirectory(_filter);
+            return;
+        }
+
+        OpenEditor(null);
+    }
 
     private void OnEdit(object? sender, RoutedEventArgs args)
     {
-        OpenEditor(_selected);
+        if (_selected is { } target && _stores?.IsSiteMatch(target) == true && StoreFor(target) is { } source)
+        {
+            var item = target.Registration;
+            _manage = _returnToViewer;
+            _returnToViewer = false;
+            OpenEditor(null, source, new(item.Entry, item.Label, item.Username, item.Destination.Authority));
+        }
+        else
+        {
+            OpenEditor(_selected);
+        }
+
         if (ReferenceEquals(sender, AddUsername))
         {
             Username.Focus();
         }
     }
 
-    private void OpenEditor(WorkspaceCredential? selected)
+    private void OpenEditor(WorkspaceCredential? selected, CredentialStoreRow? chosen = null, CredentialCandidate? candidate = null)
     {
         if (_request is not { IsCurrent: true } request || _busy)
         {
@@ -169,29 +132,38 @@ public sealed partial class CredentialDrawer
         var destination = item?.Destination ?? request.Destination;
         var db = destination?.Profile is not null;
         Editor.IsVisible = true;
-        var source = selected is null ? _filter : StoreFor(selected);
+        _candidate = candidate;
+        var source = selected is null ? chosen ?? _filter : StoreFor(selected);
         Scope.SelectedIndex = request.Owner.HasValue ? 0 : 1;
-        var choices = _sources.Where(row => !row.Locked && (row == source || row.Store?.Provider is not { } provider || _stores?.IsAvailable(provider) == true)).ToList();
-        if (choices.Count == 0)
+        var choices = _sources.Where(row => !row.Locked && (row == source || row.Store?.Provider is null || IsSearchable(row)))
+            .OrderBy(row => !row.Local).ToList();
+        if (!_sources.Any(row => row.Local))
         {
             // First login provisions the local store in the explicitly displayed scope.
-            choices.Add(new(null, PlatformTerms.SecretStore, string.Empty, 0));
+            choices.Insert(0, new(null, PlatformTerms.SecretStore, string.Empty, 0));
+        }
+
+        if (choices.Count == 0)
+        {
+            ShowLibrary();
+            Message(WorkspacesText.CredentialLockedStore);
+            return;
         }
 
         LoginStore.ItemsSource = choices;
-        LoginStore.IsVisible = !_editing && choices.Count > 1;
+        LoginStore.IsVisible = !_editing && candidate is null && choices.Count > 1;
         OnlyStore.IsVisible = !LoginStore.IsVisible;
         OnlyStore.Text = (source ?? choices[0]).ToString();
         LoginStore.SelectedItem = source ?? choices[0];
-        LabelInput.Text = item?.Label ?? (destination?.Profile is null && destination is not null
+        LabelInput.Text = item?.Label ?? candidate?.Label ?? (destination?.Profile is null && destination is not null
             ? new Uri(destination.Authority).Host : destination?.Authority);
-        Username.Text = destination?.Username ?? item?.Username;
+        Username.Text = destination?.Username ?? item?.Username ?? candidate?.Username;
         Username.IsReadOnly = db;
-        Address.Text = destination is null ? string.Empty : Describe(destination);
-        Address.IsReadOnly = _editing || db;
-        ItemInput.IsReadOnly = _editing;
-        ItemInput.Text = item?.Provider == CredentialFieldProvider.Bitwarden
-            ? BitwardenItemLink.Create(item.Source, item.Entry)?.AbsoluteUri : item?.Entry;
+        Address.Text = !db && candidate is { Origin.Length: > 0 } ? candidate.Origin
+            : destination is null ? string.Empty : Describe(destination);
+        Address.IsReadOnly = _editing || db || candidate is { Origin.Length: > 0 };
+        ItemInput.IsReadOnly = true;
+        ItemInput.Text = item?.Entry ?? candidate?.Entry;
         Notes.Text = item?.Notes;
         RemoveCode.IsVisible = item?.HasOneTimeCode == true;
         KeepPassword.IsVisible = _editing;
@@ -218,7 +190,8 @@ public sealed partial class CredentialDrawer
         ScopeRow.IsVisible = row.Store is null;
         NewPasswordRow.IsVisible = provider is null;
         CodeOptions.IsVisible = provider is null && destination?.Profile is null;
-        EntryLink.IsVisible = provider is not null;
+        EntryLink.IsVisible = provider == CredentialFieldProvider.KeePassXc && (_editing || _candidate is not null);
+        BrowseLogins.IsVisible = !_editing && provider is not null && _candidate is null;
         Prompt(ItemInput, EntryLabel, provider switch
         {
             CredentialFieldProvider.KeePassXc => WorkspacesText.CredentialPath,
@@ -227,7 +200,7 @@ public sealed partial class CredentialDrawer
         });
         Unavailable.IsVisible = _stores?.CanPersist != true;
         Unavailable.Text = ConnectionsText.CredentialStorageUnavailable;
-        Save.IsEnabled = _stores?.CanPersist == true;
+        Save.IsEnabled = _stores?.CanPersist == true && !BrowseLogins.IsVisible;
     }
 
     private async void OnSave(object? sender, RoutedEventArgs args) => await RunAsync(async request =>
@@ -241,11 +214,11 @@ public sealed partial class CredentialDrawer
             return;
         }
 
-        var source = row.Store?.Source ?? string.Empty;
-        var path = ItemInput.Text?.Trim() ?? string.Empty;
-        if (row.Store?.Provider == CredentialFieldProvider.Bitwarden && !BitwardenItemLink.TryParse(path, out source, out path))
+        var source = selected?.Registration.Source ?? row.Store?.Source ?? string.Empty;
+        var path = selected?.Registration.Entry ?? _candidate?.Entry ?? string.Empty;
+        if (row.Store?.Provider is not null && path.Length == 0)
         {
-            Message(WorkspacesText.CredentialBitwardenLink + " · " + SettingsText.SecretVaultInvalidRequest);
+            Message(WorkspacesText.CredentialFindHint);
             return;
         }
 
@@ -308,6 +281,10 @@ public sealed partial class CredentialDrawer
                 var changed = _entries.FirstOrDefault(entry => selected is null
                     ? !known.Contains(entry.Id) && string.Equals(entry.Registration.Label, item.Label, StringComparison.Ordinal) && entry.Registration.Destination == item.Destination
                     : entry.Id == selected.Id);
+                if (_filter?.Store?.Id != row.Store?.Id && _filter is not null)
+                {
+                    _filter = _sources.FirstOrDefault(sourceRow => sourceRow.Store?.Id == row.Store?.Id);
+                }
                 _manage |= request.Destination is not null && destination != request.Destination;
                 _inUse = _favorites = false;
                 _folder = null;

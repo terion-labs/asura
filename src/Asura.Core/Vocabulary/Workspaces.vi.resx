@@ -240,6 +240,12 @@
   <data name="CredentialAccount" xml:space="preserve">
     <value>ID tài khoản</value>
   </data>
+  <data name="CredentialAccountChanged" xml:space="preserve">
+    <value>Tài khoản này không khớp với kho đã lưu.</value>
+  </data>
+  <data name="CredentialAccountHint" xml:space="preserve">
+    <value>Bật tích hợp với ứng dụng máy tính trong 1Password, rồi làm mới danh sách tài khoản.</value>
+  </data>
   <data name="CredentialAddStore" xml:space="preserve">
     <value>Thêm kho</value>
   </data>
@@ -264,6 +270,9 @@
   <data name="CredentialBitwardenOpen" xml:space="preserve">
     <value>Mở mục trong Bitwarden</value>
   </data>
+  <data name="CredentialBitwardenSignIn" xml:space="preserve">
+    <value>Đăng nhập bằng Bitwarden CLI. Asura chỉ duy trì trạng thái mở khóa của kho khi bảng này đang mở.</value>
+  </data>
   <data name="CredentialBrowserHint" xml:space="preserve">
     <value>Chọn thông tin đăng nhập cho trang web này.</value>
   </data>
@@ -272,6 +281,9 @@
   </data>
   <data name="CredentialCodeTime" xml:space="preserve">
     <value>Mã hết hạn sau {seconds} giây.</value>
+  </data>
+  <data name="CredentialConnectFailed" xml:space="preserve">
+    <value>Không thể kết nối. Kiểm tra mạng và trình quản lý mật khẩu rồi thử lại.</value>
   </data>
   <data name="CredentialConnections" xml:space="preserve">
     <value>Kết nối…</value>
@@ -284,6 +296,12 @@
   </data>
   <data name="CredentialDeletePrompt" xml:space="preserve">
     <value>Xóa thông tin đăng nhập này khỏi Asura?</value>
+  </data>
+  <data name="CredentialDisconnectPrompt" xml:space="preserve">
+    <value>Đăng xuất khỏi Bitwarden trong tất cả không gian làm việc trong hồ sơ Asura này? Thông tin đăng nhập đã lưu vẫn được liên kết.</value>
+  </data>
+  <data name="CredentialEmail" xml:space="preserve">
+    <value>Địa chỉ email</value>
   </data>
   <data name="CredentialEntryCount" xml:space="preserve">
     <value>Số mục · {count, number}</value>
@@ -299,6 +317,12 @@
   </data>
   <data name="CredentialFillUsername" xml:space="preserve">
     <value>Điền tên người dùng</value>
+  </data>
+  <data name="CredentialFindHint" xml:space="preserve">
+    <value>Chọn thông tin đăng nhập cần liên kết. Mật khẩu vẫn nằm trong trình quản lý mật khẩu.</value>
+  </data>
+  <data name="CredentialFindLogin" xml:space="preserve">
+    <value>Tìm thông tin đăng nhập</value>
   </data>
   <data name="CredentialFormHint" xml:space="preserve">
     <value>Điền mà không gửi. Trang có thể đọc các giá trị này.</value>
@@ -320,6 +344,9 @@
   </data>
   <data name="CredentialKeepPassword" xml:space="preserve">
     <value>Để trống để giữ mật khẩu hiện tại.</value>
+  </data>
+  <data name="CredentialKeepassChoose" xml:space="preserve">
+    <value>Chọn cơ sở dữ liệu và nhập cụm mật khẩu để duyệt thông tin đăng nhập.</value>
   </data>
   <data name="CredentialLibrary" xml:space="preserve">
     <value>Kho và mục</value>
@@ -369,6 +396,9 @@
   <data name="CredentialManualHint" xml:space="preserve">
     <value>Điền biểu mẫu này mà không lưu thông tin đăng nhập.</value>
   </data>
+  <data name="CredentialMasterPassword" xml:space="preserve">
+    <value>Mật khẩu chính</value>
+  </data>
   <data name="CredentialMatchedSite" xml:space="preserve">
     <value>Trang web phù hợp</value>
   </data>
@@ -411,11 +441,17 @@
   <data name="CredentialOnlyLinked" xml:space="preserve">
     <value>Chỉ các mục đã liên kết trong Asura</value>
   </data>
+  <data name="CredentialOpenSite" xml:space="preserve">
+    <value>Mở một trang web HTTPS trong bảng trình duyệt để tìm thông tin đăng nhập của trang đó.</value>
+  </data>
   <data name="CredentialOtpReview" xml:space="preserve">
     <value>Điền mã?</value>
   </data>
   <data name="CredentialOtpSecret" xml:space="preserve">
     <value>Khóa thiết lập (Base32)</value>
+  </data>
+  <data name="CredentialPairHint" xml:space="preserve">
+    <value>Mở cơ sở dữ liệu trong KeePassXC, bật tích hợp với trình duyệt và phê duyệt kết nối tại đó.</value>
   </data>
   <data name="CredentialPasskey" xml:space="preserve">
     <value>Dùng khóa truy cập trong trình duyệt mặc định</value>
@@ -447,6 +483,15 @@
   <data name="CredentialSearch" xml:space="preserve">
     <value>Tìm thông tin xác thực</value>
   </data>
+  <data name="CredentialSearchHint" xml:space="preserve">
+    <value>Tìm theo tên hoặc trang web. Bitwarden gửi toàn bộ nội dung của từng mục khớp. Asura chỉ giữ lại thông tin đăng nhập bạn chọn.</value>
+  </data>
+  <data name="CredentialSearchSite" xml:space="preserve">
+    <value>Tìm trang web này</value>
+  </data>
+  <data name="CredentialServer" xml:space="preserve">
+    <value>Máy chủ</value>
+  </data>
   <data name="CredentialShowAll" xml:space="preserve">
     <value>Hiện tất cả mục</value>
   </data>
@@ -456,6 +501,9 @@
   <data name="CredentialSiteHint" xml:space="preserve">
     <value>Asura chỉ điền thông tin đăng nhập này trên trang web này. Trang có thể đọc các giá trị đã điền.</value>
   </data>
+  <data name="CredentialSiteLookupHint" xml:space="preserve">
+    <value>Tìm trang web hiện tại trong KeePassXC. Ứng dụng có thể trả về mật khẩu của nhiều mục khớp. Asura loại bỏ các mật khẩu đó và yêu cầu lại mật khẩu đã chọn khi bạn điền biểu mẫu.</value>
+  </data>
   <data name="CredentialSources" xml:space="preserve">
     <value>Nguồn</value>
   </data>
@@ -464,6 +512,12 @@
   </data>
   <data name="CredentialStoreError" xml:space="preserve">
     <value>Kiểm tra tên kho và thông tin kết nối.</value>
+  </data>
+  <data name="CredentialToolMissing" xml:space="preserve">
+    <value>Cài đặt công cụ dòng lệnh của trình quản lý mật khẩu rồi thử lại.</value>
+  </data>
+  <data name="CredentialToolSetup" xml:space="preserve">
+    <value>Thiết lập CLI…</value>
   </data>
   <data name="CredentialUnavailableManager" xml:space="preserve">
     <value>Cài đặt trình quản lý mật khẩu và công cụ dòng lệnh của trình đó để kết nối kho này.</value>
@@ -477,11 +531,20 @@
   <data name="CredentialUnlock" xml:space="preserve">
     <value>Mở khóa</value>
   </data>
+  <data name="CredentialUnlockFailed" xml:space="preserve">
+    <value>Không thể mở khóa kho. Kiểm tra thông tin đăng nhập rồi thử lại.</value>
+  </data>
   <data name="CredentialUseOnce" xml:space="preserve">
     <value>Trường</value>
   </data>
   <data name="CredentialUsedBy" xml:space="preserve">
     <value>Dùng bởi</value>
+  </data>
+  <data name="CredentialVerification" xml:space="preserve">
+    <value>Mã xác minh</value>
+  </data>
+  <data name="CredentialVerificationHint" xml:space="preserve">
+    <value>Nhập mã từ ứng dụng xác thực hoặc email rồi thử lại.</value>
   </data>
   <data name="CredentialWorkspaceOnly" xml:space="preserve">
     <value>Chỉ {workspace}</value>

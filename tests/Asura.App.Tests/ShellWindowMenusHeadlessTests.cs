@@ -420,6 +420,143 @@ public sealed class ShellWindowMenusHeadlessTests
         }
     });
 
+    [Theory]
+    [InlineData(true)]
+    [InlineData(false)]
+    public Task Credential_drawer_signs_in_finds_and_links_without_pasting_a_vault_url(bool upgrade) => RunAsync(async () =>
+    {
+        var reader = new LinkedProvider();
+        var passwords = new DatabaseRecoveryStateTests.TestVault();
+        using var stores = new WorkspaceCredentials(new DatabaseRecoveryStateTests.TestVault(), reader, passwords: passwords);
+        if (upgrade)
+        {
+            Assert.NotNull(await stores.AddStoreAsync(null, true, "Personal", CredentialFieldProvider.Bitwarden,
+                string.Empty, CancellationToken.None));
+        }
+
+        using var model = CreateModel(stores);
+        model.ShowWorkspace();
+        var view = new WorkspaceView { DataContext = model };
+        var window = new Window { Width = 1290, Height = 860, Content = view, DataContext = model };
+        window.Show();
+        try
+        {
+            window.UpdateLayout();
+            var drawer = view.FindControl<CredentialDrawer>("CredentialsDrawer")!;
+            void Click(string name)
+            {
+                var button = view.FindControl<Button>(name) ?? drawer.FindControl<Button>(name)!;
+                Assert.True(button.IsEffectivelyVisible && button.IsEffectivelyEnabled, name);
+                button.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+                Dispatcher.UIThread.RunJobs();
+                window.UpdateLayout();
+            }
+
+            TextBox Input(string name) => drawer.FindControl<TextBox>(name)!;
+            Click("WorkspaceCredentialsButton");
+            if (upgrade)
+            {
+                Click("Manage");
+                drawer.FindControl<ListBox>("StoreList")!.SelectedIndex = 0;
+                Click("StoreAdd");
+            }
+            else
+            {
+                Click("AddStore");
+                drawer.FindControl<ComboBox>("Provider")!.SelectedIndex = 3;
+                drawer.FindControl<ComboBox>("StoreScope")!.SelectedIndex = 1;
+                Input("StoreName").Text = "Personal";
+            }
+
+            Assert.True(Input("LoginEmail").IsEffectivelyVisible);
+            Input("LoginEmail").Text = "person@example.test";
+            Input("Master").Text = "synthetic-passphrase";
+            Click("SaveStore");
+            Assert.True(Input("Verification").IsEffectivelyVisible);
+            Assert.DoesNotContain((await stores.ListStoresAsync(null, CancellationToken.None))!, store => store.Source.Length > 0);
+            Assert.False(Input("Master").IsEffectivelyVisible);
+            Assert.False(Input("LoginEmail").IsEffectivelyEnabled);
+            Input("Verification").Text = "123456";
+            Click("SaveStore");
+            await reader.Resumed.Task.WaitAsync(TimeSpan.FromSeconds(5));
+            for (var i = 0; i < 100 && !Input("DirectoryQuery").IsEffectivelyVisible; i++)
+            {
+                await Task.Delay(10);
+            }
+            window.UpdateLayout();
+            Assert.True(string.IsNullOrEmpty(Input("Master").Text));
+            Assert.True(string.IsNullOrEmpty(Input("Verification").Text));
+            Assert.True(Input("DirectoryQuery").IsEffectivelyVisible);
+            Assert.False(Input("DirectoryPassword").IsEffectivelyVisible);
+            Input("DirectoryQuery").Text = "Demo";
+            Click("FindItems");
+            var matches = drawer.FindControl<ListBox>("Matches")!;
+            Assert.Single(matches.Items);
+            matches.SelectedIndex = 0;
+            Dispatcher.UIThread.RunJobs();
+            window.UpdateLayout();
+            Assert.Equal("Demo", Input("LabelInput").Text);
+            Assert.Equal("alice", Input("Username").Text);
+            Assert.Equal("https://demo.example.test", Input("Address").Text);
+            Assert.False(Input("ItemInput").IsEffectivelyVisible);
+            Assert.False(Input("NewPassword").IsEffectivelyVisible);
+            Click("Save");
+            var saved = Assert.Single((await stores.ListAsync(null, CancellationToken.None))!);
+            var source = Assert.Single((await stores.ListStoresAsync(null, CancellationToken.None))!);
+            Assert.Equal(source.Id, saved.Registration.StoreId);
+            Assert.Equal(LinkedProvider.Source, saved.Registration.Source);
+            Assert.Equal(LinkedProvider.Entry, saved.Registration.Entry);
+            Assert.Equal(0, passwords.Creates);
+            Assert.Equal(0, passwords.ResolveCount);
+            Assert.True(reader.SessionDisposed);
+            drawer.Dismiss();
+            Assert.False(drawer.IsVisible);
+            Assert.Empty(matches.Items);
+            Assert.True(string.IsNullOrEmpty(Input("LoginEmail").Text));
+        }
+        finally
+        {
+            window.Close();
+        }
+    });
+
+    private sealed class LinkedProvider : ICredentialDirectory, ICredentialFieldReader
+    {
+        public const string Source = "https://vault.bitwarden.com/11111111-1111-4111-8111-111111111111";
+        public const string Entry = "22222222-2222-4222-8222-222222222222";
+        public TaskCompletionSource Resumed { get; } = new(TaskCreationOptions.RunContinuationsAsynchronously);
+        private SecretMaterial? _issued;
+        public bool SessionDisposed => _issued?.IsDisposed == true;
+        public bool IsInstalled(CredentialFieldProvider provider) => provider == CredentialFieldProvider.Bitwarden;
+        public bool IsAvailable(CredentialFieldProvider provider) => IsInstalled(provider);
+        public bool CanRead(CredentialFieldRequest request) => request.Source is Source && request.Entry is Entry;
+        public Task<IReadOnlyList<CredentialAccount>> ListAccountsAsync(CancellationToken token) => throw new NotSupportedException();
+
+        public async Task<CredentialDiscovery> DiscoverAsync(CredentialSearch search, SecretMaterial? unlock, SecretMaterial? code,
+            SecretMaterial? session, CancellationToken token)
+        {
+            if (search.Source is BitwardenAccount.UnitedStates && unlock is not null && search.Email is "person@example.test")
+            {
+                Assert.NotNull(search.RequestCode);
+                using var response = await search.RequestCode(token);
+                Assert.Equal(6, response?.Length);
+                Resumed.TrySetResult();
+                _issued = SecretMaterial.CopyFrom("temporary"u8);
+                return new(CredentialDiscoveryStatus.Success, [], Source, _issued);
+            }
+
+            if (search.Source is Source && session is { IsDisposed: false } && search.Query is "Demo")
+            {
+                return new(CredentialDiscoveryStatus.Success,
+                    [new(Entry, "Demo", "alice", "https://demo.example.test")], Source);
+            }
+            return new(CredentialDiscoveryStatus.Unavailable, []);
+        }
+
+        public ValueTask<SecretMaterial?> ReadAsync(CredentialFieldRequest request, SecretMaterial? unlock,
+            CancellationToken cancellationToken) => throw new InvalidOperationException("Linking must not request a field.");
+    }
+
     private static MainWindowViewModel CreateModel(WorkspaceCredentials? credentials = null) =>
         new(
             DispatchProxy.Create<ISessionHostClient, MainWindowTabReorderTests.EmptyDependency>(),

@@ -240,6 +240,12 @@
   <data name="CredentialAccount" xml:space="preserve">
     <value>アカウント ID</value>
   </data>
+  <data name="CredentialAccountChanged" xml:space="preserve">
+    <value>このアカウントは保存済みの保管庫のものと一致しません。</value>
+  </data>
+  <data name="CredentialAccountHint" xml:space="preserve">
+    <value>1Password でデスクトップアプリとの連携を有効にし、アカウント一覧を更新してください。</value>
+  </data>
   <data name="CredentialAddStore" xml:space="preserve">
     <value>保管庫を追加</value>
   </data>
@@ -264,6 +270,9 @@
   <data name="CredentialBitwardenOpen" xml:space="preserve">
     <value>Bitwarden でアイテムを開く</value>
   </data>
+  <data name="CredentialBitwardenSignIn" xml:space="preserve">
+    <value>Bitwarden CLI でサインインしてください。Asura が保管庫のロックを解除したままにするのは、このパネルが開いている間だけです。</value>
+  </data>
   <data name="CredentialBrowserHint" xml:space="preserve">
     <value>このサイトで使うログイン情報を選択してください。</value>
   </data>
@@ -272,6 +281,9 @@
   </data>
   <data name="CredentialCodeTime" xml:space="preserve">
     <value>コードの有効期限まであと {seconds} 秒です。</value>
+  </data>
+  <data name="CredentialConnectFailed" xml:space="preserve">
+    <value>接続できませんでした。ネットワークとパスワードマネージャーを確認し、もう一度お試しください。</value>
   </data>
   <data name="CredentialConnections" xml:space="preserve">
     <value>接続…</value>
@@ -284,6 +296,12 @@
   </data>
   <data name="CredentialDeletePrompt" xml:space="preserve">
     <value>このログイン情報を Asura から削除しますか？</value>
+  </data>
+  <data name="CredentialDisconnectPrompt" xml:space="preserve">
+    <value>この Asura プロファイルのすべてのワークスペースで Bitwarden からサインアウトしますか？保存済みのログイン情報のリンクは維持されます。</value>
+  </data>
+  <data name="CredentialEmail" xml:space="preserve">
+    <value>メールアドレス</value>
   </data>
   <data name="CredentialEntryCount" xml:space="preserve">
     <value>エントリ · {count, number}</value>
@@ -299,6 +317,12 @@
   </data>
   <data name="CredentialFillUsername" xml:space="preserve">
     <value>ユーザー名を入力</value>
+  </data>
+  <data name="CredentialFindHint" xml:space="preserve">
+    <value>リンクするログイン情報を選択してください。パスワードはパスワードマネージャーに残ります。</value>
+  </data>
+  <data name="CredentialFindLogin" xml:space="preserve">
+    <value>ログイン情報を検索</value>
   </data>
   <data name="CredentialFormHint" xml:space="preserve">
     <value>送信せずに入力します。ページはこれらの値を読み取れます。</value>
@@ -320,6 +344,9 @@
   </data>
   <data name="CredentialKeepPassword" xml:space="preserve">
     <value>現在のパスワードを変更しない場合は空欄にしてください。</value>
+  </data>
+  <data name="CredentialKeepassChoose" xml:space="preserve">
+    <value>データベースを選択してパスフレーズを入力すると、ログイン情報を参照できます。</value>
   </data>
   <data name="CredentialLibrary" xml:space="preserve">
     <value>保管庫とエントリ</value>
@@ -369,6 +396,9 @@
   <data name="CredentialManualHint" xml:space="preserve">
     <value>ログイン情報を保存せずにこのフォームに入力します。</value>
   </data>
+  <data name="CredentialMasterPassword" xml:space="preserve">
+    <value>マスターパスワード</value>
+  </data>
   <data name="CredentialMatchedSite" xml:space="preserve">
     <value>一致するサイト</value>
   </data>
@@ -411,11 +441,17 @@
   <data name="CredentialOnlyLinked" xml:space="preserve">
     <value>Asura でリンクしたアイテムのみ</value>
   </data>
+  <data name="CredentialOpenSite" xml:space="preserve">
+    <value>ログイン情報を検索するには、ブラウザパネルで HTTPS サイトを開いてください。</value>
+  </data>
   <data name="CredentialOtpReview" xml:space="preserve">
     <value>コードを入力しますか？</value>
   </data>
   <data name="CredentialOtpSecret" xml:space="preserve">
     <value>セットアップキー（Base32）</value>
+  </data>
+  <data name="CredentialPairHint" xml:space="preserve">
+    <value>KeePassXC でデータベースを開き、ブラウザ連携を有効にして、接続を承認してください。</value>
   </data>
   <data name="CredentialPasskey" xml:space="preserve">
     <value>既定のブラウザでパスキーを使用</value>
@@ -447,6 +483,15 @@
   <data name="CredentialSearch" xml:space="preserve">
     <value>資格情報を検索</value>
   </data>
+  <data name="CredentialSearchHint" xml:space="preserve">
+    <value>名前または Web サイトで検索します。Bitwarden は一致した各項目の全データを送信します。Asura が保存するのは選択したログイン情報のみです。</value>
+  </data>
+  <data name="CredentialSearchSite" xml:space="preserve">
+    <value>このサイトのログイン情報を検索</value>
+  </data>
+  <data name="CredentialServer" xml:space="preserve">
+    <value>サーバー</value>
+  </data>
   <data name="CredentialShowAll" xml:space="preserve">
     <value>すべてのエントリを表示</value>
   </data>
@@ -456,6 +501,9 @@
   <data name="CredentialSiteHint" xml:space="preserve">
     <value>Asura はこのサイトでのみ、このログイン情報を入力します。ページは入力値を読み取れます。</value>
   </data>
+  <data name="CredentialSiteLookupHint" xml:space="preserve">
+    <value>KeePassXC で現在のサイトを検索します。複数の候補のパスワードが返される場合があります。Asura はそれらを破棄し、入力時に選択したパスワードを再度要求します。</value>
+  </data>
   <data name="CredentialSources" xml:space="preserve">
     <value>ソース</value>
   </data>
@@ -464,6 +512,12 @@
   </data>
   <data name="CredentialStoreError" xml:space="preserve">
     <value>保管庫の名前と接続情報を確認してください。</value>
+  </data>
+  <data name="CredentialToolMissing" xml:space="preserve">
+    <value>パスワードマネージャーのコマンドラインツールをインストールし、もう一度お試しください。</value>
+  </data>
+  <data name="CredentialToolSetup" xml:space="preserve">
+    <value>CLI を設定…</value>
   </data>
   <data name="CredentialUnavailableManager" xml:space="preserve">
     <value>この保管庫に接続するには、パスワードマネージャーとそのコマンドラインツールをインストールしてください。</value>
@@ -477,11 +531,20 @@
   <data name="CredentialUnlock" xml:space="preserve">
     <value>ロック解除</value>
   </data>
+  <data name="CredentialUnlockFailed" xml:space="preserve">
+    <value>保管庫のロックを解除できませんでした。ログイン情報を確認し、もう一度お試しください。</value>
+  </data>
   <data name="CredentialUseOnce" xml:space="preserve">
     <value>入力欄</value>
   </data>
   <data name="CredentialUsedBy" xml:space="preserve">
     <value>使用先</value>
+  </data>
+  <data name="CredentialVerification" xml:space="preserve">
+    <value>確認コード</value>
+  </data>
+  <data name="CredentialVerificationHint" xml:space="preserve">
+    <value>認証アプリに表示されたコードまたはメールで届いたコードを入力し、もう一度お試しください。</value>
   </data>
   <data name="CredentialWorkspaceOnly" xml:space="preserve">
     <value>{workspace} のみ</value>
