@@ -151,6 +151,10 @@ public sealed partial class CredentialDrawer
         {
             ManualAccount.Focus();
         }
+        else if (UnlockRow.IsVisible && ReviewQuick.Active != QuickUnlockMethod.Off)
+        {
+            ReviewQuick.FocusUnlock(Use);
+        }
         else if (UnlockRow.IsVisible)
         {
             Unlock.Focus();
@@ -201,6 +205,11 @@ public sealed partial class CredentialDrawer
         UnlockRow.IsVisible = !username && (_selected is null || Handoff.IsVisible ||
             (pinned || manager == CredentialFieldProvider.KeePassXc) && AccessFor(StoreFor(_selected)?.Store) is null);
         Unlock.Clear();
+        ReviewQuick.Reset();
+        if (pinned && UnlockRow.IsVisible && _selected is not null && StoreFor(_selected)?.Store is { } store)
+        {
+            ReviewQuick.Configure(_stores, _request?.Owner, store, Unlock, UnlockLabel);
+        }
         Prompt(Unlock, UnlockLabel, manager == CredentialFieldProvider.KeePassXc
             ? ConnectionsText.CredentialKindPassphrase : pinned ? WorkspacesText.CredentialMasterPassword : choice.Name);
         _countdown.Stop();
@@ -266,8 +275,9 @@ public sealed partial class CredentialDrawer
 
         var onlyUsername = _selected is null && choice.Kind == CredentialFieldKind.Username;
         var account = ManualAccountRow.IsVisible && !onlyUsername ? ManualAccount.Text?.Trim() : null;
-        using var input = TakeSecret(onlyUsername ? ManualAccount : Unlock);
-        if ((onlyUsername || UnlockRow.IsVisible) && input is null)
+        var pinned = IsBitwardenLogin(_selected?.Registration);
+        using var input = pinned ? null : TakeSecret(onlyUsername ? ManualAccount : Unlock);
+        if (!pinned && (onlyUsername || UnlockRow.IsVisible) && input is null)
         {
             Message(ConnectionsText.CredentialDraftIncomplete);
             return;
@@ -275,18 +285,17 @@ public sealed partial class CredentialDrawer
 
         var selected = _selected;
         var store = selected is null ? null : StoreFor(selected)?.Store;
-        var pinned = IsBitwardenLogin(selected?.Registration);
         if (pinned && choice.Kind != CredentialFieldKind.Username && AccessFor(store) is null)
         {
-            if (store is null || _stores is null || input is null)
+            if (store is null || _stores is null)
             {
                 Message(WorkspacesText.CredentialUnlockFailed);
                 return;
             }
 
-            using var result = await _stores.DiscoverAsync(request.Owner, store,
-                new(CredentialFieldProvider.Bitwarden, store.Source, string.Empty), input, null, null, request.Token);
-            if (!request.IsCurrent)
+            using var result = await UnlockBitwardenAsync(request, store,
+                new(CredentialFieldProvider.Bitwarden, store.Source, string.Empty), ReviewQuick, Unlock);
+            if (result is null || !request.IsCurrent)
             {
                 return;
             }
@@ -298,6 +307,7 @@ public sealed partial class CredentialDrawer
             }
             if (result.Status != CredentialDiscoveryStatus.Success || result.Session is null)
             {
+                UpdateField();
                 Message(DiscoveryError(result.Status));
                 return;
             }

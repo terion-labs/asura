@@ -131,7 +131,14 @@ public sealed partial class WorkspaceCredentials
                     entries[i] = entries[i] with { SiteMatch = SiteChoiceFor(store, workspace, search, entries[i], token) };
                 }
             }
-            return new(result.Status, entries, source, result.Session?.Clone());
+            var discovery = new CredentialDiscovery(result.Status, entries, source, result.Session?.Clone());
+            if (search.Provider == CredentialFieldProvider.Bitwarden && unlock is not null && access is null
+                && BitwardenAccount.TryParse(source, out var region, out _))
+            {
+                ForgetRegion(region);
+                _authentications.Add(discovery, new(workspace, store, Volatile.Read(ref _generation), token));
+            }
+            return discovery;
         }
         finally
         {
@@ -144,6 +151,7 @@ public sealed partial class WorkspaceCredentials
     public async Task<bool> DisconnectRegionAsync(string server, CancellationToken token)
     {
         using var session = Session(token);
+        ForgetRegion(server);
         return server is BitwardenAccount.UnitedStates or BitwardenAccount.Europe && !session.IsCancellationRequested
             && reader is ICredentialDirectory directory && await directory.SignOutAsync(server, session.Token).ConfigureAwait(false);
     }
@@ -152,10 +160,14 @@ public sealed partial class WorkspaceCredentials
     {
         ArgumentNullException.ThrowIfNull(store);
         using var session = Session(token);
-        return reader is ICredentialDirectory directory && store.Provider == CredentialFieldProvider.Bitwarden
-            && BitwardenAccount.TryParse(store.Source, out _, out _)
-            && await CanBrowseAsync(workspace, store, session.Token).ConfigureAwait(false)
-            && await directory.SignOutAsync(store.Source, session.Token).ConfigureAwait(false);
+        if (reader is not ICredentialDirectory directory || store.Provider != CredentialFieldProvider.Bitwarden
+            || !BitwardenAccount.TryParse(store.Source, out var server, out _)
+            || !await CanBrowseAsync(workspace, store, session.Token).ConfigureAwait(false))
+        {
+            return false;
+        }
+        ForgetRegion(server);
+        return await directory.SignOutAsync(store.Source, session.Token).ConfigureAwait(false);
     }
 
     private static SecretRef PairingId(SecretRef id) => new("pairing-" + id.Value);

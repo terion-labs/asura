@@ -27,7 +27,7 @@ internal sealed partial class BitwardenCli(string executable, string dataDirecto
         }
 
         if (server is not (BitwardenAccount.UnitedStates or BitwardenAccount.Europe)
-            || search.Refresh && !search.Browse
+            || search.Refresh && (!pinned || session is null)
             || search.Browse && (!pinned || search.Query.Length != 0 || search.ByUrl || search.Email.Length != 0)
             || !ValidQuery(search) || (session is not null && (!pinned || unlock is not null || code is not null))
             || (search.Email.Length > 0 && !ValidEmail(search.Email)))

@@ -81,6 +81,11 @@ public sealed partial class WorkspaceCredentials(ISecretVault vault, ICredential
         lock (_state)
         {
             _generation++;
+            foreach (var entry in _quickSessions.Values)
+            {
+                entry.Dispose();
+            }
+            _quickSessions.Clear();
             previous = _session;
             _session = null;
         }

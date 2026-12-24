@@ -108,6 +108,7 @@ public sealed partial class WorkspaceCredentials
         try
         {
             var catalog = new Catalog();
+            ForgetQuickUnlock(workspace, store);
             return await AppendAsync(store.Owner, catalog, session.Token).ConfigureAwait(false)
                 && catalog.Stores.Contains(store) && !catalog.Entries.Any(entry => StoreIdFor(entry) == store.Id)
                 && (store.Provider != CredentialFieldProvider.KeePassBrowser || await DeleteAsync(Passwords, PairingId(store.Id),

@@ -152,6 +152,9 @@ public sealed partial class CredentialDrawer
         Matches.IsVisible = FoundHint.IsVisible = false;
         DirectoryUnlockRow.IsVisible = !connect && AccessFor(row.Store) is null
             && provider is CredentialFieldProvider.Bitwarden or CredentialFieldProvider.KeePassXc;
+        DirectoryQuick.Reset();
+        DirectoryQuick.Configure(DirectoryUnlockRow.IsVisible && row.Bitwarden ? _stores : null, _request?.Owner,
+            row.Store, DirectoryPassword, DirectoryPasswordLabel);
         Prompt(DirectoryPassword, DirectoryPasswordLabel, provider == CredentialFieldProvider.Bitwarden
             ? WorkspacesText.CredentialMasterPassword : ConnectionsText.CredentialKindPassphrase);
         DirectoryQuery.IsVisible = !browser && !connect;
@@ -203,7 +206,11 @@ public sealed partial class CredentialDrawer
 
     private void FocusDirectory()
     {
-        if (DirectoryUnlockRow.IsVisible)
+        if (DirectoryUnlockRow.IsVisible && DirectoryQuick.Active != QuickUnlockMethod.Off)
+        {
+            DirectoryQuick.FocusUnlock(DirectoryQuery);
+        }
+        else if (DirectoryUnlockRow.IsVisible)
         {
             DirectoryPassword.Focus();
         }
@@ -246,15 +253,7 @@ public sealed partial class CredentialDrawer
 
         var site = ReferenceEquals(sender, FindSite);
         var query = site && request.Destination is { Profile: null } target ? target.Authority : DirectoryQuery.Text?.Trim() ?? string.Empty;
-        if (!site && provider == CredentialFieldProvider.Bitwarden && query.Length == 0)
-        {
-            var unlock = DirectoryPassword.Text;
-            _manage = true;
-            ChangeFilter(row, false);
-            VaultPassword.Text = unlock;
-            await LoadVaultAsync(request, store);
-            return;
-        }
+        var browse = !site && provider == CredentialFieldProvider.Bitwarden && query.Length == 0;
 
         if (query.Length == 0 && site)
         {
@@ -264,13 +263,13 @@ public sealed partial class CredentialDrawer
 
         Matches.ItemsSource = null;
         Matches.IsVisible = FoundHint.IsVisible = false;
-        using var cached = AccessFor(store)?.Clone();
-        using var input = TakeSecret(DirectoryPassword);
-        var password = provider == CredentialFieldProvider.KeePassXc ? cached ?? input : input;
-        using var result = await _stores.DiscoverAsync(request.Owner, store,
-            new(provider, store.Source, query, ByUrl: site), password, null,
-            provider == CredentialFieldProvider.Bitwarden ? cached : null, request.Token);
-        if (!request.IsCurrent)
+        using var password = provider == CredentialFieldProvider.KeePassXc
+            ? AccessFor(store)?.Clone() ?? TakeSecret(DirectoryPassword) : null;
+        var search = new CredentialSearch(provider, store.Source, query, ByUrl: site) { Browse = browse };
+        using var result = provider == CredentialFieldProvider.Bitwarden
+            ? await UnlockBitwardenAsync(request, store, search, DirectoryQuick, DirectoryPassword)
+            : await _stores.DiscoverAsync(request.Owner, store, search, password, null, null, request.Token);
+        if (result is null || !request.IsCurrent)
         {
             return;
         }
@@ -289,7 +288,15 @@ public sealed partial class CredentialDrawer
         }
 
         RememberAccess(store, result.Session, password);
+        DirectoryQuick.Reset();
         DirectoryUnlockRow.IsVisible = false;
+        if (browse)
+        {
+            _manage = true;
+            _vaultLogins = result.Entries;
+            ChangeFilter(row, false);
+            return;
+        }
         ShowMatches(result.Entries);
     });
 

@@ -511,6 +511,9 @@ internal sealed class QaApplication : Avalonia.Application
         new("workspace-credential-bitwarden", vm => vm.ShowWorkspace(), PrepareCapture: OpenBitwardenSetup),
         new("workspace-credential-code", vm => vm.ShowWorkspace(), PrepareCapture: OpenBitwardenCode),
         new("workspace-credential-locked", vm => vm.ShowWorkspace(), PrepareCapture: OpenLockedBitwarden),
+        new("workspace-credential-quick", vm => vm.ShowWorkspace(), PrepareCapture: OpenQuickSetup),
+        new("workspace-credential-pin", vm => vm.ShowWorkspace(), PrepareCapture: window => OpenQuickBitwarden(window, "Pin")),
+        new("workspace-credential-touch", vm => vm.ShowWorkspace(), PrepareCapture: window => OpenQuickBitwarden(window, "VaultSensor")),
         new("workspace-credential-vault", vm => vm.ShowWorkspace(), PrepareCapture: OpenBitwardenVault),
         new("workspace-credential-find", vm => vm.ShowWorkspace(), PrepareCapture: FindBitwardenLogins),
         new("workspace-credentials-minimum", vm => vm.ShowWorkspace(), Width: 640, Height: 480,
@@ -1486,6 +1489,30 @@ internal sealed class QaApplication : Avalonia.Application
             || drawer.FindControl<StackPanel>("Empty")!.IsEffectivelyVisible)
         {
             throw new InvalidOperationException("A connected store must prompt for unlock.");
+        }
+    }
+
+    private static void OpenQuickSetup(MainWindow window)
+    {
+        OpenLockedBitwarden(window);
+        var drawer = window.GetVisualDescendants().OfType<CredentialDrawer>().Single();
+        var quick = drawer.FindControl<BitwardenUnlockOptions>("VaultQuick")!;
+        quick.FindControl<ComboBox>("Method")!.SelectedIndex = 1;
+        window.UpdateLayout();
+        if (!quick.FindControl<TextBox>("Repeat")!.IsEffectivelyVisible)
+        {
+            throw new InvalidOperationException("Expected PIN confirmation.");
+        }
+    }
+
+    private static void OpenQuickBitwarden(MainWindow window, string control)
+    {
+        var drawer = OpenCredentialManager(window);
+        var quick = drawer.FindControl<BitwardenUnlockOptions>("VaultQuick")!;
+        if (!(quick.FindControl<Control>(control) ?? drawer.FindControl<Control>(control))!.IsEffectivelyVisible
+            || drawer.FindControl<TextBox>("VaultPassword")!.IsEffectivelyVisible)
+        {
+            throw new InvalidOperationException("Expected quick unlock.");
         }
     }
 
@@ -3338,7 +3365,7 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
             databasePanelClient: new QaDatabasePanelClient(),
             dockerEngineClient: Docker,
             gitRepositoryClient: Git,
-            workspaceCredentials: new WorkspaceCredentials(CredentialLibrary, CredentialLibrary));
+            workspaceCredentials: new WorkspaceCredentials(CredentialLibrary, CredentialLibrary, new QaBiometrics()));
         ((UnusedProxy)sessionClient).WorkspaceSnapshot = () =>
         {
             var runtime = viewModel.RuntimeWorkspace
@@ -5463,7 +5490,8 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
         route.Apply(viewModel);
         var single = route.Name is "workspace-credential-single";
         var browser = single || route.Name is "workspace-credential-picker" or "workspace-credential-review" or "workspace-credential-find";
-        var vault = route.Name is "workspace-credential-vault" or "workspace-credential-locked";
+        var quick = route.Name is "workspace-credential-pin" or "workspace-credential-touch";
+        var vault = quick || route.Name is "workspace-credential-vault" or "workspace-credential-locked" or "workspace-credential-quick";
         if (browser || vault || route.Name is "workspace-credential-bitwarden" or "workspace-credential-code")
         {
             await PrepareCredentialBrowserAsync(viewModel, single, route.Name is "workspace-credential-review");
@@ -5474,6 +5502,23 @@ System.Globalization.CultureInfo.InvariantCulture, out var requested) ? requeste
             s_undoAfterRoute.Add(CredentialLibrary.Reset);
             await QaCredentialLibrary.PopulateAsync(viewModel.Credentials!,
                 viewModel.CredentialWorkspace ?? throw new InvalidOperationException("A saved workspace is required."), single, vault);
+            if (quick)
+            {
+                var stores = viewModel.Credentials!;
+                var workspace = viewModel.CredentialWorkspace;
+                var store = (await stores.ListStoresAsync(workspace, CancellationToken.None))!.Single();
+                using var password = SecretMaterial.CopyFrom("synthetic"u8);
+                using var authentication = await stores.DiscoverAsync(workspace, store,
+                    new(CredentialFieldProvider.Bitwarden, store.Source, string.Empty) { Browse = true },
+                    password, null, null, CancellationToken.None);
+                using var pin = route.Name is "workspace-credential-pin" ? SecretMaterial.CopyFrom("183976"u8) : null;
+                var method = pin is null ? QuickUnlockMethod.Biometric : QuickUnlockMethod.Pin;
+                if (!await stores.EnableQuickUnlockAsync(workspace, store, authentication, method, pin, CancellationToken.None))
+                {
+                    throw new InvalidOperationException("Could not prepare quick unlock.");
+                }
+                s_undoAfterRoute.Add(() => stores.ForgetQuickUnlock(workspace, store));
+            }
         }
 
         MaterializeCurrentPresentation(window, viewModel);

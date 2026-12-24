@@ -394,6 +394,9 @@ public static partial class WorkspacesText
     /// <summary>Fill this form without saving the login.</summary>
     public static string CredentialManualHint => Catalog.Get(nameof(CredentialManualHint));
 
+    /// <summary>Use master password</summary>
+    public static string CredentialMasterInstead => Catalog.Get(nameof(CredentialMasterInstead));
+
     /// <summary>Master password</summary>
     public static string CredentialMasterPassword => Catalog.Get(nameof(CredentialMasterPassword));
 
@@ -460,8 +463,20 @@ public static partial class WorkspacesText
     /// <summary>Group / entry</summary>
     public static string CredentialPath => Catalog.Get(nameof(CredentialPath));
 
+    /// <summary>PIN</summary>
+    public static string CredentialPin => Catalog.Get(nameof(CredentialPin));
+
     /// <summary>Password manager</summary>
     public static string CredentialProvider => Catalog.Get(nameof(CredentialProvider));
+
+    /// <summary>Asura keeps this session in memory. Lock the store to end it early.</summary>
+    public static string CredentialQuickHint => Catalog.Get(nameof(CredentialQuickHint));
+
+    /// <summary>Create a 6–12 digit PIN for Asura</summary>
+    public static string CredentialQuickPin => Catalog.Get(nameof(CredentialQuickPin));
+
+    /// <summary>Quick unlock for 15 minutes</summary>
+    public static string CredentialQuickUnlock => Catalog.Get(nameof(CredentialQuickUnlock));
 
     /// <summary>Remove one-time code</summary>
     public static string CredentialRemoveCode => Catalog.Get(nameof(CredentialRemoveCode));
@@ -528,6 +543,9 @@ public static partial class WorkspacesText
 
     /// <summary>Unlock</summary>
     public static string CredentialUnlock => Catalog.Get(nameof(CredentialUnlock));
+
+    /// <summary>unlock Bitwarden in Asura</summary>
+    public static string CredentialUnlockBitwarden => Catalog.Get(nameof(CredentialUnlockBitwarden));
 
     /// <summary>Couldn’t unlock the store. Check your sign-in details and try again.</summary>
     public static string CredentialUnlockFailed => Catalog.Get(nameof(CredentialUnlockFailed));

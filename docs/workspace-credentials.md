@@ -40,13 +40,27 @@ Asura uses the official CLI to list [accounts](https://www.1password.dev/cli/ref
 2. Enter the account email and master password, then choose **Connect**. If the [Bitwarden CLI](https://bitwarden.com/help/cli/) requests an authenticator or email code, the form changes to a verification step showing the account. Enter the six to eight digits and press **Continue** or Return. **Cancel** returns to sign-in. Other challenges, including API keys, security keys and method selection, are unsupported.
 3. The store opens with its eligible Bitwarden logins in the middle column. Search by title, username or website. **Refresh** syncs the vault and reloads the list. Asura skips deleted items, items requiring a separate password prompt, items with restricted password visibility and entries without a password or code.
 4. Select a login to see the account, website and whether it has a one-time code. On a matching HTTPS page, **Review…** rechecks the current site before offering a fill. Choose **Link Login** only if you want to keep a shortcut in Asura. A linked item appears once in the list.
-5. After closing the drawer, select the store in **Stores & Entries** and choose **Unlock** with your master password. A lock icon means the list is unavailable until unlock. Saved shortcuts are still available for review.
+5. After closing the drawer, select the store in **Stores & Entries** and choose **Unlock**. You can set up quick unlock here or during sign-in. A lock icon means the list is unavailable until unlock. Saved shortcuts are still available for review.
 
 The official CLI returns full items for listing. Asura reads the summaries, clears the response buffer and keeps the list in memory for the current drawer and unlocked store. The vault listing accepts up to 32 MiB of JSON. If listing fails, use **Find Login** for a narrower search. Quick searches return up to 100 results.
 
-Asura maintains a separate encrypted CLI profile for each hosted region. All workspaces in this Asura profile share **one signed-in account per region**. The drawer retains its temporary unlock only while open. Closing it leaves the regional CLI profile signed in and locked. Unlock again with your master password when prompted.
+Asura maintains a separate encrypted CLI profile for each hosted region. All workspaces in this Asura profile share **one signed-in account per region**. Closing the drawer clears the list and the current approval. By default, the next visit requires the master password.
 
 Each store stays tied to its original region and account. To switch accounts, select the Bitwarden store and choose **Disconnect**, then **Confirm**. If a different account is already signed in when connecting, use **Disconnect** on the mismatch message and confirm. This signs out that region for all workspaces in this Asura profile. Saved links remain tied to the original account. Add a separate store for the new account.
+
+#### Quick unlock for Bitwarden
+
+Before entering your master password, choose **Quick unlock for 15 minutes**. The default is **Off**. Choose **Touch ID** on a supported Mac, or **PIN** and enter a new 6–12 digit PIN twice. Keep this PIN separate from your other PINs. Complete the usual Bitwarden sign-in, including any verification step.
+
+For the next 15 minutes, opening this store, looking up a login or approving a fill can use that method. Asura rechecks the account and syncs with Bitwarden on each new unlock. The timer starts with the original unlock. Reopening the drawer does not extend it. The shortcut follows the store’s workspace scope.
+
+Choose **Use master password** to stop quick unlock. Five wrong PINs, a store or app lock, removal, disconnection, quitting Asura or a fresh master-password unlock in the same region also end it. A failed Touch ID check never grants access.
+
+Bitwarden [keeps PINs separate and excludes the CLI from synchronized unlock](https://bitwarden.com/help/synchronized-unlock/). Asura never saves the master password or PIN. Quick unlock keeps the CLI session in memory. A PIN encrypts the session with a key derived from the PIN. Touch ID gates access to a live session with a macOS authentication prompt. A process with access to Asura’s memory is outside this protection. The 15-minute limit applies to reopening the drawer. Lock the store to end an open session immediately.
+
+For [1Password](https://www.1password.dev/cli/app-integration) and [KeePassXC Browser](https://keepassxc.org/docs/KeePassXC_GettingStarted), configure quick unlock in the desktop app. Direct KeePassXC file access still needs the database passphrase each time the drawer opens.
+
+#### Older links
 
 Older [web vault item links](https://bitwarden.com/help/link-to-an-item/) still offer **Open item in Bitwarden** and manual entry for one use. For self-hosted vaults or unsupported sign-in methods, use **Enter Manually**.
 

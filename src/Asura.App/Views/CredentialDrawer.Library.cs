@@ -93,7 +93,11 @@ public sealed partial class CredentialDrawer
         ClearDetail();
         ArrangePanes();
         RenderRows();
-        if (VaultPassword.IsEffectivelyVisible)
+        if (VaultQuick.IsEffectivelyVisible && VaultQuick.Active != QuickUnlockMethod.Off)
+        {
+            VaultQuick.FocusUnlock(BrowseVault);
+        }
+        else if (VaultPassword.IsEffectivelyVisible)
         {
             VaultPassword.Focus();
         }

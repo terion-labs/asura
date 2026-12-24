@@ -91,6 +91,10 @@ public sealed partial class CredentialDrawer : UserControl
         Server.ItemsSource = new[] { BitwardenAccount.UnitedStates, BitwardenAccount.Europe };
         SearchShortcut.Text = ShortcutText.Format(new KeyStroke(nameof(Key.F), OperatingSystem.IsMacOS()
             ? Asura.Core.KeyModifiers.Meta : Asura.Core.KeyModifiers.Control), HostPlatform.Current);
+        VaultQuick.Submitted += (_, _) => OnBrowseVault(BrowseVault, new RoutedEventArgs());
+        DirectoryQuick.Submitted += (_, _) => OnLookup(FindItems, new RoutedEventArgs());
+        EnrollmentQuick.Submitted += (_, _) => OnSaveStore(SaveStore, new RoutedEventArgs());
+        ReviewQuick.Submitted += (_, _) => OnUse(Use, new RoutedEventArgs());
         ListScroll.SizeChanged += (_, _) => SizeVaultList();
         _countdown.Tick += (_, _) => UpdateCountdown();
         AddHandler(KeyDownEvent, OnDrawerKey, RoutingStrategies.Tunnel, handledEventsToo: true);
@@ -195,6 +199,7 @@ public sealed partial class CredentialDrawer : UserControl
         _entries = [];
         VaultPrompt.IsVisible = false;
         VaultPassword.Clear();
+        VaultQuick.Reset();
         VaultServer.Text = VaultWorkspace.Text = string.Empty;
         _sources = [];
         _actions = null;
@@ -222,6 +227,9 @@ public sealed partial class CredentialDrawer : UserControl
     private void ClearDetail()
     {
         ClearDirectory();
+        EnrollmentQuick.Reset();
+        DirectoryQuick.Reset();
+        ReviewQuick.Reset();
         _previewLogin = null;
         VaultWebsiteRow.IsVisible = VaultLoginActions.IsVisible = false;
         VaultWebsite.Text = string.Empty;
@@ -523,6 +531,10 @@ public sealed partial class CredentialDrawer : UserControl
                     {
                         FocusReview();
                     }
+                }
+                else if (VaultQuick.IsEffectivelyVisible && VaultQuick.Active != QuickUnlockMethod.Off)
+                {
+                    VaultQuick.FocusUnlock(BrowseVault);
                 }
                 else if (VaultPassword.IsEffectivelyVisible)
                 {

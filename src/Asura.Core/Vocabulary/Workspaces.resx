@@ -662,6 +662,30 @@
     <value>Unlink this login?</value>
     <comment>Confirmation heading before disconnecting a login from a connection</comment>
   </data>
+  <data name="CredentialPin" xml:space="preserve">
+    <value>PIN</value>
+    <comment>Short PIN option in the Bitwarden quick unlock method menu</comment>
+  </data>
+  <data name="CredentialQuickUnlock" xml:space="preserve">
+    <value>Quick unlock for 15 minutes</value>
+    <comment>Label for choosing the temporary unlock method for this Bitwarden store</comment>
+  </data>
+  <data name="CredentialQuickHint" xml:space="preserve">
+    <value>Asura keeps this session in memory. Lock the store to end it early.</value>
+    <comment>Privacy note shown after opting in to quick unlock</comment>
+  </data>
+  <data name="CredentialQuickPin" xml:space="preserve">
+    <value>Create a 6–12 digit PIN for Asura</value>
+    <comment>Label for a new PIN unique to this temporary Asura session</comment>
+  </data>
+  <data name="CredentialMasterInstead" xml:space="preserve">
+    <value>Use master password</value>
+    <comment>Button to stop quick unlock and return to the master password</comment>
+  </data>
+  <data name="CredentialUnlockBitwarden" xml:space="preserve">
+    <value>unlock Bitwarden in Asura</value>
+    <comment>Reason given in the operating system biometric prompt</comment>
+  </data>
   <data name="CredentialUnlock" xml:space="preserve">
     <value>Unlock</value>
     <comment>Button to unlock a selected credential store</comment>

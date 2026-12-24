@@ -562,6 +562,90 @@ public sealed class ShellWindowMenusHeadlessTests
         }
     });
 
+    [Fact]
+    public Task Bitwarden_quick_unlock_clears_PINs_and_supports_password_fallback_in_the_drawer() => RunAsync(async () =>
+    {
+        using var stores = new WorkspaceCredentials(new DatabaseRecoveryStateTests.TestVault(), new LinkedProvider());
+        var store = await stores.AddStoreAsync(null, true, "Work", CredentialFieldProvider.Bitwarden, LinkedProvider.Source, CancellationToken.None);
+        Assert.NotNull(store);
+        using var model = CreateModel(stores);
+        model.ShowWorkspace();
+        var view = new WorkspaceView { DataContext = model };
+        var window = new Window { Width = 1290, Height = 860, Content = view, DataContext = model };
+        window.Show();
+        try
+        {
+            window.UpdateLayout();
+            var drawer = view.FindControl<CredentialDrawer>("CredentialsDrawer")!;
+            var options = drawer.FindControl<BitwardenUnlockOptions>("VaultQuick")!;
+            var pin = options.FindControl<TextBox>("Pin")!;
+            var repeat = options.FindControl<TextBox>("Repeat")!;
+            var master = drawer.FindControl<TextBox>("VaultPassword")!;
+            var list = drawer.FindControl<ListBox>("Entries")!;
+            void Click(string name)
+            {
+                var button = view.FindControl<Button>(name) ?? drawer.FindControl<Button>(name) ?? options.FindControl<Button>(name)!;
+                Assert.True(button.IsEffectivelyVisible && button.IsEffectivelyEnabled, name);
+                button.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+                Dispatcher.UIThread.RunJobs();
+                window.UpdateLayout();
+            }
+            async Task UnlockAsync()
+            {
+                Click("BrowseVault");
+                for (var i = 0; i < 500 && !list.IsEffectivelyEnabled; i++)
+                {
+                    await Task.Delay(10);
+                }
+                window.UpdateLayout();
+                Assert.True(list.IsEffectivelyEnabled);
+            }
+
+            Click("WorkspaceCredentialsButton");
+            Click("Manage");
+            Assert.True(master.IsEffectivelyVisible);
+            var method = options.FindControl<ComboBox>("Method")!;
+            Assert.Equal(0, method.SelectedIndex);
+            Assert.Equal(2, method.ItemCount);
+            method.SelectedIndex = 1;
+            master.Text = "synthetic";
+            pin.Text = "109287";
+            repeat.Text = "123456";
+            await UnlockAsync();
+            Assert.Empty(list.Items);
+            Assert.Equal(QuickUnlockMethod.Off, stores.QuickMethod(null, store));
+            repeat.Text = pin.Text;
+            await UnlockAsync();
+            Assert.Equal(2, list.ItemCount);
+            Assert.Equal(QuickUnlockMethod.Pin, stores.QuickMethod(null, store));
+            Assert.True(string.IsNullOrEmpty(pin.Text) && string.IsNullOrEmpty(repeat.Text) && string.IsNullOrEmpty(master.Text));
+            Click("ViewerClose");
+            Click("WorkspaceCredentialsButton");
+            Click("Manage");
+            Assert.True(pin.IsEffectivelyVisible);
+            Assert.False(master.IsEffectivelyVisible);
+            Assert.False(repeat.IsEffectivelyVisible);
+            pin.Text = "123456";
+            await UnlockAsync();
+            Assert.Empty(list.Items);
+            Assert.True(string.IsNullOrEmpty(pin.Text));
+            pin.Text = "109287";
+            await UnlockAsync();
+            Assert.Equal(2, list.ItemCount);
+            Click("ViewerClose");
+            Click("WorkspaceCredentialsButton");
+            Click("Manage");
+            Click("VaultFallback");
+            Assert.True(master.IsEffectivelyVisible);
+            Assert.False(pin.IsEffectivelyVisible);
+            Assert.Equal(QuickUnlockMethod.Off, stores.QuickMethod(null, store));
+        }
+        finally
+        {
+            window.Close();
+        }
+    });
+
     private sealed class LinkedProvider : ICredentialDirectory, ICredentialFieldReader
     {
         public const string Source = "https://vault.bitwarden.com/11111111-1111-4111-8111-111111111111";

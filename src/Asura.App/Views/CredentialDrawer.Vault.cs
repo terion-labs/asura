@@ -51,12 +51,24 @@ public sealed partial class CredentialDrawer
         RefreshVault.IsVisible = loaded;
         QuickAdd.IsVisible = !visible;
         VaultKeyRow.IsVisible = AccessFor(selected?.Store) is null;
-        BrowseVault.Content = VaultKeyRow.IsVisible ? WorkspacesText.CredentialUnlock : CommonText.Continue;
+        VaultQuick.Configure(VaultPrompt.IsVisible && VaultKeyRow.IsVisible ? _stores : null, _request?.Owner,
+            selected?.Store, VaultPassword, VaultPasswordLabel, separateActions: true);
+        VaultSensor.IsVisible = VaultQuick.Active == QuickUnlockMethod.Biometric;
+        VaultFallback.IsVisible = VaultQuick.Active != QuickUnlockMethod.Off;
+        VaultAction.Text = VaultSensor.IsVisible ? VaultQuick.BiometricLabel
+            : VaultKeyRow.IsVisible ? WorkspacesText.CredentialUnlock : CommonText.Continue;
         if (!VaultPrompt.IsVisible)
         {
             VaultPassword.Clear();
         }
         SizeVaultList();
+    }
+
+    private void OnVaultFallback(object? sender, RoutedEventArgs args)
+    {
+        VaultQuick.UseMasterPassword();
+        SetVaultControls(ListedVault);
+        Message(string.Empty);
     }
 
     private void OnVaultDisconnect(object? sender, RoutedEventArgs args)
@@ -88,24 +100,16 @@ public sealed partial class CredentialDrawer
 
     private async Task LoadVaultAsync(CredentialPanelRequest request, CredentialStore store, bool refresh = false)
     {
-        if (_stores is not { } stores || VaultToOpen?.Store != store)
+        if (VaultToOpen?.Store != store)
         {
-            return;
-        }
-
-        using var cached = AccessFor(store)?.Clone();
-        using var password = TakeSecret(VaultPassword);
-        if (cached is null && password is null)
-        {
-            Message(ConnectionsText.CredentialDraftIncomplete);
             return;
         }
 
         Message(CommonText.LoadingEllipsis);
-        using var result = await stores.DiscoverAsync(request.Owner, store,
+        using var result = await UnlockBitwardenAsync(request, store,
             new(CredentialFieldProvider.Bitwarden, store.Source, string.Empty) { Browse = true, Refresh = refresh },
-            cached is null ? password : null, null, cached, request.Token);
-        if (!request.IsCurrent || VaultToOpen?.Store != store)
+            VaultQuick, VaultPassword);
+        if (result is null || !request.IsCurrent || VaultToOpen?.Store != store)
         {
             return;
         }

@@ -28,6 +28,10 @@ public sealed partial class WorkspaceCredentials
                 return;
             }
 
+            foreach (var entry in _quickSessions.Values.Where(entry => entry.Store.Id == store.Id).ToArray())
+            {
+                Expire(entry);
+            }
             ++_generation;
             previous = _session;
             _session = new CancellationTokenSource();

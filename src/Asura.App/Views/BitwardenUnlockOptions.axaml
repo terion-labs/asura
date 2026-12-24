@@ -1,0 +1,32 @@
+<UserControl
+    x:Class="Asura.App.Views.BitwardenUnlockOptions"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:v="using:Asura.Core.Vocabulary"
+    xmlns:icons="using:FluentIcons.Avalonia"
+    xmlns:controls="using:Asura.App.Controls"
+    HorizontalContentAlignment="Stretch" IsVisible="False">
+  <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
+    <Grid x:Name="Setup" ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}" Margin="{controls:Inset Top=Sm}">
+      <TextBlock Classes="detail" Text="{x:Static v:WorkspacesText.CredentialQuickUnlock}" VerticalAlignment="Center" />
+      <ComboBox Grid.Column="1" x:Name="Method" SelectionChanged="OnMethod" MaxWidth="{controls:TextScaled 150}"
+          AutomationProperties.Name="{x:Static v:WorkspacesText.CredentialQuickUnlock}" />
+    </Grid>
+    <TextBlock x:Name="Hint" Classes="detail" IsVisible="False" Text="{x:Static v:WorkspacesText.CredentialQuickHint}" />
+    <StackPanel x:Name="Digits" Spacing="{DynamicResource ShellSpaceXs}" IsVisible="False">
+      <TextBlock x:Name="PinLabel" Classes="detail" />
+      <TextBox x:Name="Pin" PasswordChar="●" IsUndoEnabled="False" MaxLength="12" KeyDown="OnPinKey"
+          AutomationProperties.Name="{x:Static v:ShellText.LockPinLabel}" />
+      <TextBox x:Name="Repeat" PasswordChar="●" IsUndoEnabled="False" MaxLength="12" KeyDown="OnPinKey"
+          PlaceholderText="{x:Static v:SettingsText.SecurityRepeatPINWatermark}"
+          AutomationProperties.Name="{x:Static v:SettingsText.SecurityRepeatPINWatermark}" />
+    </StackPanel>
+    <Grid x:Name="Sensor" IsVisible="False" ColumnDefinitions="Auto,*" ColumnSpacing="{DynamicResource ShellSpaceSm}">
+      <icons:SymbolIcon Symbol="Fingerprint" FontSize="{controls:TextScaled 22}" Foreground="{DynamicResource ShellCredentialInfoBrush}" />
+      <TextBlock Grid.Column="1" x:Name="SensorLabel" TextWrapping="Wrap" VerticalAlignment="Center" />
+    </Grid>
+    <Button x:Name="Fallback" IsVisible="False" Classes="TextButton" HorizontalAlignment="Left" Click="OnFallback">
+      <TextBlock TextWrapping="Wrap" Text="{x:Static v:WorkspacesText.CredentialMasterInstead}" />
+    </Button>
+  </StackPanel>
+</UserControl>

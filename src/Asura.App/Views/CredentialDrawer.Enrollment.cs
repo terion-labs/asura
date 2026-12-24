@@ -141,6 +141,7 @@ public sealed partial class CredentialDrawer
         OneAccountRow.IsVisible = !missing && Manager == CredentialFieldProvider.OnePassword;
         BitwardenAccountRow.IsVisible = !missing && Manager == CredentialFieldProvider.Bitwarden;
         MasterRow.IsVisible = SourceRow.IsVisible || BitwardenAccountRow.IsVisible;
+        EnrollmentQuick.Configure(BitwardenAccountRow.IsVisible ? _stores : null, _request?.Owner, null, Master, MasterLabel);
         Prompt(Master, MasterLabel, SourceRow.IsVisible ? ConnectionsText.CredentialKindPassphrase : WorkspacesText.CredentialMasterPassword);
         Prompt(SourceInput, SourceLabel, CommonText.File);
         SetupHint.Text = _stores?.CanPersist != true ? ConnectionsText.CredentialStorageUnavailable
@@ -273,6 +274,12 @@ public sealed partial class CredentialDrawer
             return;
         }
 
+        var method = EnrollmentQuick.Selection;
+        if (!EnrollmentQuick.TryTakePin(Message, out var digits))
+        {
+            return;
+        }
+        using var pin = digits;
         using var password = TakeSecret(Master);
         ClearChallenge();
         using var result = Manager is { } provider
@@ -316,6 +323,14 @@ public sealed partial class CredentialDrawer
             return;
         }
 
+        if (method != QuickUnlockMethod.Off && result is not null)
+        {
+            await stores.EnableQuickUnlockAsync(request.Owner, added, result, method, pin, request.Token);
+            if (!request.IsCurrent)
+            {
+                return;
+            }
+        }
         RememberAccess(added, result?.Session, password);
         await RefreshAsync(request);
         if (request.IsCurrent && _sources.FirstOrDefault(row => row.Store == added) is { } created)

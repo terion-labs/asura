@@ -173,11 +173,20 @@ public static class DesktopComposition
                 AuditSink = provider.GetRequiredService<ISecretAccessAuditSink>(),
             }).Vault;
 
-            return new WorkspaceCredentials(CreateVault("entries"),
+            var credentials = new WorkspaceCredentials(CreateVault("entries"),
                 provider.GetRequiredService<ICredentialFieldReader>(),
                 provider.GetService<IBiometricAuthenticator>(), CreateVault("passwords"),
                 definitions: provider.GetRequiredService<IDefinitionCatalog>(),
                 postgres: provider.GetRequiredService<IPostgresCredentialTest>());
+            var protection = provider.GetRequiredService<IStartupProtection>();
+            protection.Changed += (_, _) =>
+            {
+                if (protection.IsLocked)
+                {
+                    credentials.Lock();
+                }
+            };
+            return credentials;
         });
         services.AddSingleton(new ConnectionCredentialBrokerOptions
         {
