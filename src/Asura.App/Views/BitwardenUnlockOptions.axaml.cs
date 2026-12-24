@@ -103,6 +103,10 @@ public sealed partial class BitwardenUnlockOptions : UserControl
     {
         Pin.Clear();
         Repeat.Clear();
+        var persistent = Selection == QuickUnlockMethod.Biometric && _stores?.SupportsPersistentBiometrics == true;
+        MethodLabel.Text = persistent || Selection == QuickUnlockMethod.Off
+            ? WorkspacesText.CredentialUnlockMethod : WorkspacesText.CredentialQuickUnlock;
+        Hint.Text = persistent ? WorkspacesText.CredentialTouchHint : WorkspacesText.CredentialQuickHint;
         Hint.IsVisible = Setup.IsVisible && Selection != QuickUnlockMethod.Off;
         Digits.IsVisible = Selection == QuickUnlockMethod.Pin;
         Repeat.IsVisible = Setup.IsVisible;

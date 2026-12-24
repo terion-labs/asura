@@ -135,8 +135,21 @@ public sealed partial class WorkspaceCredentials
             if (search.Provider == CredentialFieldProvider.Bitwarden && unlock is not null && access is null
                 && BitwardenAccount.TryParse(source, out var region, out _))
             {
-                ResetRegion(region, discovery, store?.Id);
-                _authentications.Add(discovery, new(workspace, store, Volatile.Read(ref _generation), token));
+                try
+                {
+                    if (!await ChangeGrantsAsync(region, GrantChange.Rotate, store, discovery, linked).ConfigureAwait(false))
+                    {
+                        discovery.Dispose();
+                        return new(CredentialDiscoveryStatus.Unavailable, []);
+                    }
+                    var revision = ResetRegion(region, discovery, store?.Id);
+                    _authentications.Add(discovery, new(workspace, store, Volatile.Read(ref _generation), revision, token));
+                }
+                catch
+                {
+                    discovery.Dispose();
+                    throw;
+                }
             }
             return discovery;
         }
@@ -151,9 +164,15 @@ public sealed partial class WorkspaceCredentials
     public async Task<bool> DisconnectRegionAsync(string server, CancellationToken token)
     {
         using var session = Session(token);
+        if (server is not (BitwardenAccount.UnitedStates or BitwardenAccount.Europe))
+        {
+            return false;
+        }
         ResetRegion(server);
-        return server is BitwardenAccount.UnitedStates or BitwardenAccount.Europe && !session.IsCancellationRequested
-            && reader is ICredentialDirectory directory && await directory.SignOutAsync(server, session.Token).ConfigureAwait(false);
+        return !session.IsCancellationRequested
+            && reader is ICredentialDirectory directory
+            && await ChangeGrantsAsync(server, GrantChange.Disconnect, null, null, session.Token).ConfigureAwait(false)
+            && await directory.SignOutAsync(server, session.Token).ConfigureAwait(false);
     }
 
     public async Task<bool> DisconnectAsync(WorkspaceId? workspace, CredentialStore store, CancellationToken token)
@@ -167,7 +186,8 @@ public sealed partial class WorkspaceCredentials
             return false;
         }
         ResetRegion(server);
-        return await directory.SignOutAsync(store.Source, session.Token).ConfigureAwait(false);
+        return await ChangeGrantsAsync(server, GrantChange.Disconnect, null, null, session.Token).ConfigureAwait(false)
+            && await directory.SignOutAsync(store.Source, session.Token).ConfigureAwait(false);
     }
 
     private static SecretRef PairingId(SecretRef id) => new("pairing-" + id.Value);

@@ -295,6 +295,9 @@ public static partial class WorkspacesText
     /// <summary>Delete this login from Asura?</summary>
     public static string CredentialDeletePrompt => Catalog.Get(nameof(CredentialDeletePrompt));
 
+    /// <summary>Turn off Touch ID</summary>
+    public static string CredentialDisableTouch => Catalog.Get(nameof(CredentialDisableTouch));
+
     /// <summary>Sign out of Bitwarden for all workspaces in this Asura profile? Saved logins will remain linked.</summary>
     public static string CredentialDisconnectPrompt => Catalog.Get(nameof(CredentialDisconnectPrompt));
 
@@ -487,6 +490,9 @@ public static partial class WorkspacesText
     /// <summary>Create a 6–12 digit PIN for Asura</summary>
     public static string CredentialQuickPin => Catalog.Get(nameof(CredentialQuickPin));
 
+    /// <summary>Couldn’t save your quick unlock settings. Try again.</summary>
+    public static string CredentialQuickSaveFailed => Catalog.Get(nameof(CredentialQuickSaveFailed));
+
     /// <summary>Quick unlock for 15 minutes</summary>
     public static string CredentialQuickUnlock => Catalog.Get(nameof(CredentialQuickUnlock));
 
@@ -544,6 +550,9 @@ public static partial class WorkspacesText
     /// <summary>Set Up CLI…</summary>
     public static string CredentialToolSetup => Catalog.Get(nameof(CredentialToolSetup));
 
+    /// <summary>Use Touch ID on this Mac even after restarting Asura.</summary>
+    public static string CredentialTouchHint => Catalog.Get(nameof(CredentialTouchHint));
+
     /// <summary>Install the password manager and its command-line tool to connect this store.</summary>
     public static string CredentialUnavailableManager => Catalog.Get(nameof(CredentialUnavailableManager));
 
@@ -561,6 +570,9 @@ public static partial class WorkspacesText
 
     /// <summary>Couldn’t unlock the store. Check your sign-in details and try again.</summary>
     public static string CredentialUnlockFailed => Catalog.Get(nameof(CredentialUnlockFailed));
+
+    /// <summary>Quick unlock</summary>
+    public static string CredentialUnlockMethod => Catalog.Get(nameof(CredentialUnlockMethod));
 
     /// <summary>Unlock together with {method}</summary>
     public static string CredentialUnlockTogether(string method) => Catalog.Format(nameof(CredentialUnlockTogether), MessageArgument.Of(method));

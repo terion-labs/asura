@@ -710,6 +710,22 @@
     <value>No match for this site</value>
     <comment>The store was checked but returned no matches for the current website</comment>
   </data>
+  <data name="CredentialUnlockMethod" xml:space="preserve">
+    <value>Quick unlock</value>
+    <comment>Label for choosing a quick unlock method for this Bitwarden store</comment>
+  </data>
+  <data name="CredentialTouchHint" xml:space="preserve">
+    <value>Use Touch ID on this Mac even after restarting Asura.</value>
+    <comment>Explains persistence when the user selects Touch ID on a supported Mac</comment>
+  </data>
+  <data name="CredentialDisableTouch" xml:space="preserve">
+    <value>Turn off Touch ID</value>
+    <comment>Store action removing the persistent Touch ID session</comment>
+  </data>
+  <data name="CredentialQuickSaveFailed" xml:space="preserve">
+    <value>Couldn’t save your quick unlock settings. Try again.</value>
+    <comment>The requested quick unlock preference could not be saved</comment>
+  </data>
   <data name="CredentialUnlock" xml:space="preserve">
     <value>Unlock</value>
     <comment>Button to unlock a selected credential store</comment>

@@ -4,15 +4,24 @@ namespace Asura.Application;
 
 public sealed partial class WorkspaceCredentials
 {
-    // Never persisted. PIN mode holds only authenticated ciphertext. The
-    // biometric mode gates a live session on user presence. KeepUnlocked
-    // is a separate, explicit opt-in to reuse without a local prompt.
+    // Persistent biometric entries hold only the opaque, device-bound envelope.
+    // Other methods are temporary and never written to storage.
     private sealed class QuickSession : IDisposable
     {
         private readonly byte[] _salt = RandomNumberGenerator.GetBytes(16);
         private readonly byte[] _nonce = RandomNumberGenerator.GetBytes(12);
         private readonly byte[] _tag = new byte[16];
-        private SecretMaterial _value;
+        private SecretMaterial? _value;
+        public byte[]? Envelope { get; }
+
+        public QuickSession(CredentialStore store, string server, byte[] envelope)
+        {
+            Store = store;
+            Server = server;
+            Until = DateTimeOffset.MaxValue;
+            Method = QuickUnlockMethod.Biometric;
+            Envelope = envelope;
+        }
 
         public QuickSession(CredentialStore store, string server, TimeProvider clock, SecretMaterial access, QuickUnlockMethod method, SecretMaterial? pin)
         {
@@ -100,7 +109,7 @@ public sealed partial class WorkspaceCredentials
         {
             // There is no retained PIN key to seal a replacement. Never
             // downgrade a PIN-protected session to unprotected material.
-            if (Method == QuickUnlockMethod.Pin || Busy)
+            if (_value is null || Method == QuickUnlockMethod.Pin || Busy)
             {
                 return false;
             }
@@ -112,6 +121,10 @@ public sealed partial class WorkspaceCredentials
 
         public SecretMaterial? Open(SecretMaterial? key)
         {
+            if (_value is null)
+            {
+                return null;
+            }
             if (Method is QuickUnlockMethod.Biometric or QuickUnlockMethod.KeepUnlocked)
             {
                 return _value.Clone();
@@ -141,7 +154,7 @@ public sealed partial class WorkspaceCredentials
         public void Dispose()
         {
             Timer?.Dispose();
-            _value.Dispose();
+            _value?.Dispose();
         }
     }
 }

@@ -323,9 +323,10 @@ public sealed partial class CredentialDrawer
             return;
         }
 
+        var quickSaved = true;
         if (method != QuickUnlockMethod.Off && result is not null)
         {
-            await stores.EnableQuickUnlockAsync(request.Owner, added, result, method, pin, request.Token);
+            quickSaved = await stores.EnableQuickUnlockAsync(request.Owner, added, result, method, pin, request.Token);
             if (!request.IsCurrent)
             {
                 return;
@@ -340,6 +341,10 @@ public sealed partial class CredentialDrawer
             if (created.Bitwarden)
             {
                 await LoadVaultAsync(request, added);
+                if (!quickSaved && request.IsCurrent)
+                {
+                    Message(WorkspacesText.CredentialQuickSaveFailed);
+                }
             }
             else if (result is not null)
             {

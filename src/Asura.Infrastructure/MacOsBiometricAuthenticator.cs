@@ -8,13 +8,9 @@ namespace Asura.Infrastructure;
 /// Touch ID through LocalAuthentication, driven over the Objective-C runtime
 /// directly — no binding library, just <c>objc_msgSend</c> and one hand-built
 /// block for the asynchronous reply.
-///
-/// A dev build cannot use the biometry-gated keychain (that needs a signed
-/// bundle with entitlements), so this authenticates the person and nothing
-/// more: the system draws the prompt, the process keeps its keys.
 /// </summary>
 [SupportedOSPlatform("macos")]
-public sealed class MacOsBiometricAuthenticator : IBiometricAuthenticator
+public sealed partial class MacOsBiometricAuthenticator : IBiometricAuthenticator, IBiometricSessionProtector
 {
     // LAPolicyDeviceOwnerAuthenticationWithBiometrics: strictly the sensor,
     // never the account password — the lock screen's PIN box is already the
@@ -50,15 +46,18 @@ public sealed class MacOsBiometricAuthenticator : IBiometricAuthenticator
 
     public string MethodName => "Touch ID";
 
-    public Task<bool> AuthenticateAsync(string reason, CancellationToken cancellationToken)
+    public async Task<bool> AuthenticateAsync(string reason, CancellationToken cancellationToken)
+    {
+        using var approval = await RequestApprovalAsync(reason, cancellationToken).ConfigureAwait(false);
+        return approval is not null;
+    }
+
+    public Task<IBiometricApproval?> RequestApprovalAsync(string reason, CancellationToken token)
     {
         ArgumentException.ThrowIfNullOrWhiteSpace(reason);
-        if (!IsAvailable)
-        {
-            return Task.FromResult(false);
-        }
-
-        return EvaluateAsync(BiometryPolicy, reason, cancellationToken);
+        return token.IsCancellationRequested || !IsAvailable
+            ? Task.FromResult<IBiometricApproval?>(null)
+            : EvaluateAsync(reason, token);
     }
 
     /// <summary>
@@ -66,15 +65,14 @@ public sealed class MacOsBiometricAuthenticator : IBiometricAuthenticator
     /// framework answer the reply block immediately with LAErrorInvalidContext
     /// — the whole hand-built block ABI runs without any UI existing.
     /// </summary>
-    internal static Task<bool> EvaluateInvalidatedContextForTesting() =>
-        EvaluateAsync(
-            BiometryPolicy,
-            "block round-trip probe",
-            CancellationToken.None,
-            invalidateFirst: true);
+    internal static async Task<bool> EvaluateInvalidatedContextForTesting()
+    {
+        using var approval = await EvaluateAsync("block round-trip probe", CancellationToken.None, invalidateFirst: true)
+            .ConfigureAwait(false);
+        return approval is not null;
+    }
 
-    private static Task<bool> EvaluateAsync(
-        long policy,
+    private static async Task<IBiometricApproval?> EvaluateAsync(
         string reason,
         CancellationToken cancellationToken,
         bool invalidateFirst = false)
@@ -87,7 +85,7 @@ public sealed class MacOsBiometricAuthenticator : IBiometricAuthenticator
             // Messaging nil is silent by design in Objective-C, which here
             // would read as a prompt that never answers. A missing class is
             // an answer: no.
-            return Task.FromResult(false);
+            return null;
         }
 
         if (invalidateFirst)
@@ -102,7 +100,7 @@ public sealed class MacOsBiometricAuthenticator : IBiometricAuthenticator
             ObjC.SendVoidLongPtrPtr(
                 context,
                 Selectors.EvaluatePolicy,
-                policy,
+                BiometryPolicy,
                 reasonString,
                 (IntPtr)block);
             // The framework copied the block; the original literal is done.
@@ -115,18 +113,25 @@ public sealed class MacOsBiometricAuthenticator : IBiometricAuthenticator
             // false through the ordinary path.
             ObjC.Send(context, Selectors.Invalidate);
         });
-        _ = completion.Task.ContinueWith(
-            _ =>
+        var transferred = false;
+        try
+        {
+            if (!await completion.Task.ConfigureAwait(false) || cancellationToken.IsCancellationRequested)
             {
-                // Disposing first waits out any in-flight cancellation
-                // callback, so the release below is the last touch.
-                cancellation.Dispose();
+                return null;
+            }
+            transferred = true;
+            return new Approval(context);
+        }
+        finally
+        {
+            await cancellation.DisposeAsync().ConfigureAwait(false);
+            ObjC.Send(reasonString, Selectors.Release);
+            if (!transferred)
+            {
                 ObjC.Send(context, Selectors.Release);
-            },
-            CancellationToken.None,
-            TaskContinuationOptions.ExecuteSynchronously,
-            TaskScheduler.Default);
-        return completion.Task;
+            }
+        }
     }
 
     private static IntPtr NewContext() =>

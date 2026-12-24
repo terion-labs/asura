@@ -14,7 +14,7 @@ namespace Asura.DesignQa;
 
 /// <summary>
 /// An isolated fixture for the credential drawer. Models an available vault for
-/// the setup controls, but retains only synthetic registration metadata in memory.
+/// the setup controls, but keeps only synthetic metadata and opaque test handles in memory.
 /// A capture must never resolve a real secret, launch a tool or contact a provider.
 /// </summary>
 internal sealed class QaCredentialLibrary : ISecretVault, ICredentialFieldReader, ICredentialDirectory
@@ -152,7 +152,7 @@ internal sealed class QaCredentialLibrary : ISecretVault, ICredentialFieldReader
         cancellationToken.ThrowIfCancellationRequested();
         var metadata = new SecretMetadata(request.Reference, request.Label, request.Kind, request.Scope,
             SecretVaultPersistenceKind.MemoryOnly, QaData.Now, QaData.Now);
-        if (request.Kind == SecretKind.Other)
+        if (request.Kind is SecretKind.Other or SecretKind.Token)
         {
             _records.Add(request.Reference, (metadata, material.Clone()));
         }
@@ -169,7 +169,10 @@ internal sealed class QaCredentialLibrary : ISecretVault, ICredentialFieldReader
         ResolveSecretRequest request, CancellationToken cancellationToken)
     {
         cancellationToken.ThrowIfCancellationRequested();
-        var row = _records[request.Reference];
+        if (!_records.TryGetValue(request.Reference, out var row))
+        {
+            return ValueTask.FromResult(SecretVaultResult<SecretMaterial>.Fail(SecretVaultError.Create(SecretVaultErrorCode.NotFound)));
+        }
         if (row.Metadata.Scope != request.Scope || !SecretScopeAccessPolicy.Default.IsAllowed(
             SecretVaultOperation.Resolve, request.Scope, request.Purpose))
         {
@@ -183,7 +186,17 @@ internal sealed class QaCredentialLibrary : ISecretVault, ICredentialFieldReader
         GetSecretMetadataRequest request, CancellationToken cancellationToken) => throw new NotSupportedException();
 
     public ValueTask<SecretVaultResult<SecretMetadata>> ReplaceAsync(
-        ReplaceSecretRequest request, SecretMaterial material, CancellationToken cancellationToken) => throw new NotSupportedException();
+        ReplaceSecretRequest request, SecretMaterial material, CancellationToken cancellationToken)
+    {
+        var previous = _records[request.Reference];
+        if (previous.Metadata.Kind != SecretKind.Token || previous.Metadata.Scope != request.Scope)
+        {
+            throw new InvalidOperationException("Expected a synthetic unlock handle.");
+        }
+        previous.Material.Dispose();
+        _records[request.Reference] = (previous.Metadata, material.Clone());
+        return ValueTask.FromResult(SecretVaultResult<SecretMetadata>.Succeed(previous.Metadata));
+    }
 
     public ValueTask<SecretVaultResult<SecretMetadata>> RelabelAsync(
         RelabelSecretRequest request, CancellationToken cancellationToken) => throw new NotSupportedException();

@@ -164,7 +164,7 @@ public sealed partial class CredentialDrawer
             return;
         }
 
-        if (stores.IsStoreLocked(store.Id))
+        if (stores.IsStoreLocked(store.Id) && MethodFor(store) != QuickUnlockMethod.Biometric)
         {
             if (!await stores.UnlockStoreAsync(request.Owner, store, request.Token) || !request.IsCurrent)
             {
@@ -227,6 +227,18 @@ public sealed partial class CredentialDrawer
         if (request.IsCurrent && result is not null)
         {
             ApplyLookup(request, card, result, password);
+            await RefreshUnlockedRowsAsync(request);
+        }
+    }
+
+    private async Task RefreshUnlockedRowsAsync(CredentialPanelRequest request)
+    {
+        if (_sources.Any(row => row.Locked && row.Store is { } store && IsOpen(store)))
+        {
+            await RefreshAsync(request);
+        }
+        else
+        {
             RenderRows();
         }
     }
@@ -286,7 +298,7 @@ public sealed partial class CredentialDrawer
                         card.Report(WorkspacesText.CredentialUnlockFailed);
                     }
                 }
-                RenderRows();
+                await RefreshUnlockedRowsAsync(request);
             }
         }
         finally

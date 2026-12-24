@@ -714,8 +714,13 @@ internal sealed class QaStartupProtection(bool locked) : Asura.Application.IStar
 }
 
 /// <summary>Biometrics that exist but never verify, for the capture.</summary>
-internal sealed class QaBiometrics : Asura.Application.IBiometricAuthenticator
+internal sealed class QaBiometrics : IBiometricAuthenticator, IBiometricSessionProtector
 {
+    public bool CanProtectSessions => true;
+    public byte[] Seal(SecretMaterial session, string binding) => [1];
+    public Task<IBiometricApproval?> RequestApprovalAsync(string reason, CancellationToken token) =>
+        Task.FromResult<IBiometricApproval?>(null);
+
     public bool IsAvailable => true;
 
     public string MethodName => "Touch ID";

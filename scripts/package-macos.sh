@@ -795,6 +795,7 @@ required_publish=(
     "${publish_dir}/libghostty-vt.dylib"
     "${publish_dir}/GHOSTTY-LICENSE"
     "${publish_dir}/ghostty-vt-required-exports.txt"
+    "${publish_dir}/libAsuraBiometrics.dylib"
     "${publish_dir}/libagent_desktop_ffi.dylib"
     "${publish_dir}/agent-desktop-macos-helper"
     "${publish_dir}/runtimes/osx-arm64/native/asura-sql-language"

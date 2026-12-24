@@ -439,6 +439,27 @@ public sealed partial class CredentialDrawer
     private async void OnUnlockSource(object? sender, RoutedEventArgs args) => await RunAsync(async request =>
     {
         var source = (sender as Button)?.DataContext as CredentialStoreRow ?? _filter;
+        if (_stores is { } credentials && source?.Store is { } saved && MethodFor(saved) == QuickUnlockMethod.Biometric)
+        {
+            using var result = await credentials.ResumeBitwardenAsync(request.Owner, saved,
+                new(CredentialFieldProvider.Bitwarden, saved.Source, string.Empty), QuickUnlockMethod.Biometric, null, request.Token);
+            if (!request.IsCurrent)
+            {
+                return;
+            }
+            if (result.Status != CredentialDiscoveryStatus.Success)
+            {
+                Message(DiscoveryError(result.Status));
+                return;
+            }
+            RememberAccess(saved, result.Session, null);
+            await RefreshAsync(request);
+            if (request.IsCurrent && VaultToOpen?.Store == saved)
+            {
+                await LoadVaultAsync(request, saved);
+            }
+            return;
+        }
         if (_stores is { } stores && source?.Store is { } store && await stores.UnlockStoreAsync(request.Owner, store, request.Token)
             && request.IsCurrent)
         {

@@ -53,7 +53,15 @@ public sealed partial class CredentialDrawer
         {
             if (request.IsCurrent && method != QuickUnlockMethod.Off && result.Status == CredentialDiscoveryStatus.Success)
             {
-                await stores.EnableQuickUnlockAsync(request.Owner, store, result, method, pin, request.Token);
+                if (!await stores.EnableQuickUnlockAsync(request.Owner, store, result, method, pin, request.Token))
+                {
+                    result.Dispose();
+                    if (request.IsCurrent)
+                    {
+                        feedback(WorkspacesText.CredentialQuickSaveFailed);
+                    }
+                    return null;
+                }
             }
             return result;
         }

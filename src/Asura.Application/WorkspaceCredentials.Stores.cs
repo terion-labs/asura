@@ -108,6 +108,11 @@ public sealed partial class WorkspaceCredentials
         try
         {
             var catalog = new Catalog();
+            if (store.Provider == CredentialFieldProvider.Bitwarden && BitwardenAccount.TryParse(store.Source, out var server, out _)
+                && !await ChangeGrantsAsync(server, GrantChange.Remove, store, null, session.Token).ConfigureAwait(false))
+            {
+                return false;
+            }
             ForgetQuickUnlock(workspace, store);
             return await AppendAsync(store.Owner, catalog, session.Token).ConfigureAwait(false)
                 && catalog.Stores.Contains(store) && !catalog.Entries.Any(entry => StoreIdFor(entry) == store.Id)
@@ -156,6 +161,10 @@ public sealed partial class WorkspaceCredentials
         }
 
         var result = await CompleteCatalogAsync(workspace, catalog, session.Token).ConfigureAwait(false);
+        if (result is not null && !session.IsCancellationRequested)
+        {
+            await RestoreBiometricsAsync(result.Stores, session.Token).ConfigureAwait(false);
+        }
         return UnlockedCatalog(result, session.Token);
     }
 

@@ -8,11 +8,11 @@
     HorizontalContentAlignment="Stretch" IsVisible="False">
   <StackPanel Spacing="{DynamicResource ShellSpaceSm}">
     <Grid x:Name="Setup" ColumnDefinitions="*,Auto" ColumnSpacing="{DynamicResource ShellSpaceSm}" Margin="{controls:Inset Top=Sm}">
-      <TextBlock Classes="detail" Text="{x:Static v:WorkspacesText.CredentialQuickUnlock}" VerticalAlignment="Center" />
+      <TextBlock x:Name="MethodLabel" Classes="detail" TextWrapping="Wrap" Text="{x:Static v:WorkspacesText.CredentialUnlockMethod}" VerticalAlignment="Center" />
       <ComboBox Grid.Column="1" x:Name="Method" SelectionChanged="OnMethod" MaxWidth="{controls:TextScaled 190}"
-          AutomationProperties.Name="{x:Static v:WorkspacesText.CredentialQuickUnlock}" />
+          AutomationProperties.Name="{Binding #MethodLabel.Text}" />
     </Grid>
-    <TextBlock x:Name="Hint" Classes="detail" IsVisible="False" Text="{x:Static v:WorkspacesText.CredentialQuickHint}" />
+    <TextBlock x:Name="Hint" Classes="detail" TextWrapping="Wrap" IsVisible="False" Text="{x:Static v:WorkspacesText.CredentialQuickHint}" />
     <StackPanel x:Name="Digits" Spacing="{DynamicResource ShellSpaceXs}" IsVisible="False">
       <TextBlock x:Name="PinLabel" Classes="detail" />
       <TextBox x:Name="Pin" PasswordChar="●" IsUndoEnabled="False" MaxLength="12" KeyDown="OnPinKey"

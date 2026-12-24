@@ -1401,7 +1401,13 @@ internal sealed class QaApplication : Avalonia.Application
             }
             else
             {
-                card.Options.FindControl<ComboBox>("Method")!.SelectedIndex = 3;
+                card.Options.FindControl<ComboBox>("Method")!.SelectedIndex = 2;
+                window.UpdateLayout();
+                if (!string.Equals(card.Options.FindControl<TextBlock>("Hint")!.Text, WorkspacesText.CredentialTouchHint,
+                    StringComparison.Ordinal))
+                {
+                    throw new InvalidOperationException("Expected persistent Touch ID enrollment.");
+                }
             }
         }
     }

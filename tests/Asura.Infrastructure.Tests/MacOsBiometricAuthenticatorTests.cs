@@ -25,6 +25,28 @@ public sealed class MacOsBiometricAuthenticatorTests
     }
 
     [Fact]
+    public void Secure_Enclave_session_cannot_be_opened_by_an_unapproved_context()
+    {
+        if (!OperatingSystem.IsMacOSVersionAtLeast(14))
+        {
+            return;
+        }
+        Assert.True(File.Exists(Path.Combine(AppContext.BaseDirectory, "libAsuraBiometrics.dylib")));
+        var authenticator = new MacOsBiometricAuthenticator();
+        if (!authenticator.CanProtectSessions || !authenticator.IsAvailable)
+        {
+            return;
+        }
+        using var session = SecretMaterial.CopyFrom("synthetic-session-material"u8);
+        var envelope = authenticator.Seal(session, "fixture");
+        Assert.NotNull(envelope);
+        Assert.True(envelope.AsSpan().IndexOf("synthetic-session-material"u8) < 0);
+        using var denied = MacOsBiometricAuthenticator.UnapprovedContextForTesting();
+        Assert.Null(denied.Open(envelope, "fixture"));
+        Assert.Null(denied.Open([1, 2, 3], "fixture"));
+    }
+
+    [Fact]
     public async Task The_reply_block_round_trips_without_ui()
     {
         if (!OperatingSystem.IsMacOS())

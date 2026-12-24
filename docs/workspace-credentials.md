@@ -11,7 +11,7 @@ The picker shows logins for the active destination, with workspace entries befor
 - Choose **Unlock** next to Bitwarden. Enter the master password in the row or use an active quick unlock. The picker searches for the displayed HTTPS site and offers matches immediately, including logins you have never linked. An empty search and a failed unlock have different messages.
 - For 1Password and KeePassXC Browser, **Managed in app** means the desktop manager controls access. Choose **Unlock** to request access and check the site. The manager can ask for approval again. KeePassXC Browser needs an active site.
 - For a KeePassXC file, unlock with the database passphrase and choose **Find Login** to search paths. File mode only shows saved links as site matches.
-- **Lock** ends access to that source in Asura. Other open sources stay available. A manual lock clears that store’s temporary Bitwarden unlock. Unlocking a manually locked source can require local approval before the manager’s own sign-in step.
+- **Lock** ends access to that source in Asura. Other open sources stay available. A manual lock clears the temporary PIN or **Keep unlocked** session. Touch ID stays configured and requires a fresh fingerprint. Unlocking a manually locked source can require local approval before the manager’s own sign-in step.
 
 ## Add a store and a login
 
@@ -59,18 +59,19 @@ Each store stays tied to its original region and account. To switch accounts, se
 
 #### Quick unlock for Bitwarden
 
-Before entering your master password, choose **Quick unlock for 15 minutes**. Complete the usual Bitwarden sign-in, including any verification step.
+On a Mac with Touch ID, open **Credentials → Sources → Unlock** beside Bitwarden. Under **Quick unlock**, select **Touch ID**, then enter the master password and complete any sign-in checks. You can also select Touch ID when connecting a new store. The choice applies only to this store on this Mac.
 
-- **Off** is the default. Closing the drawer discards access.
+- **Touch ID** works across Asura restarts on macOS 14 or later with the Secure Enclave and a persistent Asura vault. The setup hint confirms this. Choose **Unlock** and approve with a fingerprint each time you reopen a locked store. There is no 15-minute limit for this option. Asura does not open your vault on startup.
+- **Unlock together with Touch ID** appears when two or more visible Bitwarden stores have Touch ID enabled. A single prompt approves the selected set. Each store still needs its own initial sign-in. This cannot unlock PIN-protected stores or approve requests from other desktop apps.
+- **PIN** asks for a new 6–12 digit PIN twice. Keep it separate from your other PINs.
 - **Keep unlocked** lets Asura check the current site automatically when you open the picker again. Anyone using this unlocked Asura profile during the interval can access the store.
-- **Touch ID** on a supported Mac requests a fingerprint when you choose **Unlock**. If two or more visible Bitwarden stores have active Touch ID sessions, **Unlock together with Touch ID** checks those stores with one prompt. Each store needs its own initial sign-in. The shared prompt cannot open PIN-protected, expired or manually locked stores, or approve requests from other desktop apps.
-- **PIN** asks for a new 6–12 digit PIN twice. Keep this PIN separate from your other PINs.
+- **Off** is the default. Closing the drawer discards access.
 
-For the next 15 minutes, opening this store, looking up a login or approving a fill can use that method. Asura rechecks the account and syncs with Bitwarden on each new unlock. The timer starts with the original unlock. Reopening the drawer does not extend it. The shortcut follows the store’s workspace scope.
+When the selector shows **Quick unlock for 15 minutes**, that option lasts for 15 minutes from the original unlock. This applies to PIN, Keep unlocked and temporary biometric unlock on systems without persistent support. Reopening the drawer does not extend it. Locking the store or the app, quitting Asura or a new master-password unlock ends temporary access. Five wrong PINs clear the PIN. A new master-password unlock for the same account also clears other PIN shortcuts because Asura does not retain PINs.
 
-Choose **Use master password** at a PIN or Touch ID prompt to stop quick unlock. Five wrong PINs, a store or app lock, removal, disconnection, quitting Asura or a fresh master-password unlock for that store also end it. Signing out of a region clears its sessions across workspaces. A new master-password unlock for the same Bitwarden account replaces the underlying session. It ends other PIN shortcuts for that account because Asura does not retain their PINs. A failed Touch ID check never grants access.
+**Lock** ends current access and keeps persistent Touch ID enabled. To remove it, open **Stores & Entries**, select the store and choose **Turn off Touch ID**. Removing the store deletes that enrollment. Disconnecting a Bitwarden region removes all its enrollments in this profile. If Bitwarden invalidates the session or your enrolled fingerprints change, choose **Use master password** and select Touch ID again. A failed or canceled fingerprint check never grants access.
 
-Bitwarden [keeps PINs separate and excludes the CLI from synchronized unlock](https://bitwarden.com/help/synchronized-unlock/). Asura never saves the master password or PIN. Quick unlock keeps the CLI session in memory. A PIN encrypts the session with a key derived from the PIN. Touch ID gates access to a live session with a macOS authentication prompt. A process with access to Asura’s memory is outside this protection. The 15-minute limit applies to reopening the drawer. Lock the store to end an open session immediately.
+Bitwarden [excludes the CLI from synchronized unlock](https://bitwarden.com/help/synchronized-unlock/). Asura uses the [official CLI session](https://bitwarden.com/help/cli/) and checks the pinned account and syncs the vault on each new unlock. Asura never saves the master password or PIN. It keeps temporary shortcuts in memory and encrypts PIN sessions with a PIN-derived key. For persistent Touch ID, Asura uses [Apple CryptoKit](https://developer.apple.com/documentation/cryptokit/hpke) to encrypt the session to a [Secure Enclave key](https://developer.apple.com/documentation/cryptokit/secureenclave/p256/keyagreement/privatekey) restricted to the current fingerprint set. Only the protected data and device-bound key representation go into the local credential vault. Access to a running, unlocked process is outside this protection.
 
 For [1Password](https://www.1password.dev/cli/app-integration) and [KeePassXC Browser](https://keepassxc.org/docs/KeePassXC_GettingStarted), configure quick unlock in the desktop app. Direct KeePassXC file access still needs the database passphrase each time the drawer opens.
 

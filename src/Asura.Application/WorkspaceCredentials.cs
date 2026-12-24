@@ -265,6 +265,7 @@ public sealed partial class WorkspaceCredentials(ISecretVault vault, ICredential
 
         Lock();
         _changes.Dispose();
+        _biometricChanges.Dispose();
         if (!ReferenceEquals(vault, passwords))
         {
             passwords?.Dispose();

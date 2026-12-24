@@ -28,7 +28,7 @@ public sealed partial class WorkspaceCredentials
                 return;
             }
 
-            foreach (var entry in _quickSessions.Values.Where(entry => entry.Store.Id == store.Id).ToArray())
+            foreach (var entry in _quickSessions.Values.Where(entry => entry.Store.Id == store.Id && entry.Envelope is null).ToArray())
             {
                 Expire(entry);
             }

@@ -48,6 +48,8 @@ public sealed partial class CredentialDrawer
         var loaded = visible && selected == listed;
         VaultPrompt.IsVisible = visible && !loaded;
         VaultActions.IsVisible = visible;
+        DisableTouch.IsVisible = visible && selected?.Store is { } store && _stores?.SupportsPersistentBiometrics == true
+            && MethodFor(store) == QuickUnlockMethod.Biometric;
         SourceNote.IsVisible = !visible;
         RefreshVault.IsVisible = loaded;
         QuickAdd.IsVisible = !visible;
@@ -64,6 +66,20 @@ public sealed partial class CredentialDrawer
         }
         SizeVaultList();
     }
+
+    private async void OnDisableTouch(object? sender, RoutedEventArgs args) => await RunAsync(async request =>
+    {
+        if (_stores is not { } stores || VaultToOpen?.Store is not { } store)
+        {
+            return;
+        }
+        var disabled = await stores.DisableBiometricUnlockAsync(request.Owner, store, request.Token);
+        if (request.IsCurrent)
+        {
+            SetVaultControls(ListedVault);
+            Message(disabled ? CommonText.Saved : WorkspacesText.CredentialQuickSaveFailed);
+        }
+    });
 
     private void OnVaultFallback(object? sender, RoutedEventArgs args)
     {

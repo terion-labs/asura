@@ -1,0 +1,19 @@
+<Project>
+  <PropertyGroup Condition="$([MSBuild]::IsOSPlatform('OSX'))">
+    <BiometricRuntime Condition="'$(RuntimeIdentifier)' == ''">$(NETCoreSdkRuntimeIdentifier)</BiometricRuntime>
+    <BiometricRuntime Condition="'$(RuntimeIdentifier)' != ''">$(RuntimeIdentifier)</BiometricRuntime>
+    <BiometricArch Condition="'$(BiometricRuntime)' == 'osx-arm64'">arm64</BiometricArch>
+    <BiometricArch Condition="'$(BiometricRuntime)' == 'osx-x64'">x86_64</BiometricArch>
+    <BiometricLibrary>$(BaseIntermediateOutputPath)$(Configuration)/$(TargetFramework)/$(BiometricRuntime)/libAsuraBiometrics.dylib</BiometricLibrary>
+    <BiometricSource>$(MSBuildThisFileDirectory)Session.swift</BiometricSource>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(BiometricArch)' != ''">
+    <Content Include="$(BiometricLibrary)" Link="libAsuraBiometrics.dylib"
+             CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+  <Target Name="BuildBiometricLibrary" Condition="'$(BiometricArch)' != ''"
+          BeforeTargets="PrepareForBuild" Inputs="$(BiometricSource);$(MSBuildThisFileFullPath)" Outputs="$(BiometricLibrary)">
+    <MakeDir Directories="$([System.IO.Path]::GetDirectoryName('$(BiometricLibrary)'))" />
+    <Exec Command="xcrun swiftc -emit-library -parse-as-library -module-name AsuraBiometrics -O -warnings-as-errors -target $(BiometricArch)-apple-macosx13.0 -Xlinker -install_name -Xlinker @rpath/libAsuraBiometrics.dylib &quot;$(BiometricSource)&quot; -o &quot;$(BiometricLibrary)&quot;" />
+  </Target>
+</Project>
